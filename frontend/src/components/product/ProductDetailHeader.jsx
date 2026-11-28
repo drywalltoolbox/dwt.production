@@ -71,15 +71,6 @@ export default function ProductDetailHeader({
         <div className="dtb-pdp-header__brand-eyebrow">{brandLabel}</div>
       ) : null}
 
-      <button
-        type="button"
-        onClick={onReviewsClick}
-        aria-label="Write a review"
-        className="dtb-pdp-header__reviews dtb-pdp-header__reviews--inline"
-      >
-        <ProductRating rating={rating} ratingCount={ratingCount} />
-      </button>
-
       <h1 className="dtb-pdp-header__title">
         {productUrl ? (
           <Link
@@ -92,15 +83,14 @@ export default function ProductDetailHeader({
         ) : title}
       </h1>
 
-      <div className="dtb-pdp-header__identity-row">
-        {effectiveSku ? (
-          <span className="dtb-pdp-header__identity-sku">SKU: {effectiveSku}</span>
-        ) : null}
-        <span className={`dtb-pdp-header__meta-stock${isOutOfStock ? ' is-out' : stockStatus === 'instock' ? '' : ' is-unknown'}`}>
-          <span className="dtb-pdp-header__meta-stock-dot" aria-hidden="true" />
-          {stockLabel}
-        </span>
-      </div>
+      <button
+        type="button"
+        onClick={onReviewsClick}
+        aria-label="Write a review"
+        className="dtb-pdp-header__reviews dtb-pdp-header__reviews--inline"
+      >
+        <ProductRating rating={rating} ratingCount={ratingCount} />
+      </button>
 
       <div className="dtb-pdp-header__price-block">
         <div className="dtb-pdp-header__price-row" aria-live="polite" aria-atomic="true">
@@ -118,6 +108,16 @@ export default function ProductDetailHeader({
             </>
           ) : null}
         </div>
+      </div>
+
+      <div className="dtb-pdp-header__identity-row">
+        {effectiveSku ? (
+          <span className="dtb-pdp-header__identity-sku">SKU: {effectiveSku}</span>
+        ) : null}
+        <span className={`dtb-pdp-header__meta-stock${isOutOfStock ? ' is-out' : stockStatus === 'instock' ? '' : ' is-unknown'}`}>
+          <span className="dtb-pdp-header__meta-stock-dot" aria-hidden="true" />
+          {stockLabel}
+        </span>
       </div>
 
     </header>
