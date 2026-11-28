@@ -686,8 +686,8 @@
 
 .product-modal-content > .dtb-pdp.dtb-pdp--modal .dtb-pdp-header__brand-logo,
 .product-modal-content > .dtb-pdp.dtb-pdp--modal .product-detail-brand-logo {
-  max-width: min(7rem, 36cqi);
-  max-height: 1.35rem;
+  max-width: min(5.5rem, 30cqi);
+  max-height: 1rem;
 }
 
 .product-modal-content > .dtb-pdp.dtb-pdp--modal .dtb-pdp-header__title {
@@ -726,7 +726,7 @@
 
 .product-modal-content > .dtb-pdp.dtb-pdp--modal .dtb-pdp-header__price {
   color: var(--dtb-text, #172033);
-  font-size: clamp(1.9rem, 4cqi, 2.15rem);
+  font-size: clamp(2rem, 4.5cqi, 2.25rem);
   font-weight: 720;
 }
 
@@ -748,16 +748,27 @@
 }
 
 .product-modal-content > .dtb-pdp.dtb-pdp--modal .dtb-pdp-header__summary {
-  font-size: clamp(.95rem, 1.8cqi, 1rem);
-  line-height: 1.65;
+  font-size: clamp(1rem, 1.8cqi, 1.0625rem);
+  line-height: 1.7;
 }
 
 @container product-quick-view (max-width: 34rem) {
+  .product-modal-content > .dtb-pdp.dtb-pdp--modal .dtb-pdp-header__brand-logo,
+  .product-modal-content > .dtb-pdp.dtb-pdp--modal .product-detail-brand-logo {
+    max-width: min(5rem, 26cqi);
+    max-height: .95rem;
+  }
+
   .product-modal-content > .dtb-pdp.dtb-pdp--modal .dtb-pdp-header__title {
-    font-size: clamp(1.55rem, 6.5cqi, 1.85rem);
+    font-size: clamp(1.75rem, 7.5cqi, 2.125rem);
   }
 
   .product-modal-content > .dtb-pdp.dtb-pdp--modal .dtb-pdp-header__price {
-    font-size: clamp(1.8rem, 7.5cqi, 2rem);
+    font-size: clamp(1.9rem, 8cqi, 2.25rem);
+  }
+
+  .product-modal-content > .dtb-pdp.dtb-pdp--modal .dtb-pdp-header__summary {
+    font-size: 1.0625rem;
+    line-height: 1.7;
   }
 }

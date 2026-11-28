@@ -579,8 +579,8 @@
 .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-header__brand-logo,
 .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .product-detail-brand-logo {
   width: auto;
-  max-width: min(7rem, 34vw);
-  max-height: 1.5rem;
+  max-width: min(5.5rem, 28vw);
+  max-height: 1rem;
   object-fit: contain;
   object-position: left center;
 }
@@ -598,7 +598,7 @@
 
 .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-header__price {
   color: var(--dtb-text);
-  font-size: 2rem;
+  font-size: 2.25rem;
   font-weight: 720;
   letter-spacing: -.035em;
 }
@@ -618,8 +618,8 @@
 
 .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-header__summary {
   color: var(--dtb-text-soft);
-  font-size: 1rem;
-  line-height: 1.7;
+  font-size: 1.0625rem;
+  line-height: 1.72;
 }
 
 @media (max-width: 47.99rem) {
@@ -630,17 +630,22 @@
 
   .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-header__brand-logo,
   .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .product-detail-brand-logo {
-    max-width: min(6rem, 30vw);
-    max-height: 1.25rem;
+    max-width: min(5rem, 26vw);
+    max-height: .95rem;
   }
 
   .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-header__title {
-    font-size: clamp(1.7rem, 7.2vw, 1.9rem);
+    font-size: clamp(1.9rem, 8.3vw, 2.125rem);
     line-height: 1.12;
   }
 
   .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-header__price {
-    font-size: clamp(1.9rem, 8vw, 2.1rem);
+    font-size: clamp(2.125rem, 9vw, 2.375rem);
+  }
+
+  .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-header__summary {
+    font-size: 1.0625rem;
+    line-height: 1.72;
   }
 }
 
