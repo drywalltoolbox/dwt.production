@@ -772,3 +772,22 @@
     line-height: 1.7;
   }
 }
+
+/* The desktop modal viewer uses the same full white photo canvas as the full
+   PDP, with an edge that remains visible against the modal surface. */
+@container product-quick-view (min-width: 48rem) {
+  .product-modal-content > .dtb-pdp.dtb-pdp--modal .product-image-gallery__main,
+  .product-modal-content > .dtb-pdp.dtb-pdp--modal .product-image-gallery__main:hover {
+    box-sizing: border-box;
+    width: 100%;
+    border: 1px solid #cbd5e1;
+    background-color: #fff;
+  }
+
+  .product-modal-content > .dtb-pdp.dtb-pdp--modal .product-image-gallery__image {
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    background-color: transparent !important;
+  }
+}

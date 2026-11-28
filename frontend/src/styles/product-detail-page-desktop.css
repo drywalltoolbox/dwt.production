@@ -701,3 +701,58 @@
     transform: none;
   }
 }
+
+/* A defined white canvas and visible edge keep light-background product
+   photography from visually dissolving into the page on desktop. */
+@media (min-width: 769px) {
+  .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-gallery .product-image-gallery__main,
+  .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-gallery .product-image-gallery__main:hover {
+    box-sizing: border-box;
+    border: 1px solid #cbd5e1;
+    background-color: #fff;
+  }
+
+  .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-gallery .product-image-gallery__image {
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+  }
+}
+
+/* Use the available desktop canvas more effectively while keeping the
+   two-column product view readable and the gallery controls unobstructed. */
+@media (min-width: 80rem) {
+  .product-detail-page .dtb-product-page-shell {
+    width: min(calc(100% - 4rem), 80rem);
+    max-width: 80rem;
+  }
+}
+
+@media (min-width: 64.01rem) {
+  .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-header__title {
+    max-width: 26ch;
+    font-size: clamp(2rem, 2.4vw, 2.25rem);
+    line-height: 1.12;
+  }
+
+  .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp__info-column {
+    gap: 1.5rem;
+  }
+
+  .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp__summary-region {
+    gap: .9rem;
+  }
+
+  .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .product-variation-rail {
+    margin-top: .45rem;
+  }
+
+  .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp__purchase-region {
+    margin-top: .35rem;
+  }
+
+  .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .product-image-gallery__thumb-shell {
+    padding-inline: 2.75rem;
+  }
+}

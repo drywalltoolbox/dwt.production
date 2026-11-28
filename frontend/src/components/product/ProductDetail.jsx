@@ -1136,7 +1136,7 @@ export default function ProductDetail({
                   money={money}
                 />
 
-                {productSummary ? (
+                {onClose && productSummary ? (
                   <p className="dtb-pdp-header__summary">{productSummary}</p>
                 ) : null}
 
