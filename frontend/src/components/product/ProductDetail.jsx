@@ -715,7 +715,6 @@ export default function ProductDetail({
   initialComputedData = null,
   autoSelectDefaultVariation = false,
   variationsHydrating = false,
-  preserveImageAspectRatio = false,
 }) {
   const { addToCart } = useCart();
   const gallery = useEditableComponent('product-detail', 'image-gallery');
@@ -1101,7 +1100,6 @@ export default function ProductDetail({
               <ProductImageGallery
                 product={effectiveProduct}
                 parentProduct={product}
-                preserveImageAspectRatio={preserveImageAspectRatio}
               />
             </div>
 

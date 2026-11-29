@@ -456,6 +456,12 @@
   }
 }
 
+/* Thumbnail media and its tile share a clean white surface at every width. */
+.product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .product-image-gallery__thumb,
+.product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .product-image-gallery__thumb img {
+  background-color: #fff;
+}
+
 /* The reference product template fits both columns whenever each can retain a
    280px reading/media measure; this moves the two-column layout below 1024px. */
 @media (min-width: 37rem) and (max-width: 64rem) {
@@ -465,7 +471,7 @@
   }
 
   .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .product-image-gallery__main {
-    aspect-ratio: 1.85 / 1;
+    aspect-ratio: 1.18 / 1;
   }
 }
 
@@ -490,7 +496,7 @@
   }
 
   .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .product-image-gallery__main {
-    aspect-ratio: 1.85 / 1;
+    aspect-ratio: 1.18 / 1;
     border-radius: var(--dtb-radius-md);
   }
 
@@ -637,10 +643,25 @@
   .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-header__title {
     font-size: clamp(1.9rem, 8.3vw, 2.125rem);
     line-height: 1.12;
+    letter-spacing: -.03em;
   }
 
   .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-header__price {
-    font-size: clamp(2.125rem, 9vw, 2.375rem);
+    font-size: clamp(2.25rem, 9.5vw, 2.5rem);
+    line-height: 1;
+  }
+
+  .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-header__compare-at {
+    font-size: 1rem;
+  }
+
+  .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-header__reviews--inline .dtb-product-rating {
+    font-size: .875rem;
+  }
+
+  .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-header__reviews--inline .dtb-product-rating__star {
+    width: 1.1em;
+    height: 1.1em;
   }
 
   .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-header__summary {

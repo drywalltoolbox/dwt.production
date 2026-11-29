@@ -290,7 +290,6 @@ export default function ProductDetailPage() {
               )
             : {}}
           initialComputedData={computed}
-          preserveImageAspectRatio
           disableLegacyDetailFetch
           autoSelectDefaultVariation={false}
         />

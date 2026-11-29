@@ -764,7 +764,17 @@
   }
 
   .product-modal-content > .dtb-pdp.dtb-pdp--modal .dtb-pdp-header__price {
-    font-size: clamp(1.9rem, 8cqi, 2.25rem);
+    font-size: clamp(2rem, 8.5cqi, 2.375rem);
+    line-height: 1;
+  }
+
+  .product-modal-content > .dtb-pdp.dtb-pdp--modal .dtb-pdp-header__reviews--inline .dtb-product-rating {
+    font-size: .875rem;
+  }
+
+  .product-modal-content > .dtb-pdp.dtb-pdp--modal .dtb-pdp-header__reviews--inline .dtb-product-rating__star {
+    width: 1.1em;
+    height: 1.1em;
   }
 
   .product-modal-content > .dtb-pdp.dtb-pdp--modal .dtb-pdp-header__summary {
@@ -790,4 +800,9 @@
     height: 100%;
     background-color: transparent !important;
   }
+}
+
+.product-modal-content > .dtb-pdp.dtb-pdp--modal .product-image-gallery__thumb,
+.product-modal-content > .dtb-pdp.dtb-pdp--modal .product-image-gallery__thumb img {
+  background-color: #fff !important;
 }

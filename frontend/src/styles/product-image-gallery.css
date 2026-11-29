@@ -454,10 +454,10 @@
     overflow: hidden;
   }
 
-  /* The supplied mobile full-page layout uses a slightly wider media canvas;
-     Quick View keeps its near-square sheet gallery. Both remain width-fluid. */
+  /* Keep one fixed, nearly square mobile stage across image changes. The
+     contained media handles both wide and tall product photography. */
   .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp-gallery .product-image-gallery__main {
-    aspect-ratio: 1.85 / 1;
+    aspect-ratio: 1.18 / 1;
   }
 
   .dtb-product-page-shell .dtb-pdp--modal .dtb-pdp-gallery .product-image-gallery__main {
