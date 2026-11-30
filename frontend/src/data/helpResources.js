@@ -5,7 +5,6 @@ export const HELP_EQUIPMENT = [
   { label: 'Corner Finishers', slug: 'corner-finishers', href: '/category/corner-finishers', imageSlug: 'corner-finishers' },
   { label: 'Pumps', slug: 'loading-pumps', href: '/category/loading-pumps', imageSlug: 'loading-pumps' },
 ];
-
 export const HELP_RESOURCE_FILTERS = [
   { id: 'all', label: 'All resources' },
   { id: 'automatic-tapers', label: 'Automatic Tapers' },
@@ -17,10 +16,10 @@ export const HELP_RESOURCE_FILTERS = [
 
 export const HELP_RESOURCES = [
   {
-    id: 'tapetech-07tt-setup',
+    id: 'automatic-tapers-guide',
     type: 'Setup & use guide',
-    title: 'Automatic taper setup, loading & operation',
-    description: 'A Drywall Toolbox walkthrough for setup, tape loading, filling, priming, application, and cleanup, with 07TT-specific details called out.',
+    title: 'Automatic Tapers: Setup, Use & Care',
+    description: 'A professional, cross-brand workflow for preparing, loading, running, cleaning, and troubleshooting automatic tapers.',
     category: 'automatic-tapers',
     imageSlug: 'automatic-tapers',
     href: '/help/guides/automatic-taper-setup',
@@ -83,9 +82,3 @@ export const HELP_RESOURCES = [
     detail: 'Repair services',
   },
 ];
-
-export const TAPETECH_07TT_GUIDE_SOURCE = {
-  label: 'Manufacturer reference: TapeTech EasyClean® Automatic Taper 07TT Operation and Maintenance Guide',
-  href: 'https://tapetech.com/wp-content/uploads/2022/06/07TT_SCH.pdf',
-  updated: 'October 2014',
-};

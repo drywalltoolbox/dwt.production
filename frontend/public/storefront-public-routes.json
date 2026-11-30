@@ -168,23 +168,23 @@
         { "heading": "Find parts and service", "text": "Use the tool brand and model to open a schematic, review replacement part details, or compare repair service options." }
       ],
       "links": [
-        { "label": "Read the TapeTech 07TT setup guide", "href": "/help/guides/automatic-taper-setup" },
+        { "label": "Read the Automatic Tapers guide", "href": "/help/guides/automatic-taper-setup" },
         { "label": "Browse tool schematics", "href": "/schematics" },
         { "label": "Review repair services", "href": "/repairs" },
         { "label": "Visit the Help Center", "href": "/help" }
       ]
     },
     "/help/guides/automatic-taper-setup": {
-      "title": "TapeTech 07TT Automatic Taper Setup & Operation",
-      "description": "A Drywall Toolbox setup, tape loading, compound priming, operation, and cleaning guide for automatic tapers, with verified 07TT details.",
-      "heading": "How to Use an Automatic Drywall Taper",
-      "intro": "A practical Drywall Toolbox walkthrough of preparation, tape loading, filling, priming, application, and cleanup, using the TapeTech EasyClean 07TT as the verified model example.",
+      "title": "Automatic Tapers: Setup, Use & Care",
+      "description": "A professional, category-wide guide to preparing, loading, using, cleaning, and troubleshooting automatic drywall tapers.",
+      "heading": "Automatic Tapers",
+      "intro": "A practical cross-brand workflow for automatic taper setup, tape loading, application, cleaning, and troubleshooting, with model-specific steps clearly identified.",
       "sections": [
-        { "heading": "Load and prime the taper", "text": "Review the specified tape width, threading direction, filling sequence, and priming instructions in the 07TT operation guide." },
-        { "heading": "Clean and maintain the tool", "text": "The manufacturer guide describes cleaning the 07TT after each use and shows the model-specific brake adjustment and care steps." }
+        { "heading": "Prepare and operate", "text": "Follow shared professional checkpoints for inspection, tape loading, filling, priming, testing, and application." },
+        { "heading": "Clean and troubleshoot", "text": "Use category-wide care and troubleshooting guidance, then consult your exact tool guide for adjustments, disassembly, and service." }
       ],
       "links": [
-        { "label": "View the 07TT parts schematic", "href": "/schematics?brand=tape-tech&category=automatic-tapers&schematic=tapetech-07tt" },
+        { "label": "Browse automatic taper schematics", "href": "/schematics?category=automatic-tapers" },
         { "label": "Request repair service", "href": "/repairs/start" },
         { "label": "Browse more guides", "href": "/help/guides" }
       ]

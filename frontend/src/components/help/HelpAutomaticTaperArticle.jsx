@@ -1,94 +1,188 @@
-import { ArrowRight, BookOpen, CalendarDays, Check, ChevronDown, Clock3, ExternalLink, Lightbulb, Wrench } from 'lucide-react';
+import {
+  ArrowDown,
+  ArrowRight,
+  BookOpen,
+  Check,
+  ChevronDown,
+  CircleAlert,
+  Clock3,
+  Droplets,
+  ExternalLink,
+  Lightbulb,
+  ShieldCheck,
+  Wrench,
+} from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEOHead from '../shared/SEOHead.jsx';
-import { TAPETECH_07TT_GUIDE_SOURCE } from '../../data/helpResources.js';
-import tapeTechTaperImage from '../../../../products/launch/media/media/tapetech_07tt_01.webp';
+import automaticTapersImage from '../../assets/media/toolset/toolset-hero-automatic-tapers.webp';
 import '../../styles/help-resources.css';
 
-const SETUP_STEPS = [
+const PREP_CHECKS = [
+  'Identify your taper and locate its current operating guide before loading or adjusting it.',
+  'Check that the tape path, cutter, wheels, and moving parts are clean and move freely.',
+  'Confirm the tape, compound, and filling method are suitable for your tool.',
+  'Have water, a cleaning brush, and your normal cleanup equipment ready before work begins.',
+];
+
+const WORKFLOW = [
   {
-    title: 'Check the model and tape width.',
-    body: 'This article covers the TapeTech EasyClean 07TT. Its operation guide specifies tape 2 1/16 to 2 1/8 inches (52–54 mm) wide. Check the guide for the correct tape path and orientation before loading.',
+    title: 'Inspect and prepare the taper.',
+    body: 'Start with a clean tool and check the tape path, cutter, wheels, and visible wear points. Make sure the controls move freely and the tool is assembled correctly.',
   },
   {
-    title: 'Thread the tape through the guide.',
-    body: 'Remove the retaining wire, place the roll on the spindle so it unwinds clockwise when viewed from the roll, and feed tape through the guide with its back side facing down. Correctly threaded tape curls over the drive wheel.',
+    title: 'Load the tape for your tool.',
+    body: 'Follow the tape route and roll orientation shown in the operating guide for your taper. Keep the tape flat through the guides and make sure it advances and cuts freely.',
   },
   {
-    title: 'Fill the taper with the gate closed.',
-    body: 'Use the EasyClean loading pump and gooseneck. Seat the filler against the nylon seal and keep the compound pail full while loading. Follow the manual’s fill-level stop point; it describes approximately nine pump strokes when the taper is empty and warns against overfilling.',
+    title: 'Fill and prime the delivery path.',
+    body: 'Use a compatible pump or filling method. Fill and prime the taper as its guide describes, until compound delivery is consistent. Avoid forcing compound through a blocked tool.',
   },
   {
-    title: 'Prime the tape after each fill.',
-    body: 'Stand the taper on end, engage the drive, and turn the drive dog until compound covers the leading edge of the tape. The 07TT guide calls for this step after every loading.',
+    title: 'Test, then apply with controlled movement.',
+    body: 'Make a short test on scrap board. Confirm tape tracking and compound coverage, then work the joint with a steady pace and controlled pressure. Adjust your approach for the joint and tool design.',
+  },
+];
+
+const TROUBLESHOOTING = [
+  {
+    title: 'Tape will not advance or keeps tearing',
+    body: 'Pause and release tension safely. Check the roll, tape path, cutter area, and visible dried compound. Do not pull hard against a jam; use the tool guide to clear or adjust the mechanism.',
   },
   {
-    title: 'Use the technique for the joint you are taping.',
-    body: 'The 07TT guide describes different wheel contact and starting positions for ceilings, vertical joints, horizontal joints, and inside angles. Follow the matching section of the official guide for the joint in front of you; do not transfer one technique to every joint.',
+    title: 'Compound delivery is uneven',
+    body: 'Check that the tool is filled and primed, the compound is suitable and workable, and the delivery path is clear. Priming steps and flow adjustments differ between designs.',
+  },
+  {
+    title: 'Tape lifts, wrinkles, or will not stay in the joint',
+    body: 'Stop and inspect tape tracking and compound coverage on a test surface. Recheck the loading path and working technique before continuing across the joint.',
   },
 ];
 
 export default function HelpAutomaticTaperArticle() {
   return (
-    <main className="help-page help-article-page">
-      <SEOHead title="TapeTech 07TT Automatic Taper: Setup & Operation" description="Model-specific setup, tape loading, compound priming, operation, and cleaning guidance for the TapeTech EasyClean 07TT automatic taper." canonical="/help/guides/automatic-taper-setup" />
-      <article className="help-article-shell">
-        <nav className="help-breadcrumbs" aria-label="Breadcrumb"><Link to="/help">Help Center</Link><ArrowRight size={14} aria-hidden="true" /><Link to="/help/guides">Guides & Resources</Link><ArrowRight size={14} aria-hidden="true" /><span aria-current="page">Automatic Tapers</span></nav>
+    <div className="help-page help-article-page help-taper-guide">
+      <SEOHead
+        title="Automatic Tapers: Setup, Use & Care | Drywall Toolbox"
+        description="A professional, category-wide guide to preparing, loading, using, cleaning, and troubleshooting automatic drywall tapers."
+        canonical="/help/guides/automatic-taper-setup"
+      />
 
-        <header className="help-article-header">
-          <span className="help-article-eyebrow">Drywall Toolbox field guide · TapeTech 07TT</span>
-          <h1>How to use an automatic <span>drywall taper</span></h1>
-          <p>A practical, step-by-step guide to preparing, loading, priming, using, and cleaning an automatic taper, with the TapeTech EasyClean 07TT as the verified model example.</p>
-          <div className="help-article-meta"><span><BookOpen size={16} aria-hidden="true" />Drywall Toolbox setup guide</span><span><Clock3 size={16} aria-hidden="true" />About 5 min</span><span><CalendarDays size={16} aria-hidden="true" />07TT reference edition: Oct 2014</span></div>
+      <article className="help-taper-guide__shell">
+        <nav className="help-breadcrumbs" aria-label="Breadcrumb">
+          <Link to="/help">Help Center</Link>
+          <ArrowRight size={14} aria-hidden="true" />
+          <Link to="/help/guides">Guides &amp; Resources</Link>
+          <ArrowRight size={14} aria-hidden="true" />
+          <span aria-current="page">Automatic Tapers</span>
+        </nav>
+
+        <header className="help-taper-guide__hero">
+          <div className="help-taper-guide__hero-copy">
+            <span className="help-taper-guide__eyebrow"><span /> Professional tool guide</span>
+            <h1>Automatic <span>tapers</span></h1>
+            <p>Set up, load, and run an automatic taper with a clear professional workflow—plus practical care and troubleshooting for the tools crews rely on.</p>
+            <div className="help-article-meta" aria-label="Guide details">
+              <span><BookOpen size={16} aria-hidden="true" />Setup &amp; operation</span>
+              <span><Clock3 size={16} aria-hidden="true" />About 6 min</span>
+              <span><ShieldCheck size={16} aria-hidden="true" />Cross-brand fundamentals</span>
+            </div>
+          </div>
+          <figure className="help-taper-guide__hero-image">
+            <img src={automaticTapersImage} alt="Automatic drywall tapers from several professional tool makers" />
+            <figcaption>Shared workflow. Tool-specific details checked against the maker’s guide.</figcaption>
+          </figure>
         </header>
 
-        <figure className="help-article-figure"><img src={tapeTechTaperImage} alt="TapeTech EasyClean 07TT automatic drywall taper" /><figcaption>TapeTech EasyClean 07TT automatic taper. Confirm your model before using model-specific instructions.</figcaption></figure>
-
-        <section className="help-article-overview" aria-labelledby="help-article-overview-title">
-          <span className="help-article-overview__icon"><BookOpen size={22} aria-hidden="true" /></span>
-          <div><h2 id="help-article-overview-title">A clearer workflow, grounded in the 07TT manual.</h2><p>Drywall Toolbox organized the setup into job-ready steps and added decision points for model checks, test runs, and next steps. Exact dimensions and mechanisms below are specific to the TapeTech 07TT; other brands and models can differ. Confirm the instructions for your tool before working.</p></div>
+        <section className="help-taper-guide__overview" aria-labelledby="taper-overview-title">
+          <span className="help-taper-guide__overview-icon"><BookOpen size={22} aria-hidden="true" /></span>
+          <div>
+            <span className="help-taper-guide__kicker">At a glance</span>
+            <h2 id="taper-overview-title">Tape and compound, applied together.</h2>
+            <p>An automatic taper feeds joint tape while delivering compound behind it. The shared goal is a straight, well-bedded pass; exact tape routing, controls, filling, and adjustments depend on the tool design.</p>
+          </div>
         </section>
 
-        <div className="help-article-layout">
-          <div className="help-article-main">
-            <section className="help-article-section" aria-labelledby="help-article-before-title">
-              <div className="help-article-section__heading"><span className="help-article-step">01</span><div><h2 id="help-article-before-title">Before you begin</h2><p>Gather the matching model guide, specified tape, joint compound, and the loading equipment for this taper.</p></div></div>
+        <nav className="help-taper-guide__jump" aria-label="On this guide">
+          <span>On this guide</span>
+          <a href="#taper-prep">Before you start <ArrowDown size={14} aria-hidden="true" /></a>
+          <a href="#taper-workflow">Workflow <ArrowDown size={14} aria-hidden="true" /></a>
+          <a href="#taper-care">Cleaning &amp; care <ArrowDown size={14} aria-hidden="true" /></a>
+          <a href="#taper-troubleshooting">Troubleshooting <ArrowDown size={14} aria-hidden="true" /></a>
+        </nav>
+
+        <div className="help-taper-guide__layout">
+          <div className="help-taper-guide__main">
+            <section className="help-taper-guide__section" id="taper-prep" aria-labelledby="taper-prep-title">
+              <div className="help-taper-guide__section-heading">
+                <span className="help-taper-guide__step">01</span>
+                <div><span className="help-taper-guide__kicker">Get ready</span><h2 id="taper-prep-title">Before you start</h2><p>A few minutes of preparation helps prevent feed problems and avoidable cleanup.</p></div>
+              </div>
               <ul className="help-article-checklist">
-                <li><Check size={17} aria-hidden="true" />Confirm the model is TapeTech EasyClean 07TT.</li>
-                <li><Check size={17} aria-hidden="true" />Use tape within the 07TT guide’s stated width range: 2 1/16 to 2 1/8 inches.</li>
-                <li><Check size={17} aria-hidden="true" />Use the EasyClean loading pump and gooseneck named in the manual.</li>
+                {PREP_CHECKS.map((item) => <li key={item}><Check size={17} aria-hidden="true" />{item}</li>)}
               </ul>
+              <aside className="help-taper-guide__model-note"><CircleAlert size={18} aria-hidden="true" /><p><strong>Check your tool’s instructions.</strong> Tape width, loading direction, fill point, priming sequence, and adjustment method are not universal.</p></aside>
             </section>
 
-            <section className="help-article-section" aria-labelledby="help-article-steps-title">
-              <div className="help-article-section__heading"><span className="help-article-step">02</span><div><h2 id="help-article-steps-title">Setup and operation</h2><p>Follow the 07TT sequence so tape advances and compound reaches its leading edge.</p></div></div>
+            <section className="help-taper-guide__section" id="taper-workflow" aria-labelledby="taper-workflow-title">
+              <div className="help-taper-guide__section-heading">
+                <span className="help-taper-guide__step">02</span>
+                <div><span className="help-taper-guide__kicker">On the job</span><h2 id="taper-workflow-title">A dependable setup-to-pass workflow</h2><p>Use these shared checkpoints, then follow the controls and technique specified for your taper.</p></div>
+              </div>
               <ol className="help-article-steps">
-                {SETUP_STEPS.map((step, index) => <li key={step.title}><span className="help-article-steps__number">{index + 1}</span><div><h3>{step.title}</h3><p>{step.body}</p></div></li>)}
+                {WORKFLOW.map((step, index) => <li key={step.title}><span className="help-article-steps__number">{index + 1}</span><div><h3>{step.title}</h3><p>{step.body}</p></div></li>)}
               </ol>
-              <aside className="help-article-tip"><Lightbulb size={20} aria-hidden="true" /><div><strong>Remember to prime after loading.</strong><p>Turn the 07TT drive dog until compound covers the tape’s leading edge after each fill.</p></div></aside>
+              <aside className="help-article-tip"><Lightbulb size={20} aria-hidden="true" /><div><strong>Make the first pass a test pass.</strong><p>Scrap board lets you verify tape tracking and compound coverage before you commit to a finished surface.</p></div></aside>
             </section>
 
-            <section className="help-article-section" aria-labelledby="help-article-care-title">
-              <div className="help-article-section__heading"><span className="help-article-step">03</span><div><h2 id="help-article-care-title">Cleaning and maintenance</h2><p>The manufacturer guide calls for cleaning after every use.</p></div></div>
-              <details className="help-article-disclosure"><summary><span><Wrench size={18} aria-hidden="true" /> Clean the 07TT after each use</span><ChevronDown size={18} aria-hidden="true" /></summary><div><p>TapeTech’s guide says to wash the tool with a brush and water or a water hose. Flush compound from under the cover plate and the tape-advance mechanism, then lightly oil wear points with a light machine oil.</p></div></details>
-              <details className="help-article-disclosure"><summary><span><Wrench size={18} aria-hidden="true" /> Adjust main-wheel brake resistance</span><ChevronDown size={18} aria-hidden="true" /></summary><div><p>For the 07TT, the guide says moving the brake lever upward increases resistance and moving it downward decreases resistance. Use the lever orientation shown in the manufacturer’s guide.</p></div></details>
+            <section className="help-taper-guide__section" id="taper-care" aria-labelledby="taper-care-title">
+              <div className="help-taper-guide__section-heading">
+                <span className="help-taper-guide__step">03</span>
+                <div><span className="help-taper-guide__kicker">Protect your tools</span><h2 id="taper-care-title">Cleaning and routine care</h2><p>Clean promptly after use so compound does not dry inside working parts.</p></div>
+              </div>
+              <div className="help-taper-guide__care-grid">
+                <div><Droplets size={20} aria-hidden="true" /><h3>Clean after the job</h3><p>Empty and flush the tool using the maker’s recommended method. Clean the tape path, head, and cutter area without forcing or damaging moving parts.</p></div>
+                <div><Wrench size={20} aria-hidden="true" /><h3>Inspect before storage</h3><p>Check the cutter, feed components, wheels, cables, seals, and fasteners for wear or damage. Lubricate only the points and parts specified for your tool.</p></div>
+              </div>
+              <details className="help-taper-guide__disclosure">
+                <summary><span>What is universal—and what is not?</span><ChevronDown size={18} aria-hidden="true" /></summary>
+                <div><p>Prompt cleaning, free movement, correct loading, and a test pass are sound habits across the category. Tape direction, exact threading path, brake or flow settings, disassembly, replacement parts, and lubricant requirements are design-specific. Use the exact model guide before changing or taking apart a tool.</p></div>
+              </details>
+            </section>
+
+            <section className="help-taper-guide__section" id="taper-troubleshooting" aria-labelledby="taper-troubleshooting-title">
+              <div className="help-taper-guide__section-heading">
+                <span className="help-taper-guide__step">04</span>
+                <div><span className="help-taper-guide__kicker">Find the cause</span><h2 id="taper-troubleshooting-title">Common problems</h2><p>Stop, inspect, and correct the cause before continuing the run.</p></div>
+              </div>
+              <div className="help-taper-guide__troubleshooting">
+                {TROUBLESHOOTING.map((issue) => <details className="help-taper-guide__disclosure" key={issue.title}><summary><span>{issue.title}</span><ChevronDown size={18} aria-hidden="true" /></summary><div><p>{issue.body}</p></div></details>)}
+              </div>
+            </section>
+
+            <section className="help-taper-guide__sources" aria-labelledby="taper-sources-title">
+              <h2 id="taper-sources-title">Need instructions for your exact taper?</h2>
+              <p>This guide covers shared professional practices. Use the tool maker’s current manual for exact loading, adjustment, service, and lubrication instructions.</p>
+              <div>
+                <a href="https://tapetech.com/document-library/" target="_blank" rel="noreferrer">TapeTech document library <ExternalLink size={15} aria-hidden="true" /></a>
+                <a href="https://www.columbiatools.com/how-to-series-videos/automatic-taper-how-to/" target="_blank" rel="noreferrer">Columbia automatic taper how-to <ExternalLink size={15} aria-hidden="true" /></a>
+                <a href="https://www.level5tools.com/blog/using-the-automatic-drywall-taper/" target="_blank" rel="noreferrer">LEVEL5 taper operation guide <ExternalLink size={15} aria-hidden="true" /></a>
+              </div>
             </section>
           </div>
 
-          <aside className="help-article-sidebar" aria-label="Guide links">
-            <h2>Keep your model in view</h2>
-            <p>Use the model label and matching instructions before adjusting, disassembling, or ordering a part.</p>
-            <Link className="help-article-sidebar-link" to="/schematics?brand=tape-tech&category=automatic-tapers&schematic=tapetech-07tt">View the 07TT parts schematic <ArrowRight size={16} aria-hidden="true" /></Link>
-            <p className="help-article-source">This Drywall Toolbox guide uses the 07TT manufacturer manual as its technical reference.</p>
-            <a className="help-article-sidebar-link" href={TAPETECH_07TT_GUIDE_SOURCE.href} target="_blank" rel="noreferrer">Open TapeTech’s original 07TT manual <ExternalLink size={16} aria-hidden="true" /></a>
+          <aside className="help-taper-guide__sidebar" aria-label="Automatic taper help">
+            <span className="help-taper-guide__kicker">Keep moving</span>
+            <h2>Need a part or a hand?</h2>
+            <p>Use your tool’s exact model to verify a schematic or get repair support.</p>
+            <Link to="/schematics?category=automatic-tapers">Find a taper schematic <ArrowRight size={16} aria-hidden="true" /></Link>
+            <Link to="/parts">Browse replacement parts <ArrowRight size={16} aria-hidden="true" /></Link>
+            <Link className="help-taper-guide__repair-link" to="/repairs/start"><Wrench size={17} aria-hidden="true" />Request repair service <ArrowRight size={16} aria-hidden="true" /></Link>
+            <p className="help-taper-guide__sidebar-foot">Match the make, model, and schematic callout before ordering a replacement part.</p>
           </aside>
         </div>
 
-        <section className="help-article-next" aria-labelledby="help-article-next-title">
-          <div><span className="help-section-eyebrow">Need more help?</span><h2 id="help-article-next-title">Find the right next step for your tool.</h2><p>Use the 07TT schematic to identify a part, browse more guides, or request a repair if the tool needs service.</p></div>
-          <div><Link to="/schematics?brand=tape-tech&category=automatic-tapers&schematic=tapetech-07tt">Open 07TT schematic <ArrowRight size={16} aria-hidden="true" /></Link><Link to="/repairs/start">Request repair service <ArrowRight size={16} aria-hidden="true" /></Link><Link to="/help/guides">Browse all guides <ArrowRight size={16} aria-hidden="true" /></Link></div>
-        </section>
+        <footer className="help-taper-guide__footer"><Link to="/help/guides">Browse all guides <ArrowRight size={16} aria-hidden="true" /></Link><Link to="/help">Visit the Help Center <ArrowRight size={16} aria-hidden="true" /></Link></footer>
       </article>
-    </main>
+    </div>
   );
 }

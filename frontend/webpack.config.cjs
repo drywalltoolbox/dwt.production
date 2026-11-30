@@ -53,7 +53,7 @@ const DEV_STOREFRONT_ROUTES = [
   /^\/products\/?$/,
   /^\/products\/brands(?:\/[^/]+(?:\/categories\/[^/]+)?)?\/?$/,
   /^\/products\/[a-zA-Z0-9_-]+(?:\/variations\/[0-9]+)?\/?$/,
-  /^\/(?:parts|schematics|help|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|preview\/technical-specifications|cart|contact|settings\/woocommerce|login|register|forgot-password|reset-password|dashboard)\/?$/,
+  /^\/(?:parts|schematics|help|help\/guides(?:\/[^/]+)?|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|preview\/technical-specifications|cart|contact|settings\/woocommerce|login|register|forgot-password|reset-password|dashboard)\/?$/,
   /^\/(?:category\/[^/]+|repairs(?:\/(?:start|packages|track|status\/[^/]+))?|returns\/status\/[^/]+|checkout\/(?:complete|payment-failed|payment-cancelled|order-received\/[^/]+)|order\/[0-9]+|order-tracking\/[^/]+|support\/status\/[^/]+|dashboard\/repairs\/[^/]+|error\/[^/]+)\/?$/,
 ];
 
