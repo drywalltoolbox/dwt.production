@@ -27,10 +27,16 @@ jobs:
           [[ "$GITHUB_REF" == "refs/heads/main" ]] || { echo "::error::Production storefront releases must run from main"; exit 2; }
 
       - name: Check out triggering main commit
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
+          sparse-checkout: |
+            drywalltoolbox
+            frontend
+            products
+            public
+            scripts
 
       - name: Record immutable build identity
         id: identity
@@ -41,7 +47,7 @@ jobs:
           echo "source_sha=$source_sha" >> "$GITHUB_OUTPUT"
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: '22'
           cache: npm
@@ -114,7 +120,7 @@ jobs:
           tar -czf production-frontend-payload.tar.gz -C "$root" .
 
       - name: Upload immutable production artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: dtb-production-frontend-${{ steps.identity.outputs.source_sha }}
           path: |
@@ -159,13 +165,14 @@ jobs:
       SOURCE_SHA: ${{ needs.build.outputs.source_sha }}
     steps:
       - name: Check out release tooling at the built source SHA
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ needs.build.outputs.source_sha }}
           persist-credentials: false
+          sparse-checkout: scripts/deployment
 
       - name: Download this run's production artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v6
         with:
           name: dtb-production-frontend-${{ needs.build.outputs.source_sha }}
           path: release-artifact

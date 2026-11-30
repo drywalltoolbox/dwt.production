@@ -24,12 +24,18 @@ jobs:
     timeout-minutes: 40
     steps:
       - name: Check out reviewed change
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           persist-credentials: false
+          sparse-checkout: |
+            drywalltoolbox
+            frontend
+            products
+            public
+            scripts
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: '22'
           cache: npm
