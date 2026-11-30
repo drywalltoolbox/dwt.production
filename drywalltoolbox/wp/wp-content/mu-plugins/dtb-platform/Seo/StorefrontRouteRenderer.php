@@ -185,7 +185,7 @@ final class DTB_StorefrontRouteRenderer {
 		}
 
 		$path = '/' . trim( rawurldecode( $raw_path ), '/' );
-		if ( '/' === $path || str_starts_with( $path, '/staging/' ) ) {
+		if ( str_starts_with( $path, '/staging/' ) ) {
 			return;
 		}
 
@@ -228,6 +228,9 @@ final class DTB_StorefrontRouteRenderer {
 
 		$canonical = home_url( $path );
 		$title     = $route['title'] . ' | Drywall Toolbox';
+		if ( '/' === $path ) {
+			$title = $route['title'];
+		}
 		$noindex   = self::has_noncanonical_catalog_query( $path );
 		$content   = self::render_content( $route, $path );
 		$html      = self::replace_seo_tag( $shell, 'title', $title, 'text' );
@@ -548,6 +551,29 @@ final class DTB_StorefrontRouteRenderer {
 				foreach ( $brand_links as $brand_link ) {
 					$href  = wp_parse_url( (string) ( $brand_link['loc'] ?? '' ), PHP_URL_PATH );
 					$label = $brand_link['label'] ?? '';
+					if ( ! is_string( $href ) || ! str_starts_with( $href, '/' ) || ! is_string( $label ) || '' === trim( $label ) ) {
+						continue;
+					}
+					$html .= '<li><a href="' . esc_url( home_url( $href ) ) . '">' . esc_html( $label ) . '</a></li>';
+				}
+				$html .= '</ul></nav>';
+			}
+		}
+		if ( '/' === $path && class_exists( 'DTB_SitemapUrlRepository' ) ) {
+			$home_links = DTB_SitemapUrlRepository::homepage_links();
+			foreach ( [
+				'products'   => 'Browse products',
+				'categories' => 'Browse product categories',
+				'brands'     => 'Browse manufacturers',
+			] as $group => $heading ) {
+				$items = $home_links[ $group ] ?? [];
+				if ( empty( $items ) ) {
+					continue;
+				}
+				$html .= '<nav aria-label="' . esc_attr( $heading ) . '"><h2>' . esc_html( $heading ) . '</h2><ul>';
+				foreach ( $items as $item ) {
+					$href  = wp_parse_url( (string) ( $item['loc'] ?? '' ), PHP_URL_PATH );
+					$label = $item['label'] ?? '';
 					if ( ! is_string( $href ) || ! str_starts_with( $href, '/' ) || ! is_string( $label ) || '' === trim( $label ) ) {
 						continue;
 					}

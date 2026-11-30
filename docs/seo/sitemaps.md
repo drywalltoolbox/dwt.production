@@ -34,17 +34,25 @@ The service maps records to the active React route contract:
 - Brands: `/products/brands/{term-slug}`
 - Static routes: the explicit public allowlist in `DTB_SitemapUrlRepository::static_routes()`
 
-Production Apache routes the indexable public content paths through the
-WordPress front controller before serving the React shell. The platform route
-renderer supplies route-specific title, description, canonical, and useful
-initial HTML from the versioned `storefront-public-routes.json` build artifact.
-That artifact contains editorial copy only; it does not own catalog records.
+Production Apache routes the homepage and indexable public content paths
+through the WordPress front controller before serving the React shell. The
+platform route renderer supplies route-specific title, description, canonical,
+and useful initial HTML from the versioned `storefront-public-routes.json`
+build artifact. That artifact contains editorial copy only; it does not own
+catalog records.
 Product and taxonomy detail pages are rendered from published WooCommerce
 products and active product taxonomies. `/products` includes a bounded catalog
 directory generated from the same eligible products and taxonomies used by the
 sitemap, so those canonical URLs have crawlable internal links without adding
 a second sitemap or catalog authority. React hydrates the same route for
 interactive filtering and commerce behavior.
+
+The homepage initial HTML includes its primary heading and ordinary links to
+the product, parts, schematic, and repair surfaces from the route manifest. It
+also links to a bounded sample of 12 eligible products and up to 18 non-empty
+product categories and brands, selected from the same WooCommerce records and
+canonical route conventions as the sitemap. This gives crawlers direct paths
+into the catalog without turning the homepage into an unbounded product list.
 
 If the public manifest or shell is unavailable, the renderer returns a
 temporary server error instead of serving a misleading homepage response. A
@@ -201,6 +209,7 @@ After deploying staging or production:
 5. Confirm product URLs use `/products/{slug}` and resolve through the storefront.
 5a. Inspect raw HTML before JavaScript for route-specific metadata and useful content on static, product, brand, and category pages.
 5b. Confirm `/products` contains internal links to eligible product and taxonomy URLs from the canonical catalog source.
+5c. Confirm the homepage's initial HTML contains one main heading and ordinary links to products, categories, brands, parts, and repairs before React runs.
 6. Confirm products carrying `_dtb_seo_noindex = 1` are absent from product sitemaps.
 7. Confirm WooCommerce `exclude-from-search` products are absent.
 8. Confirm variation URLs are absent, legacy `/product/{slug}` URLs return a permanent redirect, and no legacy paths appear in the sitemap.

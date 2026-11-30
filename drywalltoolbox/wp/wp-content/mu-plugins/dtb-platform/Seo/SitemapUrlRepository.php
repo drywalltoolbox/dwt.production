@@ -104,6 +104,67 @@ final class DTB_SitemapUrlRepository {
 		return $links;
 	}
 
+	/** @return array{products:array<int,array{loc:string,label:string}>,categories:array<int,array{loc:string,label:string}>,brands:array<int,array{loc:string,label:string}>} */
+	public static function homepage_links(): array {
+		$product_query = self::product_query( 1, 12, 'all' );
+		$products      = [];
+		foreach ( $product_query->posts as $post ) {
+			if ( ! $post instanceof WP_Post || '' === $post->post_name ) {
+				continue;
+			}
+			$label = trim( get_the_title( $post ) );
+			if ( '' === $label ) {
+				continue;
+			}
+			$products[] = [
+				'loc'   => home_url( '/products/' . rawurlencode( $post->post_name ) ),
+				'label' => $label,
+			];
+		}
+
+		$categories = self::limited_taxonomy_links( 'product_cat', '/category', 18 );
+		$brand_taxonomy = self::brand_taxonomy();
+		$brands         = '' !== $brand_taxonomy ? self::limited_taxonomy_links( $brand_taxonomy, '/products/brands', 18 ) : [];
+
+		return [
+			'products'   => $products,
+			'categories' => $categories,
+			'brands'     => $brands,
+		];
+	}
+
+	/** @return array<int,array{loc:string,label:string}> */
+	private static function limited_taxonomy_links( string $taxonomy, string $route_prefix, int $limit ): array {
+		if ( ! taxonomy_exists( $taxonomy ) ) {
+			return [];
+		}
+
+		$terms = get_terms(
+			[
+				'taxonomy'   => $taxonomy,
+				'hide_empty' => true,
+				'number'     => max( 1, min( 18, $limit ) ),
+				'orderby'    => 'term_id',
+				'order'      => 'ASC',
+			]
+		);
+		if ( is_wp_error( $terms ) ) {
+			return [];
+		}
+
+		$links = [];
+		foreach ( $terms as $term ) {
+			if ( ! $term instanceof WP_Term || '' === $term->slug || '' === trim( $term->name ) ) {
+				continue;
+			}
+			$links[] = [
+				'loc'   => home_url( trailingslashit( $route_prefix ) . rawurlencode( $term->slug ) ),
+				'label' => $term->name,
+			];
+		}
+		return $links;
+	}
+
 	public static function taxonomy_pages( string $taxonomy ): int {
 		if ( ! taxonomy_exists( $taxonomy ) ) {
 			return 0;
