@@ -9,7 +9,6 @@ import HelpResourceLibrary, { HelpEquipmentBrowser, HelpFeaturedGuides } from '.
 import HelpAutomaticTaperArticle from '../components/help/HelpAutomaticTaperArticle.jsx';
 import HelpReplacementPartArticle from '../components/help/HelpReplacementPartArticle.jsx';
 import { HELP_RESOURCES } from '../data/helpResources.js';
-import automaticTapersHero from '../../../products/launch/media/categories/heroes/automatic-tapers.webp';
 import { dtbTransition, reducedTransition } from '../motion/dtbMotion.js';
 import helpBlueprint from '../assets/media/help-center-blueprint.svg';
 import '../styles/help.css';
@@ -133,9 +132,8 @@ function HelpHome() {
       <section className="help-hero">
         <div className="help-hero__blueprint" aria-hidden="true"><img src={helpBlueprint} alt="" /></div>
         <div className="help-container help-hero__inner">
-          <div className="help-hero__product" aria-hidden="true"><img src={automaticTapersHero} alt="" /></div>
-          <div className="help-hero__intro"><span className="help-eyebrow">Support & Resources</span><h1>Help & Resource <span>Center</span></h1><p>Professional guides, parts diagrams, repair services, and answers for drywall tools and equipment.</p></div>
-          <form className="help-search" onSubmit={submitSearch} role="search"><Search size={21} aria-hidden="true" /><label className="help-sr-only" htmlFor="help-search">Search help articles and guides</label><input id="help-search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search help, guides, schematics, repairs..." /><button type="submit">Search</button></form>
+          <div className="help-hero__intro"><span className="help-eyebrow">Help Center</span><h1>How can we <span>help?</span></h1><p>Find answers about repair services, shipping, warranties, account management, and product support.</p></div>
+          <form className="help-search" onSubmit={submitSearch} role="search"><Search size={21} aria-hidden="true" /><label className="help-sr-only" htmlFor="help-search">Search help articles, orders, and topics</label><input id="help-search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search help articles, orders, topics..." /><button type="submit">Search</button></form>
           <div className="help-hero__topics">{[
             { id: 'shipping-orders', title: 'Shipping & Orders', text: 'Track orders, shipping times, and delivery info', Icon: Truck, to: '/help?category=shipping-orders' },
             { id: 'repair-services', title: 'Repair Services', text: 'Request service and follow repair next steps', Icon: Wrench, to: '/help?category=repair-services' },

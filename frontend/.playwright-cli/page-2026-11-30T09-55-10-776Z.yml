@@ -1,0 +1,200 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]: Free shipping on orders $50+
+    - generic [ref=e485]:
+      - generic "Open menu" [ref=e489] [cursor=pointer]:
+        - checkbox "Open menu" [ref=e490]
+      - link [ref=e491] [cursor=pointer]:
+        - /url: /
+        - img "Drywall Toolbox Logo" [ref=e492]
+      - generic [ref=e495]:
+        - button "Sign in" [ref=e496]
+        - button "Open cart" [ref=e501] [cursor=pointer]
+    - searchbox "Search for products" [ref=e512]
+  - main [ref=e72]:
+    - main [ref=e652]:
+      - article [ref=e653]:
+        - navigation "Breadcrumb" [ref=e654]:
+          - link "Help Center" [ref=e655] [cursor=pointer]:
+            - /url: /help
+          - link "Guides & Resources" [ref=e658] [cursor=pointer]:
+            - /url: /help/guides
+          - generic [ref=e661]: Automatic Tapers
+        - generic [ref=e662]:
+          - text: Drywall Toolbox field guide · TapeTech 07TT
+          - heading "How to use an automatic drywall taper" [level=1] [ref=e663]
+          - paragraph [ref=e664]: A practical, step-by-step guide to preparing, loading, priming, using, and cleaning an automatic taper, with the TapeTech EasyClean 07TT as the verified model example.
+          - generic [ref=e665]:
+            - generic [ref=e666]: Drywall Toolbox setup guide
+            - generic [ref=e669]: About 5 min
+            - generic [ref=e673]: "07TT reference edition: Oct 2014"
+        - figure "TapeTech EasyClean 07TT automatic taper. Confirm your model before using model-specific instructions." [ref=e676]:
+          - img "TapeTech EasyClean 07TT automatic drywall taper" [ref=e677]
+        - region "A clearer workflow, grounded in the 07TT manual." [ref=e679]:
+          - generic [ref=e683]:
+            - heading "A clearer workflow, grounded in the 07TT manual." [level=2] [ref=e684]
+            - paragraph [ref=e685]: Drywall Toolbox organized the setup into job-ready steps and added decision points for model checks, test runs, and next steps. Exact dimensions and mechanisms below are specific to the TapeTech 07TT; other brands and models can differ. Confirm the instructions for your tool before working.
+        - generic [ref=e686]:
+          - generic [ref=e687]:
+            - region "Before you begin" [ref=e688]:
+              - generic [ref=e689]:
+                - generic [ref=e690]: "01"
+                - generic [ref=e691]:
+                  - heading "Before you begin" [level=2] [ref=e692]
+                  - paragraph [ref=e693]: Gather the matching model guide, specified tape, joint compound, and the loading equipment for this taper.
+              - list [ref=e694]:
+                - listitem [ref=e695]: Confirm the model is TapeTech EasyClean 07TT.
+                - listitem [ref=e698]: "Use tape within the 07TT guide’s stated width range: 2 1/16 to 2 1/8 inches."
+                - listitem [ref=e701]: Use the EasyClean loading pump and gooseneck named in the manual.
+            - region "Setup and operation" [ref=e704]:
+              - generic [ref=e705]:
+                - generic [ref=e706]: "02"
+                - generic [ref=e707]:
+                  - heading "Setup and operation" [level=2] [ref=e708]
+                  - paragraph [ref=e709]: Follow the 07TT sequence so tape advances and compound reaches its leading edge.
+              - list [ref=e710]:
+                - listitem [ref=e711]:
+                  - generic [ref=e712]: "1"
+                  - generic [ref=e713]:
+                    - heading "Check the model and tape width." [level=3] [ref=e714]
+                    - paragraph [ref=e715]: This article covers the TapeTech EasyClean 07TT. Its operation guide specifies tape 2 1/16 to 2 1/8 inches (52–54 mm) wide. Check the guide for the correct tape path and orientation before loading.
+                - listitem [ref=e716]:
+                  - generic [ref=e717]: "2"
+                  - generic [ref=e718]:
+                    - heading "Thread the tape through the guide." [level=3] [ref=e719]
+                    - paragraph [ref=e720]: Remove the retaining wire, place the roll on the spindle so it unwinds clockwise when viewed from the roll, and feed tape through the guide with its back side facing down. Correctly threaded tape curls over the drive wheel.
+                - listitem [ref=e721]:
+                  - generic [ref=e722]: "3"
+                  - generic [ref=e723]:
+                    - heading "Fill the taper with the gate closed." [level=3] [ref=e724]
+                    - paragraph [ref=e725]: Use the EasyClean loading pump and gooseneck. Seat the filler against the nylon seal and keep the compound pail full while loading. Follow the manual’s fill-level stop point; it describes approximately nine pump strokes when the taper is empty and warns against overfilling.
+                - listitem [ref=e726]:
+                  - generic [ref=e727]: "4"
+                  - generic [ref=e728]:
+                    - heading "Prime the tape after each fill." [level=3] [ref=e729]
+                    - paragraph [ref=e730]: Stand the taper on end, engage the drive, and turn the drive dog until compound covers the leading edge of the tape. The 07TT guide calls for this step after every loading.
+                - listitem [ref=e731]:
+                  - generic [ref=e732]: "5"
+                  - generic [ref=e733]:
+                    - heading "Use the technique for the joint you are taping." [level=3] [ref=e734]
+                    - paragraph [ref=e735]: The 07TT guide describes different wheel contact and starting positions for ceilings, vertical joints, horizontal joints, and inside angles. Follow the matching section of the official guide for the joint in front of you; do not transfer one technique to every joint.
+              - complementary [ref=e736]:
+                - generic [ref=e739]:
+                  - strong [ref=e740]: Remember to prime after loading.
+                  - paragraph [ref=e741]: Turn the 07TT drive dog until compound covers the tape’s leading edge after each fill.
+            - region "Cleaning and maintenance" [ref=e742]:
+              - generic [ref=e743]:
+                - generic [ref=e744]: "03"
+                - generic [ref=e745]:
+                  - heading "Cleaning and maintenance" [level=2] [ref=e746]
+                  - paragraph [ref=e747]: The manufacturer guide calls for cleaning after every use.
+              - group [ref=e748]:
+                - generic "Clean the 07TT after each use" [ref=e749] [cursor=pointer]
+              - group [ref=e755]:
+                - generic "Adjust main-wheel brake resistance" [ref=e756] [cursor=pointer]
+          - complementary "Guide links" [ref=e762]:
+            - heading "Keep your model in view" [level=2] [ref=e763]
+            - paragraph [ref=e764]: Use the model label and matching instructions before adjusting, disassembling, or ordering a part.
+            - link "View the 07TT parts schematic" [ref=e765] [cursor=pointer]:
+              - /url: /schematics?brand=tape-tech&category=automatic-tapers&schematic=tapetech-07tt
+            - paragraph [ref=e768]: This Drywall Toolbox guide uses the 07TT manufacturer manual as its technical reference.
+            - link "Open TapeTech’s original 07TT manual" [ref=e769] [cursor=pointer]:
+              - /url: https://tapetech.com/wp-content/uploads/2022/06/07TT_SCH.pdf
+        - region "Find the right next step for your tool." [ref=e774]:
+          - generic [ref=e775]:
+            - generic [ref=e776]: Need more help?
+            - heading "Find the right next step for your tool." [level=2] [ref=e777]
+            - paragraph [ref=e778]: Use the 07TT schematic to identify a part, browse more guides, or request a repair if the tool needs service.
+          - generic [ref=e779]:
+            - link "Open 07TT schematic" [ref=e780] [cursor=pointer]:
+              - /url: /schematics?brand=tape-tech&category=automatic-tapers&schematic=tapetech-07tt
+            - link "Request repair service" [ref=e783] [cursor=pointer]:
+              - /url: /repairs/start
+            - link "Browse all guides" [ref=e786] [cursor=pointer]:
+              - /url: /help/guides
+  - contentinfo [ref=e424]:
+    - generic [ref=e425]:
+      - generic [ref=e426]:
+        - region "Drywall Toolbox" [ref=e427]:
+          - generic [ref=e428]:
+            - link "Drywall Toolbox home" [ref=e429] [cursor=pointer]:
+              - /url: /
+              - img "Drywall Toolbox" [ref=e430]
+            - navigation "Social media" [ref=e431]:
+              - link "Instagram" [ref=e432] [cursor=pointer]:
+                - /url: https://www.instagram.com/drywalltoolbox
+              - link "Facebook" [ref=e436] [cursor=pointer]:
+                - /url: https://www.facebook.com/Drywalltoolbox/
+              - link "X" [ref=e439] [cursor=pointer]:
+                - /url: https://twitter.com
+        - region "Shop" [ref=e442]:
+          - heading "Shop" [level=2] [ref=e443]
+          - list [ref=e444]:
+            - listitem [ref=e445]:
+              - link "All Products" [ref=e446] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=e447]:
+              - link "Shop by Brand" [ref=e448] [cursor=pointer]:
+                - /url: /products/brands
+            - listitem [ref=e449]:
+              - link "Parts" [ref=e450] [cursor=pointer]:
+                - /url: /parts
+        - region "Tools & Services" [ref=e451]:
+          - heading "Tools & Services" [level=2] [ref=e452]
+          - list [ref=e453]:
+            - listitem [ref=e454]:
+              - link "Schematics" [ref=e455] [cursor=pointer]:
+                - /url: /schematics
+            - listitem [ref=e456]:
+              - link "Repair Services" [ref=e457] [cursor=pointer]:
+                - /url: /repairs
+            - listitem [ref=e458]:
+              - link "Repair Packages" [ref=e459] [cursor=pointer]:
+                - /url: /repairs/packages
+        - region "Customer Support" [ref=e460]:
+          - heading "Customer Support" [level=2] [ref=e461]
+          - list [ref=e462]:
+            - listitem [ref=e463]:
+              - link "Help" [ref=e464] [cursor=pointer]:
+                - /url: /help
+            - listitem [ref=e465]:
+              - link "Contact Us" [ref=e466] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e467]:
+              - link "Shipping & Returns" [ref=e468] [cursor=pointer]:
+                - /url: /policies
+        - region "My Account" [ref=e469]:
+          - heading "My Account" [level=2] [ref=e470]
+          - list [ref=e471]:
+            - listitem [ref=e472]:
+              - link "Sign In" [ref=e473] [cursor=pointer]:
+                - /url: /login
+            - listitem [ref=e474]:
+              - link "Account Dashboard" [ref=e475] [cursor=pointer]:
+                - /url: /dashboard
+            - listitem [ref=e476]:
+              - link "Track My Order" [ref=e477] [cursor=pointer]:
+                - /url: /dashboard?tab=orders
+      - generic [ref=e479]:
+        - paragraph [ref=e480]: © 2026 Drywall Toolbox. All rights reserved.
+        - navigation "Legal" [ref=e481]:
+          - link "Privacy" [ref=e482] [cursor=pointer]:
+            - /url: /privacy-policy/
+          - link "Terms" [ref=e483] [cursor=pointer]:
+            - /url: /terms-of-service/
+  - generic [aria-hidden]:
+    - dialog:
+      - banner:
+        - generic:
+          - heading [level=3]: Your cart
+        - generic:
+          - button
+      - generic:
+        - generic:
+          - generic:
+            - strong: Your cart is empty
+            - paragraph: Add products to get started.
+            - link:
+              - /url: /products
+              - text: Browse Products
+  - status [ref=e484]

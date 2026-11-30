@@ -132,7 +132,7 @@ export default function HelpResourceLibrary() {
           {HELP_RESOURCE_FILTERS.map(({ id, label }) => <button type="button" key={id} className={activeFilter === id ? 'is-active' : ''} aria-pressed={activeFilter === id} onClick={() => updateFilter(id)}>{label}</button>)}
         </nav>
         <div className="help-section-heading help-resource-results-heading">
-          <div><span className="help-section-eyebrow">Knowledge center</span><h2>{activeFilter === 'all' ? 'Featured guides and references' : HELP_RESOURCE_FILTERS.find(({ id }) => id === activeFilter)?.label}</h2><p aria-live="polite">{resources.length} {resources.length === 1 ? 'resource' : 'resources'}{submittedQuery ? ` for “${searchParams.get('q')}”` : ''}</p></div>
+          <div><span className="help-section-eyebrow">Knowledge center</span><h2>{activeFilter === 'all' ? 'Featured Guides' : HELP_RESOURCE_FILTERS.find(({ id }) => id === activeFilter)?.label}</h2><p aria-live="polite">{resources.length} {resources.length === 1 ? 'resource' : 'resources'}{submittedQuery ? ` for “${searchParams.get('q')}”` : ''}</p></div>
         </div>
         {resources.length ? <div className="help-resource-grid">{resources.map((resource) => <ResourceCard key={resource.id} resource={resource} />)}</div> : (
           <div className="help-resource-empty"><BookOpen size={26} aria-hidden="true" /><p>No resources match that search. Try another word or browse all guides.</p><button type="button" onClick={() => { setQuery(''); setSearchParams({}, { replace: true }); }}>Show all resources</button></div>

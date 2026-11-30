@@ -143,8 +143,8 @@
     "/help": {
       "title": "Help Center",
       "description": "Practical help with drywall tool sets, parts and schematics, orders, shipping, returns, repairs, and tool care.",
-      "heading": "Drywall Toolbox Help Center",
-      "intro": "Find practical answers for drywall finishing tools, replacement parts, shipping, orders, returns, repairs, and tool care. Search a question or choose a topic to find your next step.",
+      "heading": "How can we help?",
+      "intro": "Find answers about repair services, shipping, warranties, account management, product support, and replacement parts. Search a question or choose a topic to find your next step.",
       "sections": [
         { "heading": "Choose tools and kits", "text": "Compare the listed contents and product details for each setup. Ask the support team when an item, size, or compatibility detail is unclear." },
         { "heading": "Identify parts with schematics", "text": "Use the tool brand and model to find a schematic, then confirm the part reference and product details before ordering. Similar names or appearance alone do not establish fit." },

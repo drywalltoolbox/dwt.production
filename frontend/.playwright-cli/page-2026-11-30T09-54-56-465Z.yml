@@ -1,0 +1,193 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]: Free shipping on orders $50+
+    - generic [ref=e485]:
+      - generic "Open menu" [ref=e489] [cursor=pointer]:
+        - checkbox "Open menu" [ref=e490]
+      - link [ref=e491] [cursor=pointer]:
+        - /url: /
+        - img "Drywall Toolbox Logo" [ref=e492]
+      - generic [ref=e495]:
+        - button "Sign in" [ref=e496]
+        - button "Open cart" [ref=e501] [cursor=pointer]
+    - searchbox "Search for products" [ref=e512]
+  - main [ref=e72]:
+    - main [ref=e515]:
+      - generic [ref=e517]:
+        - navigation "Breadcrumb" [ref=e518]:
+          - link "Help Center" [ref=e519] [cursor=pointer]:
+            - /url: /help
+          - generic [ref=e522]: Guides & Resources
+        - generic [ref=e523]: Guides & resources
+        - heading "Browse expert guides" [level=1] [ref=e524]
+        - paragraph [ref=e525]: Step-by-step setup, maintenance, parts, and repair resources for professional drywall tools and equipment.
+        - search [ref=e526]:
+          - generic [ref=e530]: Search guides and resources
+          - textbox "Search guides and resources" [ref=e531]:
+            - /placeholder: Search guides, tutorials, schematics...
+          - button "Search" [ref=e532] [cursor=pointer]
+      - generic [ref=e533]:
+        - navigation "Filter guides by topic" [ref=e534]:
+          - button "All resources" [pressed] [ref=e535] [cursor=pointer]
+          - button "Automatic Tapers" [ref=e536] [cursor=pointer]
+          - button "Flat Boxes" [ref=e537] [cursor=pointer]
+          - button "Maintenance" [ref=e538] [cursor=pointer]
+          - button "Schematics" [ref=e539] [cursor=pointer]
+          - button "Videos" [ref=e540] [cursor=pointer]
+        - generic [ref=e542]:
+          - generic [ref=e543]: Knowledge center
+          - heading "Featured Guides" [level=2] [ref=e544]
+          - paragraph [ref=e545]: 6 resources
+        - generic [ref=e546]:
+          - link "Setup & use guide Automatic taper setup, loading & operation A Drywall Toolbox walkthrough for setup, tape loading, filling, priming, application, and cleanup, with 07TT-specific details called out. 5 min read" [ref=e547] [cursor=pointer]:
+            - /url: /help/guides/automatic-taper-setup
+            - generic [ref=e549]:
+              - generic [ref=e550]: Setup & use guide
+              - strong [ref=e553]: Automatic taper setup, loading & operation
+              - generic [ref=e554]: A Drywall Toolbox walkthrough for setup, tape loading, filling, priming, application, and cleanup, with 07TT-specific details called out.
+              - generic [ref=e555]: 5 min read
+          - link "Parts reference Parts diagram library Use interactive schematics to locate diagram references, then confirm the exact model and part details. Interactive library" [ref=e561] [cursor=pointer]:
+            - /url: /schematics
+            - generic [ref=e563]:
+              - generic [ref=e564]: Parts reference
+              - strong [ref=e568]: Parts diagram library
+              - generic [ref=e569]: Use interactive schematics to locate diagram references, then confirm the exact model and part details.
+              - generic [ref=e570]: Interactive library
+          - link "Equipment guide Flat boxes and finishing boxes Browse available boxes and review each listing for size, included items, and compatible handles. Browse equipment" [ref=e573] [cursor=pointer]:
+            - /url: /category/flat-boxes
+            - generic [ref=e575]:
+              - generic [ref=e576]: Equipment guide
+              - strong [ref=e579]: Flat boxes and finishing boxes
+              - generic [ref=e580]: Browse available boxes and review each listing for size, included items, and compatible handles.
+              - generic [ref=e581]: Browse equipment
+          - link "Parts guide How to identify the right replacement part Use the tool model and schematic callout to narrow a part, then check its listing before ordering. 4 min read" [ref=e584] [cursor=pointer]:
+            - /url: /help/guides/find-a-replacement-part
+            - generic [ref=e586]:
+              - generic [ref=e587]: Parts guide
+              - strong [ref=e590]: How to identify the right replacement part
+              - generic [ref=e591]: Use the tool model and schematic callout to narrow a part, then check its listing before ordering.
+              - generic [ref=e592]: 4 min read
+          - link "Manufacturer resource TapeTech videos and technical documents A selected manufacturer reference for official model manuals and tool training videos when you need the original instructions. Official TapeTech library" [ref=e598] [cursor=pointer]:
+            - /url: https://tapetech.com/document-library/
+            - generic [ref=e600]:
+              - generic [ref=e601]: Manufacturer resource
+              - strong [ref=e604]: TapeTech videos and technical documents
+              - generic [ref=e605]: A selected manufacturer reference for official model manuals and tool training videos when you need the original instructions.
+              - generic [ref=e606]: Official TapeTech library
+          - link "Repair support Repair service and tool diagnosis Review repair paths, inspection, estimates, and the information to prepare before you submit a request. Repair services" [ref=e609] [cursor=pointer]:
+            - /url: /repairs
+            - generic [ref=e611]:
+              - generic [ref=e612]: Repair support
+              - strong [ref=e615]: Repair service and tool diagnosis
+              - generic [ref=e616]: Review repair paths, inspection, estimates, and the information to prepare before you submit a request.
+              - generic [ref=e617]: Repair services
+        - region "Find help for the tools you use." [ref=e620]:
+          - generic [ref=e621]:
+            - generic [ref=e622]:
+              - generic [ref=e623]: Browse by equipment
+              - heading "Find help for the tools you use." [level=2] [ref=e624]
+              - paragraph [ref=e625]: Open an equipment category to browse products, details, and related parts.
+            - link "View all equipment" [ref=e626] [cursor=pointer]:
+              - /url: /products
+          - generic [ref=e629]:
+            - link [ref=e630] [cursor=pointer]:
+              - /url: /category/automatic-tapers
+              - strong [ref=e631]: Automatic Tapers
+            - link [ref=e634] [cursor=pointer]:
+              - /url: /category/flat-boxes
+              - strong [ref=e635]: Flat Boxes
+            - link [ref=e638] [cursor=pointer]:
+              - /url: /category/angle-boxes-corner-applicators
+              - strong [ref=e639]: Angle Boxes & Applicators
+            - link [ref=e642] [cursor=pointer]:
+              - /url: /category/corner-finishers
+              - strong [ref=e643]: Corner Finishers
+            - link [ref=e646] [cursor=pointer]:
+              - /url: /category/loading-pumps
+              - strong [ref=e647]: Pumps
+  - contentinfo [ref=e424]:
+    - generic [ref=e425]:
+      - generic [ref=e426]:
+        - region "Drywall Toolbox" [ref=e427]:
+          - generic [ref=e428]:
+            - link "Drywall Toolbox home" [ref=e429] [cursor=pointer]:
+              - /url: /
+              - img "Drywall Toolbox" [ref=e430]
+            - navigation "Social media" [ref=e431]:
+              - link "Instagram" [ref=e432] [cursor=pointer]:
+                - /url: https://www.instagram.com/drywalltoolbox
+              - link "Facebook" [ref=e436] [cursor=pointer]:
+                - /url: https://www.facebook.com/Drywalltoolbox/
+              - link "X" [ref=e439] [cursor=pointer]:
+                - /url: https://twitter.com
+        - region "Shop" [ref=e442]:
+          - heading "Shop" [level=2] [ref=e443]
+          - list [ref=e444]:
+            - listitem [ref=e445]:
+              - link "All Products" [ref=e446] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=e447]:
+              - link "Shop by Brand" [ref=e448] [cursor=pointer]:
+                - /url: /products/brands
+            - listitem [ref=e449]:
+              - link "Parts" [ref=e450] [cursor=pointer]:
+                - /url: /parts
+        - region "Tools & Services" [ref=e451]:
+          - heading "Tools & Services" [level=2] [ref=e452]
+          - list [ref=e453]:
+            - listitem [ref=e454]:
+              - link "Schematics" [ref=e455] [cursor=pointer]:
+                - /url: /schematics
+            - listitem [ref=e456]:
+              - link "Repair Services" [ref=e457] [cursor=pointer]:
+                - /url: /repairs
+            - listitem [ref=e458]:
+              - link "Repair Packages" [ref=e459] [cursor=pointer]:
+                - /url: /repairs/packages
+        - region "Customer Support" [ref=e460]:
+          - heading "Customer Support" [level=2] [ref=e461]
+          - list [ref=e462]:
+            - listitem [ref=e463]:
+              - link "Help" [ref=e464] [cursor=pointer]:
+                - /url: /help
+            - listitem [ref=e465]:
+              - link "Contact Us" [ref=e466] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e467]:
+              - link "Shipping & Returns" [ref=e468] [cursor=pointer]:
+                - /url: /policies
+        - region "My Account" [ref=e469]:
+          - heading "My Account" [level=2] [ref=e470]
+          - list [ref=e471]:
+            - listitem [ref=e472]:
+              - link "Sign In" [ref=e473] [cursor=pointer]:
+                - /url: /login
+            - listitem [ref=e474]:
+              - link "Account Dashboard" [ref=e475] [cursor=pointer]:
+                - /url: /dashboard
+            - listitem [ref=e476]:
+              - link "Track My Order" [ref=e477] [cursor=pointer]:
+                - /url: /dashboard?tab=orders
+      - generic [ref=e479]:
+        - paragraph [ref=e480]: © 2026 Drywall Toolbox. All rights reserved.
+        - navigation "Legal" [ref=e481]:
+          - link "Privacy" [ref=e482] [cursor=pointer]:
+            - /url: /privacy-policy/
+          - link "Terms" [ref=e483] [cursor=pointer]:
+            - /url: /terms-of-service/
+  - generic [aria-hidden]:
+    - dialog:
+      - banner:
+        - generic:
+          - heading [level=3]: Your cart
+        - generic:
+          - button
+      - generic:
+        - generic:
+          - generic:
+            - strong: Your cart is empty
+            - paragraph: Add products to get started.
+            - link:
+              - /url: /products
+              - text: Browse Products
+  - status [ref=e484]

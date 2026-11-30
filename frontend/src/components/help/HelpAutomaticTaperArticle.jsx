@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, BookOpen, CalendarDays, Check, ChevronDown, Clock3, ExternalLink, Lightbulb, Wrench } from 'lucide-react';
+import { ArrowRight, BookOpen, CalendarDays, Check, ChevronDown, Clock3, ExternalLink, Lightbulb, Wrench } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEOHead from '../shared/SEOHead.jsx';
 import { TAPETECH_07TT_GUIDE_SOURCE } from '../../data/helpResources.js';
