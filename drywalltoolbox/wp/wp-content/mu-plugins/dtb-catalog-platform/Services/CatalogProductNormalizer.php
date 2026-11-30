@@ -402,11 +402,24 @@ final class DTB_CatalogProductNormalizer {
 		$all_urls  = [];
 		$image_dimensions = [];
 		$seen      = [];
+		$dimensions_for_attachment = static function ( int $attachment_id ): array {
+			if ( 0 === $attachment_id || ! function_exists( 'wp_get_attachment_metadata' ) ) {
+				return [ 0, 0 ];
+			}
+			$metadata = wp_get_attachment_metadata( $attachment_id );
+			if ( ! is_array( $metadata ) ) {
+				return [ 0, 0 ];
+			}
+			return [ absint( $metadata['width'] ?? 0 ), absint( $metadata['height'] ?? 0 ) ];
+		};
 
-		$push_src = static function ( string $src, int $width = 0, int $height = 0 ) use ( &$first_url, &$all_urls, &$seen, &$image_dimensions ): void {
+		$push_src = static function ( string $src, int $width = 0, int $height = 0, int $attachment_id = 0 ) use ( &$first_url, &$all_urls, &$seen, &$image_dimensions, $dimensions_for_attachment ): void {
 			$src = trim( $src );
 			if ( '' === $src ) {
 				return;
+			}
+			if ( $width < 1 || $height < 1 ) {
+				[ $width, $height ] = $dimensions_for_attachment( $attachment_id );
 			}
 
 			$key = strtolower( rtrim( strtok( $src, '?' ) ?: $src, '/' ) );
@@ -429,7 +442,7 @@ final class DTB_CatalogProductNormalizer {
 
 		if ( isset( $wc['image'] ) ) {
 			if ( is_array( $wc['image'] ) ) {
-				$push_src( (string) ( $wc['image']['src'] ?? '' ), absint( $wc['image']['width'] ?? 0 ), absint( $wc['image']['height'] ?? 0 ) );
+				$push_src( (string) ( $wc['image']['src'] ?? '' ), absint( $wc['image']['width'] ?? 0 ), absint( $wc['image']['height'] ?? 0 ), absint( $wc['image']['id'] ?? 0 ) );
 			} elseif ( is_string( $wc['image'] ) ) {
 				$push_src( $wc['image'] );
 			}
@@ -437,7 +450,7 @@ final class DTB_CatalogProductNormalizer {
 
 		foreach ( $images as $img ) {
 			if ( is_array( $img ) ) {
-				$push_src( (string) ( $img['src'] ?? '' ), absint( $img['width'] ?? 0 ), absint( $img['height'] ?? 0 ) );
+				$push_src( (string) ( $img['src'] ?? '' ), absint( $img['width'] ?? 0 ), absint( $img['height'] ?? 0 ), absint( $img['id'] ?? 0 ) );
 			} elseif ( is_string( $img ) ) {
 				$push_src( $img );
 			}

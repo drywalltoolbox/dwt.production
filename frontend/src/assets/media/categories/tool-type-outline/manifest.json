@@ -10,7 +10,9 @@
       "optimizedWebp": "optimized/automatic-tapers-outline.webp",
       "width": 640,
       "height": 427,
-      "bytes": 120204
+      "sourcePath": "products/launch/media/categories/thumbnails/automatic-tapers.webp",
+      "masterBytes": 2045589,
+      "optimizedBytes": 120204
     },
     {
       "sourcePhoto": "automatic-taping-tool-cases.webp",
@@ -18,7 +20,9 @@
       "optimizedWebp": "optimized/automatic-taping-tool-cases-outline.webp",
       "width": 640,
       "height": 320,
-      "bytes": 77280
+      "sourcePath": "products/launch/media/categories/thumbnails/automatic-taping-tool-cases.webp",
+      "masterBytes": 736454,
+      "optimizedBytes": 77280
     },
     {
       "sourcePhoto": "automatic-taping-tool-sets.webp",
@@ -26,7 +30,9 @@
       "optimizedWebp": "optimized/automatic-taping-tool-sets-outline.webp",
       "width": 640,
       "height": 640,
-      "bytes": 168670
+      "sourcePath": "products/launch/media/categories/thumbnails/automatic-taping-tool-sets.webp",
+      "masterBytes": 1203827,
+      "optimizedBytes": 168670
     },
     {
       "sourcePhoto": "automatic-taping-tools.webp",
@@ -34,7 +40,9 @@
       "optimizedWebp": "optimized/automatic-taping-tools-outline.webp",
       "width": 640,
       "height": 320,
-      "bytes": 27880
+      "sourcePath": "products/launch/media/categories/thumbnails/automatic-taping-tools.webp",
+      "masterBytes": 302557,
+      "optimizedBytes": 27880
     },
     {
       "sourcePhoto": "bead-hoppers.webp",
@@ -42,7 +50,9 @@
       "optimizedWebp": "optimized/bead-hoppers-outline.webp",
       "width": 640,
       "height": 640,
-      "bytes": 78488
+      "sourcePath": "products/launch/media/categories/thumbnails/bead-hoppers.webp",
+      "masterBytes": 447499,
+      "optimizedBytes": 78488
     },
     {
       "sourcePhoto": "compound-applicators.webp",
@@ -50,7 +60,9 @@
       "optimizedWebp": "optimized/compound-applicators-outline.webp",
       "width": 640,
       "height": 640,
-      "bytes": 77286
+      "sourcePath": "products/launch/media/categories/thumbnails/compound-applicators.webp",
+      "masterBytes": 467105,
+      "optimizedBytes": 77286
     },
     {
       "sourcePhoto": "compound-tubes.webp",
@@ -58,7 +70,9 @@
       "optimizedWebp": "optimized/compound-tubes-outline.webp",
       "width": 640,
       "height": 427,
-      "bytes": 18174
+      "sourcePath": "products/launch/media/categories/thumbnails/compound-tubes.webp",
+      "masterBytes": 923444,
+      "optimizedBytes": 18174
     },
     {
       "sourcePhoto": "corner-applicators.webp",
@@ -66,7 +80,9 @@
       "optimizedWebp": "optimized/corner-applicators-outline.webp",
       "width": 640,
       "height": 640,
-      "bytes": 79542
+      "sourcePath": "products/launch/media/categories/thumbnails/corner-applicators.webp",
+      "masterBytes": 479004,
+      "optimizedBytes": 79542
     },
     {
       "sourcePhoto": "corner-bead-rollers.webp",
@@ -74,16 +90,18 @@
       "optimizedWebp": "optimized/corner-bead-rollers-outline.webp",
       "width": 640,
       "height": 640,
-      "bytes": 63786
+      "sourcePath": "products/launch/media/categories/thumbnails/corner-bead-rollers.webp",
+      "masterBytes": 388644,
+      "optimizedBytes": 63786
     },
     {
-      "sourcePhoto": "../heroes/corner-finishers.webp",
       "masterPng": "corner-finishers-outline.png",
       "optimizedWebp": "optimized/corner-finishers-outline.webp",
       "width": 1774,
       "height": 887,
-      "bytes": 1121159,
-      "optimizedBytes": 67702
+      "optimizedBytes": 67702,
+      "sourcePath": "products/launch/media/categories/heroes/corner-finishers.webp",
+      "masterBytes": 1121159
     },
     {
       "sourcePhoto": "corner-flushers.webp",
@@ -91,7 +109,9 @@
       "optimizedWebp": "optimized/corner-flushers-outline.webp",
       "width": 640,
       "height": 427,
-      "bytes": 67890
+      "sourcePath": "products/launch/media/categories/thumbnails/corner-flushers.webp",
+      "masterBytes": 1353791,
+      "optimizedBytes": 67890
     },
     {
       "sourcePhoto": "corner-rollers.webp",
@@ -99,7 +119,9 @@
       "optimizedWebp": "optimized/corner-rollers-outline.webp",
       "width": 640,
       "height": 480,
-      "bytes": 96606
+      "sourcePath": "products/launch/media/categories/thumbnails/corner-rollers.webp",
+      "masterBytes": 705423,
+      "optimizedBytes": 96606
     },
     {
       "sourcePhoto": "drywall-stilts.webp",
@@ -107,7 +129,9 @@
       "optimizedWebp": "optimized/drywall-stilts-outline.webp",
       "width": 640,
       "height": 640,
-      "bytes": 103892
+      "sourcePath": "products/launch/media/categories/thumbnails/drywall-stilts.webp",
+      "masterBytes": 649509,
+      "optimizedBytes": 103892
     },
     {
       "sourcePhoto": "finishing-box.webp",
@@ -115,7 +139,9 @@
       "optimizedWebp": "optimized/finishing-box-outline.webp",
       "width": 640,
       "height": 360,
-      "bytes": 100272
+      "sourcePath": "products/launch/media/categories/thumbnails/finishing-box.webp",
+      "masterBytes": 1166222,
+      "optimizedBytes": 100272
     },
     {
       "sourcePhoto": "flat-boxes.webp",
@@ -123,7 +149,9 @@
       "optimizedWebp": "optimized/flat-boxes-outline.webp",
       "width": 640,
       "height": 427,
-      "bytes": 78464
+      "sourcePath": "products/launch/media/categories/thumbnails/flat-boxes.webp",
+      "masterBytes": 1429075,
+      "optimizedBytes": 78464
     },
     {
       "sourcePhoto": "goosenecks-box-fillers-adapters.webp",
@@ -131,7 +159,9 @@
       "optimizedWebp": "optimized/goosenecks-box-fillers-adapters-outline.webp",
       "width": 640,
       "height": 481,
-      "bytes": 45816
+      "sourcePath": "products/launch/media/categories/thumbnails/goosenecks-box-fillers-adapters.webp",
+      "masterBytes": 355607,
+      "optimizedBytes": 45816
     },
     {
       "sourcePhoto": "handles-extensions.webp",
@@ -139,7 +169,9 @@
       "optimizedWebp": "optimized/handles-extensions-outline.webp",
       "width": 640,
       "height": 480,
-      "bytes": 81020
+      "sourcePath": "products/launch/media/categories/thumbnails/handles-extensions.webp",
+      "masterBytes": 688429,
+      "optimizedBytes": 81020
     },
     {
       "sourcePhoto": "loading-pumps.webp",
@@ -147,7 +179,9 @@
       "optimizedWebp": "optimized/loading-pumps-outline.webp",
       "width": 627,
       "height": 640,
-      "bytes": 38914
+      "sourcePath": "products/launch/media/categories/thumbnails/loading-pumps.webp",
+      "masterBytes": 281328,
+      "optimizedBytes": 38914
     },
     {
       "sourcePhoto": "mud-pans.webp",
@@ -155,7 +189,9 @@
       "optimizedWebp": "optimized/mud-pans-outline.webp",
       "width": 640,
       "height": 427,
-      "bytes": 47266
+      "sourcePath": "products/launch/media/categories/thumbnails/mud-pans.webp",
+      "masterBytes": 1223132,
+      "optimizedBytes": 47266
     },
     {
       "sourcePhoto": "nail-spotters.webp",
@@ -163,7 +199,9 @@
       "optimizedWebp": "optimized/nail-spotters-outline.webp",
       "width": 640,
       "height": 640,
-      "bytes": 130474
+      "sourcePath": "products/launch/media/categories/thumbnails/nail-spotters.webp",
+      "masterBytes": 795335,
+      "optimizedBytes": 130474
     },
     {
       "sourcePhoto": "powered-compound-applicators.webp",
@@ -171,7 +209,9 @@
       "optimizedWebp": "optimized/powered-compound-applicators-outline.webp",
       "width": 640,
       "height": 640,
-      "bytes": 69858
+      "sourcePath": "products/launch/media/categories/thumbnails/powered-compound-applicators.webp",
+      "masterBytes": 646048,
+      "optimizedBytes": 69858
     },
     {
       "sourcePhoto": "replacement-parts.webp",
@@ -179,7 +219,9 @@
       "optimizedWebp": "optimized/replacement-parts-outline.webp",
       "width": 640,
       "height": 640,
-      "bytes": 106464
+      "sourcePath": "products/launch/media/categories/thumbnails/replacement-parts.webp",
+      "masterBytes": 570081,
+      "optimizedBytes": 106464
     },
     {
       "sourcePhoto": "semi-automatic-accessories.webp",
@@ -187,7 +229,9 @@
       "optimizedWebp": "optimized/semi-automatic-accessories-outline.webp",
       "width": 640,
       "height": 640,
-      "bytes": 65310
+      "sourcePath": "products/launch/media/categories/thumbnails/semi-automatic-accessories.webp",
+      "masterBytes": 401367,
+      "optimizedBytes": 65310
     },
     {
       "sourcePhoto": "semi-automatic-tapers.webp",
@@ -195,7 +239,9 @@
       "optimizedWebp": "optimized/semi-automatic-tapers-outline.webp",
       "width": 640,
       "height": 360,
-      "bytes": 52534
+      "sourcePath": "products/launch/media/categories/thumbnails/semi-automatic-tapers.webp",
+      "masterBytes": 552696,
+      "optimizedBytes": 52534
     },
     {
       "sourcePhoto": "semi-automatic-taping-tool-sets.webp",
@@ -203,7 +249,9 @@
       "optimizedWebp": "optimized/semi-automatic-taping-tool-sets-outline.webp",
       "width": 640,
       "height": 320,
-      "bytes": 119498
+      "sourcePath": "products/launch/media/categories/thumbnails/semi-automatic-taping-tool-sets.webp",
+      "masterBytes": 1419466,
+      "optimizedBytes": 119498
     },
     {
       "sourcePhoto": "semi-automatic-tool-cases.webp",
@@ -211,7 +259,9 @@
       "optimizedWebp": "optimized/semi-automatic-tool-cases-outline.webp",
       "width": 640,
       "height": 427,
-      "bytes": 98220
+      "sourcePath": "products/launch/media/categories/thumbnails/semi-automatic-tool-cases.webp",
+      "masterBytes": 1973155,
+      "optimizedBytes": 98220
     },
     {
       "sourcePhoto": "stilts.webp",
@@ -219,8 +269,20 @@
       "optimizedWebp": "optimized/stilts-outline.webp",
       "width": 640,
       "height": 427,
-      "bytes": 147192
+      "sourcePath": "products/launch/media/categories/thumbnails/stilts.webp",
+      "masterBytes": 2196429,
+      "optimizedBytes": 147192
     }
   ],
-  "note": "Each output is a generated visual interpretation of the corresponding category source photo. Use as decorative category artwork, not as a technical schematic or measurement reference. Existing category photos, thumbnail resolver, and storefront rendering were not changed."
+  "note": "Generated category illustrations derived from the corresponding canonical source photo. Use as decorative category artwork, not as schematics or measurement references. Existing source photos, thumbnail resolver, and storefront rendering are unchanged. The eight resolver slugs listed above have no exact canonical thumbnail source in the current local category artwork; their icon mapping requires a verified alias or source image.",
+  "taxonomySlugsWithoutExactLocalThumbnailSource": [
+    "angle-heads",
+    "angle-boxes",
+    "box-fillers",
+    "corner-boxes",
+    "corner-tool-handles",
+    "extendable-handles",
+    "fixed-handles",
+    "goosenecks"
+  ]
 }
