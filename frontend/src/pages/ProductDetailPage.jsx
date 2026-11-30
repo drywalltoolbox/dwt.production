@@ -226,7 +226,6 @@ export default function ProductDetailPage() {
         .map((a) => a.option)
         .join(' / ')
     : '';
-  const effectiveProduct = selectedVariation || product;
   const effectiveProductName = selectedVariation
     ? getVariationDisplayName(product, selectedVariation, effectiveVariationName)
     : product.name;
@@ -254,7 +253,9 @@ export default function ProductDetailPage() {
     || product.media?.images?.[0] || product.media?.image
     || product.images?.[0]?.src || product.image || '';
 
-  const productSchema    = buildProductSchema({ ...product, ...effectiveProduct, name: effectiveProductName });
+  // Google expects one stable parent/variant definition on single-page variant
+  // selectors; selecting a variant must not rewrite ProductGroup structured data.
+  const productSchema    = buildProductSchema(product, [], variations);
   const breadcrumbItems  = [
     { label: 'Home',       path: '/' },
     { label: 'Products',   path: '/products' },

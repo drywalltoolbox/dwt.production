@@ -145,7 +145,10 @@ final class DTB_SitemapService {
 
 	private static function document( string $type, int $page ): ?string {
 		$generation = max( 1, (int) get_option( self::GENERATION_OPTION, 1 ) );
-		$cache_key  = 'drywall_cache_sitemap_' . md5( $generation . '|' . $type . '|' . $page . '|' . home_url( '/' ) );
+		$route_version = 'static' === $type && class_exists( 'DTB_SitemapUrlRepository' )
+			? hash( 'sha256', wp_json_encode( DTB_SitemapUrlRepository::static_routes() ) )
+			: '';
+		$cache_key  = 'drywall_cache_sitemap_' . md5( $generation . '|' . $type . '|' . $page . '|' . home_url( '/' ) . '|' . $route_version );
 		$cached     = get_transient( $cache_key );
 		if ( is_string( $cached ) && '' !== $cached ) {
 			return $cached;

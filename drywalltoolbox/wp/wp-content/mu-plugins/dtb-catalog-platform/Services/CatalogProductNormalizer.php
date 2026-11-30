@@ -365,6 +365,7 @@ final class DTB_CatalogProductNormalizer {
 			'regular' => $regular ?: null,
 			'sale'    => $sale,
 			'onSale'  => (bool) ( $wc['on_sale'] ?? false ),
+			'saleEnd' => (string) ( $wc['date_on_sale_to'] ?? '' ),
 		];
 		// WooCommerce owns variation visibility and current prices. Its cached
 		// variation price table excludes unpriced/invisible children and applies
@@ -386,7 +387,7 @@ final class DTB_CatalogProductNormalizer {
 	/** Extract inventory data. */
 	private static function extract_inventory( array $wc ): array {
 		return [
-			'stockStatus'   => (string) ( $wc['stock_status'] ?? 'instock' ),
+			'stockStatus'   => (string) ( $wc['stock_status'] ?? '' ),
 			'stockQuantity' => isset( $wc['stock_quantity'] ) && null !== $wc['stock_quantity']
 				? absint( $wc['stock_quantity'] )
 				: null,

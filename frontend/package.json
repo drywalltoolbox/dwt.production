@@ -8,6 +8,7 @@
     "dev": "webpack serve --config webpack.config.cjs --mode development",
     "predev": "npm run category-thumbnails:generate",
     "test:cart-cross-sells": "node --test tests/cartCrossSells.test.js",
+    "test:structured-data": "node --experimental-loader ./tests/asset-loader.mjs --test ./tests/schema.test.js",
     "media:generate": "node scripts/generate-responsive-hero-media.cjs",
     "category-thumbnails:generate": "node scripts/generate-category-thumbnail-assets.cjs",
     "repair-catalog:generate": "node scripts/generate-repair-service-catalog.cjs",

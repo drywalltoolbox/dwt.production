@@ -159,6 +159,7 @@ final class DTB_StorefrontRouteRenderer {
 		if ( ! is_string( $html ) ) {
 			self::unavailable();
 		}
+		$html = self::replace_product_schema( $html, $product, $canonical );
 		if ( $noindex ) {
 			header( 'X-Robots-Tag: noindex, follow' );
 		}
@@ -501,7 +502,7 @@ final class DTB_StorefrontRouteRenderer {
 		$links = [];
 		foreach ( $route['links'] as $link ) {
 			$href = is_array( $link ) ? ( $link['href'] ?? null ) : null;
-			if ( ! is_array( $link ) || ! is_string( $link['label'] ?? null ) || ! is_string( $href ) || ! preg_match( '~^/(?!/)[a-zA-Z0-9/_-]*$~D', $href ) || str_contains( $href, '..' ) ) {
+			if ( ! is_array( $link ) || ! is_string( $link['label'] ?? null ) || ! is_string( $href ) || ! preg_match( '~^/(?!/)[a-zA-Z0-9/_-]*(?:\?[a-zA-Z0-9_.%=-]+(?:&[a-zA-Z0-9_.%=-]+)*)?$~D', $href ) || str_contains( $href, '..' ) || str_contains( $href, '#' ) || str_contains( $href, '\\' ) ) {
 				return null;
 			}
 			$links[] = [ 'label' => $link['label'], 'href' => $href ];
@@ -515,6 +516,98 @@ final class DTB_StorefrontRouteRenderer {
 			'sections'    => $sections,
 			'links'       => $links,
 		];
+	}
+
+	/** Insert authoritative WooCommerce Product/ProductGroup data into initial HTML. */
+	private static function replace_product_schema( string $html, array $product, string $canonical ): string {
+		$schema = self::build_product_schema( $product, $canonical );
+		if ( null === $schema ) {
+			return $html;
+		}
+		$json = wp_json_encode( $schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT );
+		if ( ! is_string( $json ) ) {
+			return $html;
+		}
+		$script = '<script type="application/ld+json" data-rh="true">' . $json . '</script>';
+		$result = preg_replace( '~</head>~i', $script . '</head>', $html, 1 );
+		return is_string( $result ) ? $result : $html;
+	}
+
+	/** @return array<string,mixed>|null */
+	private static function build_product_schema( array $product, string $canonical ): ?array {
+		$name = trim( (string) ( $product['name'] ?? '' ) );
+		$id = absint( $product['id'] ?? 0 );
+		if ( '' === $name || 0 === $id ) {
+			return null;
+		}
+		$sku = trim( (string) ( $product['sku'] ?? '' ) );
+		$description = self::plain_text( (string) ( $product['description'] ?? $product['short_description'] ?? '' ) );
+		$image = (string) ( $product['images'][0]['src'] ?? '' );
+		$brand = trim( (string) ( $product['brands'][0]['name'] ?? '' ) );
+		$base = [ '@context' => 'https://schema.org', 'name' => $name ];
+		if ( '' !== $description ) { $base['description'] = $description; }
+		if ( '' !== $image ) { $base['image'] = [ esc_url_raw( $image ) ]; }
+		if ( '' !== $brand ) { $base['brand'] = [ '@type' => 'Brand', 'name' => $brand ]; }
+		if ( '' !== $sku ) { $base['sku'] = $sku; $base['mpn'] = $sku; }
+
+		if ( 'variable' === (string) ( $product['type'] ?? '' ) && function_exists( 'wc_get_product' ) ) {
+			$parent = wc_get_product( $id );
+			if ( $parent instanceof WC_Product_Variable ) {
+				$variants = [];
+				foreach ( array_slice( $parent->get_children(), 0, 100 ) as $variation_id ) {
+					$variation = wc_get_product( absint( $variation_id ) );
+					if ( ! $variation instanceof WC_Product_Variation || 'publish' !== $variation->get_status() || '' === $variation->get_price() ) { continue; }
+					$variant_sku = trim( (string) $variation->get_sku() );
+					$variant = [
+						'@type' => 'Product',
+						'name' => $name . ( $variation->get_attribute_summary() ? ' - ' . wp_strip_all_tags( $variation->get_attribute_summary() ) : '' ),
+						'offers' => self::product_offer( $variation, $canonical . '?variant=' . $variation->get_id() ),
+					];
+					if ( '' !== $variant_sku ) { $variant['sku'] = $variant_sku; $variant['mpn'] = $variant_sku; }
+					if ( '' !== $description ) { $variant['description'] = $description; }
+					if ( '' !== $image ) { $variant['image'] = [ esc_url_raw( $image ) ]; }
+					$variants[] = $variant;
+				}
+				if ( $variants ) {
+					return array_merge( $base, [ '@type' => 'ProductGroup', 'productGroupID' => $sku ?: (string) $id, 'url' => $canonical, 'hasVariant' => $variants ] );
+				}
+			}
+		}
+
+		$schema = array_merge( $base, [ '@type' => 'Product' ] );
+		$currency = function_exists( 'get_woocommerce_currency' ) ? get_woocommerce_currency() : 'USD';
+		$offer = [ '@type' => 'Offer', 'url' => $canonical, 'priceCurrency' => (string) ( $product['currency'] ?? $currency ) ];
+		$price = $product['price'] ?? '';
+		if ( is_numeric( $price ) && (float) $price >= 0 ) { $offer['price'] = (string) $price; }
+		$availability = self::schema_availability( (string) ( $product['stock_status'] ?? '' ) );
+		if ( null !== $availability ) { $offer['availability'] = $availability; }
+		if ( ! empty( $product['on_sale'] ) && ! empty( $product['date_on_sale_to'] ) ) {
+			$date = strtotime( (string) $product['date_on_sale_to'] );
+			if ( false !== $date ) { $offer['priceValidUntil'] = gmdate( 'Y-m-d', $date ); }
+		}
+		$offer['seller'] = [ '@type' => 'Organization', 'name' => 'Drywall Toolbox', 'url' => home_url( '/' ) ];
+		$schema['offers'] = $offer;
+		return $schema;
+	}
+
+	private static function product_offer( WC_Product $product, string $url ): array {
+		$offer = [ '@type' => 'Offer', 'url' => $url, 'priceCurrency' => get_woocommerce_currency() ];
+		$price = $product->get_price();
+		if ( '' !== $price && is_numeric( $price ) && (float) $price >= 0 ) { $offer['price'] = (string) $price; }
+		$availability = self::schema_availability( (string) $product->get_stock_status() );
+		if ( null !== $availability ) { $offer['availability'] = $availability; }
+		if ( $product->is_on_sale() && $product->get_date_on_sale_to() ) { $offer['priceValidUntil'] = $product->get_date_on_sale_to()->date( 'Y-m-d' ); }
+		$offer['seller'] = [ '@type' => 'Organization', 'name' => 'Drywall Toolbox', 'url' => home_url( '/' ) ];
+		return $offer;
+	}
+
+	private static function schema_availability( string $status ): ?string {
+		return match ( $status ) {
+			'instock' => 'https://schema.org/InStock',
+			'outofstock' => 'https://schema.org/OutOfStock',
+			'onbackorder' => 'https://schema.org/BackOrder',
+			default => null,
+		};
 	}
 
 	private static function render_content( array $route, string $path ): string {

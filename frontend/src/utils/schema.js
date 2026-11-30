@@ -33,48 +33,83 @@ export function stripHtml(html) {
  * @param {Array}  reviews   — array of review objects (optional)
  * @returns {object}
  */
-export function buildProductSchema(product, reviews = []) {
+export function buildProductSchema(product, reviews = [], variations = []) {
   if (!product) return null;
 
   const name        = product.name        || '';
   const sku         = product.sku         || product.partNumber || '';
   const description = stripHtml(product.description || product.short_description || '');
   const brand       = product.brand       || product.meta_data?.find?.(m => m.key === 'brand')?.value || '';
-  const price       = product.price       || product.regular_price || '';
-  const salePrice   = product.sale_price;
-  const inStock     = product.stock_status !== 'outofstock';
+  const availabilityFor = (status) => ({
+    instock: 'https://schema.org/InStock',
+    outofstock: 'https://schema.org/OutOfStock',
+    onbackorder: 'https://schema.org/BackOrder',
+  }[String(status || '').toLowerCase()] || '');
 
   // Prefer the first WC image; fall back to flat `image` field.
   const imageUrl = (Array.isArray(product.images) && product.images[0])
     ? (typeof product.images[0] === 'string' ? product.images[0] : product.images[0].src)
     : (product.image || '');
 
-  const schema = {
+  const common = {
     '@context': 'https://schema.org',
-    '@type':    'Product',
     name,
     description,
     ...(sku       && { sku, mpn: sku }),
     ...(imageUrl  && { image: imageUrl }),
     ...(brand     && { brand: { '@type': 'Brand', name: brand } }),
-    offers: {
+  };
+  const offerFor = (offerProduct, url) => {
+    const currentPrice = offerProduct?.price?.value ?? offerProduct?.price ?? '';
+    const saleEnd = offerProduct?.date_on_sale_to || offerProduct?.price?.saleEnd || '';
+    const onSale = Boolean(offerProduct?.on_sale ?? offerProduct?.price?.onSale);
+    const offer = {
       '@type':            'Offer',
-      // WooCommerce's permalink may still use the legacy /product/ route.
-      // Structured data must identify the same public URL as the page canonical.
-      url:                canonicalSiteUrl(product.slug ? `/products/${product.slug}` : `/products/${product.id}`),
+      url,
       priceCurrency:      'USD',
-      price:              salePrice || price,
-      ...(price && salePrice && { priceValidUntil: new Date(Date.now() + 30 * 86400000).toISOString().slice(0, 10) }),
-      availability:       inStock
-        ? 'https://schema.org/InStock'
-        : 'https://schema.org/OutOfStock',
+      ...(currentPrice !== '' && Number.isFinite(Number(currentPrice)) && { price: String(currentPrice) }),
+      ...(onSale && saleEnd && { priceValidUntil: String(saleEnd).slice(0, 10) }),
+      ...(availabilityFor(offerProduct?.stock_status || offerProduct?.inventory?.stockStatus)
+        && { availability: availabilityFor(offerProduct?.stock_status || offerProduct?.inventory?.stockStatus) }),
       seller: {
         '@type': 'Organization',
         name:    SITE_NAME,
         url:     SITE_URL,
       },
-    },
+    };
+    return offer;
   };
+
+  const productUrl = canonicalSiteUrl(product.slug ? `/products/${product.slug}` : `/products/${product.id}`);
+  const variants = Array.isArray(variations) ? variations : [];
+  let schema;
+  if ((product.type === 'variable' || product.is_variable || product.isVariable) && variants.length > 0) {
+    schema = {
+      ...common,
+      '@type': 'ProductGroup',
+      productGroupID: sku || String(product.id || ''),
+      url: productUrl,
+      hasVariant: variants.filter((variation) => variation && variation.id).map((variation) => {
+        const variantName = variation.name || [name, variation.variation?.label || variation.variation_label].filter(Boolean).join(' - ');
+        const variantSku = variation.sku || '';
+        const variantImage = variation.image || variation.images?.[0]?.src || variation.images?.[0] || imageUrl;
+        return {
+          '@type': 'Product',
+          name: variantName,
+          ...(variantSku && { sku: variantSku, mpn: variantSku }),
+          ...(variantImage && { image: variantImage }),
+          ...(description && { description }),
+          offers: offerFor(variation, `${productUrl}?variant=${encodeURIComponent(variation.id)}`),
+        };
+      }),
+    };
+  } else {
+    schema = {
+      ...common,
+      '@type': 'Product',
+      offers: offerFor(product, productUrl),
+    };
+  }
 
   if (reviews && reviews.length > 0) {
     const totalRating = reviews.reduce((sum, r) => sum + Number(r.rating || 0), 0);
