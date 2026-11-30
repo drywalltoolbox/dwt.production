@@ -110,7 +110,7 @@ export function resolveRouteModuleKey(input) {
   if (pathname === '/reset-password') return 'resetPassword';
   if (pathname === '/dashboard') return 'dashboard';
   if (pathname === '/calculators') return 'calculators';
-  if (pathname === '/help') return 'help';
+  if (pathname === '/help' || pathname.startsWith('/help/')) return 'help';
   if (pathname === '/shipping-policy') return 'shippingPolicy';
   if (pathname === '/preview/technical-specifications') return 'technicalSpecificationsPreview';
 

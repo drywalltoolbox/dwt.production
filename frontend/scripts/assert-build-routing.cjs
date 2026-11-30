@@ -197,12 +197,12 @@ const storefrontRoutes = JSON.parse(fs.readFileSync(storefrontRoutesPath, 'utf8'
 if (storefrontRoutes.version !== 1 || !storefrontRoutes.routes || typeof storefrontRoutes.routes !== 'object') {
   throw new Error('The public storefront route manifest has an unsupported shape.');
 }
-if (Object.keys(storefrontRoutes.routes).length !== 15) {
+if (Object.keys(storefrontRoutes.routes).length !== 18) {
   throw new Error('The public storefront route manifest must match the explicit static route allowlist.');
 }
 for (const routePath of [
   '/products', '/products/brands', '/parts', '/schematics', '/catalogues', '/repairs', '/repairs/start',
-  '/repairs/packages', '/help', '/calculators', '/shipping-policy', '/returns',
+  '/repairs/packages', '/help', '/help/guides', '/help/guides/automatic-taper-setup', '/help/guides/find-a-replacement-part', '/calculators', '/shipping-policy', '/returns',
   '/return-policy', '/policies', '/contact',
 ]) {
   const route = storefrontRoutes.routes[routePath];
@@ -216,7 +216,9 @@ for (const routePath of [
     throw new Error(`Server-rendered route content exceeds its bounded section/link counts: ${routePath}`);
   }
   for (const link of route.links) {
-    if (!link || typeof link.label !== 'string' || !/^\/(?!\/)[a-zA-Z0-9/_-]*$/.test(link.href) || link.href.includes('..')) {
+    const safeInternal = typeof link?.href === 'string' && /^\/(?!\/)[a-zA-Z0-9/_-]*(?:\?[a-zA-Z0-9=_&-]+)?$/.test(link.href) && !link.href.includes('..');
+    const safeManufacturer = typeof link?.href === 'string' && /^https:\/\/tapetech\.com\/(?:wp-content\/uploads\/2022\/06\/07TT_SCH\.pdf)$/.test(link.href);
+    if (!link || typeof link.label !== 'string' || (!safeInternal && !safeManufacturer)) {
       throw new Error(`Server-rendered route contains an unsafe internal link: ${routePath}`);
     }
   }
@@ -257,7 +259,7 @@ if (appEnv === 'production') {
   for (const routeRule of [
     'RewriteRule ^products/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
     'RewriteRule ^products/brands/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
-    'RewriteRule ^(parts|schematics|help|calculators|shipping-policy|returns|return-policy|policies|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
+    'RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
     'RewriteRule ^catalogues/[^/]+/?$ index.html [QSA,L]',
     'RewriteRule ^products/brands/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
     'RewriteRule ^products/brands/([^/]+)/categories/([^/]+)/?$ index.html [QSA,L]',

@@ -125,18 +125,67 @@
     },
     "/help": {
       "title": "Help Center",
-      "description": "Answers about tool sets, shipping, orders, repair services, warranties, maintenance, parts, and accounts.",
+      "description": "Practical help with drywall tool sets, parts and schematics, orders, shipping, returns, repairs, and tool care.",
       "heading": "Drywall Toolbox Help Center",
-      "intro": "Find guidance for product selection, replacement parts, shipping, orders, returns, repairs, and customer accounts. Use the help topics to find the right next step for your question.",
+      "intro": "Find practical answers for drywall finishing tools, replacement parts, shipping, orders, returns, repairs, and tool care. Search a question or choose a topic to find your next step.",
       "sections": [
-        { "heading": "Product and parts questions", "text": "Review product details and schematics to identify tools and replacement parts. Confirm model and fitment details before ordering." },
-        { "heading": "Orders, returns, and repairs", "text": "Use the relevant order, return, or repair workflow for status and next steps. Contact the support team when you need help with a specific request." }
+        { "heading": "Choose tools and kits", "text": "Compare the listed contents and product details for each setup. Ask the support team when an item, size, or compatibility detail is unclear." },
+        { "heading": "Identify parts with schematics", "text": "Use the tool brand and model to find a schematic, then confirm the part reference and product details before ordering. Similar names or appearance alone do not establish fit." },
+        { "heading": "Orders, returns, and repairs", "text": "Use the matching order, return, or repair workflow for status and next steps. Contact the support team with your order, return, or repair details when you need help." }
       ],
       "links": [
         { "label": "Browse products", "href": "/products" },
-        { "label": "Review return information", "href": "/returns" },
-        { "label": "Compare repair packages", "href": "/repairs/packages" },
+        { "label": "Find parts with schematics", "href": "/schematics" },
+        { "label": "Start a return", "href": "/returns" },
+        { "label": "Start a repair request", "href": "/repairs/start" },
         { "label": "Contact support", "href": "/contact" }
+      ]
+    },
+    "/help/guides": {
+      "title": "Drywall Tool Guides & Resources",
+      "description": "Browse setup, maintenance, schematic, equipment, and repair resources for professional drywall tools.",
+      "heading": "Drywall Tool Guides and Resources",
+      "intro": "Find model-specific setup and maintenance guidance, browse equipment categories, and use schematics to identify tool parts.",
+      "sections": [
+        { "heading": "Browse guides by tool or topic", "text": "Search the resource library and filter by equipment, maintenance, schematics, or video resources. Confirm model-specific instructions against the guide for your tool." },
+        { "heading": "Find parts and service", "text": "Use the tool brand and model to open a schematic, review replacement part details, or compare repair service options." }
+      ],
+      "links": [
+        { "label": "Read the TapeTech 07TT setup guide", "href": "/help/guides/automatic-taper-setup" },
+        { "label": "Browse tool schematics", "href": "/schematics" },
+        { "label": "Review repair services", "href": "/repairs" },
+        { "label": "Visit the Help Center", "href": "/help" }
+      ]
+    },
+    "/help/guides/automatic-taper-setup": {
+      "title": "TapeTech 07TT Automatic Taper Setup & Operation",
+      "description": "A Drywall Toolbox setup, tape loading, compound priming, operation, and cleaning guide for automatic tapers, with verified 07TT details.",
+      "heading": "How to Use an Automatic Drywall Taper",
+      "intro": "A practical Drywall Toolbox walkthrough of preparation, tape loading, filling, priming, application, and cleanup, using the TapeTech EasyClean 07TT as the verified model example.",
+      "sections": [
+        { "heading": "Load and prime the taper", "text": "Review the specified tape width, threading direction, filling sequence, and priming instructions in the 07TT operation guide." },
+        { "heading": "Clean and maintain the tool", "text": "The manufacturer guide describes cleaning the 07TT after each use and shows the model-specific brake adjustment and care steps." }
+      ],
+      "links": [
+        { "label": "View the 07TT parts schematic", "href": "/schematics?brand=tape-tech&category=automatic-tapers&schematic=tapetech-07tt" },
+        { "label": "Request repair service", "href": "/repairs/start" },
+        { "label": "Browse more guides", "href": "/help/guides" }
+      ]
+    },
+    "/help/guides/find-a-replacement-part": {
+      "title": "How to Identify the Right Drywall Tool Part",
+      "description": "A Drywall Toolbox guide to identifying replacement parts with the exact tool model, schematic callout, and product listing.",
+      "heading": "How to Identify the Right Replacement Part",
+      "intro": "Follow the tool model, schematic callout, and part listing to verify a replacement before ordering. Ask for help if any identifier is unclear.",
+      "sections": [
+        { "heading": "Start with the exact tool model", "text": "Record the manufacturer, model, and any generation, size, or revision shown on the tool label. Similar names can refer to different equipment." },
+        { "heading": "Match the diagram to the listing", "text": "Use the matching schematic callout to find a part, then check the listing’s exact part number and model fit. Similar appearance alone does not confirm compatibility." }
+      ],
+      "links": [
+        { "label": "Browse tool schematics", "href": "/schematics" },
+        { "label": "Search replacement parts", "href": "/parts" },
+        { "label": "Contact parts support", "href": "/contact" },
+        { "label": "Browse more guides", "href": "/help/guides" }
       ]
     },
     "/calculators": {

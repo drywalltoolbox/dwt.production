@@ -249,7 +249,7 @@ ErrorDocument 511 /errors/511.html
   # the deployed storefront-public-routes.json manifest.
   RewriteRule ^products/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^products/brands/?$ wp/index.php?dtb_storefront=1 [QSA,L]
-  RewriteRule ^(parts|schematics|help|calculators|shipping-policy|returns|return-policy|policies|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
+  RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^products/brands/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^products/brands/([^/]+)/categories/([^/]+)/?$ index.html [QSA,L]
   RewriteRule ^category/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]

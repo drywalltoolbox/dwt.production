@@ -1,0 +1,301 @@
+- generic [ref=f3e2]:
+  - banner [ref=f3e3]:
+    - generic [ref=f3e4]: Free shipping on orders $50+
+    - generic [ref=f3e10]:
+      - generic "Open menu" [ref=f3e14] [cursor=pointer]:
+        - checkbox "Open menu" [ref=f3e15]
+      - link [ref=f3e16] [cursor=pointer]:
+        - /url: /
+        - img "Drywall Toolbox Logo" [ref=f3e17]
+      - generic [ref=f3e20]:
+        - button "Sign in" [ref=f3e21]
+        - button "Open cart" [ref=f3e26] [cursor=pointer]
+    - searchbox "Search for products" [ref=f3e37]
+  - main [ref=f3e38]:
+    - main [ref=f3e41]:
+      - generic [ref=f3e43]:
+        - generic [ref=f3e45]:
+          - generic [ref=f3e46]: Support & Resources
+          - heading "Help & Resource Center" [level=1] [ref=f3e47]
+          - paragraph [ref=f3e48]: Professional guides, parts diagrams, repair services, and answers for drywall tools and equipment.
+        - search [ref=f3e49]:
+          - generic [ref=f3e53]: Search help articles and guides
+          - textbox "Search help articles and guides" [ref=f3e54]:
+            - /placeholder: Search help, guides, schematics, repairs...
+          - button "Search" [ref=f3e55] [cursor=pointer]
+        - generic [ref=f3e56]:
+          - link "Shipping & Orders Track orders, shipping times, and delivery info" [ref=f3e57] [cursor=pointer]:
+            - /url: /help?category=shipping-orders
+            - generic [ref=f3e64]:
+              - strong [ref=f3e65]: Shipping & Orders
+              - generic [ref=f3e66]: Track orders, shipping times, and delivery info
+          - link "Repair Services Request service and follow repair next steps" [ref=f3e69] [cursor=pointer]:
+            - /url: /help?category=repair-services
+            - generic [ref=f3e73]:
+              - strong [ref=f3e74]: Repair Services
+              - generic [ref=f3e75]: Request service and follow repair next steps
+          - link "Warranty & Returns Returns, warranty coverage, and eligibility" [ref=f3e78] [cursor=pointer]:
+            - /url: /help?category=warranty-returns
+            - generic [ref=f3e83]:
+              - strong [ref=f3e84]: Warranty & Returns
+              - generic [ref=f3e85]: Returns, warranty coverage, and eligibility
+          - link "Parts & Schematics Find replacement parts and diagrams" [ref=f3e88] [cursor=pointer]:
+            - /url: /schematics
+            - generic [ref=f3e94]:
+              - strong [ref=f3e95]: Parts & Schematics
+              - generic [ref=f3e96]: Find replacement parts and diagrams
+          - link "Troubleshooting Find tool care guidance and repair options" [ref=f3e99] [cursor=pointer]:
+            - /url: /help?category=tool-care
+            - generic [ref=f3e104]:
+              - strong [ref=f3e105]: Troubleshooting
+              - generic [ref=f3e106]: Find tool care guidance and repair options
+          - link "Contact an Expert Get help with a tool, order, or part" [ref=f3e109] [cursor=pointer]:
+            - /url: /contact
+            - generic [ref=f3e113]:
+              - strong [ref=f3e114]: Contact an Expert
+              - generic [ref=f3e115]: Get help with a tool, order, or part
+      - region "Find help for the tools you use." [ref=f3e118]:
+        - generic [ref=f3e119]:
+          - generic [ref=f3e120]:
+            - generic [ref=f3e121]: Browse by equipment
+            - heading "Find help for the tools you use." [level=2] [ref=f3e122]
+            - paragraph [ref=f3e123]: Open an equipment category to browse products, details, and related parts.
+          - link "View all equipment" [ref=f3e124] [cursor=pointer]:
+            - /url: /products
+        - generic [ref=f3e127]:
+          - link [ref=f3e128] [cursor=pointer]:
+            - /url: /category/automatic-tapers
+            - strong [ref=f3e129]: Automatic Tapers
+          - link [ref=f3e132] [cursor=pointer]:
+            - /url: /category/flat-boxes
+            - strong [ref=f3e133]: Flat Boxes
+          - link [ref=f3e136] [cursor=pointer]:
+            - /url: /category/angle-boxes-corner-applicators
+            - strong [ref=f3e137]: Angle Boxes & Applicators
+          - link [ref=f3e140] [cursor=pointer]:
+            - /url: /category/corner-finishers
+            - strong [ref=f3e141]: Corner Finishers
+          - link [ref=f3e144] [cursor=pointer]:
+            - /url: /category/loading-pumps
+            - strong [ref=f3e145]: Pumps
+      - region "Get the next step clear." [ref=f3e148]:
+        - generic [ref=f3e149]:
+          - generic [ref=f3e150]:
+            - generic [ref=f3e151]: Guides & resources
+            - heading "Get the next step clear." [level=2] [ref=f3e152]
+            - paragraph [ref=f3e153]: Model-specific instructions, part references, and service information from Drywall Toolbox and tool manufacturers.
+          - link "Browse all guides" [ref=f3e154] [cursor=pointer]:
+            - /url: /help/guides
+        - generic [ref=f3e157]:
+          - 'link "Setup & use guide TapeTech EasyClean® 07TT: Setup & operation Load tape, fill and prime the taper, apply tape to common joints, and clean the 07TT after use. 5 min read" [ref=f3e158] [cursor=pointer]':
+            - /url: /help/guides/automatic-taper-setup
+            - generic [ref=f3e160]:
+              - generic [ref=f3e161]: Setup & use guide
+              - strong [ref=f3e164]: "TapeTech EasyClean® 07TT: Setup & operation"
+              - generic [ref=f3e165]: Load tape, fill and prime the taper, apply tape to common joints, and clean the 07TT after use.
+              - generic [ref=f3e166]: 5 min read
+          - link "Parts reference Parts diagram library Use interactive schematics to locate diagram references, then confirm the exact model and part details. Interactive library" [ref=f3e172] [cursor=pointer]:
+            - /url: /schematics
+            - generic [ref=f3e174]:
+              - generic [ref=f3e175]: Parts reference
+              - strong [ref=f3e179]: Parts diagram library
+              - generic [ref=f3e180]: Use interactive schematics to locate diagram references, then confirm the exact model and part details.
+              - generic [ref=f3e181]: Interactive library
+          - link "Equipment guide Flat boxes and finishing boxes Browse available boxes and review each listing for size, included items, and compatible handles. Browse equipment" [ref=f3e184] [cursor=pointer]:
+            - /url: /category/flat-boxes
+            - generic [ref=f3e186]:
+              - generic [ref=f3e187]: Equipment guide
+              - strong [ref=f3e190]: Flat boxes and finishing boxes
+              - generic [ref=f3e191]: Browse available boxes and review each listing for size, included items, and compatible handles.
+              - generic [ref=f3e192]: Browse equipment
+          - link "Repair support Repair service and tool diagnosis Review repair paths, inspection, estimates, and the information to prepare before you submit a request. Repair services" [ref=f3e195] [cursor=pointer]:
+            - /url: /repairs
+            - generic [ref=f3e197]:
+              - generic [ref=f3e198]: Repair support
+              - strong [ref=f3e201]: Repair service and tool diagnosis
+              - generic [ref=f3e202]: Review repair paths, inspection, estimates, and the information to prepare before you submit a request.
+              - generic [ref=f3e203]: Repair services
+      - generic [ref=f3e206]:
+        - navigation "Help topics" [ref=f3e207]:
+          - heading "Help Topics" [level=2] [ref=f3e208]
+          - generic [ref=f3e209]:
+            - button "Tool Sets & Kits" [pressed] [ref=f3e210] [cursor=pointer]
+            - button "Parts & Schematics" [ref=f3e215] [cursor=pointer]
+            - button "Shipping & Orders" [ref=f3e220] [cursor=pointer]
+            - button "Warranty & Returns" [ref=f3e227] [cursor=pointer]
+            - button "Repair Services" [ref=f3e232] [cursor=pointer]
+            - button "Tool Care & Maintenance" [ref=f3e236] [cursor=pointer]
+            - button "Account" [ref=f3e241] [cursor=pointer]
+        - generic [ref=f3e246]:
+          - generic [ref=f3e252]:
+            - heading "Tool Sets & Kits" [level=2] [ref=f3e253]
+            - paragraph [ref=f3e254]: 6 questions
+          - generic "Tool sets and kits buying guide" [ref=f3e256]:
+            - region "Start with your workflow" [ref=f3e257]:
+              - generic [ref=f3e258]:
+                - generic [ref=f3e259]: "01"
+                - generic [ref=f3e260]:
+                  - heading "Start with your workflow" [level=3] [ref=f3e261]
+                  - paragraph [ref=f3e262]: Compare the set type that matches how your crew tapes and finishes.
+              - generic [ref=f3e263]:
+                - link "Semi-automatic Semi-Automatic Tool Sets & Kits Review the listed semi-automatic configurations and check each set’s contents and fit for your work. Browse semi-automatic sets" [ref=f3e264] [cursor=pointer]:
+                  - /url: /category/semi-automatic-tool-sets-kits
+                  - generic [ref=f3e265]: Semi-automatic
+                  - heading "Semi-Automatic Tool Sets & Kits" [level=4] [ref=f3e266]
+                  - paragraph [ref=f3e267]: Review the listed semi-automatic configurations and check each set’s contents and fit for your work.
+                  - generic [ref=f3e268]: Browse semi-automatic sets
+                - link "Automatic Automatic Tool Sets & Kits Compare the listed taping, loading, flat-finishing, and corner-finishing equipment in each system. Browse automatic sets" [ref=f3e271] [cursor=pointer]:
+                  - /url: /category/automatic-tool-sets-kits
+                  - generic [ref=f3e272]: Automatic
+                  - heading "Automatic Tool Sets & Kits" [level=4] [ref=f3e273]
+                  - paragraph [ref=f3e274]: Compare the listed taping, loading, flat-finishing, and corner-finishing equipment in each system.
+                  - generic [ref=f3e275]: Browse automatic sets
+            - region "Before you choose a set" [ref=f3e278]:
+              - generic [ref=f3e279]:
+                - generic [ref=f3e280]: "02"
+                - generic [ref=f3e281]:
+                  - heading "Before you choose a set" [level=3] [ref=f3e282]
+                  - paragraph [ref=f3e283]: Use the product listing to verify the details that affect your setup.
+              - generic [ref=f3e284]:
+                - article [ref=f3e285]:
+                  - generic [ref=f3e290]:
+                    - heading "Confirm the included tools" [level=4] [ref=f3e291]
+                    - paragraph [ref=f3e292]: Use the product’s included-items list to verify tapers, pumps, boxes, corner tools, handles, cases, and adapters. Count an item as included only when the listing says so.
+                - article [ref=f3e293]:
+                  - generic [ref=f3e301]:
+                    - heading "Check working range and fit" [level=4] [ref=f3e302]
+                    - paragraph [ref=f3e303]: Compare box and corner-finisher sizes, handle lengths, and compatibility details against the work and equipment your crew already has.
+                - article [ref=f3e304]:
+                  - generic [ref=f3e310]:
+                    - heading "Review current purchase details" [level=4] [ref=f3e311]
+                    - paragraph [ref=f3e312]: Check the product page for current price, availability, warranty information, and any stated set savings before ordering.
+            - region "Common buying questions" [ref=f3e313]:
+              - generic [ref=f3e314]:
+                - generic [ref=f3e315]: "03"
+                - generic [ref=f3e316]:
+                  - heading "Common buying questions" [level=3] [ref=f3e317]
+                  - paragraph [ref=f3e318]: Quick answers to help you review the options with confidence.
+              - generic [ref=f3e319]:
+                - article [ref=f3e320]:
+                  - heading "How do I choose between semi-automatic and automatic sets?" [level=4] [ref=f3e321]
+                  - paragraph [ref=f3e325]: Start with the work your crew performs and the tools you want in the setup. Compare the listed set contents and product details for each option; exact configurations vary by product.
+                - article [ref=f3e326]:
+                  - heading "How can I confirm what a set includes?" [level=4] [ref=f3e327]
+                  - paragraph [ref=f3e331]: Use the product listing’s included-items details as the source for what comes with that set. Check the full list before ordering, and ask us if a specific tool, case, handle, or adapter is not clear.
+                - article [ref=f3e332]:
+                  - heading "What sizes and working ranges should I compare?" [level=4] [ref=f3e333]
+                  - paragraph [ref=f3e337]: Review the listed box sizes, corner-finisher sizes, and whether included handles are fixed or extendable. Confirm the range on the product details for the specific set.
+                - article [ref=f3e338]:
+                  - heading "How should I compare price and availability?" [level=4] [ref=f3e339]
+                  - paragraph [ref=f3e343]: Use the current catalog listing for price and stock status. Any set savings should be based on the price shown for that product; do not assume an additional bundle discount.
+                - article [ref=f3e344]:
+                  - heading "Where can I check warranty and compatibility details?" [level=4] [ref=f3e345]
+                  - paragraph [ref=f3e349]: Review the product details for the set and its included tools. If warranty coverage, a required adapter, or a tool’s fit with your existing equipment is unclear, contact us before ordering.
+                - article [ref=f3e350]:
+                  - heading "Can someone help me pick a setup for my crew?" [level=4] [ref=f3e351]
+                  - paragraph [ref=f3e355]: Yes. Contact us with the kind of work you do, the tools you already own, and what you want the set to help your crew accomplish. We can help you compare the listed options.
+            - complementary [ref=f3e356]:
+              - generic [ref=f3e357]:
+                - heading "Want a hand comparing options?" [level=3] [ref=f3e358]
+                - paragraph [ref=f3e359]: Tell us what your crew does and what tools you already own.
+              - link "Talk with our team" [ref=f3e360] [cursor=pointer]:
+                - /url: /contact?inquiry=product_guidance&topic=tool-sets
+        - complementary [ref=f3e363]:
+          - heading "Still need help?" [level=2] [ref=f3e367]
+          - paragraph [ref=f3e368]: Our team is here to help with orders, repairs, parts, and more.
+          - link "Contact Support" [ref=f3e369] [cursor=pointer]:
+            - /url: /contact
+          - generic [ref=f3e375]:
+            - link "612-978-1007" [ref=f3e376] [cursor=pointer]:
+              - /url: tel:+16129781007
+            - generic [ref=f3e377]: Mon–Fri 8AM–5PM EST
+          - generic [ref=f3e382]:
+            - link "dtb@drywalltoolbox.com" [ref=f3e383] [cursor=pointer]:
+              - /url: mailto:dtb@drywalltoolbox.com
+            - generic [ref=f3e384]: We typically respond within one business day.
+  - contentinfo [ref=f3e385]:
+    - generic [ref=f3e386]:
+      - generic [ref=f3e387]:
+        - region "Drywall Toolbox" [ref=f3e388]:
+          - generic [ref=f3e389]:
+            - link "Drywall Toolbox home" [ref=f3e390] [cursor=pointer]:
+              - /url: /
+              - img "Drywall Toolbox" [ref=f3e391]
+            - navigation "Social media" [ref=f3e392]:
+              - link "Instagram" [ref=f3e393] [cursor=pointer]:
+                - /url: https://www.instagram.com/drywalltoolbox
+              - link "Facebook" [ref=f3e397] [cursor=pointer]:
+                - /url: https://www.facebook.com/Drywalltoolbox/
+              - link "X" [ref=f3e400] [cursor=pointer]:
+                - /url: https://twitter.com
+        - region "Shop" [ref=f3e403]:
+          - heading "Shop" [level=2] [ref=f3e404]
+          - list [ref=f3e405]:
+            - listitem [ref=f3e406]:
+              - link "All Products" [ref=f3e407] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f3e408]:
+              - link "Shop by Brand" [ref=f3e409] [cursor=pointer]:
+                - /url: /products/brands
+            - listitem [ref=f3e410]:
+              - link "Parts" [ref=f3e411] [cursor=pointer]:
+                - /url: /parts
+        - region "Tools & Services" [ref=f3e412]:
+          - heading "Tools & Services" [level=2] [ref=f3e413]
+          - list [ref=f3e414]:
+            - listitem [ref=f3e415]:
+              - link "Schematics" [ref=f3e416] [cursor=pointer]:
+                - /url: /schematics
+            - listitem [ref=f3e417]:
+              - link "Repair Services" [ref=f3e418] [cursor=pointer]:
+                - /url: /repairs
+            - listitem [ref=f3e419]:
+              - link "Repair Packages" [ref=f3e420] [cursor=pointer]:
+                - /url: /repairs/packages
+        - region "Customer Support" [ref=f3e421]:
+          - heading "Customer Support" [level=2] [ref=f3e422]
+          - list [ref=f3e423]:
+            - listitem [ref=f3e424]:
+              - link "Help" [ref=f3e425] [cursor=pointer]:
+                - /url: /help
+            - listitem [ref=f3e426]:
+              - link "Contact Us" [ref=f3e427] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=f3e428]:
+              - link "Shipping & Returns" [ref=f3e429] [cursor=pointer]:
+                - /url: /policies
+        - region "My Account" [ref=f3e430]:
+          - heading "My Account" [level=2] [ref=f3e431]
+          - list [ref=f3e432]:
+            - listitem [ref=f3e433]:
+              - link "Sign In" [ref=f3e434] [cursor=pointer]:
+                - /url: /login
+            - listitem [ref=f3e435]:
+              - link "Account Dashboard" [ref=f3e436] [cursor=pointer]:
+                - /url: /dashboard
+            - listitem [ref=f3e437]:
+              - link "Track My Order" [ref=f3e438] [cursor=pointer]:
+                - /url: /dashboard?tab=orders
+      - generic [ref=f3e440]:
+        - paragraph [ref=f3e441]: © 2026 Drywall Toolbox. All rights reserved.
+        - navigation "Legal" [ref=f3e442]:
+          - link "Privacy" [ref=f3e443] [cursor=pointer]:
+            - /url: /privacy-policy/
+          - link "Terms" [ref=f3e444] [cursor=pointer]:
+            - /url: /terms-of-service/
+  - generic [aria-hidden]:
+    - dialog:
+      - banner:
+        - generic:
+          - heading [level=3]: Your cart
+        - generic:
+          - button
+      - generic:
+        - generic:
+          - generic:
+            - strong: Your cart is empty
+            - paragraph: Add products to get started.
+            - link:
+              - /url: /products
+              - text: Browse Products
+  - status [ref=f3e445]

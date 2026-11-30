@@ -1,10 +1,15 @@
 import { useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import { m as Motion, useReducedMotion } from 'framer-motion';
-import { ArrowRight, Box, ChevronRight, Headphones, Mail, MessageCircle, Package, Phone, Search, Settings, ShieldCheck, Star, Truck, UserRound, Wrench } from 'lucide-react';
+import { ArrowRight, Box, ChevronRight, Headphones, Mail, MessageCircle, Package, Phone, Search, Settings, ShieldCheck, Truck, UserRound, Wrench } from 'lucide-react';
 import SEOHead from '../components/shared/SEOHead';
 import Accordion from '../components/ui/Accordion';
 import ToolSetBuyingGuide from '../components/catalog/ToolSetBuyingGuide.jsx';
+import HelpResourceLibrary, { HelpEquipmentBrowser, HelpFeaturedGuides } from '../components/help/HelpResourceLibrary.jsx';
+import HelpAutomaticTaperArticle from '../components/help/HelpAutomaticTaperArticle.jsx';
+import HelpReplacementPartArticle from '../components/help/HelpReplacementPartArticle.jsx';
+import { HELP_RESOURCES } from '../data/helpResources.js';
+import automaticTapersHero from '../../../products/launch/media/categories/heroes/automatic-tapers.webp';
 import { dtbTransition, reducedTransition } from '../motion/dtbMotion.js';
 import helpBlueprint from '../assets/media/help-center-blueprint.svg';
 import '../styles/help.css';
@@ -23,27 +28,37 @@ const FAQ_CATEGORIES = [
     ],
   },
   {
+    id: 'parts-schematics',
+    label: 'Parts & Schematics',
+    questions: [
+      { q: 'Where do I start when I need a replacement part?', a: 'Start with the tool’s brand and model, then use the schematics to locate the part reference. Open the matching listing to review its part number and product details before ordering.' },
+      { q: 'How can I check whether a part fits my tool?', a: 'Match the tool model and generation, then compare the exact part number or schematic reference with the product listing. Similar names or appearances alone do not confirm fit.' },
+      { q: 'What information helps identify an unclear part?', a: 'Have the tool brand and model ready. A photo of its identification label, the schematic reference, and any number on the old part can help us narrow it down. Contact us if the model or fit is uncertain.' },
+      { q: 'What if I cannot find my tool or part in the schematics?', a: 'Contact our support team with the brand, model, and any part or schematic references you have. We can help point you to the next step.' },
+    ],
+  },
+  {
     id: 'shipping-orders',
     label: 'Shipping & Orders',
     questions: [
-      { q: 'Where do you ship?', a: 'We ship to all 50 US states and Canada. International orders outside North America are handled on a case-by-case basis — contact us before placing an international order to confirm eligibility and get a shipping quote.' },
-      { q: 'How long does order processing take?', a: 'In-stock tools and parts are typically picked, packed, and handed to the carrier within 1 business day of order placement. Orders placed before 12:00 PM CT on business days are prioritized for same-day processing.' },
-      { q: 'What shipping carriers and service levels do you offer?', a: 'We ship via UPS, FedEx, and USPS. Available service levels at checkout include Standard Ground, Expedited 2-Day, Overnight, and Saturday Delivery where available.' },
-      { q: 'Do you offer free shipping?', a: 'Orders over $75 qualify for free Standard Ground shipping to the contiguous 48 states. Alaska, Hawaii, Canada, oversized items, and freight shipments may be excluded.' },
-      { q: 'How do I track my shipment?', a: 'A tracking number is emailed when your order ships. You can also find order history and tracking in your Account Dashboard.' },
-      { q: 'Can I modify or cancel my order after it is placed?', a: 'Order modifications and cancellations can be made within 2 hours of placement if the order has not been picked. Contact us immediately with your order number.' },
+      { q: 'Where do you ship?', a: 'Available destinations and shipping methods depend on the order and options shown at checkout. International delivery, including Canada, can vary by destination. Contact us before ordering if you need to confirm a special delivery arrangement.' },
+      { q: 'How long does order processing take?', a: 'Processing and dispatch timing depends on inventory, packaging requirements, and order verification. Delivery estimates are not guaranteed dates unless confirmed for your order.' },
+      { q: 'Which shipping methods and carriers are available?', a: 'Available services and charges are shown at checkout. Carrier assignment and transit time can vary by destination, package, and service; special services such as Saturday delivery are not guaranteed.' },
+      { q: 'Do you offer free shipping?', a: 'Qualifying domestic orders of $50 or more may receive free standard shipping when the offer is available at checkout. Oversized, freight, and international shipments may have different terms.' },
+      { q: 'How do I track my shipment?', a: 'When tracking is available, it is provided after dispatch. You can also check Order History in your Account Dashboard. Tracking availability depends on the shipment.' },
+      { q: 'Can I modify or cancel my order after it is placed?', a: 'Contact support as soon as possible with your order number. A change or cancellation depends on whether processing, allocation, or shipment has begun.' },
     ],
   },
   {
     id: 'warranty-returns',
     label: 'Warranty & Returns',
     questions: [
-      { q: 'What is your standard return policy for tools and parts?', a: 'New, unused products in original, unaltered packaging may be returned within 45 days of invoice date for a refund to the original payment method. Items must be in resalable condition.' },
-      { q: 'Which items are non-returnable?', a: 'Electrical components, special-order parts, custom-configured items, final-sale products, and products that have been installed, modified, or used in the field are non-returnable.' },
-      { q: 'How do I initiate a return?', a: 'Log in to your Account Dashboard and select the order you would like to return, then choose Request Return. Returns sent without a Return ID may be refused or delayed.' },
-      { q: 'What if my order arrives damaged or incorrect?', a: 'Photograph the outer packaging and product contents immediately, then contact us within 72 hours of delivery. We will review the issue and coordinate the replacement, claim, or correction.' },
-      { q: 'Do new tools carry a manufacturer warranty?', a: 'All new tools sold by Drywall Toolbox are covered by the applicable manufacturer warranty. Warranty claims are processed through us so you do not need to contact the manufacturer separately.' },
-      { q: 'Do replacement parts carry a warranty?', a: 'OEM replacement parts carry a 90-day defect warranty from delivery. Wear items such as blades, seals, o-rings, and springs are consumables and are excluded from defect coverage unless clearly defective on arrival.' },
+      { q: 'What is your standard return policy for tools and parts?', a: 'Standard returns may be requested within 45 days of invoice date. Items must be unused, in like-new condition, and include the required original packaging and components. Eligibility is checked for each order item; damage or product problems should be submitted through the matching issue path.' },
+      { q: 'Which items are non-returnable?', a: 'Eligibility depends on the item and reason. Used or incomplete items, marked final-sale or special-order products, and partially used consumables may not qualify for a standard return. Submit a damaged, defective, or incorrect-item issue for review through the Returns Portal.' },
+      { q: 'How do I initiate a return?', a: 'Use the Returns Portal to verify your order, select the exact items, and submit the request. Wait for approval and a Return ID before shipping anything; follow the instructions provided for that request.' },
+      { q: 'What if my order arrives damaged or incorrect?', a: 'Photograph the outer packaging and contents immediately, keep them available for review, and contact us within 72 hours. We will file the carrier claim and arrange a replacement; you will not be asked to return a damaged item.' },
+      { q: 'Do new tools carry a manufacturer warranty?', a: 'Manufacturer warranty terms vary by product. Contact us with the tool and purchase details so we can help route a coverage question through the appropriate review path.' },
+      { q: 'Do replacement parts carry a warranty?', a: 'Warranty coverage depends on the product and manufacturer. Check the product details and contact us with the part number if the coverage is unclear.' },
     ],
   },
   {
@@ -51,23 +66,23 @@ const FAQ_CATEGORIES = [
     label: 'Repair Services',
     questions: [
       { q: 'How do I submit a repair request?', a: 'Go to the Repair Services page and complete the request form. You can describe your tool and issue, upload photos, and choose a service path.' },
-      { q: 'Is there a diagnostic or bench fee?', a: 'Diagnostic fees generally cover inspection and a written quote. If you approve the work, eligible diagnostic fees may be credited toward the repair cost.' },
+      { q: 'How do diagnosis and repair quotes work?', a: 'Choose the quote-first option when you want an inspection before repair work begins. The team reviews the tool and provides the proposed scope and estimate for your approval.' },
       { q: 'Who pays to ship a tool for repair?', a: 'If you ship the tool to us, you arrange and pay the carrier directly. Free local pickup/drop-off is also available. Drywall Toolbox covers return shipping after inspection and service.' },
-      { q: 'What happens if I decline the repair after the quote?', a: 'Any diagnostic fee will be shown for your approval. Drywall Toolbox covers return shipping; no additional parts or labor are charged unless you approve the work.' },
-      { q: 'How long does a typical repair take?', a: 'Most standard rebuilds complete within 5–7 business days after quote approval. Heavy-damage repairs and parts delays can extend turnaround.' },
-      { q: 'What brands do you repair?', a: 'We service major drywall finishing tool brands including TapeTech, Columbia Tools, Dura-Stilts, Platinum Drywall Tools, SurPro, USG Sheetrock Tools, and LEVEL5. Contact us if your brand is not listed.' },
-      { q: 'What warranty comes with a repair?', a: 'Repair warranties vary by service tier. Warranty coverage applies to the repaired issue and does not cover new damage, misuse, or normal wear.' },
+      { q: 'What happens if I do not approve the repair quote?', a: 'Quote-first work waits for your approval. Review the estimate and the return or shipping instructions provided for your repair request before deciding how to proceed.' },
+      { q: 'How long does a repair take?', a: 'Timing depends on the selected service, inspection, and parts availability. Review the estimate shown for the service option and any timing confirmed for your request.' },
+      { q: 'What brands do you repair?', a: 'The available brand and tool choices are shown in the repair request form. If your tool is not listed, contact us and include its brand and model so we can advise on the next step.' },
+      { q: 'What warranty comes with a repair?', a: 'Repair coverage depends on the selected service and the work completed. Review the package details and the terms confirmed with your repair before submitting.' },
     ],
   },
   {
     id: 'tool-care',
     label: 'Tool Care & Maintenance',
     questions: [
-      { q: 'How often should I service my automatic taper?', a: 'High-volume professionals should consider service every 6 months. Standard professional use is usually annual. Occasional users can often wait 18–24 months.' },
-      { q: 'What does a standard service include?', a: 'A standard service includes disassembly, cleaning, inspection, lubrication, worn-part review, calibration, and a functional test before return.' },
-      { q: 'Can I do basic maintenance myself?', a: 'Daily cleaning, taping head flushing, cable lubrication, and gate wipe-down can be done in the field. Deep drive-mechanism work should be handled professionally.' },
-      { q: 'What are the most common failure points on auto tapers?', a: 'Common issues include cable wear, cracked blades, drive wheel slippage, gooseneck pivot wear, and compound buildup in moving assemblies.' },
-      { q: 'How should I store my tools off-season?', a: 'Drain all compound, flush with warm water, dry thoroughly, apply light tool oil to metal moving parts, and store in a dry temperature-stable environment.' },
+      { q: 'How often should I service my automatic taper?', a: 'Service timing depends on the tool, its condition, and how it is used. Follow the manufacturer’s care guidance, and contact us with the model if you are unsure when it needs service.' },
+      { q: 'What does a repair service include?', a: 'The work depends on the service you select and what inspection finds. Review the package details and the proposed scope before approving quote-first work.' },
+      { q: 'Can I do basic maintenance myself?', a: 'Follow the care instructions for your specific tool. If cleaning or adjustment instructions are unclear, contact us with the tool brand and model before disassembling it.' },
+      { q: 'What if my tool is not working correctly?', a: 'Describe the symptoms and tool model in a repair request. Photos can help document the issue; the repair team can inspect the tool and advise on next steps.' },
+      { q: 'How should I store my tools off-season?', a: 'Use the storage and cleaning instructions for your tool model. If you cannot find the manufacturer’s guidance, contact us before applying cleaners or lubricants.' },
     ],
   },
   {
@@ -82,32 +97,27 @@ const FAQ_CATEGORIES = [
   },
 ];
 
-const ICONS = { 'tool-sets': Box, 'shipping-orders': Truck, 'warranty-returns': ShieldCheck, 'repair-services': Wrench, 'tool-care': Settings, account: UserRound };
+const ICONS = { 'tool-sets': Box, 'shipping-orders': Truck, 'warranty-returns': ShieldCheck, 'repair-services': Wrench, 'parts-schematics': Search, 'tool-care': Settings, account: UserRound };
 const DESCRIPTIONS = {
   'shipping-orders': 'Track orders, shipping times, and delivery info',
   'repair-services': 'Request a repair, status, and process details',
   'warranty-returns': 'Returns, warranty coverage, and eligibility',
   'tool-care': 'Keep your tools working their best.',
+  'parts-schematics': 'Identify the right schematic and verify a part before ordering.',
   account: 'Manage your orders, addresses, and account settings.',
   'tool-sets': 'Find the right setup for your crew.',
 };
-const SHORTCUTS = [
-  { title: 'Track a repair', text: 'Check your repair status', to: '/repairs/track', Icon: Truck },
-  { title: 'Shipping timelines', text: 'When will my order arrive?', to: '/shipping-policy', Icon: Package },
-  { title: 'Request a return', text: 'Start a return or exchange', to: '/returns', Icon: ArrowRight },
-  { title: 'Find replacement parts', text: 'Parts, diagrams and more', to: '/schematics', Icon: Settings },
-];
-
-export default function Help() {
+function HelpHome() {
   const reduceMotion = useReducedMotion();
   const [searchParams, setSearchParams] = useSearchParams();
   const requestedCategory = searchParams.get('category');
-  const activeCategory = FAQ_CATEGORIES.some((category) => category.id === requestedCategory) ? requestedCategory : 'account';
+  const activeCategory = FAQ_CATEGORIES.some((category) => category.id === requestedCategory) ? requestedCategory : 'tool-sets';
   const [query, setQuery] = useState('');
   const [search, setSearch] = useState('');
   const activeData = FAQ_CATEGORIES.find((category) => category.id === activeCategory);
   const ActiveIcon = ICONS[activeCategory];
   const results = search ? FAQ_CATEGORIES.flatMap((category) => category.questions.filter(({ q, a }) => `${q} ${a} ${category.label}`.toLowerCase().includes(search.toLowerCase())).map((item) => ({ ...item, category: category.label }))) : [];
+  const resourceResults = search ? HELP_RESOURCES.filter(({ title, description, type, category }) => `${title} ${description} ${type} ${category}`.toLowerCase().includes(search.toLowerCase())) : [];
   const chooseCategory = (id) => {
     const next = new URLSearchParams(searchParams);
     next.set('category', id);
@@ -119,25 +129,45 @@ export default function Help() {
   const submitSearch = (event) => { event.preventDefault(); setSearch(query.trim()); document.getElementById('help-topics')?.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' }); };
   return (
     <main className="help-page">
-      <SEOHead title="Help Center — Drywall Toolbox" description="Answers about tool sets, shipping, orders, repair services, warranties, maintenance, parts, and accounts." canonical="/help" />
+      <SEOHead title="Help Center" description="Practical help with drywall tool sets, parts and schematics, orders, shipping, returns, repairs, and tool care." canonical="/help" />
       <section className="help-hero">
         <div className="help-hero__blueprint" aria-hidden="true"><img src={helpBlueprint} alt="" /></div>
         <div className="help-container help-hero__inner">
-          <div className="help-hero__intro"><span className="help-eyebrow">Help Center</span><h1>How can we <span>help?</span></h1><p>Find answers about repair services, shipping, warranties, account management, and product support.</p></div>
-          <form className="help-search" onSubmit={submitSearch} role="search"><Search size={21} aria-hidden="true" /><label className="help-sr-only" htmlFor="help-search">Search help articles</label><input id="help-search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search help articles, orders, repairs, policies..." /><button type="submit">Search</button></form>
-          <div className="help-hero__topics">{['shipping-orders', 'repair-services', 'warranty-returns'].map((id) => { const category = FAQ_CATEGORIES.find((item) => item.id === id); const Icon = ICONS[id]; return <button className="help-hero-card" key={id} type="button" onClick={() => chooseCategory(id)}><span className="help-hero-card__icon"><Icon size={28} /></span><span><strong>{category.label}</strong><small>{DESCRIPTIONS[id]}</small></span><ChevronRight className="help-chevron" size={20} /></button>; })}</div>
+          <div className="help-hero__product" aria-hidden="true"><img src={automaticTapersHero} alt="" /></div>
+          <div className="help-hero__intro"><span className="help-eyebrow">Support & Resources</span><h1>Help & Resource <span>Center</span></h1><p>Professional guides, parts diagrams, repair services, and answers for drywall tools and equipment.</p></div>
+          <form className="help-search" onSubmit={submitSearch} role="search"><Search size={21} aria-hidden="true" /><label className="help-sr-only" htmlFor="help-search">Search help articles and guides</label><input id="help-search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search help, guides, schematics, repairs..." /><button type="submit">Search</button></form>
+          <div className="help-hero__topics">{[
+            { id: 'shipping-orders', title: 'Shipping & Orders', text: 'Track orders, shipping times, and delivery info', Icon: Truck, to: '/help?category=shipping-orders' },
+            { id: 'repair-services', title: 'Repair Services', text: 'Request service and follow repair next steps', Icon: Wrench, to: '/help?category=repair-services' },
+            { id: 'warranty-returns', title: 'Warranty & Returns', text: 'Returns, warranty coverage, and eligibility', Icon: ShieldCheck, to: '/help?category=warranty-returns' },
+            { id: 'parts-schematics', title: 'Parts & Schematics', text: 'Find replacement parts and diagrams', Icon: Package, to: '/schematics' },
+            { id: 'troubleshooting', title: 'Troubleshooting', text: 'Find tool care guidance and repair options', Icon: Settings, to: '/help?category=tool-care' },
+            { id: 'contact-expert', title: 'Contact an Expert', text: 'Get help with a tool, order, or part', Icon: Headphones, to: '/contact' },
+          ].map(({ id, title, text, Icon, to }) => <Link className="help-hero-card" key={id} to={to}><span className="help-hero-card__icon"><Icon size={25} /></span><span><strong>{title}</strong><small>{text}</small></span><ChevronRight className="help-chevron" size={20} /></Link>)}</div>
         </div>
       </section>
-      <section className="help-popular" aria-label="Popular topics"><div className="help-container help-popular__inner"><div className="help-popular__title"><Star size={30} /><span><strong>Popular topics</strong><small>Quick answers to our most common questions.</small></span></div><div className="help-popular__links">{SHORTCUTS.map(({ title, text, to, Icon }) => <Link className="help-shortcut" to={to} key={title}><span className="help-shortcut__icon"><Icon size={23} /></span><span><strong>{title}</strong><small>{text}</small></span><ChevronRight className="help-chevron" size={18} /></Link>)}</div></div></section>
+      <HelpEquipmentBrowser />
+      <HelpFeaturedGuides />
       <section id="help-topics" className="help-content help-container">
-        <nav className="help-sidebar" aria-label="Help topics"><h2>Help Topics</h2><div className="help-sidebar__items">{FAQ_CATEGORIES.map((category) => { const Icon = ICONS[category.id]; return <button key={category.id} type="button" className={category.id === activeCategory && !search ? 'is-active' : ''} aria-current={category.id === activeCategory && !search ? 'page' : undefined} onClick={() => chooseCategory(category.id)}><Icon size={21} /><span>{category.label}</span><ChevronRight size={18} className="help-sidebar__arrow" /></button>; })}</div></nav>
-        <div className="help-answers"><header className="help-answers__header"><span className="help-answers__icon">{search ? <Search size={30} /> : <ActiveIcon size={30} />}</span><div><h2>{search ? 'Search results' : activeData.label}</h2><p>{search ? `${results.length} ${results.length === 1 ? 'result' : 'results'} for “${search}”` : `${activeData.questions.length} questions`}</p></div><p className="help-answers__description">{search ? 'Search across all help topics.' : DESCRIPTIONS[activeCategory]}</p></header>
+        <nav className="help-sidebar" aria-label="Help topics"><h2>Help Topics</h2><div className="help-sidebar__items">{FAQ_CATEGORIES.map((category) => { const Icon = ICONS[category.id]; const selected = category.id === activeCategory && !search; return <button key={category.id} type="button" className={selected ? 'is-active' : ''} aria-pressed={selected} aria-controls="help-answers" onClick={() => chooseCategory(category.id)}><Icon size={21} /><span>{category.label}</span><ChevronRight size={18} className="help-sidebar__arrow" /></button>; })}</div></nav>
+        <div className="help-answers" id="help-answers"><header className="help-answers__header"><span className="help-answers__icon">{search ? <Search size={30} /> : <ActiveIcon size={30} />}</span><div><h2>{search ? 'Search results' : activeData.label}</h2><p aria-live="polite">{search ? `${results.length} ${results.length === 1 ? 'result' : 'results'} for “${search}”` : `${activeData.questions.length} questions`}</p></div><p className="help-answers__description">{search ? 'Search across all help topics.' : DESCRIPTIONS[activeCategory]}</p></header>
           <Motion.div key={search ? `search-${search}` : activeCategory} initial={{ opacity: reduceMotion ? 1 : 0, y: reduceMotion ? 0 : 8 }} animate={{ opacity: 1, y: 0 }} transition={reduceMotion ? reducedTransition : dtbTransition.standard}>
-            {search ? (results.length ? <Accordion className="help-faq" variant="cards" items={results.map((item, index) => ({ id: `search-${index}`, question: `${item.category}: ${item.q}`, answer: item.a }))} /> : <div className="help-empty"><p>No answers found. Try a different search or choose a topic.</p><button type="button" onClick={() => { setSearch(''); setQuery(''); }}>Browse help topics</button></div>) : activeCategory === 'tool-sets' ? <ToolSetBuyingGuide questions={activeData.questions} /> : <Accordion className="help-faq" variant="cards" items={activeData.questions.map((item, index) => ({ id: `${activeCategory}-${index}`, question: item.q, answer: item.a }))} />}
+            {search ? <>
+              {resourceResults.length > 0 && <div className="help-search-resources"><h3>Guides & resources</h3><div className="help-resource-grid help-resource-grid--search">{resourceResults.map((resource) => <Link className="help-search-resource" key={resource.id} to={resource.internal ? resource.href : '/help/guides'}><strong>{resource.title}</strong><span>{resource.description}</span><ArrowRight size={16} aria-hidden="true" /></Link>)}</div></div>}
+              {results.length > 0 ? <><h3 className="help-search-faq-title">Help topic answers</h3><Accordion className="help-faq" variant="cards" items={results.map((item, index) => ({ id: `search-${index}`, question: `${item.category}: ${item.q}`, answer: item.a }))} /></> : resourceResults.length === 0 && <div className="help-empty"><p>No answers or guides found. Try a different search or browse the topics below.</p><button type="button" onClick={() => { setSearch(''); setQuery(''); }}>Browse help topics</button></div>}
+            </> : activeCategory === 'tool-sets' ? <ToolSetBuyingGuide questions={activeData.questions} /> : <Accordion className="help-faq" variant="cards" items={activeData.questions.map((item, index) => ({ id: `${activeCategory}-${index}`, question: item.q, answer: item.a }))} />}
           </Motion.div>
         </div>
         <aside className="help-support"><span className="help-support__icon"><Headphones size={29} /></span><h2>Still need help?</h2><p>Our team is here to help with orders, repairs, parts, and more.</p><Link className="help-support__button" to="/contact"><MessageCircle size={20} /> Contact Support</Link><div className="help-support__contact"><Phone size={19} /><span><a href="tel:+16129781007">612-978-1007</a><small>Mon–Fri 8AM–5PM EST</small></span></div><div className="help-support__contact"><Mail size={19} /><span><a href="mailto:dtb@drywalltoolbox.com">dtb@drywalltoolbox.com</a><small>We typically respond within one business day.</small></span></div></aside>
       </section>
     </main>
   );
+}
+
+export default function Help() {
+  const { pathname } = useLocation();
+  if (pathname === '/help/guides') return <HelpResourceLibrary />;
+  if (pathname === '/help/guides/automatic-taper-setup') return <HelpAutomaticTaperArticle />;
+  if (pathname === '/help/guides/find-a-replacement-part') return <HelpReplacementPartArticle />;
+  return <HelpHome />;
 }
