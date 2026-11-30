@@ -104,9 +104,10 @@ All plugins are must-use (auto-loaded), no activation required. See `structure.m
 ## DevOps & Tooling
 
 ### Deployment
-- **SiteGround Git deployment** via webhook (`scripts/deployment/siteground-git-release.sh`)
-- GitHub Actions workflows: checkout UI contract tests, release to SiteGround
-- Protected paths policy enforced during deployment
+- Backend WordPress/MU-plugin source is maintained in Git and deployed through
+  the connected MCP DTB managed-file tools with backup and read-back.
+- GitHub Actions are limited to frontend build and publication workflows; they
+  do not publish or deploy backend WordPress files.
 
 ### Scripts
 - **PowerShell** (`.ps1`) — catalog normalization, media sync, inventory rebuild

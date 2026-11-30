@@ -9,7 +9,7 @@
  * Architecture:
  *  - WordPress installed at /wp/ subdirectory on the server.
  *  - React SPA build output lives at the site root in /dist/ (one level above
- *    ABSPATH), deployed by GitHub Actions on every push to main.
+ *    ABSPATH), deployed by the frontend-only publication workflow.
  *  - Asset manifest at /dist/asset-manifest.json maps logical chunk names to
  *    content-hashed filenames for cache busting.
  *  - WordPress enqueues the React build assets and outputs a window.DTB_CONFIG

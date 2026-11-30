@@ -166,8 +166,9 @@ Provider nesting order in `App.jsx` (outermost first):
 
 ### Deployment Flow
 1. Build: `npm run build` → `dist/` at repo root
-2. Release: GitHub Actions triggers `siteground-git-release.sh` via webhook
-3. Protected paths policy prevents overwriting critical WP files
+2. Publish frontend output through the frontend-only GitHub Actions workflow.
+3. Deploy backend WordPress source through MCP DTB managed-file operations
+   with backup and guarded write behavior.
 
 ---
 
