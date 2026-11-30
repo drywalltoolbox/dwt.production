@@ -39,6 +39,15 @@ const LB_NAV_BTN_CLASS = 'product-image-gallery__lb-btn product-image-gallery__l
 function normalizeImageMeta(rawImage, product = {}, index = 0) {
   if (!rawImage) return null;
 
+  const getDimensions = (src) => {
+    const dimensions = product?.media?.imageDimensions?.[src]
+      || product?.image_dimensions?.[src]
+      || null;
+    const width = Number(dimensions?.width || 0);
+    const height = Number(dimensions?.height || 0);
+    return width > 0 && height > 0 ? { width, height } : {};
+  };
+
   if (typeof rawImage === 'string') {
     const src = rawImage.trim();
     if (!src || imageIdentity(src) === imageIdentity(PLACEHOLDER_IMAGE)) return null;
@@ -46,6 +55,7 @@ function normalizeImageMeta(rawImage, product = {}, index = 0) {
       src,
       srcSet: index === 0 ? (product?.image_srcset || '') : '',
       sizes: index === 0 ? (product?.image_sizes || '') : '',
+      ...getDimensions(src),
     };
   }
 
@@ -56,6 +66,8 @@ function normalizeImageMeta(rawImage, product = {}, index = 0) {
     src,
     srcSet: rawImage.srcset || rawImage.srcSet || '',
     sizes: rawImage.sizes || '',
+    width: Number(rawImage.width || getDimensions(src).width) || undefined,
+    height: Number(rawImage.height || getDimensions(src).height) || undefined,
   };
 }
 
@@ -675,6 +687,8 @@ export default function ProductImageGallery({ product, parentProduct = null }) {
               src={stableImages[activeIndex]}
               srcSet={activeMeta?.srcSet || undefined}
               sizes={activeMeta?.sizes || '(max-width: 767px) 92vw, 48vw'}
+              width={activeMeta?.width || undefined}
+              height={activeMeta?.height || undefined}
               alt={`${product?.name || 'Product'} — image ${activeIndex + 1} of ${stableImages.length}`}
               custom={direction}
               variants={galleryVariants}
@@ -826,6 +840,8 @@ export default function ProductImageGallery({ product, parentProduct = null }) {
                     src={stableImages[activeLightboxIndex]}
                     srcSet={activeLightboxMeta?.srcSet || undefined}
                     sizes={activeLightboxMeta?.sizes || '100vw'}
+                    width={activeLightboxMeta?.width || undefined}
+                    height={activeLightboxMeta?.height || undefined}
                     alt={`${product?.name || 'Product'} — image ${activeLightboxIndex + 1} of ${stableImages.length}`}
                     custom={lightbox.dir}
                     variants={slideVariants}

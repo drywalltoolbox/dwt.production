@@ -528,7 +528,7 @@ final class DTB_StorefrontRouteRenderer {
 		if ( ! is_string( $json ) ) {
 			return $html;
 		}
-		$script = '<script type="application/ld+json" data-rh="true">' . $json . '</script>';
+		$script = '<script id="dtb-product-structured-data" type="application/ld+json">' . $json . '</script>';
 		$result = preg_replace( '~</head>~i', $script . '</head>', $html, 1 );
 		return is_string( $result ) ? $result : $html;
 	}

@@ -59,7 +59,18 @@ if (typeof window !== 'undefined') {
 // The /schematics route (frontend/src/pages/SchematicsPage.jsx) owns page
 // labels and navigation directly through React state and React Router.
 installRepairPackageSelectionRuntime();
-void initializeGeminiStorefront();
+
+// The hosted Gemini widget performs multiple third-party requests. Start its
+// same-origin configuration/bootstrap after the browser has time to render
+// the route and its primary product media.
+if (typeof window !== 'undefined') {
+  const startGemini = () => { void initializeGeminiStorefront(); };
+  if ('requestIdleCallback' in window) {
+    window.requestIdleCallback(startGemini, { timeout: 3500 });
+  } else {
+    window.setTimeout(startGemini, 2500);
+  }
+}
 
 function markAppMounted() {
   if (typeof document === 'undefined') return;

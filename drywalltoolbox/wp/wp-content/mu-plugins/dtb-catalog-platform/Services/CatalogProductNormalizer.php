@@ -400,9 +400,10 @@ final class DTB_CatalogProductNormalizer {
 		$images    = $wc['images'] ?? [];
 		$first_url = '';
 		$all_urls  = [];
+		$image_dimensions = [];
 		$seen      = [];
 
-		$push_src = static function ( string $src ) use ( &$first_url, &$all_urls, &$seen ): void {
+		$push_src = static function ( string $src, int $width = 0, int $height = 0 ) use ( &$first_url, &$all_urls, &$seen, &$image_dimensions ): void {
 			$src = trim( $src );
 			if ( '' === $src ) {
 				return;
@@ -410,6 +411,9 @@ final class DTB_CatalogProductNormalizer {
 
 			$key = strtolower( rtrim( strtok( $src, '?' ) ?: $src, '/' ) );
 			if ( isset( $seen[ $key ] ) ) {
+				if ( $width > 0 && $height > 0 ) {
+					$image_dimensions[ $src ] = [ 'width' => $width, 'height' => $height ];
+				}
 				return;
 			}
 
@@ -418,11 +422,14 @@ final class DTB_CatalogProductNormalizer {
 				$first_url = $src;
 			}
 			$all_urls[] = $src;
+			if ( $width > 0 && $height > 0 ) {
+				$image_dimensions[ $src ] = [ 'width' => $width, 'height' => $height ];
+			}
 		};
 
 		if ( isset( $wc['image'] ) ) {
 			if ( is_array( $wc['image'] ) ) {
-				$push_src( (string) ( $wc['image']['src'] ?? '' ) );
+				$push_src( (string) ( $wc['image']['src'] ?? '' ), absint( $wc['image']['width'] ?? 0 ), absint( $wc['image']['height'] ?? 0 ) );
 			} elseif ( is_string( $wc['image'] ) ) {
 				$push_src( $wc['image'] );
 			}
@@ -430,7 +437,7 @@ final class DTB_CatalogProductNormalizer {
 
 		foreach ( $images as $img ) {
 			if ( is_array( $img ) ) {
-				$push_src( (string) ( $img['src'] ?? '' ) );
+				$push_src( (string) ( $img['src'] ?? '' ), absint( $img['width'] ?? 0 ), absint( $img['height'] ?? 0 ) );
 			} elseif ( is_string( $img ) ) {
 				$push_src( $img );
 			}
@@ -441,7 +448,7 @@ final class DTB_CatalogProductNormalizer {
 			return self::extract_media( $parent_wc, false, null );
 		}
 
-		return [ 'image' => $first_url, 'images' => $all_urls ];
+		return [ 'image' => $first_url, 'images' => $all_urls, 'imageDimensions' => $image_dimensions ];
 	}
 
 	/** Extract variation-specific metadata. */

@@ -397,6 +397,7 @@ export function toLegacyVariationDTO(variationDto = {}, parentDto = null) {
     stock_status: variationDto?.inventory?.stockStatus || variationDto?.stock_status || '',
     purchasable: variationDto?.inventory?.purchasable ?? variationDto?.purchasable ?? true,
     image: media?.image || variationDto?.image || parentDto?.media?.image || parentDto?.image || '',
+    image_dimensions: media?.imageDimensions || parentDto?.media?.imageDimensions || {},
     images: Array.isArray(media?.images)
       ? media.images
       : (Array.isArray(variationDto?.images)
@@ -480,6 +481,7 @@ export function toLegacyProductCardDTO(dto = {}, computed = null) {
     stock_quantity: inventory?.stockQuantity ?? null,
     purchasable: inventory?.purchasable ?? true,
     image: media?.image || dto?.image || cardProduct.image || '',
+    image_dimensions: media?.imageDimensions || {},
     images: Array.isArray(media?.images) && media.images.length > 0
       ? media.images
       : (Array.isArray(dto?.images) ? dto.images : []),

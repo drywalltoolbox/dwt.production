@@ -5,7 +5,6 @@ import { ChevronDown, ClipboardList, FileText, Ruler, Truck } from 'lucide-react
 /** Full-page PDP information only; product, variation and cart state stay upstream. */
 export default function ProductInformationAccordion({ description, features, specs, specificationsRequest = 0 }) {
   const [openKeys, setOpenKeys] = useState([]);
-  const [renderedKeys, setRenderedKeys] = useState([]);
   const [dismissedSpecsRequest, setDismissedSpecsRequest] = useState(0);
   const specificationsButtonRef = useRef(null);
   const requestedSpecsOpen = specificationsRequest > 0 && dismissedSpecsRequest !== specificationsRequest;
@@ -74,7 +73,6 @@ export default function ProductInformationAccordion({ description, features, spe
       return;
     }
 
-    setRenderedKeys((current) => current.includes(key) ? current : [...current, key]);
     setOpenKeys((current) => current.includes(key) ? current : [...current, key]);
   };
 
@@ -105,9 +103,7 @@ export default function ProductInformationAccordion({ description, features, spe
             inert={!isOpen(key)}
           >
             <div className="dtb-pdp-info-accordion__panel-clip">
-              {(renderedKeys.includes(key) || (key === 'specs' && specificationsRequest > 0)) && (
-                <div className="dtb-pdp-info-accordion__panel">{content}</div>
-              )}
+              <div className="dtb-pdp-info-accordion__panel">{content}</div>
             </div>
           </div>
         </div>

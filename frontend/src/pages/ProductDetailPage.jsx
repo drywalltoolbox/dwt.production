@@ -187,8 +187,38 @@ export default function ProductDetailPage() {
     replaceVariantInAddressBar(location, variation?.id ? Number(variation.id) : null);
   }, [location]);
 
+  const productSchema = useMemo(
+    () => product ? buildProductSchema(product, [], variations) : null,
+    [product, variations],
+  );
+
+  useEffect(() => {
+    const existing = document.getElementById('dtb-product-structured-data');
+    if (!productSchema) {
+      return undefined;
+    }
+
+    const script = existing || document.createElement('script');
+    script.id = 'dtb-product-structured-data';
+    script.type = 'application/ld+json';
+    script.textContent = JSON.stringify(productSchema);
+    if (!existing) document.head.appendChild(script);
+    return () => script.remove();
+  }, [productSchema]);
+
   if (status === 'loading' || status === 'idle') {
-    return <SEOHead noindex title="Loading product…" />;
+    return (
+      <>
+        <SEOHead noindex title="Loading product…" />
+        <div className="dtb-container dtb-container--wide dtb-pdp-loading" role="status" aria-label="Loading product details" aria-busy="true">
+          <span className="sr-only">Loading product details</span>
+          <div className="dtb-pdp-loading__gallery" aria-hidden="true" />
+          <div className="dtb-pdp-loading__summary" aria-hidden="true">
+            <i /><i /><i /><i /><i />
+          </div>
+        </div>
+      </>
+    );
   }
 
   if (status === 'error') {
@@ -255,7 +285,6 @@ export default function ProductDetailPage() {
 
   // Google expects one stable parent/variant definition on single-page variant
   // selectors; selecting a variant must not rewrite ProductGroup structured data.
-  const productSchema    = buildProductSchema(product, [], variations);
   const breadcrumbItems  = [
     { label: 'Home',       path: '/' },
     { label: 'Products',   path: '/products' },
@@ -272,7 +301,7 @@ export default function ProductDetailPage() {
         noSuffix={!!metaMap['_dtb_seo_title'] && !selectedVariation}
         noindex={seoNoindex}
         og={{ type: 'product', image: heroImage, imageAlt: effectiveProductName }}
-        schema={[productSchema, breadcrumbSchema].filter(Boolean)}
+        schema={[breadcrumbSchema].filter(Boolean)}
         links={heroImage ? [{ rel: 'preload', href: heroImage, as: 'image' }] : []}
       />
 

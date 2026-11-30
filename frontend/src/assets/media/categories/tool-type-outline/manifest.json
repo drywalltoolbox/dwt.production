@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "createdAt": "2026-11-30",
+  "style": "Transparent navy outline illustrations with restrained electric-blue detail",
+  "sourceDirectory": "products/launch/media/categories/thumbnails/",
+  "assets": [
+    {
+      "sourcePhoto": "automatic-tapers.webp",
+      "masterPng": "automatic-tapers-outline.png",
+      "optimizedWebp": "optimized/automatic-tapers-outline.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 120204
+    },
+    {
+      "sourcePhoto": "automatic-taping-tool-cases.webp",
+      "masterPng": "automatic-taping-tool-cases-outline.png",
+      "optimizedWebp": "optimized/automatic-taping-tool-cases-outline.webp",
+      "width": 640,
+      "height": 320,
+      "bytes": 77280
+    },
+    {
+      "sourcePhoto": "automatic-taping-tool-sets.webp",
+      "masterPng": "automatic-taping-tool-sets-outline.png",
+      "optimizedWebp": "optimized/automatic-taping-tool-sets-outline.webp",
+      "width": 640,
+      "height": 640,
+      "bytes": 168670
+    },
+    {
+      "sourcePhoto": "automatic-taping-tools.webp",
+      "masterPng": "automatic-taping-tools-outline.png",
+      "optimizedWebp": "optimized/automatic-taping-tools-outline.webp",
+      "width": 640,
+      "height": 320,
+      "bytes": 27880
+    },
+    {
+      "sourcePhoto": "bead-hoppers.webp",
+      "masterPng": "bead-hoppers-outline.png",
+      "optimizedWebp": "optimized/bead-hoppers-outline.webp",
+      "width": 640,
+      "height": 640,
+      "bytes": 78488
+    },
+    {
+      "sourcePhoto": "compound-applicators.webp",
+      "masterPng": "compound-applicators-outline.png",
+      "optimizedWebp": "optimized/compound-applicators-outline.webp",
+      "width": 640,
+      "height": 640,
+      "bytes": 77286
+    },
+    {
+      "sourcePhoto": "compound-tubes.webp",
+      "masterPng": "compound-tubes-outline.png",
+      "optimizedWebp": "optimized/compound-tubes-outline.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 18174
+    },
+    {
+      "sourcePhoto": "corner-applicators.webp",
+      "masterPng": "corner-applicators-outline.png",
+      "optimizedWebp": "optimized/corner-applicators-outline.webp",
+      "width": 640,
+      "height": 640,
+      "bytes": 79542
+    },
+    {
+      "sourcePhoto": "corner-bead-rollers.webp",
+      "masterPng": "corner-bead-rollers-outline.png",
+      "optimizedWebp": "optimized/corner-bead-rollers-outline.webp",
+      "width": 640,
+      "height": 640,
+      "bytes": 63786
+    },
+    {
+      "sourcePhoto": "../heroes/corner-finishers.webp",
+      "masterPng": "corner-finishers-outline.png",
+      "optimizedWebp": "optimized/corner-finishers-outline.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 1121159,
+      "optimizedBytes": 67702
+    },
+    {
+      "sourcePhoto": "corner-flushers.webp",
+      "masterPng": "corner-flushers-outline.png",
+      "optimizedWebp": "optimized/corner-flushers-outline.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 67890
+    },
+    {
+      "sourcePhoto": "corner-rollers.webp",
+      "masterPng": "corner-rollers-outline.png",
+      "optimizedWebp": "optimized/corner-rollers-outline.webp",
+      "width": 640,
+      "height": 480,
+      "bytes": 96606
+    },
+    {
+      "sourcePhoto": "drywall-stilts.webp",
+      "masterPng": "drywall-stilts-outline.png",
+      "optimizedWebp": "optimized/drywall-stilts-outline.webp",
+      "width": 640,
+      "height": 640,
+      "bytes": 103892
+    },
+    {
+      "sourcePhoto": "finishing-box.webp",
+      "masterPng": "finishing-box-outline.png",
+      "optimizedWebp": "optimized/finishing-box-outline.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 100272
+    },
+    {
+      "sourcePhoto": "flat-boxes.webp",
+      "masterPng": "flat-boxes-outline.png",
+      "optimizedWebp": "optimized/flat-boxes-outline.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 78464
+    },
+    {
+      "sourcePhoto": "goosenecks-box-fillers-adapters.webp",
+      "masterPng": "goosenecks-box-fillers-adapters-outline.png",
+      "optimizedWebp": "optimized/goosenecks-box-fillers-adapters-outline.webp",
+      "width": 640,
+      "height": 481,
+      "bytes": 45816
+    },
+    {
+      "sourcePhoto": "handles-extensions.webp",
+      "masterPng": "handles-extensions-outline.png",
+      "optimizedWebp": "optimized/handles-extensions-outline.webp",
+      "width": 640,
+      "height": 480,
+      "bytes": 81020
+    },
+    {
+      "sourcePhoto": "loading-pumps.webp",
+      "masterPng": "loading-pumps-outline.png",
+      "optimizedWebp": "optimized/loading-pumps-outline.webp",
+      "width": 627,
+      "height": 640,
+      "bytes": 38914
+    },
+    {
+      "sourcePhoto": "mud-pans.webp",
+      "masterPng": "mud-pans-outline.png",
+      "optimizedWebp": "optimized/mud-pans-outline.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 47266
+    },
+    {
+      "sourcePhoto": "nail-spotters.webp",
+      "masterPng": "nail-spotters-outline.png",
+      "optimizedWebp": "optimized/nail-spotters-outline.webp",
+      "width": 640,
+      "height": 640,
+      "bytes": 130474
+    },
+    {
+      "sourcePhoto": "powered-compound-applicators.webp",
+      "masterPng": "powered-compound-applicators-outline.png",
+      "optimizedWebp": "optimized/powered-compound-applicators-outline.webp",
+      "width": 640,
+      "height": 640,
+      "bytes": 69858
+    },
+    {
+      "sourcePhoto": "replacement-parts.webp",
+      "masterPng": "replacement-parts-outline.png",
+      "optimizedWebp": "optimized/replacement-parts-outline.webp",
+      "width": 640,
+      "height": 640,
+      "bytes": 106464
+    },
+    {
+      "sourcePhoto": "semi-automatic-accessories.webp",
+      "masterPng": "semi-automatic-accessories-outline.png",
+      "optimizedWebp": "optimized/semi-automatic-accessories-outline.webp",
+      "width": 640,
+      "height": 640,
+      "bytes": 65310
+    },
+    {
+      "sourcePhoto": "semi-automatic-tapers.webp",
+      "masterPng": "semi-automatic-tapers-outline.png",
+      "optimizedWebp": "optimized/semi-automatic-tapers-outline.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 52534
+    },
+    {
+      "sourcePhoto": "semi-automatic-taping-tool-sets.webp",
+      "masterPng": "semi-automatic-taping-tool-sets-outline.png",
+      "optimizedWebp": "optimized/semi-automatic-taping-tool-sets-outline.webp",
+      "width": 640,
+      "height": 320,
+      "bytes": 119498
+    },
+    {
+      "sourcePhoto": "semi-automatic-tool-cases.webp",
+      "masterPng": "semi-automatic-tool-cases-outline.png",
+      "optimizedWebp": "optimized/semi-automatic-tool-cases-outline.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 98220
+    },
+    {
+      "sourcePhoto": "stilts.webp",
+      "masterPng": "stilts-outline.png",
+      "optimizedWebp": "optimized/stilts-outline.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 147192
+    }
+  ],
+  "note": "Each output is a generated visual interpretation of the corresponding category source photo. Use as decorative category artwork, not as a technical schematic or measurement reference. Existing category photos, thumbnail resolver, and storefront rendering were not changed."
+}

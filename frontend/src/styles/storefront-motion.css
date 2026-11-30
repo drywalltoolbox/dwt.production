@@ -17,7 +17,11 @@
 .dtb-page-transition {
   position: relative;
   width: 100%;
-  min-height: 100%;
+  /* Keep the document footer below the first viewport while a lazy route
+     chunk or its route data is pending. main-content already reserves the
+     shared header offset, so this fills the remaining viewport area. */
+  min-height: calc(100vh - var(--header-height, 72px));
+  min-height: calc(100dvh - var(--header-height, 72px));
 }
 
 .dtb-page-transition__content[data-route-enter='true'] {
