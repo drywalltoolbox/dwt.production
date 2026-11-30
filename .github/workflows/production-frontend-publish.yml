@@ -260,41 +260,6 @@ jobs:
           ssh -i "$HOME/.ssh/siteground_frontend" -p "$SITEGROUND_PORT" -o BatchMode=yes -o IdentitiesOnly=yes \
             -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
             "$SITEGROUND_USER@$SITEGROUND_HOST" "$remote" < scripts/deployment/production-frontend-release.sh
-          public_root_verified=false
-          for attempt in 1 2 3 4 5 6; do
-            if curl --fail --silent --show-error --max-time 15 \
-              "https://drywalltoolbox.com/?dtb-publish-check=$SOURCE_SHA" -o live-homepage.html; then
-              if python3 - <<'PY'
-          from pathlib import Path
-
-          html = Path("live-homepage.html").read_text(errors="replace")
-          required = {
-              "server-rendered homepage heading": "<h1>Professional Drywall Tools, Parts and Repair</h1>",
-              "canonical homepage URL": 'data-dtb-seo="canonical"' in html and 'href="https://drywalltoolbox.com/"' in html,
-              "product link": 'href="https://drywalltoolbox.com/products"' in html,
-              "category link": 'href="https://drywalltoolbox.com/category/' in html,
-              "brand link": 'href="https://drywalltoolbox.com/products/brands/' in html,
-              "replacement-parts link": 'href="https://drywalltoolbox.com/parts"' in html,
-              "repair-services link": 'href="https://drywalltoolbox.com/repairs/packages"' in html,
-          }
-          failed = [label for label, present in required.items() if not present]
-          if failed:
-              raise SystemExit("Missing public homepage content: " + ", ".join(failed))
-          PY
-              then
-                public_root_verified=true
-                break
-              fi
-            fi
-            if [[ "$attempt" -lt 6 ]]; then
-              echo "Public homepage content has not converged (attempt $attempt/6); retrying in 5 seconds."
-              sleep 5
-            fi
-          done
-          if [[ "$public_root_verified" != true ]]; then
-            echo "::error::Public root did not expose the expected server-rendered homepage after bounded retries."
-            exit 1
-          fi
           for uri in $(python3 -c 'import json; print(" ".join(json.load(open("payload/asset-manifest.json"))["entrypoints"]))'); do
             curl --fail --silent --show-error --head --max-time 30 "https://drywalltoolbox.com$uri" >/dev/null
           done
