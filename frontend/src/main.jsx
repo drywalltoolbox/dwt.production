@@ -65,11 +65,13 @@ installRepairPackageSelectionRuntime();
 // the route and its primary product media.
 if (typeof window !== 'undefined') {
   const startGemini = () => { void initializeGeminiStorefront(); };
-  if ('requestIdleCallback' in window) {
-    window.requestIdleCallback(startGemini, { timeout: 3500 });
-  } else {
-    window.setTimeout(startGemini, 2500);
-  }
+  window.setTimeout(() => {
+    if ('requestIdleCallback' in window) {
+      window.requestIdleCallback(startGemini, { timeout: 1500 });
+    } else {
+      startGemini();
+    }
+  }, 2500);
 }
 
 function markAppMounted() {
