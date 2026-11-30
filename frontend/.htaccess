@@ -166,8 +166,8 @@ ErrorDocument 511 /errors/511.html
   # WooCommerce order-received/thank-you endpoints must also remain in WordPress.
   RewriteRule ^checkout/order-received/([0-9]+)/?$ wp/index.php?pagename=checkout&order-received=$1 [QSA,L]
 
-  # Redirect-capable provider returns must reach WooCommerce before the React
-  # homepage rule so the native order lifecycle can verify and finalize them.
+  # Redirect-capable provider returns must reach WooCommerce before the public
+  # homepage route so the native order lifecycle can verify and finalize them.
   RewriteCond %{QUERY_STRING} (^|&)order_id=[0-9]+(&|$) [NC]
   RewriteCond %{QUERY_STRING} (^|&)key=wc_order_[^&]+(&|$) [NC]
   RewriteCond %{QUERY_STRING} (^|&)payment_intent=pi_[^&]+(&|$) [NC]
@@ -185,9 +185,8 @@ ErrorDocument 511 /errors/511.html
   RewriteCond %{QUERY_STRING} (^|&)key=wc_order_ [NC]
   RewriteRule ^checkout/?$ wp/index.php?pagename=checkout [QSA,L]
 
-  # The production homepage serves the React storefront. Keep commerce
-  # payment and order routes above this point so they never fall through
-  # to the SPA shell.
+  # Keep commerce payment and order routes above the public homepage route so
+  # they never fall through to the SPA shell.
   # Prevent SiteGround/nginx and browser caching on admin/auth and
   # customer/session-owned surfaces. A WooCommerce/login cookie should not
   # disable caching for public static assets; their contents are identical for
@@ -203,7 +202,12 @@ ErrorDocument 511 /errors/511.html
     </If>
   </IfModule>
 
-  # Force homepage to the static React landing page after API fallbacks.
+  # Render the public homepage through WordPress so crawlers receive useful
+  # content and canonical catalog links before React hydrates the page.
+  RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+  RewriteRule ^$ wp/index.php?dtb_storefront=1 [QSA,L]
+
+  # Preserve the static shell for non-read requests at the root.
   RewriteRule ^$ index.html [L]
 
 

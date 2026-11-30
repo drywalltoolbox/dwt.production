@@ -47,7 +47,7 @@ jobs:
         run: |
           set -euo pipefail
           root=dist
-          for file in index.html .htaccess asset-manifest.json robots.txt site.webmanifest; do
+          for file in index.html .htaccess asset-manifest.json storefront-public-routes.json robots.txt site.webmanifest; do
             test -s "$root/$file" || { echo "::error::Missing or empty $file"; exit 2; }
           done
           test ! -e "$root/storefront.html" || { echo "::error::Duplicate storefront shell"; exit 2; }
@@ -73,9 +73,13 @@ jobs:
               assert (root / uri.lstrip("/")).is_file(), f"Missing emitted entrypoint: {uri}"
           html = (root / "index.html").read_text()
           rules = (root / ".htaccess").read_text()
+          route_manifest = json.loads((root / "storefront-public-routes.json").read_text())
+          home_links = {item.get("href") for item in route_manifest["routes"]["/"].get("links", []) if isinstance(item, dict)}
+          assert {"/products", "/parts", "/schematics", "/repairs/packages", "/repairs/start"} <= home_links, "Homepage initial HTML is missing catalog and service links"
           assert "/staging/" not in html, "Staging base path found in production shell"
           assert 'X-Robots-Tag "noindex, nofollow"' not in rules, "Production root has noindex rules"
-          assert "RewriteRule ^$ index.html [L]" in rules, "Production root route missing"
+          assert "RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$\n  RewriteRule ^$ wp/index.php?dtb_storefront=1 [QSA,L]" in rules, "Homepage does not use the server-rendered public route"
+          assert "RewriteRule ^$ index.html [L]" in rules, "Non-GET root fallback is missing"
           assert "RewriteRule ^(parts|schematics|help|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|preview/technical-specifications|cart|contact|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ index.html [QSA,L]" in rules, "Explicit storefront routes missing"
           assert "RewriteRule ^ index.html [QSA,L]" not in rules, "Retired storefront catch-all found"
           assert "RewriteRule ^products/([a-zA-Z0-9_-]+)(/variations/[0-9]+)?/?$ wp/index.php [QSA,L]" in rules, "Canonical product route missing"

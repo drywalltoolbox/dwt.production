@@ -1,6 +1,23 @@
 {
   "version": 1,
   "routes": {
+    "/": {
+      "title": "Drywall Toolbox",
+      "description": "Shop professional drywall tools and replacement parts. Browse tool schematics and explore repair services from Drywall Toolbox.",
+      "heading": "Professional Drywall Tools, Parts and Repair",
+      "intro": "Shop professional drywall tools and replacement parts, browse tools by category or manufacturer, and find service options for the equipment you use on the job.",
+      "sections": [
+        { "heading": "Tools for drywall finishing", "text": "Browse professional taping and finishing equipment by product, category, or manufacturer." },
+        { "heading": "Parts and service for your tools", "text": "Find replacement parts with product details and schematics, or review repair packages for your tool." }
+      ],
+      "links": [
+        { "label": "Shop all drywall tools", "href": "/products" },
+        { "label": "Browse replacement parts", "href": "/parts" },
+        { "label": "Browse tool schematics", "href": "/schematics" },
+        { "label": "Explore repair services", "href": "/repairs/packages" },
+        { "label": "Start a repair request", "href": "/repairs/start" }
+      ]
+    },
     "/products": {
       "title": "Products",
       "description": "Shop professional drywall tools, taping and finishing equipment, and replacement parts from leading brands.",

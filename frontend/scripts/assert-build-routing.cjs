@@ -197,11 +197,11 @@ const storefrontRoutes = JSON.parse(fs.readFileSync(storefrontRoutesPath, 'utf8'
 if (storefrontRoutes.version !== 1 || !storefrontRoutes.routes || typeof storefrontRoutes.routes !== 'object') {
   throw new Error('The public storefront route manifest has an unsupported shape.');
 }
-if (Object.keys(storefrontRoutes.routes).length !== 18) {
-  throw new Error('The public storefront route manifest must match the explicit static route allowlist.');
+if (Object.keys(storefrontRoutes.routes).length !== 19) {
+  throw new Error('The public storefront route manifest is missing registered server-rendered routes.');
 }
 for (const routePath of [
-  '/products', '/products/brands', '/parts', '/schematics', '/catalogues', '/repairs', '/repairs/start',
+  '/', '/products', '/products/brands', '/parts', '/schematics', '/catalogues', '/repairs', '/repairs/start',
   '/repairs/packages', '/help', '/help/guides', '/help/guides/automatic-taper-setup', '/help/guides/find-a-replacement-part', '/calculators', '/shipping-policy', '/returns',
   '/return-policy', '/policies', '/contact',
 ]) {
@@ -221,6 +221,12 @@ for (const routePath of [
     if (!link || typeof link.label !== 'string' || (!safeInternal && !safeManufacturer)) {
       throw new Error(`Server-rendered route contains an unsafe internal link: ${routePath}`);
     }
+  }
+}
+const homepageLinks = new Set(storefrontRoutes.routes['/'].links.map((link) => link.href));
+for (const routePath of ['/products', '/parts', '/schematics', '/repairs/packages', '/repairs/start']) {
+  if (!homepageLinks.has(routePath)) {
+    throw new Error(`The server-rendered homepage is missing an ordinary link to ${routePath}.`);
   }
 }
 const llmsText = fs.readFileSync(llmsPath, 'utf8');
@@ -246,8 +252,10 @@ if (appEnv === 'production') {
   if (!emitted.includes('Header always set Strict-Transport-Security "max-age=31536000"')) {
     throw new Error('Production routing must emit the configured HSTS response header.');
   }
-  if (!/^\s*RewriteRule \^\$ index\.html \[L\]$/m.test(emitted)) {
-    throw new Error('Production / must serve the React storefront from index.html.');
+  const homepageServerRule = 'RewriteRule ^$ wp/index.php?dtb_storefront=1 [QSA,L]';
+  const homepageFallbackRule = 'RewriteRule ^$ index.html [L]';
+  if (!emitted.includes(homepageServerRule) || !emitted.includes(homepageFallbackRule)) {
+    throw new Error('Production / must render through the WordPress SEO route and retain the non-GET shell fallback.');
   }
   const unknownAssetGuard = 'RewriteRule ^ - [R=404,L]';
   if (/^\s*RewriteRule \^ (?:index\.html|wp\/index\.php) \[QSA,L\]$/m.test(emitted)) {
@@ -255,6 +263,10 @@ if (appEnv === 'production') {
   }
   if (emitted.indexOf(unknownAssetGuard) < 0) {
     throw new Error('Missing static assets must return 404 before explicit storefront routes.');
+  }
+  const existingFileDirectoryShortcut = 'RewriteCond %{REQUEST_FILENAME} -f [OR]';
+  if (emitted.indexOf(existingFileDirectoryShortcut) < 0 || emitted.indexOf(homepageServerRule) > emitted.indexOf(existingFileDirectoryShortcut)) {
+    throw new Error('The homepage SEO route must run before the existing-directory/static-asset guard.');
   }
   for (const routeRule of [
     'RewriteRule ^products/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
@@ -282,18 +294,24 @@ const providerReturnCondition = 'RewriteCond %{QUERY_STRING} (^|&)payment_intent
 const providerReturnTarget = appEnv === 'staging'
   ? 'RewriteRule ^$ /wp/index.php [QSA,L]'
   : 'RewriteRule ^$ wp/index.php [QSA,L]';
+const homepageRouteRule = appEnv === 'production'
+  ? 'RewriteRule ^$ wp/index.php?dtb_storefront=1 [QSA,L]'
+  : 'RewriteRule ^$ index.html [L]';
 const homepageRule = 'RewriteRule ^$ index.html [L]';
 const providerReturnPosition = emitted.indexOf(providerReturnCondition);
 const providerReturnTargetPosition = emitted.indexOf(providerReturnTarget, providerReturnPosition);
+const homepageRoutePosition = emitted.indexOf(homepageRouteRule);
 const homepagePosition = emitted.indexOf(homepageRule);
 
 if (
   providerReturnPosition < 0 ||
   providerReturnTargetPosition < providerReturnPosition ||
+  homepageRoutePosition < 0 ||
+  providerReturnTargetPosition > homepageRoutePosition ||
   homepagePosition < 0 ||
-  providerReturnTargetPosition > homepagePosition
+  homepageRoutePosition > homepagePosition
 ) {
-  throw new Error('WooPayments intent returns must reach WordPress before the SPA homepage rule.');
+  throw new Error('WooPayments intent returns must reach WordPress before the public homepage renderer and its static fallback.');
 }
 
 const orderReceivedCondition = 'RewriteCond %{QUERY_STRING} (^|&)order-received=[0-9]+(&|$) [NC]';
