@@ -68,7 +68,7 @@ Only published WooCommerce products intended for indexing are included. Products
 - the product is assigned the WooCommerce `exclude-from-search` visibility term;
 - the DTB product SEO flag `_dtb_seo_noindex` is enabled.
 
-Variations are not emitted as independent URLs; the canonical parent product route remains authoritative. Only `/products/{slug}` is a product-page route. Legacy `/product/{slug}` requests receive a permanent redirect to the canonical `/products/{slug}` URL; those redirect-only paths are never emitted in the sitemap. Variation selection stays on the canonical parent URL as query state.
+Variations are not emitted as independent URLs; the canonical parent product route remains authoritative. Only no-slash `/products/{slug}` URLs are product-page routes. Trailing-slash product detail URLs permanently redirect to the no-slash form. Legacy `/product/{slug}` requests permanently redirect to `/products/{slug}`, and old `/products/{slug}/variations/{id}` links redirect to the canonical parent URL with `?variant={id}` after the published variation is confirmed to belong to that parent. Redirect-only paths are never emitted in the sitemap. Variation selection stays on the canonical parent URL as query state.
 
 Product sitemap cache invalidation is already tied to `save_post_product`, so changes to the DTB noindex field advance the sitemap generation with the rest of the product mutation.
 
@@ -192,7 +192,7 @@ The following route families are deliberately outside the sitemap contract even 
 
 - brand/category faceted intersections such as `/products/brands/{brand}/categories/{category}` until they have an explicit canonical/indexability contract;
 - variation routes and `?variant=` states;
-- legacy `/product/{slug}` requests, which redirect to the canonical `/products/{slug}/` route and are never sitemap entries;
+- legacy `/product/{slug}` requests and `/products/{slug}/variations/{id}` links, which redirect to canonical product URLs and are never sitemap entries;
 - repair, return, support, order, and tracking status URLs;
 - cart and checkout routes;
 - login, registration, password reset, dashboard, account, settings, rewards, and redirect aliases;

@@ -151,9 +151,17 @@ if (appEnv === 'production') {
   }
   const legacyProductRedirect = 'RewriteRule ^product/([^/]+)/?$ /products/$1 [R=301,L]';
   const redirectPosition = emitted.indexOf(legacyProductRedirect);
-  const canonicalRoutePosition = emitted.indexOf('RewriteRule ^products/([a-zA-Z0-9_-]+)');
+  const canonicalRoutePosition = emitted.indexOf('RewriteRule ^products/([a-zA-Z0-9_-]+)$ wp/index.php [QSA,L]');
+  const slashRedirect = 'RewriteRule ^products/([a-zA-Z0-9_-]+)/$ /products/$1 [R=301,L,NE]';
+  const variationAlias = 'RewriteRule ^products/([a-zA-Z0-9_-]+)/variations/([0-9]+)/?$ wp/index.php [QSA,L]';
   if (redirectPosition < 0 || canonicalRoutePosition < 0 || redirectPosition > canonicalRoutePosition) {
     throw new Error('Legacy /product/{slug} URLs must permanently redirect before canonical /products routes.');
+  }
+  if (emitted.indexOf(slashRedirect) < 0 || emitted.indexOf(slashRedirect) > canonicalRoutePosition) {
+    throw new Error('Trailing-slash product URLs must redirect before canonical product routing.');
+  }
+  if (emitted.indexOf(variationAlias) < 0 || emitted.indexOf(variationAlias) > canonicalRoutePosition) {
+    throw new Error('Legacy variation paths must be handled as redirect-only aliases before canonical product routing.');
   }
 }
 
@@ -233,7 +241,7 @@ const llmsText = fs.readFileSync(llmsPath, 'utf8');
 if (!llmsText.startsWith('# Drywall Toolbox') || !llmsText.includes('https://drywalltoolbox.com/sitemap.xml')) {
   throw new Error('The production artifact must include the public llms.txt discovery file.');
 }
-for (const retiredPath of ['/all-products', '/product-category/', '/product/', '/faq', '/orders', '/rewards', '/account-settings', '/addresses', '/notifications']) {
+for (const retiredPath of ['/all-products', '/product-category/', '/product/', '/products/:slug/variations/', '/faq', '/orders', '/rewards', '/account-settings', '/addresses', '/notifications']) {
   if (appSource.includes(retiredPath)) {
     throw new Error(`The React router still references retired route ${retiredPath}.`);
   }
@@ -276,7 +284,9 @@ if (appEnv === 'production') {
     'RewriteRule ^products/brands/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
     'RewriteRule ^products/brands/([^/]+)/categories/([^/]+)/?$ index.html [QSA,L]',
     'RewriteRule ^category/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
-    'RewriteRule ^products/([a-zA-Z0-9_-]+)(/variations/[0-9]+)?/?$ wp/index.php [QSA,L]',
+    'RewriteRule ^products/([a-zA-Z0-9_-]+)/variations/([0-9]+)/?$ wp/index.php [QSA,L]',
+    'RewriteRule ^products/([a-zA-Z0-9_-]+)/$ /products/$1 [R=301,L,NE]',
+    'RewriteRule ^products/([a-zA-Z0-9_-]+)$ wp/index.php [QSA,L]',
   ]) {
     if (!emitted.includes(routeRule)) {
       throw new Error(`Production explicit storefront route is missing: ${routeRule}`);
@@ -332,9 +342,12 @@ if (appEnv === 'staging') {
   }
   for (const routeRule of [
     'RewriteRule ^products/?$ index.html [QSA,L]',
+    'RewriteRule ^products/$ /staging/products [R=301,L,NE]',
     'RewriteRule ^products/brands(/[^/]+(/categories/[^/]+)?)?/?$ index.html [QSA,L]',
     'RewriteRule ^(category/[^/]+|repairs(/(start|packages|track|status/[^/]+))?|returns/status/[^/]+|checkout/(complete|payment-failed|payment-cancelled)|order/[0-9]+|order-tracking/[^/]+|support/status/[^/]+|dashboard/repairs/[^/]+|error/[^/]+)/?$ index.html [QSA,L]',
-    'RewriteRule ^products/([a-zA-Z0-9_-]+)(/variations/[0-9]+)?/?$ /wp/index.php [QSA,L]',
+    'RewriteRule ^products/([a-zA-Z0-9_-]+)/variations/([0-9]+)/?$ /wp/index.php [QSA,L]',
+    'RewriteRule ^products/([a-zA-Z0-9_-]+)/$ /staging/products/$1 [R=301,L,NE]',
+    'RewriteRule ^products/([a-zA-Z0-9_-]+)$ /wp/index.php [QSA,L]',
   ]) {
     if (!emitted.includes(routeRule)) {
       throw new Error(`Staging explicit storefront route is missing: ${routeRule}`);

@@ -80,9 +80,8 @@ function replaceVariantInAddressBar(location, variationId) {
   const currentPath = window.location.pathname || location.pathname;
   const currentSearch = window.location.search || location.search || '';
   const currentHash = window.location.hash || location.hash || '';
-  const productPath = currentPath.replace(/\/variations\/[^/]+\/?$/, '');
   const nextSearch = buildVariantSearch(currentSearch, variationId ?? null);
-  const nextUrl = `${productPath}${nextSearch}${currentHash}`;
+  const nextUrl = `${currentPath}${nextSearch}${currentHash}`;
   const currentUrl = `${currentPath}${currentSearch}${currentHash}`;
 
   if (nextUrl !== currentUrl) {
@@ -91,21 +90,17 @@ function replaceVariantInAddressBar(location, variationId) {
 }
 
 export default function ProductDetailPage() {
-  const { slug, variationId } = useParams();
+  const { slug } = useParams();
   const location = useLocation();
   const navigate  = useNavigate();
   const { addToCart } = useCart();
-  const legacyPathVariantId = Number.isFinite(parseInt(variationId || '', 10)) ? parseInt(variationId, 10) : null;
 
   const [toast, setToast] = useState(null);
   const [locallySelectedVariation, setLocallySelectedVariation] = useState(null);
 
   const { product, variations, relatedProducts, familyRelatedProducts, categoryRelatedProducts, brandRelatedProducts, relatedProductsByVariation, computed, status, error } = useCatalogProductDetail(slug);
 
-  const urlVariantId = useMemo(
-    () => legacyPathVariantId ?? getVariantParam(location.search),
-    [legacyPathVariantId, location.search]
-  );
+  const urlVariantId = useMemo(() => getVariantParam(location.search), [location.search]);
 
   const resolvedInitialVariation = useMemo(
     () => resolveInitialVariation(urlVariantId, variations),
@@ -157,21 +152,6 @@ export default function ProductDetailPage() {
     ? (selectedVariation?.sku || product?.sku || '')
     : '';
   const { products: compatibleTools } = useCompatibleTools(compatibleToolsSku);
-
-  useEffect(() => {
-    if (!slug || !variationId) return;
-    const targetSlug = product?.slug || slug;
-    const params = new URLSearchParams(location.search);
-    if (legacyPathVariantId) {
-      params.set('variant', String(legacyPathVariantId));
-    }
-    const qs = params.toString();
-    const target = `/products/${encodeURIComponent(targetSlug)}${qs ? `?${qs}` : ''}`;
-    const current = `${location.pathname}${location.search}`;
-    if (current !== target) {
-      navigate(target, { replace: true });
-    }
-  }, [legacyPathVariantId, location.pathname, location.search, navigate, product?.slug, slug, variationId]);
 
   const handleAddToCart = async (prod, qty = 1) => {
     try {
@@ -271,10 +251,7 @@ export default function ProductDetailPage() {
   const seoDesc    = metaMap['_dtb_seo_description'] || stripHtml(
     selectedVariation?.short_description || selectedVariation?.description_full || product.short_description || product.description || ''
   );
-  // Variations canonical to the parent product: without this, the
-  // /variations/<id> path would self-canonicalize through
-  // window.location.pathname, while the server-rendered document
-  // canonicalizes to the parent product URL.
+  // Variation selections use query state and canonicalize to the parent product URL.
   const seoCanon   = metaMap['_dtb_seo_canonical']
     || (selectedVariation ? `/products/${product.slug || slug}` : '');
   const seoNoindex = !!metaMap['_dtb_seo_noindex'];

@@ -8,11 +8,8 @@ import hashlib
 import json
 import shutil
 from pathlib import Path
-from urllib.parse import urlparse
 
 import fitz
-import requests
-from PIL import Image
 from pypdf import PdfReader, PdfWriter
 
 
@@ -21,7 +18,7 @@ SCHEMATICS = ROOT / "products/launch/media/schematics"
 OUT = SCHEMATICS / "partner_review_print_library"
 COLUMBIA = SCHEMATICS / "columbia_official"
 TAPETECH = SCHEMATICS / "tapetech_official"
-PLATINUM_RESOURCES = SCHEMATICS / "platinum_official_viewer_resources.json"
+PLATINUM_SOURCE = SCHEMATICS / "Platinum_Schematic_Diagrams"
 INDEX_FIELDS = [
     "brand", "title", "model_or_size_scope", "document_type", "source_url",
     "local_pdf_path", "page_count", "bytes", "sha256", "source_format", "notes",
@@ -69,6 +66,14 @@ def merge_duplicate(entries: list[dict[str, str]], brand_pdfs: dict[str, list[Pa
         entries.append(entry)
         brand_pdfs[entry["brand"]].append(OUT / entry["local_pdf_path"])
         return
+    duplicate_path = (OUT / entry["local_pdf_path"]).resolve()
+    canonical_path = (OUT / duplicate["local_pdf_path"]).resolve()
+    try:
+        duplicate_path.relative_to(OUT.resolve())
+    except ValueError as error:
+        raise RuntimeError(f"Refusing to remove duplicate outside print library: {duplicate_path}") from error
+    if duplicate_path != canonical_path and duplicate_path.is_file() and sha256(duplicate_path) == entry["sha256"]:
+        duplicate_path.unlink()
     duplicate["title"] += " / " + entry["title"]
     duplicate["model_or_size_scope"] = "; ".join(filter(None, [duplicate["model_or_size_scope"], entry["model_or_size_scope"]]))
     duplicate["source_url"] += " | " + entry["source_url"]
@@ -92,40 +97,8 @@ def build_binder(files: list[Path], target: Path, title: str) -> int:
     return page_count
 
 
-def print_pdf_from_image(image_path: Path, target: Path, title: str) -> int:
-    with Image.open(image_path) as image:
-        width_px, height_px = image.size
-        if width_px < 1200 or height_px < 900:
-            raise ValueError(f"Official diagram image is too small for print review: {image_path} {image.size}")
-        ratio = width_px / height_px
-    landscape = ratio >= 1
-    page_width, page_height = (792, 612) if landscape else (612, 792)
-    margin = 24
-    available_width = page_width - margin * 2
-    available_height = page_height - margin * 2
-    scale = min(available_width / width_px, available_height / height_px)
-    draw_width = width_px * scale
-    draw_height = height_px * scale
-    x0 = (page_width - draw_width) / 2
-    y0 = (page_height - draw_height) / 2
-
-    doc = fitz.open()
-    page = doc.new_page(width=page_width, height=page_height)
-    page.insert_image(fitz.Rect(x0, y0, x0 + draw_width, y0 + draw_height), filename=str(image_path))
-    doc.set_metadata({"title": title, "author": "Platinum Drywall Tools official schematic viewer"})
-    temp = target.with_suffix(".tmp.pdf")
-    doc.save(temp, garbage=4, deflate=True)
-    doc.close()
-    if target.exists() and target.read_bytes() != temp.read_bytes():
-        # The upstream image is the authority for generated Platinum print renditions.
-        # Updating this package-owned derived PDF is safe when the source has changed.
-        target.unlink()
-    temp.replace(target)
-    return 1
-
-
 def main() -> int:
-    if not COLUMBIA.is_dir() or not TAPETECH.is_dir() or not PLATINUM_RESOURCES.is_file():
+    if not COLUMBIA.is_dir() or not TAPETECH.is_dir() or not PLATINUM_SOURCE.is_dir():
         raise FileNotFoundError("One or more audited brand source archives are missing")
     OUT.mkdir(parents=True, exist_ok=True)
     old_index_path = OUT / "print-library-index.csv"
@@ -133,8 +106,6 @@ def main() -> int:
     if old_index_path.is_file():
         with old_index_path.open(encoding="utf-8-sig", newline="") as handle:
             old_entries = list(csv.DictReader(handle))
-    session = requests.Session()
-    session.headers.update({"User-Agent": "DTB partner review print-library builder/1.0"})
     entries: list[dict[str, str]] = []
     brand_pdfs: dict[str, list[Path]] = {"Columbia": [], "TapeTech": [], "Platinum": []}
 
@@ -204,41 +175,42 @@ def main() -> int:
             "notes": "Official product record is listed and is not marked discontinued or retired." + (" Print copy keeps source PDF pages 2-9 (parts diagrams, part legends, and wiring diagrams); front matter and technical data are omitted. Full official source PDF remains in the TapeTech archive." if item["local_filename"] == "CTPMP_SCH.pdf" else " Print copy keeps source PDF pages 2-4 (assembly/parts diagrams); pack-and-ship and field-installation instruction pages are omitted. Full official source PDF remains in the TapeTech archive." if item["local_filename"] == "MWS-TT-r5.pdf" else ""),
         })
 
-    # Platinum: the manufacturer exposes print-quality diagram images in its
-    # current viewer rather than linked PDFs. Preserve each fetched source image
-    # and make a letter-size PDF rendition without re-rendering the artwork.
-    platinum = json.loads(PLATINUM_RESOURCES.read_text(encoding="utf-8"))
-    pl_dir = OUT / "Platinum"
-    image_dir = pl_dir / "source_images"
-    for item in platinum["resources"]:
-        parsed = urlparse(item["official_image_url"])
-        cdn_url = f"https://i0.wp.com/{parsed.netloc}{parsed.path}"
-        image_response = session.get(cdn_url, params={"ssl": "1"}, timeout=90)
-        image_response.raise_for_status()
-        raw = image_response.content
-        if not raw.startswith(b"\x89PNG\r\n\x1a\n"):
-            raise ValueError(f"Platinum official image retrieval did not return PNG bytes: {cdn_url}")
-        source_name = f"{item['slug']}.png"
-        image_path = image_dir / source_name
-        image_dir.mkdir(parents=True, exist_ok=True)
-        if image_path.exists() and image_path.read_bytes() != raw:
-            image_path.write_bytes(raw)
-        elif not image_path.exists():
-            image_path.write_bytes(raw)
-        pdf_path = pl_dir / f"{item['slug']}.pdf"
-        page_count = print_pdf_from_image(image_path, pdf_path, item["title"])
-        merge_duplicate(entries, brand_pdfs, {
+    # Platinum: supplier-original PDF files in the local source-of-truth
+    # directory supersede the older generic viewer-image print renditions.
+    platinum_manifest = list(csv.DictReader((PLATINUM_SOURCE / "File manifest.csv").open(encoding="utf-8-sig", newline="")))
+    platinum_dir = OUT / "Platinum" / "Diagrams"
+    for item in platinum_manifest:
+        src = PLATINUM_SOURCE / item["ZIP path"]
+        expected_hash = item["SHA-256"]
+        if not src.is_file() or sha256(src) != expected_hash or src.stat().st_size != int(item["Bytes"]):
+            raise ValueError(f"Platinum source differs from its source-of-truth manifest: {src}")
+        relative_source = Path(item["ZIP path"])
+        dest = OUT / "Platinum" / relative_source
+        copy_immutable(src, dest)
+        page_count = len(PdfReader(str(dest), strict=False).pages)
+        if page_count != 1:
+            raise ValueError(f"Expected one supplier schematic page: {dest} has {page_count}")
+        review_note = item.get("Verification and scope", "").strip()
+        drawing = item.get("Drawing", "")
+        if drawing in ("2.5-inch corner flusher", "3.5-inch corner flusher"):
+            review_note += " This is a corner flusher drawing (25CF/35CF), not a corner finisher drawing (CF25/CF35)."
+        if drawing == "10-inch flat box - second generation":
+            review_note += " Verified second-generation flat-box source; do not extend its parts mapping to other widths without size-specific confirmation."
+        if drawing in ("2.5-inch corner flusher", "3.5-inch corner flusher"):
+            review_note += " Do not treat this as an angle-head schematic."
+        brand_pdfs["Platinum"].append(dest)
+        entries.append({
             "brand": "Platinum",
-            "title": item["title"],
-            "model_or_size_scope": item["model_scope"],
+            "title": drawing,
+            "model_or_size_scope": item.get("Category", ""),
             "document_type": "Schematic",
-            "source_url": item["official_image_url"],
-            "local_pdf_path": pdf_path.relative_to(OUT).as_posix(),
+            "source_url": item.get("Source email", ""),
+            "local_pdf_path": dest.relative_to(OUT).as_posix(),
             "page_count": str(page_count),
-            "bytes": str(pdf_path.stat().st_size),
-            "sha256": sha256(pdf_path),
-            "source_format": "Print-ready PDF generated from official current viewer image",
-            "notes": f"{item['generation_note']} Source image retained at {image_path.relative_to(OUT).as_posix()}; retrieval CDN: {cdn_url}.",
+            "bytes": str(dest.stat().st_size),
+            "sha256": sha256(dest),
+            "source_format": "Supplier-original PDF, byte-identical to local source-of-truth file",
+            "notes": f"{review_note} Source file: {relative_source.as_posix()}; original filename: {item.get('Original filename', '')}; supplier email subject: {item.get('Source email subject', '')}.",
         })
 
     index_path = OUT / "print-library-index.csv"
@@ -262,6 +234,16 @@ def main() -> int:
             raise RuntimeError(f"Refusing to remove path outside print library: {stale}") from error
         if stale.is_file():
             stale.unlink()
+    old_platinum_images = (OUT / "Platinum" / "source_images").resolve()
+    try:
+        old_platinum_images.relative_to(OUT.resolve())
+    except ValueError as error:
+        raise RuntimeError(f"Refusing to remove paths outside print library: {old_platinum_images}") from error
+    if old_platinum_images.is_dir():
+        for old_image in old_platinum_images.glob("*.png"):
+            old_image.unlink()
+        if not any(old_platinum_images.iterdir()):
+            old_platinum_images.rmdir()
     for empty_dir in (OUT / "TapeTech" / "Operation_Guides",):
         if empty_dir.is_dir() and not any(empty_dir.iterdir()):
             empty_dir.rmdir()
@@ -295,8 +277,9 @@ def main() -> int:
         f"- **Columbia:** {sum(1 for item in col_manifest if item.get('resource_type', '').strip().lower() == 'schematic')} official schematic resource records, consolidated to {summary['Columbia']['documents']} unique printable PDFs where the official bytes are identical. Manuals and guides remain in the separate official source archive and are omitted here.",
         f"- **TapeTech:** {sum(1 for item in tt_manifest if item['official_product_status'] == 'CURRENT_LISTED_SAVED')} current-listed schematic resource records, consolidated to {summary['TapeTech']['documents']} unique printable PDFs where official bytes are identical. The 90T revision variants remain separate. The 48 manufacturer-marked discontinued/retired entries and the unmatched 13TT entry are excluded. Operation and maintenance guides remain in the separate source archive and are omitted here.",
         "- The TapeTech CTPMP sheet is an 8-page print selection from official source pages 2-9: parts diagrams, part legends, and wiring diagrams. Its front matter and technical data page are omitted from the print binder; the complete source remains archived separately.",
-        "- **Platinum:** 13 diagrams returned by the current official schematic viewer, preserved as source images and print-ready PDF renditions. The official page advertises Nail Spotters (2 sizes) and Inside 90 Degree Applicator, but neither had an image record in the current viewer response, so no diagram was fabricated. The official viewer does not state generation for the angle-head diagrams; those pages are marked for partner verification before mapping.",
-        "- Platinum's viewer supplies diagram images rather than linked PDFs. Its PDF copies are print renditions of the unchanged source image, not manufacturer-supplied PDF files. The image source files are kept in `Platinum/source_images/`.",
+        f"- **Platinum:** {len(platinum_manifest)} supplier-original, one-page PDFs copied byte-for-byte from `Platinum_Schematic_Diagrams/` and checked against `File manifest.csv`. This local supplier package supersedes the earlier generic viewer-image renditions in this print library.",
+        "- Platinum verification limits are recorded in `Platinum_Schematic_Diagrams/Missing and unverified.csv`. The included flat-box sheet is specifically the verified 10-inch second-generation drawing; other widths need separate size-specific confirmation. The source package contains no angle-head schematic. The 2.5- and 3.5-inch corner-flusher PDFs are not angle-head/corner-finisher PDFs. Do not map unverified generation, width, or parts fitment from a shared family drawing.",
+        "- Read `Platinum_Schematic_Diagrams/Read first.txt` and the source package's `Missing and unverified.csv` before assigning a Platinum drawing or hotspot to a product.",
         "- `print-library-index.csv` records every included diagram, source URL, model/size scope, page count, file size, SHA-256, and source format.",
         "- This is a source review package only; no WooCommerce, storefront schematic, or hotspot mappings were changed.",
         "",
@@ -306,7 +289,7 @@ def main() -> int:
         "- TapeTech schematics: https://tapetech.com/parts-and-schematics/",
         "- TapeTech operation guides: https://tapetech.com/operation-guides/",
         "- Platinum schematics: https://platinumdrywalltools.com/schematics/",
-        "- Platinum viewer data: https://platinumdrywalltools.com/wp-json/platinum-schematics/v1/viewer",
+        "- Platinum supplier source package: `products/launch/media/schematics/Platinum_Schematic_Diagrams/` (original PDFs, source email references, manifest, and unresolved-scope audit).",
         "",
     ]
     (OUT / "README.md").write_text("\n".join(notes), encoding="utf-8")

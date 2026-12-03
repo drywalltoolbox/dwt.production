@@ -953,7 +953,7 @@ export default function ProductDetail({
   const effectiveStock = effectiveProduct.stock_status || product.stock_status || '';
   const isOutOfStock = effectiveStock === 'outofstock';
   const detailProductUrl = product?.slug
-    ? `/products/${product.slug}${selectedVariation?.id ? `/variations/${encodeURIComponent(selectedVariation.id)}` : ''}`
+    ? `/products/${product.slug}${selectedVariation?.id ? `?variant=${encodeURIComponent(selectedVariation.id)}` : ''}`
     : '';
   const needsVariation = product.is_variable && variationAttributes.length > 0;
 

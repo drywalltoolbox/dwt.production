@@ -131,11 +131,6 @@ final class DTB_StorefrontRouteRenderer {
 		if ( ! is_string( $shell ) ) {
 			self::unavailable();
 		}
-		// Backend can be deployed before the frontend shell. Keep existing
-		// product links available until the marked shell arrives.
-		if ( 0 === substr_count( $shell, 'data-dtb-route-content' ) && ! self::has_seo_markers( $shell ) ) {
-			self::send_response( $shell, strtoupper( (string) ( $_SERVER['REQUEST_METHOD'] ?? 'GET' ) ) );
-		}
 		if ( ! self::has_route_markers( $shell ) ) {
 			self::unavailable();
 		}
@@ -453,7 +448,7 @@ final class DTB_StorefrontRouteRenderer {
 						$parent = wc_get_product( $product->get_parent_id() );
 						$parent_slug = $parent instanceof WC_Product && 'publish' === $parent->get_status() ? trim( (string) $parent->get_slug() ) : '';
 						if ( '' !== $parent_slug && preg_match( '~^[a-z0-9-]+$~D', $parent_slug ) ) {
-							$product_url = home_url( '/products/' . rawurlencode( $parent_slug ) . '/variations/' . absint( $product->get_id() ) );
+							$product_url = add_query_arg( 'variant', absint( $product->get_id() ), home_url( '/products/' . rawurlencode( $parent_slug ) ) );
 						}
 					} else {
 						$product_slug = trim( (string) $product->get_slug() );

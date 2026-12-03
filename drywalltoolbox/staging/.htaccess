@@ -121,11 +121,14 @@ ErrorDocument 504 /staging/errors/504.html
   RewriteRule ^ - [R=404,L]
   # Serve only registered React storefront route shapes. Unknown paths fall
   # through to the host's 404 handler instead of receiving the SPA shell.
+  RewriteRule ^products/$ /staging/products [R=301,L,NE]
   RewriteRule ^products/?$ index.html [QSA,L]
   RewriteRule ^products/brands(/[^/]+(/categories/[^/]+)?)?/?$ index.html [QSA,L]
   # Resolve canonical product-detail routes through the shared WooCommerce
-  # catalog before serving the staging shell.
-  RewriteRule ^products/([a-zA-Z0-9_-]+)(/variations/[0-9]+)?/?$ /wp/index.php [QSA,L]
+  # catalog. Legacy variation paths are redirect-only aliases handled there.
+  RewriteRule ^products/([a-zA-Z0-9_-]+)/variations/([0-9]+)/?$ /wp/index.php [QSA,L]
+  RewriteRule ^products/([a-zA-Z0-9_-]+)/$ /staging/products/$1 [R=301,L,NE]
+  RewriteRule ^products/([a-zA-Z0-9_-]+)$ /wp/index.php [QSA,L]
   RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|preview/technical-specifications|cart|contact|catalogues|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ index.html [QSA,L]
   RewriteRule ^(category/[^/]+|repairs(/(start|packages|track|status/[^/]+))?|returns/status/[^/]+|checkout/(complete|payment-failed|payment-cancelled)|order/[0-9]+|order-tracking/[^/]+|support/status/[^/]+|dashboard/repairs/[^/]+|error/[^/]+)/?$ index.html [QSA,L]
 </IfModule>

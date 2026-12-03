@@ -256,7 +256,6 @@ function AppRoutes() {
         <Route path="/products/brands" element={productSelectorElement} />
         <Route path="/products/brands/:brandSlug" element={productSelectorElement} />
         <Route path="/products/brands/:brandSlug/categories/:categorySlug" element={productSelectorElement} />
-        <Route path="/products/:slug/variations/:variationId" element={<ProductDetailPage />} />
         <Route path="/products/:slug" element={<ProductDetailPage />} />
         <Route path="/parts" element={<Parts />} />
         <Route path="/category/:categoryPathSlug" element={<CategoryLandingPage />} />

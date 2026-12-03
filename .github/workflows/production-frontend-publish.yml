@@ -116,7 +116,10 @@ jobs:
           assert "RewriteRule ^category/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]" in rules, "Product category routes do not use server rendering"
           assert "RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]" in rules, "Public content routes do not use server rendering"
           assert "RewriteRule ^ index.html [QSA,L]" not in rules, "Retired storefront catch-all found"
-          assert "RewriteRule ^products/([a-zA-Z0-9_-]+)(/variations/[0-9]+)?/?$ wp/index.php [QSA,L]" in rules, "Canonical product route missing"
+          assert "RewriteRule ^products/([a-zA-Z0-9_-]+)/variations/([0-9]+)/?$ wp/index.php [QSA,L]" in rules, "Redirect-only product variation alias missing"
+          assert "RewriteRule ^products/$ /products [R=301,L,NE]" in rules, "Products index trailing-slash redirect missing"
+          assert "RewriteRule ^products/([a-zA-Z0-9_-]+)/$ /products/$1 [R=301,L,NE]" in rules, "Trailing-slash product redirect missing"
+          assert "RewriteRule ^products/([a-zA-Z0-9_-]+)$ wp/index.php [QSA,L]" in rules, "Canonical no-slash product route missing"
           assert "payment_intent=pi_" in rules, "WooPayments callback route missing"
           assert 'X-Robots-Tag "noindex, nofollow"' not in rules, "Production root is marked noindex"
           print(f"Validated {len(entrypoints)} root-mounted entrypoints")

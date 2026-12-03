@@ -23,7 +23,7 @@ stage_release() {
   local release="$1" version="$2" payload="$temporary/artifact-$1"
   mkdir -p "$payload/assets/js" "$payload/assets/css" "$payload/errors" "$payload/brands/Asgard/Schematics/AT01"
   printf 'React storefront %s\n' "$version" > "$payload/index.html"
-  printf 'production rewrite payment_intent=pi_\nHeader always set Strict-Transport-Security "max-age=31536000"\nRewriteRule ^$ index.html [L]\nRewriteRule ^products/?$ wp/index.php?dtb_storefront=1 [QSA,L]\nRewriteRule ^products/([a-zA-Z0-9_-]+)(/variations/[0-9]+)?/?$ wp/index.php [QSA,L]\n' > "$payload/.htaccess"
+  printf 'production rewrite payment_intent=pi_\nHeader always set Strict-Transport-Security "max-age=31536000"\nRewriteRule ^$ index.html [L]\nRewriteRule ^product/([^/]+)/?$ /products/$1 [R=301,L]\nRewriteRule ^products/$ /products [R=301,L,NE]\nRewriteRule ^products/([a-zA-Z0-9_-]+)/variations/([0-9]+)/?$ wp/index.php [QSA,L]\nRewriteRule ^products/([a-zA-Z0-9_-]+)/$ /products/$1 [R=301,L,NE]\nRewriteRule ^products/?$ wp/index.php?dtb_storefront=1 [QSA,L]\nRewriteRule ^products/([a-zA-Z0-9_-]+)$ wp/index.php [QSA,L]\n' > "$payload/.htaccess"
   printf '{"files":{}}\n' > "$payload/asset-manifest.json"
   printf '{"version":1,"routes":{}}\n' > "$payload/storefront-public-routes.json"
   printf '# Drywall Toolbox %s\n' "$version" > "$payload/llms.txt"

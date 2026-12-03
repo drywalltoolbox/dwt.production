@@ -32,11 +32,15 @@ function dtb_catalog_serve_storefront_product_route(): void {
 		$path = '/' . ltrim( substr( $path, strlen( '/staging' ) ), '/' );
 	}
 
-	if ( ! preg_match( '~^/products/(?!brands(?:/|$))([a-zA-Z0-9_-]+)(?:/variations/[0-9]+)?$~D', $path, $matches ) ) {
+	$variation_id = 0;
+	if ( preg_match( '~^/products/(?!brands(?:/|$))([a-zA-Z0-9_-]+)/variations/([0-9]+)$~D', $path, $matches ) ) {
+		$slug         = sanitize_title( $matches[1] );
+		$variation_id = absint( $matches[2] );
+	} elseif ( preg_match( '~^/products/(?!brands(?:/|$))([a-zA-Z0-9_-]+)$~D', $path, $matches ) ) {
+		$slug = sanitize_title( $matches[1] );
+	} else {
 		return;
 	}
-
-	$slug     = sanitize_title( $matches[1] );
 	$response = dtb_catalog_wc_get_response( 'wc/v3/products', [
 		'slug'    => $slug,
 		'status'  => 'publish',
@@ -57,7 +61,30 @@ function dtb_catalog_serve_storefront_product_route(): void {
 		header( 'X-Robots-Tag: noindex, nofollow' );
 		exit;
 	}
-	if ( ! $is_staging && class_exists( 'DTB_StorefrontRouteRenderer' ) ) {
+	if ( $variation_id > 0 ) {
+		$variation = function_exists( 'wc_get_product' ) ? wc_get_product( $variation_id ) : null;
+		if (
+			! $variation instanceof WC_Product_Variation
+			|| (int) $products[0]['id'] !== (int) $variation->get_parent_id()
+			|| 'publish' !== $variation->get_status()
+		) {
+			status_header( 404 );
+			header( 'Cache-Control: public, max-age=60' );
+			header( 'X-Robots-Tag: noindex, nofollow' );
+			exit;
+		}
+		$prefix = $is_staging ? '/staging' : '';
+		$target = add_query_arg( 'variant', $variation_id, home_url( $prefix . '/products/' . rawurlencode( $slug ) ) );
+		wp_safe_redirect( $target, 301, 'DTB canonical product variation route' );
+		exit;
+	}
+	if ( ! $is_staging ) {
+		if ( ! class_exists( 'DTB_StorefrontRouteRenderer' ) ) {
+			status_header( 503 );
+			header( 'Cache-Control: no-store, max-age=0' );
+			header( 'Retry-After: 60' );
+			exit;
+		}
 		DTB_StorefrontRouteRenderer::render_product( $products[0], $slug );
 	}
 
