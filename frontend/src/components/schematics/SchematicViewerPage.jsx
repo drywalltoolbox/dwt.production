@@ -193,10 +193,13 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
         const toolSlug = String(detail.id || '').startsWith(`${brandId}-`)
           ? String(detail.id).slice(brandId.length + 1)
           : detail.id;
-        const toolName = humanizeLabel(toolSlug, toolSlug);
+        const toolName = detail.title || humanizeLabel(toolSlug, toolSlug);
         const activeVariant = initialVariant
           ? variantNavigation.items.find((item) => item.id === variantNavigation.activeId)
           : null;
+        const viewerTitle = activeVariant
+          ? [`${activeVariant.variant_label} ${toolName}`.trim(), activeVariant.sku].filter(Boolean).join(' - ')
+          : `${toolName} Schematic`;
         const title = `${brandName} ${toolName}${activeVariant ? ` ${activeVariant.variant_label} (${activeVariant.sku})` : ''} Parts Diagram & Schematic`;
         const description = `View the ${brandName} ${toolName} parts diagram, identify numbered callouts, and open verified replacement parts.`;
         const canonical = `/schematics/${encodeURIComponent(brandId)}/${encodeURIComponent(toolSlug)}`;
@@ -214,7 +217,7 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
             />
             <div className="dtb-schematic-viewer__toolbar">
               <SchematicHeader
-                title={`${toolName} Schematic`}
+                title={viewerTitle}
                 brandName={brandName}
                 categoryName={humanizeLabel(detail.category?.name, detail.category?.id)}
                 onBack={() => onBack(detail.brand?.id, detail.category?.id)}

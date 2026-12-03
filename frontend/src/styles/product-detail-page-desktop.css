@@ -12,12 +12,13 @@
   box-shadow: none;
 }
 
-/* The Shopify product template uses a centered 1100px frame and 20px side
-   padding. Keep its product-page measure without changing the wider shell. */
+/* Keep the full PDP fluid within the wide content measure. The previous
+   1100px cap constrained the gallery even on large desktop viewports. */
 .product-detail-page .dtb-product-page-shell {
-  --dtb-container-max: 68.75rem;
-  width: min(100%, 68.75rem);
-  max-width: 68.75rem;
+  --dtb-container-max: 80rem;
+  box-sizing: border-box;
+  width: min(100%, 80rem);
+  max-width: 80rem;
   padding-inline: 1.25rem;
   margin-inline: auto;
 }
@@ -55,7 +56,7 @@
   width: 100%;
   min-width: 0;
   min-height: 0;
-  aspect-ratio: 1.85 / 1;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
   border: 1px solid var(--dtb-border);
   border-radius: var(--dtb-radius-md);
@@ -443,8 +444,8 @@
   }
 
   .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .product-image-gallery__main {
-    aspect-ratio: 1.85 / 1;
-    max-height: min(76svh, 54rem);
+    aspect-ratio: 1 / 1;
+    max-height: min(80svh, 54rem);
   }
 
   .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp__info-column {
@@ -471,7 +472,7 @@
   }
 
   .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .product-image-gallery__main {
-    aspect-ratio: 1.18 / 1;
+    aspect-ratio: 1 / 1;
   }
 }
 
@@ -496,7 +497,7 @@
   }
 
   .product-detail-page .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .product-image-gallery__main {
-    aspect-ratio: 1.18 / 1;
+    aspect-ratio: 1 / 1;
     border-radius: var(--dtb-radius-md);
   }
 
@@ -738,15 +739,6 @@
     width: 100%;
     height: 100%;
     background-color: transparent;
-  }
-}
-
-/* Use the available desktop canvas more effectively while keeping the
-   two-column product view readable and the gallery controls unobstructed. */
-@media (min-width: 80rem) {
-  .product-detail-page .dtb-product-page-shell {
-    width: min(calc(100% - 4rem), 80rem);
-    max-width: 80rem;
   }
 }
 

@@ -1,0 +1,21 @@
+Drawing,Catalog product SKU(s),Match status,Review note
+2.5-inch corner flusher,PT-2.5CF,Matched,Manufacturer model and size identify the 2.5-inch corner flusher.
+3.5-inch corner flusher,PT-3.5CF,Matched,Manufacturer model and size identify the 3.5-inch corner flusher.
+Corner applicator box,PT-CA8,Hold - width unverified,The family drawing does not mark width; PT-CA8 is only a candidate until 8-inch fitment is confirmed.
+2-inch and 3-inch nail spotters,PT-2NS;PT-3NS,Shared drawing - two products,The supplier and Platinum parts catalog identify one shared drawing; verify size-specific part callouts separately.
+36-inch compound tube,PT-CT36,Matched,The engineering title identifies 36 inches; do not apply this drawing to 24-inch or 42-inch variants.
+Inside 90-degree applicator,PT-ICA,Matched,Manufacturer identifies the inside Teflon applicator.
+Outside 90-degree applicator,PT-OCA,Matched,Manufacturer identifies the outside Teflon applicator.
+4-wheel inside corner applicator,PT-AICA,Matched,Manufacturer identifies the four-wheel inside applicator.
+4-inch flat applicator,PT-FA,Matched,Engineering title identifies 4 inches.
+Gooseneck,PT-GN,Matched,Manufacturer identifies the separate gooseneck attachment.
+Box filler attachment,PT-BF,Matched,Manufacturer identifies the box filler attachment.
+10-inch flat box - second generation,PT-10FB,Matched - second generation verified,This is the 10-inch second-generation flat-box drawing; do not apply to 8-inch, 12-inch, or 14-inch boxes without size-specific confirmation.
+Inside corner roller,PT-CR,Matched - standard only,This drawing identifies the standard inside corner roller; it does not establish ECO fitment.
+Outside corner roller,PT-OCR,Matched,Manufacturer identifies the outside corner roller.
+42-inch fixed flat box handle,PT-BH42,Matched - 42-inch only,The source drawing identifies 42 inches; the 34-inch and 54-inch catalog variants are not established by this drawing.
+Extendable flat box handle,PT-EBH,Matched,Manufacturer identifies the new-version extendable flat-box handle.
+50-inch corner roller handle,PT-CRH50,Matched,Manufacturer confirms 50-inch corner-roller handle application.
+50-inch corner box handle,PT-CAH50,Matched,Manufacturer confirms 50-inch corner-applicator handle application.
+50-inch angle head handle,PT-CFH50,Matched - handle only,The supplier identifies this as a corner-finisher/angle-head handle drawing; it is not an angle-head tool schematic.
+Compound loading pump,PT-CP,Matched,Manufacturer identifies the compound pump with filler; filler detail is separately mapped to PT-BF.

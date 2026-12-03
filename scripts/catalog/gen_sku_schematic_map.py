@@ -36,6 +36,27 @@ def canonical_schematic_brand(value):
     return to_kebab(value), value.strip()
 
 
+def normalize_schematic_display_title(value, brand_id):
+    """Return the catalog title without a redundant brand prefix."""
+    title = (value or "").strip()
+    prefixes = {
+        "asgard": ("Asgard",),
+        "columbia": ("Columbia Taping Tools", "Columbia"),
+        "dura-stilts": ("Dura-Stilts", "Dura Stilts"),
+        "level5": ("Level5", "Level 5"),
+        "platinum": ("Platinum Drywall Tools", "Platinum"),
+        "sur-pro": ("SurPro", "Sur-Pro"),
+        "tape-tech": ("TapeTech",),
+    }
+    for prefix in prefixes.get(brand_id, ()):
+        if title.casefold().startswith(prefix.casefold()):
+            remainder = title[len(prefix):]
+            if not remainder or remainder[0].isspace() or remainder[0] in ":|–—-":
+                title = remainder.lstrip(" \t:|–—-").strip()
+                break
+    return title
+
+
 def humanize_identifier(value):
     return " ".join(part.capitalize() for part in re.split(r"[-_]+", value) if part)
 
@@ -234,6 +255,7 @@ brand_category_votes = {}
 brand_name_votes = {}
 category_name_votes = {}
 title_votes = {}
+catalog_title_votes = {}
 with open(csv_path, encoding="utf-8-sig", newline="") as f:
     reader = csv.DictReader(f)
     for row in reader:
@@ -243,7 +265,7 @@ with open(csv_path, encoding="utf-8-sig", newline="") as f:
         sid = (row.get("schematic_id") or "").strip()
         sku = (row.get("product_sku") or "").strip()
         category = (row.get("schematic_category") or "").strip()
-        title = (row.get("product_name") or row.get("schematic_title") or "").strip()
+        title = (row.get("product_name") or "").strip()
         if not sid or not category:
             continue
         canonical_id = resolve_row_canonical_id(sid, sku)
@@ -255,7 +277,9 @@ with open(csv_path, encoding="utf-8-sig", newline="") as f:
         brand_name_votes.setdefault(canonical_id, Counter())[brand_name] += 1
         category_name_votes.setdefault(canonical_id, Counter())[category] += 1
         if title:
-            title_votes.setdefault(canonical_id, Counter())[title] += 1
+            title = normalize_schematic_display_title(title, brand_id)
+            if title:
+                title_votes.setdefault(canonical_id, Counter())[title] += 1
 
 # Catalog link metadata is the customer-facing authority whenever it exists.
 # Keep its display-name votes separate from source-folder labels; otherwise a
@@ -278,7 +302,9 @@ for entry in catalog.values():
     catalog_brand_name_votes.setdefault(canonical_id, Counter())[brand_name] += 1
     catalog_category_name_votes.setdefault(canonical_id, Counter())[category] += 1
     if title:
-        title_votes.setdefault(canonical_id, Counter())[title] += 1
+        title = normalize_schematic_display_title(title, brand_id)
+        if title:
+            catalog_title_votes.setdefault(canonical_id, Counter())[title] += 1
 
 brand_category_map = {}
 for canonical_id, votes in brand_category_votes.items():
@@ -304,7 +330,9 @@ for entry in catalog.values():
     catalog_category_name_votes.setdefault(canonical_id, Counter())[category] += 1
     title = (entry.get("title") or "").strip()
     if title:
-        title_votes.setdefault(canonical_id, Counter())[title] += 1
+        title = normalize_schematic_display_title(title, brand_id)
+        if title:
+            catalog_title_votes.setdefault(canonical_id, Counter())[title] += 1
     catalog_fallback_added += 1
 
 display_map = {}
@@ -315,11 +343,18 @@ for canonical_id, (brand_id, category_id) in brand_category_map.items():
     category_name = catalog_category_name_votes.get(canonical_id, Counter()).most_common(1)
     if not category_name:
         category_name = category_name_votes.get(canonical_id, Counter()).most_common(1)
-    title = title_votes.get(canonical_id, Counter()).most_common(1)
+    # Catalog-linked display titles are normalized customer-facing names.
+    # Asset filenames in the source CSV are provenance and must not outvote
+    # that mapping merely because the schematic has many parts rows.
+    title = catalog_title_votes.get(canonical_id, Counter()).most_common(1)
+    if not title:
+        title = title_votes.get(canonical_id, Counter()).most_common(1)
+    display_title = title[0][0] if title else humanize_identifier(canonical_id)
+    display_title = normalize_schematic_display_title(display_title, brand_id)
     display_map[canonical_id] = {
         "brand_name": brand_name[0][0] if brand_name else humanize_identifier(brand_id),
         "category_name": category_name[0][0] if category_name else humanize_identifier(category_id),
-        "title": title[0][0] if title else humanize_identifier(canonical_id),
+        "title": display_title or humanize_identifier(canonical_id),
     }
 
 print(f"[brand/category map] resolved from CSV: {len(brand_category_map) - catalog_fallback_added}, from generated.js fallback: {catalog_fallback_added}, total: {len(brand_category_map)}", file=sys.stderr)

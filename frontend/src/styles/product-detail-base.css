@@ -2060,9 +2060,9 @@
 }
 
 @media (min-width: 1025px) {
-  .dtb-product-page-shell {
-    width: min(100%, 68.75rem) !important;
-    max-width: 68.75rem !important;
+  .product-detail-page .dtb-product-page-shell {
+    width: min(100%, 80rem) !important;
+    max-width: 80rem !important;
     padding: var(--dtb-space-4) 1.25rem 56px !important;
   }
 
