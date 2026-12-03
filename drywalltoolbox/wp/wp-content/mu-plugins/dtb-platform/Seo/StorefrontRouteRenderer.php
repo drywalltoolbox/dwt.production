@@ -143,6 +143,7 @@ final class DTB_StorefrontRouteRenderer {
 		$html = self::replace_seo_tag( $html, 'description', $description, 'content' );
 		$html = self::replace_seo_tag( $html, 'robots', $noindex ? 'noindex, follow' : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1', 'content' );
 		$html = self::replace_seo_tag( $html, 'canonical', $canonical, 'href' );
+		$html = self::replace_seo_tag( $html, 'og-type', 'product', 'content' );
 		$html = self::replace_seo_tag( $html, 'og-title', $title, 'content' );
 		$html = self::replace_seo_tag( $html, 'og-description', $description, 'content' );
 		$html = self::replace_seo_tag( $html, 'og-url', $canonical, 'content' );
