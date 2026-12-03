@@ -86,7 +86,8 @@ jobs:
           assert 'X-Robots-Tag "noindex, nofollow"' not in rules, "Production root has noindex rules"
           assert "RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$\n  RewriteRule ^$ wp/index.php?dtb_storefront=1 [QSA,L]" in rules, "Homepage does not use the server-rendered public route"
           assert "RewriteRule ^$ index.html [L]" in rules, "Non-GET root fallback is missing"
-          assert "RewriteRule ^(parts|schematics|help|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|preview/technical-specifications|cart|contact|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ index.html [QSA,L]" in rules, "Explicit storefront routes missing"
+          assert "RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]" in rules, "Public server-rendered content routes missing"
+          assert "RewriteRule ^(terms-of-service|privacy-policy|preview/technical-specifications|cart|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ index.html [QSA,L]" in rules, "Explicit frontend shell routes missing"
           assert "RewriteRule ^ index.html [QSA,L]" not in rules, "Retired storefront catch-all found"
           assert "RewriteRule ^products/([a-zA-Z0-9_-]+)(/variations/[0-9]+)?/?$ wp/index.php [QSA,L]" in rules, "Canonical product route missing"
           print(f"Validated {len(entrypoints)} root-mounted entrypoints")

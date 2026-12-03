@@ -68,7 +68,7 @@ Only published WooCommerce products intended for indexing are included. Products
 - the product is assigned the WooCommerce `exclude-from-search` visibility term;
 - the DTB product SEO flag `_dtb_seo_noindex` is enabled.
 
-Variations are not emitted as independent URLs; the canonical parent product route remains authoritative. Only `/products/{slug}` is a product-page route. Legacy `/product/{slug}` requests receive a permanent redirect to `/products/{slug}/`; those redirect-only paths are never emitted in the sitemap. Variation selection stays on the canonical parent URL as query state.
+Variations are not emitted as independent URLs; the canonical parent product route remains authoritative. Only `/products/{slug}` is a product-page route. Legacy `/product/{slug}` requests receive a permanent redirect to the canonical `/products/{slug}` URL; those redirect-only paths are never emitted in the sitemap. Variation selection stays on the canonical parent URL as query state.
 
 Product sitemap cache invalidation is already tied to `save_post_product`, so changes to the DTB noindex field advance the sitemap generation with the rest of the product mutation.
 

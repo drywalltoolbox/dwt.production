@@ -16,6 +16,7 @@
  *   noindex     {boolean}         — emit noindex, follow when true
  *   links       {object[]}        — extra <link> tag objects: [{ rel, href, as, type, crossOrigin }]
  */
+import { useLayoutEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { absoluteSiteUrl, canonicalSiteUrl } from '../../utils/siteUrl.js';
 import { DTB_LOGO_BLACK_URL } from '../../utils/dtbLogoAssets.js';
@@ -113,36 +114,35 @@ export default function SEOHead({
     ? (Array.isArray(schema) ? schema : [schema]).filter(Boolean)
     : [];
 
+  useLayoutEffect(() => {
+    const setContent = (key, value) => {
+      const node = document.head.querySelector(`[data-dtb-seo="${key}"]`);
+      if (node) node.setAttribute('content', value);
+    };
+    const titleNode = document.head.querySelector('[data-dtb-seo="title"]');
+    if (titleNode) titleNode.textContent = fullTitle;
+    setContent('description', safeDesc);
+    setContent('robots', noindex || !SEARCH_INDEXING_ENABLED
+      ? 'noindex, follow'
+      : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1');
+    const canonicalNode = document.head.querySelector('[data-dtb-seo="canonical"]');
+    if (canonicalNode) canonicalNode.setAttribute('href', canonicalUrl);
+    setContent('og-type', ogType);
+    setContent('og-title', fullTitle);
+    setContent('og-description', safeDesc);
+    setContent('og-url', canonicalUrl);
+    setContent('og-site-name', SITE_NAME);
+    setContent('og-image', ogImage);
+    setContent('og-image-alt', ogImageAlt);
+    setContent('twitter-card', 'summary_large_image');
+    setContent('twitter-title', fullTitle);
+    setContent('twitter-description', safeDesc);
+    setContent('twitter-image', ogImage);
+    setContent('twitter-image-alt', ogImageAlt);
+  }, [fullTitle, safeDesc, noindex, canonicalUrl, ogType, ogImage, ogImageAlt]);
+
   return (
     <Helmet>
-      <title>{fullTitle}</title>
-      <meta name="description" content={safeDesc} />
-
-      {/* Robots */}
-      {noindex || !SEARCH_INDEXING_ENABLED
-        ? <meta name="robots" content="noindex, follow" />
-        : <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
-      }
-
-      {/* Canonical */}
-      <link rel="canonical" href={canonicalUrl} />
-
-      {/* Open Graph */}
-      <meta property="og:type"        content={ogType} />
-      <meta property="og:title"       content={fullTitle} />
-      <meta property="og:description" content={safeDesc} />
-      <meta property="og:url"         content={canonicalUrl} />
-      <meta property="og:site_name"   content={SITE_NAME} />
-      <meta property="og:image"       content={ogImage} />
-      <meta property="og:image:alt"   content={ogImageAlt} />
-
-      {/* Twitter Card */}
-      <meta name="twitter:card"        content="summary_large_image" />
-      <meta name="twitter:title"       content={fullTitle} />
-      <meta name="twitter:description" content={safeDesc} />
-      <meta name="twitter:image"       content={ogImage} />
-      <meta name="twitter:image:alt"   content={ogImageAlt} />
-
       {/* Extra link tags (preload, preconnect, etc.) */}
       {links.map((linkProps, i) => {
         const { rel, href, as: asAttr, type: typeAttr, crossOrigin, ...rest } = linkProps;
