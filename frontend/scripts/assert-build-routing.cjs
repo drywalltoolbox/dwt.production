@@ -332,9 +332,8 @@ if (appEnv === 'staging') {
   }
   for (const routeRule of [
     'RewriteRule ^products/?$ index.html [QSA,L]',
-    'RewriteRule ^products/brands/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
-    'RewriteRule ^products/brands/([^/]+)/categories/([^/]+)/?$ index.html [QSA,L]',
-    'RewriteRule ^category/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
+    'RewriteRule ^products/brands(/[^/]+(/categories/[^/]+)?)?/?$ index.html [QSA,L]',
+    'RewriteRule ^(category/[^/]+|repairs(/(start|packages|track|status/[^/]+))?|returns/status/[^/]+|checkout/(complete|payment-failed|payment-cancelled)|order/[0-9]+|order-tracking/[^/]+|support/status/[^/]+|dashboard/repairs/[^/]+|error/[^/]+)/?$ index.html [QSA,L]',
     'RewriteRule ^products/([a-zA-Z0-9_-]+)(/variations/[0-9]+)?/?$ /wp/index.php [QSA,L]',
   ]) {
     if (!emitted.includes(routeRule)) {
