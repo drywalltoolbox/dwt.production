@@ -20,7 +20,7 @@ Route loading is not page animation. Data loading is not route loading. Image lo
 The customer-facing contract is:
 
 1. Persistent content stays persistent.
-2. Unresolved lazy route modules use the single shared branded document preloader; they never render a second route-specific loading screen.
+2. Unresolved lazy route modules render no document-level loading overlay or route fallback; prefetching reduces waits without replacing the current document surface.
 3. Once mounted, route components own any scoped data or media loading treatment they need.
 4. Page roots never animate from `opacity: 0`.
 5. Likely route code is requested from navigation intent before the click completes.
@@ -46,13 +46,13 @@ Preloading is an optimization only. Routing correctness must never depend on a s
 
 ## Route loading and document entry
 
-`frontend/index.html` owns the single full-screen branded preloader so it can display before React and its assets are ready. It uses the actual Drywall Toolbox logo and a restrained progress indicator; it must not imitate the storefront with placeholder navigation, hero, categories, or product cards. `globalPreloader.js`, `PageTransition`, and the route `Suspense` signal only control that shared surface; none creates a second loading screen. The preloader is shown for the initial document boot and while a route changes or a lazy route module is unresolved. It is hidden after the app mounts and the route transition settles. Page data and media continue to use scoped loading states instead of holding the entire route behind the preloader.
+The document shell does not hide the React root or display a full-screen loading fallback. Lazy route boundaries wait without replacing the current route with a preloader; `PageTransition` owns only the restrained route-enter motion. Page data and media use scoped loading states instead of holding the entire route behind a global surface.
 
 Protected routes render no placeholder while authentication is being validated. They still wait for the authoritative session result before rendering protected content or redirecting.
 
-Checkout remains a full-document WooCommerce handoff, with its existing session convergence, navigation, and error handling. It does not add a second checkout-specific preloader. Local cart button progress feedback remains in the checkout control.
+Checkout remains a full-document WooCommerce handoff, with its existing session convergence, navigation, and error handling. Local cart button progress feedback remains in the checkout control.
 
-The entry-bundle watchdog performs one bounded reload attempt if the React entry bundle does not mount. It does not inject a second recovery page; the shared branded preloader remains the only pre-mount surface.
+The entry-bundle watchdog performs one bounded reload attempt after an entry script load error. It does not reload solely because mounting took longer than a fixed timeout and does not inject a recovery page.
 
 ## Shared native scroll experience (October 2026)
 
@@ -143,7 +143,7 @@ Springs do not receive CSS easing functions.
 
 Use the narrowest valid loading boundary:
 
-- **Route module unresolved:** show the shared branded preloader; do not add another route loading screen.
+- **Route module unresolved:** keep the current document surface; do not add a global or route-level fallback screen.
 - **Authentication unresolved:** render no placeholder and wait for validation.
 - **Page data unresolved:** a skeleton local to that page region.
 - **Image unresolved:** image placeholder/skeleton inside its existing media geometry.

@@ -4,7 +4,6 @@ import { LazyMotion } from 'framer-motion';
 import loadMotionFeatures from './motion/asyncFeatures.js';
 import PageTransition from './components/routing/PageTransition';
 import RouteIntentPrefetcher from './components/routing/RouteIntentPrefetcher.jsx';
-import RoutePreloaderSignal from './components/routing/RoutePreloaderSignal.jsx';
 import StorefrontScrollExperience from './components/routing/StorefrontScrollExperience.jsx';
 import { createLazyRoute } from './routing/routeModules.js';
 import { CartProvider } from './context/CartContext';
@@ -249,7 +248,7 @@ function AppRoutes() {
   const [initialPathname] = useState(location.pathname);
   const productSelectorElement = <Products title="Products" isPartsFilter={0} />;
   const routes = (
-    <Suspense fallback={<RoutePreloaderSignal />}>
+    <Suspense fallback={null}>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/products" element={<Products forceProductGrid title="Products" isPartsFilter={0} />} />

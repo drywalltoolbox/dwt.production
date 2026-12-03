@@ -75,7 +75,7 @@ These unused legacy components were also removed because they had no active impo
 - `product/ProductAvailabilityNotice.jsx`, `product/ProductDescriptionAccordion.jsx`, `product/ProductMediaGallery.jsx`, `product/ProductPrice.jsx`, `product/ProductQuantityStepper.jsx`, `product/ProductSkuBlock.jsx`, `product/ProductVariantSelector.jsx`
 - `repairs/RepairCommentBox.jsx`, `repairs/RepairRequestForm.jsx`, `repairs/RepairTimeline.jsx`
 - `storefront/StorefrontAnnouncementBar.jsx`, `storefront/StorefrontCTA.jsx`, `storefront/StorefrontCategoryTile.jsx`, `storefront/StorefrontHero.jsx`, `storefront/StorefrontShopMegaMenu.jsx`
-- `shared/GlobalLoadingOverlay.jsx` (and its unused `context/GlobalLoadingContext.jsx`/`GlobalLoadingProvider`, which was never mounted). The sole active full-screen preloader is the early HTML shell in `frontend/index.html`; route transitions signal that same surface through `components/routing/globalPreloader.js`.
+- `shared/GlobalLoadingOverlay.jsx` and its unused `context/GlobalLoadingContext.jsx`/`GlobalLoadingProvider` were never mounted. The storefront does not use a full-screen loading overlay; lazy route boundaries wait without a replacement screen.
 - `shared/LoadingSpinner.jsx` and the unreferenced `styles/global-loading.css` route-pending skeleton.
 
 ## Safe refactor rules

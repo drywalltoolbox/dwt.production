@@ -57,6 +57,8 @@ frontend/dist/
 frontend/node_modules/
 frontend/src/generated/categoryThumbnailAssets.js
 frontend/src/generated/category-thumbnails/
+frontend/src/generated/homeBrandSectionLogos.js
+frontend/src/generated/home-brand-logos/
 
 # ---------------------------------------------------------------
 # WordPress — wp/ subdirectory (NEVER commit these files)

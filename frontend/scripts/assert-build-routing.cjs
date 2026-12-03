@@ -259,11 +259,8 @@ if (!/<meta\b(?=[^>]*name="description")(?=[^>]*data-dtb-seo="description")(?=[^
 if (!/<div id="root"[^>]*>\s*<\/div>/.test(staticHtml)) {
   throw new Error('The React mount point must not contain a static fallback page before React loads.');
 }
-if ((staticHtml.match(/id="dtb-global-preloader"/g) || []).length !== 1) {
-  throw new Error('The document must contain exactly one shared global preloader.');
-}
-if (!staticHtml.includes('errors/dtb-logo-black.webp') || /dtb-global-preloader__(?:hero|categories|products)/.test(staticHtml)) {
-  throw new Error('The shared preloader must use the DTB brand mark without rendering mock storefront content.');
+if (staticHtml.includes('dtb-global-preloader') || staticHtml.includes('data-dtb-booting')) {
+  throw new Error('The document must not ship the retired global loading overlay.');
 }
 const routeContentMarker = '<dtb-route-content data-dtb-route-content style="display:block">';
 if (

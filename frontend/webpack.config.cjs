@@ -245,10 +245,9 @@ module.exports = (envFlags, argv) => {
     minify: htmlMinifyOptions,
   };
 
-  // The homepage LCP image is selected by a React <picture>, which means the
-  // browser cannot discover it until the entry bundle has parsed and rendered.
-  // Emit matching responsive preload candidates from the generated manifest so
-  // the HTML parser starts the same width candidate the picture will select.
+  // Preload the homepage hero candidates and shared header background assets
+  // from the HTML so the browser can request their actual content-hashed files
+  // before React parses and renders the initial route.
   const responsiveHeroPreload = JSON.parse(fs.readFileSync(
     path.resolve(__dirname, 'src/assets/media/responsiveHeroPreload.json'),
     'utf8',
@@ -294,6 +293,29 @@ module.exports = (envFlags, argv) => {
                   imagesrcset: srcSet,
                   imagesizes: '100vw',
                   type: 'image/webp',
+                  media,
+                  fetchpriority: 'high',
+                },
+              });
+            }
+
+            const headerBackgrounds = [
+              { basename: 'dtb-header-background-mobile', media: '(max-width: 1024px)' },
+              { basename: 'dtb-header-background-desktop', media: '(min-width: 1025px)' },
+            ];
+            for (const { basename, media } of headerBackgrounds) {
+              const escapedBase = basename.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+              const match = new RegExp(`(?:^|/)${escapedBase}\\.[a-f0-9]{8}\\.jpg$`, 'i');
+              const assetName = Array.from(assetNames).find((name) => match.test(name));
+              if (!assetName) continue;
+              htmlPluginData.headTags.push({
+                tagName: 'link',
+                voidTag: true,
+                attributes: {
+                  rel: 'preload',
+                  as: 'image',
+                  href: `${publicPath}${assetName}`,
+                  type: 'image/jpeg',
                   media,
                   fetchpriority: 'high',
                 },

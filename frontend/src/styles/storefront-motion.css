@@ -13,7 +13,7 @@
   --dtb-document-fade-duration: var(--dtb-motion-duration-normal);
 }
 
-/* Route content motion stays independent from the shared document preloader. */
+/* Route content motion stays local; no document-level loading overlay is used. */
 .dtb-page-transition {
   position: relative;
   width: 100%;

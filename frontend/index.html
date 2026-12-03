@@ -3,103 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <style>
-      html[data-dtb-booting="true"] #root {
-        opacity: 0;
-        visibility: hidden;
-      }
-      html[data-dtb-app-mounted="true"] #root {
-        opacity: 1;
-        visibility: visible;
-        transition: opacity 180ms ease-out;
-      }
       dtb-route-content[data-dtb-route-content] {
         display: none !important;
       }
       html:not([data-dtb-app-mounted="true"]) dtb-route-content[data-dtb-route-content] {
         display: block !important;
       }
-      #dtb-global-preloader {
-        display: none;
-      }
-      html[data-dtb-booting="true"] #dtb-global-preloader,
-      html[data-dtb-global-preloader="true"] #dtb-global-preloader {
-        position: fixed;
-        z-index: 2147483000;
-        inset: 0;
-        display: grid;
-        place-items: center;
-        padding: 24px;
-        background: #f5f7fa;
-        color: #101b2b;
-        font-family: Inter, Geist, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      }
-      html[data-dtb-app-mounted="true"] #dtb-global-preloader {
-        opacity: 0;
-        visibility: hidden;
-        pointer-events: none;
-        transition: opacity 180ms ease-out, visibility 0s linear 180ms;
-      }
-      html[data-dtb-app-mounted="true"][data-dtb-global-preloader="true"] #dtb-global-preloader {
-        opacity: 1;
-        visibility: visible;
-        pointer-events: auto;
-        transition: opacity 100ms ease-out;
-      }
-      .dtb-global-preloader__content {
-        display: grid;
-        justify-items: center;
-        gap: 24px;
-        width: min(100%, 360px);
-        text-align: center;
-      }
-      .dtb-global-preloader__logo {
-        display: block;
-        width: clamp(220px, 30vw, 300px);
-        max-width: 100%;
-        height: auto;
-      }
-      .dtb-global-preloader__progress {
-        position: relative;
-        width: 112px;
-        height: 3px;
-        overflow: hidden;
-        border-radius: 999px;
-        background: #dce4ef;
-      }
-      .dtb-global-preloader__progress span {
-        position: absolute;
-        inset: 0 auto 0 0;
-        width: 38%;
-        border-radius: inherit;
-        background: #2458e8;
-        animation: dtb-global-preloader-progress 1.2s ease-in-out infinite;
-      }
-      .dtb-global-preloader__status {
-        margin: -10px 0 0;
-        color: #64748b;
-        font-size: 13px;
-        font-weight: 650;
-        letter-spacing: .015em;
-      }
-      @keyframes dtb-global-preloader-progress {
-        0% { transform: translateX(-110%); }
-        55% { transform: translateX(165%); }
-        100% { transform: translateX(300%); }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        html[data-dtb-booting="true"] #root,
-        html[data-dtb-app-mounted="true"] #root,
-        #dtb-global-preloader,
-        html[data-dtb-app-mounted="true"] #dtb-global-preloader {
-          transition: none;
-        }
-        .dtb-global-preloader__progress span {
-          width: 100%;
-          animation: none;
-        }
-      }
     </style>
-    <script>document.documentElement.setAttribute('data-dtb-booting', 'true');</script>
     <!--
       Kill-switch for any service worker registered by a previous deploy.
       The app does not register a service worker; nothing here needs one.
@@ -150,7 +60,6 @@
     <link rel="icon" type="image/png" sizes="48x48" href="<%= htmlWebpackPlugin.options.publicPath %>favicon-48x48.png?v=20261020" />
     <link rel="apple-touch-icon" sizes="180x180" href="<%= htmlWebpackPlugin.options.publicPath %>apple-touch-icon.png?v=20261101" />
     <link rel="manifest" href="<%= htmlWebpackPlugin.options.publicPath %>site.webmanifest" />
-    <link rel="preload" as="image" href="<%= htmlWebpackPlugin.options.publicPath %>errors/dtb-logo-black.webp" fetchpriority="high" />
     <!--
       viewport-fit=cover: supports iPhone safe-area layout.
       Pinch zoom remains available for accessibility; CSS prevents input-focus
@@ -185,11 +94,7 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Drywall Toolbox">
 
-    <!-- Early connection to the production API / WP backend -->
-    <link rel="preconnect" href="<%= htmlWebpackPlugin.options.siteUrl %>" crossorigin>
     <!-- Barlow Semi Condensed is reserved for hero display headlines; all other type remains locally hosted Geist. -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@1,700&amp;display=swap" rel="stylesheet">
 
     <!-- Static Organization JSON-LD (supplements per-page dynamic schemas) -->
@@ -211,17 +116,10 @@
     </script>
   </head>
   <body>
-    <div id="dtb-global-preloader" aria-hidden="false">
-      <div class="dtb-global-preloader__content" role="status" aria-live="polite">
-        <img class="dtb-global-preloader__logo" src="<%= htmlWebpackPlugin.options.publicPath %>errors/dtb-logo-black.webp" alt="" width="458" height="128" fetchpriority="high" decoding="async" />
-        <div class="dtb-global-preloader__progress" aria-hidden="true"><span></span></div>
-        <p class="dtb-global-preloader__status">Loading your storefront</p>
-      </div>
-    </div>
     <div id="root" aria-busy="true"></div>
     <dtb-route-content data-dtb-route-content style="display:block"></dtb-route-content>
 
-    <!-- One bounded recovery retry; failed boots keep the single shared branded preloader. -->
+    <!-- One bounded retry after an entry-script load failure; there is no full-screen loading fallback. -->
     <script>
       (function () {
         var RETRY_KEY = 'dtb:boot-retry';
@@ -253,8 +151,6 @@
             window.setTimeout(attemptRecovery, 50);
           }
         }, true);
-
-        window.setTimeout(attemptRecovery, 8000);
 
         window.addEventListener('load', function () {
           if (!appHasMounted()) return;

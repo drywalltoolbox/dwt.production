@@ -77,10 +77,8 @@ if (typeof window !== 'undefined') {
 function markAppMounted() {
   if (typeof document === 'undefined') return;
 
-  document.documentElement.removeAttribute('data-dtb-booting');
   document.documentElement.setAttribute('data-dtb-app-mounted', 'true');
   document.getElementById('root')?.setAttribute('aria-busy', 'false');
-  document.getElementById('dtb-global-preloader')?.setAttribute('aria-hidden', 'true');
 
   const bootUrl = new URL(window.location.href);
   if (bootUrl.searchParams.has('_boot')) {
