@@ -120,3 +120,15 @@ No live reconciliation or migration is implied by repository changes. A commit a
 ## 8. Operational limitations
 
 This repository does not contain a live WordPress database. PHP syntax and static reconciliation checks can validate wiring and source identity, but they do not prove wp-admin rendering, database locking, attachment writes, WooCommerce resolution, or public REST responses in production. Those behaviors require a staged WordPress smoke run with real data and operator credentials.
+
+## 9. Public storefront route and discoverability contract
+
+The public schematic detail route is `/schematics/{brand}/{tool}`. A SKU-specific selection is shareable at `/schematics/{brand}/{tool}/{sku-slug}` when that SKU is present in the published schematic record. The size path is a deep link into the shared diagram record; it is not a separate schematic entity and must not create a separate sitemap URL or self-canonical page.
+
+The server route renderer reads only the published DTB public projection. It emits meaningful initial HTML for the diagram, available size choices, and callout list. A callout links to a WooCommerce product only after the current product/variation object is confirmed published and has a canonical storefront destination. Unresolved or unlinked callouts remain descriptive text; no product, price, stock, or compatibility claim is inferred.
+
+The family route is the canonical URL for every size selection. Trailing-slash requests redirect to the no-slash form, matching product route, sitemap, metadata, and structured URL conventions. Legacy query-string schematic links remain supported and are promoted client-side to the stable path form.
+
+The server renderer and sitemap inventory are guarded by `capabilities.schematic_detail_routes` in the deployed `storefront-public-routes.json` manifest. Keep this capability disabled until the matching frontend route is deployed. Once enabled, the sitemap emits only one family URL per published schematic; SKU deep links are excluded. Schematic saves and public catalog version changes invalidate the sitemap generation.
+
+The server renderer owns the first-response title, description, robots policy, canonical, and Open Graph URL. React's `SEOHead` updates the same marked head nodes during navigation and must not append a second copy of those tags. The schematic viewer uses the selected SKU for a descriptive page title while retaining the family canonical.

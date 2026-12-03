@@ -191,6 +191,11 @@ final class DTB_StorefrontRouteRenderer {
 			return;
 		}
 
+		$schematic_route = self::schematic_route( $path );
+		if ( null !== $schematic_route ) {
+			self::render_schematic( $schematic_route['brand'], $schematic_route['tool'], $schematic_route['variant'], $method );
+		}
+
 		$taxonomy_route = self::taxonomy_route( $path );
 		if ( null !== $taxonomy_route ) {
 			self::render_taxonomy( $taxonomy_route['taxonomy'], $taxonomy_route['slug'], $path, $method );
@@ -253,6 +258,249 @@ final class DTB_StorefrontRouteRenderer {
 		}
 
 		self::send_response( $html, $method );
+	}
+
+	/**
+	 * Resolve /schematics/{brand}/{tool}[/{sku-slug}] public routes.
+	 *
+	 * @return array{brand:string,tool:string,variant:string}|null
+	 */
+	private static function schematic_route( string $path ): ?array {
+		if ( ! preg_match( '~^/schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(?:/([a-z0-9-]+))?$~D', $path, $matches ) ) {
+			return null;
+		}
+
+		return [
+			'brand'   => sanitize_key( $matches[1] ),
+			'tool'    => sanitize_key( $matches[2] ),
+			'variant' => isset( $matches[3] ) ? sanitize_title( $matches[3] ) : '',
+		];
+	}
+
+	/**
+	 * Keep detail routes and their sitemap inventory gated until the matching
+	 * frontend route contract is present in the deployed public manifest.
+	 */
+	public static function schematic_detail_routes_enabled(): bool {
+		$manifest_path = dirname( ABSPATH ) . '/' . self::MANIFEST_FILE;
+		$manifest_size = is_file( $manifest_path ) ? filesize( $manifest_path ) : false;
+		if ( false === $manifest_size || $manifest_size < 2 || $manifest_size > self::MAX_MANIFEST_BYTES || ! is_readable( $manifest_path ) ) {
+			return false;
+		}
+
+		$manifest_json = file_get_contents( $manifest_path );
+		$manifest      = is_string( $manifest_json ) ? json_decode( $manifest_json, true ) : null;
+		return is_array( $manifest ) && true === ( $manifest['capabilities']['schematic_detail_routes'] ?? false );
+	}
+
+	/**
+	 * Render a published schematic from the DTB public projection. WooCommerce
+	 * remains the authority for linked product URLs, prices, and availability.
+	 */
+	private static function render_schematic( string $brand_id, string $tool_slug, string $variant_slug, string $method ): void {
+		if ( ! self::schematic_detail_routes_enabled() ) {
+			self::not_found();
+		}
+
+		$schematic_id = $brand_id . '-' . $tool_slug;
+		$request      = new WP_REST_Request( 'GET', '/dtb/v1/schematics/' . rawurlencode( $schematic_id ) );
+		$response     = rest_do_request( $request );
+		if ( is_wp_error( $response ) ) {
+			$error_data = $response->get_error_data();
+			$error_code = is_array( $error_data ) ? absint( $error_data['status'] ?? 0 ) : 0;
+			if ( 404 === $error_code ) {
+				self::not_found();
+			}
+			self::unavailable();
+		}
+		if ( ! $response instanceof WP_REST_Response ) {
+			self::unavailable();
+		}
+
+		$status = $response->get_status();
+		if ( 404 === $status ) {
+			self::not_found();
+		}
+		if ( 200 !== $status ) {
+			self::unavailable();
+		}
+		$detail = $response->get_data();
+		if (
+			! is_array( $detail )
+			|| $schematic_id !== sanitize_key( (string) ( $detail['id'] ?? '' ) )
+			|| $brand_id !== sanitize_key( (string) ( $detail['brand']['id'] ?? '' ) )
+		) {
+			self::not_found();
+		}
+
+		$selected_variant = null;
+		$variants = array_values( array_filter( (array) ( $detail['variant_options'] ?? [] ), 'is_array' ) );
+		if ( '' !== $variant_slug ) {
+			foreach ( $variants as $variant ) {
+				$sku = is_string( $variant['sku'] ?? null ) ? trim( $variant['sku'] ) : '';
+				$key = is_string( $variant['key'] ?? null ) ? trim( $variant['key'] ) : '';
+				if ( ( '' !== $sku && $variant_slug === sanitize_title( $sku ) ) || ( '' !== $key && $variant_slug === sanitize_title( $key ) ) ) {
+					$selected_variant = $variant;
+					break;
+				}
+			}
+			if ( null === $selected_variant ) {
+				self::not_found();
+			}
+		}
+
+		$brand_name = trim( (string) ( $detail['brand']['name'] ?? '' ) );
+		$tool_name  = ucwords( str_replace( '-', ' ', $tool_slug ) );
+		if ( '' === $brand_name || '' === $tool_name ) {
+			self::unavailable();
+		}
+		$canonical_path = '/schematics/' . rawurlencode( $brand_id ) . '/' . rawurlencode( $tool_slug );
+		$canonical      = home_url( $canonical_path );
+		$title          = $brand_name . ' ' . $tool_name . ' Parts Diagram & Schematic | Drywall Toolbox';
+		if ( is_array( $selected_variant ) ) {
+			$label = trim( (string) ( $selected_variant['label'] ?? '' ) );
+			$sku   = trim( (string) ( $selected_variant['sku'] ?? '' ) );
+			$title = $brand_name . ' ' . $tool_name . ( '' !== $label ? ' ' . $label : '' ) . ( '' !== $sku ? ' (' . $sku . ')' : '' ) . ' Parts Diagram & Schematic | Drywall Toolbox';
+		}
+		$description = self::truncate(
+			'View the ' . $brand_name . ' ' . $tool_name . ' parts schematic, review numbered callouts, and open verified replacement parts in the Drywall Toolbox catalog.',
+			160
+		);
+
+		$content = '<main class="dtb-home-static-fallback dtb-route-static-content dtb-schematic-static-content">';
+		$content .= '<nav aria-label="Breadcrumb"><ol><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/schematics' ) ) . '">Schematics</a></li><li aria-current="page">' . esc_html( $brand_name . ' ' . $tool_name ) . '</li></ol></nav>';
+		$content .= '<h1>' . esc_html( $brand_name . ' ' . $tool_name . ' Parts Diagram & Schematic' ) . '</h1>';
+		$content .= '<p>' . esc_html( $description ) . '</p>';
+
+		$variant_links = [];
+		foreach ( $variants as $variant ) {
+			$sku   = is_string( $variant['sku'] ?? null ) ? trim( $variant['sku'] ) : '';
+			$key   = is_string( $variant['key'] ?? null ) ? trim( $variant['key'] ) : '';
+			$label = is_string( $variant['label'] ?? null ) ? trim( $variant['label'] ) : '';
+			$slug  = '' !== $sku ? sanitize_title( $sku ) : sanitize_title( $key );
+			if ( '' === $slug || '' === $label ) {
+				continue;
+			}
+			$selected = is_array( $selected_variant ) && ( ( '' !== $sku && $sku === (string) ( $selected_variant['sku'] ?? '' ) ) || ( '' === $sku && $key === (string) ( $selected_variant['key'] ?? '' ) ) );
+			$href = home_url( $canonical_path . '/' . rawurlencode( $slug ) );
+			$variant_links[] = '<li><a href="' . esc_url( $href ) . '"' . ( $selected ? ' aria-current="page"' : '' ) . '>' . esc_html( $label ) . ( '' !== $sku ? ' <span>SKU ' . esc_html( $sku ) . '</span>' : '' ) . '</a></li>';
+		}
+		if ( ! empty( $variant_links ) ) {
+			$content .= '<nav aria-label="Select tool size"><h2>Available sizes</h2><ul>' . implode( '', $variant_links ) . '</ul></nav>';
+		}
+		if ( is_array( $selected_variant ) ) {
+			$content .= '<p>Selected size: ' . esc_html( (string) ( $selected_variant['label'] ?? '' ) ) . ( ! empty( $selected_variant['sku'] ) ? ' (SKU ' . esc_html( (string) $selected_variant['sku'] ) . ')' : '' ) . '</p>';
+		}
+
+		$pages = array_values( array_filter( (array) ( $detail['pages'] ?? [] ), 'is_array' ) );
+		$parts = array_values( array_filter( (array) ( $detail['parts'] ?? [] ), 'is_array' ) );
+		$parts_by_ref = [];
+		foreach ( $parts as $part ) {
+			$part_key = sanitize_key( (string) ( $part['part_ref'] ?? '' ) );
+			if ( '' !== $part_key ) {
+				$parts_by_ref[ $part_key ] = $part;
+			}
+		}
+
+		$first_image = '';
+		$image_width = 0;
+		$image_height = 0;
+		foreach ( $pages as $page ) {
+			$page_url = is_string( $page['url'] ?? null ) ? trim( $page['url'] ) : '';
+			$parsed   = wp_parse_url( $page_url );
+			$home_host = strtolower( (string) wp_parse_url( home_url( '/' ), PHP_URL_HOST ) );
+			if (
+				'' === $first_image
+				&& is_array( $parsed )
+				&& 'https' === strtolower( (string) ( $parsed['scheme'] ?? '' ) )
+				&& strtolower( (string) ( $parsed['host'] ?? '' ) ) === $home_host
+			) {
+				$first_image = esc_url( $page_url );
+				$image_width = max( 1, min( 10000, absint( $page['width'] ?? 0 ) ) );
+				$image_height = max( 1, min( 10000, absint( $page['height'] ?? 0 ) ) );
+			}
+		}
+		if ( '' !== $first_image ) {
+			$content .= '<figure><img src="' . $first_image . '" alt="' . esc_attr( $brand_name . ' ' . $tool_name . ' parts schematic diagram' ) . '" width="' . $image_width . '" height="' . $image_height . '" loading="eager" decoding="async" />';
+			if ( ! empty( $pages[0]['label'] ) ) {
+				$content .= '<figcaption>' . esc_html( (string) $pages[0]['label'] ) . '</figcaption>';
+			}
+			$content .= '</figure>';
+		}
+
+		$content .= '<section aria-labelledby="dtb-schematic-parts-heading"><h2 id="dtb-schematic-parts-heading">Schematic parts and callouts</h2>';
+		$content .= '<p>Only parts with a verified catalog match link to a product. Other callouts remain unlinked until their catalog records are confirmed.</p>';
+		$content .= '<table><thead><tr><th scope="col">Callout</th><th scope="col">Part</th><th scope="col">SKU</th><th scope="col">Price</th><th scope="col">Availability</th></tr></thead><tbody>';
+		$rendered_rows = 0;
+		$unlinked_rows = 0;
+		foreach ( $pages as $page ) {
+			$refs = array_values( array_filter( (array) ( $page['part_refs'] ?? [] ), 'is_string' ) );
+			foreach ( $refs as $reference ) {
+				if ( ++$rendered_rows > 500 ) {
+					break 2;
+				}
+				$part_key = sanitize_key( $reference );
+				$part     = $parts_by_ref[ $part_key ] ?? [];
+				$dto_product = is_array( $part['product'] ?? null ) ? $part['product'] : [];
+				$product_id = ! empty( $part['available'] ) ? absint( $dto_product['id'] ?? 0 ) : 0;
+				$product = $product_id > 0 && function_exists( 'wc_get_product' ) ? wc_get_product( $product_id ) : null;
+				$product_name = $product instanceof WC_Product ? trim( (string) $product->get_name() ) : '';
+				$product_sku  = $product instanceof WC_Product ? trim( (string) $product->get_sku() ) : '';
+				$product_url = '';
+
+				if ( $product instanceof WC_Product && 'publish' === $product->get_status() ) {
+					if ( $product->is_type( 'variation' ) ) {
+						$parent = wc_get_product( $product->get_parent_id() );
+						$parent_slug = $parent instanceof WC_Product && 'publish' === $parent->get_status() ? trim( (string) $parent->get_slug() ) : '';
+						if ( '' !== $parent_slug && preg_match( '~^[a-z0-9-]+$~D', $parent_slug ) ) {
+							$product_url = home_url( '/products/' . rawurlencode( $parent_slug ) . '/variations/' . absint( $product->get_id() ) );
+						}
+					} else {
+						$product_slug = trim( (string) $product->get_slug() );
+						if ( '' !== $product_slug && preg_match( '~^[a-z0-9-]+$~D', $product_slug ) ) {
+							$product_url = home_url( '/products/' . rawurlencode( $product_slug ) );
+						}
+					}
+				}
+
+				$linked = $product instanceof WC_Product && '' !== $product_url;
+				$part_label = $linked ? $product_name : '';
+				if ( '' === $part_label ) {
+					$part_label = is_string( $part['name'] ?? null ) && '' !== trim( $part['name'] ) ? trim( $part['name'] ) : 'Catalog match not verified';
+				}
+				$content .= '<tr><th scope="row">' . esc_html( $reference ) . '</th><td>';
+				$content .= $linked ? '<a href="' . esc_url( $product_url ) . '">' . esc_html( $part_label ) . '</a>' : esc_html( $part_label );
+				$content .= '</td><td>' . ( $linked && '' !== $product_sku ? esc_html( $product_sku ) : '—' ) . '</td>';
+				$price_html = '';
+				if ( $linked && '' !== (string) $product->get_price() && function_exists( 'wc_get_price_to_display' ) && function_exists( 'wc_price' ) ) {
+					$price_html = wc_price( wc_get_price_to_display( $product ) );
+				}
+				$content .= '<td>' . ( '' !== $price_html ? wp_kses_post( $price_html ) : '—' ) . '</td>';
+				$stock_status = $linked ? $product->get_stock_status() : '';
+				$availability = [ 'instock' => 'In stock', 'outofstock' => 'Out of stock', 'onbackorder' => 'Available on backorder' ];
+				$content .= '<td>' . ( $linked && isset( $availability[ $stock_status ] ) ? esc_html( $availability[ $stock_status ] ) : 'No verified catalog link' ) . '</td></tr>';
+				if ( ! $linked ) {
+					++$unlinked_rows;
+				}
+			}
+		}
+		$content .= '</tbody></table>';
+		if ( 0 === $rendered_rows ) {
+			self::unavailable();
+		}
+		if ( $unlinked_rows > 0 ) {
+			$content .= '<p>' . esc_html( number_format_i18n( $unlinked_rows ) ) . ' callouts do not currently have a verified public product link.</p>';
+		}
+		$content .= '</section><p><a href="' . esc_url( home_url( '/schematics' ) ) . '">Back to all schematics</a> · <a href="' . esc_url( home_url( '/parts' ) ) . '">Browse replacement parts</a></p></main>';
+
+		self::render_route_document( $title, $description, $canonical, $content, $method, false, $first_image );
+	}
+
+	private static function not_found(): void {
+		status_header( 404 );
+		header( 'X-Robots-Tag: noindex, follow' );
+		header( 'Cache-Control: public, max-age=60' );
+		exit;
 	}
 
 	/** @return array{taxonomy:string,slug:string}|null */
@@ -450,7 +698,7 @@ final class DTB_StorefrontRouteRenderer {
 		return $html . '</ul></nav>';
 	}
 
-	private static function render_route_document( string $title, string $description, string $canonical, string $content, string $method, bool $noindex = false ): void {
+	private static function render_route_document( string $title, string $description, string $canonical, string $content, string $method, bool $noindex = false, string $image_url = '' ): void {
 		$document_root = dirname( ABSPATH );
 		$shell_path    = $document_root . '/index.html';
 		$shell_size    = is_file( $shell_path ) ? filesize( $shell_path ) : false;
@@ -468,6 +716,10 @@ final class DTB_StorefrontRouteRenderer {
 		$html = self::replace_seo_tag( $html, 'og-title', $title, 'content' );
 		$html = self::replace_seo_tag( $html, 'og-description', $description, 'content' );
 		$html = self::replace_seo_tag( $html, 'og-url', $canonical, 'content' );
+		if ( '' !== $image_url ) {
+			$html = self::replace_seo_tag( $html, 'og-image', $image_url, 'content' );
+			$html = self::replace_seo_tag( $html, 'twitter-image', $image_url, 'content' );
+		}
 		$html = self::replace_seo_tag( $html, 'twitter-title', $title, 'content' );
 		$html = self::replace_seo_tag( $html, 'twitter-description', $description, 'content' );
 		$html = self::replace_route_content( $html, $content );
