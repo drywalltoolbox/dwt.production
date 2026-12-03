@@ -1,5 +1,8 @@
 {
   "version": 1,
+  "capabilities": {
+    "schematic_detail_routes": true
+  },
   "routes": {
     "/": {
       "title": "Drywall Toolbox",

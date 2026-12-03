@@ -50,8 +50,9 @@ function SchematicsPageInner() {
   }, [routeState]);
 
   const handleSelectTool = useCallback((schematicId) => {
-    routeState.goToSchematic(schematicId);
-  }, [routeState]);
+    const selected = catalog.items.find((item) => String(item.id) === String(schematicId));
+    routeState.goToSchematic(schematicId, null, selected?.brand?.id);
+  }, [catalog.items, routeState]);
 
   const handleBack = useCallback((brandId, categoryId) => {
     if (categoryId) {
@@ -119,15 +120,15 @@ function SchematicsPageInner() {
 
   return (
     <>
-      <SEOHead
+      {!isViewer && <SEOHead
         title={title}
         description={description}
-        canonicalPath="/schematics"
-        structuredData={buildBreadcrumbSchema([
+        canonical="/schematics"
+        schema={buildBreadcrumbSchema([
           { name: 'Home', path: '/' },
           { name: 'Schematics', path: '/schematics' },
         ])}
-      />
+      />}
 
       {isCatalogLanding && (
         <InteriorPageHero

@@ -6,6 +6,8 @@
  * mapping table), and composes header/tabs/diagram/part-dialog.
  */
 import { useMemo, useState } from 'react';
+import SEOHead from '../shared/SEOHead';
+import { buildBreadcrumbSchema } from '../../utils/schema';
 import { AlertTriangle } from 'lucide-react';
 import { useSchematicDetail } from '../../hooks/useSchematicDetail';
 import { humanizeLabel, normalizePartRef } from '../../utils/string.js';
@@ -33,7 +35,11 @@ export default function SchematicViewerPage({
   const [selectedHotspotId, setSelectedHotspotId] = useState(null);
   const [focusRequest, setFocusRequest] = useState(0);
 
-  function handleSelectPart(partRef, _anchor, hotspotId) {
+  function slugVariant(value) {
+  return String(value || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+
+function handleSelectPart(partRef, _anchor, hotspotId) {
     setSelectedFromList(false);
     setFocusedHotspotId(null);
     setSelectedHotspotId(hotspotId || null);
@@ -52,7 +58,8 @@ export default function SchematicViewerPage({
       ? detail.variant_options
         .filter((item) => item?.key && item?.label)
         .map((item) => ({
-          id: item.key,
+          id: slugVariant(item.sku || item.key),
+          apiKey: item.key,
           variant_label: item.label,
           sku: item.sku || '',
         }))
@@ -62,9 +69,7 @@ export default function SchematicViewerPage({
       return {
         mode: 'shared',
         items: sortVariants(shared),
-        activeId: shared.some((item) => item.id === initialVariant)
-          ? initialVariant
-          : shared[0].id,
+        activeId: shared.find((item) => item.id === initialVariant || item.apiKey === initialVariant)?.id || shared[0].id,
       };
     }
 
@@ -182,19 +187,47 @@ export default function SchematicViewerPage({
 
   return (
     <div className="dtb-schematic-viewer">
-      <div className="dtb-schematic-viewer__toolbar">
-        <SchematicHeader
-          title={humanizeLabel(detail.title, detail.id)}
-          brandName={humanizeLabel(detail.brand?.name, detail.brand?.id)}
-          categoryName={humanizeLabel(detail.category?.name, detail.category?.id)}
-          onBack={() => onBack(detail.brand?.id, detail.category?.id)}
-        />
-        <SchematicVariantPills
-          variants={variantNavigation.items}
-          activeVariantId={variantNavigation.activeId}
-          onSelectVariant={(id) => onSelectVariant({ type: variantNavigation.mode, id })}
-        />
-      </div>
+      {(() => {
+        const brandId = canonicalizeSchematicBrandId(detail.brand?.id || '');
+        const brandName = humanizeLabel(detail.brand?.name, brandId);
+        const toolSlug = String(detail.id || '').startsWith(`${brandId}-`)
+          ? String(detail.id).slice(brandId.length + 1)
+          : detail.id;
+        const toolName = humanizeLabel(toolSlug, toolSlug);
+        const activeVariant = initialVariant
+          ? variantNavigation.items.find((item) => item.id === variantNavigation.activeId)
+          : null;
+        const title = `${brandName} ${toolName}${activeVariant ? ` ${activeVariant.variant_label} (${activeVariant.sku})` : ''} Parts Diagram & Schematic`;
+        const description = `View the ${brandName} ${toolName} parts diagram, identify numbered callouts, and open verified replacement parts.`;
+        const canonical = `/schematics/${encodeURIComponent(brandId)}/${encodeURIComponent(toolSlug)}`;
+        return (
+          <>
+            <SEOHead
+              title={title}
+              description={description}
+              canonical={canonical}
+              schema={buildBreadcrumbSchema([
+                { name: 'Home', path: '/' },
+                { name: 'Schematics', path: '/schematics' },
+                { name: `${brandName} ${toolName}`, path: canonical },
+              ])}
+            />
+            <div className="dtb-schematic-viewer__toolbar">
+              <SchematicHeader
+                title={`${toolName} Schematic`}
+                brandName={brandName}
+                categoryName={humanizeLabel(detail.category?.name, detail.category?.id)}
+                onBack={() => onBack(detail.brand?.id, detail.category?.id)}
+              />
+              <SchematicVariantPills
+                variants={variantNavigation.items}
+                activeVariantId={variantNavigation.activeId}
+                onSelectVariant={(id) => onSelectVariant({ type: variantNavigation.mode, id })}
+              />
+            </div>
+          </>
+        );
+      })()}
 
       {pages.length === 0 ? (
         <p className="dtb-schematics-status" role="status">This schematic doesn't have any pages yet.</p>

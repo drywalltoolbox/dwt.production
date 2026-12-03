@@ -201,6 +201,76 @@ final class DTB_SitemapUrlRepository {
 		return $urls;
 	}
 
+	public static function schematic_pages(): int {
+		$urls = self::public_schematic_urls();
+		return empty( $urls ) ? 0 : (int) ceil( count( $urls ) / self::PAGE_SIZE );
+	}
+
+	/** @return array<int,array{loc:string,lastmod?:string}> */
+	public static function schematic_urls( int $page ): array {
+		$urls = self::public_schematic_urls();
+		$offset = ( max( 1, $page ) - 1 ) * self::PAGE_SIZE;
+		return array_slice( $urls, $offset, self::PAGE_SIZE );
+	}
+
+	/**
+	 * Derive only canonical family routes from the public schematic projection.
+	 * Size variants share the family URL and are not sitemap entries.
+	 *
+	 * @return array<int,array{loc:string}>
+	 */
+	private static function public_schematic_urls(): array {
+		if (
+			! class_exists( 'DTB_StorefrontRouteRenderer' )
+			|| ! DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled()
+			|| ! function_exists( 'rest_do_request' )
+		) {
+			return [];
+		}
+
+		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
+		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|enabled' );
+		$cached     = get_transient( $cache_key );
+		if ( is_array( $cached ) ) {
+			return $cached;
+		}
+
+		$request  = new WP_REST_Request( 'GET', '/dtb/v1/schematics' );
+		$response = rest_do_request( $request );
+		if ( is_wp_error( $response ) || ! $response instanceof WP_REST_Response || 200 !== $response->get_status() ) {
+			return [];
+		}
+
+		$data  = $response->get_data();
+		$items = is_array( $data ) ? (array) ( $data['items'] ?? [] ) : [];
+		$urls  = [];
+		$seen  = [];
+		foreach ( $items as $item ) {
+			if ( ! is_array( $item ) ) {
+				continue;
+			}
+			$id       = sanitize_key( (string) ( $item['id'] ?? '' ) );
+			$brand_id = sanitize_key( (string) ( $item['brand']['id'] ?? '' ) );
+			$prefix   = $brand_id . '-';
+			if ( '' === $brand_id || '' === $id || ! str_starts_with( $id, $prefix ) || ! preg_match( '~^[a-z0-9_-]{1,128}$~D', $id ) ) {
+				continue;
+			}
+			$tool_slug = substr( $id, strlen( $prefix ) );
+			if ( '' === $tool_slug || ! preg_match( '~^[a-z0-9_-]{1,128}$~D', $tool_slug ) ) {
+				continue;
+			}
+			$path = '/schematics/' . rawurlencode( $brand_id ) . '/' . rawurlencode( $tool_slug );
+			if ( isset( $seen[ $path ] ) ) {
+				continue;
+			}
+			$seen[ $path ] = true;
+			$urls[] = [ 'loc' => home_url( $path ) ];
+		}
+
+		set_transient( $cache_key, $urls, HOUR_IN_SECONDS );
+		return $urls;
+	}
+
 	public static function brand_taxonomy(): string {
 		foreach ( [ 'product_brand', 'pwb-brand', 'pa_brand' ] as $taxonomy ) {
 			if ( taxonomy_exists( $taxonomy ) ) {
