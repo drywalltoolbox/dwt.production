@@ -50,6 +50,17 @@ function getVariationDisplayName(product, selectedVariation, effectiveVariationN
   return [parentName, effectiveVariationName].filter(Boolean).join(' — ');
 }
 
+function resolveImageSource(image) {
+  if (typeof image === 'string') return image.trim();
+  if (!image || typeof image !== 'object') return '';
+
+  for (const key of ['src', 'url', 'full', 'large', 'thumbnail']) {
+    if (typeof image[key] === 'string' && image[key].trim()) return image[key].trim();
+  }
+
+  return '';
+}
+
 function mergeRelatedProductSources(sources, currentSlug) {
   const current = String(currentSlug || '').trim().toLowerCase();
   const seen = new Set(current ? [`slug:${current}`] : []);
@@ -256,9 +267,15 @@ export default function ProductDetailPage() {
     || (selectedVariation ? `/products/${product.slug || slug}` : '');
   const seoNoindex = !!metaMap['_dtb_seo_noindex'];
 
-  const heroImage = selectedVariation?.images?.[0] || selectedVariation?.image || selectedVariation?.media?.image
-    || product.media?.images?.[0] || product.media?.image
-    || product.images?.[0]?.src || product.image || '';
+  const heroImage = [
+    selectedVariation?.images?.[0],
+    selectedVariation?.image,
+    selectedVariation?.media?.image,
+    product.media?.images?.[0],
+    product.media?.image,
+    product.images?.[0],
+    product.image,
+  ].map(resolveImageSource).find(Boolean) || '';
 
   // Google expects one stable parent/variant definition on single-page variant
   // selectors; selecting a variant must not rewrite ProductGroup structured data.
