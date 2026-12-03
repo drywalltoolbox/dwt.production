@@ -1,18 +1,18 @@
 User-agent: *
 __DTB_ROBOTS_RULE__
 
-# Private / utility pages — no crawl benefit, can expose account data
+# Utility routes are not public search destinations. Authentication and server-side
+# authorization remain the security boundary for account and commerce data.
 Disallow: /dashboard
 Disallow: /checkout
 Disallow: /cart
 Disallow: /settings/
 
-# Allow public catalog data needed to render storefront pages; keep other REST routes excluded.
+# Keep private WordPress surfaces and generic REST resources out of crawl queues.
+# Narrow public read-only storefront endpoints remain available for rendering.
 Disallow: /wp-admin/
-Allow: /wp-json/dtb/v1/catalog/
-# Googlebot needs the published, read-only design tokens to render storefront pages.
-# The endpoint returns public configuration only; its response also carries noindex.
-Allow: /wp-json/dtb/v1/design/config$
 Disallow: /wp-json/
+Allow: /wp-json/dtb/v1/catalog/
+Allow: /wp-json/dtb/v1/design/config$
 
 __DTB_SITEMAP_RULE__
