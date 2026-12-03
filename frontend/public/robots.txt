@@ -1,18 +1,19 @@
 User-agent: *
 __DTB_ROBOTS_RULE__
 
-# Utility routes are not public search destinations. Authentication and server-side
-# authorization remain the security boundary for account and commerce data.
+# Utility routes have no search value. These crawl rules are not access controls;
+# authentication and server-side authorization protect account and commerce data.
 Disallow: /dashboard
 Disallow: /checkout
 Disallow: /cart
 Disallow: /settings/
 
 # Keep private WordPress surfaces and generic REST resources out of crawl queues.
-# Narrow public read-only storefront endpoints remain available for rendering.
+# More-specific exceptions preserve public read-only storefront rendering endpoints.
 Disallow: /wp-admin/
 Disallow: /wp-json/
 Allow: /wp-json/dtb/v1/catalog/
-Allow: /wp-json/dtb/v1/design/config$
+# Do not add an end anchor: the public endpoint uses ?breakpoint=... query values.
+Allow: /wp-json/dtb/v1/design/config
 
 __DTB_SITEMAP_RULE__

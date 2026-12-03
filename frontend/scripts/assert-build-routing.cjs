@@ -2,6 +2,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const dotenv = require('dotenv');
 
 const frontendRoot = path.resolve(__dirname, '..');
 const repositoryRoot = path.resolve(frontendRoot, '..');
@@ -65,6 +66,80 @@ function collectSchematicDatasets(root) {
 
 const expected = fs.readFileSync(sourcePath, 'utf8');
 const emitted = fs.readFileSync(emittedPath, 'utf8');
+
+if (!fs.existsSync(robotsPath)) {
+  throw new Error(`The ${appEnv} artifact is missing robots.txt.`);
+}
+
+const robots = fs.readFileSync(robotsPath, 'utf8');
+if (robots.charCodeAt(0) === 0xFEFF || /__DTB_(?:ROBOTS|SITEMAP)_RULE__/.test(robots)) {
+  throw new Error('The emitted robots.txt must be UTF-8 without a BOM and have all environment placeholders resolved.');
+}
+
+const robotsLines = robots.split(/\r?\n/).map((line) => line.trim());
+const robotsDirectives = robotsLines.filter((line) => line && !line.startsWith('#'));
+const userAgents = robotsDirectives.filter((line) => /^User-agent:/i.test(line));
+if (userAgents.length !== 1 || !/^User-agent:\s*\*$/i.test(userAgents[0])) {
+  throw new Error('The emitted robots.txt must use one shared User-agent: * group.');
+}
+if (robotsDirectives.some((line) => !/^(?:User-agent|Allow|Disallow|Sitemap):\s*\S.*$/i.test(line))) {
+  throw new Error('The emitted robots.txt contains an unsupported or malformed directive.');
+}
+if (robotsDirectives.some((line) => /^Disallow:\s*\/(?:sitemap\.xml|sitemaps\/)/i.test(line))) {
+  throw new Error('The emitted robots.txt must leave the sitemap index and child sitemaps crawlable.');
+}
+
+for (const requiredDirective of [
+  'Disallow: /dashboard',
+  'Disallow: /checkout',
+  'Disallow: /cart',
+  'Disallow: /settings/',
+  'Disallow: /wp-admin/',
+  'Disallow: /wp-json/',
+  'Allow: /wp-json/dtb/v1/catalog/',
+  'Allow: /wp-json/dtb/v1/design/config',
+]) {
+  if (!robotsDirectives.includes(requiredDirective)) {
+    throw new Error(`The emitted robots.txt is missing required directive: ${requiredDirective}`);
+  }
+}
+
+const sitemapDirectives = robotsDirectives.filter((line) => /^Sitemap:/i.test(line));
+if (appEnv === 'production') {
+  const productionEnvPath = path.join(frontendRoot, '.env.production');
+  const productionEnv = fs.existsSync(productionEnvPath)
+    ? dotenv.parse(fs.readFileSync(productionEnvPath))
+    : {};
+  const indexingSetting = (process.env.REACT_APP_SEARCH_INDEXING ?? productionEnv.REACT_APP_SEARCH_INDEXING ?? '1').trim();
+  const indexingEnabled = indexingSetting !== '0';
+  const configuredSiteUrl = (process.env.REACT_APP_SITE_URL || productionEnv.REACT_APP_SITE_URL || 'https://drywalltoolbox.com')
+    .trim()
+    .replace(/\/+$/, '');
+
+  if (indexingEnabled && configuredSiteUrl !== 'https://drywalltoolbox.com') {
+    throw new Error('Production robots.txt must advertise the canonical HTTPS storefront origin.');
+  }
+  if (indexingEnabled) {
+    if (!/^Allow:\s*\/$/mi.test(robots) || /^Disallow:\s*\/$/mi.test(robots)) {
+      throw new Error('Indexable production robots.txt must allow the public site and must not block the root.');
+    }
+    if (sitemapDirectives.length !== 1 || sitemapDirectives[0] !== `Sitemap: ${configuredSiteUrl}/sitemap.xml`) {
+      throw new Error('Indexable production robots.txt must advertise exactly the canonical sitemap index.');
+    }
+  } else if (!/^Disallow:\s*\/$/mi.test(robots) || sitemapDirectives.length !== 0) {
+    throw new Error('Production robots.txt with indexing disabled must block the root and omit the sitemap directive.');
+  }
+} else {
+  if (!/^Allow:\s*\/$/mi.test(robots) || /^Disallow:\s*\/$/mi.test(robots)) {
+    throw new Error('Staging robots.txt must allow crawling for authorized SEO audits.');
+  }
+  if (/^Disallow:\s*\/staging\/?$/mi.test(robots)) {
+    throw new Error('Staging robots.txt must not block its own audit surface.');
+  }
+  if (sitemapDirectives.length !== 0) {
+    throw new Error('Staging robots.txt must not advertise a sitemap.');
+  }
+}
 
 const sourceSchematicDatasets = collectSchematicDatasets(schematicSourceRoot);
 if (sourceSchematicDatasets.size === 0) {
@@ -471,21 +546,6 @@ if (lazyAssets.length === 0 || lazyAssets.some((assetPath) => !/\.[a-f0-9]{8}\.c
 }
 
 if (appEnv === 'staging') {
-  if (!fs.existsSync(robotsPath)) {
-    throw new Error('The staging artifact is missing robots.txt.');
-  }
-
-  const robots = fs.readFileSync(robotsPath, 'utf8');
-  if (!/^Allow:\s*\/$/m.test(robots)) {
-    throw new Error('The staging robots.txt must allow crawling for authorized SEO audits.');
-  }
-  if (/^Disallow:\s*\/$/m.test(robots) || /^Disallow:\s*\/staging\/$/m.test(robots)) {
-    throw new Error('The staging robots policy must not block the staging audit surface.');
-  }
-  if (/^Sitemap:/mi.test(robots)) {
-    throw new Error('The staging robots.txt must not advertise a staging sitemap.');
-  }
-
   const javascriptAssets = Object.values(manifest.files || {})
     .filter((assetPath) => /\.js$/i.test(assetPath))
     .map((assetPath) => path.join(outputRoot, assetPath.replace(/^\/staging\//, '')));
