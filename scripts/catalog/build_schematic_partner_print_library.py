@@ -176,7 +176,12 @@ def main() -> int:
         if sha256(src) != item["sha256"]:
             raise ValueError(f"TapeTech source hash differs from its manifest: {src}")
         dest = tt_dir / item["local_filename"]
-        selected_pages = list(range(2, 10)) if item["local_filename"] == "CTPMP_SCH.pdf" else None
+        if item["local_filename"] == "CTPMP_SCH.pdf":
+            selected_pages = list(range(2, 10))
+        elif item["local_filename"] == "MWS-TT-r5.pdf":
+            selected_pages = list(range(2, 5))
+        else:
+            selected_pages = None
         if selected_pages:
             selected_pdf(src, dest, selected_pages)
         else:
@@ -195,8 +200,8 @@ def main() -> int:
             "page_count": str(pages),
             "bytes": str(dest.stat().st_size),
             "sha256": sha256(dest),
-            "source_format": "manufacturer PDF, original bytes",
-            "notes": "Official product record is listed and is not marked discontinued or retired." + (" Print copy keeps source PDF pages 2-9 (parts diagrams, part legends, and wiring diagrams); front matter and technical data are omitted. Full official source PDF remains in the TapeTech archive." if selected_pages else ""),
+            "source_format": "manufacturer PDF, original bytes" if not selected_pages else "Print-only page selection from official manufacturer PDF",
+            "notes": "Official product record is listed and is not marked discontinued or retired." + (" Print copy keeps source PDF pages 2-9 (parts diagrams, part legends, and wiring diagrams); front matter and technical data are omitted. Full official source PDF remains in the TapeTech archive." if item["local_filename"] == "CTPMP_SCH.pdf" else " Print copy keeps source PDF pages 2-4 (assembly/parts diagrams); pack-and-ship and field-installation instruction pages are omitted. Full official source PDF remains in the TapeTech archive." if item["local_filename"] == "MWS-TT-r5.pdf" else ""),
         })
 
     # Platinum: the manufacturer exposes print-quality diagram images in its
