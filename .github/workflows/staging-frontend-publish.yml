@@ -98,7 +98,7 @@ jobs:
           RELEASE_SHA: ${{ steps.identity.outputs.release_sha }}
         run: |
           set -euo pipefail
-          root=frontend/dist-staging
+          root=dist-staging
           for file in index.html .htaccess asset-manifest.json robots.txt site.webmanifest; do
             test -s "$root/$file" || { echo "::error::Missing or empty staging artifact file: $file"; exit 2; }
           done
@@ -107,7 +107,7 @@ jobs:
           import pathlib
           import re
 
-          root = pathlib.Path("frontend/dist-staging")
+          root = pathlib.Path("dist-staging")
           manifest = json.loads((root / "asset-manifest.json").read_text())
           entrypoints = manifest.get("entrypoints")
           assert isinstance(entrypoints, list) and entrypoints, "Missing staging entrypoints"
