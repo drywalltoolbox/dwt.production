@@ -1,10 +1,6 @@
 name: Publish React Frontend to Staging
 
 on:
-  push:
-    branches: [main]
-    paths-ignore:
-      - 'docs/operations/scheduled-workflows/**'
   workflow_dispatch:
     inputs:
       confirm:
