@@ -1,0 +1,2078 @@
+{
+  "captured_at": "2026-12-03T02:10:34Z",
+  "schematic_page": "https://tapetech.com/parts-and-schematics/",
+  "product_catalog_api": "https://tapetech.com/wp-json/wc/store/v1/products",
+  "operation_guides_page": "https://tapetech.com/operation-guides/",
+  "published_product_records_audited": 1700,
+  "resources": [
+    {
+      "title": "03TT Schematic",
+      "model_tags": [
+        "03TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/06/03TT_SCH.pdf",
+      "source_document_id": "4514",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/06/03TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "03TT -> SKU 03TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/easyclean-automatic-mini-taper/)"
+      ]
+    },
+    {
+      "title": "04TT Schematic",
+      "model_tags": [
+        "04TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/04TT_SCH.pdf",
+      "source_document_id": "58953",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "04TT -> SKU 04tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/easyclean-automatic-taper-2/)"
+      ]
+    },
+    {
+      "title": "05TT Schematic",
+      "model_tags": [
+        "05TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/05TT_SCH.pdf",
+      "source_document_id": "58956",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "05TT -> SKU 05tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/automatic-taper/)"
+      ]
+    },
+    {
+      "title": "07TT Schematic",
+      "model_tags": [
+        "07TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/06/07TT_SCH_v11.pdf",
+      "source_document_id": "4516",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/06/07TT_SCH_v11.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "07TT -> SKU 07TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/easyclean-automatic-taper/)"
+      ]
+    },
+    {
+      "title": "07TT-C Schematic",
+      "model_tags": [
+        "07TTC"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/07TTC_SCH_v2.pdf",
+      "source_document_id": "4653",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/07TTC_SCH_v2.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "07TTC -> SKU 07TT-C (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/carbon-fiber-automatic-taper/)"
+      ]
+    },
+    {
+      "title": "10TT Schematic",
+      "model_tags": [
+        "10TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/10TT_SCH.pdf",
+      "source_document_id": "58968",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "10TT -> SKU 10tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/taper-extension/)"
+      ]
+    },
+    {
+      "title": "12TT Schematic",
+      "model_tags": [
+        "12TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/12TT_SCH.pdf",
+      "source_document_id": "58976",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "12TT -> SKU 12tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/monster-mesh-taper/)"
+      ]
+    },
+    {
+      "title": "13TT Schematic",
+      "model_tags": [
+        "13TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/13TT_SCH.pdf",
+      "source_document_id": "58978",
+      "download_url": "",
+      "official_product_status": "UNVERIFIED_NOT_SAVED",
+      "status_evidence": [
+        "no exact official published product SKU match for: 13TT"
+      ]
+    },
+    {
+      "title": "14TT Schematic",
+      "model_tags": [
+        "14TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/14TT_SCH.pdf",
+      "source_document_id": "4655",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "14TT -> SKU 14TT (official product is in discontinued-products category; https://tapetech.com/product/mudrunner/)"
+      ]
+    },
+    {
+      "title": "15TT Schematic",
+      "model_tags": [
+        "15TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/15TT_SCH.pdf",
+      "source_document_id": "58982",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "15TT -> SKU 15tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/inside-corner-roller-2/)"
+      ]
+    },
+    {
+      "title": "15TTE Schematic",
+      "model_tags": [
+        "15TTE"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/15TTE_SCH.pdf",
+      "source_document_id": "4657",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/15TTE_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "15TTE -> SKU 15TTE (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/inside-corner-roller/)"
+      ]
+    },
+    {
+      "title": "16TT Schematic",
+      "model_tags": [
+        "16TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/16TT_SCH.pdf",
+      "source_document_id": "4659",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/16TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "16TT -> SKU 16TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/applicator-head/)"
+      ]
+    },
+    {
+      "title": "16TT90 Schematic",
+      "model_tags": [
+        "16TT90"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/16TT90_SCH.pdf",
+      "source_document_id": "4661",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/16TT90_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "16TT90 -> SKU 16TT90 (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/applicator-head-90-degree-inside-corner/)"
+      ]
+    },
+    {
+      "title": "16TTBN Schematic",
+      "model_tags": [
+        "16TTBN"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/16TTBN_SCH.pdf",
+      "source_document_id": "58986",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "16TTBN -> SKU 16ttbn (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/mud-head-for-outside-bullnose-corner/)"
+      ]
+    },
+    {
+      "title": "16TTIO Schematic",
+      "model_tags": [
+        "16TTIO"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/16TTIO_SCH.pdf",
+      "source_document_id": "58993",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "16TTIO -> SKU 16ttio (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/mud-head-for-inside-offset-corner-135-degrees/)"
+      ]
+    },
+    {
+      "title": "16TTL Schematic",
+      "model_tags": [
+        "16TTL"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/16TTL_SCH.pdf",
+      "source_document_id": "58997",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "16TTL -> SKU 16ttl (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/mud-head-for-l-trim/)"
+      ]
+    },
+    {
+      "title": "16TTOO Schematic",
+      "model_tags": [
+        "16TTOO"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/16TTOO_SCH.pdf",
+      "source_document_id": "59126",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "16TTOO -> SKU 16ttoo (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/mud-head-for-outside-offset-corner-135-degrees/)"
+      ]
+    },
+    {
+      "title": "17TT Schematic",
+      "model_tags": [
+        "17TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/17TT_SCH.pdf",
+      "source_document_id": "4663",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/17TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "17TT -> SKU 17TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/outside-corner-roller/)"
+      ]
+    },
+    {
+      "title": "17TTE Schematic",
+      "model_tags": [
+        "17TTE"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/17TTE_SCH.pdf",
+      "source_document_id": "4665",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/17TTE_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "17TTE -> SKU 17TTE (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/flex-tape-outside-corner-roller/)"
+      ]
+    },
+    {
+      "title": "18TT Schematic",
+      "model_tags": [
+        "18TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/18TT_SCH.pdf",
+      "source_document_id": "59130",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "18TT -> SKU 18tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/4-utility-box/)"
+      ]
+    },
+    {
+      "title": "19TT Schematic",
+      "model_tags": [
+        "19TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/19TT_SCH.pdf",
+      "source_document_id": "59134",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "19TT -> SKU 19tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/utility-box-extension-handle/)"
+      ]
+    },
+    {
+      "title": "20TTX Schematic",
+      "model_tags": [
+        "20TTX"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/20TTX_SCH.pdf",
+      "source_document_id": "59138",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "20TTX -> SKU 20TTX (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/7-flat-box/)"
+      ]
+    },
+    {
+      "title": "22TT Schematic",
+      "model_tags": [
+        "22TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/22TT_SCH.pdf",
+      "source_document_id": "59149",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "22TT -> SKU 22tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/22tt-7-high-capacity-flat-box/)"
+      ]
+    },
+    {
+      "title": "24TT Schematic",
+      "model_tags": [
+        "24TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/24TT_SCH.pdf",
+      "source_document_id": "59162",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "24TT -> SKU 24tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/7-power-assist-flat-box/)"
+      ]
+    },
+    {
+      "title": "25TTX Schematic",
+      "model_tags": [
+        "25TTX"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/25TTX_SCH.pdf",
+      "source_document_id": "59141",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "25TTX -> SKU 25TTX (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/10-flat-box/)"
+      ]
+    },
+    {
+      "title": "27TT Schematic",
+      "model_tags": [
+        "27TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/27TT_SCH.pdf",
+      "source_document_id": "59153",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "27TT -> SKU 27tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/27tt-10-high-capacity-flat-box/)"
+      ]
+    },
+    {
+      "title": "28TT Schematic",
+      "model_tags": [
+        "28TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/28TT_SCH.pdf",
+      "source_document_id": "59178",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "28TT -> SKU 28tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/10-power-assist-flat-box/)"
+      ]
+    },
+    {
+      "title": "30TTX Schematic",
+      "model_tags": [
+        "30TTX"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/30TTX_SCH.pdf",
+      "source_document_id": "59146",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "30TTX -> SKU 30TTX (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/30ttx-12-flat-box/)"
+      ]
+    },
+    {
+      "title": "32TT Schematic",
+      "model_tags": [
+        "32TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/32TT_SCH.pdf",
+      "source_document_id": "59158",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "32TT -> SKU 32tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/12-high-capacity-flat-box/)"
+      ]
+    },
+    {
+      "title": "33TT Schematic",
+      "model_tags": [
+        "33TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/33TT_SCH.pdf",
+      "source_document_id": "59181",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "33TT -> SKU 33tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/12-power-assist-flat-box/)"
+      ]
+    },
+    {
+      "title": "35TT Schematic",
+      "model_tags": [
+        "35TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/35TT_SCH.pdf",
+      "source_document_id": "59185",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "35TT -> SKU 35tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/8-corner-applicator-2/)"
+      ]
+    },
+    {
+      "title": "40TT Schematic",
+      "model_tags": [
+        "40TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/40TT_SCH.pdf",
+      "source_document_id": "59190",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "40TT -> SKU 40TT (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/2-corner-finisher-2/)"
+      ]
+    },
+    {
+      "title": "40XTT Schematic",
+      "model_tags": [
+        "40XTT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/40XTT_SCH.pdf",
+      "source_document_id": "4667",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/40XTT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "40XTT -> SKU 40XTT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/2-corner-finisher/)"
+      ]
+    },
+    {
+      "title": "42TT Schematic",
+      "model_tags": [
+        "42TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/42TT_SCH.pdf",
+      "source_document_id": "4669",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/42TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "42TT -> SKU 42TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/2-5-corner-finisher/)"
+      ]
+    },
+    {
+      "title": "45TT Schematic",
+      "model_tags": [
+        "45TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/45TT_SCH.pdf",
+      "source_document_id": "59194",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "45TT -> SKU 45TT (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/3-corner-finisher/)"
+      ]
+    },
+    {
+      "title": "48TT Schematic",
+      "model_tags": [
+        "48TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/48TT_SCH.pdf",
+      "source_document_id": "4671",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/48TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "48TT -> SKU 48TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/3-easyroll-adj-corner-finisher-2/)"
+      ]
+    },
+    {
+      "title": "48XTT Schematic",
+      "model_tags": [
+        "48XTT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/48XTT_SCH.pdf",
+      "source_document_id": "4673",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/48XTT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "48XTT -> SKU 48XTT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/3-easyroll-adj-corner-finisher/)"
+      ]
+    },
+    {
+      "title": "50TT Schematic",
+      "model_tags": [
+        "50TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/50TT_SCH.pdf",
+      "source_document_id": "59198",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "50TT -> SKU 50tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/7-corner-applicator-2/)"
+      ]
+    },
+    {
+      "title": "63TT Schematic",
+      "model_tags": [
+        "63TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/63TT_SCH.pdf",
+      "source_document_id": "59201",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "63TT -> SKU 63tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/63tt-2-nail-spotter/)"
+      ]
+    },
+    {
+      "title": "68TT Schematic",
+      "model_tags": [
+        "68TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/68TT_SCH.pdf",
+      "source_document_id": "59207",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "68TT -> SKU 68tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/3-nail-spotter/)"
+      ]
+    },
+    {
+      "title": "72TT Schematic",
+      "model_tags": [
+        "72TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/72TT_SCH.pdf",
+      "source_document_id": "59210",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "72TT -> SKU 72tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/loading-pump/)"
+      ]
+    },
+    {
+      "title": "73TT Schematic",
+      "model_tags": [
+        "73TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/73TT_SCH.pdf",
+      "source_document_id": "59215",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "73TT -> SKU 73tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/loading-pump-2/)"
+      ]
+    },
+    {
+      "title": "76TT Schematic",
+      "model_tags": [
+        "76TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/76TT-rF.pdf",
+      "source_document_id": "4675",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/76TT-rF.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "76TT -> SKU 76TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/easyclean-loading-pump/)"
+      ]
+    },
+    {
+      "title": "76TT-CA Schematic",
+      "model_tags": [
+        "76TT-CA"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/76TT-CA_SCH.pdf",
+      "source_document_id": "38738",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/76TT-CA_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "76TT-CA -> SKU 76TT-CA (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/easyclean-loading-pump-for-canada/)"
+      ]
+    },
+    {
+      "title": "76XLTT Schematic",
+      "model_tags": [
+        "76XLTT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/76XLTT_SCH.pdf",
+      "source_document_id": "4676",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/76XLTT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "76XLTT -> SKU 76XLTT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/extra-long-easyclean-loading-pump/)"
+      ]
+    },
+    {
+      "title": "8000TT-PA Schematic",
+      "model_tags": [
+        "8000TT-PA"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/8000TT-PA_SCH.pdf",
+      "source_document_id": "38740",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/8000TT-PA_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "8000TT-PA -> SKU 8000TT-PA (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/wizard-handle-for-power-assist/)"
+      ]
+    },
+    {
+      "title": "8034TT Schematic",
+      "model_tags": [
+        "8034TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/8034TT_SCH.pdf",
+      "source_document_id": "4686",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/8034TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "8034TT -> SKU 8034TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/34-finishing-box-handle/)"
+      ]
+    },
+    {
+      "title": "8042TT Schematic",
+      "model_tags": [
+        "8042TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/8042TT_SCH.pdf",
+      "source_document_id": "4688",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/8042TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "8042TT -> SKU 8042TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/42-finishing-box-handle/)"
+      ]
+    },
+    {
+      "title": "8054TT Schematic",
+      "model_tags": [
+        "8054TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/8054TT_SCH.pdf",
+      "source_document_id": "4690",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/8054TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "8054TT -> SKU 8054TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/54-finishing-box-handle/)"
+      ]
+    },
+    {
+      "title": "8072TT Schematic",
+      "model_tags": [
+        "8072TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/8072TT_SCH.pdf",
+      "source_document_id": "4692",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/8072TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "8072TT -> SKU 8072TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/72-finishing-box-handle/)"
+      ]
+    },
+    {
+      "title": "8134TT Schematic",
+      "model_tags": [
+        "8134TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/8134TT_SCH.pdf",
+      "source_document_id": "4694",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/8134TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "8134TT -> SKU 8134TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/34-easyfinish-box-handle/)"
+      ]
+    },
+    {
+      "title": "8142TT Schematic",
+      "model_tags": [
+        "8142TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/8142TT_SCH.pdf",
+      "source_document_id": "4696",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/8142TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "8142TT -> SKU 8142TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/42-easyfinish-box-handle/)"
+      ]
+    },
+    {
+      "title": "8154TT Schematic",
+      "model_tags": [
+        "8154TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/8154TT_SCH.pdf",
+      "source_document_id": "4698",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/8154TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "8154TT -> SKU 8154TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/54-easyfinish-box-handle/)"
+      ]
+    },
+    {
+      "title": "8172TT Schematic",
+      "model_tags": [
+        "8172TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/8172TT_SCH.pdf",
+      "source_document_id": "4700",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/8172TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "8172TT -> SKU 8172TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/72-easyfinish-box-handle/)"
+      ]
+    },
+    {
+      "title": "85T Schematic",
+      "model_tags": [
+        "85T"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/85T_SCH.pdf",
+      "source_document_id": "4678",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/85T_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "85T -> SKU 85T (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/gooseneck-adapter/)"
+      ]
+    },
+    {
+      "title": "85XLTT Schematic",
+      "model_tags": [
+        "85XLTT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/document/85xltt-schematic/",
+      "source_document_id": "38742",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/85XLTT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "85XLTT -> SKU 85XLTT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/extra-long-gooseneck-adapter/)"
+      ]
+    },
+    {
+      "title": "88TT Schematic",
+      "model_tags": [
+        "88TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/88TT_SCH.pdf",
+      "source_document_id": "59257",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "88TT -> SKU 88tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/extendable-box-handle/)"
+      ]
+    },
+    {
+      "title": "88TTA Schematic",
+      "model_tags": [
+        "88TTA"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/88TTA_SCH.pdf",
+      "source_document_id": "59261",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "88TTA -> SKU 88TTA (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/corner-applicator-extension-handle/)"
+      ]
+    },
+    {
+      "title": "88TTE Schematic",
+      "model_tags": [
+        "88TTE"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/88TTE_SCH.pdf",
+      "source_document_id": "4680",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/88TTE_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "88TTE -> SKU 88TTE (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/xtender-finishing-box-handle/)"
+      ]
+    },
+    {
+      "title": "88TTF Schematic",
+      "model_tags": [
+        "88TTF"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/88TTF_SCH.pdf",
+      "source_document_id": "59266",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "88TTF -> SKU 88TTF (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/corner-finisher-extension-handle/)"
+      ]
+    },
+    {
+      "title": "88TTN Schematic",
+      "model_tags": [
+        "88TTN"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/88TTN_SCH.pdf",
+      "source_document_id": "59272",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "88TTN -> SKU 88TTN (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/nail-spotter-extension-handle/)"
+      ]
+    },
+    {
+      "title": "88TTR Schematic",
+      "model_tags": [
+        "88TTR"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/88TTR_SCH.pdf",
+      "source_document_id": "59274",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "88TTR -> SKU 88TTR (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/corner-roller-extension-handle/)"
+      ]
+    },
+    {
+      "title": "90T Schematic",
+      "model_tags": [
+        "90T"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/90T_SCH.pdf",
+      "source_document_id": "4682",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/90T_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "90T -> SKU 90T (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/filler-adapter/)"
+      ]
+    },
+    {
+      "title": "90T Schematic – pre 2014",
+      "model_tags": [
+        "90T"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/90T_SCH_pre2014.pdf",
+      "source_document_id": "4683",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/90T_SCH_pre2014.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "90T -> SKU 90T (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/filler-adapter/)"
+      ]
+    },
+    {
+      "title": "90T Schematic (Rev D 2026)",
+      "model_tags": [
+        "90T"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2026/09/90T-rD.pdf",
+      "source_document_id": "71581",
+      "download_url": "https://tapetech.com/wp-content/uploads/2026/09/90T-rD.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "90T -> SKU 90T (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/filler-adapter/)"
+      ]
+    },
+    {
+      "title": "98TT Schematic",
+      "model_tags": [
+        "98TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/98TT_SCH.pdf",
+      "source_document_id": "59322",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "98TT -> SKU 98tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/mudrunner-extension-handle/)"
+      ]
+    },
+    {
+      "title": "ATX01TT Schematic",
+      "model_tags": [
+        "ATX01TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/ATX01TT_SCH.pdf",
+      "source_document_id": "4702",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/ATX01TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "ATX01TT -> SKU ATX01TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/automatic-taper-extension/)"
+      ]
+    },
+    {
+      "title": "B74TT Schematic",
+      "model_tags": [
+        "B74TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/B74TT_SCH.pdf",
+      "source_document_id": "59304",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "B74TT -> SKU B74TT (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/loading-pump-3/)"
+      ]
+    },
+    {
+      "title": "B75TT Schematic",
+      "model_tags": [
+        "B75TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/B75TT_01.pdf",
+      "source_document_id": "59318",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "B75TT -> SKU b75tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/loading-pump-4/)"
+      ]
+    },
+    {
+      "title": "B89TT Schematic",
+      "model_tags": [
+        "B89TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/B89TT_SCH.pdf",
+      "source_document_id": "59307",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "B89TT -> SKU b89tt (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/gooseneck/)"
+      ]
+    },
+    {
+      "title": "BH Schematic",
+      "model_tags": [
+        "BH"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/BH_SCH.pdf",
+      "source_document_id": "38744",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/BH_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "BH -> SKU BH (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/brakeless-handles-2/)"
+      ]
+    },
+    {
+      "title": "BHE Schematic",
+      "model_tags": [
+        "BHE"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/BHE_SCH.pdf",
+      "source_document_id": "38748",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/BHE_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "BHE -> SKU BHE (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/brakeless-handles/)"
+      ]
+    },
+    {
+      "title": "CA07TT Schematic",
+      "model_tags": [
+        "CA07TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/CA07TT_SCH.pdf",
+      "source_document_id": "4704",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/CA07TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CA07TT -> SKU CA07TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/7-corner-applicator/)"
+      ]
+    },
+    {
+      "title": "CA08TT Schematic",
+      "model_tags": [
+        "CA08TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/CA08TT_SCH.pdf",
+      "source_document_id": "4706",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/CA08TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CA08TT -> SKU CA08TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/8-corner-applicator/)"
+      ]
+    },
+    {
+      "title": "CF07H Schematic",
+      "model_tags": [
+        "CF07H"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/CF07H_SCH.pdf",
+      "source_document_id": "4707",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/CF07H_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CF07H -> SKU CF07H (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/7-continuous-flow-finishing-box/)"
+      ]
+    },
+    {
+      "title": "CF12H Schematic",
+      "model_tags": [
+        "CF12H"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/CF12H_SCH.pdf",
+      "source_document_id": "4708",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/CF12H_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CF12H -> SKU CF12H (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/12-continuous-flow-finishing-box/)"
+      ]
+    },
+    {
+      "title": "CF25TT Schematic",
+      "model_tags": [
+        "CF25TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/CF25TT_SCH.pdf",
+      "source_document_id": "38752",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/CF25TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CF25TT -> SKU CF25TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/2-5-direct-flusher-cf25tt/)"
+      ]
+    },
+    {
+      "title": "CF30TT Schematic",
+      "model_tags": [
+        "CF30TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/CF30TT_SCH.pdf",
+      "source_document_id": "38754",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/CF30TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CF30TT -> SKU CF30TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/3-direct-flusher-cf30tt/)"
+      ]
+    },
+    {
+      "title": "CF35TT Schematic",
+      "model_tags": [
+        "CF35TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/CF35TT_SCH.pdf",
+      "source_document_id": "38758",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/CF35TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CF35TT -> SKU CF35TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/3-5-direct-flusher/)"
+      ]
+    },
+    {
+      "title": "CF40TT Schematic",
+      "model_tags": [
+        "CF40TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/CF40TT_SCH.pdf",
+      "source_document_id": "38760",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/CF40TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CF40TT -> SKU CF40TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/4-direct-flusher-cf40tt/)"
+      ]
+    },
+    {
+      "title": "CFHTT Schematic",
+      "model_tags": [
+        "CFH40TT",
+        "CFH66TT",
+        "T14CF"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/CFHTT-rA.pdf",
+      "source_document_id": "4755",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/CFHTT-rA.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CFH40TT -> SKU CFH40TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/bazooka-cfs-40-continuous-flow-support-handle/)",
+        "CFH66TT -> SKU CFH66TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/bazooka-cfs-66-continuous-flow-support-handle/)",
+        "T14CF -> SKU t14cf (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/bazooka-cfs-42-corner-finisher-handle/)"
+      ]
+    },
+    {
+      "title": "CFS8034TT Schematic",
+      "model_tags": [
+        "CFS8034TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/CFS8034TT_SCH.pdf",
+      "source_document_id": "4709",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/CFS8034TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CFS8034TT -> SKU CFS8034TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/34-continuous-flow-finishing-box-handle/)"
+      ]
+    },
+    {
+      "title": "CFS8047TT Schematic",
+      "model_tags": [
+        "CFS8047TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/CFS8047TT_SCH.pdf",
+      "source_document_id": "4710",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/CFS8047TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CFS8047TT -> SKU CFS8047TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/47-continuous-flow-finishing-box-handle/)"
+      ]
+    },
+    {
+      "title": "CFS8060TT Schematic",
+      "model_tags": [
+        "CFS8060TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/CFS8060TT_SCH.pdf",
+      "source_document_id": "4711",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/CFS8060TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CFS8060TT -> SKU CFS8060TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/60-continuous-flow-finishing-box-handle/)"
+      ]
+    },
+    {
+      "title": "CFS8072TT Schematic",
+      "model_tags": [
+        "CFS8072TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/CFS8072TT_SCH.pdf",
+      "source_document_id": "4712",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/CFS8072TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CFS8072TT -> SKU CFS8072TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/72-continuous-flow-finishing-box-handle/)"
+      ]
+    },
+    {
+      "title": "CH55TT Schematic",
+      "model_tags": [
+        "CH55TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/CH55TT_SCH.pdf",
+      "source_document_id": "38787",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/CH55TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CH55TT -> SKU CH55TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/cove-applicator-head-55-mm/)"
+      ]
+    },
+    {
+      "title": "CH75TT Schematic",
+      "model_tags": [
+        "CH75TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/CH75TT_SCH.pdf",
+      "source_document_id": "38789",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/CH75TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CH75TT -> SKU CH75TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/cove-applicator-head-75-mm/)"
+      ]
+    },
+    {
+      "title": "CH83TT Schematic",
+      "model_tags": [
+        "CH83TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/CH83TT_SCH.pdf",
+      "source_document_id": "38793",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/CH83TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CH83TT -> SKU CH83TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/cove-applicator-head-83-mm/)"
+      ]
+    },
+    {
+      "title": "CH90TT Schematic",
+      "model_tags": [
+        "CH90TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/CH90TT_SCH.pdf",
+      "source_document_id": "38795",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/CH90TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CH90TT -> SKU CH90TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/cove-applicator-head-90-mm/)"
+      ]
+    },
+    {
+      "title": "CT24TT Schematic",
+      "model_tags": [
+        "CT24TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/CT24TT_SCH.pdf",
+      "source_document_id": "38775",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/CT24TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CT24TT -> SKU CT24TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/24-compound-tube/)"
+      ]
+    },
+    {
+      "title": "CT36TT Schematic",
+      "model_tags": [
+        "CT36TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/CT36TT_SCH.pdf",
+      "source_document_id": "38780",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/CT36TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CT36TT -> SKU CT36TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/36-compound-tube/)"
+      ]
+    },
+    {
+      "title": "CT42TT Schematic",
+      "model_tags": [
+        "CT42TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/CT42TT_SCH.pdf",
+      "source_document_id": "38783",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/CT42TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CT42TT -> SKU CT42TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/42-compound-tube/)"
+      ]
+    },
+    {
+      "title": "CTPMP Schematic",
+      "model_tags": [
+        "CTPMP"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/CTPMP_SCH.pdf",
+      "source_document_id": "4714",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/CTPMP_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "CTPMP -> SKU CTPMP (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/bazooka-continuous-flow-pump/)"
+      ]
+    },
+    {
+      "title": "EHC07 Schematic",
+      "model_tags": [
+        "EHC07"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/EHC07_SCH.pdf",
+      "source_document_id": "4719",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/EHC07_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "EHC07 -> SKU EHC07 (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/7-maxxbox/)"
+      ]
+    },
+    {
+      "title": "EHC10 Schematic",
+      "model_tags": [
+        "EHC10"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/EHC10_SCH.pdf",
+      "source_document_id": "4721",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/EHC10_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "EHC10 -> SKU EHC10 (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/10-maxxbox/)"
+      ]
+    },
+    {
+      "title": "EHC12 Schematic",
+      "model_tags": [
+        "EHC12"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/EHC12_SCH.pdf",
+      "source_document_id": "4723",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/EHC12_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "EHC12 -> SKU EHC12 (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/12-maxxbox/)"
+      ]
+    },
+    {
+      "title": "EZ07H Schematic",
+      "model_tags": [
+        "EZ07H"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/EZ07H_SCH.pdf",
+      "source_document_id": "59279",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "EZ07H -> SKU ez07h (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/7-high-capacity-finishing-box/)"
+      ]
+    },
+    {
+      "title": "EZ07TT Schematic",
+      "model_tags": [
+        "EZ07TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/EZ07TT_SCH.pdf",
+      "source_document_id": "4725",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/EZ07TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "EZ07TT -> SKU EZ07TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/7-easyclean-finishing-box/)"
+      ]
+    },
+    {
+      "title": "EZ10H Schematic",
+      "model_tags": [
+        "EZ10H"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/EZ10H_SCH.pdf",
+      "source_document_id": "59283",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "EZ10H -> SKU ez10h (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/10-high-capacity-finishing-box/)"
+      ]
+    },
+    {
+      "title": "EZ10TT Schematic",
+      "model_tags": [
+        "EZ10TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/EZ10TT_SCH.pdf",
+      "source_document_id": "4727",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/EZ10TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "EZ10TT -> SKU EZ10TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/10-easyclean-finishing-box/)"
+      ]
+    },
+    {
+      "title": "EZ12H Schematic",
+      "model_tags": [
+        "EZ12H"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/EZ12H_SCH.pdf",
+      "source_document_id": "59288",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "EZ12H -> SKU ez12h (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/12-high-capacity-finishing-box/)"
+      ]
+    },
+    {
+      "title": "EZ12TT Schematic",
+      "model_tags": [
+        "EZ12TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/EZ12TT_SCH.pdf",
+      "source_document_id": "4729",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/EZ12TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "EZ12TT -> SKU EZ12TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/12-easyclean-finishing-box/)"
+      ]
+    },
+    {
+      "title": "EZ15TT Schematic",
+      "model_tags": [
+        "EZ15TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/EZ15TT_SCH.pdf",
+      "source_document_id": "4730",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/EZ15TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "EZ15TT -> SKU EZ15TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/15-easyclean-finishing-box/)"
+      ]
+    },
+    {
+      "title": "FHTT Schematic",
+      "model_tags": [
+        "FHTT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/FHTT_SCH.pdf",
+      "source_document_id": "4731",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/FHTT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "FHTT -> SKU FHTT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/fiberglass-handle/)"
+      ]
+    },
+    {
+      "title": "FHTT-CC Schematic",
+      "model_tags": [
+        "FHTT-CC"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/FHTT-CC_SCH.pdf",
+      "source_document_id": "38785",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/FHTT-CC_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "FHTT-CC -> SKU FHTT-CC (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/closet-crusher-fiberglass-handle/)"
+      ]
+    },
+    {
+      "title": "HA Schematic",
+      "model_tags": [
+        "HA"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/HA_SCH.pdf",
+      "source_document_id": "59218",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "HA -> SKU ha (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/corner-applicator-handle/)"
+      ]
+    },
+    {
+      "title": "HF Schematic",
+      "model_tags": [
+        "HF"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/HF_SCH.pdf",
+      "source_document_id": "59253",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "HF -> SKU HF (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/corner-finisher-handle/)"
+      ]
+    },
+    {
+      "title": "HN Schematic",
+      "model_tags": [
+        "HN"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/HN_SCH.pdf",
+      "source_document_id": "59248",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "HN -> SKU HN (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/nail-spotter-handle/)"
+      ]
+    },
+    {
+      "title": "HR Schematic",
+      "model_tags": [
+        "HR"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/HR_SCH.pdf",
+      "source_document_id": "59223",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "HR -> SKU hr (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/corner-roller-handle/)"
+      ]
+    },
+    {
+      "title": "MR01TT Schematic",
+      "model_tags": [
+        "MR01TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2025/02/MR01TT_SCH.pdf",
+      "source_document_id": "62685",
+      "download_url": "https://tapetech.com/wp-content/uploads/2025/02/MR01TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "MR01TT -> SKU MR01TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/tapetech-mudrunner-pro/)"
+      ]
+    },
+    {
+      "title": "MWS01TT Schematic",
+      "model_tags": [
+        "MWS01TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2025/09/MWS-TT-r5.pdf",
+      "source_document_id": "4733",
+      "download_url": "https://tapetech.com/wp-content/uploads/2025/09/MWS-TT-r5.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "MWS01TT -> SKU MWS01-TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/mobile-wash-station/)"
+      ]
+    },
+    {
+      "title": "NS02TT Schematic",
+      "model_tags": [
+        "NS02TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/NS02TT_SCH.pdf",
+      "source_document_id": "4736",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/NS02TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "NS02TT -> SKU NS02TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/2-easyclean-nail-spotter/)"
+      ]
+    },
+    {
+      "title": "NS03TT Schematic",
+      "model_tags": [
+        "NS03TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/01/NS03TT_SCH.pdf",
+      "source_document_id": "4738",
+      "download_url": "https://tapetech.com/wp-content/uploads/2024/01/NS03TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "NS03TT -> SKU NS03TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/3-easyclean-nail-spotter/)"
+      ]
+    },
+    {
+      "title": "PA07H Schematic",
+      "model_tags": [
+        "PA07H"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/PA07H_SCH.pdf",
+      "source_document_id": "59292",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "PA07H -> SKU PA07H (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/7-power-assist-finishing-box/)"
+      ]
+    },
+    {
+      "title": "PA10H Schematic",
+      "model_tags": [
+        "PA10H"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/PA10H_SCH.pdf",
+      "source_document_id": "59296",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "PA10H -> SKU PA10H (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/10-power-assist-finishing-box/)"
+      ]
+    },
+    {
+      "title": "PA12H Schematic",
+      "model_tags": [
+        "PA12H"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2024/05/PA12H_SCH.pdf",
+      "source_document_id": "59300",
+      "download_url": "",
+      "official_product_status": "DISCONTINUED_OR_RETIRED_NOT_SAVED",
+      "status_evidence": [
+        "PA12H -> SKU PA12H (official product is in discontinued-products category; official product description explicitly says discontinued/retired; https://tapetech.com/product/12-power-assist-finishing-box/)"
+      ]
+    },
+    {
+      "title": "PAHC07 Schematic",
+      "model_tags": [
+        "PAHC07"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/PAHC07_SCH.pdf",
+      "source_document_id": "4740",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/PAHC07_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "PAHC07 -> SKU PAHC07 (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/7-power-assist-maxxbox/)"
+      ]
+    },
+    {
+      "title": "PAHC10 Schematic",
+      "model_tags": [
+        "PAHC10"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2025/02/PAHC10_SCH_v2.pdf",
+      "source_document_id": "4742",
+      "download_url": "https://tapetech.com/wp-content/uploads/2025/02/PAHC10_SCH_v2.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "PAHC10 -> SKU PAHC10 (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/10-power-assist-maxxbox/)"
+      ]
+    },
+    {
+      "title": "PAHC12 Schematic",
+      "model_tags": [
+        "PAHC12"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/PAHC12_SCH.pdf",
+      "source_document_id": "4744",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/PAHC12_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "PAHC12 -> SKU PAHC12 (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/12-power-assist-maxxbox/)"
+      ]
+    },
+    {
+      "title": "QB06-QSX Schematic",
+      "model_tags": [
+        "QB06-QSX"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/QB06-QSX_SCH.pdf",
+      "source_document_id": "4746",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/QB06-QSX_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "QB06-QSX -> SKU QB06-QSX (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/6-5-quickbox/)"
+      ]
+    },
+    {
+      "title": "QB08-QSX Schematic",
+      "model_tags": [
+        "QB08-QSX"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/QB08-QSX_SCH.pdf",
+      "source_document_id": "4748",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/QB08-QSX_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "QB08-QSX -> SKU QB08-QSX (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/8-5-quickbox-qsx/)"
+      ]
+    },
+    {
+      "title": "T05CF Schematic",
+      "model_tags": [
+        "T05CF"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/T05CF_SCH.pdf",
+      "source_document_id": "4750",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/T05CF_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "T05CF -> SKU T05CF (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/bazooka-continuous-flow-taper/)"
+      ]
+    },
+    {
+      "title": "TC01TT Schematic",
+      "model_tags": [
+        "TC01TT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2023/10/TC01TT_SCH.pdf",
+      "source_document_id": "38806",
+      "download_url": "https://tapetech.com/wp-content/uploads/2023/10/TC01TT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "TC01TT -> SKU TC01TT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/tool-caddy/)"
+      ]
+    },
+    {
+      "title": "XHTT Schematic",
+      "model_tags": [
+        "XHTT"
+      ],
+      "source_page_url": "https://tapetech.com/parts-and-schematics/",
+      "source_document_url": "https://tapetech.com/wp-content/uploads/2022/07/XHTT_SCH.pdf",
+      "source_document_id": "4760",
+      "download_url": "https://tapetech.com/wp-content/uploads/2022/07/XHTT_SCH.pdf",
+      "official_product_status": "CURRENT_LISTED_SAVED",
+      "status_evidence": [
+        "XHTT -> SKU XHTT (published official product record; no discontinued/retired marker or category; https://tapetech.com/product/extension-handle-2/)"
+      ]
+    }
+  ],
+  "counts": {
+    "CURRENT_LISTED_SAVED": 75,
+    "DISCONTINUED_OR_RETIRED_NOT_SAVED": 48,
+    "UNVERIFIED_NOT_SAVED": 1
+  },
+  "operation_guides": [
+    {
+      "title": "BHE Operations Guide",
+      "model_tags": [
+        "BHE"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2023/10/BHE_OG.pdf"
+    },
+    {
+      "title": "BH Operations Guide",
+      "model_tags": [
+        "BH"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2023/10/BH_OG.pdf"
+    },
+    {
+      "title": "T14CF Operation and Maintenance Guide",
+      "model_tags": [
+        "T14CF"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/T14CF_OG.pdf"
+    },
+    {
+      "title": "T05CF Operation and Maintenance Guide",
+      "model_tags": [
+        "T05CF"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/T05CF_OG.pdf"
+    },
+    {
+      "title": "QB08-QSX Operation and Maintenance Guide",
+      "model_tags": [
+        "QB08-QSX"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/QB08-QSX_OG.pdf"
+    },
+    {
+      "title": "QB06-QSX Operation and Maintenance Guide",
+      "model_tags": [
+        "QB06-QSX"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/QB06-QSX_OG.pdf"
+    },
+    {
+      "title": "PAHC12 Operation and Maintenance Guide",
+      "model_tags": [
+        "PAHC12"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/PAHC12_OG.pdf"
+    },
+    {
+      "title": "PAHC10 Operation and Maintenance Guide",
+      "model_tags": [
+        "PAHC10"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/PAHC10_OG.pdf"
+    },
+    {
+      "title": "PAHC07 Operation and Maintenance Guide",
+      "model_tags": [
+        "PAHC07"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/PAHC07_OG.pdf"
+    },
+    {
+      "title": "NS03TT Operation and Maintenance Guide",
+      "model_tags": [
+        "NS03TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/NS03TT_OG.pdf"
+    },
+    {
+      "title": "NS02TT Operation and Maintenance Guide",
+      "model_tags": [
+        "NS02TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/NS02TT_OG.pdf"
+    },
+    {
+      "title": "MWS01TT Operation and Maintenance Guide",
+      "model_tags": [
+        "MWS01TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/MWS01-TT_OG.pdf"
+    },
+    {
+      "title": "EZ12TT Operation and Maintenance Guide",
+      "model_tags": [
+        "EZ12TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/EZ12TT_OG.pdf"
+    },
+    {
+      "title": "EZ10TT Operation and Maintenance Guide",
+      "model_tags": [
+        "EZ10TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/EZ10TT_OG.pdf"
+    },
+    {
+      "title": "EZ07TT Operation and Maintenance Guide",
+      "model_tags": [
+        "EZ07TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/EZ07TT_OG.pdf"
+    },
+    {
+      "title": "EHC12 Operation and Maintenance Guide",
+      "model_tags": [
+        "EHC12"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/EHC12_OG.pdf"
+    },
+    {
+      "title": "EHC10 Operation and Maintenance Guide",
+      "model_tags": [
+        "EHC10"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/EHC10_OG.pdf"
+    },
+    {
+      "title": "EHC07 Operation and Maintenance Guide",
+      "model_tags": [
+        "EHC07"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/EHC07_OG.pdf"
+    },
+    {
+      "title": "CTPMP Operation and Maintenance Guide",
+      "model_tags": [
+        "CTPMP"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/CTPMP_OG.pdf"
+    },
+    {
+      "title": "CA08TT Operation and Maintenance Guide",
+      "model_tags": [
+        "CA08TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/CA08TT_OG.pdf"
+    },
+    {
+      "title": "CA07TT Operation and Maintenance Guide",
+      "model_tags": [
+        "CA07TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/CA07TT_OG.pdf"
+    },
+    {
+      "title": "ATX01TT Operation and Maintenance Guide",
+      "model_tags": [
+        "ATX01TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/ATX01TT_OG.pdf"
+    },
+    {
+      "title": "8172TT Operation and Maintenance Guide",
+      "model_tags": [
+        "8172TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/8172TT_OG.pdf"
+    },
+    {
+      "title": "8154TT Operation and Maintenance Guide",
+      "model_tags": [
+        "8154TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/8154TT_OG.pdf"
+    },
+    {
+      "title": "8142TT Operation and Maintenance Guide",
+      "model_tags": [
+        "8142TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/8142TT_OG.pdf"
+    },
+    {
+      "title": "8134TT Operation and Maintenance Guide",
+      "model_tags": [
+        "8134TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/8134TT_OG.pdf"
+    },
+    {
+      "title": "8072TT Operation and Maintenance Guide",
+      "model_tags": [
+        "8072TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/8072TT_OG.pdf"
+    },
+    {
+      "title": "8054TT Operation and Maintenance Guide",
+      "model_tags": [
+        "8054TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/8054TT_OG.pdf"
+    },
+    {
+      "title": "8042TT Operation and Maintenance Guide",
+      "model_tags": [
+        "8042TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/8042TT_OG.pdf"
+    },
+    {
+      "title": "8034TT Operation and Maintenance Guide",
+      "model_tags": [
+        "8034TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/8034TT_OG.pdf"
+    },
+    {
+      "title": "8000TT-PA Operation and Maintenance Guide",
+      "model_tags": [
+        "8000TT-PA"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/8000TT-PA_OG.pdf"
+    },
+    {
+      "title": "90T Operation and Maintenance Guide",
+      "model_tags": [
+        "90T"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/90T_OG.pdf"
+    },
+    {
+      "title": "88TTE Operation and Maintenance Guide",
+      "model_tags": [
+        "88TTE"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/88TTE_OG.pdf"
+    },
+    {
+      "title": "85T Operation and Maintenance Guide",
+      "model_tags": [
+        "85T"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/85T_OG.pdf"
+    },
+    {
+      "title": "76TT Operation and Maintenance Guide",
+      "model_tags": [
+        "76TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/76TT_OG.pdf"
+    },
+    {
+      "title": "48XTT Operation and Maintenance Guide",
+      "model_tags": [
+        "48XTT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/48XTT_OG.pdf"
+    },
+    {
+      "title": "48TT Operation and Maintenance Guide",
+      "model_tags": [
+        "48TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/48TT_OG.pdf"
+    },
+    {
+      "title": "42TT Operation and Maintenance Guide",
+      "model_tags": [
+        "42TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/42TT_OG.pdf"
+    },
+    {
+      "title": "40XTT Operation and Maintenance Guide",
+      "model_tags": [
+        "40XTT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/40XTT_OG.pdf"
+    },
+    {
+      "title": "17TTE Operation and Maintenance Guide",
+      "model_tags": [
+        "17TTE"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/17TTE_OG.pdf"
+    },
+    {
+      "title": "17TT Operation and Maintenance Guide",
+      "model_tags": [
+        "17TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/17TT_OG.pdf"
+    },
+    {
+      "title": "16TT90 Operation and Maintenance Guide",
+      "model_tags": [
+        "16TT90"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/16TT90_OG.pdf"
+    },
+    {
+      "title": "16TT Operation and Maintenance Guide",
+      "model_tags": [
+        "16TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/16TT_OG.pdf"
+    },
+    {
+      "title": "15TTE Operation and Maintenance Guide",
+      "model_tags": [
+        "15TTE"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/15TTE_OG.pdf"
+    },
+    {
+      "title": "07TT-C Operation and Maintenance Guide",
+      "model_tags": [
+        "07TTC"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/07TTC_OG.pdf"
+    },
+    {
+      "title": "07TT Operation and Maintenance Guide",
+      "model_tags": [
+        "07TT"
+      ],
+      "source_url": "https://tapetech.com/wp-content/uploads/2022/07/07TTC_OG.pdf"
+    }
+  ]
+}

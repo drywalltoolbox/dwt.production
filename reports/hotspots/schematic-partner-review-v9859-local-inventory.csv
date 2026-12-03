@@ -1,0 +1,113 @@
+﻿brand_folder,relative_path,record_id,title,diagram_pages,legend_pages,part_entries,coordinate_entries,nonzero_coordinates,exact_id_match_to_live_id,local_data_state
+Asgard,frontend/public/brands/Asgard/Schematics/Adapters/FA01-AD/schematic_data.json,asgard-angle-head-2-5-ah25-ad-adapters-fa01-ad-sch,FA01-AD_SCH,[1],[],6,5,5,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/AngleHeads/AH25-AD/schematic_data.json,asgard-angle-head-2-5-ah25-ad-angleheads-ah25-ad-sch,AH25-AD_SCH,[1],[],23,20,20,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/AngleHeads/AH30-AD/schematic_data.json,asgard-angle-head-3-ah30-ad-sch,AH30-AD_SCH,[1],[],28,28,28,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/AngleHeads/AH35-AD/schematic_data.json,asgard-angle-head-3-5-ah35-ad-sch,AH35-AD_SCH,[1],[],29,28,28,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/AngleHeads/CA08-AD/schematic_data.json,asgard-ca08-ad-applicator-box-head-sch,CA08-AD_SCH,[1],[],32,31,31,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/AngleHeads/CFA-AD/schematic_data.json,asgard-angle-head-adapter-cfa-ad-sch,CFA-AD_SCH,[1],[],3,3,3,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/FinishingBoxes/EHC07-AD/schematic_data.json,asgard-maxxbox-finishing-box-7-ehc07-ad-sch,EHC07-AD_SCH,[1],[],61,58,58,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/FinishingBoxes/EHC10-AD/schematic_data.json,asgard-10-inch-maxxbox-finishing-box-ehc10-ad-sch,EHC10-AD_SCH,[1],[],61,59,59,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/FinishingBoxes/EHC12-AD/schematic_data.json,asgard-maxxbox-finishing-box-12-ehc12-ad-sch,EHC12-AD_SCH,[1],[],63,60,60,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/FinishingBoxes/EZ07-AD/schematic_data.json,asgard-finishing-box-7-ez07-ad-sch,EZ07-AD_SCH,[1],[],55,51,51,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/FinishingBoxes/EZ10-AD/schematic_data.json,asgard-finishing-box-10-ez10-ad-sch,EZ10-AD_SCH,[1],[],55,32,32,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/FinishingBoxes/EZ12-AD/schematic_data.json,asgard-finishing-box-12-ez12-ad-sch,EZ12-AD_SCH,[1],[],56,33,33,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/FinishingBoxes/PA07-AD/schematic_data.json,asgard-power-assist-maxxbox-7-pa07-ad-sch,PA07-AD_SCH,[1],[],76,69,69,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/FinishingBoxes/PA10-AD/schematic_data.json,asgard-power-assist-maxxbox-10-pa10-ad-sch,PA10-AD_SCH,[1],[],74,67,67,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/FinishingBoxes/PA12-AD/schematic_data.json,asgard-power-assist-maxxbox-12-pa12-ad-sch,PA12-AD_SCH,[1],[],76,68,68,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/Handles/BBH-AD/schematic_data.json,asgard-brakeless-box-handle-34-bbh-ad-sch,BBH-AD_SCH,[1],[],9,9,9,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/Handles/BBHE-AD/schematic_data.json,asgard-brakeless-box-extendable-handle-38-60-bbhe-ad-sch,BBHE-AD_SCH,"[1, 2]",[],12,11,11,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/Handles/FBHE-AD/schematic_data.json,asgard-extendable-finishing-box-handle-41-63-fbhe-ad-sch,FBHE-AD_SCH,"[1, 2]",[],26,23,23,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/Handles/FH-AD/schematic_data.json,asgard-fh-ad-fiberglass-handle-43-sch,FH-AD_SCH,[1],[],2,2,2,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/Handles/XH-AD/schematic_data.json,asgard-xh-ad-extension-support-handle-43-76-sch,XH-AD_SCH,[1],[],19,18,18,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/Other/GN01-AD/schematic_data.json,asgard-mud-pumps-gn01-ad-sch,GN01-AD_SCH,[1],[],4,4,4,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/Pumps/LP01-AD/schematic_data.json,asgard-loading-pump-lp01-ad-sch,LP01-AD_SCH,[1],[],35,34,34,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/Rollers/CR01-AD/schematic_data.json,asgard-inside-corner-roller-cr01-ad-sch,CR01-AD_SCH,[1],[],14,14,14,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/Spotters/NS03-AD/schematic_data.json,asgard-nail-spotter-head-only-ns03-ad-sch,NS03-AD_SCH,[1],[],42,41,41,no,has_source_data
+Asgard,frontend/public/brands/Asgard/Schematics/Tapers/AT01-AD/schematic_data.json,asgard-hammer-automatic-taper-at01-ad-sch,AT01-AD_SCH,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",[],35,32,32,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Angleheads/AngleHead/schematic_data.json,columbia-angle-head-sch,columbia-angle-head-sch-schematic-page-01.webp,[1],[],34,28,28,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Applicators/ExternalCorner/schematic_data.json,columbia-billet-mud-applicator-external-90-cext90-sch,columbia-billet-mud-applicator-external-90-cext90-sch-schematic-page-01.webp,[1],[],8,4,4,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Applicators/InsideCornerApplicator/2Wheel/schematic_data.json,columbia-billet-mud-applicator-inside-corner-2-wheels-1-ica2-1-sch,columbia-billet-mud-applicator-inside-corner-2-wheels-1-ica2-1-sch-schematic-page-01.webp,[1],[],10,7,7,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Applicators/InsideCornerApplicator/4Wheel/schematic_data.json,columbia-billet-mud-applicator-inside-corner-4-wheels-1-ica4-1-sch,columbia-billet-mud-applicator-inside-corner-4-wheels-1-ica4-1-sch-schematic-page-01.webp,[1],[],8,5,5,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Applicators/TwoWayInternalCorner/schematic_data.json,columbia-billet-mud-applicator-two-way-internal-corner-4-wheels-icatw-sch,columbia-billet-mud-applicator-two-way-internal-corner-4-wheels-icatw-sch-schematic-page-01.webp,[1],[],6,4,4,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/AutomaticTapers/PredatorTaper/Body/schematic_data.json,columbia-automatic-taper-predator-carbon-fiber-53-ptaper-predatortaper-body-sch,columbia-automatic-taper-predator-carbon-fiber-53-ptaper-predatortaper-body-sch-schematic-page-01.webp,[1],[],48,44,44,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/AutomaticTapers/PredatorTaper/Head/schematic_data.json,columbia-automatic-taper-predator-carbon-fiber-53-ptaper-predatortaper-head-sch,columbia-automatic-taper-predator-carbon-fiber-53-ptaper-predatortaper-head-sch-schematic-page-01.webp,[1],[],187,160,160,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/CompoundTubes/CamLockTube/schematic_data.json,columbia-cam-lock-tube-sch,columbia-cam-lock-tube-sch-schematic-page-01.webp,[1],[],27,25,25,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/CompoundTubes/CompoundTube/schematic_data.json,columbia-compound-tube-sch,columbia-compound-tube-sch-schematic-page-01.webp,[1],[],25,21,21,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/CornerBoxes/ThrottleBox/schematic_data.json,columbia-throttle-corner-flusher-box-sch,columbia-throttle-corner-flusher-box-sch-schematic-page-01.webp,[1],[],43,40,40,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/CornerFlushers/ComboFlusher/schematic_data.json,columbia-combo-flusher-sch,columbia-combo-flusher-sch-schematic-page-01.webp,[1],[],22,18,18,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/CornerFlushers/DirectCornerFlusher/schematic_data.json,columbia-direct-flusher-sch,columbia-direct-flusher-sch-schematic-page-01.webp,[1],[],35,24,24,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/CornerFlushers/StandardCornerFlusher/schematic_data.json,columbia-standard-flusher-sch,columbia-standard-flusher-sch-schematic-page-01.webp,[1],[],14,14,14,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/CornerRollers/CornerCobra/schematic_data.json,columbia-corner-cobra-sch,columbia-corner-cobra-sch-schematic-page-01.webp,[1],[],16,16,16,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/CornerRollers/InsideCornerRoller/schematic_data.json,columbia-corner-roller-sch,columbia-corner-roller-sch-schematic-page-01.webp,[1],[],11,11,11,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/CornerRollers/StandardOutsideCornerRoller/schematic_data.json,columbia-outside-corner-roller-sch,columbia-outside-corner-roller-sch-schematic-page-01.webp,[1],[],17,17,17,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/FinishingBoxes/AutomaticFlatBox/schematic_data.json,columbia-automatic-flat-finishing-box-sch,columbia-automatic-flat-finishing-box-sch-schematic-page-01.webp,[1],[],69,62,62,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/FinishingBoxes/FatBoyBox/schematic_data.json,columbia-automatic-fat-boy-finishing-box-sch,columbia-automatic-fat-boy-finishing-box-sch-schematic-page-01.webp,[1],[],49,45,45,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/FinishingBoxes/FlatBox/schematic_data.json,columbia-flat-finishing-box-sch,columbia-flat-finishing-box-sch-schematic-page-01.webp,[1],[],58,52,52,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Handles/ClosetMonster/schematic_data.json,columbia-closet-monster-handle-sch,columbia-closet-monster-handle-sch-schematic-page-01.webp,[1],[],13,13,13,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Handles/ColumbiaOne/schematic_data.json,columbia-one-handle-sch,columbia-one-handle-sch-schematic-page-01.webp,[1],[],4,4,4,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Handles/FlatBoxHandle/schematic_data.json,columbia-180-grip-flat-box-handle-sch,columbia-180-grip-flat-box-handle-sch-schematic-page-01.webp,[1],[],22,21,21,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Handles/LongExtendableHandle/schematic_data.json,columbia-one-handle-4-8-long-extendible-chxl-sch,columbia-one-handle-4-8-long-extendible-chxl-sch-schematic-page-01.webp,[1],[],15,14,14,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Handles/MatrixBoxHandle/BoxHandle/schematic_data.json,columbia-matrix-box-handle-matrixboxhandle-boxhandle-sch,columbia-matrix-box-handle-matrixboxhandle-boxhandle-sch-schematic-page-01.webp,[1],[],15,14,14,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Handles/MatrixBoxHandle/ExtensionHousing/schematic_data.json,columbia-matrix-box-handle-matrixboxhandle-extensionhousing-sch,columbia-matrix-box-handle-matrixboxhandle-extensionhousing-sch-schematic-page-01.webp,[5],[],10,8,8,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Handles/MatrixBoxHandle/Head/schematic_data.json,columbia-matrix-box-handle-matrixboxhandle-head-sch,columbia-matrix-box-handle-matrixboxhandle-head-sch-schematic-page-01.webp,[2],[],11,11,11,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Handles/MatrixBoxHandle/Lever/schematic_data.json,columbia-matrix-box-handle-matrixboxhandle-lever-sch,columbia-matrix-box-handle-matrixboxhandle-lever-sch-schematic-page-01.webp,[3],[],9,9,9,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Handles/MatrixBoxHandle/Pinchbox/schematic_data.json,columbia-matrix-box-handle-matrixboxhandle-pinchbox-sch,columbia-matrix-box-handle-matrixboxhandle-pinchbox-sch-schematic-page-01.webp,[4],[],10,10,10,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Nailspotters/Nailspotter/schematic_data.json,columbia-nail-spotter-sch,columbia-nail-spotter-sch-schematic-page-01.webp,[1],[],46,41,41,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Pumps/BoxFiller/schematic_data.json,columbia-box-filler-sch,columbia-box-filler-sch-schematic-page-01.webp,[1],[],6,6,6,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Pumps/GooseneckAdapter/schematic_data.json,columbia-gooseneck-sch,columbia-gooseneck-sch-schematic-page-01.webp,[1],[],4,4,4,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Pumps/MudPump/schematic_data.json,columbia-mud-pump-sch,columbia-mud-pump-sch-schematic-page-01.webp,[1],[],53,49,49,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/Pumps/TallBoyMudPump/schematic_data.json,columbia-mud-pump-sch-2,columbia-mud-pump-sch-2-schematic-page-01.webp,[1],[],56,49,49,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/SemiAutomaticTapers/SemiAutomaticTaper/schematic_data.json,columbia-semi-automatic-taper-sat-sch,columbia-semi-automatic-taper-sat-sch-schematic-page-01.webp,[1],[],43,36,36,no,has_source_data
+Columbia,frontend/public/brands/Columbia/Schematics/SmoothingBlades/TomahawkSmoothingBlades/schematic_data.json,columbia-tomahawk-smoothing-blade-sch,columbia-tomahawk-smoothing-blade-sch-schematic-page-01.webp,[1],[],9,9,9,no,has_source_data
+Level5,frontend/public/brands/Level5/Schematics/AutomaticTapers/Cover-Plate-Assembly/schematic_data.json,level5-7377-cover-plate-assembly-old-style,7377_SCH,[1],[],14,14,14,yes,has_source_data
+Level5,frontend/public/brands/Level5/Schematics/AutomaticTapers/Cutter-Chain-Assembly/schematic_data.json,level5-9333-cutter-chain-assembly,9333_SCH,[1],[],10,10,10,yes,has_source_data
+Level5,frontend/public/brands/Level5/Schematics/AutomaticTapers/Drive-Dog-Assembly/schematic_data.json,level5-7097-drive-dog-assembly,7097_SCH,[1],[],6,6,6,yes,has_source_data
+Level5,frontend/public/brands/Level5/Schematics/AutomaticTapers/Gooser-Assembly/schematic_data.json,level5-7293-gooser-assembly,7293_SCH,[1],[],10,10,10,yes,has_source_data
+Level5,frontend/public/brands/Level5/Schematics/AutomaticTapers/Taper-Wheel-Assembly/schematic_data.json,level5-7218-taper-wheel-assembly,7218_SCH,[1],[],5,5,5,yes,has_source_data
+Level5,frontend/public/brands/Level5/Schematics/CornerFinishers/3.5-inch-Corner-Finisher/schematic_data.json,level5-4-734-3-5-corner-finisher,4-734_SCH,[1],[],25,23,23,yes,has_source_data
+Level5,frontend/public/brands/Level5/Schematics/CornerRollers/Corner-Roller/schematic_data.json,level5-corner-roller-4-707,4-707_SCH,[1],[],14,14,14,yes,has_source_data
+Level5,frontend/public/brands/Level5/Schematics/FinishingBoxes/10-inch-Flat-Box/schematic_data.json,level5-10-inch-flat-box-4-765,4-765_SCH,[1],[],47,0,0,no,has_parts_no_hotspot_coordinates
+Level5,frontend/public/brands/Level5/Schematics/FinishingBoxes/10-inch-Mega-Flat-Box/schematic_data.json,level5-10-inch-mega-flat-box-4-768,4-768_SCH,[1],[],47,0,0,no,has_parts_no_hotspot_coordinates
+Level5,frontend/public/brands/Level5/Schematics/FinishingBoxes/12-inch-Flat-Box/schematic_data.json,level5-12-inch-flat-box-4-766,4-766_SCH,[1],[],47,0,0,no,has_parts_no_hotspot_coordinates
+Level5,frontend/public/brands/Level5/Schematics/FinishingBoxes/12-inch-Mega-Box/schematic_data.json,level5-12-inch-mega-box-4-769,4-769_SCH,[1],[],47,0,0,no,has_parts_no_hotspot_coordinates
+Level5,frontend/public/brands/Level5/Schematics/FinishingBoxes/14-inch-Flat-Box/schematic_data.json,level5-14-inch-flat-box-4-770,4-770_SCH,[1],[],45,0,0,no,has_parts_no_hotspot_coordinates
+Level5,frontend/public/brands/Level5/Schematics/FinishingBoxes/7-inch-Flat-Box/schematic_data.json,level5-7-inch-flat-box-4-764,4-764_SCH,[1],[],47,0,0,no,has_parts_no_hotspot_coordinates
+Level5,frontend/public/brands/Level5/Schematics/FinishingBoxes/7-inch-Mega-Flat-Box/schematic_data.json,level5-7-inch-mega-flat-box-4-767,4-767_SCH,[1],[],47,0,0,no,has_parts_no_hotspot_coordinates
+Level5,frontend/public/brands/Level5/Schematics/Pumps/Compound-Pump/schematic_data.json,level5-compound-pump-4-771,4-771_SCH,[1],[],48,0,0,no,has_parts_no_hotspot_coordinates
+Platinum,frontend/public/brands/Platinum/Schematics/CornerFinishers/CornerFinisher/schematic_data.json,platinum-corner-finisher,Platinum Corner Finisher,[1],[],16,16,16,yes,has_source_data
+Platinum,frontend/public/brands/Platinum/Schematics/CornerRollers/OutsideCornerRoller/schematic_data.json,platinum-outside-corner-roller,Platinum Outside Corner Roller,[1],[],9,9,9,yes,has_source_data
+Platinum,frontend/public/brands/Platinum/Schematics/FinishingBoxes/FlatBox/schematic_data.json,platinum-flat-box,Platinum Flat Box,[1],[],40,40,40,yes,has_source_data
+Platinum,frontend/public/brands/Platinum/Schematics/Handles/CornerApplicatorHandle/schematic_data.json,platinum-corner-applicator-handle,Platinum Corner Applicator Handle,[1],[],4,4,4,yes,has_source_data
+Platinum,frontend/public/brands/Platinum/Schematics/Handles/CornerFinisherHandle/schematic_data.json,platinum-corner-finisher-handle,Platinum Corner Finisher Handle,[1],[],5,5,5,yes,has_source_data
+Platinum,frontend/public/brands/Platinum/Schematics/Handles/CornerRollerHandle/schematic_data.json,platinum-corner-roller-handle,Platinum Corner Roller Handle,[1],[],4,4,4,yes,has_source_data
+Platinum,frontend/public/brands/Platinum/Schematics/Handles/FlatBoxHandle/schematic_data.json,platinum-flat-box-handle,Platinum Flat Box Handle,[1],[],21,21,21,yes,has_source_data
+Platinum,frontend/public/brands/Platinum/Schematics/Pumps/CompoundPump/schematic_data.json,platinum-compound-pump,Platinum Compound Pump,[1],[],46,46,46,yes,has_source_data
+SurPro,frontend/public/brands/SurPro/Schematics/S1/schematic_data.json,,,[],[],0,0,0,no,empty_placeholder
+SurPro,frontend/public/brands/SurPro/Schematics/S1X/schematic_data.json,,,[],[],0,0,0,no,empty_placeholder
+SurPro,frontend/public/brands/SurPro/Schematics/S2/schematic_data.json,,,[],[],0,0,0,no,empty_placeholder
+SurPro,frontend/public/brands/SurPro/Schematics/S2X/schematic_data.json,,,[],[],0,0,0,no,empty_placeholder
+TapeTech,frontend/public/brands/TapeTech/Schematics/07TT/schematic_data.json,tapetech-tapetech-lock-block-for-07tt-050212f-sch,tapetech-tapetech-lock-block-for-07tt-050212f-sch-schematic-page-001.webp,"[1, 2, 3, 4]",[],326,190,0,no,has_parts_all_coordinates_zero
+TapeTech,frontend/public/brands/TapeTech/Schematics/17TT/schematic_data.json,,,[],[],0,0,0,no,empty_placeholder
+TapeTech,frontend/public/brands/TapeTech/Schematics/42TT/schematic_data.json,,,[],[],0,0,0,no,empty_placeholder
+TapeTech,frontend/public/brands/TapeTech/Schematics/48TT/schematic_data.json,tapetech-90-inside-corner-edger-tapetech-48tt-sch,tapetech-90-inside-corner-edger-tapetech-48tt-sch-schematic-page-001.webp,[1],[],29,28,28,no,has_source_data
+TapeTech,frontend/public/brands/TapeTech/Schematics/76TT/schematic_data.json,,,[],[],0,0,0,no,empty_placeholder
+TapeTech,frontend/public/brands/TapeTech/Schematics/80XXTT/schematic_data.json,,,[],[],0,0,0,no,empty_placeholder
+TapeTech,frontend/public/brands/TapeTech/Schematics/81XXTT/schematic_data.json,,,[],[],0,0,0,no,empty_placeholder
+TapeTech,frontend/public/brands/TapeTech/Schematics/85T/schematic_data.json,,,[],[],0,0,0,no,empty_placeholder
+TapeTech,frontend/public/brands/TapeTech/Schematics/88TTE/schematic_data.json,,,[],[],0,0,0,no,empty_placeholder
+TapeTech,frontend/public/brands/TapeTech/Schematics/90T/schematic_data.json,1777933053473,90T,[1],[],6,5,5,no,has_source_data
+TapeTech,frontend/public/brands/TapeTech/Schematics/CA07TT/schematic_data.json,,,[],[],0,0,0,no,empty_placeholder
+TapeTech,frontend/public/brands/TapeTech/Schematics/CA08TT/schematic_data.json,,,[],[],0,0,0,no,empty_placeholder
+TapeTech,frontend/public/brands/TapeTech/Schematics/EHC07/schematic_data.json,1777983360469,EHC07_SCH_page_1,[1],[],72,61,61,no,has_source_data
+TapeTech,frontend/public/brands/TapeTech/Schematics/EHC10/schematic_data.json,1777935057956,EHC10,[24],[],68,0,0,no,has_parts_no_hotspot_coordinates
+TapeTech,frontend/public/brands/TapeTech/Schematics/EHC12/schematic_data.json,1777935057957,EHC12,[27],[],72,0,0,no,has_parts_no_hotspot_coordinates
+TapeTech,frontend/public/brands/TapeTech/Schematics/EZ07TT/schematic_data.json,1777935057957,EZ07TT,[30],[],54,0,0,no,has_parts_no_hotspot_coordinates
+TapeTech,frontend/public/brands/TapeTech/Schematics/EZ10TT/schematic_data.json,1777935057957,EZ10TT,[31],[],54,0,0,no,has_parts_no_hotspot_coordinates
+TapeTech,frontend/public/brands/TapeTech/Schematics/EZ12TT/schematic_data.json,1777935057958,EZ12TT,[32],[],54,0,0,no,has_parts_no_hotspot_coordinates
+TapeTech,frontend/public/brands/TapeTech/Schematics/EZ15TT/schematic_data.json,1777935057958,EZ15TT,[33],[],54,0,0,no,has_parts_no_hotspot_coordinates
+TapeTech,frontend/public/brands/TapeTech/Schematics/PAHC07/schematic_data.json,1777936233843,PAHC07,[5],[],81,0,0,no,has_parts_no_hotspot_coordinates
+TapeTech,frontend/public/brands/TapeTech/Schematics/PAHC10/schematic_data.json,1777936233844,PAHC10_SCH_v2,[8],[],76,0,0,no,has_parts_no_hotspot_coordinates
+TapeTech,frontend/public/brands/TapeTech/Schematics/PAHC12/schematic_data.json,1777936233845,PAHC12,[11],[],84,0,0,no,has_parts_no_hotspot_coordinates
+TapeTech,frontend/public/brands/TapeTech/Schematics/QB06-QSX/schematic_data.json,,,[],[],0,0,0,no,empty_placeholder
+TapeTech,frontend/public/brands/TapeTech/Schematics/QB08-QSX/schematic_data.json,,,[],[],0,0,0,no,empty_placeholder
+TapeTech,frontend/public/brands/TapeTech/Schematics/XHTT/schematic_data.json,,,[],[],0,0,0,no,empty_placeholder

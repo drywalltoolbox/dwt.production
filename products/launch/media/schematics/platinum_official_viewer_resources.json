@@ -1,0 +1,26 @@
+{
+  "captured_at_utc": "2026-12-03T02:01:43Z",
+  "source_page": "https://platinumdrywalltools.com/schematics/",
+  "viewer_api": "https://platinumdrywalltools.com/wp-json/platinum-schematics/v1/viewer",
+  "official_page_modified_at": "2026-11-30T04:17:33+00:00",
+  "viewer_diagram_count": 13,
+  "advertised_categories_without_a_diagram_in_viewer_response": [
+    "Nail Spotters (2 sizes)",
+    "Inside 90 Degree Applicator"
+  ],
+  "resources": [
+    {"title":"Flat Finishing Boxes","model_scope":"4 sizes per official selector; one viewer diagram","slug":"flat-box","official_image_url":"https://platinumdrywalltools.com/wp-content/uploads/2026/08/platinum_pt-fb_sch-page-001.webp","generation_note":"Current viewer sheet. Official PT-FB12 product page explicitly identifies its design as second-generation; viewer does not separate the four sizes by diagram."},
+    {"title":"Outside Corner Roller","model_scope":"Not specified in viewer payload","slug":"outside-corner-roller","official_image_url":"https://platinumdrywalltools.com/wp-content/uploads/2026/08/platinum_pt-ocr_sch-page-001.webp","generation_note":"Current official viewer image."},
+    {"title":"Flat Box Handles","model_scope":"3 sizes per official selector","slug":"flat-box-handle","official_image_url":"https://platinumdrywalltools.com/wp-content/uploads/2026/08/platinum_pt-bh_sch-page-001.webp","generation_note":"Current official viewer image."},
+    {"title":"Corner Applicator Handle","model_scope":"Not specified in viewer payload","slug":"corner-applicator-handle","official_image_url":"https://platinumdrywalltools.com/wp-content/uploads/2026/08/platinum_pt-cah50_sch-page-001.webp","generation_note":"Current official viewer image."},
+    {"title":"Angle Head Corner Finishers","model_scope":"3 sizes per official selector; shared Corner Finisher viewer diagram","slug":"corner-finisher","official_image_url":"https://platinumdrywalltools.com/wp-content/uploads/2026/08/platinum_pt-cf_sch-page-001.webp","generation_note":"Current official viewer image. Manufacturer viewer/product descriptions do not explicitly state generation; confirm generation and size fitment during manual review."},
+    {"title":"Corner Finisher Handle","model_scope":"Not specified in viewer payload","slug":"corner-finisher-handle","official_image_url":"https://platinumdrywalltools.com/wp-content/uploads/2026/08/platinum_pt-cfh50_sch-page-001.webp","generation_note":"Current official viewer image."},
+    {"title":"Compound Pump","model_scope":"Not specified in viewer payload","slug":"compound-pump","official_image_url":"https://platinumdrywalltools.com/wp-content/uploads/2026/08/platinum_pt-cp_sch-page-001.webp","generation_note":"Current official viewer image."},
+    {"title":"Corner Roller Handle","model_scope":"Not specified in viewer payload","slug":"corner-roller-handle","official_image_url":"https://platinumdrywalltools.com/wp-content/uploads/2026/08/platinum_pt-crh50_sch-page-001.webp","generation_note":"Current official viewer image."},
+    {"title":"8 inch Corner Applicator","model_scope":"8 inch","slug":"8-corner-applicator","official_image_url":"https://platinumdrywalltools.com/wp-content/uploads/2026/09/CA.webp","generation_note":"Current official viewer image."},
+    {"title":"3.5 inch Angle Head Corner Finisher with Wheels","model_scope":"PT-CF3.5","slug":"3-5-angle-head-corner-finisher-with-wheels","official_image_url":"https://platinumdrywalltools.com/wp-content/uploads/2026/09/CF35.webp","generation_note":"Current official viewer image. Manufacturer page does not explicitly state generation; confirm during manual review."},
+    {"title":"Inside Corner Roller","model_scope":"Not specified in viewer payload","slug":"inside-corner-roller","official_image_url":"https://platinumdrywalltools.com/wp-content/uploads/2026/09/CR.webp","generation_note":"Current official viewer image."},
+    {"title":"Compound Tubes","model_scope":"3 sizes per official selector","slug":"compound-tube","official_image_url":"https://platinumdrywalltools.com/wp-content/uploads/2026/09/CT.webp","generation_note":"Current official viewer image."},
+    {"title":"Gooseneck","model_scope":"Not specified in viewer payload","slug":"gooseneck","official_image_url":"https://platinumdrywalltools.com/wp-content/uploads/2026/09/GN.webp","generation_note":"Current official viewer image."}
+  ]
+}

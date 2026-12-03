@@ -1,9 +1,15 @@
 name: Publish React Storefront to Production Root
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
+    inputs:
+      confirm:
+        description: Type PUBLISH_PRODUCTION to authorize this release
+        required: true
+        type: choice
+        options:
+          - NOT_CONFIRMED
+          - PUBLISH_PRODUCTION
 
 permissions:
   contents: read
@@ -22,9 +28,12 @@ jobs:
       source_sha: ${{ steps.identity.outputs.source_sha }}
     steps:
       - name: Validate production release intent
+        env:
+          CONFIRM: ${{ inputs.confirm }}
         run: |
           set -euo pipefail
           [[ "$GITHUB_REF" == "refs/heads/main" ]] || { echo "::error::Production storefront releases must run from main"; exit 2; }
+          [[ "$CONFIRM" == "PUBLISH_PRODUCTION" ]] || { echo "::error::Select PUBLISH_PRODUCTION to run a production release"; exit 2; }
 
       - name: Check out triggering main commit
         uses: actions/checkout@v7

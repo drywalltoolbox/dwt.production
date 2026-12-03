@@ -1,0 +1,129 @@
+{
+  "source": "https://drywalltoolbox.com/wp-json/dtb/v1/schematics",
+  "generated_at_utc": "2026-12-02T06:44:45.432054+00:00",
+  "catalog_version": 9859,
+  "published_schematic_records": 55,
+  "brands": {
+    "Columbia Taping Tools": 28,
+    "Dura-Stilts": 1,
+    "Level5": 7,
+    "Platinum Drywall Tools": 8,
+    "TapeTech": 11
+  },
+  "part_resolution_states": {
+    "resolved": 537,
+    "unresolved": 897
+  },
+  "callout_review_rows": 1804,
+  "live_brand_metrics": {
+    "Columbia Taping Tools": {
+      "published_schematics": 28,
+      "api_part_records": 876,
+      "resolved_part_records": 473,
+      "unresolved_part_records": 403,
+      "page_part_refs": 886,
+      "hotspot_occurrences": 886,
+      "part_records_without_page_hotspot_coverage": 326,
+      "hotspot_refs_without_part_record": 326
+    },
+    "Dura-Stilts": {
+      "published_schematics": 1,
+      "api_part_records": 0,
+      "resolved_part_records": 0,
+      "unresolved_part_records": 0,
+      "page_part_refs": 0,
+      "hotspot_occurrences": 0,
+      "part_records_without_page_hotspot_coverage": 0,
+      "hotspot_refs_without_part_record": 0
+    },
+    "Level5": {
+      "published_schematics": 7,
+      "api_part_records": 84,
+      "resolved_part_records": 0,
+      "unresolved_part_records": 84,
+      "page_part_refs": 81,
+      "hotspot_occurrences": 81,
+      "part_records_without_page_hotspot_coverage": 3,
+      "hotspot_refs_without_part_record": 0
+    },
+    "Platinum Drywall Tools": {
+      "published_schematics": 8,
+      "api_part_records": 145,
+      "resolved_part_records": 0,
+      "unresolved_part_records": 145,
+      "page_part_refs": 145,
+      "hotspot_occurrences": 145,
+      "part_records_without_page_hotspot_coverage": 0,
+      "hotspot_refs_without_part_record": 0
+    },
+    "TapeTech": {
+      "published_schematics": 11,
+      "api_part_records": 329,
+      "resolved_part_records": 64,
+      "unresolved_part_records": 265,
+      "page_part_refs": 280,
+      "hotspot_occurrences": 285,
+      "part_records_without_page_hotspot_coverage": 78,
+      "hotspot_refs_without_part_record": 18
+    }
+  },
+  "unique_schematic_ids": 55,
+  "local_source_json_records": 112,
+  "local_source_records_by_brand_folder": {
+    "Asgard": 25,
+    "Columbia": 35,
+    "Level5": 15,
+    "Platinum": 8,
+    "SurPro": 4,
+    "TapeTech": 25
+  },
+  "local_source_record_states": {
+    "empty_placeholder": 16,
+    "has_parts_all_coordinates_zero": 1,
+    "has_parts_no_hotspot_coordinates": 17,
+    "has_source_data": 78
+  },
+  "local_brand_folders_with_records_without_exact_live_id_match": [
+    "Asgard",
+    "Columbia",
+    "Level5",
+    "SurPro",
+    "TapeTech"
+  ],
+  "tracked_source_diagram_records": 105,
+  "tracked_source_diagrams_by_brand": {
+    "asgard": 25,
+    "columbia": 33,
+    "dura-stilts": 3,
+    "level5": 14,
+    "platinum": 8,
+    "tapetech": 22
+  },
+  "tracked_source_image_pages": 126,
+  "tracked_source_image_pages_by_brand": {
+    "asgard": 38,
+    "columbia": 38,
+    "dura-stilts": 3,
+    "level5": 14,
+    "platinum": 8,
+    "tapetech": 25
+  },
+  "tracked_source_image_files_missing": 0,
+  "files": [
+    "schematic-partner-review-v9859.csv",
+    "schematic-partner-review-v9859.html",
+    "schematic-partner-review-v9859-local-inventory.csv",
+    "schematic-partner-review-v9859-all-available-diagrams.csv",
+    "schematic-partner-review-v9859-brand-counts.csv",
+    "schematic-partner-review-v9859-all-available.html"
+  ],
+  "limitations": [
+    "Generated from current public DTB API output.",
+    "Current product resolution does not establish official manufacturer identity or fitment.",
+    "Human review must cite official source, document revision/date, and page/locator before storefront approval.",
+    "Every live API part record is represented in the CSV; records missing from page callouts or hotspot occurrences are explicitly flagged.",
+    "Local source records are tracked separately and are not classified as unpublished solely by failure to match a live ID; an explicit crosswalk may be required.",
+    "Source diagram records are grouped from the tracked schematic_source_manifest.csv; local schematic data and live records remain separate where no verified crosswalk exists.",
+    "No DTB schematic, catalog, or storefront data was changed."
+  ]
+}
