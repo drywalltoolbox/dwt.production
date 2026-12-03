@@ -7,13 +7,16 @@ the root: its asset URLs use `/staging/`.
 
 ## Release workflow
 
-`.github/workflows/production-frontend-publish.yml` runs on every push to
-`main` and can also be dispatched manually from `main`. It builds
-with `npm run build:production`, validates root asset paths and the production
-`.htaccess`, packages a checksum manifest, reads production SSH configuration
-from the GitHub environment, stages the artifact outside the webroot, and
-publishes the storefront shell last. Add an environment reviewer before the
-first release if approval gating is required. The release script updates only the
+`.github/workflows/production-frontend-publish.yml` is manual-only. It has no
+`push` trigger. Dispatch it from `main` and select `PUBLISH_PRODUCTION` in the
+required confirmation input. The job rejects every other ref or confirmation.
+It builds with `npm run build:production`, validates root asset paths and the
+production `.htaccess`, packages a checksum manifest, reads production SSH
+configuration from the GitHub environment, stages the artifact outside the
+webroot, and publishes the storefront shell last. The `siteground-production`
+environment currently has no GitHub protection rules; configure required
+reviewers there if a second human approval is wanted in addition to the
+manual dispatch and typed choice. The release script updates only the
 allowlisted storefront files. It never mirrors or deletes the whole
 `public_html` tree, and preserves `/wp`, `/staging`, `/brands`, `/logos`,
 `/assets/email`, `.well-known`, uploads, and other unrelated site content.
@@ -22,11 +25,10 @@ Within `/brands`, the release manages only validated nested
 Those source datasets are included in rollback snapshots; brand logos and all
 other existing `/brands` files remain outside the release boundary.
 
-The first automatic production publish is enabled by the
-`SITEGROUND_PRODUCTION_UPDRAFT_BACKUP_VERIFIED=true` environment variable,
-which is set based on the owner's confirmation that the Updraft full-site
-backup exists. Configure required reviewers on the GitHub environment
-`siteground-production` if an additional approval gate is desired.
+Before manual production publication, keep
+`SITEGROUND_PRODUCTION_UPDRAFT_BACKUP_VERIFIED=true` set only after the owner
+confirms the Updraft full-site backup exists. A push to `main` does not start
+this workflow; the separate staging publisher may update `/staging/`.
 
 `.github/workflows/production-frontend-build.yml` runs the same production
 build and root-path checks on pull requests that touch frontend or routing

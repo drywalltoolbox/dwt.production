@@ -1,0 +1,124 @@
+name: Roll Back Staging Frontend
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: Select ROLLBACK_STAGING to restore the previous release
+        required: true
+        type: choice
+        options:
+          - NOT_CONFIRMED
+          - ROLLBACK_STAGING
+      current_release_sha:
+        description: Exact release ID from the current staging publication summary
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: siteground-staging-publish
+  cancel-in-progress: false
+
+jobs:
+  rollback:
+    name: Restore the previous /staging release
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: staging
+      url: https://drywalltoolbox.com/staging/
+    env:
+      SITEGROUND_HOST: ${{ secrets.SITEGROUND_STAGING_SSH_HOST }}
+      SITEGROUND_USER: ${{ secrets.SITEGROUND_STAGING_SSH_USER }}
+      SITEGROUND_PORT: ${{ secrets.SITEGROUND_STAGING_SSH_PORT || '22' }}
+      STAGING_ROOT: ${{ secrets.SITEGROUND_STAGING_PUBLIC_DIR }}
+      RELEASE_ROOT: ${{ secrets.SITEGROUND_STAGING_RELEASE_DIR }}
+      CURRENT_RELEASE_SHA: ${{ inputs.current_release_sha }}
+    steps:
+      - name: Validate rollback confirmation and target
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REF" == "refs/heads/main" ]] || { echo "::error::Staging rollback must run from main"; exit 2; }
+          [[ "$CONFIRM" == "ROLLBACK_STAGING" ]] || { echo "::error::Select ROLLBACK_STAGING to continue"; exit 2; }
+          [[ "$CURRENT_RELEASE_SHA" =~ ^[a-f0-9]{40}$ ]] || { echo "::error::Enter the exact 40-character current release ID"; exit 2; }
+          for name in SITEGROUND_HOST SITEGROUND_USER STAGING_ROOT RELEASE_ROOT; do
+            [[ -n "${!name}" ]] || { echo "::error::Missing staging environment setting: $name"; exit 2; }
+          done
+          [[ "$SITEGROUND_PORT" =~ ^[0-9]+$ ]] || { echo "::error::Invalid staging SSH port"; exit 2; }
+          [[ "$STAGING_ROOT" == */public_html/staging ]] || { echo "::error::Target must be public_html/staging"; exit 2; }
+          public_html="${STAGING_ROOT%/staging}"
+          [[ "$RELEASE_ROOT" = /* && "$RELEASE_ROOT" != "$public_html" && "$RELEASE_ROOT" != "$public_html/"* ]] || exit 2
+
+      - name: Check out release script from the trusted main ref
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: scripts/deployment
+
+      - name: Configure staging SSH identity
+        env:
+          SSH_KEY: ${{ secrets.SITEGROUND_STAGING_SSH_PRIVATE_KEY }}
+        run: |
+          set -euo pipefail
+          [[ -n "$SSH_KEY" ]] || { echo "::error::Staging SSH key is required"; exit 2; }
+          mkdir -m 700 -p "$HOME/.ssh"
+          printf '%s\n' "$SSH_KEY" > "$HOME/.ssh/id_staging"
+          chmod 600 "$HOME/.ssh/id_staging"
+
+      - name: Read expected prior release identity
+        id: prior
+        run: |
+          set -euo pipefail
+          printf -v remote '%q ' cat "$RELEASE_ROOT/snapshots/$CURRENT_RELEASE_SHA/.dtb-previous-release"
+          previous="$(ssh -i "$HOME/.ssh/id_staging" -p "$SITEGROUND_PORT" -o BatchMode=yes -o IdentitiesOnly=yes \
+            -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
+            "$SITEGROUND_USER@$SITEGROUND_HOST" "$remote")"
+          [[ -z "$previous" || "$previous" =~ ^[a-f0-9]{40}$ ]] || { echo "::error::Invalid rollback snapshot identity"; exit 2; }
+          echo "previous=$previous" >> "$GITHUB_OUTPUT"
+
+      - name: Restore previous staging release under lock
+        id: rollback_release
+        env:
+          EXPECTED_PREVIOUS_RELEASE: ${{ steps.prior.outputs.previous }}
+        run: |
+          set -euo pipefail
+          printf -v remote '%q ' bash -s -- rollback "$STAGING_ROOT" "$RELEASE_ROOT" "$CURRENT_RELEASE_SHA"
+          ssh -i "$HOME/.ssh/id_staging" -p "$SITEGROUND_PORT" -o BatchMode=yes -o IdentitiesOnly=yes \
+            -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
+            "$SITEGROUND_USER@$SITEGROUND_HOST" "$remote" < scripts/deployment/staging-release.sh
+          printf -v state_remote '%q ' cat "$RELEASE_ROOT/current-release"
+          live_release="$(ssh -i "$HOME/.ssh/id_staging" -p "$SITEGROUND_PORT" -o BatchMode=yes -o IdentitiesOnly=yes \
+            -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
+            "$SITEGROUND_USER@$SITEGROUND_HOST" "$state_remote")"
+          [[ "$live_release" == "$EXPECTED_PREVIOUS_RELEASE" ]] || {
+            echo "::error::Staging release state does not match the rollback snapshot"
+            exit 2
+          }
+
+      - name: Summarize staging rollback
+        if: always()
+        env:
+          JOB_STATUS: ${{ job.status }}
+          PREVIOUS_RELEASE: ${{ steps.prior.outputs.previous || 'not-read' }}
+        run: |
+          {
+            echo "## SiteGround staging rollback"
+            echo ""
+            echo "| Field | Value |"
+            echo "| --- | --- |"
+            echo "| Status | `$JOB_STATUS` |"
+            echo "| Rolled back release | `$CURRENT_RELEASE_SHA` |"
+            echo "| Restored release | `$PREVIOUS_RELEASE` |"
+            echo "| Target | `/public_html/staging` |"
+            echo "| Preview | https://drywalltoolbox.com/staging/ |"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Remove temporary SSH credentials
+        if: always()
+        run: rm -f "$HOME/.ssh/id_staging"

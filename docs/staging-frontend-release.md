@@ -1,9 +1,24 @@
 # Staging frontend release
 
-The staging publisher builds the exact `GITHUB_SHA` once. It validates `dist-staging/`, records a SHA-256 manifest, packages the output as a short-lived GitHub Actions artifact, then passes that artifact to the deploy job in the same workflow run. The deploy job verifies the source and release identities and checks the manifest before transfer and again on the published SiteGround webroot.
+The current staging build, publish, and rollback workflows are documented in
+[SiteGround staging deployment](deployment/siteground-staging.md). Main pushes
+can publish the React artifact to `/staging/`; production publication remains a
+separate manual workflow.
 
-The server-side release implementation is `scripts/deployment/staging-release.sh`. It enforces the staging-only target, private release directory, incoming checksum, exclusive lock, one previous-release snapshot, and explicit rollback behavior. Successful publishes remove older snapshots and the incoming upload, then prune only hash-named incoming directories older than 24 hours. A rollback consumes its snapshot. GitHub keeps long-term source/build history. The operator workflows and required secrets are documented in [SiteGround staging deployment](deployment/siteground-staging.md).
+The publisher builds the exact `GITHUB_SHA` once, validates the `/staging/`
+base path and noindex policy, records a SHA-256 manifest, and passes a short-lived
+artifact between jobs in that workflow run. It verifies the source and release
+identities before upload and verifies the manifest again on the SiteGround
+staging webroot. It never writes to the production root or WordPress runtime.
 
-The public HTTP shell probe uses bounded retries for transport/TLS failures only. A non-200 response, malformed HTML response, or missing noindex header fails immediately. Public JS/CSS probes apply the same bounded retry policy to transport failures and verify response content types.
+The server-side release implementation is
+`scripts/deployment/staging-release.sh`. It enforces the staging-only target,
+private release directory, incoming checksum, exclusive lock, one previous
+release snapshot, and partial-publish recovery. A rollback requires the current
+release ID and consumes its snapshot. GitHub retains the source/build history;
+the server retains only the immediately previous staging snapshot.
 
-The PR workflow validates prospective frontend changes; its output is not reused for deployment because the published artifact must match the exact post-merge source commit. No production root, WordPress runtime, or commerce data is changed by these staging workflows.
+The staging frontend still uses the production WordPress and WooCommerce API
+origin for runtime requests, and checkout hands off to canonical production
+checkout. The static release is isolated to `/staging/`; interactive commerce
+state is not isolated. Do not use this preview for production order mutations.

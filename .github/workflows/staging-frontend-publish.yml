@@ -1,0 +1,366 @@
+name: Publish React Frontend to Staging
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'docs/operations/scheduled-workflows/**'
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: Select PUBLISH_STAGING for a manual staging publish
+        required: true
+        type: choice
+        options:
+          - NOT_CONFIRMED
+          - PUBLISH_STAGING
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: siteground-staging-publish
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build and package the exact source commit
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      source_sha: ${{ steps.identity.outputs.source_sha }}
+      release_sha: ${{ steps.identity.outputs.release_sha }}
+    steps:
+      - name: Validate staging release intent
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REF" == "refs/heads/main" ]] || {
+            echo "::error::Staging releases must run from main"
+            exit 2
+          }
+          if [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" ]]; then
+            [[ "$CONFIRM" == "PUBLISH_STAGING" ]] || {
+              echo "::error::Select PUBLISH_STAGING to publish the staging preview"
+              exit 2
+            }
+          fi
+
+      - name: Check out triggering source commit
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: |
+            drywalltoolbox
+            frontend
+            products
+            public
+            scripts
+
+      - name: Record immutable source identity
+        id: identity
+        run: |
+          set -euo pipefail
+          source_sha="$(git rev-parse HEAD)"
+          [[ "$source_sha" == "$GITHUB_SHA" ]] || {
+            echo "::error::Checked-out source differs from the workflow commit"
+            exit 2
+          }
+          release_sha="$(printf '%s:%s:%s' "$source_sha" "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" | sha1sum | cut -d' ' -f1)"
+          [[ "$release_sha" =~ ^[a-f0-9]{40}$ ]] || exit 2
+          echo "source_sha=$source_sha" >> "$GITHUB_OUTPUT"
+          echo "release_sha=$release_sha" >> "$GITHUB_OUTPUT"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install locked dependencies
+        working-directory: frontend
+        run: npm ci --no-audit --no-fund
+
+      - name: Confirm staging configuration
+        run: test -s frontend/.env.staging
+
+      - name: Build staging frontend
+        working-directory: frontend
+        run: npm run build:staging
+
+      - name: Validate and package staging artifact
+        env:
+          SOURCE_SHA: ${{ steps.identity.outputs.source_sha }}
+          RELEASE_SHA: ${{ steps.identity.outputs.release_sha }}
+        run: |
+          set -euo pipefail
+          root=frontend/dist-staging
+          for file in index.html .htaccess asset-manifest.json robots.txt site.webmanifest; do
+            test -s "$root/$file" || { echo "::error::Missing or empty staging artifact file: $file"; exit 2; }
+          done
+          python3 - <<'PY'
+          import json
+          import pathlib
+          import re
+
+          root = pathlib.Path("frontend/dist-staging")
+          manifest = json.loads((root / "asset-manifest.json").read_text())
+          entrypoints = manifest.get("entrypoints")
+          assert isinstance(entrypoints, list) and entrypoints, "Missing staging entrypoints"
+          for uri in entrypoints:
+              assert isinstance(uri, str) and uri.startswith("/staging/"), f"Unexpected asset base path: {uri}"
+              assert (root / uri.removeprefix("/staging/")).is_file(), f"Missing asset: {uri}"
+          html = (root / "index.html").read_text()
+          rules = (root / ".htaccess").read_text()
+          robots = (root / "robots.txt").read_text()
+          assert "/staging/" in html, "Staging asset base path missing from shell"
+          assert not re.search(r'src=["\']/assets/', html), "Root-mounted asset URL found in staging shell"
+          assert re.search(r'^\s*Header\s+always\s+set\s+X-Robots-Tag\s+"noindex, nofollow"\s*$', rules, re.M), "Staging noindex header missing"
+          assert re.search(r'^Allow:\s*/$', robots, re.M), "Staging robots policy must allow audit crawlers"
+          assert not re.search(r'^Sitemap:', robots, re.M | re.I), "Staging robots must not advertise a sitemap"
+          print(f"Validated {len(entrypoints)} staging entrypoints and noindex configuration")
+          PY
+          (
+            cd "$root"
+            find . -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum
+          ) > staging-artifact-sha256.txt
+          mkdir payload
+          cp -a "$root/." payload/
+          cp staging-artifact-sha256.txt payload/.dtb-file-sha256
+          tar -czf staging-payload.tar.gz -C payload .
+          printf '%s\n' "$SOURCE_SHA" > staging-source-sha.txt
+          printf '%s\n' "$RELEASE_SHA" > staging-release-sha.txt
+
+      - name: Upload validated staging artifact
+        uses: actions/upload-artifact@v6
+        with:
+          name: dtb-staging-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            staging-payload.tar.gz
+            staging-artifact-sha256.txt
+            staging-source-sha.txt
+            staging-release-sha.txt
+          if-no-files-found: error
+          retention-days: 2
+
+      - name: Summarize staging build
+        if: always()
+        env:
+          JOB_STATUS: ${{ job.status }}
+          SOURCE_SHA: ${{ steps.identity.outputs.source_sha || github.sha }}
+          RELEASE_SHA: ${{ steps.identity.outputs.release_sha || 'not-created' }}
+        run: |
+          {
+            echo "## Staging build"
+            echo ""
+            echo "| Field | Value |"
+            echo "| --- | --- |"
+            echo "| Status | `$JOB_STATUS` |"
+            echo "| Source | `$SOURCE_SHA` |"
+            echo "| Release | `$RELEASE_SHA` |"
+            echo "| Artifact | `dtb-staging-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}` |"
+            echo "| Published | No (see publish job) |"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  publish:
+    name: Publish verified artifact to /staging only
+    needs: build
+    if: needs.build.result == 'success' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: staging
+      url: https://drywalltoolbox.com/staging/
+    permissions:
+      contents: read
+      actions: read
+    env:
+      SITEGROUND_HOST: ${{ secrets.SITEGROUND_STAGING_SSH_HOST }}
+      SITEGROUND_USER: ${{ secrets.SITEGROUND_STAGING_SSH_USER }}
+      SITEGROUND_PORT: ${{ secrets.SITEGROUND_STAGING_SSH_PORT || '22' }}
+      STAGING_ROOT: ${{ secrets.SITEGROUND_STAGING_PUBLIC_DIR }}
+      RELEASE_ROOT: ${{ secrets.SITEGROUND_STAGING_RELEASE_DIR }}
+      SOURCE_SHA: ${{ needs.build.outputs.source_sha }}
+      RELEASE_SHA: ${{ needs.build.outputs.release_sha }}
+    steps:
+      - name: Check out trusted release tooling
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: scripts/deployment
+
+      - name: Download this run's staging artifact
+        uses: actions/download-artifact@v6
+        with:
+          name: dtb-staging-${{ github.run_id }}-${{ github.run_attempt }}
+          path: release-artifact
+
+      - name: Verify artifact identity and safely unpack
+        run: |
+          set -euo pipefail
+          test "$(cat release-artifact/staging-source-sha.txt)" = "$SOURCE_SHA"
+          test "$SOURCE_SHA" = "$GITHUB_SHA"
+          test "$(cat release-artifact/staging-release-sha.txt)" = "$RELEASE_SHA"
+          expected_release="$(printf '%s:%s:%s' "$SOURCE_SHA" "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" | sha1sum | cut -d' ' -f1)"
+          test "$RELEASE_SHA" = "$expected_release"
+          python3 - <<'PY'
+          import pathlib
+          import tarfile
+
+          archive = pathlib.Path("release-artifact/staging-payload.tar.gz")
+          target = pathlib.Path("payload")
+          target.mkdir()
+          seen = set()
+          total_size = 0
+          with tarfile.open(archive, "r:gz") as tar:
+              members = tar.getmembers()
+              for member in members:
+                  path = pathlib.PurePosixPath(member.name)
+                  parts = [part for part in path.parts if part not in ("", ".")]
+                  if not parts and member.isdir():
+                      continue
+                  assert parts and not path.is_absolute() and ".." not in parts, "Unsafe artifact path"
+                  assert "\\" not in member.name, "Backslash in artifact path"
+                  normalized = "/".join(parts)
+                  assert normalized not in seen, "Duplicate artifact path"
+                  seen.add(normalized)
+                  assert member.isfile() or member.isdir(), "Non-regular artifact entry"
+                  total_size += member.size
+                  assert total_size <= 1024 * 1024 * 1024, "Staging artifact exceeds 1 GiB limit"
+              tar.extractall(target, filter="data")
+          PY
+          cmp release-artifact/staging-artifact-sha256.txt payload/.dtb-file-sha256
+          (cd payload && sha256sum -c .dtb-file-sha256 >/dev/null)
+          for file in index.html .htaccess asset-manifest.json robots.txt site.webmanifest .dtb-file-sha256; do
+            test -s "payload/$file" || { echo "::error::Unpacked artifact missing $file"; exit 2; }
+          done
+
+      - name: Validate staging-only deployment settings
+        run: |
+          set -euo pipefail
+          for name in SITEGROUND_HOST SITEGROUND_USER STAGING_ROOT RELEASE_ROOT; do
+            [[ -n "${!name}" ]] || { echo "::error::Missing staging environment setting: $name"; exit 2; }
+          done
+          [[ "$SITEGROUND_PORT" =~ ^[0-9]+$ ]] || { echo "::error::Invalid staging SSH port"; exit 2; }
+          [[ "$STAGING_ROOT" == */public_html/staging ]] || { echo "::error::Target must be public_html/staging"; exit 2; }
+          public_html="${STAGING_ROOT%/staging}"
+          [[ "$RELEASE_ROOT" = /* && "$RELEASE_ROOT" != "$public_html" && "$RELEASE_ROOT" != "$public_html/"* ]] || {
+            echo "::error::Private release state must be outside public_html"
+            exit 2
+          }
+          [[ "$SOURCE_SHA" =~ ^[a-f0-9]{40}$ && "$SOURCE_SHA" == "$GITHUB_SHA" ]] || exit 2
+          [[ "$RELEASE_SHA" =~ ^[a-f0-9]{40}$ ]] || exit 2
+
+      - name: Reject superseded main commit before server mutation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          latest_main="$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)"
+          [[ "$latest_main" == "$SOURCE_SHA" ]] || {
+            echo "::error::Skipping superseded staging release for $SOURCE_SHA; main is $latest_main"
+            exit 1
+          }
+
+      - name: Configure staging SSH identity
+        env:
+          SSH_KEY: ${{ secrets.SITEGROUND_STAGING_SSH_PRIVATE_KEY }}
+        run: |
+          set -euo pipefail
+          [[ -n "$SSH_KEY" ]] || { echo "::error::Staging SSH key is required"; exit 2; }
+          mkdir -m 700 -p "$HOME/.ssh"
+          printf '%s\n' "$SSH_KEY" > "$HOME/.ssh/id_staging"
+          chmod 600 "$HOME/.ssh/id_staging"
+
+      - name: Prepare private incoming staging release
+        run: |
+          set -euo pipefail
+          printf -v remote '%q ' bash -s -- prepare "$STAGING_ROOT" "$RELEASE_ROOT" "$RELEASE_SHA"
+          ssh -i "$HOME/.ssh/id_staging" -p "$SITEGROUND_PORT" -o BatchMode=yes -o IdentitiesOnly=yes \
+            -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
+            "$SITEGROUND_USER@$SITEGROUND_HOST" "$remote" < scripts/deployment/staging-release.sh
+
+      - name: Transfer validated artifact outside webroot
+        run: |
+          set -euo pipefail
+          printf -v remote_dest '%q' "$RELEASE_ROOT/incoming/$RELEASE_SHA/"
+          rsync -a --no-owner --no-group --no-perms \
+            -e "ssh -i $HOME/.ssh/id_staging -p $SITEGROUND_PORT -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" \
+            payload/ "$SITEGROUND_USER@$SITEGROUND_HOST:$remote_dest"
+
+      - name: Publish under staging lock with snapshot recovery
+        id: publish_release
+        run: |
+          set -euo pipefail
+          printf -v remote '%q ' bash -s -- publish "$STAGING_ROOT" "$RELEASE_ROOT" "$RELEASE_SHA"
+          ssh -i "$HOME/.ssh/id_staging" -p "$SITEGROUND_PORT" -o BatchMode=yes -o IdentitiesOnly=yes \
+            -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
+            "$SITEGROUND_USER@$SITEGROUND_HOST" "$remote" < scripts/deployment/staging-release.sh
+
+      - name: Verify published webroot hashes
+        id: webroot_hashes
+        run: |
+          set -euo pipefail
+          printf -v remote '%q ' bash -c 'cd "$1" && sha256sum -c - >/dev/null' -- "$STAGING_ROOT"
+          ssh -i "$HOME/.ssh/id_staging" -p "$SITEGROUND_PORT" -o BatchMode=yes -o IdentitiesOnly=yes \
+            -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
+            "$SITEGROUND_USER@$SITEGROUND_HOST" "$remote" < release-artifact/staging-artifact-sha256.txt
+
+      - name: Verify public staging shell and noindex response
+        id: public_probe
+        run: |
+          set -euo pipefail
+          headers="$(mktemp)"
+          body="$(mktemp)"
+          status=""
+          curl_exit=0
+          for attempt in 1 2 3; do
+            set +e
+            status="$(curl --silent --show-error --location --connect-timeout 10 --max-time 30 \
+              --dump-header "$headers" --output "$body" --write-out '%{http_code}' \
+              https://drywalltoolbox.com/staging/)"
+            curl_exit=$?
+            set -e
+            [[ "$curl_exit" -eq 0 ]] && break
+            [[ "$attempt" -lt 3 ]] && sleep "$attempt"
+          done
+          if [[ "$curl_exit" -eq 0 && "$status" == "200" ]] && \
+             grep -qi '<html' "$body" && grep -qi '^X-Robots-Tag:.*noindex' "$headers"; then
+            echo "result=verified" >> "$GITHUB_OUTPUT"
+          elif [[ "$status" =~ ^(403|503)$ ]] && grep -Eqi 'captcha|challenge|human verification|siteground' "$body"; then
+            echo "result=challenged" >> "$GITHUB_OUTPUT"
+            echo "::warning::SiteGround challenged the public staging probe; server-side hashes verified, HTTP rendering remains unconfirmed"
+          else
+            echo "::error::Public staging shell or noindex response verification failed (HTTP $status, curl $curl_exit)"
+            exit 2
+          fi
+          rm -f "$headers" "$body"
+
+      - name: Summarize staging publication
+        if: always()
+        env:
+          JOB_STATUS: ${{ job.status }}
+          PUBLIC_PROBE: ${{ steps.public_probe.outputs.result || 'not-checked' }}
+        run: |
+          {
+            echo "## SiteGround staging publication"
+            echo ""
+            echo "| Field | Value |"
+            echo "| --- | --- |"
+            echo "| Status | `$JOB_STATUS` |"
+            echo "| Source | `$SOURCE_SHA` |"
+            echo "| Release | `$RELEASE_SHA` |"
+            echo "| Target | `/public_html/staging` |"
+            echo "| Server checksum verification | `${{ steps.webroot_hashes.outcome || 'not-checked' }}` |"
+            echo "| Public HTTP probe | `$PUBLIC_PROBE` |"
+            echo "| Preview | https://drywalltoolbox.com/staging/ |"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Remove temporary SSH credentials
+        if: always()
+        run: rm -f "$HOME/.ssh/id_staging"

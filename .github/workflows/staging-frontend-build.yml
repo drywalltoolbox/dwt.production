@@ -1,0 +1,78 @@
+name: Staging Frontend Build Validation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'frontend/**'
+      - 'drywalltoolbox/.htaccess'
+      - '.github/workflows/staging-frontend-build.yml'
+      - '.github/workflows/staging-frontend-publish.yml'
+      - '.github/workflows/staging-frontend-rollback.yml'
+      - 'scripts/deployment/staging-release.sh'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dtb-staging-frontend-pr-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-staging:
+    name: Build and validate /staging artifact
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Check out reviewed source
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            drywalltoolbox
+            frontend
+            products
+            public
+            scripts
+
+      - name: Verify source identity
+        env:
+          EXPECTED_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          actual="$(git rev-parse HEAD)"
+          [[ "$actual" == "$EXPECTED_SHA" ]] || {
+            echo "::error::Checked-out source differs from the reviewed commit"
+            exit 2
+          }
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install locked dependencies
+        working-directory: frontend
+        run: npm ci --no-audit --no-fund
+
+      - name: Build and validate staging frontend
+        working-directory: frontend
+        run: npm run build:staging
+
+      - name: Summarize staging validation
+        if: always()
+        env:
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          {
+            echo "## Staging frontend validation"
+            echo ""
+            echo "| Field | Value |"
+            echo "| --- | --- |"
+            echo "| Status | `$JOB_STATUS` |"
+            echo "| Source | `${GITHUB_SHA}` |"
+            echo "| Target base path | `/staging/` |"
+            echo "| Published | No |"
+          } >> "$GITHUB_STEP_SUMMARY"
