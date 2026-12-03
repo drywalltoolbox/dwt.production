@@ -2,8 +2,8 @@
 
 The React staging preview is mounted at `https://drywalltoolbox.com/staging/`.
 It has its own `dist-staging/` build output, `/staging/` asset base path, and
-noindex HTTP policy. Its publisher writes only to the existing
-`public_html/staging` directory through `scripts/deployment/staging-release.sh`.
+noindex HTTP policy. Its publisher writes only to `public_html/staging` through
+`scripts/deployment/staging-release.sh`.
 The production root is owned by the separate manual-only production publisher.
 
 ## Workflows
@@ -36,6 +36,12 @@ publish failure. It retains one rollback snapshot and removes only its own
 incoming upload after success. `rsync --delete` makes `/staging/` a build-owned
 mirror; do not store persistent or operator-edited files there.
 
+On the first release, the prepare action may create the exact `staging`
+directory beneath an existing `public_html` and the configured private release
+directory beneath its existing parent. It refuses to create missing parent
+directories, accept a symlinked release root, or place release state under
+`public_html`.
+
 GitHub environment `staging` must contain these existing secrets:
 
 | Secret | Use |
@@ -45,7 +51,7 @@ GitHub environment `staging` must contain these existing secrets:
 | `SITEGROUND_STAGING_SSH_USER` | Staging-scoped SSH user |
 | `SITEGROUND_STAGING_SSH_PRIVATE_KEY` | Staging SSH private key |
 | `SITEGROUND_STAGING_PUBLIC_DIR` | Absolute path to `public_html/staging` |
-| `SITEGROUND_STAGING_RELEASE_DIR` | Existing private writable path outside `public_html` |
+| `SITEGROUND_STAGING_RELEASE_DIR` | Private writable path outside `public_html`; its parent must already exist |
 
 The workflow reuses the previous staging SSH transport settings, including
 the unpinned host key behavior (`StrictHostKeyChecking=no`). Do not reuse the

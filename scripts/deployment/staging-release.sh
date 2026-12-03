@@ -11,7 +11,24 @@ release="${4:?release identifier required}"
 
 [[ "$release" =~ ^[a-f0-9]{40}$ || ( "$action" == "rollback" && "$release" == "auto" ) ]] || { echo "Invalid release identity" >&2; exit 2; }
 [[ "$target" = /* && "$private" = /* ]] || { echo "Absolute paths required" >&2; exit 2; }
-[[ -d "$target" && -d "$private" ]] || { echo "Preexisting target and private directories required" >&2; exit 2; }
+[[ "${target%/*}" == */public_html && "${target##*/}" == "staging" ]] ||
+  { echo "Target must be the staging directory directly under public_html" >&2; exit 2; }
+if [[ "$action" == "prepare" ]]; then
+  target_parent="$(cd "${target%/*}" 2>/dev/null && pwd -P)" ||
+    { echo "The existing public_html parent is required before staging setup" >&2; exit 2; }
+  private_parent="$(cd "${private%/*}" 2>/dev/null && pwd -P)" ||
+    { echo "The parent of the private release directory must already exist" >&2; exit 2; }
+  [[ "${target_parent##*/}" == "public_html" ]] ||
+    { echo "Resolved target parent is not public_html" >&2; exit 2; }
+  case "$private_parent/" in
+    "$target_parent/"*) echo "Private release directory must be outside public_html" >&2; exit 2 ;;
+  esac
+  [[ ! -L "$target" && ! -L "$private" ]] || { echo "Symlinked roots forbidden" >&2; exit 2; }
+  [[ -d "$target" ]] || mkdir -m 755 "$target" || { echo "Could not create staging webroot" >&2; exit 2; }
+  [[ -d "$private" ]] || mkdir -m 700 "$private" || { echo "Could not create private release directory" >&2; exit 2; }
+else
+  [[ -d "$target" && -d "$private" ]] || { echo "Staging and private release directories are not initialized" >&2; exit 2; }
+fi
 target="$(cd "$target" && pwd -P)"
 private="$(cd "$private" && pwd -P)"
 [[ "${target##*/}" == "staging" && "${target%/*}" == */public_html ]] ||
