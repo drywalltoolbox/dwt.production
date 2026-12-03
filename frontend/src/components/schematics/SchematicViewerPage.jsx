@@ -194,7 +194,9 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
           ? String(detail.id).slice(brandId.length + 1)
           : detail.id;
         const toolName = humanizeLabel(toolSlug, toolSlug);
-        const activeVariant = variantNavigation.items.find((item) => item.id === variantNavigation.activeId);
+        const activeVariant = initialVariant
+          ? variantNavigation.items.find((item) => item.id === variantNavigation.activeId)
+          : null;
         const title = `${brandName} ${toolName}${activeVariant ? ` ${activeVariant.variant_label} (${activeVariant.sku})` : ''} Parts Diagram & Schematic`;
         const description = `View the ${brandName} ${toolName} parts diagram, identify numbered callouts, and open verified replacement parts.`;
         const canonical = `/schematics/${encodeURIComponent(brandId)}/${encodeURIComponent(toolSlug)}`;

@@ -32,7 +32,7 @@ function detailPath(schematicId, brandId, variantSku) {
 }
 
 export function useSchematicRouteState() {
-  const [searchParams] = useSearchParams();
+  const [searchParams, setSearchParams] = useSearchParams();
   const location = useLocation();
   const navigate = useNavigate();
   const match = location.pathname.match(/^\/schematics\/([^/]+)\/([^/]+)(?:\/([^/]+))?\/?$/);
@@ -52,12 +52,6 @@ export function useSchematicRouteState() {
   const view = schematicId ? 'viewer' : 'catalog';
 
   useEffect(() => {
-    if (!match && !querySchematicId && routeBrandId && brandId && routeBrandId !== brandId) {
-      const params = new URLSearchParams(searchParams);
-      params.set('brand', brandId);
-      navigate({ pathname: '/schematics', search: `?${params}` }, { replace: true });
-      return;
-    }
     if (match && pathBrand && match[1] !== pathBrand) {
       const next = detailPath(schematicId, pathBrand, match[3]);
       if (next) navigate({ pathname: next, search: location.search }, { replace: true });
@@ -71,7 +65,7 @@ export function useSchematicRouteState() {
         navigate({ pathname: next, search: params.toString() ? `?${params}` : '' }, { replace: true });
       }
     }
-  }, [match, pathBrand, schematicId, navigate, location.search, querySchematicId, routeParts, page, searchParams, routeBrandId, brandId]);
+  }, [match, pathBrand, schematicId, navigate, location.search, querySchematicId, routeParts, page, searchParams]);
 
   const goToCatalogRoot = useCallback(() => navigate('/schematics'), [navigate]);
   const goToBrand = useCallback((nextBrandId) => {
