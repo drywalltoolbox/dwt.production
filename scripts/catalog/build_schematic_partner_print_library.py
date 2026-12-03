@@ -48,6 +48,33 @@ def add_pdf(writer: PdfWriter, path: Path) -> None:
     writer.append(reader)
 
 
+def selected_pdf(source: Path, target: Path, page_numbers: list[int]) -> None:
+    """Write a print-only page selection while leaving the official source intact."""
+    reader = PdfReader(str(source), strict=False)
+    writer = PdfWriter()
+    for number in page_numbers:
+        if number < 1 or number > len(reader.pages):
+            raise ValueError(f"Selected page {number} is outside {source}")
+        writer.add_page(reader.pages[number - 1])
+    temp = target.with_suffix(".tmp.pdf")
+    with temp.open("wb") as handle:
+        writer.write(handle)
+    temp.replace(target)
+
+
+def merge_duplicate(entries: list[dict[str, str]], brand_pdfs: dict[str, list[Path]], entry: dict[str, str]) -> None:
+    """Keep one printable copy of byte-identical official sheets, retaining all source labels."""
+    duplicate = next((item for item in entries if item["brand"] == entry["brand"] and item["sha256"] == entry["sha256"]), None)
+    if duplicate is None:
+        entries.append(entry)
+        brand_pdfs[entry["brand"]].append(OUT / entry["local_pdf_path"])
+        return
+    duplicate["title"] += " / " + entry["title"]
+    duplicate["model_or_size_scope"] = "; ".join(filter(None, [duplicate["model_or_size_scope"], entry["model_or_size_scope"]]))
+    duplicate["source_url"] += " | " + entry["source_url"]
+    duplicate["notes"] += " Duplicate official resource with identical PDF bytes: " + entry["title"] + "."
+
+
 def build_binder(files: list[Path], target: Path, title: str) -> int:
     writer = PdfWriter()
     writer.add_metadata({"/Title": title, "/Author": "Drywall Toolbox print library"})
@@ -101,15 +128,22 @@ def main() -> int:
     if not COLUMBIA.is_dir() or not TAPETECH.is_dir() or not PLATINUM_RESOURCES.is_file():
         raise FileNotFoundError("One or more audited brand source archives are missing")
     OUT.mkdir(parents=True, exist_ok=True)
+    old_index_path = OUT / "print-library-index.csv"
+    old_entries = []
+    if old_index_path.is_file():
+        with old_index_path.open(encoding="utf-8-sig", newline="") as handle:
+            old_entries = list(csv.DictReader(handle))
     session = requests.Session()
     session.headers.update({"User-Agent": "DTB partner review print-library builder/1.0"})
     entries: list[dict[str, str]] = []
     brand_pdfs: dict[str, list[Path]] = {"Columbia": [], "TapeTech": [], "Platinum": []}
 
-    # Columbia: all official source-page PDFs, including schematic sheets and manuals.
+    # Columbia: schematic sheets only. Manuals and guides stay in the source archive.
     col_manifest = list(csv.DictReader((COLUMBIA / "official-resource-manifest.csv").open(encoding="utf-8-sig", newline="")))
     col_dir = OUT / "Columbia"
     for item in col_manifest:
+        if item.get("resource_type", "").strip().lower() != "schematic":
+            continue
         src = COLUMBIA / item["local_filename"]
         if sha256(src) != item["sha256"]:
             raise ValueError(f"Columbia source hash differs from its manifest: {src}")
@@ -118,8 +152,7 @@ def main() -> int:
         pages = len(PdfReader(str(dest), strict=False).pages)
         if pages != int(item["page_count"]):
             raise ValueError(f"Columbia page count differs from manifest: {dest}")
-        brand_pdfs["Columbia"].append(dest)
-        entries.append({
+        merge_duplicate(entries, brand_pdfs, {
             "brand": "Columbia",
             "title": item["title"],
             "model_or_size_scope": item.get("section", ""),
@@ -133,8 +166,7 @@ def main() -> int:
             "notes": "Source copy integrity checked against Columbia archive manifest.",
         })
 
-    # TapeTech: current tools only; include their official schematic PDFs and
-    # operation guides selected by exact current model tags.
+    # TapeTech: current-listed tools only; include schematic PDFs.
     tt_manifest = list(csv.DictReader((TAPETECH / "official-resource-manifest.csv").open(encoding="utf-8-sig", newline="")))
     tt_dir = OUT / "TapeTech" / "Schematics"
     for item in tt_manifest:
@@ -144,12 +176,16 @@ def main() -> int:
         if sha256(src) != item["sha256"]:
             raise ValueError(f"TapeTech source hash differs from its manifest: {src}")
         dest = tt_dir / item["local_filename"]
-        copy_immutable(src, dest)
+        selected_pages = list(range(2, 10)) if item["local_filename"] == "CTPMP_SCH.pdf" else None
+        if selected_pages:
+            selected_pdf(src, dest, selected_pages)
+        else:
+            copy_immutable(src, dest)
         pages = len(PdfReader(str(dest), strict=False).pages)
-        if pages != int(item["page_count"]):
+        expected_pages = len(selected_pages) if selected_pages else int(item["page_count"])
+        if pages != expected_pages:
             raise ValueError(f"TapeTech schematic page count differs from manifest: {dest}")
-        brand_pdfs["TapeTech"].append(dest)
-        entries.append({
+        merge_duplicate(entries, brand_pdfs, {
             "brand": "TapeTech",
             "title": item["title"],
             "model_or_size_scope": item["model_tags"],
@@ -160,38 +196,7 @@ def main() -> int:
             "bytes": str(dest.stat().st_size),
             "sha256": sha256(dest),
             "source_format": "manufacturer PDF, original bytes",
-            "notes": "Official product record is listed and is not marked discontinued or retired.",
-        })
-
-    guide_manifest_path = TAPETECH / "operation_guides" / "operation-guide-manifest.csv"
-    guide_manifest = list(csv.DictReader(guide_manifest_path.open(encoding="utf-8-sig", newline="")))
-    tt_guide_dir = OUT / "TapeTech" / "Operation_Guides"
-    guide_seen: set[str] = set()
-    for item in guide_manifest:
-        if item["source_url"] in guide_seen:
-            continue
-        guide_seen.add(item["source_url"])
-        src = ROOT / Path(item["local_relative_path"])
-        if sha256(src) != item["sha256"]:
-            raise ValueError(f"TapeTech guide source hash differs from its manifest: {src}")
-        dest = tt_guide_dir / item["local_filename"]
-        copy_immutable(src, dest)
-        pages = len(PdfReader(str(dest), strict=False).pages)
-        if pages != int(item["page_count"]):
-            raise ValueError(f"TapeTech guide page count differs from manifest: {dest}")
-        brand_pdfs["TapeTech"].append(dest)
-        entries.append({
-            "brand": "TapeTech",
-            "title": item["title"],
-            "model_or_size_scope": item["model_tags"],
-            "document_type": "Operation and maintenance guide",
-            "source_url": item["source_url"],
-            "local_pdf_path": dest.relative_to(OUT).as_posix(),
-            "page_count": str(pages),
-            "bytes": str(dest.stat().st_size),
-            "sha256": sha256(dest),
-            "source_format": "manufacturer PDF, original bytes",
-            "notes": "Included only where all model tags map to current TapeTech schematic tools.",
+            "notes": "Official product record is listed and is not marked discontinued or retired." + (" Print copy keeps source PDF pages 2-9 (parts diagrams, part legends, and wiring diagrams); front matter and technical data are omitted. Full official source PDF remains in the TapeTech archive." if selected_pages else ""),
         })
 
     # Platinum: the manufacturer exposes print-quality diagram images in its
@@ -217,8 +222,7 @@ def main() -> int:
             image_path.write_bytes(raw)
         pdf_path = pl_dir / f"{item['slug']}.pdf"
         page_count = print_pdf_from_image(image_path, pdf_path, item["title"])
-        brand_pdfs["Platinum"].append(pdf_path)
-        entries.append({
+        merge_duplicate(entries, brand_pdfs, {
             "brand": "Platinum",
             "title": item["title"],
             "model_or_size_scope": item["model_scope"],
@@ -238,6 +242,25 @@ def main() -> int:
         writer.writeheader()
         writer.writerows(entries)
 
+    # Remove only prior package PDFs that disappeared from the new diagram-only
+    # index. This drops previously copied manuals/guides while preserving source
+    # archives and any unindexed Platinum source-image files.
+    current_paths = {entry["local_pdf_path"] for entry in entries}
+    for old in old_entries:
+        relative = old.get("local_pdf_path", "")
+        if not relative or relative in current_paths:
+            continue
+        stale = (OUT / Path(relative)).resolve()
+        try:
+            stale.relative_to(OUT.resolve())
+        except ValueError as error:
+            raise RuntimeError(f"Refusing to remove path outside print library: {stale}") from error
+        if stale.is_file():
+            stale.unlink()
+    for empty_dir in (OUT / "TapeTech" / "Operation_Guides",):
+        if empty_dir.is_dir() and not any(empty_dir.iterdir()):
+            empty_dir.rmdir()
+
     summary: dict[str, dict[str, int]] = {}
     for brand in ("Columbia", "TapeTech", "Platinum"):
         items = [entry for entry in entries if entry["brand"] == brand]
@@ -253,9 +276,9 @@ def main() -> int:
     total_documents = len(entries)
     total_pages = sum(item["pages"] for item in summary.values())
     notes = [
-        "# Partner Schematic and Reference Print Library",
+        "# Partner Schematic and Part Legend Print Library",
         "",
-        "This directory contains the printable review set organized by brand. Each brand folder keeps individual PDFs; the three `*-Complete-Print-Binder.pdf` files combine that brand's documents for one-step printing.",
+        "This directory contains schematic diagrams and part legends only, organized by brand. Each brand folder keeps individual PDFs; the three `*-Complete-Print-Binder.pdf` files combine only those diagrams for one-step printing.",
         "",
         "## Library counts",
         "",
@@ -264,11 +287,12 @@ def main() -> int:
     ]
     notes.extend(f"| {brand} | {count['documents']} | {count['pages']} |" for brand, count in summary.items())
     notes += [f"| **Total** | **{total_documents}** | **{total_pages}** |", "", "## Coverage notes", "",
-        "- **Columbia:** all 96 unique official PDFs from its schematics/dealer-resources page, including 91 drawing resources and 5 operating, maintenance, or repair references.",
-        "- **TapeTech:** 75 current-listed schematic entries (the 90T revision variants remain separate) plus 45 unique operation/maintenance guides for current schematic tools. The 48 manufacturer-marked discontinued/retired entries and the unmatched 13TT entry are excluded from the TapeTech archive and print set.",
+        f"- **Columbia:** {sum(1 for item in col_manifest if item.get('resource_type', '').strip().lower() == 'schematic')} official schematic resource records, consolidated to {summary['Columbia']['documents']} unique printable PDFs where the official bytes are identical. Manuals and guides remain in the separate official source archive and are omitted here.",
+        f"- **TapeTech:** {sum(1 for item in tt_manifest if item['official_product_status'] == 'CURRENT_LISTED_SAVED')} current-listed schematic resource records, consolidated to {summary['TapeTech']['documents']} unique printable PDFs where official bytes are identical. The 90T revision variants remain separate. The 48 manufacturer-marked discontinued/retired entries and the unmatched 13TT entry are excluded. Operation and maintenance guides remain in the separate source archive and are omitted here.",
+        "- The TapeTech CTPMP sheet is an 8-page print selection from official source pages 2-9: parts diagrams, part legends, and wiring diagrams. Its front matter and technical data page are omitted from the print binder; the complete source remains archived separately.",
         "- **Platinum:** 13 diagrams returned by the current official schematic viewer, preserved as source images and print-ready PDF renditions. The official page advertises Nail Spotters (2 sizes) and Inside 90 Degree Applicator, but neither had an image record in the current viewer response, so no diagram was fabricated. The official viewer does not state generation for the angle-head diagrams; those pages are marked for partner verification before mapping.",
         "- Platinum's viewer supplies diagram images rather than linked PDFs. Its PDF copies are print renditions of the unchanged source image, not manufacturer-supplied PDF files. The image source files are kept in `Platinum/source_images/`.",
-        "- `print-library-index.csv` records every included document, source URL, model/size scope, page count, file size, SHA-256, and source format.",
+        "- `print-library-index.csv` records every included diagram, source URL, model/size scope, page count, file size, SHA-256, and source format.",
         "- This is a source review package only; no WooCommerce, storefront schematic, or hotspot mappings were changed.",
         "",
         "## Official sources",
