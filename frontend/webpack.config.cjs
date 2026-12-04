@@ -85,12 +85,17 @@ module.exports = (envFlags, argv) => {
     test: '.env.test',
   };
 
-  const envFiles = [];
-  if (envFileByAppEnv[appEnv]) {
-    envFiles.push(envFileByAppEnv[appEnv]);
+  const environmentFile = envFileByAppEnv[appEnv];
+  if (!environmentFile) {
+    throw new Error(`No frontend environment file is configured for APP_ENV="${appEnv}".`);
   }
-  envFiles.push(mode === 'production' ? '.env.production' : '.env.development');
-  envFiles.push('.env');
+  if (['production', 'staging'].includes(appEnv) && !fs.existsSync(path.resolve(__dirname, environmentFile))) {
+    throw new Error(`Required frontend environment file is missing: ${environmentFile}`);
+  }
+
+  // Never fall through from a staging build to .env.production. Each target
+  // loads only its own environment file, followed by shared non-secret .env.
+  const envFiles = [environmentFile, '.env'];
 
   const seen = new Set();
   for (const envFile of envFiles) {

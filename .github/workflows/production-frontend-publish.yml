@@ -83,6 +83,7 @@ jobs:
           python3 - <<'PY'
           import json
           import pathlib
+          import re
 
           root = pathlib.Path("dist")
           brands = root / "brands"
@@ -98,13 +99,16 @@ jobs:
           for uri in entrypoints:
               assert isinstance(uri, str) and uri.startswith("/assets/"), f"Not a root asset URL: {uri}"
               assert (root / uri.lstrip("/")).is_file(), f"Missing entrypoint: {uri}"
+          file_uris = manifest.get("files", {})
+          assert isinstance(file_uris, dict) and all(isinstance(uri, str) and not uri.startswith("/staging/") for uri in file_uris.values()), "Staging asset path found in production manifest"
           route_manifest = json.loads((root / "storefront-public-routes.json").read_text())
+          source_route_manifest = json.loads(pathlib.Path("frontend/public/storefront-public-routes.json").read_text())
+          assert route_manifest == source_route_manifest, "Production route manifest differs from its source"
           assert route_manifest.get("version") == 1, "Unsupported storefront route manifest version"
-          expected_routes = {"/", "/products", "/products/brands", "/parts", "/schematics", "/repairs", "/repairs/start", "/repairs/packages", "/help", "/calculators", "/shipping-policy", "/returns", "/return-policy", "/policies", "/contact"}
-          assert expected_routes <= set(route_manifest.get("routes", {})), "Missing public route content"
           home_route = route_manifest["routes"]["/"]
           home_links = {item.get("href") for item in home_route.get("links", []) if isinstance(item, dict)}
-          assert {"/products", "/parts", "/schematics", "/repairs", "/repairs/packages", "/repairs/start", "/calculators", "/shipping-policy", "/policies", "/return-policy"} <= home_links, "Homepage initial HTML is missing ordinary catalog, service, calculator, or policy links"
+          source_home_links = {item.get("href") for item in source_route_manifest["routes"]["/"].get("links", []) if isinstance(item, dict)}
+          assert home_links == source_home_links, "Production homepage links differ from the source route manifest"
           html = (root / "index.html").read_text()
           rules = (root / ".htaccess").read_text()
           assert "/staging/" not in html, "Staging asset prefix found in production HTML"
@@ -114,7 +118,10 @@ jobs:
           assert "RewriteRule ^products/brands/?$ wp/index.php?dtb_storefront=1 [QSA,L]" in rules, "Brand index route does not use server rendering"
           assert "RewriteRule ^products/brands/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]" in rules, "Brand detail routes do not use server rendering"
           assert "RewriteRule ^category/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]" in rules, "Product category routes do not use server rendering"
-          assert "RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]" in rules, "Public content routes do not use server rendering"
+          public_route_rules = re.findall(r"^\s*RewriteRule \^\(([^)]+)\)/\?\$ wp/index\.php\?dtb_storefront=1 \[QSA,L\]\s*$", rules, re.MULTILINE)
+          expected_public_routes = {route.strip("/") for route in route_manifest["routes"] if route not in {"/", "/products", "/products/brands"}}
+          assert len(public_route_rules) == 1 and set(public_route_rules[0].split("|")) == expected_public_routes, "Server-rendered public route rule differs from the public route manifest"
+          assert "RewriteRule ^(preview/technical-specifications|cart|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ index.html [QSA,L]" in rules, "Explicit frontend shell routes missing or include server-rendered legal routes"
           assert "RewriteRule ^ index.html [QSA,L]" not in rules, "Retired storefront catch-all found"
           assert "RewriteRule ^products/([a-zA-Z0-9_-]+)/variations/([0-9]+)/?$ wp/index.php [QSA,L]" in rules, "Redirect-only product variation alias missing"
           assert "RewriteRule ^products/$ /products [R=301,L,NE]" in rules, "Products index trailing-slash redirect missing"

@@ -110,6 +110,8 @@ jobs:
           for uri in entrypoints:
               assert isinstance(uri, str) and uri.startswith("/staging/"), f"Unexpected asset base path: {uri}"
               assert (root / uri.removeprefix("/staging/")).is_file(), f"Missing asset: {uri}"
+          file_uris = manifest.get("files", {})
+          assert isinstance(file_uris, dict) and all(isinstance(uri, str) and uri.startswith("/staging/") for uri in file_uris.values()), "Non-staging asset path found in staging manifest"
           html = (root / "index.html").read_text()
           rules = (root / ".htaccess").read_text()
           robots = (root / "robots.txt").read_text()

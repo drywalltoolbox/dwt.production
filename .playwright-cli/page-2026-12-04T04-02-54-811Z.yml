@@ -1,0 +1,172 @@
+- generic [active] [ref=f3e1]:
+  - link "Skip to parts" [ref=f3e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f3e3]:
+    - generic [ref=f3e4]:
+      - link "Drywall Toolbox parts mockup home" [ref=f3e5] [cursor=pointer]:
+        - /url: "#top"
+        - generic [aria-hidden] [ref=f3e6]: DT
+        - generic [ref=f3e7]:
+          - text: DRYWALL TOOLBOX
+          - generic [ref=f3e8]: PARTS & SCHEMATICS
+      - generic "Choose a parts brand" [ref=f3e9]:
+        - combobox "Choose a parts brand" [ref=f3e10] [cursor=pointer]:
+          - option "Columbia Tools"
+          - option "Dura-Stilts"
+          - option "LEVEL5" [selected]
+          - option "Platinum Drywall Tools"
+          - option "SurPro"
+          - option "TapeTech"
+          - option "USG Sheetrock Tools"
+        - generic [aria-hidden] [ref=f3e11]: ⌄
+  - main [ref=f3e12]:
+    - navigation "Breadcrumb" [ref=f3e13]:
+      - link "Home" [ref=f3e14] [cursor=pointer]:
+        - /url: "#top"
+      - generic [aria-hidden] [ref=f3e15]: /
+      - link "Parts" [ref=f3e16] [cursor=pointer]:
+        - /url: "#catalog"
+      - generic [aria-hidden] [ref=f3e17]: /
+      - strong [ref=f3e18]: LEVEL5
+    - 'region "LEVEL5 parts: Find the part. Keep moving." [ref=f3e541]':
+      - generic [ref=f3e21]:
+        - paragraph [ref=f3e22]: PRO TOOL PARTS, MADE EASIER
+        - 'heading "LEVEL5 parts: Find the part. Keep moving." [level=1] [ref=f3e542]': Find the part. Keep moving.
+        - paragraph [ref=f3e24]: Search replacement parts by number or name, then use a tool schematic to confirm what fits your setup.
+        - search [ref=f3e25]:
+          - searchbox "Search parts" [ref=f3e29]
+          - button "Find a part" [ref=f3e30] [cursor=pointer]
+        - generic [ref=f3e31]:
+          - link "↗ Browse tool families" [ref=f3e32] [cursor=pointer]:
+            - /url: "#families"
+          - link "↗ View every part" [ref=f3e33] [cursor=pointer]:
+            - /url: "#catalog"
+          - link "↗ Need a hand?" [ref=f3e34] [cursor=pointer]:
+            - /url: "#support"
+    - generic "Catalog overview" [ref=f3e35]:
+      - generic [ref=f3e36]:
+        - generic [ref=f3e37]: "0"
+        - generic [ref=f3e38]: LEVEL5 catalog parts
+      - generic [ref=f3e39]: 14tool families
+      - generic [ref=f3e41]:
+        - generic [ref=f3e42]: "7"
+        - generic [ref=f3e43]: catalog brands
+    - region "Browse LEVEL5 by tool family" [ref=f3e543]:
+      - generic [ref=f3e45]:
+        - generic [ref=f3e46]:
+          - paragraph [ref=f3e47]: Browse LEVEL5
+          - heading "Browse LEVEL5 by tool family" [level=2] [ref=f3e544]
+          - paragraph [ref=f3e49]: Tool families and linked parts are grouped from the current official catalog relationships.
+        - link "All parts" [ref=f3e50] [cursor=pointer]:
+          - /url: "#catalog"
+          - text: All parts
+          - generic [aria-hidden] [ref=f3e51]: →
+      - generic "Tool families" [ref=f3e52]:
+        - button "Applicator Heads — No parts in source catalog · verified tool links" [ref=f3e545] [cursor=pointer]:
+          - generic [ref=f3e549]: "01"
+          - generic [ref=f3e550]:
+            - generic [ref=f3e551]: Applicator Heads
+            - generic [ref=f3e552]: No parts in source catalog · verified tool links
+        - button "Automatic Angle Boxes Corner Applicators — No parts in source catalog · verified tool links" [ref=f3e553] [cursor=pointer]:
+          - generic [ref=f3e557]: "02"
+          - generic [ref=f3e558]:
+            - generic [ref=f3e559]: Automatic Angle Boxes Corner Applicators
+            - generic [ref=f3e560]: No parts in source catalog · verified tool links
+        - button "Automatic Corner Flushers — No parts in source catalog · verified tool links" [ref=f3e561] [cursor=pointer]:
+          - generic [ref=f3e567]: "03"
+          - generic [ref=f3e568]:
+            - generic [ref=f3e569]: Automatic Corner Flushers
+            - generic [ref=f3e570]: No parts in source catalog · verified tool links
+        - button "Automatic Corner Rollers — No parts in source catalog · verified tool links" [ref=f3e571] [cursor=pointer]:
+          - generic [ref=f3e575]: "04"
+          - generic [ref=f3e576]:
+            - generic [ref=f3e577]: Automatic Corner Rollers
+            - generic [ref=f3e578]: No parts in source catalog · verified tool links
+        - button "Automatic Goosenecks Box Fillers — No parts in source catalog · verified tool links" [ref=f3e579] [cursor=pointer]:
+          - generic [ref=f3e583]: "05"
+          - generic [ref=f3e584]:
+            - generic [ref=f3e585]: Automatic Goosenecks Box Fillers
+            - generic [ref=f3e586]: No parts in source catalog · verified tool links
+        - button "Automatic Loading Pumps — No parts in source catalog · verified tool links" [ref=f3e587] [cursor=pointer]:
+          - generic [ref=f3e591]: "06"
+          - generic [ref=f3e592]:
+            - generic [ref=f3e593]: Automatic Loading Pumps
+            - generic [ref=f3e594]: No parts in source catalog · verified tool links
+        - button "Automatic Nail Spotters — No parts in source catalog · verified tool links" [ref=f3e595] [cursor=pointer]:
+          - generic [ref=f3e599]: "07"
+          - generic [ref=f3e600]:
+            - generic [ref=f3e601]: Automatic Nail Spotters
+            - generic [ref=f3e602]: No parts in source catalog · verified tool links
+        - button "Automatic Tapers — No parts in source catalog · verified tool links" [ref=f3e603] [cursor=pointer]:
+          - generic [ref=f3e607]: "08"
+          - generic [ref=f3e608]:
+            - generic [ref=f3e609]: Automatic Tapers
+            - generic [ref=f3e610]: No parts in source catalog · verified tool links
+        - button "Compound Tubes — No parts in source catalog · verified tool links" [ref=f3e611] [cursor=pointer]:
+          - generic [ref=f3e617]: "09"
+          - generic [ref=f3e618]:
+            - generic [ref=f3e619]: Compound Tubes
+            - generic [ref=f3e620]: No parts in source catalog · verified tool links
+        - button "Corner Finishers — No parts in source catalog · verified tool links" [ref=f3e621] [cursor=pointer]:
+          - generic [ref=f3e625]: "10"
+          - generic [ref=f3e626]:
+            - generic [ref=f3e627]: Corner Finishers
+            - generic [ref=f3e628]: No parts in source catalog · verified tool links
+        - button "Flat Boxes — No parts in source catalog · verified tool links" [ref=f3e629] [cursor=pointer]:
+          - generic [ref=f3e633]: "11"
+          - generic [ref=f3e634]:
+            - generic [ref=f3e635]: Flat Boxes
+            - generic [ref=f3e636]: No parts in source catalog · verified tool links
+        - button "Handles — No parts in source catalog · verified tool links" [ref=f3e637] [cursor=pointer]:
+          - generic [ref=f3e641]: "12"
+          - generic [ref=f3e642]:
+            - generic [ref=f3e643]: Handles
+            - generic [ref=f3e644]: No parts in source catalog · verified tool links
+        - button "Powered Compound Applicators — No parts in source catalog · verified tool links" [ref=f3e645] [cursor=pointer]:
+          - generic [ref=f3e649]: "13"
+          - generic [ref=f3e650]:
+            - generic [ref=f3e651]: Powered Compound Applicators
+            - generic [ref=f3e652]: No parts in source catalog · verified tool links
+        - button "Semi Automatic Tapers Banjos — No parts in source catalog · verified tool links" [ref=f3e653] [cursor=pointer]:
+          - generic [ref=f3e657]: "14"
+          - generic [ref=f3e658]:
+            - generic [ref=f3e659]: Semi Automatic Tapers Banjos
+            - generic [ref=f3e660]: No parts in source catalog · verified tool links
+    - region "All LEVEL5 parts" [ref=f3e661]:
+      - generic [ref=f3e166]:
+        - generic [ref=f3e167]:
+          - paragraph [ref=f3e168]: The parts counter
+          - heading "All LEVEL5 parts" [level=2] [ref=f3e662]
+          - paragraph [ref=f3e170]: Search all 0 LEVEL5 parts in the current DTB source catalog.
+        - link "Tool families" [ref=f3e171] [cursor=pointer]:
+          - /url: "#families"
+          - text: Tool families
+          - generic [aria-hidden] [ref=f3e172]: ↑
+      - generic [ref=f3e173]:
+        - generic [ref=f3e174]:
+          - generic [ref=f3e175]:
+            - heading "LEVEL5 replacement parts" [level=2] [ref=f3e663]
+            - generic [ref=f3e177]: 0 results
+          - generic [ref=f3e178]:
+            - generic [ref=f3e179]: Sort parts
+            - combobox "Sort parts" [ref=f3e180]:
+              - option "Recommended" [selected]
+              - option "Name A–Z"
+              - option "Price ↑"
+              - option "Price ↓"
+        - generic [ref=f3e664]:
+          - strong [ref=f3e665]: No LEVEL5 parts are in the current official catalog.
+          - text: This shared brand shell is ready for parts when verified catalog records are available.
+    - region "Not sure which part you need?" [ref=f3e530]:
+      - generic [ref=f3e531]:
+        - heading "Not sure which part you need?" [level=2] [ref=f3e532]
+        - paragraph [ref=f3e533]: Start with the exact tool model and a published parts diagram. If a family has no linked schematic, the interface makes that gap clear before you order.
+      - generic [ref=f3e534]:
+        - link "Find a schematic" [ref=f3e535] [cursor=pointer]:
+          - /url: "#families"
+        - link "Search parts" [ref=f3e536] [cursor=pointer]:
+          - /url: "#catalog"
+  - contentinfo [ref=f3e537]:
+    - generic [ref=f3e538]:
+      - generic [ref=f3e539]: Drywall Toolbox · Parts & schematics interface concept
+      - generic [ref=f3e540]: Static review prototype · No production store changes

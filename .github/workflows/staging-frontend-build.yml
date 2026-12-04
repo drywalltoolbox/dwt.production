@@ -6,6 +6,11 @@ on:
     paths:
       - 'frontend/**'
       - 'drywalltoolbox/.htaccess'
+      - 'drywalltoolbox/staging/.htaccess'
+      - 'drywalltoolbox/wp/wp-content/mu-plugins/dtb-platform/Seo/**'
+      - 'drywalltoolbox/wp/wp-content/mu-plugins/dtb-catalog-platform/Services/CatalogProductNormalizer.php'
+      - 'products/launch/official/**'
+      - 'public/**'
       - '.github/workflows/staging-frontend-build.yml'
       - '.github/workflows/staging-frontend-publish.yml'
       - '.github/workflows/staging-frontend-rollback.yml'

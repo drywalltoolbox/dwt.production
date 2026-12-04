@@ -1,0 +1,387 @@
+- generic [active] [ref=f3e1]:
+  - link "Skip to parts" [ref=f3e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f3e3]:
+    - generic [ref=f3e4]:
+      - link "Drywall Toolbox parts mockup home" [ref=f3e5] [cursor=pointer]:
+        - /url: "#top"
+        - generic [aria-hidden] [ref=f3e6]: DT
+        - generic [ref=f3e7]:
+          - text: DRYWALL TOOLBOX
+          - generic [ref=f3e8]: PARTS & SCHEMATICS
+      - generic "Choose a parts brand" [ref=f3e9]:
+        - combobox "Choose a parts brand" [ref=f3e10] [cursor=pointer]:
+          - option "Columbia Tools"
+          - option "Dura-Stilts"
+          - option "LEVEL5"
+          - option "Platinum Drywall Tools"
+          - option "SurPro"
+          - option "TapeTech" [selected]
+          - option "USG Sheetrock Tools"
+        - generic [aria-hidden] [ref=f3e11]: ⌄
+  - main [ref=f3e12]:
+    - navigation "Breadcrumb" [ref=f3e13]:
+      - link "Home" [ref=f3e14] [cursor=pointer]:
+        - /url: "#top"
+      - generic [aria-hidden] [ref=f3e15]: /
+      - link "Parts" [ref=f3e16] [cursor=pointer]:
+        - /url: "#catalog"
+      - generic [aria-hidden] [ref=f3e17]: /
+      - strong [ref=f3e18]: TapeTech
+    - 'region "TapeTech parts: Find the part. Keep moving." [ref=f3e19]':
+      - generic [ref=f3e21]:
+        - paragraph [ref=f3e22]: PRO TOOL PARTS, MADE EASIER
+        - 'heading "TapeTech parts: Find the part. Keep moving." [level=1] [ref=f3e23]': Find the part. Keep moving.
+        - paragraph [ref=f3e24]: Search replacement parts by number or name, then use a tool schematic to confirm what fits your setup.
+        - search [ref=f3e25]:
+          - searchbox "Search parts" [ref=f3e29]
+          - button "Find a part" [ref=f3e30] [cursor=pointer]
+        - generic [ref=f3e31]:
+          - link "↗ Browse tool families" [ref=f3e32] [cursor=pointer]:
+            - /url: "#families"
+          - link "↗ View every part" [ref=f3e33] [cursor=pointer]:
+            - /url: "#catalog"
+          - link "↗ Need a hand?" [ref=f3e34] [cursor=pointer]:
+            - /url: "#support"
+    - generic "Catalog overview" [ref=f3e35]:
+      - generic [ref=f3e36]:
+        - generic [ref=f3e37]: "215"
+        - generic [ref=f3e38]: TapeTech catalog parts
+      - generic [ref=f3e39]: 12tool families
+      - generic [ref=f3e41]:
+        - generic [ref=f3e42]: "7"
+        - generic [ref=f3e43]: catalog brands
+    - region "Browse TapeTech by tool family" [ref=f3e44]:
+      - generic [ref=f3e45]:
+        - generic [ref=f3e46]:
+          - paragraph [ref=f3e47]: Start with the tool
+          - heading "Browse TapeTech by tool family" [level=2] [ref=f3e48]
+          - paragraph [ref=f3e49]: Choose the family you’re working on. Open a schematic when one is available, or scan the full parts catalog below.
+        - link "All parts" [ref=f3e50] [cursor=pointer]:
+          - /url: "#catalog"
+          - text: All parts
+          - generic [aria-hidden] [ref=f3e51]: →
+      - generic "Tool families" [ref=f3e52]:
+        - button "TapeTech Taper Head Parts — Coverage in progress" [ref=f3e53] [cursor=pointer]:
+          - generic [ref=f3e57]: "01"
+          - generic [ref=f3e58]:
+            - generic [ref=f3e59]: TapeTech Taper Head Parts
+            - generic [ref=f3e60]: Coverage in progress
+        - button "TapeTech Taper Body Parts — Coverage in progress" [ref=f3e62] [cursor=pointer]:
+          - generic [ref=f3e66]: "02"
+          - generic [ref=f3e67]:
+            - generic [ref=f3e68]: TapeTech Taper Body Parts
+            - generic [ref=f3e69]: Coverage in progress
+        - button "TapeTech Pump Parts — Diagram available" [ref=f3e71] [cursor=pointer]:
+          - generic [ref=f3e77]: "03"
+          - generic [ref=f3e78]:
+            - generic [ref=f3e79]: TapeTech Pump Parts
+            - generic [ref=f3e80]: Diagram available
+        - button "TapeTech Angle Head Parts — Diagram available" [ref=f3e82] [cursor=pointer]:
+          - generic [ref=f3e86]: "04"
+          - generic [ref=f3e87]:
+            - generic [ref=f3e88]: TapeTech Angle Head Parts
+            - generic [ref=f3e89]: Diagram available
+        - button "TapeTech Flat Box Parts — Diagram available" [ref=f3e91] [cursor=pointer]:
+          - generic [ref=f3e95]: "05"
+          - generic [ref=f3e96]:
+            - generic [ref=f3e97]: TapeTech Flat Box Parts
+            - generic [ref=f3e98]: Diagram available
+        - button "TapeTech MAXXBOX and Power Assist Box Parts — Diagram available" [ref=f3e100] [cursor=pointer]:
+          - generic [ref=f3e104]: "06"
+          - generic [ref=f3e105]:
+            - generic [ref=f3e106]: TapeTech MAXXBOX and Power Assist Box Parts
+            - generic [ref=f3e107]: Diagram available
+        - button "TapeTech Mudrunner Parts — Coverage in progress" [ref=f3e109] [cursor=pointer]:
+          - generic [ref=f3e113]: "07"
+          - generic [ref=f3e114]:
+            - generic [ref=f3e115]: TapeTech Mudrunner Parts
+            - generic [ref=f3e116]: Coverage in progress
+        - button "TapeTech Corner Box Parts — Coverage in progress" [ref=f3e118] [cursor=pointer]:
+          - generic [ref=f3e122]: "08"
+          - generic [ref=f3e123]:
+            - generic [ref=f3e124]: TapeTech Corner Box Parts
+            - generic [ref=f3e125]: Coverage in progress
+        - button "TapeTech Corner Roller Parts — Diagram available" [ref=f3e127] [cursor=pointer]:
+          - generic [ref=f3e133]: "09"
+          - generic [ref=f3e134]:
+            - generic [ref=f3e135]: TapeTech Corner Roller Parts
+            - generic [ref=f3e136]: Diagram available
+        - button "TapeTech Box Handle Parts — Diagram available" [ref=f3e138] [cursor=pointer]:
+          - generic [ref=f3e142]: "10"
+          - generic [ref=f3e143]:
+            - generic [ref=f3e144]: TapeTech Box Handle Parts
+            - generic [ref=f3e145]: Diagram available
+        - button "TapeTech Extendable Handle Parts — Diagram available" [ref=f3e147] [cursor=pointer]:
+          - generic [ref=f3e151]: "11"
+          - generic [ref=f3e152]:
+            - generic [ref=f3e153]: TapeTech Extendable Handle Parts
+            - generic [ref=f3e154]: Diagram available
+        - button "TapeTech Nail Spotter Parts — Coverage in progress" [ref=f3e156] [cursor=pointer]:
+          - generic [ref=f3e160]: "12"
+          - generic [ref=f3e161]:
+            - generic [ref=f3e162]: TapeTech Nail Spotter Parts
+            - generic [ref=f3e163]: Coverage in progress
+    - region "All TapeTech parts" [ref=f3e165]:
+      - generic [ref=f3e166]:
+        - generic [ref=f3e167]:
+          - paragraph [ref=f3e168]: The parts counter
+          - heading "All TapeTech parts" [level=2] [ref=f3e169]
+          - paragraph [ref=f3e170]: Search every part in the current DTB TapeTech source catalog by official part number, name, or linked tool model.
+        - link "Tool families" [ref=f3e171] [cursor=pointer]:
+          - /url: "#families"
+          - text: Tool families
+          - generic [aria-hidden] [ref=f3e172]: ↑
+      - generic [ref=f3e173]:
+        - generic [ref=f3e174]:
+          - generic [ref=f3e175]:
+            - heading "TapeTech replacement parts" [level=2] [ref=f3e176]
+            - generic [ref=f3e177]: 215 results
+          - generic [ref=f3e178]:
+            - generic [ref=f3e179]: Sort parts
+            - combobox "Sort parts" [ref=f3e180]:
+              - option "Recommended" [selected]
+              - option "Name A–Z"
+              - option "Price ↑"
+              - option "Price ↓"
+        - generic [ref=f3e181]:
+          - article [ref=f3e182]:
+            - generic [aria-hidden] [ref=f3e184]: "21"
+            - generic [ref=f3e185]:
+              - generic [ref=f3e186]: Part no. 219095
+              - heading "TapeTech Power Assist Plastic Washer 219095" [level=3] [ref=f3e187]
+              - generic [ref=f3e188]:
+                - strong [ref=f3e189]: $0.99
+                - group "Quantity for TapeTech Power Assist Plastic Washer 219095" [ref=f3e190]:
+                  - button "Decrease quantity" [ref=f3e191] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e192]: "1"
+                  - button "Increase quantity" [ref=f3e193] [cursor=pointer]: +
+                - button "Add" [ref=f3e194] [cursor=pointer]
+          - article [ref=f3e200]:
+            - generic [ref=f3e202]:
+              - generic [ref=f3e203]: Part no. 059038
+              - 'heading "TapeTech #4 Med Spring Lockwasher 59038" [level=3] [ref=f3e204]'
+              - generic [ref=f3e205]:
+                - strong [ref=f3e206]: $0.99
+                - 'group "Quantity for TapeTech #4 Med Spring Lockwasher 59038" [ref=f3e207]':
+                  - button "Decrease quantity" [ref=f3e208] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e209]: "1"
+                  - button "Increase quantity" [ref=f3e210] [cursor=pointer]: +
+                - button "Add" [ref=f3e211] [cursor=pointer]
+          - article [ref=f3e217]:
+            - generic [ref=f3e219]:
+              - generic [ref=f3e220]: Part no. 059024
+              - heading "TapeTech Chain Keeper Washer 059024" [level=3] [ref=f3e221]
+              - generic [ref=f3e222]:
+                - strong [ref=f3e223]: $5.39
+                - group "Quantity for TapeTech Chain Keeper Washer 059024" [ref=f3e224]:
+                  - button "Decrease quantity" [ref=f3e225] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e226]: "1"
+                  - button "Increase quantity" [ref=f3e227] [cursor=pointer]: +
+                - button "Add" [ref=f3e228] [cursor=pointer]
+          - article [ref=f3e234]:
+            - generic [ref=f3e236]:
+              - generic [ref=f3e237]: Part no. 059107
+              - heading "TapeTech 6-32 X 1/4 TapeTech Flat Head Screw 059107" [level=3] [ref=f3e238]
+              - generic [ref=f3e239]:
+                - strong [ref=f3e240]: $0.99
+                - group "Quantity for TapeTech 6-32 X 1/4 TapeTech Flat Head Screw 059107" [ref=f3e241]:
+                  - button "Decrease quantity" [ref=f3e242] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e243]: "1"
+                  - button "Increase quantity" [ref=f3e244] [cursor=pointer]: +
+                - button "Add" [ref=f3e245] [cursor=pointer]
+          - article [ref=f3e251]:
+            - generic [ref=f3e253]:
+              - generic [ref=f3e254]: Part no. 250009
+              - heading "TapeTech 10\" Flat Box Shim 250009" [level=3] [ref=f3e255]
+              - generic [ref=f3e256]:
+                - strong [ref=f3e257]: $12.89
+                - group "Quantity for TapeTech 10\" Flat Box Shim 250009" [ref=f3e258]:
+                  - button "Decrease quantity" [ref=f3e259] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e260]: "1"
+                  - button "Increase quantity" [ref=f3e261] [cursor=pointer]: +
+                - button "Add" [ref=f3e262] [cursor=pointer]
+          - article [ref=f3e268]:
+            - generic [ref=f3e270]:
+              - generic [ref=f3e271]: Part no. 250040F
+              - heading "10\" Tie Rod" [level=3] [ref=f3e272]
+              - generic [ref=f3e273]:
+                - strong [ref=f3e274]: $30.89
+                - group "Quantity for 10\" Tie Rod" [ref=f3e275]:
+                  - button "Decrease quantity" [ref=f3e276] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e277]: "1"
+                  - button "Increase quantity" [ref=f3e278] [cursor=pointer]: +
+                - button "Add" [ref=f3e279] [cursor=pointer]
+          - article [ref=f3e285]:
+            - generic [ref=f3e287]:
+              - generic [ref=f3e288]: Part no. 260024F
+              - heading "TapeTech 10\" Power Assist /EasyClean® Flat Box Wiper 260024F" [level=3] [ref=f3e289]
+              - generic [ref=f3e290]:
+                - strong [ref=f3e291]: $55.39
+                - group "Quantity for TapeTech 10\" Power Assist /EasyClean® Flat Box Wiper 260024F" [ref=f3e292]:
+                  - button "Decrease quantity" [ref=f3e293] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e294]: "1"
+                  - button "Increase quantity" [ref=f3e295] [cursor=pointer]: +
+                - button "Add" [ref=f3e296] [cursor=pointer]
+          - article [ref=f3e302]:
+            - generic [aria-hidden] [ref=f3e304]: "50"
+            - generic [ref=f3e305]:
+              - generic [ref=f3e306]: Part no. 509008
+              - heading "TapeTech 10-32 X 1/2 Binder Head Slot Screw 509008" [level=3] [ref=f3e307]
+              - generic [ref=f3e308]:
+                - strong [ref=f3e309]: $0.99
+                - group "Quantity for TapeTech 10-32 X 1/2 Binder Head Slot Screw 509008" [ref=f3e310]:
+                  - button "Decrease quantity" [ref=f3e311] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e312]: "1"
+                  - button "Increase quantity" [ref=f3e313] [cursor=pointer]: +
+                - button "Add" [ref=f3e314] [cursor=pointer]
+          - article [ref=f3e320]:
+            - generic [ref=f3e322]:
+              - generic [ref=f3e323]: Part no. 300026F
+              - heading "TapeTech 12\" Flat Box Wiper 300026F" [level=3] [ref=f3e324]
+              - generic [ref=f3e325]:
+                - strong [ref=f3e326]: $49.79
+                - group "Quantity for TapeTech 12\" Flat Box Wiper 300026F" [ref=f3e327]:
+                  - button "Decrease quantity" [ref=f3e328] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e329]: "1"
+                  - button "Increase quantity" [ref=f3e330] [cursor=pointer]: +
+                - button "Add" [ref=f3e331] [cursor=pointer]
+          - article [ref=f3e337]:
+            - generic [aria-hidden] [ref=f3e339]: "31"
+            - generic [ref=f3e340]:
+              - generic [ref=f3e341]: Part no. 310096
+              - heading "TapeTech Seal for 12\" PowerAssist /EasyClean®Flat Boxes 310096" [level=3] [ref=f3e342]
+              - generic [ref=f3e343]:
+                - strong [ref=f3e344]: $41.79
+                - group "Quantity for TapeTech Seal for 12\" PowerAssist /EasyClean®Flat Boxes 310096" [ref=f3e345]:
+                  - button "Decrease quantity" [ref=f3e346] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e347]: "1"
+                  - button "Increase quantity" [ref=f3e348] [cursor=pointer]: +
+                - button "Add" [ref=f3e349] [cursor=pointer]
+          - article [ref=f3e355]:
+            - generic [aria-hidden] [ref=f3e357]: "30"
+            - generic [ref=f3e358]:
+              - generic [ref=f3e359]: Part no. 300009
+              - heading "TapeTech 12\" Flat Box Shim 300009" [level=3] [ref=f3e360]
+              - generic [ref=f3e361]:
+                - strong [ref=f3e362]: $14.29
+                - group "Quantity for TapeTech 12\" Flat Box Shim 300009" [ref=f3e363]:
+                  - button "Decrease quantity" [ref=f3e364] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e365]: "1"
+                  - button "Increase quantity" [ref=f3e366] [cursor=pointer]: +
+                - button "Add" [ref=f3e367] [cursor=pointer]
+          - article [ref=f3e373]:
+            - generic [ref=f3e375]:
+              - generic [ref=f3e376]: Part no. 300040F
+              - heading "TapeTech 12\" Flat Box 4-40 Tie Rod 300040" [level=3] [ref=f3e377]
+              - generic [ref=f3e378]:
+                - strong [ref=f3e379]: $10.91
+                - group "Quantity for TapeTech 12\" Flat Box 4-40 Tie Rod 300040" [ref=f3e380]:
+                  - button "Decrease quantity" [ref=f3e381] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e382]: "1"
+                  - button "Increase quantity" [ref=f3e383] [cursor=pointer]: +
+                - button "Add" [ref=f3e384] [cursor=pointer]
+          - article [ref=f3e390]:
+            - generic [ref=f3e392]:
+              - generic [ref=f3e393]: Part no. 310024F
+              - heading "TapeTech 12\" Power Assist /EasyClean®Flat Box Wiper 310024F" [level=3] [ref=f3e394]
+              - generic [ref=f3e395]:
+                - strong [ref=f3e396]: $60.69
+                - group "Quantity for TapeTech 12\" Power Assist /EasyClean®Flat Box Wiper 310024F" [ref=f3e397]:
+                  - button "Decrease quantity" [ref=f3e398] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e399]: "1"
+                  - button "Increase quantity" [ref=f3e400] [cursor=pointer]: +
+                - button "Add" [ref=f3e401] [cursor=pointer]
+          - article [ref=f3e407]:
+            - generic [ref=f3e409]:
+              - generic [ref=f3e410]: Part no. 486001F
+              - heading "TapeTech 3\" Easy Roll Head Casting 486001F" [level=3] [ref=f3e411]
+              - generic [ref=f3e412]:
+                - strong [ref=f3e413]: $246.09
+                - group "Quantity for TapeTech 3\" Easy Roll Head Casting 486001F" [ref=f3e414]:
+                  - button "Decrease quantity" [ref=f3e415] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e416]: "1"
+                  - button "Increase quantity" [ref=f3e417] [cursor=pointer]: +
+                - button "Add" [ref=f3e418] [cursor=pointer]
+          - article [ref=f3e424]:
+            - generic [ref=f3e426]:
+              - generic [ref=f3e427]: Part no. 681015
+              - heading "TapeTech 3\" Nail Spotter Wiper 681015" [level=3] [ref=f3e428]
+              - generic [ref=f3e429]:
+                - strong [ref=f3e430]: $75.99
+                - group "Quantity for TapeTech 3\" Nail Spotter Wiper 681015" [ref=f3e431]:
+                  - button "Decrease quantity" [ref=f3e432] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e433]: "1"
+                  - button "Increase quantity" [ref=f3e434] [cursor=pointer]: +
+                - button "Add" [ref=f3e435] [cursor=pointer]
+          - article [ref=f3e441]:
+            - generic [ref=f3e443]:
+              - generic [ref=f3e444]: Part no. 809011
+              - heading "TapeTech Dog Point Thumb Screw 809011" [level=3] [ref=f3e445]
+              - generic [ref=f3e446]:
+                - strong [ref=f3e447]: $11.99
+                - group "Quantity for TapeTech Dog Point Thumb Screw 809011" [ref=f3e448]:
+                  - button "Decrease quantity" [ref=f3e449] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e450]: "1"
+                  - button "Increase quantity" [ref=f3e451] [cursor=pointer]: +
+                - button "Add" [ref=f3e452] [cursor=pointer]
+          - article [ref=f3e458]:
+            - generic [aria-hidden] [ref=f3e460]: "80"
+            - generic [ref=f3e461]:
+              - generic [ref=f3e462]: Part no. 804234
+              - heading "34\" Connector Assembly" [level=3] [ref=f3e463]
+              - generic [ref=f3e464]:
+                - strong [ref=f3e465]: $79.44
+                - group "Quantity for 34\" Connector Assembly" [ref=f3e466]:
+                  - button "Decrease quantity" [ref=f3e467] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e468]: "1"
+                  - button "Increase quantity" [ref=f3e469] [cursor=pointer]: +
+                - button "Add" [ref=f3e470] [cursor=pointer]
+          - article [ref=f3e476]:
+            - generic [ref=f3e478]:
+              - generic [ref=f3e479]: Part no. 059005
+              - heading "TapeTech 4-40 Hex Nut 059005" [level=3] [ref=f3e480]
+              - generic [ref=f3e481]:
+                - strong [ref=f3e482]: $0.99
+                - group "Quantity for TapeTech 4-40 Hex Nut 059005" [ref=f3e483]:
+                  - button "Decrease quantity" [ref=f3e484] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e485]: "1"
+                  - button "Increase quantity" [ref=f3e486] [cursor=pointer]: +
+                - button "Add" [ref=f3e487] [cursor=pointer]
+          - article [ref=f3e493]:
+            - generic [ref=f3e495]:
+              - generic [ref=f3e496]: Part no. 219092
+              - heading "TapeTech 4-40 X 1 Binder Head Screw 219092" [level=3] [ref=f3e497]
+              - generic [ref=f3e498]:
+                - strong [ref=f3e499]: $1.09
+                - group "Quantity for TapeTech 4-40 X 1 Binder Head Screw 219092" [ref=f3e500]:
+                  - button "Decrease quantity" [ref=f3e501] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e502]: "1"
+                  - button "Increase quantity" [ref=f3e503] [cursor=pointer]: +
+                - button "Add" [ref=f3e504] [cursor=pointer]
+          - article [ref=f3e510]:
+            - generic [aria-hidden] [ref=f3e512]: "88"
+            - generic [ref=f3e513]:
+              - generic [ref=f3e514]: Part no. 889030
+              - heading "TapeTech 4-40 X 3/16 Fillister Head Screw 889030" [level=3] [ref=f3e515]
+              - generic [ref=f3e516]:
+                - strong [ref=f3e517]: $0.99
+                - group "Quantity for TapeTech 4-40 X 3/16 Fillister Head Screw 889030" [ref=f3e518]:
+                  - button "Decrease quantity" [ref=f3e519] [cursor=pointer]: −
+                  - spinbutton "Quantity" [ref=f3e520]: "1"
+                  - button "Increase quantity" [ref=f3e521] [cursor=pointer]: +
+                - button "Add" [ref=f3e522] [cursor=pointer]
+        - button "Show more parts (195 remaining)" [ref=f3e529] [cursor=pointer]
+    - region "Not sure which part you need?" [ref=f3e530]:
+      - generic [ref=f3e531]:
+        - heading "Not sure which part you need?" [level=2] [ref=f3e532]
+        - paragraph [ref=f3e533]: Start with the exact tool model and a published parts diagram. If a family has no linked schematic, the interface makes that gap clear before you order.
+      - generic [ref=f3e534]:
+        - link "Find a schematic" [ref=f3e535] [cursor=pointer]:
+          - /url: "#families"
+        - link "Search parts" [ref=f3e536] [cursor=pointer]:
+          - /url: "#catalog"
+  - contentinfo [ref=f3e537]:
+    - generic [ref=f3e538]:
+      - generic [ref=f3e539]: Drywall Toolbox · Parts & schematics interface concept
+      - generic [ref=f3e540]: Static review prototype · No production store changes

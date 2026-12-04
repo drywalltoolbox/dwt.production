@@ -6,6 +6,10 @@ on:
     paths:
       - 'frontend/**'
       - 'drywalltoolbox/.htaccess'
+      - 'drywalltoolbox/wp/wp-content/mu-plugins/dtb-platform/Seo/**'
+      - 'drywalltoolbox/wp/wp-content/mu-plugins/dtb-catalog-platform/Services/CatalogProductNormalizer.php'
+      - 'products/launch/official/**'
+      - 'public/**'
       - '.github/workflows/production-frontend-build.yml'
       - '.github/workflows/production-frontend-publish.yml'
       - 'scripts/deployment/production-frontend-release.sh'
@@ -62,6 +66,7 @@ jobs:
           python3 - <<'PY'
           import json
           import pathlib
+          import re
 
           root = pathlib.Path("dist")
           brands = root / "brands"
@@ -74,20 +79,28 @@ jobs:
           manifest = json.loads((root / "asset-manifest.json").read_text())
           entrypoints = manifest.get("entrypoints")
           assert isinstance(entrypoints, list) and entrypoints, "Missing root entrypoints"
+          file_uris = manifest.get("files", {})
+          assert isinstance(file_uris, dict) and all(isinstance(uri, str) and not uri.startswith("/staging/") for uri in file_uris.values()), "Staging asset path found in production manifest"
           for uri in entrypoints:
               assert isinstance(uri, str) and uri.startswith("/assets/"), f"Unexpected root asset URL: {uri}"
               assert (root / uri.lstrip("/")).is_file(), f"Missing emitted entrypoint: {uri}"
           html = (root / "index.html").read_text()
           rules = (root / ".htaccess").read_text()
           route_manifest = json.loads((root / "storefront-public-routes.json").read_text())
+          source_route_manifest = json.loads(pathlib.Path("frontend/public/storefront-public-routes.json").read_text())
+          assert route_manifest == source_route_manifest, "Production route manifest differs from its source"
+          assert route_manifest.get("version") == 1, "Unsupported storefront route manifest version"
           home_links = {item.get("href") for item in route_manifest["routes"]["/"].get("links", []) if isinstance(item, dict)}
-          assert {"/products", "/parts", "/schematics", "/repairs/packages", "/repairs/start"} <= home_links, "Homepage initial HTML is missing catalog and service links"
+          source_home_links = {item.get("href") for item in source_route_manifest["routes"]["/"].get("links", []) if isinstance(item, dict)}
+          assert home_links == source_home_links, "Production homepage links differ from the source route manifest"
           assert "/staging/" not in html, "Staging base path found in production shell"
           assert 'X-Robots-Tag "noindex, nofollow"' not in rules, "Production root has noindex rules"
           assert "RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$\n  RewriteRule ^$ wp/index.php?dtb_storefront=1 [QSA,L]" in rules, "Homepage does not use the server-rendered public route"
           assert "RewriteRule ^$ index.html [L]" in rules, "Non-GET root fallback is missing"
-          assert "RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]" in rules, "Public server-rendered content routes missing"
-          assert "RewriteRule ^(terms-of-service|privacy-policy|preview/technical-specifications|cart|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ index.html [QSA,L]" in rules, "Explicit frontend shell routes missing"
+          public_route_rules = re.findall(r"^\s*RewriteRule \^\(([^)]+)\)/\?\$ wp/index\.php\?dtb_storefront=1 \[QSA,L\]\s*$", rules, re.MULTILINE)
+          expected_public_routes = {route.strip("/") for route in route_manifest["routes"] if route not in {"/", "/products", "/products/brands"}}
+          assert len(public_route_rules) == 1 and set(public_route_rules[0].split("|")) == expected_public_routes, "Server-rendered public route rule differs from the public route manifest"
+          assert "RewriteRule ^(preview/technical-specifications|cart|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ index.html [QSA,L]" in rules, "Explicit frontend shell routes missing or include server-rendered legal routes"
           assert "RewriteRule ^ index.html [QSA,L]" not in rules, "Retired storefront catch-all found"
           assert "RewriteRule ^products/([a-zA-Z0-9_-]+)/variations/([0-9]+)/?$ wp/index.php [QSA,L]" in rules, "Redirect-only product variation alias missing"
           assert "RewriteRule ^products/$ /products [R=301,L,NE]" in rules, "Products index trailing-slash redirect missing"
