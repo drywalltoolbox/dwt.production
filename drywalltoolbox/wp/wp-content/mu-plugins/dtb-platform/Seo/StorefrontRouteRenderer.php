@@ -956,17 +956,28 @@ final class DTB_StorefrontRouteRenderer {
 			$html .= '</ul></nav>';
 		}
 		if ( '/products' === $path && class_exists( 'DTB_SitemapUrlRepository' ) ) {
-			$catalog_urls = DTB_SitemapUrlRepository::catalog_links();
-			$html .= '<nav aria-label="Browse products, categories, and brands"><h2>Browse the catalog</h2><ul>';
-			foreach ( $catalog_urls as $catalog_url ) {
-				$href = wp_parse_url( (string) ( $catalog_url['loc'] ?? '' ), PHP_URL_PATH );
-				$label = $catalog_url['label'] ?? '';
-				if ( ! is_string( $href ) || ! str_starts_with( $href, '/' ) || ! is_string( $label ) || '' === trim( $label ) ) {
+			$browse_links = DTB_SitemapUrlRepository::homepage_links();
+			foreach (
+				[
+					'categories' => [ 'Product categories', 'Browse product categories' ],
+					'brands'     => [ 'Drywall tool brands', 'Browse manufacturers' ],
+				] as $group => [ $heading, $label ]
+			) {
+				$items = $browse_links[ $group ] ?? [];
+				if ( empty( $items ) ) {
 					continue;
 				}
-				$html .= '<li><a href="' . esc_url( home_url( $href ) ) . '">' . esc_html( $label ) . '</a></li>';
+				$html .= '<nav aria-label="' . esc_attr( $label ) . '"><h2>' . esc_html( $heading ) . '</h2><ul>';
+				foreach ( $items as $item ) {
+					$href  = wp_parse_url( (string) ( $item['loc'] ?? '' ), PHP_URL_PATH );
+					$name  = $item['label'] ?? '';
+					if ( ! is_string( $href ) || ! str_starts_with( $href, '/' ) || ! is_string( $name ) || '' === trim( $name ) ) {
+						continue;
+					}
+					$html .= '<li><a href="' . esc_url( home_url( $href ) ) . '">' . esc_html( $name ) . '</a></li>';
+				}
+				$html .= '</ul></nav>';
 			}
-			$html .= '</ul></nav>';
 		}
 		if ( '/products/brands' === $path && class_exists( 'DTB_SitemapUrlRepository' ) ) {
 			$brand_links = DTB_SitemapUrlRepository::brand_links();

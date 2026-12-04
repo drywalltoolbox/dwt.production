@@ -5,7 +5,7 @@
   },
   "routes": {
     "/": {
-      "title": "Drywall Toolbox",
+      "title": "Professional Drywall Tools, Parts & Repair",
       "description": "Shop professional drywall tools and replacement parts. Browse tool schematics and explore repair services from Drywall Toolbox.",
       "heading": "Professional Drywall Tools, Parts and Repair",
       "intro": "Shop professional drywall tools and replacement parts, browse tools by category or manufacturer, and find service options for the equipment you use on the job.",
@@ -27,7 +27,7 @@
       ]
     },
     "/products": {
-      "title": "Products",
+      "title": "Drywall Tools & Replacement Parts",
       "description": "Shop professional drywall tools, taping and finishing equipment, and replacement parts from leading brands.",
       "heading": "Shop Professional Drywall Tools and Parts",
       "intro": "Browse professional drywall tools, finishing equipment, and replacement parts for contractors. Use brand and category filters to narrow the catalog, then review product details and compatibility before ordering.",
@@ -43,7 +43,7 @@
       ]
     },
     "/products/brands": {
-      "title": "Brands",
+      "title": "Drywall Tool Brands",
       "description": "Browse drywall tool manufacturers and explore their available equipment, replacement parts, schematics, and repair resources.",
       "heading": "Browse Drywall Tool Brands",
       "intro": "Choose a manufacturer to explore its professional drywall tools, replacement parts, schematics, and repair resources. Product and brand details are maintained from the live catalog.",
@@ -58,7 +58,7 @@
       ]
     },
     "/parts": {
-      "title": "Parts",
+      "title": "Drywall Tool Replacement Parts",
       "description": "Shop professional drywall replacement parts, service kits, and repair components from leading brands.",
       "heading": "Find Drywall Tool Replacement Parts",
       "intro": "Search replacement parts by manufacturer and category, or open a schematic to identify a diagram callout. Check the part number and tool model against your equipment before ordering.",
@@ -73,7 +73,7 @@
       ]
     },
     "/schematics": {
-      "title": "Schematics",
+      "title": "Drywall Tool Parts Schematics",
       "description": "Browse parts schematics by brand, category, and tool.",
       "heading": "Drywall Tool Parts Schematics",
       "intro": "Find a diagram for your drywall tool by brand and model. Schematics help identify part callouts and connect them with replacement parts in the catalog.",
@@ -88,7 +88,7 @@
       ]
     },
     "/catalogues": {
-      "title": "Product Catalogues",
+      "title": "Drywall Tool Catalogues",
       "description": "Browse the Columbia Tools and TapeTech product catalogues as interactive flipbooks, then shop the tools on Drywall Toolbox.",
       "heading": "Product Catalogues",
       "intro": "Browse the full manufacturer catalogues as interactive flipbooks. Turn the pages, jump to a section, or zoom in on a tool, then shop the range.",
@@ -104,7 +104,7 @@
       ]
     },
     "/repairs": {
-      "title": "Repairs",
+      "title": "Drywall Tool Repair Services",
       "description": "Package-driven drywall tool repair services for TapeTech, Columbia, Asgard, and other professional finishing tools.",
       "heading": "Drywall Tool Repair Services",
       "intro": "Explore repair and service options for professional drywall tools. Review the available package paths and how inspection, estimates, and customer approval work before sending a tool in.",
@@ -119,7 +119,7 @@
       ]
     },
     "/repairs/start": {
-      "title": "Start a Repair",
+      "title": "Start a Tool Repair",
       "description": "Start the package-driven repair intake for one drywall tool, with photos, shipping, warranty, and approval rules.",
       "heading": "Start a Drywall Tool Repair",
       "intro": "Begin a repair request by identifying the tool and describing the issue. Review the available service options and approval steps before arranging shipment or drop-off.",
@@ -134,7 +134,7 @@
       ]
     },
     "/repairs/packages": {
-      "title": "Repair Packages",
+      "title": "Drywall Tool Repair Packages",
       "description": "Compare DTB standard repair packages and diagnostic quote-first paths.",
       "heading": "Compare Drywall Tool Repair Packages",
       "intro": "Review standard rebuilds, tune-ups, and diagnostic quote-first service paths for professional drywall tools. Compare the available options before starting a repair request.",
@@ -149,7 +149,7 @@
       ]
     },
     "/help": {
-      "title": "Help Center",
+      "title": "Drywall Tool Help & Support",
       "description": "Practical help with drywall tool sets, parts and schematics, orders, shipping, returns, repairs, and tool care.",
       "heading": "How can we help?",
       "intro": "Find answers about repair services, shipping, warranties, account management, product support, and replacement parts. Search a question or choose a topic to find your next step.",
@@ -220,7 +220,7 @@
       ]
     },
     "/calculators": {
-      "title": "Calculators",
+      "title": "Drywall Project Calculators",
       "description": "Free professional drywall calculators. Instantly estimate sheets, joint tape, corner bead sections, and screw boxes for any room. Trade-accurate, mobile-first.",
       "heading": "Drywall Project Calculators",
       "intro": "Estimate common drywall materials for a project, including sheets, joint tape, corner bead, and screws. Enter project measurements to review planning estimates before purchasing supplies.",
@@ -234,7 +234,7 @@
       ]
     },
     "/shipping-policy": {
-      "title": "Shipping Policy",
+      "title": "Shipping & Delivery",
       "description": "Drywall Toolbox shipping information: qualifying standard shipping, checkout shipping options, delivery handling, and tracking.",
       "heading": "Shipping Information",
       "intro": "Review shipping and delivery information for Drywall Toolbox orders. Delivery timing and available methods can depend on the items, destination, and checkout options shown for your order.",
@@ -249,7 +249,7 @@
       ]
     },
     "/returns": {
-      "title": "Returns",
+      "title": "Start a Return",
       "description": "Verify your Drywall Toolbox order, select eligible items, and start a secure return request online.",
       "heading": "Returns",
       "intro": "Review the return information for your order and follow the appropriate request steps. Keep the order details available so the support team can identify the items and advise on next steps.",
@@ -264,7 +264,7 @@
       ]
     },
     "/return-policy": {
-      "title": "Return Policy",
+      "title": "Drywall Tool Return Policy",
       "description": "Drywall Toolbox return policy: 45-day standard returns, item-level eligibility, approval before shipping, inspection, refund handling, damaged-order support, a…",
       "heading": "Return Policy",
       "intro": "Review the return policy before submitting a request. The order, item condition, and applicable policy terms determine the available next steps.",
@@ -294,7 +294,7 @@
       ]
     },
     "/contact": {
-      "title": "Contact",
+      "title": "Drywall Tool Customer Support",
       "description": "Get in touch with the Drywall Toolbox team. Expert support from real people who know drywall tools.",
       "heading": "Contact Drywall Toolbox Support",
       "intro": "Reach the Drywall Toolbox team for help with tools, replacement parts, orders, returns, or repairs. Include the product, model, or order details that will help the team understand your question.",
