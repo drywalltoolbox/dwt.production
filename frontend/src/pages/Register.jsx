@@ -216,7 +216,7 @@ export default function Register() {
   );
 
   return (
-    <main className="page-wrapper dtb-auth-template dtb-auth-template--register">
+    <div className="page-wrapper dtb-auth-template dtb-auth-template--register">
       <Motion.section
         className="dtb-auth-template__card"
         aria-labelledby="signup-title"
@@ -358,6 +358,6 @@ export default function Register() {
           </p>
         </footer>
       </Motion.section>
-    </main>
+    </div>
   );
 }

@@ -108,7 +108,7 @@ export default function SupportStatus() {
   } ), [ addOptimisticReply, id, refresh, token ] );
 
   return (
-    <main className="min-h-screen">
+    <div className="min-h-screen">
       <SEOHead title={ data ? `${ displayId } - ${ label } | Drywall Toolbox` : 'Support Status | Drywall Toolbox' } />
       <section className="border-b border-slate-200 bg-white">
         <div className="dtb-container dtb-container--default py-8">
@@ -153,7 +153,7 @@ export default function SupportStatus() {
           </div>
         ) }
       </section>
-    </main>
+    </div>
   );
 }
 

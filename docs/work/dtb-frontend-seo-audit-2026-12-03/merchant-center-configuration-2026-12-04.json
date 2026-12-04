@@ -1,0 +1,22 @@
+{
+  "snapshot_utc": "2026-12-04",
+  "plugin_setup_status": "complete",
+  "account_review": {"status": "APPROVED", "issues": []},
+  "connected_account_id": 5835840184,
+  "merchant_center_accounts": [
+    {"id": 5835840184, "subaccount": true, "name": "Drywall Toolbox", "domain": "https://drywalltoolbox.com", "selected_by_connection": true},
+    {"id": 5903542203, "subaccount": true, "name": "Drywall Toolbox", "domain": "https://drywalltoolbox.com", "selected_by_connection": false}
+  ],
+  "target_audience": {"location": "selected", "countries": ["US"], "locale": "en_US", "language": "English", "currency_from_primary_market": "USD"},
+  "primary_market": {"countries": ["US"], "language": ["en"], "currency": ["USD"]},
+  "shipping": {"rate_mode": "manual", "time_mode": "manual", "local_shipping_rate_rows": 0, "local_shipping_time_rows": 0, "gla_shipping_rates_count_setting": 1, "merchant_center_service_verified": false},
+  "google_customer_reviews": {"collect_after_purchase": true, "badge_widget_enabled": false},
+  "attribute_mapping_rules": [
+    {"attribute": "mpn", "source": "product:sku", "condition": "ALL"},
+    {"attribute": "brand", "source": "taxonomy:product_brand", "condition": "ALL"}
+  ],
+  "mapping_sources_contain_canonical_dtb_mpn": false,
+  "mapping_sync": {"is_scheduled": false, "last_sync_utc": "2026-12-03T16:44:18Z"},
+  "diagnostic_api_state": {"product_statistics": "loading with null statistics", "syncable_products_count": null},
+  "limitations": ["Merchant Center shipping services and account-level tax, returns, and policy settings were not available through the connected WordPress routes inspected.", "The second linked account has the same domain and display name; the API evidence does not establish whether it is an intentional secondary account or stale duplicate."]
+}

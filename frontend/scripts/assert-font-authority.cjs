@@ -39,6 +39,12 @@ if (!mainSource.includes("@fontsource-variable/geist/wght.css")) {
 if (!mainSource.includes("@fontsource-variable/geist/wght-italic.css")) {
   failures.push('src/main.jsx must load the Geist variable italic font.');
 }
+if (!mainSource.includes("@fontsource/barlow-semi-condensed/700-italic.css")) {
+  failures.push('src/main.jsx must load the locally hosted Barlow hero font.');
+}
+if (fs.readFileSync(path.join(root, 'index.html'), 'utf8').includes('fonts.googleapis.com')) {
+  failures.push('index.html must not load fonts from Google Fonts.');
+}
 if (!typographySource.includes('--dtb-font-body: var(--dtb-font-display);')) {
   failures.push('The global body font token must resolve to the Geist display stack.');
 }
@@ -49,4 +55,4 @@ if (failures.length > 0) {
   process.exit(1);
 }
 
-console.log('Frontend font authority verified: Geist is the single customer-facing font.');
+console.log('Frontend font authority verified: locally hosted Geist body/UI and Barlow hero fonts.');

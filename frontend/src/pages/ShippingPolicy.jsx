@@ -152,7 +152,7 @@ export default function ShippingPolicy() {
         </aside>
       </section>
 
-      <main className="store-policy-content">
+      <div className="store-policy-content">
         <section className="store-policy-section">
           <div className="store-policy-section__header">
             <PolicyPill>Service levels</PolicyPill>
@@ -263,7 +263,7 @@ export default function ShippingPolicy() {
         <section className="store-policies-grid" aria-label="Related shipping links">
           {CTA_LINKS.map((link) => <PolicyCTACard key={link.title} {...link} />)}
         </section>
-      </main>
+      </div>
     </div>
   );
 }

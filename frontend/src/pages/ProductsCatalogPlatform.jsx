@@ -25,7 +25,7 @@ import { useCatalogCategory } from '../hooks/useCatalogCategory';
 import { useStorefrontNavigation } from '../hooks/useStorefrontNavigation.js';
 import { useCart } from '../context/CartContext';
 import { useWorkflowTransition } from '../context/WorkflowTransitionContext.jsx';
-import { buildBreadcrumbSchema, buildCategorySchema, buildSiteLinksSearchBoxSchema } from '../utils/schema';
+import { buildBrandCollectionSchema, buildBrandDirectorySchema, buildBreadcrumbSchema, buildCategorySchema, buildSiteLinksSearchBoxSchema } from '../utils/schema';
 import { getBrandLogo } from '../utils/brandAssets.js';
 import {
   brandToSlug,
@@ -565,13 +565,42 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     : isCategoryPageRoute
       ? `${selectedBrandFacet?.label ? `${selectedBrandFacet.label} ` : ''}${categoryMeta?.label || (categoryMetaError ? 'Category not found' : 'Loading category…')}`
       : pageHeading;
+  const brandSeoName = selectedBrandFacet?.label || formatCategoryLabel(brandSlug);
+  const pageSeoTitle = isBrandCategorySelectorRoute
+    ? `Shop ${brandSeoName} by Category`
+    : isBrandSelectorRoute
+      ? 'Drywall Tool Brands'
+      : categorySeoTitle;
   const categorySeoDescription = isCategoryPageRoute
     ? (categoryMeta?.description || seoDescription)
     : seoDescription;
+  const pageSeoDescription = isBrandCategorySelectorRoute
+    ? `Explore products from ${brandSeoName} by category at Drywall Toolbox.`
+    : isBrandSelectorRoute
+      ? 'Browse drywall tool brands and explore the products available from Drywall Toolbox.'
+      : categorySeoDescription;
   const categorySeoSchema = isCategoryPageRoute
     ? [buildCategorySchema(categoryMeta, total), buildBreadcrumbSchema(categoryBreadcrumbs)].filter(Boolean)
     : buildSiteLinksSearchBoxSchema();
-
+  const brandSeoSchema = isBrandCategorySelectorRoute
+    ? [
+      buildBrandCollectionSchema({ label: brandSeoName, slug: brandSlug }),
+      buildBreadcrumbSchema([
+        { label: 'Home', path: '/' },
+        { label: 'Brands', path: '/products/brands' },
+        { label: brandSeoName, path: canonicalUrl },
+      ]),
+    ].filter(Boolean)
+    : isBrandSelectorRoute
+      ? buildBrandDirectorySchema(brandFacets)
+      : null;
+  const pageSeoSchema = brandSeoSchema || categorySeoSchema;
+  // Wait for successful facet resolution before declaring a public brand route
+  // invalid. Empty initial state is normal while the catalog API is loading.
+  const brandSeoNotFound = !facetsLoading && !facetsError
+    && ((isBrandSelectorRoute && brandFacets.length === 0)
+      || (isBrandCategorySelectorRoute && (!selectedBrandFacet || brandCategoryCards.length === 0)));
+  const categorySeoNotFound = isCategoryPageRoute && categoryMetaError?.status === 404;
   const setQuery = useCallback((patch, options = {}) => {
     const next = { ...query, ...patch };
     if (options.resetPage !== false) next.page = patch.page ?? 1;
@@ -790,7 +819,11 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
 
   return (
     <div className="min-h-screen page-wrapper dtb-catalog-listing-page" data-route-readiness={itemsLoading || (isCategoryPageRoute && categoryMetaLoading) ? 'pending' : 'ready'}>
-      <SEOHead title={categorySeoTitle} description={categorySeoDescription} canonical={canonicalUrl} schema={categorySeoSchema} noindex={Boolean(searchQuery) || isBrandCategorySelectorRoute || (isCategoryPageRoute && (categoryMetaLoading || itemsLoading || Boolean(categoryMetaError)))} />
+      {/* Canonical catalog routes remain indexable while client facets/products load.
+          These endpoints also provide route-specific server-rendered fallbacks, so
+          transient API state must not flip a public URL to noindex. Search-result
+          URLs and confirmed missing taxonomy/brand routes remain excluded. */}
+      <SEOHead title={pageSeoTitle} description={pageSeoDescription} canonical={canonicalUrl} schema={pageSeoSchema} noindex={Boolean(searchQuery) || brandSeoNotFound || categorySeoNotFound} />
       <div className={`dtb-container dtb-container--fluid py-4 pt-6${isCategoryPageRoute ? ' dtb-catalog-category-layout' : ''}${showBrandLanding ? ' dtb-catalog-brand-layout' : ''}${!isCategoryPageRoute && isCategoryProductRoute ? ' dtb-catalog-category-product-layout' : ''}`}>
         {isCategoryPageRoute && (
           categoryMeta ? (

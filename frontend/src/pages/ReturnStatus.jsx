@@ -41,7 +41,7 @@ export default function ReturnStatus() {
   const timeline = toTimeline( data );
 
   return (
-    <main className="min-h-screen">
+    <div className="min-h-screen">
       <SEOHead title={ data ? `Return ${ data.return_number } - ${ label } | Drywall Toolbox` : 'Return Status | Drywall Toolbox' } />
       <section className="border-b border-neutral-200 bg-white">
         <div className="dtb-container dtb-container--default py-8">
@@ -92,7 +92,7 @@ export default function ReturnStatus() {
           </div>
         ) }
       </section>
-    </main>
+    </div>
   );
 }
 

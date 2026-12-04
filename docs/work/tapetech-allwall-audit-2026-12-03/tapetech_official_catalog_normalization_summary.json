@@ -1,0 +1,16 @@
+{
+  "captured_on": "2026-12-04",
+  "source": "All-Wall TapeTech individual-part catalog; manufacturer MPN exact-joined to DTB SKU",
+  "exact_individual_part_matches_processed": 170,
+  "name_fields_changed": 170,
+  "regular_prices_changed_to_allwall_listed_price": 170,
+  "sale_price_fields_cleared_to_match_single_allwall_offer_price": 166,
+  "package_quantity_corrections": 1,
+  "stock_and_inventory_fields_changed": 0,
+  "retailer_sku_or_item_id_fields_used": 0,
+  "ambiguous_separator_candidate_changed": 0,
+  "excluded_non_individual_allwall_rows_changed": 0,
+  "note": "All-Wall stock observations were excluded. DTB inventory authority remains Veeqo. Only exact MPN-to-SKU individual-part rows were changed; configured tool relationships remain unchanged, and no WooCommerce runtime write occurred.",
+  "descriptive_compatibility_claims_corrected": 1,
+  "sku_mpn_gtin_taxonomy_and_configured_tool_relationships_changed": 0
+}

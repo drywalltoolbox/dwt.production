@@ -68,6 +68,8 @@ export function BrandSelectorCard({
   className = '',
   style,
   logoStyle,
+  logoWidth,
+  logoHeight,
 }) {
   return (
     <button
@@ -81,6 +83,8 @@ export function BrandSelectorCard({
           src={logo}
           alt={`${name} logo`}
           className="dtb-selector-card__brand-logo"
+          width={logoWidth}
+          height={logoHeight}
           style={logoStyle}
           loading="lazy"
           decoding="async"

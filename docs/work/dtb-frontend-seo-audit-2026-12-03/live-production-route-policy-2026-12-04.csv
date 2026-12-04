@@ -1,0 +1,14 @@
+check;observed_value;date;interpretation
+robots status;200;2026-12-04;Live production response
+robots disallow /dashboard;present;2026-12-04;Confirms local robots change is not deployed
+robots disallow /checkout;present;2026-12-04;Confirms local robots change is not deployed
+robots disallow /cart;present;2026-12-04;Confirms local robots change is not deployed
+robots disallow /settings/;present;2026-12-04;Confirms local robots change is not deployed
+homepage anchor href /repairs;0;2026-12-04;Live static homepage lacks the intended direct link
+homepage anchor href /calculators;0;2026-12-04;Live static homepage lacks the intended direct link
+homepage anchor href /shipping-policy;0;2026-12-04;Live static homepage lacks the intended direct link
+homepage anchor href /policies;0;2026-12-04;Live static homepage lacks the intended direct link
+homepage anchor href /return-policy;0;2026-12-04;Live static homepage lacks the intended direct link
+TapeTech brand page ?page=1 HTTP;200;2026-12-04;Page response returned successfully
+TapeTech brand page ?page=1 robots;noindex, follow;2026-12-04;Query page canonicalizes to base brand route, not blocked in robots.txt
+TapeTech brand page ?page=1 canonical;https://drywalltoolbox.com/products/brands/tapetech;2026-12-04;Canonical excludes page query

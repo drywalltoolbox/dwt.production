@@ -1,8 +1,8 @@
 /*
  * Global customer-facing typography authority.
  *
- * Geist owns body, UI, commerce, and technical copy. Barlow Semi Condensed is
- * reserved for the homepage and repair hero display headlines; weight, size,
+ * Locally hosted Geist owns body, UI, commerce, and technical copy. Locally
+ * hosted Barlow Semi Condensed is reserved for hero display headlines; weight, size,
  * spacing, and line-height provide hierarchy across all other surfaces.
  * This file is intentionally imported last so route-level and legacy
  * component styles cannot silently reintroduce older font stacks.

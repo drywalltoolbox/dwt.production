@@ -46,7 +46,7 @@ export default function RepairTrack() {
         canonical="/repairs/track"
       />
 
-      <main className="repair-track__main">
+      <div className="repair-track__main">
         <section className="repair-track__card" aria-labelledby="repair-track-title">
           <div className="repair-track__form-panel">
             <p className="repair-track__eyebrow">Repair Services</p>
@@ -131,7 +131,7 @@ export default function RepairTrack() {
             </div>
           </aside>
         </section>
-      </main>
+      </div>
     </div>
   );
 }

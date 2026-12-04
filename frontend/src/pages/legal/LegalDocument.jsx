@@ -65,7 +65,7 @@ export default function LegalDocument({ title, description, canonical, eyebrow =
             {entries.map(({ heading, id }) => <option key={id} value={id}>{heading}</option>)}
           </select>
         </aside>
-        <main className="store-policy-content dtb-legal-document" id="main-content">
+        <div className="store-policy-content dtb-legal-document" id="main-content">
           <article aria-label={title}>
             {entries.map(({ heading, paragraphs = [], bullets = [], links = [], id }) => (
               <section className="dtb-legal-document__section" id={id} key={id} aria-labelledby={`${id}-heading`}>
@@ -90,7 +90,7 @@ export default function LegalDocument({ title, description, canonical, eyebrow =
             <Link to="/policies">Store policies</Link>
             <Link to="/contact">Contact Drywall Toolbox</Link>
           </nav>
-        </main>
+        </div>
       </div>
     </div>
   );

@@ -90,10 +90,6 @@ if (robotsDirectives.some((line) => /^Disallow:\s*\/(?:sitemap\.xml|sitemaps\/)/
 }
 
 for (const requiredDirective of [
-  'Disallow: /dashboard',
-  'Disallow: /checkout',
-  'Disallow: /cart',
-  'Disallow: /settings/',
   'Disallow: /wp-admin/',
   'Disallow: /wp-json/',
   'Allow: /wp-json/dtb/v1/catalog/',
@@ -102,6 +98,22 @@ for (const requiredDirective of [
   if (!robotsDirectives.includes(requiredDirective)) {
     throw new Error(`The emitted robots.txt is missing required directive: ${requiredDirective}`);
   }
+}
+
+for (const obsoleteDirective of [
+  'Disallow: /dashboard',
+  'Disallow: /checkout',
+  'Disallow: /cart',
+  'Disallow: /settings/',
+]) {
+  if (robotsDirectives.includes(obsoleteDirective)) {
+    throw new Error(`The emitted robots.txt must allow crawlers to read route noindex directives; found ${obsoleteDirective}.`);
+  }
+}
+
+const emittedIndex = fs.readFileSync(indexPath, 'utf8');
+if (!/<meta\s+name="robots"[^>]*content="noindex, follow"/i.test(emittedIndex)) {
+  throw new Error('The application shell must default to noindex, follow; public server-rendered routes opt in to indexing.');
 }
 
 const sitemapDirectives = robotsDirectives.filter((line) => /^Sitemap:/i.test(line));
@@ -248,6 +260,10 @@ const appSource = fs.readFileSync(appSourcePath, 'utf8');
 if (/<Route\s+path=["']\*["']/.test(appSource)) {
   throw new Error('The React router must not contain a wildcard route.');
 }
+const catalogueViewerSource = fs.readFileSync(path.join(frontendRoot, 'src/pages/CatalogueViewer.jsx'), 'utf8');
+if (!/return\s*\(\s*<div className="catalogues-page">[\s\S]*?<SEOHead\s+noindex\s+title=\{catalogue\.title\}/.test(catalogueViewerSource)) {
+  throw new Error('Manufacturer catalogue flipbook routes must remain noindex while the catalogue landing page stays indexable.');
+}
 const notFoundHtml = fs.readFileSync(notFoundPath, 'utf8');
 if (/location\.replace|segmentCount|github pages spa redirect/i.test(notFoundHtml)) {
   throw new Error('The static 404 page must not rewrite unknown routes back to the React shell.');
@@ -277,13 +293,13 @@ const storefrontRoutes = JSON.parse(fs.readFileSync(storefrontRoutesPath, 'utf8'
 if (storefrontRoutes.version !== 1 || !storefrontRoutes.routes || typeof storefrontRoutes.routes !== 'object') {
   throw new Error('The public storefront route manifest has an unsupported shape.');
 }
-if (Object.keys(storefrontRoutes.routes).length !== 19) {
+if (Object.keys(storefrontRoutes.routes).length !== 21) {
   throw new Error('The public storefront route manifest is missing registered server-rendered routes.');
 }
 for (const routePath of [
   '/', '/products', '/products/brands', '/parts', '/schematics', '/catalogues', '/repairs', '/repairs/start',
   '/repairs/packages', '/help', '/help/guides', '/help/guides/automatic-taper-setup', '/help/guides/find-a-replacement-part', '/calculators', '/shipping-policy', '/returns',
-  '/return-policy', '/policies', '/contact',
+  '/return-policy', '/policies', '/terms-of-service', '/privacy-policy', '/contact',
 ]) {
   const route = storefrontRoutes.routes[routePath];
   if (!route || !route.title || !route.description || !route.heading || !route.intro) {
@@ -351,7 +367,7 @@ if (appEnv === 'production') {
   for (const routeRule of [
     'RewriteRule ^products/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
     'RewriteRule ^products/brands/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
-    'RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
+    'RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
     'RewriteRule ^catalogues/[^/]+/?$ index.html [QSA,L]',
     'RewriteRule ^products/brands/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
     'RewriteRule ^products/brands/([^/]+)/categories/([^/]+)/?$ index.html [QSA,L]',

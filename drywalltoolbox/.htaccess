@@ -258,7 +258,7 @@ ErrorDocument 511 /errors/511.html
   # The renderer returns 404 until the deployed public manifest enables the route.
   RewriteRule ^schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?/$ /schematics/$1/$2$3 [R=301,L,NE]
   RewriteRule ^schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?$ wp/index.php?dtb_storefront=1 [QSA,L]
-  RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
+  RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^products/brands/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^products/brands/([^/]+)/categories/([^/]+)/?$ index.html [QSA,L]
   RewriteRule ^category/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
@@ -269,7 +269,7 @@ ErrorDocument 511 /errors/511.html
   # Resolve only canonical product-detail routes through WooCommerce so missing
   # products return 404 and catalog failures remain temporary server errors.
   RewriteRule ^products/([a-zA-Z0-9_-]+)$ wp/index.php [QSA,L]
-  RewriteRule ^(terms-of-service|privacy-policy|preview/technical-specifications|cart|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ index.html [QSA,L]
+  RewriteRule ^(preview/technical-specifications|cart|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ index.html [QSA,L]
   RewriteRule ^(repairs/(track|status/[^/]+)|returns/status/[^/]+|checkout/(complete|payment-failed|payment-cancelled)|order/[0-9]+|order-tracking/[^/]+|support/status/[^/]+|dashboard/repairs/[^/]+|error/[^/]+)/?$ index.html [QSA,L]
 </IfModule>
 

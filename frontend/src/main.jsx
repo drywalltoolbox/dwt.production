@@ -4,6 +4,7 @@ import { createRoot } from 'react-dom/client';
 import { HelmetProvider } from 'react-helmet-async';
 import '@fontsource-variable/geist/wght.css';
 import '@fontsource-variable/geist/wght-italic.css';
+import '@fontsource/barlow-semi-condensed/700-italic.css';
 
 /* Canonical global order: utilities -> tokens -> layout foundation. */
 import './index.css';
@@ -77,6 +78,10 @@ if (typeof window !== 'undefined') {
 function markAppMounted() {
   if (typeof document === 'undefined') return;
 
+  // The server-rendered route content is a no-JavaScript fallback. Once React
+  // has mounted, remove it instead of merely hiding it: keeping both trees in
+  // the DOM duplicates headings, landmarks, and crawlable text.
+  document.querySelector('[data-dtb-route-content]')?.remove();
   document.documentElement.setAttribute('data-dtb-app-mounted', 'true');
   document.getElementById('root')?.setAttribute('aria-busy', 'false');
 

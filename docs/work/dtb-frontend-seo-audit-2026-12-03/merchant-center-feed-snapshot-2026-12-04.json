@@ -1,0 +1,43 @@
+{
+  "snapshot_utc": "2026-12-04",
+  "feed_product_records": 677,
+  "status_counts": {
+    "approved": 660,
+    "partially_approved": 5,
+    "not_synced": 12
+  },
+  "all_feed_visible_boolean_true": 677,
+  "placeholder_image_count": 61,
+  "placeholder_shared_attachment_ids": [
+    35541
+  ],
+  "placeholder_catalog_visibility": {
+    "visible": 50,
+    "hidden": 11
+  },
+  "placeholder_feed_status": {
+    "approved_visible": 50,
+    "not_synced_hidden": 11
+  },
+  "placeholder_brands": {
+    "TapeTech": 42,
+    "Platinum Drywall Tools": 18,
+    "Columbia Tools": 1
+  },
+  "local_image_files_scanned": 6601,
+  "sku_substring_file_match_count": 1,
+  "exact_product_media_candidates_verified": 0,
+  "issue_count": 41,
+  "issue_severity": {
+    "warning": 35,
+    "error": 6
+  },
+  "issue_codes": {
+    "image_too_small_for_high_resolution": 35,
+    "non_product_data": 1,
+    "attribute_violated_discovery_ads_policy": 5
+  },
+  "resolved_since_previous_issue_snapshot": [
+    "title_all_caps for product 37208/SKU 052403"
+  ]
+}

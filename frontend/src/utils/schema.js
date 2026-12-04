@@ -37,7 +37,8 @@ export function buildProductSchema(product, reviews = [], variations = []) {
   if (!product) return null;
 
   const name        = product.name        || '';
-  const sku         = product.sku         || product.partNumber || '';
+  const sku         = product.sku || '';
+  const mpn         = product.mpn || product.meta_data?.find?.((m) => m.key === '_dtb_mpn')?.value || '';
   const description = stripHtml(product.description || product.short_description || '');
   const brand       = product.brand       || product.meta_data?.find?.(m => m.key === 'brand')?.value || '';
   const availabilityFor = (status) => ({
@@ -55,7 +56,8 @@ export function buildProductSchema(product, reviews = [], variations = []) {
     '@context': 'https://schema.org',
     name,
     description,
-    ...(sku       && { sku, mpn: sku }),
+    ...(sku       && { sku }),
+    ...(mpn       && { mpn }),
     ...(imageUrl  && { image: imageUrl }),
     ...(brand     && { brand: { '@type': 'Brand', name: brand } }),
   };
@@ -96,7 +98,9 @@ export function buildProductSchema(product, reviews = [], variations = []) {
         return {
           '@type': 'Product',
           name: variantName,
-          ...(variantSku && { sku: variantSku, mpn: variantSku }),
+          ...(variantSku && { sku: variantSku }),
+          ...((variation.mpn || variation.meta_data?.find?.((m) => m.key === '_dtb_mpn')?.value)
+            && { mpn: variation.mpn || variation.meta_data.find((m) => m.key === '_dtb_mpn').value }),
           ...(variantImage && { image: variantImage }),
           ...(description && { description }),
           offers: offerFor(variation, `${productUrl}?variant=${encodeURIComponent(variation.id)}`),
@@ -191,6 +195,45 @@ export function buildCategorySchema(category, productCountOverride) {
       name:             category.label,
       ...(Number.isFinite(itemCount) && { numberOfItems: itemCount }),
     },
+  };
+}
+
+/** Build schema for the live brand directory and a brand's catalog landing page. */
+export function buildBrandDirectorySchema(brands = []) {
+  const entries = Array.isArray(brands)
+    ? brands.filter((brand) => brand?.label && brand?.slug)
+    : [];
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Drywall Tool Brands',
+    description: 'Browse drywall tool brands and explore the products available from Drywall Toolbox.',
+    url: canonicalSiteUrl('/products/brands'),
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: entries.map((brand, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        item: {
+          '@type': 'Brand',
+          name: brand.label,
+          url: canonicalSiteUrl(`/products/brands/${brand.slug}`),
+        },
+      })),
+    },
+  };
+}
+
+export function buildBrandCollectionSchema(brand) {
+  if (!brand?.label || !brand?.slug) return null;
+  const path = `/products/brands/${brand.slug}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: `Shop ${brand.label} Products`,
+    description: `Explore products from ${brand.label} by category at Drywall Toolbox.`,
+    url: canonicalSiteUrl(path),
+    about: { '@type': 'Brand', name: brand.label },
   };
 }
 

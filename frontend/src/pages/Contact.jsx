@@ -183,7 +183,7 @@ export default function Contact() {
 
 
   return (
-    <main className="dtb-contact page-wrapper">
+    <div className="dtb-contact page-wrapper">
       <SEOHead
         title="Contact Us"
         description="Get in touch with the Drywall Toolbox team. Expert support from real people who know drywall tools."
@@ -298,6 +298,6 @@ export default function Contact() {
           document.body
         )}
       </section>
-    </main>
+    </div>
   );
 }

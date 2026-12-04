@@ -142,7 +142,7 @@ export default function ReturnPolicy() {
         </div>
       </section>
 
-      <main className="store-policy-content">
+      <div className="store-policy-content">
         <section className="store-policy-section store-policy-section--intro">
           <div>
             <PolicyPill>Standard returns</PolicyPill>
@@ -252,7 +252,7 @@ export default function ReturnPolicy() {
             Open Returns Portal <ArrowRight size={16} />
           </Link>
         </section>
-      </main>
+      </div>
     </div>
   );
 }

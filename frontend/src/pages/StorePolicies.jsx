@@ -128,7 +128,7 @@ export default function StorePolicies() {
         </aside>
       </section>
 
-      <main className="store-policy-content store-policies-content">
+      <div className="store-policy-content store-policies-content">
         <section className="store-policy-section store-policy-section--intro">
           <div>
             <PolicyPill>Popular policies</PolicyPill>
@@ -157,7 +157,7 @@ export default function StorePolicies() {
             Contact Support <ArrowRight size={16} />
           </Link>
         </section>
-      </main>
+      </div>
     </div>
   );
 }

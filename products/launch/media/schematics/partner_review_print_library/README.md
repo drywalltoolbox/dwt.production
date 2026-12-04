@@ -21,6 +21,8 @@ This directory contains selected, nonredundant schematic diagrams and part legen
 - Read `Platinum_Schematic_Diagrams/Read first.txt` and the source package's `Missing and unverified.csv` before assigning a Platinum drawing or hotspot to a product.
 - `print-library-index.csv` records the print PDF and untouched source PDF paths, source and print hashes, model/size scope, linked catalog product names/IDs/SKUs/MPNs where applicable, and match status. Columbia family links do not independently assert exact drawing revision or fitment.
 - `schematic-version-audit.csv` records every manufacturer schematic candidate, including excluded superseded/legacy and discontinued/retired resources, the selection rationale, and the retained replacement where applicable.
+- `TapeTech-diagram-consolidation-audit.md` and `.csv` assess all 64 selected TapeTech diagram documents across the 151-page binder, map the page ranges, and document safe family-consolidation candidates and cautions. The audit does not alter or replace the official drawings.
+- `TapeTech-Family-Merge-Review/` groups copies of the 38 candidate print-ready diagrams into six priority and eight conditional family folders, with a separate 07TT reference folder for the pages 11-13 example. Each folder includes its own review note; `family-consolidation-index.csv` maps every copy to its canonical PDF and hash.
 - This is a source review package only; no WooCommerce, storefront schematic, or hotspot mappings were changed.
 
 ## Official sources

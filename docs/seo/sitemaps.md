@@ -21,9 +21,10 @@ The index emits only child sitemaps that currently contain eligible URLs:
 - `/sitemaps/static-1.xml`
 - `/sitemaps/products-{page}.xml`
 - `/sitemaps/product-categories-{page}.xml`
+- `/sitemaps/schematics-{page}.xml` when public schematic detail routes are enabled and eligible routes exist
 - `/sitemaps/brands-{page}.xml` when a supported brand taxonomy is registered
 
-Each dynamic child is bounded to 1,000 records. Child pagination is deterministic by product ID or term ID.
+Each child is bounded to 1,000 records. Product and taxonomy pagination is deterministic by product ID or term ID; schematic URLs are derived from the public schematic projection and sliced into bounded pages.
 
 ## Canonical storefront routes
 
@@ -135,6 +136,14 @@ tokens. Its response is marked `X-Robots-Tag: noindex, follow`; the broader
 routes. Other public REST resources are not opened to crawlers without a
 rendering need and an explicit review of their response data.
 
+Client-side account, cart, checkout, order, repair/return/support status, preview,
+and error routes emit `noindex, follow` through the shared frontend SEO policy.
+They remain crawlable so search engines can read that directive; robots.txt is
+not used as an index-removal mechanism or as access control. The application
+shell defaults to `noindex, follow`, while the server route renderer explicitly
+sets indexable metadata for its allowlisted public route, product, taxonomy,
+brand, and schematic documents.
+
 The React build also contains `frontend/public/robots.txt`. Index-enabled
 production builds emit the root sitemap declaration. Staging builds emit
 `Allow: /` so authorized tools such as Semrush can crawl the staging surface,
@@ -177,23 +186,26 @@ The sitemap is an allowlist, not a mirror of every React Router route. The curre
 - `/parts`
 - `/category/{term-slug}`
 - `/schematics`
+- `/catalogues`
 - `/repairs`
-- `/repairs/start`
 - `/repairs/packages`
 - `/help`
 - `/calculators`
 - `/shipping-policy`
-- `/returns`
 - `/return-policy`
 - `/policies`
+- `/terms-of-service`
+- `/privacy-policy`
 - `/contact`
 
 The following route families are deliberately outside the sitemap contract even when they exist in React Router:
 
 - brand/category faceted intersections such as `/products/brands/{brand}/categories/{category}` until they have an explicit canonical/indexability contract;
 - variation routes and `?variant=` states;
+- `/catalogues/{slug}` manufacturer flipbook views, which are noindex because they expose image-based publisher catalogues with little unique searchable text; the indexable `/catalogues` landing page links users to the viewers and directly to shopable brand pages;
 - legacy `/product/{slug}` requests and `/products/{slug}/variations/{id}` links, which redirect to canonical product URLs and are never sitemap entries;
 - repair, return, support, order, and tracking status URLs;
+- repair intake (`/repairs/start`) and return request portal (`/returns`), which are noindex transactional workflows;
 - cart and checkout routes;
 - login, registration, password reset, dashboard, account, settings, rewards, and redirect aliases;
 - preview and explicit error routes; unmatched paths return 404 and are not sitemap entries.

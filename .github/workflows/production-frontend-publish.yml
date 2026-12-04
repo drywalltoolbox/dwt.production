@@ -104,7 +104,7 @@ jobs:
           assert expected_routes <= set(route_manifest.get("routes", {})), "Missing public route content"
           home_route = route_manifest["routes"]["/"]
           home_links = {item.get("href") for item in home_route.get("links", []) if isinstance(item, dict)}
-          assert {"/products", "/parts", "/schematics", "/repairs/packages", "/repairs/start"} <= home_links, "Homepage initial HTML is missing ordinary catalog and service links"
+          assert {"/products", "/parts", "/schematics", "/repairs", "/repairs/packages", "/repairs/start", "/calculators", "/shipping-policy", "/policies", "/return-policy"} <= home_links, "Homepage initial HTML is missing ordinary catalog, service, calculator, or policy links"
           html = (root / "index.html").read_text()
           rules = (root / ".htaccess").read_text()
           assert "/staging/" not in html, "Staging asset prefix found in production HTML"

@@ -1,0 +1,26 @@
+{
+  "project_id": 31954624,
+  "snapshot_id": "6b0d749a2e0d468f06dea798",
+  "snapshot_finished_utc": "2026-11-30T13:26:37.532Z",
+  "retrieved_utc": "2026-12-04",
+  "status": "FINISHED",
+  "pages_crawled": 777,
+  "pages_limit": 5000,
+  "errors": 0,
+  "warnings": 1323,
+  "notices": 65,
+  "blocked": 56,
+  "healthy": 21,
+  "pages_with_issues": 699,
+  "dominant_findings": {
+    "low_text_html_ratio": 620,
+    "low_word_count": 698,
+    "h1_duplicates_title": 4,
+    "missing_meta_description": 1,
+    "orphaned_sitemap_pages": 4,
+    "pages_with_only_one_internal_link": 4,
+    "page_crawl_depth_over_3": 1
+  },
+  "schemaOrg_markups": 0,
+  "schema_markup_conflict": "Direct live HTML samples contain JSON-LD; Semrush crawler parser reports zero."
+}

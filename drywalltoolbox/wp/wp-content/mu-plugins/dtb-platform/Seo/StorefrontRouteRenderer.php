@@ -155,6 +155,7 @@ final class DTB_StorefrontRouteRenderer {
 		if ( ! is_string( $html ) ) {
 			self::unavailable();
 		}
+		$html = self::remove_homepage_hero_preloads( $html );
 		$html = self::replace_product_schema( $html, $product, $canonical );
 		if ( $noindex ) {
 			header( 'X-Robots-Tag: noindex, follow' );
@@ -233,7 +234,7 @@ final class DTB_StorefrontRouteRenderer {
 		if ( '/' === $path ) {
 			$title = $route['title'];
 		}
-		$noindex   = self::has_noncanonical_catalog_query( $path );
+		$noindex   = self::has_noncanonical_catalog_query( $path ) || in_array( $path, [ '/returns', '/repairs/start' ], true );
 		$content   = self::render_content( $route, $path );
 		$html      = self::replace_seo_tag( $shell, 'title', $title, 'text' );
 		$html      = self::replace_seo_tag( $html, 'description', $route['description'], 'content' );
@@ -247,6 +248,9 @@ final class DTB_StorefrontRouteRenderer {
 		$html      = self::replace_route_content( $html, $content );
 		if ( ! is_string( $html ) ) {
 			self::unavailable();
+		}
+		if ( '/' !== $path ) {
+			$html = self::remove_homepage_hero_preloads( $html );
 		}
 		if ( $noindex ) {
 			header( 'X-Robots-Tag: noindex, follow' );
@@ -425,7 +429,7 @@ final class DTB_StorefrontRouteRenderer {
 
 		$content .= '<section aria-labelledby="dtb-schematic-parts-heading"><h2 id="dtb-schematic-parts-heading">Schematic parts and callouts</h2>';
 		$content .= '<p>Only parts with a verified catalog match link to a product. Other callouts remain unlinked until their catalog records are confirmed.</p>';
-		$content .= '<table><thead><tr><th scope="col">Callout</th><th scope="col">Part</th><th scope="col">SKU</th><th scope="col">Price</th><th scope="col">Availability</th></tr></thead><tbody>';
+		$rows_html = '';
 		$rendered_rows = 0;
 		$unlinked_rows = 0;
 		foreach ( $pages as $page ) {
@@ -463,17 +467,17 @@ final class DTB_StorefrontRouteRenderer {
 				if ( '' === $part_label ) {
 					$part_label = is_string( $part['name'] ?? null ) && '' !== trim( $part['name'] ) ? trim( $part['name'] ) : 'Catalog match not verified';
 				}
-				$content .= '<tr><th scope="row">' . esc_html( $reference ) . '</th><td>';
-				$content .= $linked ? '<a href="' . esc_url( $product_url ) . '">' . esc_html( $part_label ) . '</a>' : esc_html( $part_label );
-				$content .= '</td><td>' . ( $linked && '' !== $product_sku ? esc_html( $product_sku ) : '—' ) . '</td>';
+				$rows_html .= '<tr><th scope="row">' . esc_html( $reference ) . '</th><td>';
+				$rows_html .= $linked ? '<a href="' . esc_url( $product_url ) . '">' . esc_html( $part_label ) . '</a>' : esc_html( $part_label );
+				$rows_html .= '</td><td>' . ( $linked && '' !== $product_sku ? esc_html( $product_sku ) : '—' ) . '</td>';
 				$price_html = '';
 				if ( $linked && '' !== (string) $product->get_price() && function_exists( 'wc_get_price_to_display' ) && function_exists( 'wc_price' ) ) {
 					$price_html = wc_price( wc_get_price_to_display( $product ) );
 				}
-				$content .= '<td>' . ( '' !== $price_html ? wp_kses_post( $price_html ) : '—' ) . '</td>';
+				$rows_html .= '<td>' . ( '' !== $price_html ? wp_kses_post( $price_html ) : '—' ) . '</td>';
 				$stock_status = $linked ? $product->get_stock_status() : '';
 				$availability = [ 'instock' => 'In stock', 'outofstock' => 'Out of stock', 'onbackorder' => 'Available on backorder' ];
-				$content .= '<td>' . ( $linked && isset( $availability[ $stock_status ] ) ? esc_html( $availability[ $stock_status ] ) : 'No verified catalog link' ) . '</td></tr>';
+				$rows_html .= '<td>' . ( $linked && isset( $availability[ $stock_status ] ) ? esc_html( $availability[ $stock_status ] ) : 'No verified catalog link' ) . '</td></tr>';
 				if ( ! $linked ) {
 					++$unlinked_rows;
 				}
@@ -481,7 +485,9 @@ final class DTB_StorefrontRouteRenderer {
 		}
 		$content .= '</tbody></table>';
 		if ( 0 === $rendered_rows ) {
-			self::unavailable();
+			$content .= '<p>No verified part callouts are linked to this schematic yet. You can still review the diagram or <a href="' . esc_url( home_url( '/parts' ) ) . '">browse replacement parts</a>.</p>';
+		} else {
+			$content .= '<table><thead><tr><th scope="col">Callout</th><th scope="col">Part</th><th scope="col">SKU</th><th scope="col">Price</th><th scope="col">Availability</th></tr></thead><tbody>' . $rows_html . '</tbody></table>';
 		}
 		if ( $unlinked_rows > 0 ) {
 			$content .= '<p>' . esc_html( number_format_i18n( $unlinked_rows ) ) . ' callouts do not currently have a verified public product link.</p>';
@@ -606,7 +612,70 @@ final class DTB_StorefrontRouteRenderer {
 		}
 		$content .= '</main>';
 		$noindex = isset( $_GET['page'] ) || isset( $_GET['per_page'] ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- public, read-only catalog pagination.
-		self::render_route_document( $title, $description, $canonical, $content, $method, $noindex );
+		$schema = $noindex ? null : self::build_taxonomy_schema( $taxonomy, $term, $path, $products, $description, $is_product_cat, $is_product_brand );
+		self::render_route_document( $title, $description, $canonical, $content, $method, $noindex, '', $schema );
+	}
+
+	/** Build CollectionPage, visible-item ListItem, and breadcrumb data from the rendered taxonomy page. */
+	private static function build_taxonomy_schema( string $taxonomy, WP_Term $term, string $path, array $products, string $description, bool $is_product_cat, bool $is_product_brand ): ?array {
+		$items = [];
+		foreach ( $products as $product ) {
+			if ( ! $product instanceof WC_Product || 'publish' !== $product->get_status() ) {
+				continue;
+			}
+			$slug = trim( (string) $product->get_slug() );
+			$name = trim( (string) $product->get_name() );
+			if ( '' === $slug || '' === $name || ! preg_match( '~^[a-z0-9-]+$~D', $slug ) ) {
+				continue;
+			}
+			$items[] = [
+				'@type'    => 'ListItem',
+				'position' => count( $items ) + 1,
+				'url'      => home_url( '/products/' . rawurlencode( $slug ) ),
+				'name'     => $name,
+			];
+		}
+
+		$collection = [
+			'@type'       => 'CollectionPage',
+			'name'        => (string) $term->name,
+			'description' => $description,
+			'url'         => home_url( $path ),
+			'mainEntity'  => [
+				'@type'           => 'ItemList',
+				'name'            => (string) $term->name,
+				'itemListElement' => $items,
+			],
+		];
+
+		$crumbs = [
+			[ '@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => home_url( '/' ) ],
+		];
+		if ( $is_product_brand ) {
+			$crumbs[] = [ '@type' => 'ListItem', 'position' => 2, 'name' => 'Brands', 'item' => home_url( '/products/brands' ) ];
+		} elseif ( $is_product_cat ) {
+			$ancestor_ids = array_reverse( get_ancestors( (int) $term->term_id, $taxonomy, 'taxonomy' ) );
+			foreach ( $ancestor_ids as $ancestor_id ) {
+				$ancestor = get_term( absint( $ancestor_id ), $taxonomy );
+				if ( $ancestor instanceof WP_Term ) {
+					$crumbs[] = [
+						'@type' => 'ListItem',
+						'position' => count( $crumbs ) + 1,
+						'name' => (string) $ancestor->name,
+						'item' => home_url( '/category/' . rawurlencode( $ancestor->slug ) ),
+					];
+				}
+			}
+		}
+		$crumbs[] = [ '@type' => 'ListItem', 'position' => count( $crumbs ) + 1, 'name' => (string) $term->name, 'item' => home_url( $path ) ];
+
+		return [
+			'@context' => 'https://schema.org',
+			'@graph'   => [
+				$collection,
+				[ '@type' => 'BreadcrumbList', 'itemListElement' => $crumbs ],
+			],
+		];
 	}
 
 	/**
@@ -693,7 +762,7 @@ final class DTB_StorefrontRouteRenderer {
 		return $html . '</ul></nav>';
 	}
 
-	private static function render_route_document( string $title, string $description, string $canonical, string $content, string $method, bool $noindex = false, string $image_url = '' ): void {
+	private static function render_route_document( string $title, string $description, string $canonical, string $content, string $method, bool $noindex = false, string $image_url = '', ?array $schema = null ): void {
 		$document_root = dirname( ABSPATH );
 		$shell_path    = $document_root . '/index.html';
 		$shell_size    = is_file( $shell_path ) ? filesize( $shell_path ) : false;
@@ -720,6 +789,15 @@ final class DTB_StorefrontRouteRenderer {
 		$html = self::replace_route_content( $html, $content );
 		if ( ! is_string( $html ) ) {
 			self::unavailable();
+		}
+		$html = self::remove_homepage_hero_preloads( $html );
+		if ( is_array( $schema ) ) {
+			$json = wp_json_encode( $schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT );
+			if ( is_string( $json ) ) {
+				$script = '<script id="dtb-taxonomy-structured-data" type="application/ld+json">' . $json . '</script>';
+				$result = preg_replace( '~</head>~i', $script . '</head>', $html, 1 );
+				$html   = is_string( $result ) ? $result : $html;
+			}
 		}
 		if ( $noindex ) {
 			header( 'X-Robots-Tag: noindex, follow' );
@@ -789,6 +867,8 @@ final class DTB_StorefrontRouteRenderer {
 			return null;
 		}
 		$sku = trim( (string) ( $product['sku'] ?? '' ) );
+		$meta = self::product_meta( $product['meta_data'] ?? [] );
+		$mpn = trim( (string) ( $meta['_dtb_mpn'] ?? '' ) );
 		$description = self::plain_text( (string) ( $product['description'] ?? $product['short_description'] ?? '' ) );
 		$image = (string) ( $product['images'][0]['src'] ?? '' );
 		$brand = trim( (string) ( $product['brands'][0]['name'] ?? '' ) );
@@ -796,7 +876,8 @@ final class DTB_StorefrontRouteRenderer {
 		if ( '' !== $description ) { $base['description'] = $description; }
 		if ( '' !== $image ) { $base['image'] = [ esc_url_raw( $image ) ]; }
 		if ( '' !== $brand ) { $base['brand'] = [ '@type' => 'Brand', 'name' => $brand ]; }
-		if ( '' !== $sku ) { $base['sku'] = $sku; $base['mpn'] = $sku; }
+		if ( '' !== $sku ) { $base['sku'] = $sku; }
+		if ( '' !== $mpn ) { $base['mpn'] = $mpn; }
 
 		if ( 'variable' === (string) ( $product['type'] ?? '' ) && function_exists( 'wc_get_product' ) ) {
 			$parent = wc_get_product( $id );
@@ -806,12 +887,14 @@ final class DTB_StorefrontRouteRenderer {
 					$variation = wc_get_product( absint( $variation_id ) );
 					if ( ! $variation instanceof WC_Product_Variation || 'publish' !== $variation->get_status() || '' === $variation->get_price() ) { continue; }
 					$variant_sku = trim( (string) $variation->get_sku() );
+					$variant_mpn = trim( (string) $variation->get_meta( '_dtb_mpn', true ) );
 					$variant = [
 						'@type' => 'Product',
 						'name' => $name . ( $variation->get_attribute_summary() ? ' - ' . wp_strip_all_tags( $variation->get_attribute_summary() ) : '' ),
 						'offers' => self::product_offer( $variation, $canonical . '?variant=' . $variation->get_id() ),
 					];
-					if ( '' !== $variant_sku ) { $variant['sku'] = $variant_sku; $variant['mpn'] = $variant_sku; }
+					if ( '' !== $variant_sku ) { $variant['sku'] = $variant_sku; }
+					if ( '' !== $variant_mpn ) { $variant['mpn'] = $variant_mpn; }
 					if ( '' !== $description ) { $variant['description'] = $description; }
 					if ( '' !== $image ) { $variant['image'] = [ esc_url_raw( $image ) ]; }
 					$variants[] = $variant;
@@ -931,7 +1014,7 @@ final class DTB_StorefrontRouteRenderer {
 		if ( ! is_array( $meta_data ) ) {
 			return [];
 		}
-		$allowed = [ '_dtb_seo_title', '_dtb_seo_description', '_dtb_seo_canonical', '_dtb_seo_noindex' ];
+		$allowed = [ '_dtb_seo_title', '_dtb_seo_description', '_dtb_seo_canonical', '_dtb_seo_noindex', '_dtb_mpn' ];
 		$meta    = [];
 		foreach ( $meta_data as $entry ) {
 			if ( is_array( $entry ) && is_string( $entry['key'] ?? null ) && in_array( $entry['key'], $allowed, true ) ) {
@@ -1004,6 +1087,12 @@ final class DTB_StorefrontRouteRenderer {
 		return 1 === substr_count( $html, '<dtb-route-content data-dtb-route-content style="display:block">' )
 			&& 1 === substr_count( $html, '</dtb-route-content>' )
 			&& self::has_seo_markers( $html );
+	}
+
+	/** Remove responsive homepage-only hero image hints from non-home documents. */
+	private static function remove_homepage_hero_preloads( string $html ): string {
+		$result = preg_replace( '~<link\b(?=[^>]*\brel=["\']preload["\'])(?=[^>]*\bas=["\']image["\'])(?=[^>]*\bimagesrcset=)[^>]*>\s*~i', '', $html );
+		return is_string( $result ) ? $result : $html;
 	}
 
 	private static function replace_route_content( string $html, string $content ) {

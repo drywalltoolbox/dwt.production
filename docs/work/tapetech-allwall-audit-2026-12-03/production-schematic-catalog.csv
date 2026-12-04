@@ -1,0 +1,13 @@
+schematic_id,category_id,family_id,record_catalog_version,page_count,part_ref_occurrences,unique_part_refs,hotspot_occurrences,pages_without_part_refs
+tapetech-xhtt,handles,tt-support-handle,79,1,18,18,18,0
+tapetech-quickbox-qsx,finishing-boxes,tt-quickbox-qsx-finishing-box,79,2,44,33,44,0
+tapetech-maxxbox-ehc,finishing-boxes,tt-maxxbox-high-capacity-finishing-box,79,3,61,61,61,2
+tapetech-90t,pumps,,79,1,5,5,5,0
+tapetech-88tte,handles,,79,1,23,23,23,0
+tapetech-85t,pumps,tt-gooseneck,79,1,4,4,4,0
+tapetech-80xxtt,handles,tt-flat-box-handle,79,1,23,23,25,0
+tapetech-76tt,pumps,tt-easyclean-pump,79,1,33,33,35,0
+tapetech-48tt,corner-tools,tt-corner-finisher,79,1,27,27,27,0
+tapetech-42tt,corner-tools,tt-corner-finisher,79,1,23,23,23,0
+tapetech-17tt,corner-tools,tt-corner-roller,79,1,19,19,20,0
+

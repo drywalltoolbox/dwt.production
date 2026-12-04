@@ -24,7 +24,7 @@ const IDENTIFICATION_STEPS = [
 
 export default function HelpReplacementPartArticle() {
   return (
-    <main className="help-page help-article-page">
+    <div className="help-page help-article-page">
       <SEOHead title="How to Identify the Right Drywall Tool Part" description="A Drywall Toolbox step-by-step guide to identifying replacement parts with the exact tool model, schematic callout, and product listing." canonical="/help/guides/find-a-replacement-part" />
       <article className="help-article-shell">
         <nav className="help-breadcrumbs" aria-label="Breadcrumb"><Link to="/help">Help Center</Link><ArrowRight size={14} aria-hidden="true" /><Link to="/help/guides">Guides & Resources</Link><ArrowRight size={14} aria-hidden="true" /><span aria-current="page">Find a replacement part</span></nav>
@@ -71,6 +71,6 @@ export default function HelpReplacementPartArticle() {
           <div><Link to="/schematics">Browse schematics <ArrowRight size={16} aria-hidden="true" /></Link><Link to="/parts">Search replacement parts <ArrowRight size={16} aria-hidden="true" /></Link><Link to="/help/guides">Browse all guides <ArrowRight size={16} aria-hidden="true" /></Link></div>
         </section>
       </article>
-    </main>
+    </div>
   );
 }

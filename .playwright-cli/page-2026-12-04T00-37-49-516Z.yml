@@ -1,0 +1,259 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: Free shipping on orders $50+
+      - generic [ref=e9]:
+        - link "Expert Support" [ref=e10] [cursor=pointer]:
+          - /url: /contact
+        - link "612-978-1007 Mon–Fri 8AM–5PM EST" [ref=e15] [cursor=pointer]:
+          - /url: tel:+16129781007
+          - generic [ref=e19]:
+            - strong [ref=e20]: 612-978-1007
+            - generic [ref=e21]: Mon–Fri 8AM–5PM EST
+    - generic [ref=e23]:
+      - link "Drywall Toolbox home" [ref=e25] [cursor=pointer]:
+        - /url: /
+        - img "Drywall Toolbox Logo" [ref=e26]
+      - navigation "Primary navigation" [ref=e28]:
+        - link "Shop" [ref=e30] [cursor=pointer]:
+          - /url: /products
+        - link "Brands" [ref=e35] [cursor=pointer]:
+          - /url: /products/brands
+        - link "Parts" [ref=e40] [cursor=pointer]:
+          - /url: /parts
+        - link "Repair Services" [ref=e45] [cursor=pointer]:
+          - /url: /repairs
+        - link "Schematics" [ref=e50] [cursor=pointer]:
+          - /url: /schematics
+      - search [ref=e56]:
+        - searchbox "Search products" [ref=e57]
+      - generic [ref=e58]:
+        - button "Open account hub" [ref=e60] [cursor=pointer]
+        - button "Toggle cart" [ref=e66] [cursor=pointer]
+  - main [ref=e72]:
+    - article [ref=e76]:
+      - navigation "Breadcrumb" [ref=e77]:
+        - link "Help Center" [ref=e78] [cursor=pointer]:
+          - /url: /help
+        - link "Guides & Resources" [ref=e81] [cursor=pointer]:
+          - /url: /help/guides
+        - generic [ref=e84]: Automatic Tapers
+      - generic [ref=e85]:
+        - generic [ref=e86]:
+          - generic [ref=e87]: Professional tool guide
+          - heading "Automatic tapers" [level=1] [ref=e89]:
+            - text: Automatic
+            - generic [ref=e90]: tapers
+          - paragraph [ref=e91]: Set up, load, and run an automatic taper with a clear professional workflow—plus practical care and troubleshooting for the tools crews rely on.
+          - generic "Guide details" [ref=e92]:
+            - generic [ref=e93]: Setup & operation
+            - generic [ref=e96]: About 6 min
+            - generic [ref=e100]: Cross-brand fundamentals
+        - figure "Shared workflow. Tool-specific details checked against the maker’s guide." [ref=e104]:
+          - img "Automatic drywall tapers from several professional tool makers" [ref=e105]
+      - region "Tape and compound, applied together." [ref=e107]:
+        - generic [ref=e111]:
+          - generic [ref=e112]: At a glance
+          - heading "Tape and compound, applied together." [level=2] [ref=e113]
+          - paragraph [ref=e114]: An automatic taper feeds joint tape while delivering compound behind it. The shared goal is a straight, well-bedded pass; exact tape routing, controls, filling, and adjustments depend on the tool design.
+      - navigation "On this guide" [ref=e115]:
+        - link "Before you start" [ref=e117] [cursor=pointer]:
+          - /url: "#taper-prep"
+        - link "Workflow" [ref=e120] [cursor=pointer]:
+          - /url: "#taper-workflow"
+        - link "Cleaning & care" [ref=e123] [cursor=pointer]:
+          - /url: "#taper-care"
+        - link "Troubleshooting" [ref=e126] [cursor=pointer]:
+          - /url: "#taper-troubleshooting"
+      - generic [ref=e129]:
+        - generic [ref=e130]:
+          - region "Before you start" [ref=e131]:
+            - generic [ref=e132]:
+              - generic [ref=e133]: "01"
+              - generic [ref=e134]:
+                - generic [ref=e135]: Get ready
+                - heading "Before you start" [level=2] [ref=e136]
+                - paragraph [ref=e137]: A few minutes of preparation helps prevent feed problems and avoidable cleanup.
+            - list [ref=e138]:
+              - listitem [ref=e139]: Identify your taper and locate its current operating guide before loading or adjusting it.
+              - listitem [ref=e142]: Check that the tape path, cutter, wheels, and moving parts are clean and move freely.
+              - listitem [ref=e145]: Confirm the tape, compound, and filling method are suitable for your tool.
+              - listitem [ref=e148]: Have water, a cleaning brush, and your normal cleanup equipment ready before work begins.
+            - complementary [ref=e151]:
+              - paragraph [ref=e154]:
+                - strong [ref=e155]: Check your tool’s instructions.
+                - text: Tape width, loading direction, fill point, priming sequence, and adjustment method are not universal.
+          - region "A dependable setup-to-pass workflow" [ref=e156]:
+            - generic [ref=e157]:
+              - generic [ref=e158]: "02"
+              - generic [ref=e159]:
+                - generic [ref=e160]: On the job
+                - heading "A dependable setup-to-pass workflow" [level=2] [ref=e161]
+                - paragraph [ref=e162]: Use these shared checkpoints, then follow the controls and technique specified for your taper.
+            - list [ref=e163]:
+              - listitem [ref=e164]:
+                - generic [ref=e165]: "1"
+                - generic [ref=e166]:
+                  - heading "Inspect and prepare the taper." [level=3] [ref=e167]
+                  - paragraph [ref=e168]: Start with a clean tool and check the tape path, cutter, wheels, and visible wear points. Make sure the controls move freely and the tool is assembled correctly.
+              - listitem [ref=e169]:
+                - generic [ref=e170]: "2"
+                - generic [ref=e171]:
+                  - heading "Load the tape for your tool." [level=3] [ref=e172]
+                  - paragraph [ref=e173]: Follow the tape route and roll orientation shown in the operating guide for your taper. Keep the tape flat through the guides and make sure it advances and cuts freely.
+              - listitem [ref=e174]:
+                - generic [ref=e175]: "3"
+                - generic [ref=e176]:
+                  - heading "Fill and prime the delivery path." [level=3] [ref=e177]
+                  - paragraph [ref=e178]: Use a compatible pump or filling method. Fill and prime the taper as its guide describes, until compound delivery is consistent. Avoid forcing compound through a blocked tool.
+              - listitem [ref=e179]:
+                - generic [ref=e180]: "4"
+                - generic [ref=e181]:
+                  - heading "Test, then apply with controlled movement." [level=3] [ref=e182]
+                  - paragraph [ref=e183]: Make a short test on scrap board. Confirm tape tracking and compound coverage, then work the joint with a steady pace and controlled pressure. Adjust your approach for the joint and tool design.
+            - complementary [ref=e184]:
+              - generic [ref=e187]:
+                - strong [ref=e188]: Make the first pass a test pass.
+                - paragraph [ref=e189]: Scrap board lets you verify tape tracking and compound coverage before you commit to a finished surface.
+          - region "Cleaning and routine care" [ref=e190]:
+            - generic [ref=e191]:
+              - generic [ref=e192]: "03"
+              - generic [ref=e193]:
+                - generic [ref=e194]: Protect your tools
+                - heading "Cleaning and routine care" [level=2] [ref=e195]
+                - paragraph [ref=e196]: Clean promptly after use so compound does not dry inside working parts.
+            - generic [ref=e197]:
+              - generic [ref=e198]:
+                - heading "Clean after the job" [level=3] [ref=e202]
+                - paragraph [ref=e203]: Empty and flush the tool using the maker’s recommended method. Clean the tape path, head, and cutter area without forcing or damaging moving parts.
+              - generic [ref=e204]:
+                - heading "Inspect before storage" [level=3] [ref=e207]
+                - paragraph [ref=e208]: Check the cutter, feed components, wheels, cables, seals, and fasteners for wear or damage. Lubricate only the points and parts specified for your tool.
+            - group [ref=e209]:
+              - generic "What is universal—and what is not?" [ref=e210] [cursor=pointer]
+          - region "Common problems" [ref=e214]:
+            - generic [ref=e215]:
+              - generic [ref=e216]: "04"
+              - generic [ref=e217]:
+                - generic [ref=e218]: Find the cause
+                - heading "Common problems" [level=2] [ref=e219]
+                - paragraph [ref=e220]: Stop, inspect, and correct the cause before continuing the run.
+            - generic [ref=e221]:
+              - group [ref=e222]:
+                - generic "Tape will not advance or keeps tearing" [ref=e223] [cursor=pointer]
+              - group [ref=e227]:
+                - generic "Compound delivery is uneven" [ref=e228] [cursor=pointer]
+              - group [ref=e232]:
+                - generic "Tape lifts, wrinkles, or will not stay in the joint" [ref=e233] [cursor=pointer]
+          - region "Need instructions for your exact taper?" [ref=e237]:
+            - heading "Need instructions for your exact taper?" [level=2] [ref=e238]
+            - paragraph [ref=e239]: This guide covers shared professional practices. Use the tool maker’s current manual for exact loading, adjustment, service, and lubrication instructions.
+            - generic [ref=e240]:
+              - link "TapeTech document library" [ref=e241] [cursor=pointer]:
+                - /url: https://tapetech.com/document-library/
+              - link "Columbia automatic taper how-to" [ref=e246] [cursor=pointer]:
+                - /url: https://www.columbiatools.com/how-to-series-videos/automatic-taper-how-to/
+              - link "LEVEL5 taper operation guide" [ref=e251] [cursor=pointer]:
+                - /url: https://www.level5tools.com/blog/using-the-automatic-drywall-taper/
+        - complementary "Automatic taper help" [ref=e256]:
+          - generic [ref=e257]: Keep moving
+          - heading "Need a part or a hand?" [level=2] [ref=e258]
+          - paragraph [ref=e259]: Use your tool’s exact model to verify a schematic or get repair support.
+          - link "Find a taper schematic" [ref=e260] [cursor=pointer]:
+            - /url: /schematics?category=automatic-tapers
+          - link "Browse replacement parts" [ref=e263] [cursor=pointer]:
+            - /url: /parts
+          - link "Request repair service" [ref=e266] [cursor=pointer]:
+            - /url: /repairs/start
+          - paragraph [ref=e271]: Match the make, model, and schematic callout before ordering a replacement part.
+      - generic [ref=e272]:
+        - link "Browse all guides" [ref=e273] [cursor=pointer]:
+          - /url: /help/guides
+        - link "Visit the Help Center" [ref=e276] [cursor=pointer]:
+          - /url: /help
+  - contentinfo [ref=e279]:
+    - generic [ref=e280]:
+      - generic [ref=e281]:
+        - region "Drywall Toolbox" [ref=e282]:
+          - generic [ref=e283]:
+            - link "Drywall Toolbox home" [ref=e284] [cursor=pointer]:
+              - /url: /
+              - img "Drywall Toolbox" [ref=e285]
+            - navigation "Social media" [ref=e286]:
+              - link "Instagram" [ref=e287] [cursor=pointer]:
+                - /url: https://www.instagram.com/drywalltoolbox
+              - link "Facebook" [ref=e291] [cursor=pointer]:
+                - /url: https://www.facebook.com/Drywalltoolbox/
+              - link "X" [ref=e294] [cursor=pointer]:
+                - /url: https://twitter.com
+        - region "Shop" [ref=e297]:
+          - heading "Shop" [level=2] [ref=e298]
+          - list [ref=e299]:
+            - listitem [ref=e300]:
+              - link "All Products" [ref=e301] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=e302]:
+              - link "Shop by Brand" [ref=e303] [cursor=pointer]:
+                - /url: /products/brands
+            - listitem [ref=e304]:
+              - link "Parts" [ref=e305] [cursor=pointer]:
+                - /url: /parts
+        - region "Tools & Services" [ref=e306]:
+          - heading "Tools & Services" [level=2] [ref=e307]
+          - list [ref=e308]:
+            - listitem [ref=e309]:
+              - link "Schematics" [ref=e310] [cursor=pointer]:
+                - /url: /schematics
+            - listitem [ref=e311]:
+              - link "Repair Services" [ref=e312] [cursor=pointer]:
+                - /url: /repairs
+            - listitem [ref=e313]:
+              - link "Repair Packages" [ref=e314] [cursor=pointer]:
+                - /url: /repairs/packages
+        - region "Customer Support" [ref=e315]:
+          - heading "Customer Support" [level=2] [ref=e316]
+          - list [ref=e317]:
+            - listitem [ref=e318]:
+              - link "Help" [ref=e319] [cursor=pointer]:
+                - /url: /help
+            - listitem [ref=e320]:
+              - link "Contact Us" [ref=e321] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e322]:
+              - link "Shipping & Returns" [ref=e323] [cursor=pointer]:
+                - /url: /policies
+        - region "My Account" [ref=e324]:
+          - heading "My Account" [level=2] [ref=e325]
+          - list [ref=e326]:
+            - listitem [ref=e327]:
+              - link "Sign In" [ref=e328] [cursor=pointer]:
+                - /url: /login
+            - listitem [ref=e329]:
+              - link "Account Dashboard" [ref=e330] [cursor=pointer]:
+                - /url: /dashboard
+            - listitem [ref=e331]:
+              - link "Track My Order" [ref=e332] [cursor=pointer]:
+                - /url: /dashboard?tab=orders
+      - generic [ref=e334]:
+        - paragraph [ref=e335]: © 2026 Drywall Toolbox. All rights reserved.
+        - navigation "Legal" [ref=e336]:
+          - link "Privacy" [ref=e337] [cursor=pointer]:
+            - /url: /privacy-policy/
+          - link "Terms" [ref=e338] [cursor=pointer]:
+            - /url: /terms-of-service/
+  - generic [aria-hidden]:
+    - dialog:
+      - banner:
+        - generic:
+          - heading [level=3]: Your cart
+        - generic:
+          - button
+      - generic:
+        - generic:
+          - generic:
+            - strong: Your cart is empty
+            - paragraph: Add products to get started.
+            - link:
+              - /url: /products
+              - text: Browse Products
+  - status [ref=e339]

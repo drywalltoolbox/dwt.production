@@ -302,7 +302,7 @@ export default function RepairPackages() {
         </div>
       </section>
 
-      <main className="repair-packages-main">
+      <div className="repair-packages-main">
         <div className="repair-packages-shell">
           <div className="repair-packages-panel-heading">
             <div>
@@ -345,7 +345,7 @@ export default function RepairPackages() {
             ))}
           </Motion.section>
         </div>
-      </main>
+      </div>
     </div>
   );
 }

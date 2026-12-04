@@ -110,7 +110,7 @@ export default function Login() {
   };
 
   return (
-    <main className="page-wrapper dtb-auth-template dtb-auth-template--login">
+    <div className="page-wrapper dtb-auth-template dtb-auth-template--login">
       <Motion.section
         className="dtb-auth-template__card"
         aria-labelledby="signin-title"
@@ -202,6 +202,6 @@ export default function Login() {
           </Link>
         </footer>
       </Motion.section>
-    </main>
+    </div>
   );
 }

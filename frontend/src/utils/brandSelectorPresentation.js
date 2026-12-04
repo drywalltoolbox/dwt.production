@@ -1,7 +1,6 @@
-import { normalizeBrandAssetKey, resolveBrandLogo } from './brandLogoAssets.js';
-import { FEATURED_BRAND_LOGO_FILES } from './brandLogoFiles.js';
-import level5SelectorBackground from '/brands/Level5/level5-background.webp';
-import usgSelectorBackground from '/brands/USG-Sheetrock-Tools/USG-background.webp';
+import { normalizeBrandAssetKey } from './brandLogoAssets.js';
+import { FEATURED_BRAND_LOGO_FILES, HOME_STRIP_BRAND_LOGO_FILES } from './brandLogoFiles.js';
+import { BRAND_SELECTOR_BACKGROUNDS } from '../generated/brandSelectorAssets.js';
 
 const {
   asgard: asgardSelectorLogo,
@@ -10,10 +9,16 @@ const {
   surpro: surproSelectorLogo,
   usgSheetrockTools: usgSelectorLogo,
 } = FEATURED_BRAND_LOGO_FILES;
+const { level5: level5SelectorBackground, usg: usgSelectorBackground } = BRAND_SELECTOR_BACKGROUNDS;
+const tapeTechCompactLogo = HOME_STRIP_BRAND_LOGO_FILES.TapeTech;
+const duraStiltsCompactLogo = HOME_STRIP_BRAND_LOGO_FILES['Dura-Stilts'];
+const platinumCompactLogo = HOME_STRIP_BRAND_LOGO_FILES['Platinum Drywall Tools'];
 
 export const FEATURED_BRAND_PRESENTATION = {
   asgard: {
     logo: asgardSelectorLogo,
+    logoWidth: 1538,
+    logoHeight: 966,
     className: 'products-brand-selector__card--asgard',
     cardStyle: {
       backgroundColor: 'rgba(0, 116, 191, 1)',
@@ -27,7 +32,9 @@ export const FEATURED_BRAND_PRESENTATION = {
     },
   },
   tapetech: {
-    logo: resolveBrandLogo('TapeTech'),
+    logo: tapeTechCompactLogo,
+    logoWidth: 320,
+    logoHeight: 96,
     className: 'products-brand-selector__card--tapetech',
     cardStyle: {
       backgroundColor: 'rgb(236, 170, 31)',
@@ -42,6 +49,8 @@ export const FEATURED_BRAND_PRESENTATION = {
   },
   columbia: {
     logo: columbiaSelectorLogo,
+    logoWidth: 3754,
+    logoHeight: 751,
     className: 'products-brand-selector__card--columbia',
     cardStyle: {
       background: '#080808',
@@ -55,7 +64,9 @@ export const FEATURED_BRAND_PRESENTATION = {
     },
   },
   durastilts: {
-    logo: resolveBrandLogo('Dura-Stilts'),
+    logo: duraStiltsCompactLogo,
+    logoWidth: 320,
+    logoHeight: 65,
     className: 'products-brand-selector__card--dura-stilts',
     cardStyle: {
       backgroundColor: 'rgba(17, 0, 87)',
@@ -70,6 +81,8 @@ export const FEATURED_BRAND_PRESENTATION = {
   },
   level5: {
     logo: level5SelectorLogo,
+    logoWidth: 8192,
+    logoHeight: 1880,
     className: 'products-brand-selector__card--level5',
     cardStyle: {
       backgroundColor: '#b5121b',
@@ -87,7 +100,9 @@ export const FEATURED_BRAND_PRESENTATION = {
     },
   },
   platinum: {
-    logo: resolveBrandLogo('Platinum'),
+    logo: platinumCompactLogo,
+    logoWidth: 320,
+    logoHeight: 52,
     className: 'products-brand-selector__card--platinum',
     cardStyle: {
       backgroundColor: '#eef2f6',
@@ -102,6 +117,8 @@ export const FEATURED_BRAND_PRESENTATION = {
   },
   surpro: {
     logo: surproSelectorLogo,
+    logoWidth: 1105,
+    logoHeight: 817,
     className: 'products-brand-selector__card--surpro',
     cardStyle: {
       backgroundColor: 'rgb(255, 102, 0)',
@@ -118,6 +135,8 @@ export const FEATURED_BRAND_PRESENTATION = {
     // Selector artwork is intentionally separate from the canonical USG logo
     // used by headers and other storefront surfaces.
     logo: usgSelectorLogo,
+    logoWidth: 2112,
+    logoHeight: 325,
     className: 'products-brand-selector__card--usg',
     cardStyle: {
       backgroundColor: '#00843d',

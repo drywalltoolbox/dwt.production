@@ -75,7 +75,7 @@ final class DTB_CatalogProductNormalizer {
 			'type'             => $type,
 			'productKind'      => $product_kind,
 			'sku'              => (string) ( $wc['sku'] ?? '' ),
-			'mpn'              => (string) ( $meta[ DTB_ProductMeta::MPN ] ?? $meta[ DTB_ProductMeta::MANUFACTURER_SKU ] ?? '' ),
+			'mpn'              => (string) ( $meta[ DTB_ProductMeta::MPN ] ?? '' ),
 			'upc'              => (string) ( $meta[ DTB_ProductMeta::UPC ] ?? '' ),
 			'slug'             => (string) ( $wc['slug'] ?? '' ),
 			'name'             => (string) ( $wc['name'] ?? '' ),

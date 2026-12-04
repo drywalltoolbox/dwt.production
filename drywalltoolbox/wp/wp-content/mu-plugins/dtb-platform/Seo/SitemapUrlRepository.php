@@ -25,8 +25,8 @@ final class DTB_SitemapUrlRepository {
 			'/products/brands'  => 'brands',
 			'/parts'            => 'parts',
 			'/schematics'       => 'schematics',
+			'/catalogues'       => 'catalogues',
 			'/repairs'          => 'repairs',
-			'/repairs/start'    => 'repair-start',
 			'/repairs/packages' => 'repair-packages',
 			'/help'             => 'help',
 			'/help/guides'      => 'help-guides',
@@ -34,9 +34,10 @@ final class DTB_SitemapUrlRepository {
 			'/help/guides/find-a-replacement-part' => 'help-guide-find-a-replacement-part',
 			'/calculators'      => 'calculators',
 			'/shipping-policy'  => 'shipping-policy',
-			'/returns'          => 'returns',
 			'/return-policy'    => 'return-policy',
 			'/policies'         => 'policies',
+			'/terms-of-service' => 'terms-of-service',
+			'/privacy-policy'   => 'privacy-policy',
 			'/contact'          => 'contact',
 		];
 	}

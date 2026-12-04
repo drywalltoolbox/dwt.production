@@ -57,7 +57,7 @@ export default function ForgotPassword() {
   };
 
   return (
-    <main className="page-wrapper dtb-auth-template dtb-auth-template--recovery">
+    <div className="page-wrapper dtb-auth-template dtb-auth-template--recovery">
       <Motion.section
         className="dtb-auth-template__card"
         aria-labelledby="recover-password-title"
@@ -138,6 +138,6 @@ export default function ForgotPassword() {
           </>
         )}
       </Motion.section>
-    </main>
+    </div>
   );
 }

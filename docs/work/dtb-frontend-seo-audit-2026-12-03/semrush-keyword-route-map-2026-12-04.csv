@@ -1,0 +1,23 @@
+keyword,us_monthly_volume,keyword_difficulty,commercial_competition,existing_route_family,assessment
+drywall tools,6600,19,1,/products + verified category routes,Broad commercial category intent; Semrush SERP led by manufacturer and specialist category pages; strengthen existing catalog entry and its useful category paths
+drywall stilts,4400,15,1,/category/drywall-stilts,Exact existing category route; prioritize category title/content and product discovery after indexability release verification
+drywall finishing tools,2400,10,1,/products + relevant verified categories,Commercial/category intent; inspect exact taxonomy coverage and SERP fit before altering category labels
+drywall repair tools,1900,31,0.83,/repairs and product catalog,Ambiguous between tools used for drywall repair and repair services; do not target repair-service page without SERP intent validation
+drywall taping tools,1300,17,1,/products + relevant verified categories,Commercial category intent; map to existing products/categories, avoid a duplicate landing page
+drywall banjo,1300,5,1,/products + exact product/category if present,Specific product intent; verify catalog coverage before creating or expanding a route
+drywall hawk,1000,17,0.95,/products + exact category/product if present,Specific product intent; verify relevant inventory and category route
+drywall flat box,590,33,1,/products + exact category/product if present,Specific tool intent; verify inventory/route and query result mix
+drywall corner roller,480,4,1,/category/corner-bead-rollers or exact matching products,Low difficulty estimate but exact query-to-category fit needs live SERP confirmation
+automatic drywall taper,320,6,1,/products/columbia-automatic-taper + verified automatic-tapers category,Existing product/category intent; verify targeted page titles and SERP results
+drywall stilts for sale,320,17,1,/category/drywall-stilts,Transactional variant maps to existing category; do not create a near-duplicate page
+drywall tool parts,260,7,0.48,/parts + /category/replacement-parts,Parts SERP dominated by dedicated replacement-parts pages; reinforce parts discovery and supported brand/model paths
+Columbia drywall tools,260,12,1,/products/brands/columbia,Brand shopping intent; verify route indexability after local SEO release
+TapeTech tools,260,12,0.95,/products/brands/tapetech,Brand shopping intent; verify route indexability after local SEO release
+TapeTech bazooka,210,15,0,/products and exact TapeTech bazooka product route,Specific product term; check catalog coverage and product-level metadata rather than creating generic content
+drywall corner tools,140,2,1,/category/corner-bead-rollers + exact matching product routes,Related but not interchangeable with corner bead rollers; confirm SERP/product fit before targeting this exact phrase
+drywall taping knives,140,4,0.91,/products + exact matching category/product if present,Specific product intent; verify taxonomy/inventory coverage
+automatic taping tools,140,12,0.96,/category/automatic-tapers,Existing category intent; Semrush suggests low volume, validate GSC and SERP before prioritizing
+TapeTech parts,90,0,0.97,/parts + /category/replacement-parts + /products/brands/tapetech,Brand-specific replacement parts; SERP includes dedicated parts category pages; strengthen internal linking across authoritative routes
+Columbia taper,20,,0.94,/products/brands/columbia + exact product route,Search volume is small/unstable in Semrush; Search Console has a small live impression sample for Columbia taper
+Columbia pump,30,,0.65,/products/brands/columbia + exact pump product routes,Search Console impression sample exists; preserve distinct exact product routes and monitor legacy redirects
+drywall tool repair,20,,0.73,/repairs,Low estimated volume and ambiguous intent; existing route should describe service, not imply DIY-tool product intent

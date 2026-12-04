@@ -10,7 +10,7 @@ export default function CatalogueViewer() {
 
   if (!catalogue) {
     return (
-      <main className="catalogue-viewer__not-found">
+      <div className="catalogue-viewer__not-found">
         <SEOHead
           noindex
           title="Catalogue not found"
@@ -27,13 +27,14 @@ export default function CatalogueViewer() {
           {' · '}
           <Link to="/products">Shop products</Link>
         </p>
-      </main>
+      </div>
     );
   }
 
   return (
-    <main className="catalogues-page">
+    <div className="catalogues-page">
       <SEOHead
+        noindex
         title={catalogue.title}
         description={catalogue.description}
         canonical={`/catalogues/${catalogue.slug}`}
@@ -54,6 +55,6 @@ export default function CatalogueViewer() {
         )}
       </p>
       <FlipbookViewer catalogue={catalogue} />
-    </main>
+    </div>
   );
 }

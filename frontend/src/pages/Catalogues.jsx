@@ -5,7 +5,7 @@ import '../styles/catalogues.css';
 
 export default function Catalogues() {
   return (
-    <main className="catalogues-page">
+    <div className="catalogues-page">
       <SEOHead
         title="Product Catalogues"
         description="Browse the Columbia Tools and TapeTech product catalogues as interactive flipbooks, then shop the tools on Drywall Toolbox."
@@ -40,6 +40,6 @@ export default function Catalogues() {
           </li>
         ))}
       </ul>
-    </main>
+    </div>
   );
 }

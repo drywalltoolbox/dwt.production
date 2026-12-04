@@ -1,0 +1,5854 @@
+{
+  "captured_on": "2026-12-03",
+  "source": "MCP DTB read-only /wc/v3/products search=TapeTech",
+  "count": 255,
+  "products": [
+    {
+      "id": 37412,
+      "name": "TapeTech Standard Full Set - With 2 Pumps",
+      "slug": "tapetech-standard-full-set-with-2-pumps",
+      "sku": "TTSFS-2",
+      "status": "publish",
+      "type": "simple",
+      "price": "5357.00",
+      "regular_price": "5892.70",
+      "sale_price": "5357.00",
+      "on_sale": true,
+      "stock_quantity": 5,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7646,
+          "name": "Automatic Tool Sets &amp; Kits",
+          "slug": "automatic-tool-sets-kits"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37411,
+      "name": "TapeTech Standard Full Set - Standard",
+      "slug": "tapetech-standard-full-set-standard",
+      "sku": "TTSFS",
+      "status": "publish",
+      "type": "simple",
+      "price": "4958.00",
+      "regular_price": "5453.80",
+      "sale_price": "4958.00",
+      "on_sale": true,
+      "stock_quantity": 5,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7646,
+          "name": "Automatic Tool Sets &amp; Kits",
+          "slug": "automatic-tool-sets-kits"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37410,
+      "name": "TapeTech Professional Starter Set",
+      "slug": "tapetech-professional-starter-set",
+      "sku": "TTPSS",
+      "status": "publish",
+      "type": "simple",
+      "price": "4559.00",
+      "regular_price": "5014.90",
+      "sale_price": "4559.00",
+      "on_sale": true,
+      "stock_quantity": 5,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7646,
+          "name": "Automatic Tool Sets &amp; Kits",
+          "slug": "automatic-tool-sets-kits"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37409,
+      "name": "TapeTech Pro Performance Set",
+      "slug": "tapetech-pro-performance-set",
+      "sku": "TTPPS",
+      "status": "publish",
+      "type": "simple",
+      "price": "6625.00",
+      "regular_price": "7287.50",
+      "sale_price": "6625.00",
+      "on_sale": true,
+      "stock_quantity": 3,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7646,
+          "name": "Automatic Tool Sets &amp; Kits",
+          "slug": "automatic-tool-sets-kits"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37408,
+      "name": "TapeTech Pro Performance Easy Finish Set",
+      "slug": "tapetech-pro-performance-easy-finish-set",
+      "sku": "TTPPS-EF",
+      "status": "publish",
+      "type": "simple",
+      "price": "7295.00",
+      "regular_price": "8024.50",
+      "sale_price": "7295.00",
+      "on_sale": true,
+      "stock_quantity": 3,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7646,
+          "name": "Automatic Tool Sets &amp; Kits",
+          "slug": "automatic-tool-sets-kits"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37407,
+      "name": "TapeTech Paper Faced Bead Pro Set",
+      "slug": "tapetech-paper-faced-bead-pro-set",
+      "sku": "TTPFB",
+      "status": "publish",
+      "type": "simple",
+      "price": "1949.00",
+      "regular_price": "2143.90",
+      "sale_price": "1949.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7602,
+          "name": "Semi-Automatic Tool Sets &amp; Kits",
+          "slug": "semi-automatic-tool-sets-kits"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37406,
+      "name": "TapeTech MudRunner Corner Finishing Set",
+      "slug": "tapetech-mudrunner-corner-finishing-set",
+      "sku": "TTCFS-M",
+      "status": "publish",
+      "type": "simple",
+      "price": "1928.00",
+      "regular_price": "2120.80",
+      "sale_price": "1928.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7602,
+          "name": "Semi-Automatic Tool Sets &amp; Kits",
+          "slug": "semi-automatic-tool-sets-kits"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37405,
+      "name": "TapeTech Corner Finishing Set",
+      "slug": "tapetech-corner-finishing-set",
+      "sku": "TTCFS",
+      "status": "publish",
+      "type": "simple",
+      "price": "1416.00",
+      "regular_price": "1557.60",
+      "sale_price": "1416.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7602,
+          "name": "Semi-Automatic Tool Sets &amp; Kits",
+          "slug": "semi-automatic-tool-sets-kits"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37404,
+      "name": "TapeTech Basic Taping Set",
+      "slug": "tapetech-basic-taping-set",
+      "sku": "TTBTS",
+      "status": "publish",
+      "type": "simple",
+      "price": "2829.00",
+      "regular_price": "3111.90",
+      "sale_price": "2829.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7646,
+          "name": "Automatic Tool Sets &amp; Kits",
+          "slug": "automatic-tool-sets-kits"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37403,
+      "name": "TapeTech Basic Box Set",
+      "slug": "tapetech-basic-box-set",
+      "sku": "TTBBS",
+      "status": "publish",
+      "type": "simple",
+      "price": "1644.00",
+      "regular_price": "1808.40",
+      "sale_price": "1644.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7646,
+          "name": "Automatic Tool Sets &amp; Kits",
+          "slug": "automatic-tool-sets-kits"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37395,
+      "name": "TapeTech MudRunner® Compound Applicator",
+      "slug": "tapetech-mudrunner-compound-applicator",
+      "sku": "TT-MUDRUNNER",
+      "status": "publish",
+      "type": "variable",
+      "price": "900.00",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7641,
+          "name": "Powered Compound Applicators",
+          "slug": "powered-compound-applicators"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37394,
+      "name": "TapeTech Nail Spotter",
+      "slug": "tapetech-nail-spotter",
+      "sku": "TT-NAIL-SPOTTER",
+      "status": "publish",
+      "type": "variable",
+      "price": "278",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7599,
+          "name": "Nail Spotters",
+          "slug": "nail-spotters"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37393,
+      "name": "TapeTech EasyClean® Pump",
+      "slug": "tapetech-easyclean-pump",
+      "sku": "TT-EASYCLEAN-PUMP",
+      "status": "publish",
+      "type": "variable",
+      "price": "399",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7590,
+          "name": "Loading Pumps",
+          "slug": "loading-pumps"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37392,
+      "name": "TapeTech XTender Finishing Box Handle",
+      "slug": "tapetech-xtender-finishing-box-handle",
+      "sku": "88TTE",
+      "status": "publish",
+      "type": "simple",
+      "price": "378.00",
+      "regular_price": "415.80",
+      "sale_price": "378.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7589,
+          "name": "Handles",
+          "slug": "handles"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37385,
+      "name": "TapeTech Wizard® Compact Finishing Box Handle",
+      "slug": "tapetech-wizard-compact-finishing-box-handle",
+      "sku": "TT-WIZARD-COMPACT-FINISHING-BOX-HANDLE",
+      "status": "publish",
+      "type": "variable",
+      "price": "109.00",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7589,
+          "name": "Handles",
+          "slug": "handles"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37384,
+      "name": "TapeTech Support Handle Adapter",
+      "slug": "tapetech-support-handle-adapter",
+      "sku": "TT-SUPPORT-HANDLE-ADAPTER",
+      "status": "publish",
+      "type": "variable",
+      "price": "40",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7589,
+          "name": "Handles",
+          "slug": "handles"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37377,
+      "name": "TapeTech Extension",
+      "slug": "tapetech-extension",
+      "sku": "MRX01TT",
+      "status": "publish",
+      "type": "simple",
+      "price": "179.00",
+      "regular_price": "196.90",
+      "sale_price": "179.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7589,
+          "name": "Handles",
+          "slug": "handles"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37375,
+      "name": "TapeTech Support Handle",
+      "slug": "tapetech-support-handle",
+      "sku": "TT-SUPPORT-HANDLE",
+      "status": "publish",
+      "type": "variable",
+      "price": "50.00",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7589,
+          "name": "Handles",
+          "slug": "handles"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37374,
+      "name": "TapeTech Flat Box Handle",
+      "slug": "tapetech-flat-box-handle",
+      "sku": "TT-FLAT-BOX-HANDLE",
+      "status": "publish",
+      "type": "variable",
+      "price": "229.00",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7589,
+          "name": "Handles",
+          "slug": "handles"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37365,
+      "name": "TapeTech EasyFinish™ Box Handle",
+      "slug": "tapetech-easyfinish-box-handle",
+      "sku": "TT-EASYFINISH-BOX-HANDLE",
+      "status": "publish",
+      "type": "variable",
+      "price": "259.00",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7589,
+          "name": "Handles",
+          "slug": "handles"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37364,
+      "name": "TapeTech Brakeless Box Handle",
+      "slug": "tapetech-brakeless-box-handle",
+      "sku": "TT-BRAKELESS-BOX-HANDLE",
+      "status": "publish",
+      "type": "variable",
+      "price": "149.00",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7589,
+          "name": "Handles",
+          "slug": "handles"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37363,
+      "name": "TapeTech QuickBox® QSX Finishing Box",
+      "slug": "tapetech-quickbox-qsx-finishing-box",
+      "sku": "TT-QUICKBOX-QSX-FINISHING-BOX",
+      "status": "publish",
+      "type": "variable",
+      "price": "149.00",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7588,
+          "name": "Flat Boxes",
+          "slug": "flat-boxes"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37355,
+      "name": "TapeTech Power Assist® MaxxBox® Finishing Box",
+      "slug": "tapetech-power-assist-maxxbox-finishing-box",
+      "sku": "TT-POWER-ASSIST-MAXXBOX-FINISHING-BOX",
+      "status": "publish",
+      "type": "variable",
+      "price": "459",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7588,
+          "name": "Flat Boxes",
+          "slug": "flat-boxes"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37354,
+      "name": "TapeTech MaxxBox® High Capacity Finishing Box",
+      "slug": "tapetech-maxxbox-high-capacity-finishing-box",
+      "sku": "TT-MAXXBOX-HIGH-CAPACITY-FINISHING-BOX",
+      "status": "publish",
+      "type": "variable",
+      "price": "419.00",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7588,
+          "name": "Flat Boxes",
+          "slug": "flat-boxes"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37348,
+      "name": "TapeTech Inside Corner Roller",
+      "slug": "tapetech-inside-corner-roller",
+      "sku": "15TTE",
+      "status": "publish",
+      "type": "simple",
+      "price": "189.00",
+      "regular_price": "207.90",
+      "sale_price": "189.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7587,
+          "name": "Corner Rollers",
+          "slug": "corner-rollers"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37345,
+      "name": "TapeTech EasyClean® Finishing Box",
+      "slug": "tapetech-easyclean-finishing-box",
+      "sku": "TT-EASYCLEAN-FINISHING-BOX",
+      "status": "publish",
+      "type": "variable",
+      "price": "379.00",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7588,
+          "name": "Flat Boxes",
+          "slug": "flat-boxes"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37344,
+      "name": "TapeTech Outside Corner Roller",
+      "slug": "tapetech-outside-corner-roller",
+      "sku": "TT-OUTSIDE-CORNER-ROLLER",
+      "status": "publish",
+      "type": "variable",
+      "price": "170.00",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7586,
+          "name": "Corner Bead Rollers",
+          "slug": "corner-bead-rollers"
+        },
+        {
+          "id": 7587,
+          "name": "Corner Rollers",
+          "slug": "corner-rollers"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37335,
+      "name": "TapeTech Direct Corner Flusher",
+      "slug": "tapetech-direct-corner-flusher",
+      "sku": "TT-DIRECT-CORNER-FLUSHER",
+      "status": "publish",
+      "type": "variable",
+      "price": "114",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7584,
+          "name": "Corner Flushers",
+          "slug": "corner-flushers"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37334,
+      "name": "TapeTech Combo Corner Flusher",
+      "slug": "tapetech-combo-corner-flusher",
+      "sku": "TT-COMBO-CORNER-FLUSHER",
+      "status": "publish",
+      "type": "variable",
+      "price": "179",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7584,
+          "name": "Corner Flushers",
+          "slug": "corner-flushers"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37326,
+      "name": "TapeTech Corner Finisher",
+      "slug": "tapetech-corner-finisher",
+      "sku": "TT-CORNER-FINISHER",
+      "status": "publish",
+      "type": "variable",
+      "price": "389.00",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7583,
+          "name": "Corner Finishers",
+          "slug": "corner-finishers"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37325,
+      "name": "TapeTech Corner Applicator",
+      "slug": "tapetech-corner-applicator",
+      "sku": "TT-CORNER-APPLICATOR",
+      "status": "publish",
+      "type": "variable",
+      "price": "315.00",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7582,
+          "name": "Angle Boxes &amp; Corner Applicators",
+          "slug": "angle-boxes-corner-applicators"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37324,
+      "name": "TapeTech Compound Tube",
+      "slug": "tapetech-compound-tube",
+      "sku": "TT-COMPOUND-TUBE",
+      "status": "publish",
+      "type": "variable",
+      "price": "189.00",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7581,
+          "name": "Compound Tubes",
+          "slug": "compound-tubes"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37315,
+      "name": "TapeTech EasyClean® Automatic Taper",
+      "slug": "tapetech-easyclean-automatic-taper",
+      "sku": "TT-EASYCLEAN-AUTOMATIC-TAPER",
+      "status": "publish",
+      "type": "variable",
+      "price": "1599",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7578,
+          "name": "Automatic Tapers",
+          "slug": "automatic-tapers"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37314,
+      "name": "TapeTech Cove Applicator Head",
+      "slug": "tapetech-cove-applicator-head",
+      "sku": "TT-COVE-APPLICATOR-HEAD",
+      "status": "publish",
+      "type": "variable",
+      "price": "99.00",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7577,
+          "name": "Applicator Heads",
+          "slug": "applicator-heads"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37312,
+      "name": "Wiper, U-Cup",
+      "slug": "",
+      "sku": "729009",
+      "status": "draft",
+      "type": "simple",
+      "price": "",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": false,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37311,
+      "name": "WHEEL ENCLOSURE",
+      "slug": "wheel-enclosure",
+      "sku": "052214",
+      "status": "publish",
+      "type": "simple",
+      "price": "44.07",
+      "regular_price": "48.48",
+      "sale_price": "44.07",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37310,
+      "name": "Wheel Bushing",
+      "slug": "wheel-bushing",
+      "sku": "480027",
+      "status": "publish",
+      "type": "simple",
+      "price": "7.40",
+      "regular_price": "8.14",
+      "sale_price": "7.40",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37309,
+      "name": "Wheel Angle Roller Roller",
+      "slug": "wheel-angle-roller-roller",
+      "sku": "151005",
+      "status": "publish",
+      "type": "simple",
+      "price": "44.06",
+      "regular_price": "48.47",
+      "sale_price": "44.06",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37308,
+      "name": "Washer 3/8\" OD 3/16\" IDSST",
+      "slug": "washer-3-8-od-3-16-idsst",
+      "sku": "159027",
+      "status": "publish",
+      "type": "simple",
+      "price": "3.04",
+      "regular_price": "3.34",
+      "sale_price": "3.04",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37307,
+      "name": "Washer - .188Id X",
+      "slug": "washer-188id-x",
+      "sku": "499024",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.40",
+      "regular_price": "1.54",
+      "sale_price": "1.40",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37306,
+      "name": "Valve Spring",
+      "slug": "valve-spring",
+      "sku": "059061F",
+      "status": "publish",
+      "type": "simple",
+      "price": "8.00",
+      "regular_price": "8.80",
+      "sale_price": "8.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37305,
+      "name": "Tube Protector",
+      "slug": "tube-protector",
+      "sku": "050251F",
+      "status": "publish",
+      "type": "simple",
+      "price": "22.55",
+      "regular_price": "24.81",
+      "sale_price": "22.55",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37304,
+      "name": "TapeTech Applicator Head",
+      "slug": "tapetech-applicator-head",
+      "sku": "TT-APPLICATOR-HEAD",
+      "status": "publish",
+      "type": "variable",
+      "price": "85.00",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7577,
+          "name": "Applicator Heads",
+          "slug": "applicator-heads"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37303,
+      "name": "Tube Only for Mudrunner",
+      "slug": "tube-only-for-mudrunner",
+      "sku": "142001",
+      "status": "publish",
+      "type": "simple",
+      "price": "179.50",
+      "regular_price": "197.45",
+      "sale_price": "179.50",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37302,
+      "name": "Tube Cap",
+      "slug": "tube-cap",
+      "sku": "140003",
+      "status": "publish",
+      "type": "simple",
+      "price": "27.95",
+      "regular_price": "30.75",
+      "sale_price": "27.95",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37301,
+      "name": "Tool Caddy",
+      "slug": "tool-caddy",
+      "sku": "TC01TT",
+      "status": "publish",
+      "type": "simple",
+      "price": "60.00",
+      "regular_price": "66.00",
+      "sale_price": "60.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37300,
+      "name": "Valve Seal",
+      "slug": "valve-seal",
+      "sku": "700010F",
+      "status": "publish",
+      "type": "simple",
+      "price": "6.83",
+      "regular_price": "7.51",
+      "sale_price": "6.83",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37299,
+      "name": "Wheel Keeper Wire Form",
+      "slug": "wheel-keeper-wire-form",
+      "sku": "050412",
+      "status": "publish",
+      "type": "simple",
+      "price": "4.05",
+      "regular_price": "4.46",
+      "sale_price": "4.05",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37298,
+      "name": "Threaded Gas Spring",
+      "slug": "threaded-gas-spring",
+      "sku": "149120",
+      "status": "publish",
+      "type": "simple",
+      "price": "98.95",
+      "regular_price": "108.85",
+      "sale_price": "98.95",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37297,
+      "name": "Tape Guide Assembly",
+      "slug": "tape-guide-assembly",
+      "sku": "054101",
+      "status": "publish",
+      "type": "simple",
+      "price": "42.99",
+      "regular_price": "47.29",
+      "sale_price": "42.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37296,
+      "name": "Stainless Steel Cutter Chain Assembly",
+      "slug": "",
+      "sku": "056135",
+      "status": "draft",
+      "type": "simple",
+      "price": "",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": false,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37295,
+      "name": "Special Washer",
+      "slug": "special-washer",
+      "sku": "650040",
+      "status": "publish",
+      "type": "simple",
+      "price": "9.79",
+      "regular_price": "10.77",
+      "sale_price": "9.79",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37294,
+      "name": "Skid for NS03TT",
+      "slug": "skid-for-ns03tt",
+      "sku": "650007",
+      "status": "publish",
+      "type": "simple",
+      "price": "54.39",
+      "regular_price": "59.83",
+      "sale_price": "54.39",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37293,
+      "name": "Short Connector",
+      "slug": "short-connector",
+      "sku": "800027",
+      "status": "publish",
+      "type": "simple",
+      "price": "40.58",
+      "regular_price": "44.64",
+      "sale_price": "40.58",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37292,
+      "name": "Round Vinyl Black Cap, .315- ID, 2\" DP",
+      "slug": "",
+      "sku": "859016",
+      "status": "draft",
+      "type": "simple",
+      "price": "",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": false,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37291,
+      "name": "Round Lip U-Cup",
+      "slug": "round-lip-u-cup",
+      "sku": "149021",
+      "status": "publish",
+      "type": "simple",
+      "price": "25.63",
+      "regular_price": "28.19",
+      "sale_price": "25.63",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37290,
+      "name": "Portable Hot Wire Foam Cutter",
+      "slug": "portable-hot-wire-foam-cutter",
+      "sku": "EHWJS100",
+      "status": "publish",
+      "type": "simple",
+      "price": "604.00",
+      "regular_price": "664.40",
+      "sale_price": "604.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37289,
+      "name": "Plastic Piston",
+      "slug": "plastic-piston",
+      "sku": "050200",
+      "status": "publish",
+      "type": "simple",
+      "price": "31.50",
+      "regular_price": "34.65",
+      "sale_price": "31.50",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37288,
+      "name": "Pin",
+      "slug": "pin",
+      "sku": "800021F",
+      "status": "publish",
+      "type": "simple",
+      "price": "10.69",
+      "regular_price": "11.76",
+      "sale_price": "10.69",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37287,
+      "name": "O-Ring Gasket - Large",
+      "slug": "o-ring-gasket-large",
+      "sku": "729060",
+      "status": "publish",
+      "type": "simple",
+      "price": "2.07",
+      "regular_price": "2.28",
+      "sale_price": "2.07",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37286,
+      "name": "Main Chain Guide",
+      "slug": "main-chain-guide",
+      "sku": "050163",
+      "status": "publish",
+      "type": "simple",
+      "price": "13.39",
+      "regular_price": "14.73",
+      "sale_price": "13.39",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37285,
+      "name": "Locking Clip",
+      "slug": "locking-clip",
+      "sku": "882014",
+      "status": "publish",
+      "type": "simple",
+      "price": "18.99",
+      "regular_price": "20.89",
+      "sale_price": "18.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37284,
+      "name": "Lock for 07TT",
+      "slug": "",
+      "sku": "052052",
+      "status": "draft",
+      "type": "simple",
+      "price": "",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": false,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37283,
+      "name": "Lock Block for 07TT",
+      "slug": "lock-block-for-07tt",
+      "sku": "050212F",
+      "status": "publish",
+      "type": "simple",
+      "price": "13.89",
+      "regular_price": "15.28",
+      "sale_price": "13.89",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37282,
+      "name": "Latch for Corner Box",
+      "slug": "latch-for-corner-box",
+      "sku": "502034",
+      "status": "publish",
+      "type": "simple",
+      "price": "11.24",
+      "regular_price": "12.36",
+      "sale_price": "11.24",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37281,
+      "name": "Latch",
+      "slug": "latch",
+      "sku": "210058F",
+      "status": "publish",
+      "type": "simple",
+      "price": "8.03",
+      "regular_price": "8.83",
+      "sale_price": "8.03",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37280,
+      "name": "Keeper Wireform",
+      "slug": "keeper-wireform",
+      "sku": "052409",
+      "status": "publish",
+      "type": "simple",
+      "price": "39.61",
+      "regular_price": "43.57",
+      "sale_price": "39.61",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37279,
+      "name": "Keeper Tube Cradle",
+      "slug": "keeper-tube-cradle",
+      "sku": "052407B",
+      "status": "publish",
+      "type": "simple",
+      "price": "12.00",
+      "regular_price": "13.20",
+      "sale_price": "12.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37278,
+      "name": "Jam Clearing Tool",
+      "slug": "jam-clearing-tool",
+      "sku": "JCT01TT",
+      "status": "publish",
+      "type": "simple",
+      "price": "7.99",
+      "regular_price": "8.79",
+      "sale_price": "7.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37277,
+      "name": "Hub",
+      "slug": "hub-2",
+      "sku": "050150F",
+      "status": "publish",
+      "type": "simple",
+      "price": "25.39",
+      "regular_price": "27.93",
+      "sale_price": "25.39",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37276,
+      "name": "Hinge Casting Assembly",
+      "slug": "hinge-casting-assembly",
+      "sku": "196003",
+      "status": "publish",
+      "type": "simple",
+      "price": "124.99",
+      "regular_price": "137.49",
+      "sale_price": "124.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37275,
+      "name": "Head O-Ring",
+      "slug": "head-o-ring",
+      "sku": "729072",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.79",
+      "regular_price": "1.97",
+      "sale_price": "1.79",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37274,
+      "name": "Grip Assembly For Box Handle",
+      "slug": "grip-assembly-for-box-handle",
+      "sku": "804003F",
+      "status": "publish",
+      "type": "simple",
+      "price": "73.91",
+      "regular_price": "81.30",
+      "sale_price": "73.91",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37273,
+      "name": "Gooser Release Cam",
+      "slug": "",
+      "sku": "T032",
+      "status": "draft",
+      "type": "simple",
+      "price": "",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": false,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37272,
+      "name": "Gooser Guide Bushing",
+      "slug": "gooser-guide-bushing",
+      "sku": "054111F",
+      "status": "publish",
+      "type": "simple",
+      "price": "17.75",
+      "regular_price": "19.53",
+      "sale_price": "17.75",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37271,
+      "name": "Gooseneck Riser",
+      "slug": "",
+      "sku": "GSRTT",
+      "status": "draft",
+      "type": "simple",
+      "price": "",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": false,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37270,
+      "name": "Flat Box Wheel",
+      "slug": "flat-box-wheel",
+      "sku": "310051F",
+      "status": "publish",
+      "type": "simple",
+      "price": "6.29",
+      "regular_price": "6.92",
+      "sale_price": "6.29",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37269,
+      "name": "Flat Box Washer",
+      "slug": "flat-box-washer",
+      "sku": "209046",
+      "status": "publish",
+      "type": "simple",
+      "price": "6.47",
+      "regular_price": "7.12",
+      "sale_price": "6.47",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37268,
+      "name": "Flat Box Threaded Washer",
+      "slug": "flat-box-threaded-washer",
+      "sku": "202028",
+      "status": "publish",
+      "type": "simple",
+      "price": "5.35",
+      "regular_price": "5.89",
+      "sale_price": "5.35",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37267,
+      "name": "Filler Tube Assembly",
+      "slug": "filler-tube-assembly-2",
+      "sku": "704040",
+      "status": "publish",
+      "type": "simple",
+      "price": "25.75",
+      "regular_price": "28.33",
+      "sale_price": "25.75",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37266,
+      "name": "Filler Adapter",
+      "slug": "filler-adapter",
+      "sku": "90TT",
+      "status": "publish",
+      "type": "simple",
+      "price": "80.00",
+      "regular_price": "88.00",
+      "sale_price": "80.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37265,
+      "name": "Extrusion Insert for XH-TT",
+      "slug": "extrusion-insert-for-xh-tt",
+      "sku": "883020",
+      "status": "publish",
+      "type": "simple",
+      "price": "44.56",
+      "regular_price": "49.02",
+      "sale_price": "44.56",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37264,
+      "name": "Disengaging Cam",
+      "slug": "disengaging-cam",
+      "sku": "050019",
+      "status": "publish",
+      "type": "simple",
+      "price": "23.69",
+      "regular_price": "26.06",
+      "sale_price": "23.69",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37263,
+      "name": "Cut-Off Spring",
+      "slug": "",
+      "sku": "050132F",
+      "status": "draft",
+      "type": "simple",
+      "price": "",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": false,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37262,
+      "name": "Creaser Connector",
+      "slug": "creaser-connector",
+      "sku": "050249",
+      "status": "publish",
+      "type": "simple",
+      "price": "38.09",
+      "regular_price": "41.90",
+      "sale_price": "38.09",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37261,
+      "name": "Creaser Chain",
+      "slug": "creaser-chain",
+      "sku": "050145",
+      "status": "publish",
+      "type": "simple",
+      "price": "11.51",
+      "regular_price": "12.66",
+      "sale_price": "11.51",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37260,
+      "name": "Control Valve",
+      "slug": "control-valve",
+      "sku": "050058",
+      "status": "publish",
+      "type": "simple",
+      "price": "8.89",
+      "regular_price": "9.78",
+      "sale_price": "8.89",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37259,
+      "name": "Control Tube Wheel",
+      "slug": "control-tube-wheel",
+      "sku": "050413",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.05",
+      "regular_price": "1.16",
+      "sale_price": "1.05",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37258,
+      "name": "Control Tube Flange - Black",
+      "slug": "control-tube-flange-black",
+      "sku": "050410B",
+      "status": "publish",
+      "type": "simple",
+      "price": "21.73",
+      "regular_price": "23.90",
+      "sale_price": "21.73",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37257,
+      "name": "Brake Roller",
+      "slug": "brake-roller",
+      "sku": "050500",
+      "status": "publish",
+      "type": "simple",
+      "price": "22.75",
+      "regular_price": "25.03",
+      "sale_price": "22.75",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37256,
+      "name": "Box Handle Notched Connector Plate",
+      "slug": "box-handle-notched-connector-plate",
+      "sku": "800018F",
+      "status": "publish",
+      "type": "simple",
+      "price": "49.79",
+      "regular_price": "54.77",
+      "sale_price": "49.79",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37255,
+      "name": "8″ x 14″ Tungsten Carbide EIFS Rasp",
+      "slug": "",
+      "sku": "ERASP0814",
+      "status": "draft",
+      "type": "simple",
+      "price": "",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": false,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37254,
+      "name": "7\"X13\" Galvaniz Steel Bucket Scoop",
+      "slug": "",
+      "sku": "SCP001WD",
+      "status": "draft",
+      "type": "simple",
+      "price": "",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": false,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37253,
+      "name": "6″ x 14″ Tungsten Carbide EIFS Rasp",
+      "slug": "6%e2%80%b3-x-14%e2%80%b3-tungsten-carbide-eifs-rasp",
+      "sku": "ERASP0614",
+      "status": "publish",
+      "type": "simple",
+      "price": "90.00",
+      "regular_price": "99.00",
+      "sale_price": "90.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37252,
+      "name": "6″ x 14″ EIFS Vacuum Hand Rasp",
+      "slug": "6%e2%80%b3-x-14%e2%80%b3-eifs-vacuum-hand-rasp",
+      "sku": "EIFSAND0614",
+      "status": "publish",
+      "type": "simple",
+      "price": "219.00",
+      "regular_price": "240.90",
+      "sale_price": "219.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37251,
+      "name": "6′ Aluminum Featheredge",
+      "slug": "6%e2%80%b2-aluminum-featheredge",
+      "sku": "EALFED72",
+      "status": "publish",
+      "type": "simple",
+      "price": "55.00",
+      "regular_price": "60.50",
+      "sale_price": "55.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37250,
+      "name": "6\" x 14\" Tungsten Carbide Claw Rasp",
+      "slug": "6-x-14-tungsten-carbide-claw-rasp",
+      "sku": "ERASPSERRATED0614",
+      "status": "publish",
+      "type": "simple",
+      "price": "118.99",
+      "regular_price": "130.89",
+      "sale_price": "118.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37249,
+      "name": "5′ Aluminum Featheredge",
+      "slug": "5%e2%80%b2-aluminum-featheredge",
+      "sku": "EALFED60",
+      "status": "publish",
+      "type": "simple",
+      "price": "45.00",
+      "regular_price": "49.50",
+      "sale_price": "45.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37248,
+      "name": "4″ x 14″ Tungsten Carbide EIFS Rasp",
+      "slug": "4%e2%80%b3-x-14%e2%80%b3-tungsten-carbide-eifs-rasp",
+      "sku": "ERASP0414",
+      "status": "publish",
+      "type": "simple",
+      "price": "74.00",
+      "regular_price": "81.40",
+      "sale_price": "74.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37247,
+      "name": "4″ x 14″ Tungsten Carbide EIFS Claw Rasp",
+      "slug": "4%e2%80%b3-x-14%e2%80%b3-tungsten-carbide-eifs-claw-rasp",
+      "sku": "ERASPSERRATED0414",
+      "status": "publish",
+      "type": "simple",
+      "price": "83.00",
+      "regular_price": "91.30",
+      "sale_price": "83.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37246,
+      "name": "4′ Aluminum Featheredge",
+      "slug": "4%e2%80%b2-aluminum-featheredge",
+      "sku": "EALFED48",
+      "status": "publish",
+      "type": "simple",
+      "price": "35.00",
+      "regular_price": "38.50",
+      "sale_price": "35.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37245,
+      "name": "2″ x 14″ Tungsten Carbide Rasp",
+      "slug": "2%e2%80%b3-x-14%e2%80%b3-tungsten-carbide-rasp",
+      "sku": "ERASP0214",
+      "status": "publish",
+      "type": "simple",
+      "price": "58.00",
+      "regular_price": "63.80",
+      "sale_price": "58.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37244,
+      "name": "2\" Pressure Plate Assembly w/ New Style Tab",
+      "slug": "2-pressure-plate-assembly-w-new-style-tab",
+      "sku": "634028",
+      "status": "publish",
+      "type": "simple",
+      "price": "212.89",
+      "regular_price": "234.18",
+      "sale_price": "212.89",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37243,
+      "name": "12\" Spacer Rod",
+      "slug": "12-spacer-rod",
+      "sku": "310071",
+      "status": "publish",
+      "type": "simple",
+      "price": "23.95",
+      "regular_price": "26.35",
+      "sale_price": "23.95",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37242,
+      "name": "12\" Pressure Plate (Gold)",
+      "slug": "12-pressure-plate-gold",
+      "sku": "306027G",
+      "status": "publish",
+      "type": "simple",
+      "price": "108.99",
+      "regular_price": "119.89",
+      "sale_price": "108.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37241,
+      "name": "10\" Gold Pressure Plate",
+      "slug": "10-gold-pressure-plate",
+      "sku": "256027G",
+      "status": "publish",
+      "type": "simple",
+      "price": "105.99",
+      "regular_price": "116.59",
+      "sale_price": "105.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37240,
+      "name": "10\" Clamp Assembly",
+      "slug": "10-clamp-assembly",
+      "sku": "254005",
+      "status": "publish",
+      "type": "simple",
+      "price": "26.86",
+      "regular_price": "29.55",
+      "sale_price": "26.86",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37239,
+      "name": "Automatic Taper Replacement Needle Holder Lock",
+      "slug": "automatic-taper-replacement-needle-holder-lock",
+      "sku": "050027",
+      "status": "publish",
+      "type": "simple",
+      "price": "6.47",
+      "regular_price": "7.12",
+      "sale_price": "6.47",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37238,
+      "name": "Taper Cable Repair Tool",
+      "slug": "taper-cable-repair-tool",
+      "sku": "RTTCTT",
+      "status": "publish",
+      "type": "simple",
+      "price": "16.60",
+      "regular_price": "18.26",
+      "sale_price": "16.60",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37237,
+      "name": "Tape Tech Part 411003",
+      "slug": "",
+      "sku": "411003",
+      "status": "draft",
+      "type": "simple",
+      "price": "",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": false,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37236,
+      "name": "Automatic Taper Locking Roller Assembly Brake",
+      "slug": "automatic-taper-locking-roller-assembly-brake",
+      "sku": "055007",
+      "status": "publish",
+      "type": "simple",
+      "price": "13.99",
+      "regular_price": "15.39",
+      "sale_price": "13.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37235,
+      "name": "Tape Runner Assembly",
+      "slug": "tape-runner-assembly-2",
+      "sku": "054104",
+      "status": "publish",
+      "type": "simple",
+      "price": "35.49",
+      "regular_price": "39.04",
+      "sale_price": "35.49",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37234,
+      "name": "Tape Runner Assembly",
+      "slug": "tape-runner-assembly",
+      "sku": "054075",
+      "status": "publish",
+      "type": "simple",
+      "price": "35.49",
+      "regular_price": "39.04",
+      "sale_price": "35.49",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37233,
+      "name": "Stopnut 3-48 Hex., Nyloc SST",
+      "slug": "stopnut-3-48-hex-nyloc-sst",
+      "sku": "059060",
+      "status": "publish",
+      "type": "simple",
+      "price": "0.99",
+      "regular_price": "1.09",
+      "sale_price": "0.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37232,
+      "name": "Stainless Steel Cone",
+      "slug": "stainless-steel-cone",
+      "sku": "506009",
+      "status": "publish",
+      "type": "simple",
+      "price": "99.99",
+      "regular_price": "109.99",
+      "sale_price": "99.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37231,
+      "name": "Sprocket Driver",
+      "slug": "sprocket-driver",
+      "sku": "052125",
+      "status": "publish",
+      "type": "simple",
+      "price": "13.80",
+      "regular_price": "15.18",
+      "sale_price": "13.80",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37230,
+      "name": "Sprocket Bushing [6]",
+      "slug": "",
+      "sku": "0521496",
+      "status": "draft",
+      "type": "simple",
+      "price": "",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": false,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37229,
+      "name": "Spring, Nail Spotter",
+      "slug": "spring-nail-spotter",
+      "sku": "632026",
+      "status": "publish",
+      "type": "simple",
+      "price": "6.49",
+      "regular_price": "7.14",
+      "sale_price": "6.49",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37228,
+      "name": "Spring Anchor",
+      "slug": "spring-anchor",
+      "sku": "202020",
+      "status": "publish",
+      "type": "simple",
+      "price": "7.49",
+      "regular_price": "8.24",
+      "sale_price": "7.49",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37227,
+      "name": "Spring",
+      "slug": "spring",
+      "sku": "219091",
+      "status": "publish",
+      "type": "simple",
+      "price": "8.19",
+      "regular_price": "9.01",
+      "sale_price": "8.19",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37226,
+      "name": "Spacer Rod",
+      "slug": "spacer-rod",
+      "sku": "050152F",
+      "status": "publish",
+      "type": "simple",
+      "price": "18.49",
+      "regular_price": "20.34",
+      "sale_price": "18.49",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37225,
+      "name": "Spacer Bar",
+      "slug": "spacer-bar",
+      "sku": "050023F",
+      "status": "publish",
+      "type": "simple",
+      "price": "6.04",
+      "regular_price": "6.64",
+      "sale_price": "6.04",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37224,
+      "name": "Side Plate- Stainless Steel",
+      "slug": "side-plate-stainless-steel",
+      "sku": "051105",
+      "status": "publish",
+      "type": "simple",
+      "price": "50.89",
+      "regular_price": "55.98",
+      "sale_price": "50.89",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37223,
+      "name": "Side Plate",
+      "slug": "side-plate-3",
+      "sku": "251025G",
+      "status": "publish",
+      "type": "simple",
+      "price": "58.87",
+      "regular_price": "64.76",
+      "sale_price": "58.87",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37222,
+      "name": "Side Plate",
+      "slug": "side-plate-2",
+      "sku": "251023G",
+      "status": "publish",
+      "type": "simple",
+      "price": "58.87",
+      "regular_price": "64.76",
+      "sale_price": "58.87",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37221,
+      "name": "Shoulder Screw",
+      "slug": "shoulder-screw-2",
+      "sku": "210059",
+      "status": "publish",
+      "type": "simple",
+      "price": "11.75",
+      "regular_price": "12.93",
+      "sale_price": "11.75",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37220,
+      "name": "Shoulder Screw",
+      "slug": "shoulder-screw",
+      "sku": "202036",
+      "status": "publish",
+      "type": "simple",
+      "price": "5.99",
+      "regular_price": "6.59",
+      "sale_price": "5.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37219,
+      "name": "Short Creaser Assembly",
+      "slug": "short-creaser-assembly",
+      "sku": "054096F",
+      "status": "publish",
+      "type": "simple",
+      "price": "13.87",
+      "regular_price": "15.26",
+      "sale_price": "13.87",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37218,
+      "name": "Shim, Side Plate",
+      "slug": "shim-side-plate",
+      "sku": "059098",
+      "status": "publish",
+      "type": "simple",
+      "price": "5.89",
+      "regular_price": "6.48",
+      "sale_price": "5.89",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37217,
+      "name": "Shaft Drive Assembly - Includes Sprocket",
+      "slug": "shaft-drive-assembly-includes-sprocket",
+      "sku": "054110F",
+      "status": "publish",
+      "type": "simple",
+      "price": "49.95",
+      "regular_price": "54.95",
+      "sale_price": "49.95",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37216,
+      "name": "Seal Block",
+      "slug": "seal-block",
+      "sku": "350033F",
+      "status": "publish",
+      "type": "simple",
+      "price": "55.07",
+      "regular_price": "60.58",
+      "sale_price": "55.07",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37215,
+      "name": "Screw Self Tap #8 x5/16\"",
+      "slug": "screw-self-tap-8-x5-16",
+      "sku": "059117",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.17",
+      "regular_price": "1.29",
+      "sale_price": "1.17",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37214,
+      "name": "Screw 6-32 X 5/8 Fl.",
+      "slug": "screw-6-32-x-5-8-fl",
+      "sku": "059029",
+      "status": "publish",
+      "type": "simple",
+      "price": "0.99",
+      "regular_price": "1.09",
+      "sale_price": "0.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37213,
+      "name": "Screw 6-32 X 5/16 Rd.",
+      "slug": "screw-6-32-x-5-16-rd",
+      "sku": "059013",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.49",
+      "regular_price": "1.64",
+      "sale_price": "1.49",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37212,
+      "name": "Screw 5-40 X 3/4 RD Head SST",
+      "slug": "screw-5-40-x-3-4-rd-head-sst",
+      "sku": "059201",
+      "status": "publish",
+      "type": "simple",
+      "price": "6.25",
+      "regular_price": "6.88",
+      "sale_price": "6.25",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37211,
+      "name": "Quick-Connect Adapter",
+      "slug": "",
+      "sku": "QCATT",
+      "status": "draft",
+      "type": "simple",
+      "price": "",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": false,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37210,
+      "name": "Push Rod Assembly",
+      "slug": "push-rod-assembly",
+      "sku": "054032F",
+      "status": "publish",
+      "type": "simple",
+      "price": "51.44",
+      "regular_price": "56.58",
+      "sale_price": "51.44",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37209,
+      "name": "Power Assist Hook",
+      "slug": "power-assist-hook",
+      "sku": "212086",
+      "status": "publish",
+      "type": "simple",
+      "price": "38.52",
+      "regular_price": "42.37",
+      "sale_price": "38.52",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37208,
+      "name": "TapeTech Plunger Stop Locking Strap",
+      "slug": "plunger-stop-locking-strap",
+      "sku": "052403",
+      "status": "publish",
+      "type": "simple",
+      "price": "17.32",
+      "regular_price": "19.05",
+      "sale_price": "17.32",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37207,
+      "name": "PIVOTBEARING",
+      "slug": "pivotbearing",
+      "sku": "502006",
+      "status": "publish",
+      "type": "simple",
+      "price": "9.13",
+      "regular_price": "10.04",
+      "sale_price": "9.13",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37206,
+      "name": "Piston Cup",
+      "slug": "piston-cup-2",
+      "sku": "720009",
+      "status": "publish",
+      "type": "simple",
+      "price": "13.95",
+      "regular_price": "15.35",
+      "sale_price": "13.95",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37205,
+      "name": "Outside Tension Spring",
+      "slug": "outside-tension-spring",
+      "sku": "480005",
+      "status": "publish",
+      "type": "simple",
+      "price": "11.99",
+      "regular_price": "13.19",
+      "sale_price": "11.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37204,
+      "name": "O-Ring, Buna, 2-230",
+      "slug": "o-ring-buna-2-230",
+      "sku": "149032",
+      "status": "publish",
+      "type": "simple",
+      "price": "2.97",
+      "regular_price": "3.27",
+      "sale_price": "2.97",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37203,
+      "name": "O Ring 568-006 Buna",
+      "slug": "o-ring-568-006-buna",
+      "sku": "059040",
+      "status": "publish",
+      "type": "simple",
+      "price": "0.99",
+      "regular_price": "1.09",
+      "sale_price": "0.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37202,
+      "name": "Nylon Washer",
+      "slug": "nylon-washer",
+      "sku": "159023",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.67",
+      "regular_price": "1.84",
+      "sale_price": "1.67",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37201,
+      "name": "Nylon Spacer",
+      "slug": "nylon-spacer",
+      "sku": "889055",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.19",
+      "regular_price": "1.31",
+      "sale_price": "1.19",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37200,
+      "name": "Nylon Bushing #6",
+      "slug": "nylon-bushing-6",
+      "sku": "149028",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.34",
+      "regular_price": "1.47",
+      "sale_price": "1.34",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37199,
+      "name": "Nyliner Type 6",
+      "slug": "nyliner-type-6",
+      "sku": "179009",
+      "status": "publish",
+      "type": "simple",
+      "price": "2.45",
+      "regular_price": "2.70",
+      "sale_price": "2.45",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37198,
+      "name": "New Wiper One Piece For 10\" Flat Box",
+      "slug": "new-wiper-one-piece-for-10-flat-box",
+      "sku": "250026F",
+      "status": "publish",
+      "type": "simple",
+      "price": "38.69",
+      "regular_price": "42.56",
+      "sale_price": "38.69",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37197,
+      "name": "MudRunner Main Tube",
+      "slug": "mudrunner-main-tube",
+      "sku": "140002C",
+      "status": "publish",
+      "type": "simple",
+      "price": "275.99",
+      "regular_price": "303.59",
+      "sale_price": "275.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37196,
+      "name": "Long Nut",
+      "slug": "long-nut",
+      "sku": "159026",
+      "status": "publish",
+      "type": "simple",
+      "price": "3.53",
+      "regular_price": "3.88",
+      "sale_price": "3.53",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37195,
+      "name": "Long Creaser Assembly",
+      "slug": "long-creaser-assembly",
+      "sku": "054095F",
+      "status": "publish",
+      "type": "simple",
+      "price": "24.29",
+      "regular_price": "26.72",
+      "sale_price": "24.29",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37194,
+      "name": "Locking Pin",
+      "slug": "locking-pin",
+      "sku": "882013",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.09",
+      "regular_price": "1.20",
+      "sale_price": "1.09",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37193,
+      "name": "Lock Clip",
+      "slug": "lock-clip",
+      "sku": "709046",
+      "status": "publish",
+      "type": "simple",
+      "price": "9.99",
+      "regular_price": "10.99",
+      "sale_price": "9.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37192,
+      "name": "Lock Block",
+      "slug": "lock-block",
+      "sku": "880053",
+      "status": "publish",
+      "type": "simple",
+      "price": "17.64",
+      "regular_price": "19.40",
+      "sale_price": "17.64",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37191,
+      "name": "Left Chain Support",
+      "slug": "left-chain-support",
+      "sku": "050141",
+      "status": "publish",
+      "type": "simple",
+      "price": "18.39",
+      "regular_price": "20.23",
+      "sale_price": "18.39",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37190,
+      "name": "Key Ring",
+      "slug": "key-ring",
+      "sku": "059067",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.35",
+      "regular_price": "1.49",
+      "sale_price": "1.35",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37189,
+      "name": "Keeper Yoke",
+      "slug": "keeper-yoke",
+      "sku": "052404B",
+      "status": "publish",
+      "type": "simple",
+      "price": "27.24",
+      "regular_price": "29.96",
+      "sale_price": "27.24",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37188,
+      "name": "Keeper Axle - Black",
+      "slug": "keeper-axle-black",
+      "sku": "050405B",
+      "status": "publish",
+      "type": "simple",
+      "price": "15.75",
+      "regular_price": "17.33",
+      "sale_price": "15.75",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37187,
+      "name": "Inside Tension Spring",
+      "slug": "inside-tension-spring",
+      "sku": "480021",
+      "status": "publish",
+      "type": "simple",
+      "price": "7.62",
+      "regular_price": "8.38",
+      "sale_price": "7.62",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37186,
+      "name": "Insert",
+      "slug": "insert",
+      "sku": "059044",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.79",
+      "regular_price": "1.97",
+      "sale_price": "1.79",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37185,
+      "name": "Inner Roller",
+      "slug": "inner-roller",
+      "sku": "151011",
+      "status": "publish",
+      "type": "simple",
+      "price": "12.60",
+      "regular_price": "13.86",
+      "sale_price": "12.60",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37184,
+      "name": "Hing Assy., Universal With Serial Number",
+      "slug": "hing-assy-universal-with-serial-number",
+      "sku": "808015F",
+      "status": "publish",
+      "type": "simple",
+      "price": "57.09",
+      "regular_price": "62.80",
+      "sale_price": "57.09",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37183,
+      "name": "Hex Head Nut - 5/16\" X 24 - 6 Pack",
+      "slug": "hex-head-nut-5-16-x-24-6-pack",
+      "sku": "709007",
+      "status": "publish",
+      "type": "simple",
+      "price": "0.99",
+      "regular_price": "1.09",
+      "sale_price": "0.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37182,
+      "name": "Hex Head Cup Bolt 1/4-20X3 /4\"",
+      "slug": "hex-head-cup-bolt-1-4-20x3-4",
+      "sku": "050205",
+      "status": "publish",
+      "type": "simple",
+      "price": "6.75",
+      "regular_price": "7.43",
+      "sale_price": "6.75",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37181,
+      "name": "Grip Adjuster Spring",
+      "slug": "grip-adjuster-spring",
+      "sku": "819038",
+      "status": "publish",
+      "type": "simple",
+      "price": "3.47",
+      "regular_price": "3.82",
+      "sale_price": "3.47",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37180,
+      "name": "Gooser Assembly",
+      "slug": "gooser-assembly",
+      "sku": "054028",
+      "status": "publish",
+      "type": "simple",
+      "price": "16.75",
+      "regular_price": "18.43",
+      "sale_price": "16.75",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37179,
+      "name": "Gooseneck Spacer",
+      "slug": "gooseneck-spacer",
+      "sku": "861014",
+      "status": "publish",
+      "type": "simple",
+      "price": "5.23",
+      "regular_price": "5.75",
+      "sale_price": "5.23",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37178,
+      "name": "Gooseneck Cleaning Brush",
+      "slug": "gooseneck-cleaning-brush",
+      "sku": "857355",
+      "status": "publish",
+      "type": "simple",
+      "price": "35.29",
+      "regular_price": "38.82",
+      "sale_price": "35.29",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37177,
+      "name": "Gland",
+      "slug": "gland",
+      "sku": "700004F",
+      "status": "publish",
+      "type": "simple",
+      "price": "30.00",
+      "regular_price": "33.00",
+      "sale_price": "30.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37176,
+      "name": "Foot Valve, Universal",
+      "slug": "foot-valve-universal",
+      "sku": "762011",
+      "status": "publish",
+      "type": "simple",
+      "price": "14.09",
+      "regular_price": "15.50",
+      "sale_price": "14.09",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37175,
+      "name": "Flat Box Nyliner Bearing",
+      "slug": "flat-box-nyliner-bearing",
+      "sku": "209047",
+      "status": "publish",
+      "type": "simple",
+      "price": "2.87",
+      "regular_price": "3.16",
+      "sale_price": "2.87",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37174,
+      "name": "Finishing Box Shoulder Screw",
+      "slug": "finishing-box-shoulder-screw",
+      "sku": "200052F",
+      "status": "publish",
+      "type": "simple",
+      "price": "6.39",
+      "regular_price": "7.03",
+      "sale_price": "6.39",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37173,
+      "name": "Filler Tube Assembly",
+      "slug": "filler-tube-assembly",
+      "sku": "054059F",
+      "status": "publish",
+      "type": "simple",
+      "price": "37.49",
+      "regular_price": "41.24",
+      "sale_price": "37.49",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37172,
+      "name": "External Retaining Ring",
+      "slug": "external-retaining-ring",
+      "sku": "159024",
+      "status": "publish",
+      "type": "simple",
+      "price": "3.39",
+      "regular_price": "3.73",
+      "sale_price": "3.39",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37171,
+      "name": "Driver Shaft",
+      "slug": "driver-shaft-2",
+      "sku": "052121F",
+      "status": "publish",
+      "type": "simple",
+      "price": "38.43",
+      "regular_price": "42.27",
+      "sale_price": "38.43",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37170,
+      "name": "Driver Shaft",
+      "slug": "driver-shaft",
+      "sku": "050110F",
+      "status": "publish",
+      "type": "simple",
+      "price": "25.59",
+      "regular_price": "28.15",
+      "sale_price": "25.59",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37169,
+      "name": "Drive Dog Holder Pin",
+      "slug": "drive-dog-holder-pin",
+      "sku": "059119",
+      "status": "publish",
+      "type": "simple",
+      "price": "0.99",
+      "regular_price": "1.09",
+      "sale_price": "0.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37168,
+      "name": "Drive Dog Holder Assembly",
+      "slug": "drive-dog-holder-assembly",
+      "sku": "054118F",
+      "status": "publish",
+      "type": "simple",
+      "price": "31.20",
+      "regular_price": "34.32",
+      "sale_price": "31.20",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37167,
+      "name": "Drive Dog Assembly",
+      "slug": "drive-dog-assembly",
+      "sku": "054116F",
+      "status": "publish",
+      "type": "simple",
+      "price": "23.25",
+      "regular_price": "25.58",
+      "sale_price": "23.25",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37166,
+      "name": "Disengaging Rod Bearing",
+      "slug": "disengaging-rod-bearing",
+      "sku": "050041F",
+      "status": "publish",
+      "type": "simple",
+      "price": "39.59",
+      "regular_price": "43.55",
+      "sale_price": "39.59",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37165,
+      "name": "Disengaging Rod",
+      "slug": "disengaging-rod",
+      "sku": "050034F",
+      "status": "publish",
+      "type": "simple",
+      "price": "14.49",
+      "regular_price": "15.94",
+      "sale_price": "14.49",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37164,
+      "name": "Discharge Tube",
+      "slug": "discharge-tube",
+      "sku": "722039",
+      "status": "publish",
+      "type": "simple",
+      "price": "55.50",
+      "regular_price": "61.05",
+      "sale_price": "55.50",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37163,
+      "name": "Cutter Chain",
+      "slug": "cutter-chain",
+      "sku": "056142F",
+      "status": "publish",
+      "type": "simple",
+      "price": "49.45",
+      "regular_price": "54.40",
+      "sale_price": "49.45",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37162,
+      "name": "Cutter Block Tube",
+      "slug": "cutter-block-tube",
+      "sku": "050113F",
+      "status": "publish",
+      "type": "simple",
+      "price": "13.39",
+      "regular_price": "14.73",
+      "sale_price": "13.39",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37161,
+      "name": "Cutter Block Pin",
+      "slug": "cutter-block-pin",
+      "sku": "059129",
+      "status": "publish",
+      "type": "simple",
+      "price": "0.99",
+      "regular_price": "1.09",
+      "sale_price": "0.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37160,
+      "name": "Cut Off Cover",
+      "slug": "cut-off-cover",
+      "sku": "050063",
+      "status": "publish",
+      "type": "simple",
+      "price": "28.80",
+      "regular_price": "31.68",
+      "sale_price": "28.80",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37159,
+      "name": "Cup Washer",
+      "slug": "cup-washer",
+      "sku": "050204",
+      "status": "publish",
+      "type": "simple",
+      "price": "13.35",
+      "regular_price": "14.69",
+      "sale_price": "13.35",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37158,
+      "name": "Coupling Pin (Repair Only Box Handles)",
+      "slug": "coupling-pin-repair-only-box-handles",
+      "sku": "801009",
+      "status": "publish",
+      "type": "simple",
+      "price": "10.69",
+      "regular_price": "11.76",
+      "sale_price": "10.69",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37157,
+      "name": "Coupler",
+      "slug": "coupler",
+      "sku": "190034",
+      "status": "publish",
+      "type": "simple",
+      "price": "18.99",
+      "regular_price": "20.89",
+      "sale_price": "18.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37156,
+      "name": "Connector Plate, Notched",
+      "slug": "connector-plate-notched",
+      "sku": "811018",
+      "status": "publish",
+      "type": "simple",
+      "price": "47.39",
+      "regular_price": "52.13",
+      "sale_price": "47.39",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37155,
+      "name": "Connecting Rod",
+      "slug": "connecting-rod-2",
+      "sku": "880038",
+      "status": "publish",
+      "type": "simple",
+      "price": "36.19",
+      "regular_price": "39.81",
+      "sale_price": "36.19",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37154,
+      "name": "Conical Spring",
+      "slug": "conical-spring",
+      "sku": "889017",
+      "status": "publish",
+      "type": "simple",
+      "price": "3.34",
+      "regular_price": "3.67",
+      "sale_price": "3.34",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37153,
+      "name": "Compression Spring",
+      "slug": "compression-spring",
+      "sku": "880028",
+      "status": "publish",
+      "type": "simple",
+      "price": "4.67",
+      "regular_price": "5.14",
+      "sale_price": "4.67",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37152,
+      "name": "Cleaning Nozzle",
+      "slug": "",
+      "sku": "CNTT",
+      "status": "draft",
+      "type": "simple",
+      "price": "",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": false,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37151,
+      "name": "Chain Roller Bushing",
+      "slug": "chain-roller-bushing",
+      "sku": "050128F",
+      "status": "publish",
+      "type": "simple",
+      "price": "11.22",
+      "regular_price": "12.34",
+      "sale_price": "11.22",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37150,
+      "name": "Center Clip (Short)",
+      "slug": "center-clip-short",
+      "sku": "402017F",
+      "status": "publish",
+      "type": "simple",
+      "price": "3.22",
+      "regular_price": "3.54",
+      "sale_price": "3.22",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37149,
+      "name": "CAM",
+      "slug": "cam-2",
+      "sku": "050123",
+      "status": "publish",
+      "type": "simple",
+      "price": "15.39",
+      "regular_price": "16.93",
+      "sale_price": "15.39",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37148,
+      "name": "Cable Drum",
+      "slug": "cable-drum",
+      "sku": "050083F",
+      "status": "publish",
+      "type": "simple",
+      "price": "53.25",
+      "regular_price": "58.58",
+      "sale_price": "53.25",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37147,
+      "name": "Bushing Head",
+      "slug": "bushing-head",
+      "sku": "050086F",
+      "status": "publish",
+      "type": "simple",
+      "price": "11.39",
+      "regular_price": "12.53",
+      "sale_price": "11.39",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37146,
+      "name": "Brake Spring Mount",
+      "slug": "brake-spring-mount",
+      "sku": "052576",
+      "status": "publish",
+      "type": "simple",
+      "price": "17.99",
+      "regular_price": "19.79",
+      "sale_price": "17.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37145,
+      "name": "Brake Adjuster",
+      "slug": "brake-adjuster",
+      "sku": "052150",
+      "status": "publish",
+      "type": "simple",
+      "price": "9.69",
+      "regular_price": "10.66",
+      "sale_price": "9.69",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37144,
+      "name": "Box Wheel, side guide",
+      "slug": "box-wheel-side-guide",
+      "sku": "213051",
+      "status": "publish",
+      "type": "simple",
+      "price": "39.99",
+      "regular_price": "43.99",
+      "sale_price": "39.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37143,
+      "name": "Box Screw",
+      "slug": "box-screw",
+      "sku": "209050",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.24",
+      "regular_price": "1.36",
+      "sale_price": "1.24",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37142,
+      "name": "Block",
+      "slug": "block",
+      "sku": "190002",
+      "status": "publish",
+      "type": "simple",
+      "price": "16.30",
+      "regular_price": "17.93",
+      "sale_price": "16.30",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37141,
+      "name": "Bearing Bracket",
+      "slug": "bearing-bracket",
+      "sku": "050154",
+      "status": "publish",
+      "type": "simple",
+      "price": "3.79",
+      "regular_price": "4.17",
+      "sale_price": "3.79",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37140,
+      "name": "Bearing",
+      "slug": "bearing-2",
+      "sku": "502007",
+      "status": "publish",
+      "type": "simple",
+      "price": "3.58",
+      "regular_price": "3.94",
+      "sale_price": "3.58",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37139,
+      "name": "Ball Retainer",
+      "slug": "ball-retainer",
+      "sku": "402012",
+      "status": "publish",
+      "type": "simple",
+      "price": "25.22",
+      "regular_price": "27.74",
+      "sale_price": "25.22",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37138,
+      "name": "Ball Coupling",
+      "slug": "ball-coupling-2",
+      "sku": "920003",
+      "status": "publish",
+      "type": "simple",
+      "price": "23.02",
+      "regular_price": "25.32",
+      "sale_price": "23.02",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37137,
+      "name": "Ball Coupling",
+      "slug": "ball-coupling",
+      "sku": "402033",
+      "status": "publish",
+      "type": "simple",
+      "price": "22.19",
+      "regular_price": "24.41",
+      "sale_price": "22.19",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37136,
+      "name": "Axle, Drive Dog",
+      "slug": "axle-drive-dog",
+      "sku": "059120",
+      "status": "publish",
+      "type": "simple",
+      "price": "0.99",
+      "regular_price": "1.09",
+      "sale_price": "0.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37135,
+      "name": "Axle Creaser Wheel",
+      "slug": "axle-creaser-wheel",
+      "sku": "050070F",
+      "status": "publish",
+      "type": "simple",
+      "price": "9.39",
+      "regular_price": "10.33",
+      "sale_price": "9.39",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37134,
+      "name": "Automatic Taper Valve",
+      "slug": "automatic-taper-valve",
+      "sku": "050064F",
+      "status": "publish",
+      "type": "simple",
+      "price": "16.09",
+      "regular_price": "17.70",
+      "sale_price": "16.09",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37133,
+      "name": "Anvil",
+      "slug": "anvil",
+      "sku": "050043F",
+      "status": "publish",
+      "type": "simple",
+      "price": "21.69",
+      "regular_price": "23.86",
+      "sale_price": "21.69",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37132,
+      "name": "Acutator Clip Pin",
+      "slug": "acutator-clip-pin",
+      "sku": "882012",
+      "status": "publish",
+      "type": "simple",
+      "price": "11.35",
+      "regular_price": "12.49",
+      "sale_price": "11.35",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37131,
+      "name": "8-32\" x 1-1/2\" Round Head Screw SST",
+      "slug": "8-32-x-1-1-2-round-head-screw-sst",
+      "sku": "059092",
+      "status": "publish",
+      "type": "simple",
+      "price": "0.98",
+      "regular_price": "1.08",
+      "sale_price": "0.98",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37130,
+      "name": "72\" Connector Assembly",
+      "slug": "72-connector-assembly",
+      "sku": "804272",
+      "status": "publish",
+      "type": "simple",
+      "price": "121.08",
+      "regular_price": "133.19",
+      "sale_price": "121.08",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37129,
+      "name": "7\" Wiper For Power Assist ECH/TTEC Boxes",
+      "slug": "7-wiper-for-power-assist-ech-ttec-boxes",
+      "sku": "210024F",
+      "status": "publish",
+      "type": "simple",
+      "price": "42.89",
+      "regular_price": "47.18",
+      "sale_price": "42.89",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37128,
+      "name": "7\" Pivot Pressure Plate",
+      "slug": "7-pivot-pressure-plate",
+      "sku": "502005F",
+      "status": "publish",
+      "type": "simple",
+      "price": "48.74",
+      "regular_price": "53.61",
+      "sale_price": "48.74",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37127,
+      "name": "7 in Wiper",
+      "slug": "7-in-wiper",
+      "sku": "500028",
+      "status": "publish",
+      "type": "simple",
+      "price": "21.50",
+      "regular_price": "23.65",
+      "sale_price": "21.50",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37126,
+      "name": "7 & 10 Inch Crown Spring",
+      "slug": "7-10-inch-crown-spring",
+      "sku": "203010",
+      "status": "publish",
+      "type": "simple",
+      "price": "9.49",
+      "regular_price": "10.44",
+      "sale_price": "9.49",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37125,
+      "name": "6-32 x 1/4 Pan Head Screw",
+      "slug": "6-32-x-1-4-pan-head-screw",
+      "sku": "889035",
+      "status": "publish",
+      "type": "simple",
+      "price": "0.99",
+      "regular_price": "1.09",
+      "sale_price": "0.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37124,
+      "name": "6-32 X 1/2\" Fillister Head Sst Screw",
+      "slug": "6-32-x-1-2-fillister-head-sst-screw",
+      "sku": "059091",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.55",
+      "regular_price": "1.71",
+      "sale_price": "1.55",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37123,
+      "name": "6-32 Brass Nut",
+      "slug": "6-32-brass-nut",
+      "sku": "209058",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.28",
+      "regular_price": "1.41",
+      "sale_price": "1.28",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37122,
+      "name": "54 in Connector Assembly",
+      "slug": "54-in-connector-assembly",
+      "sku": "804254",
+      "status": "publish",
+      "type": "simple",
+      "price": "102.31",
+      "regular_price": "112.54",
+      "sale_price": "102.31",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37121,
+      "name": "5/16-24 X 1-7/16 Stud",
+      "slug": "5-16-24-x-1-7-16-stud",
+      "sku": "700036",
+      "status": "publish",
+      "type": "simple",
+      "price": "23.21",
+      "regular_price": "25.53",
+      "sale_price": "23.21",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37120,
+      "name": "4800 Spring Retainer",
+      "slug": "4800-spring-retainer",
+      "sku": "402002F",
+      "status": "publish",
+      "type": "simple",
+      "price": "22.10",
+      "regular_price": "24.31",
+      "sale_price": "22.10",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37119,
+      "name": "4040 Wear Pad",
+      "slug": "4040-wear-pad",
+      "sku": "480002F",
+      "status": "publish",
+      "type": "simple",
+      "price": "17.37",
+      "regular_price": "19.11",
+      "sale_price": "17.37",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37118,
+      "name": "4-40 X 3/8\" Fillister Head Sst Screw +",
+      "slug": "4-40-x-3-8-fillister-head-sst-screw",
+      "sku": "059161",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.46",
+      "regular_price": "1.61",
+      "sale_price": "1.46",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37117,
+      "name": "4-40 X 3/8\" BIND HEADSST SCREW",
+      "slug": "4-40-x-3-8-bind-headsst-screw",
+      "sku": "059217",
+      "status": "publish",
+      "type": "simple",
+      "price": "0.96",
+      "regular_price": "1.06",
+      "sale_price": "0.96",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37116,
+      "name": "4-40 X 3/16 Fillisterhead Screw",
+      "slug": "4-40-x-3-16-fillisterhead-screw",
+      "sku": "889030",
+      "status": "publish",
+      "type": "simple",
+      "price": "0.99",
+      "regular_price": "1.09",
+      "sale_price": "0.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37115,
+      "name": "4-40 X 1\" Bind Head Screw",
+      "slug": "4-40-x-1-bind-head-screw",
+      "sku": "219092",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.09",
+      "regular_price": "1.20",
+      "sale_price": "1.09",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37114,
+      "name": "4-40 Hex S.S. Nut",
+      "slug": "4-40-hex-s-s-nut",
+      "sku": "059005",
+      "status": "publish",
+      "type": "simple",
+      "price": "0.99",
+      "regular_price": "1.09",
+      "sale_price": "0.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37113,
+      "name": "34\" Connector Assembly",
+      "slug": "34-connector-assembly",
+      "sku": "804234",
+      "status": "publish",
+      "type": "simple",
+      "price": "79.44",
+      "regular_price": "87.38",
+      "sale_price": "79.44",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37112,
+      "name": "3/4 in x 5/16-18 Dog Point Thumbscrew",
+      "slug": "3-4-in-x-5-16-18-dog-point-thumbscrew",
+      "sku": "809011",
+      "status": "publish",
+      "type": "simple",
+      "price": "14.74",
+      "regular_price": "16.21",
+      "sale_price": "14.74",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37111,
+      "name": "3\" Wiper For EZ Clean Nailspotter",
+      "slug": "3-wiper-for-ez-clean-nailspotter",
+      "sku": "681015",
+      "status": "publish",
+      "type": "simple",
+      "price": "75.99",
+      "regular_price": "83.59",
+      "sale_price": "75.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37110,
+      "name": "3\" Easy Roll Head Casting",
+      "slug": "3-easy-roll-head-casting",
+      "sku": "486001F",
+      "status": "publish",
+      "type": "simple",
+      "price": "201.15",
+      "regular_price": "221.27",
+      "sale_price": "201.15",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37109,
+      "name": "12\" Viton Wiper",
+      "slug": "12-viton-wiper",
+      "sku": "310024F",
+      "status": "publish",
+      "type": "simple",
+      "price": "62.07",
+      "regular_price": "68.28",
+      "sale_price": "62.07",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37108,
+      "name": "12\" Tie Rod",
+      "slug": "12-tie-rod",
+      "sku": "300040F",
+      "status": "publish",
+      "type": "simple",
+      "price": "51.15",
+      "regular_price": "56.27",
+      "sale_price": "51.15",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37107,
+      "name": "12\" Shim",
+      "slug": "12-shim",
+      "sku": "300009",
+      "status": "publish",
+      "type": "simple",
+      "price": "14.57",
+      "regular_price": "16.03",
+      "sale_price": "14.57",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37106,
+      "name": "12\" SEAL",
+      "slug": "12-seal",
+      "sku": "310096",
+      "status": "publish",
+      "type": "simple",
+      "price": "42.59",
+      "regular_price": "46.85",
+      "sale_price": "42.59",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37105,
+      "name": "12 in Flat Box Wiper",
+      "slug": "12-in-flat-box-wiper",
+      "sku": "300026F",
+      "status": "publish",
+      "type": "simple",
+      "price": "39.99",
+      "regular_price": "43.99",
+      "sale_price": "39.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37104,
+      "name": "10-32 X 1/2\" Bind Head Screw +",
+      "slug": "10-32-x-1-2-bind-head-screw",
+      "sku": "509008",
+      "status": "publish",
+      "type": "simple",
+      "price": "1.04",
+      "regular_price": "1.14",
+      "sale_price": "1.04",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37103,
+      "name": "10\" Wiper",
+      "slug": "10-wiper",
+      "sku": "260024F",
+      "status": "publish",
+      "type": "simple",
+      "price": "48.29",
+      "regular_price": "53.12",
+      "sale_price": "48.29",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37102,
+      "name": "10\" Tie Rod",
+      "slug": "10-tie-rod",
+      "sku": "250040F",
+      "status": "publish",
+      "type": "simple",
+      "price": "30.89",
+      "regular_price": "33.98",
+      "sale_price": "30.89",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37101,
+      "name": "10\" Shim",
+      "slug": "10-shim",
+      "sku": "250009",
+      "status": "publish",
+      "type": "simple",
+      "price": "12.71",
+      "regular_price": "13.98",
+      "sale_price": "12.71",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37100,
+      "name": "1/4 in x 6-32 Stainless Steel Flat Head Screw",
+      "slug": "1-4-in-x-6-32-stainless-steel-flat-head-screw",
+      "sku": "059107",
+      "status": "publish",
+      "type": "simple",
+      "price": "0.99",
+      "regular_price": "1.09",
+      "sale_price": "0.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37099,
+      "name": ".15 Chain Keeper",
+      "slug": "15-chain-keeper",
+      "sku": "059024",
+      "status": "publish",
+      "type": "simple",
+      "price": "3.52",
+      "regular_price": "3.87",
+      "sale_price": "3.52",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37098,
+      "name": "#4 Medium Spring Lockwasher",
+      "slug": "4-medium-spring-lockwasher",
+      "sku": "059038",
+      "status": "publish",
+      "type": "simple",
+      "price": "0.99",
+      "regular_price": "1.09",
+      "sale_price": "0.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37097,
+      "name": "#4 NYLON FLAT WASHER",
+      "slug": "4-nylon-flat-washer",
+      "sku": "219095",
+      "status": "publish",
+      "type": "simple",
+      "price": "0.62",
+      "regular_price": "0.68",
+      "sale_price": "0.62",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37096,
+      "name": "TapeTech Gooseneck Riser",
+      "slug": "tapetech-gooseneck-riser",
+      "sku": "GSR-TT",
+      "status": "publish",
+      "type": "simple",
+      "price": "13.99",
+      "regular_price": "15.39",
+      "sale_price": "13.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7216,
+          "name": "Goosenecks, Box Fillers &amp; Adapters",
+          "slug": "goosenecks-box-fillers-adapters"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37093,
+      "name": "TapeTech Gooseneck",
+      "slug": "tapetech-gooseneck",
+      "sku": "TT-GOOSENECK",
+      "status": "publish",
+      "type": "variable",
+      "price": "105.00",
+      "regular_price": "",
+      "sale_price": "",
+      "on_sale": true,
+      "manage_stock": false,
+      "categories": [
+        {
+          "id": 7216,
+          "name": "Goosenecks, Box Fillers &amp; Adapters",
+          "slug": "goosenecks-box-fillers-adapters"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37092,
+      "name": "TapeTech 90T Filler Adapter",
+      "slug": "tapetech-90t-filler-adapter",
+      "sku": "90T",
+      "status": "publish",
+      "type": "simple",
+      "price": "79.00",
+      "regular_price": "86.90",
+      "sale_price": "79.00",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7216,
+          "name": "Goosenecks, Box Fillers &amp; Adapters",
+          "slug": "goosenecks-box-fillers-adapters"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37091,
+      "name": "TapeTech Compound Tube Filler Adapter",
+      "slug": "tapetech-compound-tube-filler-adapter",
+      "sku": "CTA01TT",
+      "status": "publish",
+      "type": "simple",
+      "price": "19.99",
+      "regular_price": "21.99",
+      "sale_price": "19.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7216,
+          "name": "Goosenecks, Box Fillers &amp; Adapters",
+          "slug": "goosenecks-box-fillers-adapters"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    },
+    {
+      "id": 37006,
+      "name": "Platinum Compound Pump Discharge Tube",
+      "slug": "platinum-compound-pump-discharge-tube",
+      "sku": "CP-20",
+      "status": "publish",
+      "type": "simple",
+      "price": "23.99",
+      "regular_price": "26.39",
+      "sale_price": "23.99",
+      "on_sale": true,
+      "stock_quantity": 10,
+      "manage_stock": true,
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "parent_id": 0,
+      "stock_status": "instock"
+    }
+  ]
+}

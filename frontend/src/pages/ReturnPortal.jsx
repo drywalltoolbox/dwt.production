@@ -431,7 +431,7 @@ export default function ReturnPortal() {
         </div>
       </header>
 
-      <main className="returns-main">
+      <div className="returns-main">
         <div className="returns-shell">
           <PolicySummary policy={policy} />
 
@@ -663,7 +663,7 @@ export default function ReturnPortal() {
             </div>
           </section>
         </div>
-      </main>
+      </div>
     </div>
   );
 }

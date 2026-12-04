@@ -127,7 +127,7 @@ function HelpHome() {
   };
   const submitSearch = (event) => { event.preventDefault(); setSearch(query.trim()); document.getElementById('help-topics')?.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' }); };
   return (
-    <main className="help-page">
+    <div className="help-page">
       <SEOHead title="Help Center" description="Practical help with drywall tool sets, parts and schematics, orders, shipping, returns, repairs, and tool care." canonical="/help" />
       <section className="help-hero">
         <div className="help-hero__blueprint" aria-hidden="true"><img src={helpBlueprint} alt="" /></div>
@@ -158,7 +158,7 @@ function HelpHome() {
         </div>
         <aside className="help-support"><span className="help-support__icon"><Headphones size={29} /></span><h2>Still need help?</h2><p>Our team is here to help with orders, repairs, parts, and more.</p><Link className="help-support__button" to="/contact"><MessageCircle size={20} /> Contact Support</Link><div className="help-support__contact"><Phone size={19} /><span><a href="tel:+16129781007">612-978-1007</a><small>Mon–Fri 8AM–5PM EST</small></span></div><div className="help-support__contact"><Mail size={19} /><span><a href="mailto:dtb@drywalltoolbox.com">dtb@drywalltoolbox.com</a><small>We typically respond within one business day.</small></span></div></aside>
       </section>
-    </main>
+    </div>
   );
 }
 

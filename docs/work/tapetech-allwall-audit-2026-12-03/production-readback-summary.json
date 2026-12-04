@@ -1,0 +1,44 @@
+{
+  "captured_on": "2026-12-03",
+  "source": "MCP DTB authenticated read-only WooCommerce and dtb/v1 REST reads",
+  "global_catalog_version": 9859,
+  "all_schematics_count": 55,
+  "tapetech_brand_id": "tape-tech",
+  "tapetech_schematics": 11,
+  "declared_schematic_pages": 14,
+  "part_ref_occurrences": 280,
+  "unique_part_ref_codes": 242,
+  "part_ref_occurrences_with_allwall_code_candidate": 180,
+  "part_ref_occurrences_with_dtb_part_code_candidate": 56,
+  "unique_part_ref_codes_with_allwall_code_candidate": 147,
+  "unique_part_ref_codes_with_dtb_part_code_candidate": 46,
+  "schematic_pages_without_part_refs": 2,
+  "woo_product_search_results": 255,
+  "local_tapetech_base_products": 254,
+  "local_base_products_matched_by_sku": 254,
+  "base_product_metadata_differences_in_audited_fields": 0,
+  "local_tapetech_variable_parents": 23,
+  "local_tapetech_variations": 68,
+  "live_variations_matched_by_sku": 68,
+  "variation_metadata_differences_in_audited_fields": 0,
+  "variation_detail_fields_checked": [
+    "sku",
+    "parent SKU",
+    "manufacturer MPN",
+    "product kind",
+    "parts flag",
+    "category keys",
+    "variation axis/value/label",
+    "schematic fields",
+    "compatible tool SKUs"
+  ],
+  "base_detail_fields_checked": [
+    "product kind",
+    "parts flag",
+    "category keys",
+    "schematic brand/group/position/id/category/page/variant/URL",
+    "replacement target",
+    "compatible tool SKUs"
+  ]
+}
+

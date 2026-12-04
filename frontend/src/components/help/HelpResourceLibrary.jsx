@@ -110,7 +110,7 @@ export default function HelpResourceLibrary() {
   };
 
   return (
-    <main className="help-page help-resource-page">
+    <div className="help-page help-resource-page">
       <SEOHead title="Guides & Resources" description="Browse drywall tool setup, operation, maintenance, parts schematics, equipment, and repair resources." canonical="/help/guides" />
       <section className="help-resource-hero">
         <div className="help-resource-hero__blueprint" aria-hidden="true" />
@@ -139,6 +139,6 @@ export default function HelpResourceLibrary() {
         )}
         <HelpEquipmentBrowser compact />
       </div>
-    </main>
+    </div>
   );
 }

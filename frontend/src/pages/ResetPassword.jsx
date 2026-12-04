@@ -94,7 +94,7 @@ export default function ResetPassword() {
   };
 
   return (
-    <main className="page-wrapper dtb-auth-template dtb-auth-template--recovery">
+    <div className="page-wrapper dtb-auth-template dtb-auth-template--recovery">
       <Motion.section
         className="dtb-auth-template__card"
         aria-labelledby="reset-password-title"
@@ -248,6 +248,6 @@ export default function ResetPassword() {
           </>
         )}
       </Motion.section>
-    </main>
+    </div>
   );
 }

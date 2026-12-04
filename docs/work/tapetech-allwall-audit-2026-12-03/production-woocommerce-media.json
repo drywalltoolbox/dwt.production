@@ -1,0 +1,4512 @@
+{
+  "captured_on": "2026-12-04",
+  "source": "MCP DTB read-only /wc/v3/products image read",
+  "count": 255,
+  "products": [
+    {
+      "id": 37412,
+      "sku": "TTSFS-2",
+      "images": [
+        {
+          "id": 36134,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ttsfs2_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35743,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36017,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez10tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36023,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez12tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35771,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_15tte_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35832,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_42tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35839,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_48tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35964,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ca08tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35864,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35930,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_85t_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35949,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_90t_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35982,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cfatt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35902,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8042tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36138,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_xhtt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36135,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ttsfs2_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36136,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ttsfs2_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35900,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8042tt_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37411,
+      "sku": "TTSFS",
+      "images": [
+        {
+          "id": 36137,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ttsfs_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35743,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36017,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez10tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36023,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez12tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35771,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_15tte_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35832,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_42tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35839,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_48tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35964,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ca08tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35864,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35930,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_85t_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35949,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_90t_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35982,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cfatt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35902,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8042tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36138,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_xhtt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35900,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8042tt_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37410,
+      "sku": "TTPSS",
+      "images": [
+        {
+          "id": 36133,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ttpss_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36017,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez10tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36023,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez12tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35771,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_15tte_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35839,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_48tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35964,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ca08tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35864,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35930,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_85t_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35949,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_90t_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35982,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cfatt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35743,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36138,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_xhtt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35900,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8042tt_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37409,
+      "sku": "TTPPS",
+      "images": [
+        {
+          "id": 36131,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ttpps_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36017,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez10tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36023,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez12tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35771,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_15tte_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35832,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_42tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35839,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_48tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35964,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ca08tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36067,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ns02tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36072,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ns03tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35864,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35930,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_85t_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35949,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_90t_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35982,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cfatt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35743,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36138,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_xhtt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35944,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_88tte_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37408,
+      "sku": "TTPPS-EF",
+      "images": [
+        {
+          "id": 36132,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ttppsef_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36085,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc10_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36093,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc12_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35771,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_15tte_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35832,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_42tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35839,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_48tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36067,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ns02tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36072,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ns03tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35864,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35930,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_85t_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35949,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_90t_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35982,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cfatt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35743,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35764,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_14tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36138,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_xhtt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35944,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_88tte_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37407,
+      "sku": "TTPFB",
+      "images": [
+        {
+          "id": 36130,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ttpfb_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35787,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_17tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35782,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_16tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35779,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_16tt90_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35864,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35949,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_90t_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35982,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cfatt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35764,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_14tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36138,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_xhtt_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37406,
+      "sku": "TTCFS-M",
+      "images": [
+        {
+          "id": 36129,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ttcfs_m_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35839,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_48tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35764,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_14tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35864,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35949,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_90t_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37405,
+      "sku": "TTCFS",
+      "images": [
+        {
+          "id": 36128,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ttcfs_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35839,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_48tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35964,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ca08tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35864,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35949,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_90t_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36138,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_xhtt_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37404,
+      "sku": "TTBTS",
+      "images": [
+        {
+          "id": 36127,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ttbts_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35771,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_15tte_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35839,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_48tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35864,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35930,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_85t_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35982,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cfatt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35743,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36043,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_fhtt_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37403,
+      "sku": "TTBBS",
+      "images": [
+        {
+          "id": 36126,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ttbbs_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36017,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez10tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36023,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez12tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35864,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35949,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_90t_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35944,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_88tte_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37395,
+      "sku": "TT-MUDRUNNER",
+      "images": [
+        {
+          "id": 35764,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_14tt_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37394,
+      "sku": "TT-NAIL-SPOTTER",
+      "images": [
+        {
+          "id": 36067,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ns02tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36072,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ns03tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36068,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ns02tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36069,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ns02tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36070,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ns02tt_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 36073,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ns03tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36074,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ns03tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36075,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ns03tt_04.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37393,
+      "sku": "TT-EASYCLEAN-PUMP",
+      "images": [
+        {
+          "id": 35864,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35869,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76ttca_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35870,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76ttca_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35871,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76ttca_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35872,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76ttca_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 35873,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76ttca_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 35874,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76ttca_06.webp",
+          "alt": ""
+        },
+        {
+          "id": 35875,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76ttca_07.webp",
+          "alt": ""
+        },
+        {
+          "id": 35876,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76xltt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35877,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76xltt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35878,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76xltt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35879,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76xltt_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 35880,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76xltt_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 35881,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76xltt_06.webp",
+          "alt": ""
+        },
+        {
+          "id": 35865,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35866,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35867,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 35868,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_05.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37392,
+      "sku": "88TTE",
+      "images": [
+        {
+          "id": 35944,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_88tte_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35945,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_88tte_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35946,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_88tte_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35947,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_88tte_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 35948,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_88tte_05.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37385,
+      "sku": "TT-WIZARD-COMPACT-FINISHING-BOX-HANDLE",
+      "images": [
+        {
+          "id": 35884,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8000tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35892,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8000ttpa_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35893,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8000ttpa_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35894,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8000ttpa_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35885,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8000tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35886,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8000tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35887,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8000tt_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 35888,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8000tt_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 35889,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8000tt_06.webp",
+          "alt": ""
+        },
+        {
+          "id": 35890,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8000tt_07.webp",
+          "alt": ""
+        },
+        {
+          "id": 35891,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8000tt_08.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37384,
+      "sku": "TT-SUPPORT-HANDLE-ADAPTER",
+      "images": [
+        {
+          "id": 35970,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_caatt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35971,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_caatt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35972,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_caatt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35973,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_caatt_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 35982,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cfatt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35983,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cfatt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36076,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_nsatt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36077,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_nsatt_02.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37377,
+      "sku": "MRX01TT",
+      "images": [
+        {
+          "id": 36066,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_mrx01tt_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37375,
+      "sku": "TT-SUPPORT-HANDLE",
+      "images": [
+        {
+          "id": 36045,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_fhtt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36046,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_fhtt_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 36047,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_fhtt_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 36053,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_fhttcc_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36054,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_fhttcc_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36055,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_fhttcc_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 36056,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_fhttcc_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 36044,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_fhtt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36139,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_xhtt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36140,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_xhtt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36141,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_xhtt_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 36142,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_xhtt_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 36143,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_xhtt_06.webp",
+          "alt": ""
+        },
+        {
+          "id": 36144,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_xhtt_07.webp",
+          "alt": ""
+        },
+        {
+          "id": 36145,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_xhtt_08.webp",
+          "alt": ""
+        },
+        {
+          "id": 36146,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_xhtt_09.webp",
+          "alt": ""
+        },
+        {
+          "id": 36048,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_fhtt_06.webp",
+          "alt": ""
+        },
+        {
+          "id": 36049,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_fhtt_07.webp",
+          "alt": ""
+        },
+        {
+          "id": 36050,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_fhtt_08.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37374,
+      "sku": "TT-FLAT-BOX-HANDLE",
+      "images": [
+        {
+          "id": 35897,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8034tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35900,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8042tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35904,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8054tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35901,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8042tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35905,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8054tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35908,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8072tt_02.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37365,
+      "sku": "TT-EASYFINISH-BOX-HANDLE",
+      "images": [
+        {
+          "id": 35913,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8134tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35922,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8154tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35919,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8142tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35925,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8172tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35917,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8134tt_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 35921,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8142tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35924,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8154tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35926,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_8172tt_02.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37364,
+      "sku": "TT-BRAKELESS-BOX-HANDLE",
+      "images": [
+        {
+          "id": 35954,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_bh_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35956,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_bhe_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35958,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_bhesw_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35959,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_bhesw_03.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37363,
+      "sku": "TT-QUICKBOX-QSX-FINISHING-BOX",
+      "images": [
+        {
+          "id": 36100,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb06qsx_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36101,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb06qsx_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36102,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb06qsx_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36103,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb06qsx_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 36104,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb06qsx_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 36105,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb06qsx_06.webp",
+          "alt": ""
+        },
+        {
+          "id": 36106,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb06qsx_07.webp",
+          "alt": ""
+        },
+        {
+          "id": 36107,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb06qsx_08.webp",
+          "alt": ""
+        },
+        {
+          "id": 36108,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb06qsx_09.webp",
+          "alt": ""
+        },
+        {
+          "id": 36109,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb06qsx_10.webp",
+          "alt": ""
+        },
+        {
+          "id": 36110,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb06qsx_11.webp",
+          "alt": ""
+        },
+        {
+          "id": 36111,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb06qsx_12.webp",
+          "alt": ""
+        },
+        {
+          "id": 36112,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb06qsx_13.webp",
+          "alt": ""
+        },
+        {
+          "id": 36113,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb06qsx_14.webp",
+          "alt": ""
+        },
+        {
+          "id": 36114,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb08qsx_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36115,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb08qsx_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36116,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb08qsx_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36117,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb08qsx_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 36118,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb08qsx_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 36119,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb08qsx_06.webp",
+          "alt": ""
+        },
+        {
+          "id": 36120,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb08qsx_07.webp",
+          "alt": ""
+        },
+        {
+          "id": 36121,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb08qsx_08.webp",
+          "alt": ""
+        },
+        {
+          "id": 36122,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qb08qsx_09.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37355,
+      "sku": "TT-POWER-ASSIST-MAXXBOX-FINISHING-BOX",
+      "images": [
+        {
+          "id": 36078,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc07_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36085,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc10_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36093,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc12_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36086,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc10_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36087,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc10_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36088,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc10_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 36089,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc10_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 36090,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc10_06.webp",
+          "alt": ""
+        },
+        {
+          "id": 36091,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc10_07.webp",
+          "alt": ""
+        },
+        {
+          "id": 36092,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc10_08.webp",
+          "alt": ""
+        },
+        {
+          "id": 36094,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc12_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36095,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc12_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36096,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc12_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 36097,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc12_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 36098,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc12_06.webp",
+          "alt": ""
+        },
+        {
+          "id": 36099,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc12_07.webp",
+          "alt": ""
+        },
+        {
+          "id": 36079,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc07_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36080,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc07_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36081,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc07_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 36082,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc07_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 36083,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc07_06.webp",
+          "alt": ""
+        },
+        {
+          "id": 36084,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_pahc07_07.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37354,
+      "sku": "TT-MAXXBOX-HIGH-CAPACITY-FINISHING-BOX",
+      "images": [
+        {
+          "id": 35996,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ehc07_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35999,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ehc10_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36003,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ehc12_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36000,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ehc10_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36001,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ehc10_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36002,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ehc10_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 36004,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ehc12_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36005,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ehc12_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36006,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ehc12_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 36007,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ehc12_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 35997,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ehc07_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35998,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ehc07_03.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37348,
+      "sku": "15TTE",
+      "images": [
+        {
+          "id": 35771,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_15tte_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35772,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_15tte_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35773,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_15tte_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35774,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_15tte_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 35775,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_15tte_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 35776,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_15tte_06.webp",
+          "alt": ""
+        },
+        {
+          "id": 35777,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_15tte_07.webp",
+          "alt": ""
+        },
+        {
+          "id": 35778,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_15tte_08.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37345,
+      "sku": "TT-EASYCLEAN-FINISHING-BOX",
+      "images": [
+        {
+          "id": 36008,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez07tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36017,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez10tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36023,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez12tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36032,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez15tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36018,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez10tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36019,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez10tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36020,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez10tt_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 36021,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez10tt_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 36022,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez10tt_06.webp",
+          "alt": ""
+        },
+        {
+          "id": 36024,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez12tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36025,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez12tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36026,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez12tt_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 36027,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez12tt_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 36028,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez12tt_06.webp",
+          "alt": ""
+        },
+        {
+          "id": 36029,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez12tt_07.webp",
+          "alt": ""
+        },
+        {
+          "id": 36030,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez12tt_08.webp",
+          "alt": ""
+        },
+        {
+          "id": 36031,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez12tt_09.webp",
+          "alt": ""
+        },
+        {
+          "id": 36033,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez15tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36034,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez15tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36035,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez15tt_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 36036,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez15tt_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 36037,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez15tt_06.webp",
+          "alt": ""
+        },
+        {
+          "id": 36038,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez15tt_07.webp",
+          "alt": ""
+        },
+        {
+          "id": 36039,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez15tt_08.webp",
+          "alt": ""
+        },
+        {
+          "id": 36040,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez15tt_09.webp",
+          "alt": ""
+        },
+        {
+          "id": 36041,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez15tt_10.webp",
+          "alt": ""
+        },
+        {
+          "id": 36042,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez15tt_11.webp",
+          "alt": ""
+        },
+        {
+          "id": 36009,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez07tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36010,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez07tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36011,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez07tt_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 36012,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez07tt_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 36013,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez07tt_06.webp",
+          "alt": ""
+        },
+        {
+          "id": 36014,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez07tt_07.webp",
+          "alt": ""
+        },
+        {
+          "id": 36015,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez07tt_08.webp",
+          "alt": ""
+        },
+        {
+          "id": 36016,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ez07tt_09.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37344,
+      "sku": "TT-OUTSIDE-CORNER-ROLLER",
+      "images": [
+        {
+          "id": 35787,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_17tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35788,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_17tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35789,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_17tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35790,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_17tt_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 35791,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_17tt_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 35792,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_17tte_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35793,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_17tte_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35794,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_17tte_03.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37335,
+      "sku": "TT-DIRECT-CORNER-FLUSHER",
+      "images": [
+        {
+          "id": 35975,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cf25tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35977,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cf30tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35979,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cf35tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35981,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cf40tt_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37334,
+      "sku": "TT-COMBO-CORNER-FLUSHER",
+      "images": [
+        {
+          "id": 35974,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cf25combo_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35976,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cf30combo_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35978,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cf35combo_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35980,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cf40combo_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37326,
+      "sku": "TT-CORNER-FINISHER",
+      "images": [
+        {
+          "id": 35829,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_40xtt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35832,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_42tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35839,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_48tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35841,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_48xtt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35830,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_40xtt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35831,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_40xtt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35833,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_42tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35840,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_48tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35842,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_48xtt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35843,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_48xtt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35844,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_48xtt_04.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37325,
+      "sku": "TT-CORNER-APPLICATOR",
+      "images": [
+        {
+          "id": 35960,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ca07tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35964,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ca08tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35961,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ca07tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35962,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ca07tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35963,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ca07tt_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 35965,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ca08tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35966,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ca08tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35967,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ca08tt_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 35968,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ca08tt_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 35969,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ca08tt_06.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37324,
+      "sku": "TT-COMPOUND-TUBE",
+      "images": [
+        {
+          "id": 35989,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ct24tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35990,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ct36tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35991,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ct42tt_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37315,
+      "sku": "TT-EASYCLEAN-AUTOMATIC-TAPER",
+      "images": [
+        {
+          "id": 35744,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35745,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35668,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_03tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35746,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07tt_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 35747,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07tt_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 35748,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07tt_06.webp",
+          "alt": ""
+        },
+        {
+          "id": 35753,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07ttc_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35752,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07ttc_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35754,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07ttc_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35755,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07ttc_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 35756,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07ttc_05.webp",
+          "alt": ""
+        },
+        {
+          "id": 35757,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_07ttc_06.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37314,
+      "sku": "TT-COVE-APPLICATOR-HEAD",
+      "images": [
+        {
+          "id": 35984,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ch55tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35985,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ch75tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35986,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ch83tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35987,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ch90tt_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37312,
+      "sku": "729009",
+      "images": [
+        {
+          "id": 35860,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_729009_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37311,
+      "sku": "052214",
+      "images": [
+        {
+          "id": 35707,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_052214_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37310,
+      "sku": "480027",
+      "images": [
+        {
+          "id": 35837,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_480027_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37309,
+      "sku": "151005",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37308,
+      "sku": "159027",
+      "images": [
+        {
+          "id": 35770,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_159027_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37307,
+      "sku": "499024",
+      "images": [
+        {
+          "id": 35845,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_499024_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37306,
+      "sku": "059061F",
+      "images": [
+        {
+          "id": 35734,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059061f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37305,
+      "sku": "050251F",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37304,
+      "sku": "TT-APPLICATOR-HEAD",
+      "images": [
+        {
+          "id": 35782,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_16tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35783,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_16tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35784,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_16tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35785,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_16tt_04.webp",
+          "alt": ""
+        },
+        {
+          "id": 35779,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_16tt90_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35780,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_16tt90_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35781,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_16tt90_03.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37303,
+      "sku": "142001",
+      "images": [
+        {
+          "id": 35759,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_142001_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37302,
+      "sku": "140003",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37301,
+      "sku": "TC01TT",
+      "images": [
+        {
+          "id": 36125,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_tc01tt_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37300,
+      "sku": "700010F",
+      "images": [
+        {
+          "id": 35854,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_700010f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37299,
+      "sku": "050412",
+      "images": [
+        {
+          "id": 35699,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050412_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37298,
+      "sku": "149120",
+      "images": [
+        {
+          "id": 35763,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_149120_01.webp",
+          "alt": "TapeTech Threaded Gas Spring, part 149120"
+        }
+      ]
+    },
+    {
+      "id": 37297,
+      "sku": "054101",
+      "images": [
+        {
+          "id": 35719,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_054101_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37296,
+      "sku": "056135",
+      "images": [
+        {
+          "id": 35724,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_056135_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37295,
+      "sku": "650040",
+      "images": [
+        {
+          "id": 35851,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_650040_01.webp",
+          "alt": "TapeTech Special Washer, part 650040"
+        }
+      ]
+    },
+    {
+      "id": 37294,
+      "sku": "650007",
+      "images": [
+        {
+          "id": 35850,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_650007_01.webp",
+          "alt": "TapeTech Skid for NS03TT, part 650007"
+        }
+      ]
+    },
+    {
+      "id": 37293,
+      "sku": "800027",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37292,
+      "sku": "859016",
+      "images": [
+        {
+          "id": 35929,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_859016_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37291,
+      "sku": "149021",
+      "images": [
+        {
+          "id": 35760,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_149021_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37290,
+      "sku": "EHWJS100",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37289,
+      "sku": "050200",
+      "images": [
+        {
+          "id": 35692,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050200_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37288,
+      "sku": "800021F",
+      "images": [
+        {
+          "id": 35883,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_800021f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37287,
+      "sku": "729060",
+      "images": [
+        {
+          "id": 35861,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_729060_01.webp",
+          "alt": "TapeTech Large O-Ring Gasket, part 729060"
+        }
+      ]
+    },
+    {
+      "id": 37286,
+      "sku": "050163",
+      "images": [
+        {
+          "id": 35691,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050163_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37285,
+      "sku": "882014",
+      "images": [
+        {
+          "id": 35939,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_882014_01.webp",
+          "alt": "TapeTech Locking Clip, part 882014"
+        }
+      ]
+    },
+    {
+      "id": 37284,
+      "sku": "052052",
+      "images": [
+        {
+          "id": 35703,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_052052_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37283,
+      "sku": "050212F",
+      "images": [
+        {
+          "id": 35695,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050212f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37282,
+      "sku": "502034",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37281,
+      "sku": "210058F",
+      "images": [
+        {
+          "id": 35806,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_210058f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37280,
+      "sku": "052409",
+      "images": [
+        {
+          "id": 35711,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_052409_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37279,
+      "sku": "052407B",
+      "images": [
+        {
+          "id": 35710,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_052407b_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37278,
+      "sku": "JCT01TT",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37277,
+      "sku": "050150F",
+      "images": [
+        {
+          "id": 35688,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050150f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37276,
+      "sku": "196003",
+      "images": [
+        {
+          "id": 35797,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_196003_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37275,
+      "sku": "729072",
+      "images": [
+        {
+          "id": 35862,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_729072_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37274,
+      "sku": "804003F",
+      "images": [
+        {
+          "id": 35899,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_804003f_01.webp",
+          "alt": "TapeTech Grip Assembly for Box Handle, part 804003F"
+        }
+      ]
+    },
+    {
+      "id": 37273,
+      "sku": "T032",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37272,
+      "sku": "054111F",
+      "images": [
+        {
+          "id": 35721,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_054111f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37271,
+      "sku": "GSRTT",
+      "images": [
+        {
+          "id": 36063,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_gsrtt_05.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37270,
+      "sku": "310051F",
+      "images": [
+        {
+          "id": 35823,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_310051f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37269,
+      "sku": "209046",
+      "images": [
+        {
+          "id": 35803,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_209046_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37268,
+      "sku": "202028",
+      "images": [
+        {
+          "id": 35800,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_202028_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37267,
+      "sku": "704040",
+      "images": [
+        {
+          "id": 35856,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_704040_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37266,
+      "sku": "90TT",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37265,
+      "sku": "883020",
+      "images": [
+        {
+          "id": 35940,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_883020_01.webp",
+          "alt": "TapeTech Extrusion Insert for XH-TT, part 883020"
+        }
+      ]
+    },
+    {
+      "id": 37264,
+      "sku": "050019",
+      "images": [
+        {
+          "id": 35670,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050019_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37263,
+      "sku": "050132F",
+      "images": [
+        {
+          "id": 35685,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050132f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37262,
+      "sku": "050249",
+      "images": [
+        {
+          "id": 35696,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050249_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37261,
+      "sku": "050145",
+      "images": [
+        {
+          "id": 35687,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050145_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37260,
+      "sku": "050058",
+      "images": [
+        {
+          "id": 35676,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050058_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37259,
+      "sku": "050413",
+      "images": [
+        {
+          "id": 35700,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050413_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37258,
+      "sku": "050410B",
+      "images": [
+        {
+          "id": 35698,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050410b_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37257,
+      "sku": "050500",
+      "images": [
+        {
+          "id": 35701,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050500_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37256,
+      "sku": "800018F",
+      "images": [
+        {
+          "id": 35882,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_800018f_01.webp",
+          "alt": "TapeTech Box Handle Notched Connector Plate, part 800018F"
+        }
+      ]
+    },
+    {
+      "id": 37255,
+      "sku": "ERASP0814",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37254,
+      "sku": "SCP001WD",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37253,
+      "sku": "ERASP0614",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37252,
+      "sku": "EIFSAND0614",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37251,
+      "sku": "EALFED72",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37250,
+      "sku": "ERASPSERRATED0614",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37249,
+      "sku": "EALFED60",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37248,
+      "sku": "ERASP0414",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37247,
+      "sku": "ERASPSERRATED0414",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37246,
+      "sku": "EALFED48",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37245,
+      "sku": "ERASP0214",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37244,
+      "sku": "634028",
+      "images": [
+        {
+          "id": 35849,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_634028_01.webp",
+          "alt": "TapeTech Pressure Plate Assembly with New Style Tab, part 634028"
+        }
+      ]
+    },
+    {
+      "id": 37243,
+      "sku": "310071",
+      "images": [
+        {
+          "id": 35824,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_310071_01.webp",
+          "alt": "TapeTech Spacer Rod, part 310071"
+        }
+      ]
+    },
+    {
+      "id": 37242,
+      "sku": "306027G",
+      "images": [
+        {
+          "id": 37529,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/11/tapetech_306027g_01.webp",
+          "alt": "TapeTech 12-inch gold pressure plate replacement part, SKU 306027G"
+        }
+      ]
+    },
+    {
+      "id": 37241,
+      "sku": "256027G",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37240,
+      "sku": "254005",
+      "images": [
+        {
+          "id": 37526,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/11/tapetech_254005_01.webp",
+          "alt": "TapeTech 10-inch clamp assembly replacement part, SKU 254005"
+        }
+      ]
+    },
+    {
+      "id": 37239,
+      "sku": "050027",
+      "images": [
+        {
+          "id": 35672,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050027_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37238,
+      "sku": "RTTCTT",
+      "images": [
+        {
+          "id": 36124,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_rttctt_01.webp",
+          "alt": "TapeTech Taper Cable Repair Tool, part RTTCTT"
+        }
+      ]
+    },
+    {
+      "id": 37237,
+      "sku": "411003",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37236,
+      "sku": "055007",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37235,
+      "sku": "054104",
+      "images": [
+        {
+          "id": 35716,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_054075_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37234,
+      "sku": "054075",
+      "images": [
+        {
+          "id": 35716,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_054075_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37233,
+      "sku": "059060",
+      "images": [
+        {
+          "id": 35733,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059060_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37232,
+      "sku": "506009",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37231,
+      "sku": "052125",
+      "images": [
+        {
+          "id": 35705,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_052125_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37230,
+      "sku": "0521496",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37229,
+      "sku": "632026",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37228,
+      "sku": "202020",
+      "images": [
+        {
+          "id": 35799,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_202020_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37227,
+      "sku": "219091",
+      "images": [
+        {
+          "id": 35810,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_219091_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37226,
+      "sku": "050152F",
+      "images": [
+        {
+          "id": 35689,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050152f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37225,
+      "sku": "050023F",
+      "images": [
+        {
+          "id": 35671,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050023f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37224,
+      "sku": "051105",
+      "images": [
+        {
+          "id": 35702,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_051105_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37223,
+      "sku": "251025G",
+      "images": [
+        {
+          "id": 35816,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_251025g_01.webp",
+          "alt": "TapeTech Side Plate, part 251025G"
+        }
+      ]
+    },
+    {
+      "id": 37222,
+      "sku": "251023G",
+      "images": [
+        {
+          "id": 35815,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_251023g_01.webp",
+          "alt": "TapeTech Side Plate, part 251023G"
+        }
+      ]
+    },
+    {
+      "id": 37221,
+      "sku": "210059",
+      "images": [
+        {
+          "id": 35807,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_210059_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37220,
+      "sku": "202036",
+      "images": [
+        {
+          "id": 35801,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_202036_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37219,
+      "sku": "054096F",
+      "images": [
+        {
+          "id": 35718,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_054096f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37218,
+      "sku": "059098",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37217,
+      "sku": "054110F",
+      "images": [
+        {
+          "id": 35720,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_054110f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37216,
+      "sku": "350033F",
+      "images": [
+        {
+          "id": 35825,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_350033f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37215,
+      "sku": "059117",
+      "images": [
+        {
+          "id": 35739,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059117_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37214,
+      "sku": "059029",
+      "images": [
+        {
+          "id": 35729,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059029_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37213,
+      "sku": "059013",
+      "images": [
+        {
+          "id": 35727,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059013_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37212,
+      "sku": "059201",
+      "images": [
+        {
+          "id": 35742,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059201_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37211,
+      "sku": "QCATT",
+      "images": [
+        {
+          "id": 36123,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_qcatt_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37210,
+      "sku": "054032F",
+      "images": [
+        {
+          "id": 35714,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_054032f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37209,
+      "sku": "212086",
+      "images": [
+        {
+          "id": 35808,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_212086_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37208,
+      "sku": "052403",
+      "images": [
+        {
+          "id": 35708,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_052403_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37207,
+      "sku": "502006",
+      "images": [
+        {
+          "id": 35847,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_502006_01.webp",
+          "alt": "TapeTech Pivot Bearing, part 502006"
+        }
+      ]
+    },
+    {
+      "id": 37206,
+      "sku": "720009",
+      "images": [
+        {
+          "id": 35859,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_720009_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37205,
+      "sku": "480005",
+      "images": [
+        {
+          "id": 35835,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_480005_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37204,
+      "sku": "149032",
+      "images": [
+        {
+          "id": 35762,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_149032_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37203,
+      "sku": "059040",
+      "images": [
+        {
+          "id": 35731,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059040_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37202,
+      "sku": "159023",
+      "images": [
+        {
+          "id": 35767,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_159023_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37201,
+      "sku": "889055",
+      "images": [
+        {
+          "id": 35943,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_889055_01.webp",
+          "alt": "TapeTech Nylon Spacer, part 889055"
+        }
+      ]
+    },
+    {
+      "id": 37200,
+      "sku": "149028",
+      "images": [
+        {
+          "id": 35761,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_149028_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37199,
+      "sku": "179009",
+      "images": [
+        {
+          "id": 35786,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_179009_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37198,
+      "sku": "250026F",
+      "images": [
+        {
+          "id": 35813,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_250026f_01.webp",
+          "alt": "TapeTech One-Piece Wiper for 10 in Flat Box, part 250026F"
+        }
+      ]
+    },
+    {
+      "id": 37197,
+      "sku": "140002C",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37196,
+      "sku": "159026",
+      "images": [
+        {
+          "id": 35769,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_159026_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37195,
+      "sku": "054095F",
+      "images": [
+        {
+          "id": 35717,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_054095f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37194,
+      "sku": "882013",
+      "images": [
+        {
+          "id": 35938,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_882013_01.webp",
+          "alt": "TapeTech Locking Pin, part 882013"
+        }
+      ]
+    },
+    {
+      "id": 37193,
+      "sku": "709046",
+      "images": [
+        {
+          "id": 35858,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_709046_01.webp",
+          "alt": "TapeTech Lock Clip, part 709046"
+        }
+      ]
+    },
+    {
+      "id": 37192,
+      "sku": "880053",
+      "images": [
+        {
+          "id": 35937,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_880053_01.webp",
+          "alt": "TapeTech Lock Block, part 880053"
+        }
+      ]
+    },
+    {
+      "id": 37191,
+      "sku": "050141",
+      "images": [
+        {
+          "id": 35686,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050141_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37190,
+      "sku": "059067",
+      "images": [
+        {
+          "id": 35735,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059067_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37189,
+      "sku": "052404B",
+      "images": [
+        {
+          "id": 35709,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_052404b_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37188,
+      "sku": "050405B",
+      "images": [
+        {
+          "id": 35697,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050405b_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37187,
+      "sku": "480021",
+      "images": [
+        {
+          "id": 35836,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_480021_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37186,
+      "sku": "059044",
+      "images": [
+        {
+          "id": 35732,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059044_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37185,
+      "sku": "151011",
+      "images": [
+        {
+          "id": 35766,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_151011_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37184,
+      "sku": "808015F",
+      "images": [
+        {
+          "id": 35910,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_808015f_01.webp",
+          "alt": "TapeTech Hing Assy., Universal with Serial Number, part 808015F"
+        }
+      ]
+    },
+    {
+      "id": 37183,
+      "sku": "709007",
+      "images": [
+        {
+          "id": 35857,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_709007_01.webp",
+          "alt": "TapeTech Hex Head Nut, 5/16 in × 24, 6 Pack, part 709007"
+        }
+      ]
+    },
+    {
+      "id": 37182,
+      "sku": "050205",
+      "images": [
+        {
+          "id": 35694,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050205_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37181,
+      "sku": "819038",
+      "images": [
+        {
+          "id": 35927,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_819038_01.webp",
+          "alt": "TapeTech Grip Adjuster Spring, part 819038"
+        }
+      ]
+    },
+    {
+      "id": 37180,
+      "sku": "054028",
+      "images": [
+        {
+          "id": 35713,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_054028_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37179,
+      "sku": "861014",
+      "images": [
+        {
+          "id": 35935,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_861014_01.webp",
+          "alt": "TapeTech Gooseneck Spacer, part 861014"
+        }
+      ]
+    },
+    {
+      "id": 37178,
+      "sku": "857355",
+      "images": [
+        {
+          "id": 35928,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_857355_01.webp",
+          "alt": "TapeTech Gooseneck Cleaning Brush, part 857355"
+        }
+      ]
+    },
+    {
+      "id": 37177,
+      "sku": "700004F",
+      "images": [
+        {
+          "id": 35853,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_700004f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37176,
+      "sku": "762011",
+      "images": [
+        {
+          "id": 35863,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_762011_01.webp",
+          "alt": "TapeTech Universal Foot Valve, part 762011"
+        }
+      ]
+    },
+    {
+      "id": 37175,
+      "sku": "209047",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37174,
+      "sku": "200052F",
+      "images": [
+        {
+          "id": 35798,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_200052f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37173,
+      "sku": "054059F",
+      "images": [
+        {
+          "id": 35715,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_054059f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37172,
+      "sku": "159024",
+      "images": [
+        {
+          "id": 35768,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_159024_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37171,
+      "sku": "052121F",
+      "images": [
+        {
+          "id": 35704,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_052121f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37170,
+      "sku": "050110F",
+      "images": [
+        {
+          "id": 35682,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050110f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37169,
+      "sku": "059119",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37168,
+      "sku": "054118F",
+      "images": [
+        {
+          "id": 35723,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_054118f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37167,
+      "sku": "054116F",
+      "images": [
+        {
+          "id": 35722,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_054116f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37166,
+      "sku": "050041F",
+      "images": [
+        {
+          "id": 35674,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050041f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37165,
+      "sku": "050034F",
+      "images": [
+        {
+          "id": 35673,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050034f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37164,
+      "sku": "722039",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37163,
+      "sku": "056142F",
+      "images": [
+        {
+          "id": 35725,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_056142f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37162,
+      "sku": "050113F",
+      "images": [
+        {
+          "id": 35683,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050113f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37161,
+      "sku": "059129",
+      "images": [
+        {
+          "id": 35741,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059129_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37160,
+      "sku": "050063",
+      "images": [
+        {
+          "id": 35677,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050063_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37159,
+      "sku": "050204",
+      "images": [
+        {
+          "id": 35693,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050204_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37158,
+      "sku": "801009",
+      "images": [
+        {
+          "id": 35896,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_801009_01.webp",
+          "alt": "TapeTech Coupling Pin (Repair Only Box Handles), part 801009"
+        }
+      ]
+    },
+    {
+      "id": 37157,
+      "sku": "190034",
+      "images": [
+        {
+          "id": 35796,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_190034_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37156,
+      "sku": "811018",
+      "images": [
+        {
+          "id": 35912,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_811018_01.webp",
+          "alt": "TapeTech Connector Plate, Notched, part 811018"
+        }
+      ]
+    },
+    {
+      "id": 37155,
+      "sku": "880038",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37154,
+      "sku": "889017",
+      "images": [
+        {
+          "id": 35941,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_889017_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37153,
+      "sku": "880028",
+      "images": [
+        {
+          "id": 35936,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_880028_01.webp",
+          "alt": "TapeTech Compression Spring, part 880028"
+        }
+      ]
+    },
+    {
+      "id": 37152,
+      "sku": "CNTT",
+      "images": [
+        {
+          "id": 35988,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cntt_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37151,
+      "sku": "050128F",
+      "images": [
+        {
+          "id": 35758,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_140013_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37150,
+      "sku": "402017F",
+      "images": [
+        {
+          "id": 35828,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_402017f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37149,
+      "sku": "050123",
+      "images": [
+        {
+          "id": 35684,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050123_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37148,
+      "sku": "050083F",
+      "images": [
+        {
+          "id": 35680,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050083f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37147,
+      "sku": "050086F",
+      "images": [
+        {
+          "id": 35681,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050086f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37146,
+      "sku": "052576",
+      "images": [
+        {
+          "id": 35712,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_052576_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37145,
+      "sku": "052150",
+      "images": [
+        {
+          "id": 35706,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_052150_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37144,
+      "sku": "213051",
+      "images": [
+        {
+          "id": 35809,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_213051_01.webp",
+          "alt": "TapeTech Box Wheel, Side Guide, part 213051"
+        }
+      ]
+    },
+    {
+      "id": 37143,
+      "sku": "209050",
+      "images": [
+        {
+          "id": 35804,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_209050_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37142,
+      "sku": "190002",
+      "images": [
+        {
+          "id": 35795,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_190002_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37141,
+      "sku": "050154",
+      "images": [
+        {
+          "id": 35690,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050154_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37140,
+      "sku": "502007",
+      "images": [
+        {
+          "id": 35848,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_502007_01.webp",
+          "alt": "TapeTech Bearing, part 502007"
+        }
+      ]
+    },
+    {
+      "id": 37139,
+      "sku": "402012",
+      "images": [
+        {
+          "id": 35827,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_402012_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37138,
+      "sku": "920003",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37137,
+      "sku": "402033",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37136,
+      "sku": "059120",
+      "images": [
+        {
+          "id": 35740,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059120_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37135,
+      "sku": "050070F",
+      "images": [
+        {
+          "id": 35679,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050070f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37134,
+      "sku": "050064F",
+      "images": [
+        {
+          "id": 35678,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050064f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37133,
+      "sku": "050043F",
+      "images": [
+        {
+          "id": 35675,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_050043f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37132,
+      "sku": "882012",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37131,
+      "sku": "059092",
+      "images": [
+        {
+          "id": 35737,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059092_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37130,
+      "sku": "804272",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37129,
+      "sku": "210024F",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37128,
+      "sku": "502005F",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37127,
+      "sku": "500028",
+      "images": [
+        {
+          "id": 35846,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_500028_01.webp",
+          "alt": "TapeTech 7 in Wiper, part 500028"
+        }
+      ]
+    },
+    {
+      "id": 37126,
+      "sku": "203010",
+      "images": [
+        {
+          "id": 35802,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_203010_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37125,
+      "sku": "889035",
+      "images": [
+        {
+          "id": 35942,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_889035_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37124,
+      "sku": "059091",
+      "images": [
+        {
+          "id": 35736,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059091_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37123,
+      "sku": "209058",
+      "images": [
+        {
+          "id": 35805,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_209058_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37122,
+      "sku": "804254",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37121,
+      "sku": "700036",
+      "images": [
+        {
+          "id": 35855,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_700036_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37120,
+      "sku": "402002F",
+      "images": [
+        {
+          "id": 35826,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_402002f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37119,
+      "sku": "480002F",
+      "images": [
+        {
+          "id": 35834,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_480002f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37118,
+      "sku": "059161",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37117,
+      "sku": "059217",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37116,
+      "sku": "889030",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37115,
+      "sku": "219092",
+      "images": [
+        {
+          "id": 35811,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_219092_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37114,
+      "sku": "059005",
+      "images": [
+        {
+          "id": 35726,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059005_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37113,
+      "sku": "804234",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37112,
+      "sku": "809011",
+      "images": [
+        {
+          "id": 35911,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_809011_01.webp",
+          "alt": "TapeTech 3/4 in × 5/16-18 Dog Point Thumbscrew, part 809011"
+        }
+      ]
+    },
+    {
+      "id": 37111,
+      "sku": "681015",
+      "images": [
+        {
+          "id": 35852,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_681015_01.webp",
+          "alt": "TapeTech Wiper for EZ Clean Nailspotter, part 681015"
+        }
+      ]
+    },
+    {
+      "id": 37110,
+      "sku": "486001F",
+      "images": [
+        {
+          "id": 35838,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_486001f_01.webp",
+          "alt": "TapeTech Easy Roll Head Casting, part 486001F"
+        }
+      ]
+    },
+    {
+      "id": 37109,
+      "sku": "310024F",
+      "images": [
+        {
+          "id": 35822,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_310024f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37108,
+      "sku": "300040F",
+      "images": [
+        {
+          "id": 35820,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_300040f_01.webp",
+          "alt": "TapeTech Tie Rod, part 300040F"
+        }
+      ]
+    },
+    {
+      "id": 37107,
+      "sku": "300009",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37106,
+      "sku": "310096",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37105,
+      "sku": "300026F",
+      "images": [
+        {
+          "id": 37528,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/11/tapetech_300026f_01.webp",
+          "alt": "TapeTech 12-inch flat box wiper replacement part, SKU 300026F"
+        }
+      ]
+    },
+    {
+      "id": 37104,
+      "sku": "509008",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37103,
+      "sku": "260024F",
+      "images": [
+        {
+          "id": 37527,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/11/tapetech_260024f_01.webp",
+          "alt": "TapeTech 10-inch wiper replacement part, SKU 260024F"
+        }
+      ]
+    },
+    {
+      "id": 37102,
+      "sku": "250040F",
+      "images": [
+        {
+          "id": 35814,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_250040f_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37101,
+      "sku": "250009",
+      "images": [
+        {
+          "id": 37525,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/11/tapetech_250009_01.webp",
+          "alt": "TapeTech 10-inch shim replacement part, SKU 250009"
+        }
+      ]
+    },
+    {
+      "id": 37100,
+      "sku": "059107",
+      "images": [
+        {
+          "id": 35738,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059107_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37099,
+      "sku": "059024",
+      "images": [
+        {
+          "id": 35728,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059024_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37098,
+      "sku": "059038",
+      "images": [
+        {
+          "id": 35730,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_059038_01.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37097,
+      "sku": "219095",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37096,
+      "sku": "GSR-TT",
+      "images": [
+        {
+          "id": 36059,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_gsrtt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 36060,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_gsrtt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 36061,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_gsrtt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 36062,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_gsrtt_04.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37093,
+      "sku": "TT-GOOSENECK",
+      "images": [
+        {
+          "id": 35930,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_85t_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35933,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_85xltt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35934,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_85xltt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35931,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_85t_02.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37092,
+      "sku": "90T",
+      "images": [
+        {
+          "id": 35949,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_90t_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35950,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_90t_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35951,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_90t_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35952,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_90t_04.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37091,
+      "sku": "CTA01TT",
+      "images": [
+        {
+          "id": 35992,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cta01tt_01.webp",
+          "alt": ""
+        },
+        {
+          "id": 35993,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cta01tt_02.webp",
+          "alt": ""
+        },
+        {
+          "id": 35994,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cta01tt_03.webp",
+          "alt": ""
+        },
+        {
+          "id": 35995,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_cta01tt_04.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": 37006,
+      "sku": "CP-20",
+      "images": [
+        {
+          "id": 35541,
+          "src": "https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/photo-coming-soon-placeholder.webp",
+          "alt": ""
+        }
+      ]
+    }
+  ]
+}

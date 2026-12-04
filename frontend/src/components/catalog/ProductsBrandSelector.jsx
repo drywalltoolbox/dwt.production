@@ -18,6 +18,8 @@ function normalizeBrandList(brands = [], { includeSchematicOnly = false } = {}) 
       selectorClassName: presentation?.className || '',
       selectorStyle: presentation?.cardStyle,
       selectorLogoStyle: presentation?.logoStyle,
+      selectorLogoWidth: presentation?.logoWidth,
+      selectorLogoHeight: presentation?.logoHeight,
     };
   });
 }
@@ -58,6 +60,8 @@ export default function ProductsBrandSelector({ brands, onSelectBrand, showHero 
                 className={brand.selectorClassName}
                 style={brand.selectorStyle}
                 logoStyle={brand.selectorLogoStyle}
+                logoWidth={brand.selectorLogoWidth}
+                logoHeight={brand.selectorLogoHeight}
                 onClick={() => onSelectBrand(brand)}
               />
             );

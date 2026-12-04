@@ -1,0 +1,5286 @@
+{
+  "captured_on": "2026-12-04",
+  "source": "MCP DTB read-only /wc/v3/products taxonomy read",
+  "count": 255,
+  "products": [
+    {
+      "id": 37412,
+      "sku": "TTSFS-2",
+      "categories": [
+        {
+          "id": 7646,
+          "name": "Automatic Tool Sets &amp; Kits",
+          "slug": "automatic-tool-sets-kits"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37411,
+      "sku": "TTSFS",
+      "categories": [
+        {
+          "id": 7646,
+          "name": "Automatic Tool Sets &amp; Kits",
+          "slug": "automatic-tool-sets-kits"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37410,
+      "sku": "TTPSS",
+      "categories": [
+        {
+          "id": 7646,
+          "name": "Automatic Tool Sets &amp; Kits",
+          "slug": "automatic-tool-sets-kits"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37409,
+      "sku": "TTPPS",
+      "categories": [
+        {
+          "id": 7646,
+          "name": "Automatic Tool Sets &amp; Kits",
+          "slug": "automatic-tool-sets-kits"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37408,
+      "sku": "TTPPS-EF",
+      "categories": [
+        {
+          "id": 7646,
+          "name": "Automatic Tool Sets &amp; Kits",
+          "slug": "automatic-tool-sets-kits"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37407,
+      "sku": "TTPFB",
+      "categories": [
+        {
+          "id": 7602,
+          "name": "Semi-Automatic Tool Sets &amp; Kits",
+          "slug": "semi-automatic-tool-sets-kits"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37406,
+      "sku": "TTCFS-M",
+      "categories": [
+        {
+          "id": 7602,
+          "name": "Semi-Automatic Tool Sets &amp; Kits",
+          "slug": "semi-automatic-tool-sets-kits"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37405,
+      "sku": "TTCFS",
+      "categories": [
+        {
+          "id": 7602,
+          "name": "Semi-Automatic Tool Sets &amp; Kits",
+          "slug": "semi-automatic-tool-sets-kits"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37404,
+      "sku": "TTBTS",
+      "categories": [
+        {
+          "id": 7646,
+          "name": "Automatic Tool Sets &amp; Kits",
+          "slug": "automatic-tool-sets-kits"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37403,
+      "sku": "TTBBS",
+      "categories": [
+        {
+          "id": 7646,
+          "name": "Automatic Tool Sets &amp; Kits",
+          "slug": "automatic-tool-sets-kits"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37395,
+      "sku": "TT-MUDRUNNER",
+      "categories": [
+        {
+          "id": 7641,
+          "name": "Powered Compound Applicators",
+          "slug": "powered-compound-applicators"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37394,
+      "sku": "TT-NAIL-SPOTTER",
+      "categories": [
+        {
+          "id": 7599,
+          "name": "Nail Spotters",
+          "slug": "nail-spotters"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37393,
+      "sku": "TT-EASYCLEAN-PUMP",
+      "categories": [
+        {
+          "id": 7590,
+          "name": "Loading Pumps",
+          "slug": "loading-pumps"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37392,
+      "sku": "88TTE",
+      "categories": [
+        {
+          "id": 7589,
+          "name": "Handles",
+          "slug": "handles"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37385,
+      "sku": "TT-WIZARD-COMPACT-FINISHING-BOX-HANDLE",
+      "categories": [
+        {
+          "id": 7589,
+          "name": "Handles",
+          "slug": "handles"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37384,
+      "sku": "TT-SUPPORT-HANDLE-ADAPTER",
+      "categories": [
+        {
+          "id": 7589,
+          "name": "Handles",
+          "slug": "handles"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37377,
+      "sku": "MRX01TT",
+      "categories": [
+        {
+          "id": 7589,
+          "name": "Handles",
+          "slug": "handles"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37375,
+      "sku": "TT-SUPPORT-HANDLE",
+      "categories": [
+        {
+          "id": 7589,
+          "name": "Handles",
+          "slug": "handles"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37374,
+      "sku": "TT-FLAT-BOX-HANDLE",
+      "categories": [
+        {
+          "id": 7589,
+          "name": "Handles",
+          "slug": "handles"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37365,
+      "sku": "TT-EASYFINISH-BOX-HANDLE",
+      "categories": [
+        {
+          "id": 7589,
+          "name": "Handles",
+          "slug": "handles"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37364,
+      "sku": "TT-BRAKELESS-BOX-HANDLE",
+      "categories": [
+        {
+          "id": 7589,
+          "name": "Handles",
+          "slug": "handles"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37363,
+      "sku": "TT-QUICKBOX-QSX-FINISHING-BOX",
+      "categories": [
+        {
+          "id": 7588,
+          "name": "Flat Boxes",
+          "slug": "flat-boxes"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37355,
+      "sku": "TT-POWER-ASSIST-MAXXBOX-FINISHING-BOX",
+      "categories": [
+        {
+          "id": 7588,
+          "name": "Flat Boxes",
+          "slug": "flat-boxes"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37354,
+      "sku": "TT-MAXXBOX-HIGH-CAPACITY-FINISHING-BOX",
+      "categories": [
+        {
+          "id": 7588,
+          "name": "Flat Boxes",
+          "slug": "flat-boxes"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37348,
+      "sku": "15TTE",
+      "categories": [
+        {
+          "id": 7587,
+          "name": "Corner Rollers",
+          "slug": "corner-rollers"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37345,
+      "sku": "TT-EASYCLEAN-FINISHING-BOX",
+      "categories": [
+        {
+          "id": 7588,
+          "name": "Flat Boxes",
+          "slug": "flat-boxes"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37344,
+      "sku": "TT-OUTSIDE-CORNER-ROLLER",
+      "categories": [
+        {
+          "id": 7586,
+          "name": "Corner Bead Rollers",
+          "slug": "corner-bead-rollers"
+        },
+        {
+          "id": 7587,
+          "name": "Corner Rollers",
+          "slug": "corner-rollers"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37335,
+      "sku": "TT-DIRECT-CORNER-FLUSHER",
+      "categories": [
+        {
+          "id": 7584,
+          "name": "Corner Flushers",
+          "slug": "corner-flushers"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37334,
+      "sku": "TT-COMBO-CORNER-FLUSHER",
+      "categories": [
+        {
+          "id": 7584,
+          "name": "Corner Flushers",
+          "slug": "corner-flushers"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37326,
+      "sku": "TT-CORNER-FINISHER",
+      "categories": [
+        {
+          "id": 7583,
+          "name": "Corner Finishers",
+          "slug": "corner-finishers"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37325,
+      "sku": "TT-CORNER-APPLICATOR",
+      "categories": [
+        {
+          "id": 7582,
+          "name": "Angle Boxes &amp; Corner Applicators",
+          "slug": "angle-boxes-corner-applicators"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37324,
+      "sku": "TT-COMPOUND-TUBE",
+      "categories": [
+        {
+          "id": 7581,
+          "name": "Compound Tubes",
+          "slug": "compound-tubes"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37315,
+      "sku": "TT-EASYCLEAN-AUTOMATIC-TAPER",
+      "categories": [
+        {
+          "id": 7578,
+          "name": "Automatic Tapers",
+          "slug": "automatic-tapers"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37314,
+      "sku": "TT-COVE-APPLICATOR-HEAD",
+      "categories": [
+        {
+          "id": 7577,
+          "name": "Applicator Heads",
+          "slug": "applicator-heads"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37312,
+      "sku": "729009",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37311,
+      "sku": "052214",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37310,
+      "sku": "480027",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37309,
+      "sku": "151005",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37308,
+      "sku": "159027",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37307,
+      "sku": "499024",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37306,
+      "sku": "059061F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37305,
+      "sku": "050251F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37304,
+      "sku": "TT-APPLICATOR-HEAD",
+      "categories": [
+        {
+          "id": 7577,
+          "name": "Applicator Heads",
+          "slug": "applicator-heads"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37303,
+      "sku": "142001",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37302,
+      "sku": "140003",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37301,
+      "sku": "TC01TT",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37300,
+      "sku": "700010F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37299,
+      "sku": "050412",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37298,
+      "sku": "149120",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37297,
+      "sku": "054101",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37296,
+      "sku": "056135",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37295,
+      "sku": "650040",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37294,
+      "sku": "650007",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37293,
+      "sku": "800027",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37292,
+      "sku": "859016",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37291,
+      "sku": "149021",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37290,
+      "sku": "EHWJS100",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37289,
+      "sku": "050200",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37288,
+      "sku": "800021F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37287,
+      "sku": "729060",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37286,
+      "sku": "050163",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37285,
+      "sku": "882014",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37284,
+      "sku": "052052",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37283,
+      "sku": "050212F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37282,
+      "sku": "502034",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37281,
+      "sku": "210058F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37280,
+      "sku": "052409",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37279,
+      "sku": "052407B",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37278,
+      "sku": "JCT01TT",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37277,
+      "sku": "050150F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37276,
+      "sku": "196003",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37275,
+      "sku": "729072",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37274,
+      "sku": "804003F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37273,
+      "sku": "T032",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37272,
+      "sku": "054111F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37271,
+      "sku": "GSRTT",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37270,
+      "sku": "310051F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37269,
+      "sku": "209046",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37268,
+      "sku": "202028",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37267,
+      "sku": "704040",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37266,
+      "sku": "90TT",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37265,
+      "sku": "883020",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37264,
+      "sku": "050019",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37263,
+      "sku": "050132F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37262,
+      "sku": "050249",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37261,
+      "sku": "050145",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37260,
+      "sku": "050058",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37259,
+      "sku": "050413",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37258,
+      "sku": "050410B",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37257,
+      "sku": "050500",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37256,
+      "sku": "800018F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37255,
+      "sku": "ERASP0814",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37254,
+      "sku": "SCP001WD",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37253,
+      "sku": "ERASP0614",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37252,
+      "sku": "EIFSAND0614",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37251,
+      "sku": "EALFED72",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37250,
+      "sku": "ERASPSERRATED0614",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37249,
+      "sku": "EALFED60",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37248,
+      "sku": "ERASP0414",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37247,
+      "sku": "ERASPSERRATED0414",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37246,
+      "sku": "EALFED48",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37245,
+      "sku": "ERASP0214",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37244,
+      "sku": "634028",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37243,
+      "sku": "310071",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37242,
+      "sku": "306027G",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37241,
+      "sku": "256027G",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37240,
+      "sku": "254005",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37239,
+      "sku": "050027",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37238,
+      "sku": "RTTCTT",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37237,
+      "sku": "411003",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37236,
+      "sku": "055007",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37235,
+      "sku": "054104",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37234,
+      "sku": "054075",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37233,
+      "sku": "059060",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37232,
+      "sku": "506009",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37231,
+      "sku": "052125",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37230,
+      "sku": "0521496",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37229,
+      "sku": "632026",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37228,
+      "sku": "202020",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37227,
+      "sku": "219091",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37226,
+      "sku": "050152F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37225,
+      "sku": "050023F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37224,
+      "sku": "051105",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37223,
+      "sku": "251025G",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37222,
+      "sku": "251023G",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37221,
+      "sku": "210059",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37220,
+      "sku": "202036",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37219,
+      "sku": "054096F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37218,
+      "sku": "059098",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37217,
+      "sku": "054110F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37216,
+      "sku": "350033F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37215,
+      "sku": "059117",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37214,
+      "sku": "059029",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37213,
+      "sku": "059013",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37212,
+      "sku": "059201",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37211,
+      "sku": "QCATT",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37210,
+      "sku": "054032F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37209,
+      "sku": "212086",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37208,
+      "sku": "052403",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37207,
+      "sku": "502006",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37206,
+      "sku": "720009",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37205,
+      "sku": "480005",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37204,
+      "sku": "149032",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37203,
+      "sku": "059040",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37202,
+      "sku": "159023",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37201,
+      "sku": "889055",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37200,
+      "sku": "149028",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37199,
+      "sku": "179009",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37198,
+      "sku": "250026F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37197,
+      "sku": "140002C",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37196,
+      "sku": "159026",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37195,
+      "sku": "054095F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37194,
+      "sku": "882013",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37193,
+      "sku": "709046",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37192,
+      "sku": "880053",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37191,
+      "sku": "050141",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37190,
+      "sku": "059067",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37189,
+      "sku": "052404B",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37188,
+      "sku": "050405B",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37187,
+      "sku": "480021",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37186,
+      "sku": "059044",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37185,
+      "sku": "151011",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37184,
+      "sku": "808015F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37183,
+      "sku": "709007",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37182,
+      "sku": "050205",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37181,
+      "sku": "819038",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37180,
+      "sku": "054028",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37179,
+      "sku": "861014",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37178,
+      "sku": "857355",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37177,
+      "sku": "700004F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37176,
+      "sku": "762011",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37175,
+      "sku": "209047",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37174,
+      "sku": "200052F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37173,
+      "sku": "054059F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37172,
+      "sku": "159024",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37171,
+      "sku": "052121F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37170,
+      "sku": "050110F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37169,
+      "sku": "059119",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37168,
+      "sku": "054118F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37167,
+      "sku": "054116F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37166,
+      "sku": "050041F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37165,
+      "sku": "050034F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37164,
+      "sku": "722039",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37163,
+      "sku": "056142F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37162,
+      "sku": "050113F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37161,
+      "sku": "059129",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37160,
+      "sku": "050063",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37159,
+      "sku": "050204",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37158,
+      "sku": "801009",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37157,
+      "sku": "190034",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37156,
+      "sku": "811018",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37155,
+      "sku": "880038",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37154,
+      "sku": "889017",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37153,
+      "sku": "880028",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37152,
+      "sku": "CNTT",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37151,
+      "sku": "050128F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37150,
+      "sku": "402017F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37149,
+      "sku": "050123",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37148,
+      "sku": "050083F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37147,
+      "sku": "050086F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37146,
+      "sku": "052576",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37145,
+      "sku": "052150",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37144,
+      "sku": "213051",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37143,
+      "sku": "209050",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37142,
+      "sku": "190002",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37141,
+      "sku": "050154",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37140,
+      "sku": "502007",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37139,
+      "sku": "402012",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37138,
+      "sku": "920003",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37137,
+      "sku": "402033",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37136,
+      "sku": "059120",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37135,
+      "sku": "050070F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37134,
+      "sku": "050064F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37133,
+      "sku": "050043F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37132,
+      "sku": "882012",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37131,
+      "sku": "059092",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37130,
+      "sku": "804272",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37129,
+      "sku": "210024F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37128,
+      "sku": "502005F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37127,
+      "sku": "500028",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37126,
+      "sku": "203010",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37125,
+      "sku": "889035",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37124,
+      "sku": "059091",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37123,
+      "sku": "209058",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37122,
+      "sku": "804254",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37121,
+      "sku": "700036",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37120,
+      "sku": "402002F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37119,
+      "sku": "480002F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37118,
+      "sku": "059161",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37117,
+      "sku": "059217",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37116,
+      "sku": "889030",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37115,
+      "sku": "219092",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37114,
+      "sku": "059005",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37113,
+      "sku": "804234",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37112,
+      "sku": "809011",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37111,
+      "sku": "681015",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37110,
+      "sku": "486001F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37109,
+      "sku": "310024F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37108,
+      "sku": "300040F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37107,
+      "sku": "300009",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37106,
+      "sku": "310096",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37105,
+      "sku": "300026F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37104,
+      "sku": "509008",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37103,
+      "sku": "260024F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37102,
+      "sku": "250040F",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37101,
+      "sku": "250009",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37100,
+      "sku": "059107",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37099,
+      "sku": "059024",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37098,
+      "sku": "059038",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37097,
+      "sku": "219095",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37096,
+      "sku": "GSR-TT",
+      "categories": [
+        {
+          "id": 7216,
+          "name": "Goosenecks, Box Fillers &amp; Adapters",
+          "slug": "goosenecks-box-fillers-adapters"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37093,
+      "sku": "TT-GOOSENECK",
+      "categories": [
+        {
+          "id": 7216,
+          "name": "Goosenecks, Box Fillers &amp; Adapters",
+          "slug": "goosenecks-box-fillers-adapters"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37092,
+      "sku": "90T",
+      "categories": [
+        {
+          "id": 7216,
+          "name": "Goosenecks, Box Fillers &amp; Adapters",
+          "slug": "goosenecks-box-fillers-adapters"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37091,
+      "sku": "CTA01TT",
+      "categories": [
+        {
+          "id": 7216,
+          "name": "Goosenecks, Box Fillers &amp; Adapters",
+          "slug": "goosenecks-box-fillers-adapters"
+        }
+      ],
+      "tags": [
+        {
+          "id": 7218,
+          "name": "Drywall Finishing Tools",
+          "slug": "drywall-finishing-tools"
+        },
+        {
+          "id": 7718,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ],
+      "brands": [
+        {
+          "id": 7719,
+          "name": "TapeTech",
+          "slug": "tapetech"
+        }
+      ]
+    },
+    {
+      "id": 37006,
+      "sku": "CP-20",
+      "categories": [
+        {
+          "id": 7223,
+          "name": "Replacement Parts",
+          "slug": "replacement-parts"
+        }
+      ],
+      "tags": [],
+      "brands": [
+        {
+          "id": 7656,
+          "name": "Platinum Drywall Tools",
+          "slug": "platinum-drywall-tools"
+        }
+      ]
+    }
+  ]
+}

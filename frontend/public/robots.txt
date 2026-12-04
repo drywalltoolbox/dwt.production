@@ -1,12 +1,8 @@
 User-agent: *
 __DTB_ROBOTS_RULE__
 
-# Utility routes have no search value. These crawl rules are not access controls;
-# authentication and server-side authorization protect account and commerce data.
-Disallow: /dashboard
-Disallow: /checkout
-Disallow: /cart
-Disallow: /settings/
+# Utility and account routes emit a noindex directive. Keep them crawlable so
+# search engines can read that directive; robots rules are not access controls.
 
 # Keep private WordPress surfaces and generic REST resources out of crawl queues.
 # More-specific exceptions preserve public read-only storefront rendering endpoints.

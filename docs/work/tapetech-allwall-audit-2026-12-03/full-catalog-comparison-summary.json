@@ -1,0 +1,134 @@
+{
+  "captured_on": "2026-12-04",
+  "identity_rule": "All-Wall manufacturer MPN -> DTB official catalog SKU; retailer SKU/item IDs are not ingested or used",
+  "allwall_total_unique_mpns_including_non_individual_products": 884,
+  "allwall_individual_tapetech_part_mpn_count": 841,
+  "allwall_non_individual_kit_or_pack_mpn_count": 43,
+  "official_catalog_tapetech_parts_compared": 215,
+  "official_catalog_single_part_offer_rows": 215,
+  "official_catalog_kit_or_multi_pack_part_rows": 0,
+  "allwall_individual_mpn_to_official_catalog_sku_match_counts": {
+    "no_official_catalog_sku_match": 670,
+    "exact_text": 170,
+    "separator_normalized_candidate": 1
+  },
+  "allwall_catalog_crosswalk_rows": 841,
+  "allwall_all_products_crosswalk_rows": 884,
+  "allwall_mpns_missing_from_official_catalog_rows": 670,
+  "allwall_individual_mpns_without_individual_offer_sku": 670,
+  "allwall_individual_exact_sku_matches_to_single_part_offers": 170,
+  "allwall_individual_normalized_candidates_to_single_part_offers": 1,
+  "allwall_individual_mpn_matches_only_to_kit_or_multipack_offers": 0,
+  "allwall_mpn_normalized_identity_candidate_rows": 1,
+  "official_parts_missing_from_allwall_reference_rows": 44,
+  "allwall_vs_local_name_comparison_for_matched_individual_rows": {
+    "match": 170,
+    "different": 1
+  },
+  "allwall_vs_local_regular_price_comparison_for_matched_individual_rows": {
+    "match": 170,
+    "missing_price": 1
+  },
+  "allwall_vs_local_sale_price_comparison_for_matched_individual_rows": {
+    "missing_price": 171
+  },
+  "allwall_vs_live_current_price_comparison_for_matched_individual_rows": {
+    "match": 48,
+    "different": 118,
+    "missing_price": 5
+  },
+  "official_catalog_parts_full_comparison_rows": 215,
+  "official_parts_with_exact_live_sku_record": 215,
+  "local_catalog_to_live_comparison_counts_for_all_215_parts": {
+    "live_name_comparison": {
+      "different": 170,
+      "match": 45
+    },
+    "live_categories_comparison": {
+      "match": 215
+    },
+    "live_tags_comparison": {
+      "match": 215
+    },
+    "live_brands_comparison": {
+      "match": 215
+    },
+    "live_regular_price_comparison": {
+      "different": 170,
+      "match": 45
+    },
+    "live_sale_price_comparison": {
+      "different": 166,
+      "match": 49
+    },
+    "live_stock_status_comparison": {
+      "match": 215
+    },
+    "live_stock_quantity_comparison": {
+      "match": 215
+    },
+    "live_images_comparison": {
+      "match": 210,
+      "different": 5
+    },
+    "live_images_filename_comparison": {
+      "match": 215
+    }
+  },
+  "official_parts_with_any_audited_local_live_difference": 170,
+  "allwall_taxonomy_crosswalk_rows": 18,
+  "allwall_individual_parts_by_schematic_tool_rows": 1572,
+  "allwall_mpns_with_official_schematic_callout_match": 338,
+  "allwall_mpns_with_exact_schematic_callout_match": 337,
+  "allwall_mpns_with_normalized_schematic_callout_candidate": 1,
+  "allwall_mpns_with_schematic_callout_and_official_catalog_sku": 126,
+  "allwall_mpns_with_schematic_callout_but_no_official_catalog_sku": 212,
+  "allwall_mpns_with_configured_tool_only_no_schematic_callout": 37,
+  "allwall_individual_mpns_without_official_schematic_or_catalog_tool_mapping": 466,
+  "field_comparison_counts_for_allwall_matched_individual_rows": {
+    "name": {
+      "different": 170,
+      "match": 1
+    },
+    "categories": {
+      "match": 171
+    },
+    "tags": {
+      "match": 171
+    },
+    "brands": {
+      "match": 171
+    },
+    "regular_price": {
+      "different": 170,
+      "match": 1
+    },
+    "sale_price": {
+      "different": 166,
+      "match": 5
+    },
+    "stock_status": {
+      "match": 171
+    },
+    "stock_quantity": {
+      "match": 171
+    },
+    "images": {
+      "match": 166,
+      "different": 5
+    }
+  },
+  "part_tool_schematic_matrix_rows": 655,
+  "part_tool_schematic_matrix_rows_with_allwall_mpn": 592,
+  "official_parts_with_configured_compatible_tool_skus": 181,
+  "official_parts_without_configured_compatible_tool_skus": 34,
+  "parts_with_flattened_schematic_callout_occurrences": 136,
+  "schematic_callouts_are_identity_fitment_evidence": false,
+  "notes": [
+    "All-Wall retailer item IDs and retailer SKUs are intentionally absent from these outputs.",
+    "All-Wall MPN is compared to the exact DTB catalog SKU first; case/separator-only matches remain labelled candidates.",
+    "All-Wall listed prices were applied to the local official CSV at the user's direction; the dated retailer values did not update WooCommerce runtime pricing. All-Wall stock observations were not applied; Veeqo remains inventory authority.",
+    "All-Wall categories remain retailer taxonomy; DTB categories, tags, and brands are reported separately and are not treated as equivalent taxonomies.",
+    "Tool compatibility comes from the official DTB catalog compatible-tool SKU field. Flattened schematic callouts are reported as separate source evidence and are not independently treated as fitment proof."
+  ]
+}

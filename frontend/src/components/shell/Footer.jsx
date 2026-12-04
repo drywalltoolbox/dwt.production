@@ -4,8 +4,8 @@ import { Link } from 'react-router-dom';
 import { DTB_LOGO_WHITE_URL, handleDtbLogoFallback } from '../../utils/dtbLogoAssets.js';
 import '../../styles/storefront-footer-template.css';
 import { useEditableComponent } from '../../designer/useEditableComponent.js';
-import FOOTER_BACKGROUND_DESKTOP_URL from '../../assets/brand/dtb-footer-background-desktop.jpg';
-import FOOTER_BACKGROUND_MOBILE_URL from '../../assets/brand/dtb-footer-background-mobile.jpg';
+import FOOTER_BACKGROUND_DESKTOP_URL from '../../generated/storefront-chrome/dtb-footer-background-desktop.webp';
+import FOOTER_BACKGROUND_MOBILE_URL from '../../generated/storefront-chrome/dtb-footer-background-mobile.webp';
 
 const FOOTER_GROUPS = [
   {
@@ -22,6 +22,7 @@ const FOOTER_GROUPS = [
       { label: 'Schematics', to: '/schematics' },
       { label: 'Repair Services', to: '/repairs' },
       { label: 'Repair Packages', to: '/repairs/packages' },
+      { label: 'Project Calculators', to: '/calculators' },
     ],
   },
   {
@@ -29,7 +30,9 @@ const FOOTER_GROUPS = [
     links: [
       { label: 'Help', to: '/help' },
       { label: 'Contact Us', to: '/contact' },
-      { label: 'Shipping & Returns', to: '/policies' },
+      { label: 'Shipping Information', to: '/shipping-policy' },
+      { label: 'Return Policy', to: '/return-policy' },
+      { label: 'Store Policies', to: '/policies' },
     ],
   },
   {
@@ -42,18 +45,9 @@ const FOOTER_GROUPS = [
   },
 ];
 
-function XLogo() {
-  return (
-    <svg width="17" height="17" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
-      <path d="M36.6526 3.80782H43.3995L28.6594 20.6548L46 43.5798H32.4225L21.7881 29.6759L9.61989 43.5798H2.86886L18.6349 25.56L2 3.80782H15.9222L25.5348 16.5165L36.6526 3.80782ZM34.2846 39.5414H38.0232L13.8908 7.63408H9.87892L34.2846 39.5414Z" fill="currentColor" />
-    </svg>
-  );
-}
-
 const SOCIAL_LINKS = [
   { label: 'Instagram', href: 'https://www.instagram.com/drywalltoolbox', Icon: Instagram },
   { label: 'Facebook', href: 'https://www.facebook.com/Drywalltoolbox/', Icon: Facebook },
-  { label: 'X', href: 'https://twitter.com', Icon: XLogo },
 ];
 
 function FooterLinkGroup({ title, links }) {

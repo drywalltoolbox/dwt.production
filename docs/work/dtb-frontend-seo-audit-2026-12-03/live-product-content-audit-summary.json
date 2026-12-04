@@ -1,0 +1,15 @@
+{
+  "snapshot_date": "2026-12-04",
+  "published_product_count": 677,
+  "simple": 572,
+  "variable": 105,
+  "empty_description": 0,
+  "description_under_30_words": 27,
+  "description_under_80_words": 502,
+  "empty_short_description": 0,
+  "missing_primary_image": 0,
+  "blank_primary_image_alt_metadata": 637,
+  "exact_duplicate_description_count": 0,
+  "visible_in_product_sitemap": 665,
+  "intentionally_hidden": 12
+}

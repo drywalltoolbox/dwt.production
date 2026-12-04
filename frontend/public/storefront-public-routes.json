@@ -17,8 +17,13 @@
         { "label": "Shop all drywall tools", "href": "/products" },
         { "label": "Browse replacement parts", "href": "/parts" },
         { "label": "Browse tool schematics", "href": "/schematics" },
-        { "label": "Explore repair services", "href": "/repairs/packages" },
-        { "label": "Start a repair request", "href": "/repairs/start" }
+        { "label": "Learn about drywall tool repair", "href": "/repairs" },
+        { "label": "Compare repair packages", "href": "/repairs/packages" },
+        { "label": "Start a repair request", "href": "/repairs/start" },
+        { "label": "Use drywall project calculators", "href": "/calculators" },
+        { "label": "Review shipping information", "href": "/shipping-policy" },
+        { "label": "Read store policies", "href": "/policies" },
+        { "label": "Review return policy", "href": "/return-policy" }
       ]
     },
     "/products": {
@@ -34,7 +39,7 @@
         { "label": "Browse brands", "href": "/products/brands" },
         { "label": "Find replacement parts", "href": "/parts" },
         { "label": "View tool schematics", "href": "/schematics" },
-        { "label": "Explore repair services", "href": "/repairs/packages" }
+        { "label": "Compare repair packages", "href": "/repairs/packages" }
       ]
     },
     "/products/brands": {
@@ -183,8 +188,12 @@
       "heading": "Automatic Tapers",
       "intro": "A practical cross-brand workflow for automatic taper setup, tape loading, application, cleaning, and troubleshooting, with model-specific steps clearly identified.",
       "sections": [
-        { "heading": "Prepare and operate", "text": "Follow shared professional checkpoints for inspection, tape loading, filling, priming, testing, and application." },
-        { "heading": "Clean and troubleshoot", "text": "Use category-wide care and troubleshooting guidance, then consult your exact tool guide for adjustments, disassembly, and service." }
+        { "heading": "What an automatic taper does", "text": "An automatic taper feeds joint tape while delivering joint compound behind it. The goal is a straight, well-bedded pass; tape routing, controls, filling, and adjustments differ by tool design." },
+        { "heading": "Prepare the tool and materials", "text": "Identify the exact taper and consult its current operating guide before loading or adjusting it. Check the tape path, cutter, wheels, and moving parts for cleanliness and free movement. Confirm that the tape, compound, and filling method suit the tool, and have water and cleaning equipment ready." },
+        { "heading": "Load, fill, and prime", "text": "Use the tape route and roll orientation shown for your model, keeping tape flat through its guides. Fill and prime the compound path using the maker's instructions until delivery is consistent. Do not force compound through a blocked tool; stop and clear the cause using the model-specific procedure." },
+        { "heading": "Test before applying tape", "text": "Make a short test pass on scrap board. Confirm that tape tracks correctly and compound coverage is even before working on a finished joint. Use steady movement and controlled pressure, adjusting your technique for the joint and taper design." },
+        { "heading": "Clean and inspect after use", "text": "Empty and flush the tool promptly using the maker's recommended method. Clean the tape path, head, and cutter area without forcing moving parts. Inspect feed components, wheels, cables, seals, and fasteners; lubricate or disassemble only as the exact model guide directs." },
+        { "heading": "Troubleshoot without forcing the tool", "text": "If tape will not advance, pause and check the roll, tape path, cutter area, and dried compound. If delivery is uneven, confirm the tool is filled and primed, the compound is workable, and the path is clear. If tape lifts or wrinkles, recheck tracking and coverage on a test surface. Stop when a jam or adjustment is unclear and follow the model guide." }
       ],
       "links": [
         { "label": "Browse automatic taper schematics", "href": "/schematics?category=automatic-tapers" },
@@ -198,8 +207,10 @@
       "heading": "How to Identify the Right Replacement Part",
       "intro": "Follow the tool model, schematic callout, and part listing to verify a replacement before ordering. Ask for help if any identifier is unclear.",
       "sections": [
-        { "heading": "Start with the exact tool model", "text": "Record the manufacturer, model, and any generation, size, or revision shown on the tool label. Similar names can refer to different equipment." },
-        { "heading": "Match the diagram to the listing", "text": "Use the matching schematic callout to find a part, then check the listing’s exact part number and model fit. Similar appearance alone does not confirm compatibility." }
+        { "heading": "Gather identifiers before searching", "text": "Record the tool manufacturer and exact model from its label, plus any generation, size, or revision. Note the schematic callout or number printed on the old part. Take a clear photo if the label or part marking is difficult to read." },
+        { "heading": "Open the schematic for the exact tool", "text": "Choose the diagram for the same brand, model, and configuration. Check the schematic title before relying on a numbered callout. A callout helps locate a part in a drawing; it does not by itself prove that another part is interchangeable." },
+        { "heading": "Match the callout to a product listing", "text": "Use the verified callout to locate a listing, then compare the exact part number, product details, and stated tool fit. Similar names or appearance are not enough to confirm compatibility. Order only when the identifying details line up." },
+        { "heading": "Pause when details do not match", "text": "If the tool label is worn, the diagram is unclear, or the part number differs, do not guess. Contact parts support with the tool model, schematic reference, and a clear photo of the old part or label so the same evidence can be checked." }
       ],
       "links": [
         { "label": "Browse tool schematics", "href": "/schematics" },
@@ -296,6 +307,33 @@
         { "label": "Browse products", "href": "/products" },
         { "label": "Find replacement parts", "href": "/parts" },
         { "label": "Compare repair packages", "href": "/repairs/packages" }
+      ]
+    },
+    "/terms-of-service": {
+      "title": "Terms of Service",
+      "description": "Drywall Toolbox customer terms for purchases, checkout, shipping, returns, warranties, repairs, accounts, and website use.",
+      "heading": "Terms of Service",
+      "intro": "These Terms of Service govern use of the Drywall Toolbox website and related shopping, account, parts discovery, repair, return, and support features.",
+      "sections": [
+        { "heading": "Agreement and scope", "text": "These Terms govern use of the Drywall Toolbox website at drywalltoolbox.com and related Services. Contact dtb@drywalltoolbox.com or use the Contact page with questions." }
+      ],
+      "links": [
+        { "label": "Store policies", "href": "/policies" },
+        { "label": "Contact our team", "href": "/contact" },
+        { "label": "Privacy Policy", "href": "/privacy-policy" }
+      ]
+    },
+    "/privacy-policy": {
+      "title": "Privacy Policy",
+      "description": "How Drywall Toolbox collects, uses, shares, protects, and retains information for shopping, orders, accounts, repairs, returns, and support.",
+      "heading": "Privacy Policy",
+      "intro": "This policy explains how Drywall Toolbox handles information when you browse the store, search for products or compatible parts, create an account, place an order, use support or repair services, request a return, or interact with the website.",
+      "sections": [
+        { "heading": "Who we are and when this policy applies", "text": "Drywall Toolbox operates drywalltoolbox.com, an online store and service platform for professional drywall tools, replacement parts, accessories, and tool repair services. For questions or privacy requests, contact dtb@drywalltoolbox.com or use the Contact page." }
+      ],
+      "links": [
+        { "label": "Contact Drywall Toolbox", "href": "/contact" },
+        { "label": "Terms of Service", "href": "/terms-of-service" }
       ]
     }
   }

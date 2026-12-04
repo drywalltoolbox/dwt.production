@@ -52,6 +52,34 @@ function normalizedRoutePath(pathname) {
   return String(pathname || '').replace(/\/+$/, '') || '/';
 }
 
+// These routes contain session, account, or case-specific workflow state. Keep
+// their indexing policy centralized so a page cannot become indexable simply
+// because its local SEOHead call forgot the noindex prop.
+function isNonIndexableRoute(pathname) {
+  return pathname === '/cart'
+    || pathname === '/checkout'
+    || pathname.startsWith('/checkout/')
+    || pathname === '/dashboard'
+    || pathname.startsWith('/dashboard/')
+    || pathname === '/settings'
+    || pathname.startsWith('/settings/')
+    || ['/login', '/register', '/forgot-password', '/reset-password'].includes(pathname)
+    || pathname === '/order'
+    || pathname.startsWith('/order/')
+    || pathname === '/order-tracking'
+    || pathname.startsWith('/order-tracking/')
+    || pathname === '/returns'
+    || pathname.startsWith('/returns/')
+    || pathname === '/repairs/start'
+    || pathname === '/repairs/track'
+    || pathname.startsWith('/repairs/status/')
+    || pathname.startsWith('/support/status/')
+    || pathname === '/preview'
+    || pathname.startsWith('/preview/')
+    || pathname === '/error'
+    || pathname.startsWith('/error/');
+}
+
 function currentPathname() {
   if (typeof window === 'undefined') return '';
   return normalizedRoutePath(window.location.pathname);
@@ -66,6 +94,22 @@ function stripSiteName(title) {
   return String(title || '')
     .replace(new RegExp(`\\s*(?:\\||-|—)\\s*${SITE_NAME}\\s*$`, 'i'), '')
     .trim();
+}
+
+function serializeJsonLd(value) {
+  try {
+    const serialized = JSON.stringify(value);
+    if (typeof serialized !== 'string') return '{}';
+    return serialized.replace(/[<>&\u2028\u2029]/g, (character) => ({
+      '<': '\\u003c',
+      '>': '\\u003e',
+      '&': '\\u0026',
+      '\u2028': '\\u2028',
+      '\u2029': '\\u2029',
+    })[character]);
+  } catch {
+    return '{}';
+  }
 }
 
 function normalizeBrowserTitle(title, pathname, noSuffix) {
@@ -113,8 +157,16 @@ export default function SEOHead({
   const schemas = schema
     ? (Array.isArray(schema) ? schema : [schema]).filter(Boolean)
     : [];
+  const hasCollectionSchema = schemas.some((item) => item?.['@type'] === 'CollectionPage');
 
   useLayoutEffect(() => {
+    // Taxonomy route HTML contains a server-generated CollectionPage graph so
+    // crawlers retain useful structured data before hydration. Once the page's
+    // authoritative catalog facets are ready, replace that fallback with the
+    // richer React Helmet schema and avoid emitting duplicate entities.
+    if (hasCollectionSchema) {
+      document.getElementById('dtb-taxonomy-structured-data')?.remove();
+    }
     const setContent = (key, value) => {
       const node = document.head.querySelector(`[data-dtb-seo="${key}"]`);
       if (node) node.setAttribute('content', value);
@@ -122,7 +174,7 @@ export default function SEOHead({
     const titleNode = document.head.querySelector('[data-dtb-seo="title"]');
     if (titleNode) titleNode.textContent = fullTitle;
     setContent('description', safeDesc);
-    setContent('robots', noindex || !SEARCH_INDEXING_ENABLED
+    setContent('robots', noindex || isNonIndexableRoute(pathname) || !SEARCH_INDEXING_ENABLED
       ? 'noindex, follow'
       : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1');
     const canonicalNode = document.head.querySelector('[data-dtb-seo="canonical"]');
@@ -139,7 +191,7 @@ export default function SEOHead({
     setContent('twitter-description', safeDesc);
     setContent('twitter-image', ogImage);
     setContent('twitter-image-alt', ogImageAlt);
-  }, [fullTitle, safeDesc, noindex, canonicalUrl, ogType, ogImage, ogImageAlt]);
+  }, [fullTitle, safeDesc, noindex, pathname, canonicalUrl, ogType, ogImage, ogImageAlt, hasCollectionSchema]);
 
   return (
     <Helmet>
@@ -164,7 +216,7 @@ export default function SEOHead({
         <script
           key={i}
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(s) }}
+          dangerouslySetInnerHTML={{ __html: serializeJsonLd(s) }}
         />
       ))}
     </Helmet>
