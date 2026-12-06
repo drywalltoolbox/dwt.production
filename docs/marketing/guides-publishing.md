@@ -39,15 +39,46 @@ a Node runtime or a second backend-for-frontend.
 ## Editorial workflow
 
 Editors create a Guide in WP Admin, set its title, body, excerpt, topic,
-featured image and alt text, and optionally set SEO title/description,
-noindex, and related guide slugs. Publish status controls public availability.
+featured image and descriptive alt text, and optionally set SEO
+title/description, noindex, and related guide slugs. Each article must use its
+own original hero image; sharing a featured image between guides is rejected.
+The image must be a landscape image of at least 1200 × 675 pixels, with a
+1.45–2.2 aspect ratio and non-empty alt text. The REST publication boundary
+rejects missing, reused, undersized, incorrectly proportioned, or inaccessible
+featured images. The public guide collection omits records without qualifying
+hero media, and the route renderer does not emit an article page without it.
 Use ordinary WordPress Media Library attachments and responsive image sizes;
 do not embed data-URI image payloads or a standalone page shell in the body.
 
+The React Help Center uses its distinct generated hero asset for each bundled
+article. For WordPress guides, `featured_media` is the per-article image
+authority. The frontend validates that it has a public URL, descriptive alt
+text, and qualifying dimensions; it does not substitute a category thumbnail
+or generic image.
+
+### Generated editorial hero assets
+
+These new, topic-specific hero images are stored as source PNGs and optimized
+through `frontend/scripts/responsive-hero-media.json` into responsive WebP
+variants. The first two are wired to current static routes and their article
+cards. The other four are prepared for the supplied article package and remain
+source material until those articles are imported into WordPress.
+
+| Article | Source image |
+| --- | --- |
+| Automatic taper setup and care | `frontend/src/assets/media/help/articles/automatic-taper-setup-and-care.webp` |
+| Replacement part identification | `frontend/src/assets/media/help/articles/replacement-part-identification.webp` |
+| Drywall finish levels 0–5 | `frontend/src/assets/media/help/articles/drywall-finish-levels-0-5.webp` |
+| Cleaning an automatic drywall taper | `frontend/src/assets/media/help/articles/clean-automatic-drywall-taper.webp` |
+| Taping drywall joints | `frontend/src/assets/media/help/articles/tape-drywall-joints.webp` |
+| Diagnosing drywall tape failure | `frontend/src/assets/media/help/articles/diagnose-drywall-tape-failure.webp` |
+
 The supplied HTML articles are source material only. They have not been
-imported or published. Before import, extract embedded images into normal
-Media Library assets, review article HTML for correctness and safe markup,
-and preserve attribution and image alt text.
+imported or published, and the live site currently has no published standard
+posts or REST-enabled Guides content type. Before import, extract embedded
+images into normal Media Library assets, attach the corresponding generated
+hero listed above to each Guide, add its descriptive alt text, review article
+HTML for correctness and safe markup, and preserve attribution.
 
 ## Release and verification boundary
 

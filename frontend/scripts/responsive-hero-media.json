@@ -17,13 +17,25 @@
     "repairsDesktop": "src/assets/media/home/home-repairs-hero-desktop.webp",
     "repairsMobile": "src/assets/media/home/home-hero-repairs-mobile.webp",
     "toolsetBuilder": "src/assets/media/toolset/toolset-hero-automatic-tapers.webp",
+    "automaticTaperArticle": "src/assets/media/help/articles/source/automatic-taper-setup-and-care.png",
+    "replacementPartArticle": "src/assets/media/help/articles/source/replacement-part-identification.png",
+    "drywallFinishLevelsArticle": "src/assets/media/help/articles/source/drywall-finish-levels-0-5.png",
+    "cleanAutomaticTaperArticle": "src/assets/media/help/articles/source/clean-automatic-drywall-taper.png",
+    "tapeDrywallJointsArticle": "src/assets/media/help/articles/source/tape-drywall-joints.png",
+    "drywallTapeFailureArticle": "src/assets/media/help/articles/source/diagnose-drywall-tape-failure.png",
     "dropdownParts": "src/assets/media/catalog/dropdown-heroes/parts.webp",
     "dropdownRepairs": "src/assets/media/catalog/dropdown-heroes/repairs.webp",
     "dropdownSchematics": "src/assets/media/catalog/dropdown-heroes/schematics.webp"
   },
   "sourceWebpOutputs": {
     "homeDesktop": "src/assets/media/home/home-hero-desktop.webp",
-    "homeMobile": "src/assets/media/home/home-hero-mobile.webp"
+    "homeMobile": "src/assets/media/home/home-hero-mobile.webp",
+    "automaticTaperArticle": "src/assets/media/help/articles/automatic-taper-setup-and-care.webp",
+    "replacementPartArticle": "src/assets/media/help/articles/replacement-part-identification.webp",
+    "drywallFinishLevelsArticle": "src/assets/media/help/articles/drywall-finish-levels-0-5.webp",
+    "cleanAutomaticTaperArticle": "src/assets/media/help/articles/clean-automatic-drywall-taper.webp",
+    "tapeDrywallJointsArticle": "src/assets/media/help/articles/tape-drywall-joints.webp",
+    "drywallTapeFailureArticle": "src/assets/media/help/articles/diagnose-drywall-tape-failure.webp"
   },
   "groups": {
     "home": {
@@ -36,6 +48,14 @@
     },
     "toolsetBuilder": {
       "desktop": "toolsetBuilder"
+    },
+    "articles": {
+      "automaticTaper": "automaticTaperArticle",
+      "replacementPart": "replacementPartArticle",
+      "drywallFinishLevels": "drywallFinishLevelsArticle",
+      "cleanAutomaticTaper": "cleanAutomaticTaperArticle",
+      "tapeDrywallJoints": "tapeDrywallJointsArticle",
+      "drywallTapeFailure": "drywallTapeFailureArticle"
     },
     "dropdownParts": {
       "desktop": "dropdownParts"

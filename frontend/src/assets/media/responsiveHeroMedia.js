@@ -35,6 +35,54 @@ import heroToolsetBuilderW960 from "./generated/heroes/toolset-builder-960.webp"
 import heroToolsetBuilderW1080 from "./generated/heroes/toolset-builder-1080.webp";
 import heroToolsetBuilderW1280 from "./generated/heroes/toolset-builder-1280.webp";
 import heroToolsetBuilderW1600 from "./generated/heroes/toolset-builder-1600.webp";
+import heroAutomaticTaperArticleSource from "./help/articles/automatic-taper-setup-and-care.webp";
+import heroAutomaticTaperArticleW480 from "./generated/heroes/automatic-taper-article-480.webp";
+import heroAutomaticTaperArticleW640 from "./generated/heroes/automatic-taper-article-640.webp";
+import heroAutomaticTaperArticleW828 from "./generated/heroes/automatic-taper-article-828.webp";
+import heroAutomaticTaperArticleW960 from "./generated/heroes/automatic-taper-article-960.webp";
+import heroAutomaticTaperArticleW1080 from "./generated/heroes/automatic-taper-article-1080.webp";
+import heroAutomaticTaperArticleW1280 from "./generated/heroes/automatic-taper-article-1280.webp";
+import heroAutomaticTaperArticleW1600 from "./generated/heroes/automatic-taper-article-1600.webp";
+import heroReplacementPartArticleSource from "./help/articles/replacement-part-identification.webp";
+import heroReplacementPartArticleW480 from "./generated/heroes/replacement-part-article-480.webp";
+import heroReplacementPartArticleW640 from "./generated/heroes/replacement-part-article-640.webp";
+import heroReplacementPartArticleW828 from "./generated/heroes/replacement-part-article-828.webp";
+import heroReplacementPartArticleW960 from "./generated/heroes/replacement-part-article-960.webp";
+import heroReplacementPartArticleW1080 from "./generated/heroes/replacement-part-article-1080.webp";
+import heroReplacementPartArticleW1280 from "./generated/heroes/replacement-part-article-1280.webp";
+import heroReplacementPartArticleW1600 from "./generated/heroes/replacement-part-article-1600.webp";
+import heroDrywallFinishLevelsArticleSource from "./help/articles/drywall-finish-levels-0-5.webp";
+import heroDrywallFinishLevelsArticleW480 from "./generated/heroes/drywall-finish-levels-article-480.webp";
+import heroDrywallFinishLevelsArticleW640 from "./generated/heroes/drywall-finish-levels-article-640.webp";
+import heroDrywallFinishLevelsArticleW828 from "./generated/heroes/drywall-finish-levels-article-828.webp";
+import heroDrywallFinishLevelsArticleW960 from "./generated/heroes/drywall-finish-levels-article-960.webp";
+import heroDrywallFinishLevelsArticleW1080 from "./generated/heroes/drywall-finish-levels-article-1080.webp";
+import heroDrywallFinishLevelsArticleW1280 from "./generated/heroes/drywall-finish-levels-article-1280.webp";
+import heroDrywallFinishLevelsArticleW1600 from "./generated/heroes/drywall-finish-levels-article-1600.webp";
+import heroCleanAutomaticTaperArticleSource from "./help/articles/clean-automatic-drywall-taper.webp";
+import heroCleanAutomaticTaperArticleW480 from "./generated/heroes/clean-automatic-taper-article-480.webp";
+import heroCleanAutomaticTaperArticleW640 from "./generated/heroes/clean-automatic-taper-article-640.webp";
+import heroCleanAutomaticTaperArticleW828 from "./generated/heroes/clean-automatic-taper-article-828.webp";
+import heroCleanAutomaticTaperArticleW960 from "./generated/heroes/clean-automatic-taper-article-960.webp";
+import heroCleanAutomaticTaperArticleW1080 from "./generated/heroes/clean-automatic-taper-article-1080.webp";
+import heroCleanAutomaticTaperArticleW1280 from "./generated/heroes/clean-automatic-taper-article-1280.webp";
+import heroCleanAutomaticTaperArticleW1600 from "./generated/heroes/clean-automatic-taper-article-1600.webp";
+import heroTapeDrywallJointsArticleSource from "./help/articles/tape-drywall-joints.webp";
+import heroTapeDrywallJointsArticleW480 from "./generated/heroes/tape-drywall-joints-article-480.webp";
+import heroTapeDrywallJointsArticleW640 from "./generated/heroes/tape-drywall-joints-article-640.webp";
+import heroTapeDrywallJointsArticleW828 from "./generated/heroes/tape-drywall-joints-article-828.webp";
+import heroTapeDrywallJointsArticleW960 from "./generated/heroes/tape-drywall-joints-article-960.webp";
+import heroTapeDrywallJointsArticleW1080 from "./generated/heroes/tape-drywall-joints-article-1080.webp";
+import heroTapeDrywallJointsArticleW1280 from "./generated/heroes/tape-drywall-joints-article-1280.webp";
+import heroTapeDrywallJointsArticleW1600 from "./generated/heroes/tape-drywall-joints-article-1600.webp";
+import heroDrywallTapeFailureArticleSource from "./help/articles/diagnose-drywall-tape-failure.webp";
+import heroDrywallTapeFailureArticleW480 from "./generated/heroes/drywall-tape-failure-article-480.webp";
+import heroDrywallTapeFailureArticleW640 from "./generated/heroes/drywall-tape-failure-article-640.webp";
+import heroDrywallTapeFailureArticleW828 from "./generated/heroes/drywall-tape-failure-article-828.webp";
+import heroDrywallTapeFailureArticleW960 from "./generated/heroes/drywall-tape-failure-article-960.webp";
+import heroDrywallTapeFailureArticleW1080 from "./generated/heroes/drywall-tape-failure-article-1080.webp";
+import heroDrywallTapeFailureArticleW1280 from "./generated/heroes/drywall-tape-failure-article-1280.webp";
+import heroDrywallTapeFailureArticleW1600 from "./generated/heroes/drywall-tape-failure-article-1600.webp";
 import heroDropdownPartsSource from "./catalog/dropdown-heroes/parts.webp";
 import heroDropdownPartsW480 from "./generated/heroes/dropdown-parts-480.webp";
 import heroDropdownPartsW640 from "./generated/heroes/dropdown-parts-640.webp";
@@ -66,6 +114,12 @@ const imageSets = Object.freeze({
   repairsDesktop: Object.freeze({ src: heroRepairsDesktopSource, srcSet: [heroRepairsDesktopW480 + ' 480w', heroRepairsDesktopW640 + ' 640w', heroRepairsDesktopW828 + ' 828w', heroRepairsDesktopW960 + ' 960w', heroRepairsDesktopW1080 + ' 1080w', heroRepairsDesktopW1280 + ' 1280w', heroRepairsDesktopW1600 + ' 1600w', heroRepairsDesktopW1920 + ' 1920w', heroRepairsDesktopSource + ' 1983w'].join(', '), width: 1983, height: 793 }),
   repairsMobile: Object.freeze({ src: heroRepairsMobileSource, srcSet: [heroRepairsMobileW480 + ' 480w', heroRepairsMobileW640 + ' 640w', heroRepairsMobileW828 + ' 828w', heroRepairsMobileSource + ' 941w'].join(', '), width: 941, height: 1672 }),
   toolsetBuilder: Object.freeze({ src: heroToolsetBuilderSource, srcSet: [heroToolsetBuilderW480 + ' 480w', heroToolsetBuilderW640 + ' 640w', heroToolsetBuilderW828 + ' 828w', heroToolsetBuilderW960 + ' 960w', heroToolsetBuilderW1080 + ' 1080w', heroToolsetBuilderW1280 + ' 1280w', heroToolsetBuilderW1600 + ' 1600w', heroToolsetBuilderSource + ' 1774w'].join(', '), width: 1774, height: 887 }),
+  automaticTaperArticle: Object.freeze({ src: heroAutomaticTaperArticleSource, srcSet: [heroAutomaticTaperArticleW480 + ' 480w', heroAutomaticTaperArticleW640 + ' 640w', heroAutomaticTaperArticleW828 + ' 828w', heroAutomaticTaperArticleW960 + ' 960w', heroAutomaticTaperArticleW1080 + ' 1080w', heroAutomaticTaperArticleW1280 + ' 1280w', heroAutomaticTaperArticleW1600 + ' 1600w', heroAutomaticTaperArticleSource + ' 1672w'].join(', '), width: 1672, height: 941 }),
+  replacementPartArticle: Object.freeze({ src: heroReplacementPartArticleSource, srcSet: [heroReplacementPartArticleW480 + ' 480w', heroReplacementPartArticleW640 + ' 640w', heroReplacementPartArticleW828 + ' 828w', heroReplacementPartArticleW960 + ' 960w', heroReplacementPartArticleW1080 + ' 1080w', heroReplacementPartArticleW1280 + ' 1280w', heroReplacementPartArticleW1600 + ' 1600w', heroReplacementPartArticleSource + ' 1672w'].join(', '), width: 1672, height: 941 }),
+  drywallFinishLevelsArticle: Object.freeze({ src: heroDrywallFinishLevelsArticleSource, srcSet: [heroDrywallFinishLevelsArticleW480 + ' 480w', heroDrywallFinishLevelsArticleW640 + ' 640w', heroDrywallFinishLevelsArticleW828 + ' 828w', heroDrywallFinishLevelsArticleW960 + ' 960w', heroDrywallFinishLevelsArticleW1080 + ' 1080w', heroDrywallFinishLevelsArticleW1280 + ' 1280w', heroDrywallFinishLevelsArticleW1600 + ' 1600w', heroDrywallFinishLevelsArticleSource + ' 1672w'].join(', '), width: 1672, height: 941 }),
+  cleanAutomaticTaperArticle: Object.freeze({ src: heroCleanAutomaticTaperArticleSource, srcSet: [heroCleanAutomaticTaperArticleW480 + ' 480w', heroCleanAutomaticTaperArticleW640 + ' 640w', heroCleanAutomaticTaperArticleW828 + ' 828w', heroCleanAutomaticTaperArticleW960 + ' 960w', heroCleanAutomaticTaperArticleW1080 + ' 1080w', heroCleanAutomaticTaperArticleW1280 + ' 1280w', heroCleanAutomaticTaperArticleW1600 + ' 1600w', heroCleanAutomaticTaperArticleSource + ' 1672w'].join(', '), width: 1672, height: 941 }),
+  tapeDrywallJointsArticle: Object.freeze({ src: heroTapeDrywallJointsArticleSource, srcSet: [heroTapeDrywallJointsArticleW480 + ' 480w', heroTapeDrywallJointsArticleW640 + ' 640w', heroTapeDrywallJointsArticleW828 + ' 828w', heroTapeDrywallJointsArticleW960 + ' 960w', heroTapeDrywallJointsArticleW1080 + ' 1080w', heroTapeDrywallJointsArticleW1280 + ' 1280w', heroTapeDrywallJointsArticleW1600 + ' 1600w', heroTapeDrywallJointsArticleSource + ' 1672w'].join(', '), width: 1672, height: 941 }),
+  drywallTapeFailureArticle: Object.freeze({ src: heroDrywallTapeFailureArticleSource, srcSet: [heroDrywallTapeFailureArticleW480 + ' 480w', heroDrywallTapeFailureArticleW640 + ' 640w', heroDrywallTapeFailureArticleW828 + ' 828w', heroDrywallTapeFailureArticleW960 + ' 960w', heroDrywallTapeFailureArticleW1080 + ' 1080w', heroDrywallTapeFailureArticleW1280 + ' 1280w', heroDrywallTapeFailureArticleW1600 + ' 1600w', heroDrywallTapeFailureArticleSource + ' 1672w'].join(', '), width: 1672, height: 941 }),
   dropdownParts: Object.freeze({ src: heroDropdownPartsSource, srcSet: [heroDropdownPartsW480 + ' 480w', heroDropdownPartsW640 + ' 640w', heroDropdownPartsW828 + ' 828w', heroDropdownPartsW960 + ' 960w', heroDropdownPartsW1080 + ' 1080w', heroDropdownPartsW1280 + ' 1280w', heroDropdownPartsSource + ' 1568w'].join(', '), width: 1568, height: 1003 }),
   dropdownRepairs: Object.freeze({ src: heroDropdownRepairsSource, srcSet: [heroDropdownRepairsW480 + ' 480w', heroDropdownRepairsW640 + ' 640w', heroDropdownRepairsW828 + ' 828w', heroDropdownRepairsW960 + ' 960w', heroDropdownRepairsW1080 + ' 1080w', heroDropdownRepairsW1280 + ' 1280w', heroDropdownRepairsW1600 + ' 1600w', heroDropdownRepairsW1920 + ' 1920w', heroDropdownRepairsSource + ' 1983w'].join(', '), width: 1983, height: 793 }),
   dropdownSchematics: Object.freeze({ src: heroDropdownSchematicsSource, srcSet: [heroDropdownSchematicsW480 + ' 480w', heroDropdownSchematicsW640 + ' 640w', heroDropdownSchematicsW828 + ' 828w', heroDropdownSchematicsW960 + ' 960w', heroDropdownSchematicsW1080 + ' 1080w', heroDropdownSchematicsW1280 + ' 1280w', heroDropdownSchematicsSource + ' 1536w'].join(', '), width: 1536, height: 1024 }),
@@ -75,6 +129,7 @@ export const RESPONSIVE_HERO_MEDIA = Object.freeze({
   home: Object.freeze({ desktop: imageSets.homeDesktop, mobile: imageSets.homeMobile }),
   repairs: Object.freeze({ desktop: imageSets.repairsDesktop, mobile: imageSets.repairsMobile }),
   toolsetBuilder: Object.freeze({ desktop: imageSets.toolsetBuilder }),
+  articles: Object.freeze({ automaticTaper: imageSets.automaticTaperArticle, replacementPart: imageSets.replacementPartArticle, drywallFinishLevels: imageSets.drywallFinishLevelsArticle, cleanAutomaticTaper: imageSets.cleanAutomaticTaperArticle, tapeDrywallJoints: imageSets.tapeDrywallJointsArticle, drywallTapeFailure: imageSets.drywallTapeFailureArticle }),
   dropdownParts: Object.freeze({ desktop: imageSets.dropdownParts }),
   dropdownRepairs: Object.freeze({ desktop: imageSets.dropdownRepairs }),
   dropdownSchematics: Object.freeze({ desktop: imageSets.dropdownSchematics }),

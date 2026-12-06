@@ -1,6 +1,7 @@
-import { ArrowRight, Check, ClipboardList, FileSearch, Hash, HelpCircle, Search } from 'lucide-react';
+import { ArrowRight, Check, ClipboardList, FileSearch, Hash, HelpCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEOHead from '../shared/SEOHead.jsx';
+import { RESPONSIVE_HERO_MEDIA } from '../../assets/media/responsiveHeroMedia.js';
 import '../../styles/help-resources.css';
 
 const IDENTIFICATION_STEPS = [
@@ -23,17 +24,23 @@ const IDENTIFICATION_STEPS = [
 ];
 
 export default function HelpReplacementPartArticle() {
+  const heroImage = RESPONSIVE_HERO_MEDIA.articles.replacementPart;
+
   return (
     <div className="help-page help-article-page">
-      <SEOHead title="How to Identify the Right Drywall Tool Part" description="A Drywall Toolbox step-by-step guide to identifying replacement parts with the exact tool model, schematic callout, and product listing." canonical="/help/guides/find-a-replacement-part" />
+      <SEOHead title="How to Identify the Right Drywall Tool Part" description="A Drywall Toolbox step-by-step guide to identifying replacement parts with the exact tool model, schematic callout, and product listing." canonical="/help/guides/find-a-replacement-part" og={{ type: 'article', image: heroImage.src, imageAlt: 'A tradesperson checks a machined replacement part against its technical drawing.' }} />
       <article className="help-article-shell">
-        <nav className="help-breadcrumbs" aria-label="Breadcrumb"><Link to="/help">Help Center</Link><ArrowRight size={14} aria-hidden="true" /><Link to="/help/guides">Guides & Resources</Link><ArrowRight size={14} aria-hidden="true" /><span aria-current="page">Find a replacement part</span></nav>
+        <nav className="help-breadcrumbs" aria-label="Breadcrumb"><Link to="/help">Help Center</Link><ArrowRight size={14} aria-hidden="true" /><Link to="/help/guides">Blog &amp; Guides</Link><ArrowRight size={14} aria-hidden="true" /><span aria-current="page">Find a replacement part</span></nav>
         <header className="help-article-header">
           <span className="help-article-eyebrow">Drywall Toolbox field guide · Parts & schematics</span>
           <h1>How to identify the right <span>replacement part</span></h1>
           <p>A practical identification workflow for matching your tool, its schematic, and the part listing before you order.</p>
           <div className="help-article-meta"><span><FileSearch size={16} aria-hidden="true" />Parts identification</span><span><ClipboardList size={16} aria-hidden="true" />About 4 min</span></div>
         </header>
+
+        <figure className="help-article-hero">
+          <img src={heroImage.src} srcSet={heroImage.srcSet} sizes="100vw" width={heroImage.width} height={heroImage.height} alt="A tradesperson checks a machined replacement part against its technical drawing." fetchPriority="high" decoding="async" />
+        </figure>
 
         <section className="help-article-overview" aria-labelledby="help-part-overview-title">
           <span className="help-article-overview__icon"><Hash size={22} aria-hidden="true" /></span>
@@ -58,17 +65,16 @@ export default function HelpReplacementPartArticle() {
               <aside className="help-article-tip"><HelpCircle size={20} aria-hidden="true" /><div><strong>Appearance alone is not a fit check.</strong><p>Similar-looking parts can belong to different models. Verify the model and part number before placing an order.</p></div></aside>
             </section>
           </div>
-          <aside className="help-article-sidebar" aria-label="Part identification links">
-            <h2>Open the parts tools</h2>
-            <p>Choose the matching diagram, then review the exact replacement listing.</p>
-            <Link className="help-resource-primary-button" to="/schematics">Browse tool schematics <Search size={16} aria-hidden="true" /></Link>
-            <p className="help-article-source">Need help with an unclear model or callout? Include the identifiers you found so the team can follow the same trail.</p>
-            <Link className="help-article-sidebar-link" to="/contact">Contact parts support <ArrowRight size={16} aria-hidden="true" /></Link>
+          <aside className="help-article-sidebar" aria-label="Related reading">
+            <span className="help-section-eyebrow">Related reading</span>
+            <h2>Learn the workflow first.</h2>
+            <p>Read the automatic taper setup and care guide for a step-by-step example of model-specific tool guidance.</p>
+            <Link className="help-article-sidebar-link" to="/help/guides/automatic-taper-setup">Automatic taper setup, use &amp; care <ArrowRight size={16} aria-hidden="true" /></Link>
           </aside>
         </div>
         <section className="help-article-next" aria-labelledby="help-part-next-title">
-          <div><span className="help-section-eyebrow">Continue your search</span><h2 id="help-part-next-title">Use the information you verified.</h2><p>Browse the schematic library, search replacement parts, or ask for help before ordering.</p></div>
-          <div><Link to="/schematics">Browse schematics <ArrowRight size={16} aria-hidden="true" /></Link><Link to="/parts">Search replacement parts <ArrowRight size={16} aria-hidden="true" /></Link><Link to="/help/guides">Browse all guides <ArrowRight size={16} aria-hidden="true" /></Link></div>
+          <div><span className="help-section-eyebrow">More to read</span><h2 id="help-part-next-title">Keep learning with our how-to guides.</h2><p>Browse practical articles and step-by-step information from Drywall Toolbox.</p></div>
+          <div><Link to="/help/guides/automatic-taper-setup">Automatic taper setup &amp; care <ArrowRight size={16} aria-hidden="true" /></Link><Link to="/help/guides">Browse all articles <ArrowRight size={16} aria-hidden="true" /></Link></div>
         </section>
       </article>
     </div>

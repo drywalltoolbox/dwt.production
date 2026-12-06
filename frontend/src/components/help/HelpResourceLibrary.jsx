@@ -1,32 +1,35 @@
 import { useEffect, useState } from 'react';
-import { ArrowRight, BookOpen, ChevronRight, Clock3, FileText, Play, Search, Wrench } from 'lucide-react';
+import { ArrowRight, BookOpen, ChevronRight, Clock3, Search } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { getGuides } from '../../api/guides.js';
 import SEOHead from '../shared/SEOHead.jsx';
-import repairServiceImage from '../../assets/media/repairs/repair-service-package.webp';
-import { HELP_EQUIPMENT, HELP_RESOURCE_FILTERS, HELP_RESOURCES } from '../../data/helpResources.js';
-import { resolveCategoryThumbnailSet } from '../../utils/categoryThumbnailImages.js';
+import { HELP_RESOURCES } from '../../data/helpResources.js';
+import { RESPONSIVE_HERO_MEDIA } from '../../assets/media/responsiveHeroMedia.js';
 import '../../styles/help-resources.css';
 
 const RESOURCE_ICONS = {
-  'Setup & use guide': BookOpen,
-  'Parts reference': FileText,
-  'Equipment guide': Wrench,
-  'Manufacturer resource': Play,
-  'Repair support': Wrench,
+  'How-to guide': BookOpen,
+};
+
+const RESOURCE_HERO_IMAGES = {
+  'automatic-tapers-guide': {
+    ...RESPONSIVE_HERO_MEDIA.articles.automaticTaper,
+    alt: 'A drywall finisher preparing an automatic taper at a clean workshop bench.',
+  },
+  'identify-replacement-part': {
+    ...RESPONSIVE_HERO_MEDIA.articles.replacementPart,
+    alt: 'A tradesperson checks a machined replacement part against its technical drawing.',
+  },
 };
 
 function ResourceCard({ resource }) {
   const Icon = RESOURCE_ICONS[resource.type] || BookOpen;
-  const image = resource.image?.src ? resource.image : resource.imageSlug === 'repair-service'
-    ? { src: repairServiceImage }
-    : resolveCategoryThumbnailSet({ slug: resource.imageSlug });
-  const imageSrc = typeof image === 'string' ? image : image.src;
-  const imageSrcSet = typeof image === 'string' ? undefined : image.srcSet;
+  const image = resource.image || RESOURCE_HERO_IMAGES[resource.id] || null;
+  if (!image?.src) return null;
   const content = (
     <>
       <span className="help-resource-card__image-wrap">
-        <img src={imageSrc} srcSet={imageSrcSet} sizes="(max-width: 680px) 80vw, 340px" alt={resource.image?.alt || ''} loading="lazy" />
+        <img src={image.src} srcSet={image.srcSet} sizes="(max-width: 680px) 80vw, 340px" width={image.width} height={image.height} alt={image.alt} loading="lazy" decoding="async" />
       </span>
       <span className="help-resource-card__content">
         <span className="help-resource-card__type"><Icon size={13} aria-hidden="true" />{resource.type}</span>
@@ -40,41 +43,16 @@ function ResourceCard({ resource }) {
     </>
   );
 
-  return resource.internal
-    ? <Link className="help-resource-card" to={resource.href}>{content}</Link>
-    : <a className="help-resource-card" href={resource.href} target="_blank" rel="noreferrer">{content}</a>;
-}
-
-export function HelpEquipmentBrowser({ compact = false }) {
-  return (
-    <section className={`help-equipment${compact ? ' help-equipment--compact' : ''}`} aria-labelledby="help-equipment-title">
-      <div className="help-section-heading">
-        <div><span className="help-section-eyebrow">Browse by equipment</span><h2 id="help-equipment-title">Find help for the tools you use.</h2><p>Open an equipment category to browse products, details, and related parts.</p></div>
-        <Link className="help-text-link" to="/products">View all equipment <ArrowRight size={17} aria-hidden="true" /></Link>
-      </div>
-      <div className="help-equipment-grid">
-        {HELP_EQUIPMENT.map((equipment) => {
-          const image = resolveCategoryThumbnailSet({ slug: equipment.imageSlug });
-          return (
-            <Link className="help-equipment-card" to={equipment.href} key={equipment.slug}>
-              <img src={image.src} srcSet={image.srcSet} sizes="(max-width: 640px) 42vw, 180px" alt="" loading="lazy" />
-              <strong>{equipment.label}</strong>
-              <ChevronRight size={17} aria-hidden="true" />
-            </Link>
-          );
-        })}
-      </div>
-    </section>
-  );
+  return <Link className="help-resource-card" to={resource.href}>{content}</Link>;
 }
 
 export function HelpFeaturedGuides() {
-  const featured = HELP_RESOURCES.filter((resource) => ['tapetech-07tt-setup', 'identify-replacement-part', 'parts-diagram-library', 'repair-services'].includes(resource.id));
+  const featured = HELP_RESOURCES;
   return (
     <section className="help-featured" aria-labelledby="help-featured-title">
       <div className="help-section-heading">
-        <div><span className="help-section-eyebrow">Guides & resources</span><h2 id="help-featured-title">Get the next step clear.</h2><p>Model-specific instructions, part references, and service information from Drywall Toolbox and tool manufacturers.</p></div>
-        <Link className="help-text-link" to="/help/guides">Browse all guides <ArrowRight size={17} aria-hidden="true" /></Link>
+        <div><span className="help-section-eyebrow">From the blog</span><h2 id="help-featured-title">Guides and how-tos</h2><p>Practical articles and step-by-step information from Drywall Toolbox.</p></div>
+        <Link className="help-text-link" to="/help/guides">Browse all articles <ArrowRight size={17} aria-hidden="true" /></Link>
       </div>
       <div className="help-resource-grid help-resource-grid--featured">
         {featured.map((resource) => <ResourceCard key={resource.id} resource={resource} />)}
@@ -85,8 +63,6 @@ export function HelpFeaturedGuides() {
 
 export default function HelpResourceLibrary() {
   const [searchParams, setSearchParams] = useSearchParams();
-  const requestedFilter = searchParams.get('category');
-  const activeFilter = HELP_RESOURCE_FILTERS.some(({ id }) => id === requestedFilter) ? requestedFilter : 'all';
   const [query, setQuery] = useState(searchParams.get('q') || '');
   const submittedQuery = (searchParams.get('q') || '').trim().toLowerCase();
   const [guidePageState, setGuidePageState] = useState({ query: submittedQuery, page: 1 });
@@ -111,26 +87,17 @@ export default function HelpResourceLibrary() {
   }, [submittedQuery, guidePage, guideAttempt, guideRequestKey]);
   const requestPending = guideState.requestKey !== guideRequestKey;
   const editorialGuides = guideState.guides.map((guide) => ({
-    id: `wp-guide-${guide.id}`, type: 'Guide', title: guide.title,
+    id: `wp-guide-${guide.id}`, type: 'Article', title: guide.title,
     description: guide.excerpt, category: guide.topics[0]?.slug || 'all',
     image: guide.image, href: `/help/guides/${guide.slug}`, internal: true,
     readTime: `${guide.readMinutes} min read`,
   }));
-  const resources = [...editorialGuides, ...HELP_RESOURCES].filter((resource) => {
-    const categoryMatch = activeFilter === 'all' || resource.category === activeFilter;
-    const queryMatch = !submittedQuery || `${resource.title} ${resource.description} ${resource.type} ${resource.category}`.toLowerCase().includes(submittedQuery);
-    return categoryMatch && queryMatch;
-  });
-
-  const updateFilter = (id) => {
-    const next = new URLSearchParams(searchParams);
-    if (id === 'all') next.delete('category');
-    else next.set('category', id);
-    setSearchParams(next, { replace: true });
-  };
+  const resources = [...editorialGuides, ...HELP_RESOURCES].filter((resource) =>
+    !submittedQuery || `${resource.title} ${resource.description} ${resource.type} ${resource.category}`.toLowerCase().includes(submittedQuery));
   const submitSearch = (event) => {
     event.preventDefault();
     const next = new URLSearchParams(searchParams);
+    next.delete('category');
     const nextQuery = query.trim();
     setGuidePageState({ query: nextQuery.toLowerCase(), page: 1 });
     if (nextQuery) next.set('q', nextQuery);
@@ -140,37 +107,33 @@ export default function HelpResourceLibrary() {
 
   return (
     <div className="help-page help-resource-page">
-      <SEOHead title="Guides & Resources" description="Browse drywall tool setup, operation, maintenance, parts schematics, equipment, and repair resources." canonical="/help/guides" />
+      <SEOHead title="Blog & How-to Guides" description="Read practical how-to articles and informational guides for professional drywall tools." canonical="/help/guides" />
       <section className="help-resource-hero">
         <div className="help-resource-hero__blueprint" aria-hidden="true" />
         <div className="help-resource-shell help-resource-hero__inner">
-          <nav className="help-breadcrumbs" aria-label="Breadcrumb"><Link to="/help">Help Center</Link><ChevronRight size={15} aria-hidden="true" /><span aria-current="page">Guides & Resources</span></nav>
-          <span className="help-section-eyebrow">Guides & resources</span>
-          <h1>Browse expert <span>guides</span></h1>
-          <p>Step-by-step setup, maintenance, parts, and repair resources for professional drywall tools and equipment.</p>
+          <nav className="help-breadcrumbs" aria-label="Breadcrumb"><Link to="/help">Help Center</Link><ChevronRight size={15} aria-hidden="true" /><span aria-current="page">Blog &amp; Guides</span></nav>
+          <span className="help-section-eyebrow">Drywall Toolbox blog</span>
+          <h1>Guides, how-tos <span>&amp; articles</span></h1>
+          <p>Clear, practical information to help you understand drywall tools, setup, care, and common questions.</p>
           <form className="help-search help-resource-search" onSubmit={submitSearch} role="search">
-            <Search size={21} aria-hidden="true" /><label className="help-sr-only" htmlFor="help-resource-search">Search guides and resources</label>
-            <input id="help-resource-search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search guides, tutorials, schematics..." />
+            <Search size={21} aria-hidden="true" /><label className="help-sr-only" htmlFor="help-resource-search">Search articles and guides</label>
+            <input id="help-resource-search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search articles and how-to guides..." />
             <button type="submit">Search</button>
           </form>
         </div>
       </section>
 
-      <div className="help-resource-shell help-resource-content">
-        <nav className="help-resource-filters" aria-label="Filter guides by topic">
-          {HELP_RESOURCE_FILTERS.map(({ id, label }) => <button type="button" key={id} className={activeFilter === id ? 'is-active' : ''} aria-pressed={activeFilter === id} onClick={() => updateFilter(id)}>{label}</button>)}
-        </nav>
+      <main className="help-resource-shell help-resource-content">
         <div className="help-section-heading help-resource-results-heading">
-          <div><span className="help-section-eyebrow">Knowledge center</span><h2>{activeFilter === 'all' ? 'Featured Guides' : HELP_RESOURCE_FILTERS.find(({ id }) => id === activeFilter)?.label}</h2><p aria-live="polite">{resources.length} {resources.length === 1 ? 'resource' : 'resources'}{submittedQuery ? ` for “${searchParams.get('q')}”` : ''}</p></div>
+          <div><span className="help-section-eyebrow">Articles</span><h2>{submittedQuery ? 'Search results' : 'Latest guides & articles'}</h2><p aria-live="polite">{resources.length} {resources.length === 1 ? 'article' : 'articles'}{submittedQuery ? ` for “${searchParams.get('q')}”` : ''}</p></div>
         </div>
         {!requestPending && guideState.status === 'error' && <div className="help-resource-empty" role="alert"><p>Published guides could not be loaded. Please try again.</p><button type="button" onClick={() => setGuideAttempt((current) => current + 1)}>Retry</button></div>}
         {requestPending && <p className="help-resource-loading" role="status">Loading published guides…</p>}
         {resources.length ? <div className="help-resource-grid">{resources.map((resource) => <ResourceCard key={resource.id} resource={resource} />)}</div> : guideState.status === 'ready' ? (
-          <div className="help-resource-empty"><BookOpen size={26} aria-hidden="true" /><p>No resources match that search. Try another word or browse all guides.</p><button type="button" onClick={() => { setQuery(''); setGuidePageState({ query: '', page: 1 }); setSearchParams({}, { replace: true }); }}>Show all resources</button></div>
+          <div className="help-resource-empty"><BookOpen size={26} aria-hidden="true" /><p>No articles match that search. Try another phrase or browse all articles.</p><button type="button" onClick={() => { setQuery(''); setGuidePageState({ query: '', page: 1 }); setSearchParams({}, { replace: true }); }}>Show all articles</button></div>
         ) : null}
-        {guideState.hasMore && guideState.status === 'ready' && <button className="help-guides-load-more" type="button" onClick={() => setGuidePageState({ query: submittedQuery, page: guidePage + 1 })}>Load more guides</button>}
-        <HelpEquipmentBrowser compact />
-      </div>
+        {guideState.hasMore && guideState.status === 'ready' && <button className="help-guides-load-more" type="button" onClick={() => setGuidePageState({ query: submittedQuery, page: guidePage + 1 })}>Load more articles</button>}
+      </main>
     </div>
   );
 }

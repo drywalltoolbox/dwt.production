@@ -1,11 +1,11 @@
 .help-page.help-resource-page {
-  --resource-ink: #f3f7ff;
-  --resource-muted: #c3d2e8;
-  --resource-blue: #4d8dff;
-  --resource-line: #3b5d88;
+  --resource-ink: #142b49;
+  --resource-muted: #5d6f86;
+  --resource-blue: #1e5ed1;
+  --resource-line: #dce4ef;
   min-height: 70vh;
   color: var(--resource-ink);
-  background: #071a36;
+  background: #f4f7fb;
 }
 
 .help-resource-shell,
@@ -17,21 +17,21 @@
 .help-resource-hero {
   position: relative;
   overflow: hidden;
-  padding: 18px 0 27px;
-  color: #fff;
+  padding: 24px 0 34px;
+  color: #142b49;
   background:
-    radial-gradient(ellipse at 72% 4%, #1554b680, transparent 44%),
-    linear-gradient(115deg, #07172f, #0b2a5c 60%, #071a36);
+    radial-gradient(ellipse at 88% -20%, #bed4fa88, transparent 48%),
+    linear-gradient(145deg, #fff 0%, #f5f8fd 54%, #edf3fc 100%);
 }
 
 .help-resource-hero__blueprint {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(#83afff16 1px, transparent 1px),
-    linear-gradient(90deg, #83afff16 1px, transparent 1px);
-  background-size: 34px 34px;
-  mask-image: linear-gradient(90deg, transparent, #000 57%);
+    linear-gradient(#3165a00b 1px, transparent 1px),
+    linear-gradient(90deg, #3165a00b 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: linear-gradient(90deg, transparent, #000 72%);
   pointer-events: none;
 }
 
@@ -46,7 +46,7 @@
   align-items: center;
   gap: 9px;
   margin: 0 0 26px;
-  color: #c2d2e9;
+  color: #63748b;
   font-size: .83rem;
 }
 
@@ -65,13 +65,13 @@
 }
 
 .help-breadcrumbs a:hover {
-  color: #fff;
+  color: #174fc7;
 }
 
 .help-resource-page .help-section-eyebrow {
   display: block;
   margin-bottom: 8px;
-  color: #8db7ff;
+  color: #315d9b;
   font-size: .72rem;
   font-weight: 800;
   letter-spacing: .12em;
@@ -80,20 +80,20 @@
 
 .help-resource-hero h1 {
   margin: 0 0 10px;
-  color: #fff;
+  color: #102b53;
   font-size: clamp(2.3rem, 5.4vw, 4rem);
   letter-spacing: -.055em;
   line-height: 1.02;
 }
 
 .help-resource-hero h1 span {
-  color: #4d8dff;
+  color: #1e5ed1;
 }
 
 .help-resource-hero p {
   max-width: 690px;
   margin: 0 0 19px;
-  color: #d0daea;
+  color: #536780;
   font-size: 1rem;
   line-height: 1.5;
 }
@@ -102,9 +102,11 @@
   max-width: 900px;
   margin: 0;
   padding: 6px 7px 6px 19px;
-  border-radius: 999px;
+  border: 1px solid #d9e2ef;
+  border-radius: 14px;
   background: #fff;
-  color: #687b99;
+  color: #63748b;
+  box-shadow: 0 8px 24px #18365b0d;
 }
 
 .help-resource-search input {
@@ -118,7 +120,7 @@
 }
 
 .help-resource-content {
-  padding-block: 20px 58px;
+  padding-block: 24px 64px;
 }
 
 .help-resource-filters {
@@ -133,10 +135,10 @@
   flex: none;
   min-height: 40px;
   padding: 8px 16px;
-  border: 1px solid #8aa2c1;
+  border: 1px solid #d1dce9;
   border-radius: 999px;
-  color: #edf4ff;
-  background: #0b2243;
+  color: #304863;
+  background: #fff;
   font: inherit;
   font-size: .84rem;
   white-space: nowrap;
@@ -144,11 +146,13 @@
 }
 
 .help-resource-filters button.is-active {
-  border-color: #3478ff;
+  border-color: #1e5ed1;
   color: #fff;
-  background: #155bff;
-  box-shadow: 0 4px 12px #155bff30;
+  background: #1e5ed1;
+  box-shadow: 0 4px 12px #155bff24;
 }
+.help-resource-filters button:focus-visible,
+.help-resource-card:focus-visible { outline: 3px solid #2a66d6; outline-offset: 3px; }
 
 .help-section-heading {
   display: flex;
@@ -160,7 +164,7 @@
 
 .help-resource-page .help-section-heading h2 {
   margin: 0 0 5px;
-  color: #f5f8ff;
+  color: #102b53;
   font-size: clamp(1.35rem, 2.4vw, 1.85rem);
   letter-spacing: -.04em;
 }
@@ -176,14 +180,14 @@
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  color: #87b2ff;
+  color: #1c55b7;
   font-weight: 750;
   text-decoration: none;
   white-space: nowrap;
 }
 
 .help-text-link:hover {
-  color: #fff;
+  color: #103b90;
   text-decoration: underline;
 }
 
@@ -199,19 +203,20 @@
   min-width: 0;
   min-height: 152px;
   overflow: hidden;
-  border: 1px solid #52729b;
+  border: 1px solid #d8e1ec;
   border-radius: 14px;
-  color: #f4f7ff;
-  background: linear-gradient(115deg, #102c54, #0b2143);
+  color: #142b49;
+  background: #fff;
   text-decoration: none;
-  box-shadow: 0 4px 14px #00112b40;
+  box-shadow: 0 5px 20px #18365b0b;
   transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
 }
 
 .help-resource-card:hover {
   transform: translateY(-2px);
-  border-color: #83aaff;
-  background: linear-gradient(115deg, #183b70, #0d2850);
+  border-color: #a8c2e5;
+  background: #fff;
+  box-shadow: 0 10px 25px #18365b14;
 }
 
 .help-resource-card__image-wrap {
@@ -219,7 +224,7 @@
   min-width: 0;
   min-height: 100%;
   overflow: hidden;
-  background: #172d4b;
+  background: #eaf0f7;
 }
 
 .help-resource-card__image-wrap img {
@@ -241,7 +246,7 @@
   display: flex;
   align-items: center;
   gap: 6px;
-  color: #81b0ff;
+  color: #315d9b;
   font-size: .65rem;
   font-weight: 800;
   letter-spacing: .08em;
@@ -249,14 +254,14 @@
 }
 
 .help-resource-card__content strong {
-  color: #fff;
+  color: #132947;
   font-size: .98rem;
   letter-spacing: -.02em;
   line-height: 1.25;
 }
 
 .help-resource-card__description {
-  color: #c5d3e8;
+  color: #536780;
   font-size: .8rem;
   line-height: 1.4;
 }
@@ -266,13 +271,13 @@
   align-items: center;
   gap: 7px;
   margin-top: 2px;
-  color: #d1ddef;
+  color: #596d87;
   font-size: .72rem;
 }
 
 .help-resource-card__meta svg:last-child {
   margin-left: auto;
-  color: #fff;
+  color: #1e5ed1;
 }
 
 .help-resource-grid--featured {
@@ -322,7 +327,7 @@
   border: 1px solid var(--resource-line);
   border-radius: 15px;
   color: var(--resource-muted);
-  background: #10294e;
+  background: #fff;
   text-align: center;
 }
 
@@ -341,63 +346,13 @@
   cursor: pointer;
 }
 
-.help-equipment,
 .help-featured {
   margin-top: 34px;
 }
 
-.help-equipment--compact {
-  margin-top: 38px;
-  padding-top: 23px;
-  border-top: 1px solid #29466d;
-}
-
-.help-equipment-grid {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 11px;
-}
-
-.help-equipment-card {
-  position: relative;
-  display: grid;
-  grid-template-rows: 105px auto;
-  align-items: center;
-  gap: 8px;
-  min-width: 0;
-  overflow: hidden;
-  padding: 10px;
-  border: 1px solid #3b5b83;
-  border-radius: 13px;
-  color: #f4f7ff;
-  background: #102a50;
-  text-align: center;
-  text-decoration: none;
-  font-size: .82rem;
-  font-weight: 750;
-}
-
-.help-equipment-card img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-.help-equipment-card svg {
-  position: absolute;
-  right: 8px;
-  bottom: 13px;
-  color: #8db7ff;
-}
-
-.help-equipment-card:hover {
-  border-color: #83aaff;
-  background: #15345f;
-}
-
 .help-resource-page :focus-visible,
 .help-article-page :focus-visible {
-  outline: 3px solid #ffbf47;
+  outline: 3px solid #2464d4;
   outline-offset: 3px;
 }
 
@@ -834,7 +789,7 @@
 .help-search-resources h3,
 .help-search-faq-title {
   margin: 0 0 10px;
-  color: #fff;
+  color: #102b53;
   font-size: 1rem;
 }
 
@@ -847,10 +802,10 @@
   grid-template-columns: minmax(0, 1fr) auto;
   gap: 5px 10px;
   padding: 13px;
-  border: 1px solid #385983;
+  border: 1px solid #dce4ef;
   border-radius: 11px;
-  color: #fff;
-  background: #10294f;
+  color: #17314f;
+  background: #fff;
   text-decoration: none;
 }
 
@@ -860,7 +815,7 @@
 
 .help-search-resource span {
   grid-column: 1;
-  color: #c3d2e8;
+  color: #596c86;
   font-size: .78rem;
   line-height: 1.4;
 }
@@ -869,16 +824,12 @@
   grid-column: 2;
   grid-row: 1 / 3;
   align-self: center;
-  color: #8db7ff;
+  color: #2356cc;
 }
 
 @media (max-width: 900px) {
   .help-resource-grid {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .help-equipment-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .help-article-layout {
@@ -986,17 +937,6 @@
 
   .help-resource-card__meta {
     font-size: .68rem;
-  }
-
-  .help-equipment-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
-  }
-
-  .help-equipment-card {
-    grid-template-rows: 90px auto;
-    padding: 8px;
-    font-size: .76rem;
   }
 
   .help-article-page {
@@ -2185,4 +2125,146 @@
   .help-taper-guide__care-grid { grid-template-columns: minmax(0, 1fr); }
   .help-taper-guide__jump { gap: 7px; }
   .help-taper-guide__jump a { min-height: 38px; padding-inline: 11px; font-size: .76rem; }
+}
+
+/* One light, editorial system for the resource library and long-form guides. */
+.help-page.help-resource-page {
+  --resource-ink: #15253c;
+  --resource-muted: #5d6b7e;
+  --resource-blue: #155bdb;
+  color: var(--resource-ink);
+  background: #f6f8fb;
+}
+.help-resource-hero {
+  overflow: visible;
+  border-bottom: 1px solid #e6ebf2;
+  color: var(--resource-ink);
+  background: linear-gradient(180deg, #fff 0%, #f7f9fc 100%);
+}
+.help-resource-hero::before,
+.help-resource-hero::after,
+.help-resource-hero__blueprint { display: none; }
+.help-resource-hero__inner { width: min(1160px, calc(100% - 48px)); padding-block: 20px 36px; }
+.help-resource-page .help-breadcrumbs { color: #68778b; }
+.help-resource-page .help-breadcrumbs a { color: #31547f; }
+.help-resource-page .help-breadcrumbs a:hover { color: var(--resource-blue); }
+.help-resource-page .help-section-eyebrow { color: #315b9c; }
+.help-resource-hero h1 { color: #15253c; font-size: clamp(2.25rem, 5vw, 3.7rem); letter-spacing: -.055em; }
+.help-resource-hero h1 span { color: var(--resource-blue); }
+.help-resource-hero p { color: var(--resource-muted); }
+.help-resource-search { width: min(100%, 740px); border-color: #dce4ef; box-shadow: 0 5px 18px #18365b0a; }
+.help-resource-search input { color: #172940; }
+.help-resource-content { width: min(1160px, calc(100% - 48px)); padding-top: 22px; }
+.help-resource-filters { gap: 8px; margin-bottom: 22px; }
+.help-resource-filters button { min-height: 42px; border-color: #dce4ef; border-radius: 999px; color: #33465f; background: #fff; }
+.help-resource-filters button:hover { border-color: #a9c1e8; color: #154cae; background: #f8fbff; }
+.help-resource-filters button.is-active { border-color: #155bdb; color: #fff; background: #155bdb; box-shadow: 0 3px 8px #155bdb24; }
+.help-resource-page .help-section-heading h2 { color: #15253c; }
+.help-resource-page .help-section-heading p { color: var(--resource-muted); }
+.help-resource-results-heading { margin: 0 0 18px; }
+.help-resource-grid { gap: 14px; }
+.help-resource-card {
+  min-height: 196px;
+  border-color: #e0e6ef;
+  border-radius: 14px;
+  color: #15253c;
+  background: #fff;
+  box-shadow: 0 3px 14px #18365b08;
+}
+.help-resource-card:hover { transform: translateY(-2px); border-color: #a9c1e8; box-shadow: 0 9px 24px #18365b12; }
+.help-resource-card__image-wrap { background: #edf3fb; }
+.help-resource-card__image-wrap img { object-fit: contain; padding: 10px; }
+.help-resource-card__image-wrap--icon { display: grid; place-items: center; color: #245cbb; background: linear-gradient(145deg, #edf4ff, #e4edf9); }
+.help-resource-card__content { padding: 20px; }
+.help-resource-card__type { color: #3562a5; }
+.help-resource-card__content strong { color: #172940; }
+.help-resource-card__description { color: #5b6b80; }
+.help-resource-card__meta { color: #52657e; }
+.help-resource-card__meta svg:last-child { color: var(--resource-blue); }
+.help-resource-empty { border-color: #e1e7ef; border-radius: 14px; background: #fff; }
+.help-guides-load-more { border-color: #cbd8ea; color: #194da8; background: #fff; }
+.help-resource-page :focus-visible,
+.help-article-page :focus-visible { outline: 3px solid #2868d8; outline-offset: 3px; }
+
+.help-page.help-article-page:not(.help-taper-guide) { background: #fff; }
+.help-page.help-article-page.help-guide-page { width: min(1200px, calc(100% - 48px)); }
+.help-article-page .help-article-shell,
+.help-article-page .help-guide-page { width: min(1200px, calc(100% - 48px)); }
+.help-article-page .help-breadcrumbs { margin-bottom: 22px; }
+.help-article-page .help-article-header,
+.help-article-page .help-guide-article__header { max-width: 780px; }
+.help-article-page .help-article-hero,
+.help-article-page .help-guide-article__hero {
+  width: 100vw;
+  height: clamp(280px, 48vw, 620px);
+  max-height: 70vh;
+  margin-inline: calc(50% - 50vw);
+  overflow: hidden;
+  border-radius: 0;
+  background: #e8eef6;
+}
+.help-article-page .help-article-hero img,
+.help-article-page .help-guide-article__image { width: 100%; height: 100%; object-fit: cover; }
+.help-article-page .help-article-layout { gap: 28px; }
+.help-article-page .help-article-main { max-width: 760px; }
+.help-article-page .help-article-section,
+.help-article-page .help-article-sidebar,
+.help-article-page .help-article-next { border-radius: 14px; box-shadow: 0 2px 10px #18365b07; }
+.help-article-page .help-guide-article__body { max-width: 72ch; font-size: clamp(1.03rem, 1.25vw, 1.12rem); line-height: 1.82; }
+.help-article-page .help-guide-article__body h2 { margin-top: 2.25em; font-size: clamp(1.45rem, 2.5vw, 1.9rem); letter-spacing: -.035em; }
+.help-article-page .help-guide-article__body h3 { margin-top: 1.8em; font-size: 1.22rem; letter-spacing: -.025em; }
+.help-article-page .help-guide-article__body p,
+.help-article-page .help-guide-article__body li { color: #35465c; }
+.help-article-page .help-guide-article__body li { margin-block: .45em; padding-left: .25em; }
+.help-article-page .help-guide-article__body blockquote { margin: 1.6em 0; border-left: 3px solid #4b7ed2; padding: .75em 1.1em; color: #3d506a; background: #f4f7fb; }
+.help-article-page .help-guide-article__body :where(table) { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+.help-article-page .help-guide-article__body :where(th, td) { border: 1px solid #dce4ef; padding: .65em .8em; text-align: left; }
+.help-article-page .help-guide-related { max-width: 72ch; }
+.help-article-page .help-guide-related li { margin-block: 8px; }
+.help-article-page .help-guide-state { width: min(760px, calc(100% - 40px)); border-radius: 14px; background: #fff; }
+
+.help-page.help-taper-guide { background: #fff; }
+.help-page.help-article-page { overflow-x: clip; }
+.help-resource-card__image-wrap { background: #e9eef4; }
+.help-resource-card__image-wrap img { object-fit: cover; padding: 0; }
+.help-taper-guide__shell { width: min(1200px, calc(100% - 48px)); }
+.help-taper-guide__hero-image { height: clamp(280px, 48vw, 620px); max-height: 70vh; }
+.help-taper-guide__hero-copy { padding-block: 30px; }
+.help-taper-guide__layout { gap: 28px; }
+.help-taper-guide__main { max-width: 780px; }
+.help-taper-guide__section,
+.help-taper-guide__overview,
+.help-taper-guide__sidebar,
+.help-taper-guide__sources { border-radius: 14px; box-shadow: 0 2px 10px #18365b07; }
+.help-taper-guide__jump { margin-block: 24px; }
+.help-taper-guide__jump a { min-height: 42px; }
+
+@media (max-width: 760px) {
+  .help-resource-hero__inner,
+  .help-resource-content,
+  .help-article-page .help-article-shell,
+  .help-page.help-article-page.help-guide-page,
+  .help-article-page .help-guide-page,
+  .help-taper-guide__shell { width: calc(100% - 32px); }
+  .help-resource-card { min-height: 160px; }
+  .help-resource-card__content { padding: 14px; }
+  .help-resource-card__image-wrap img { padding: 0; }
+  .help-article-page .help-article-hero,
+  .help-article-page .help-guide-article__hero,
+  .help-taper-guide__hero-image { height: clamp(230px, 68vw, 420px); max-height: none; }
+  .help-article-page .help-article-header,
+  .help-article-page .help-guide-article__header { max-width: none; }
+  .help-article-page .help-guide-article__body { font-size: 1rem; line-height: 1.78; }
+}
+@media (max-width: 480px) {
+  .help-resource-hero__inner,
+  .help-resource-content,
+  .help-article-page .help-article-shell,
+  .help-page.help-article-page.help-guide-page,
+  .help-article-page .help-guide-page,
+  .help-taper-guide__shell { width: calc(100% - 28px); }
+  .help-resource-card { grid-template-columns: 104px minmax(0, 1fr); min-height: 148px; }
+  .help-resource-card__content { gap: 6px; padding: 12px; }
+  .help-resource-card__content strong { font-size: .96rem; }
+  .help-resource-card__description { font-size: .8rem; }
 }

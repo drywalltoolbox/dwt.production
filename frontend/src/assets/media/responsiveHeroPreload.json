@@ -14,6 +14,14 @@
     "toolsetBuilder": {
       "desktop": "toolsetBuilder"
     },
+    "articles": {
+      "automaticTaper": "automaticTaperArticle",
+      "replacementPart": "replacementPartArticle",
+      "drywallFinishLevels": "drywallFinishLevelsArticle",
+      "cleanAutomaticTaper": "cleanAutomaticTaperArticle",
+      "tapeDrywallJoints": "tapeDrywallJointsArticle",
+      "drywallTapeFailure": "drywallTapeFailureArticle"
+    },
     "dropdownParts": {
       "desktop": "dropdownParts"
     },
@@ -175,6 +183,210 @@
         },
         {
           "filename": "toolset-builder-1600.webp",
+          "width": 1600
+        }
+      ]
+    },
+    "automaticTaperArticle": {
+      "sourceFilename": "help/articles/automatic-taper-setup-and-care.webp",
+      "sourceWidth": 1672,
+      "candidates": [
+        {
+          "filename": "automatic-taper-article-480.webp",
+          "width": 480
+        },
+        {
+          "filename": "automatic-taper-article-640.webp",
+          "width": 640
+        },
+        {
+          "filename": "automatic-taper-article-828.webp",
+          "width": 828
+        },
+        {
+          "filename": "automatic-taper-article-960.webp",
+          "width": 960
+        },
+        {
+          "filename": "automatic-taper-article-1080.webp",
+          "width": 1080
+        },
+        {
+          "filename": "automatic-taper-article-1280.webp",
+          "width": 1280
+        },
+        {
+          "filename": "automatic-taper-article-1600.webp",
+          "width": 1600
+        }
+      ]
+    },
+    "replacementPartArticle": {
+      "sourceFilename": "help/articles/replacement-part-identification.webp",
+      "sourceWidth": 1672,
+      "candidates": [
+        {
+          "filename": "replacement-part-article-480.webp",
+          "width": 480
+        },
+        {
+          "filename": "replacement-part-article-640.webp",
+          "width": 640
+        },
+        {
+          "filename": "replacement-part-article-828.webp",
+          "width": 828
+        },
+        {
+          "filename": "replacement-part-article-960.webp",
+          "width": 960
+        },
+        {
+          "filename": "replacement-part-article-1080.webp",
+          "width": 1080
+        },
+        {
+          "filename": "replacement-part-article-1280.webp",
+          "width": 1280
+        },
+        {
+          "filename": "replacement-part-article-1600.webp",
+          "width": 1600
+        }
+      ]
+    },
+    "drywallFinishLevelsArticle": {
+      "sourceFilename": "help/articles/drywall-finish-levels-0-5.webp",
+      "sourceWidth": 1672,
+      "candidates": [
+        {
+          "filename": "drywall-finish-levels-article-480.webp",
+          "width": 480
+        },
+        {
+          "filename": "drywall-finish-levels-article-640.webp",
+          "width": 640
+        },
+        {
+          "filename": "drywall-finish-levels-article-828.webp",
+          "width": 828
+        },
+        {
+          "filename": "drywall-finish-levels-article-960.webp",
+          "width": 960
+        },
+        {
+          "filename": "drywall-finish-levels-article-1080.webp",
+          "width": 1080
+        },
+        {
+          "filename": "drywall-finish-levels-article-1280.webp",
+          "width": 1280
+        },
+        {
+          "filename": "drywall-finish-levels-article-1600.webp",
+          "width": 1600
+        }
+      ]
+    },
+    "cleanAutomaticTaperArticle": {
+      "sourceFilename": "help/articles/clean-automatic-drywall-taper.webp",
+      "sourceWidth": 1672,
+      "candidates": [
+        {
+          "filename": "clean-automatic-taper-article-480.webp",
+          "width": 480
+        },
+        {
+          "filename": "clean-automatic-taper-article-640.webp",
+          "width": 640
+        },
+        {
+          "filename": "clean-automatic-taper-article-828.webp",
+          "width": 828
+        },
+        {
+          "filename": "clean-automatic-taper-article-960.webp",
+          "width": 960
+        },
+        {
+          "filename": "clean-automatic-taper-article-1080.webp",
+          "width": 1080
+        },
+        {
+          "filename": "clean-automatic-taper-article-1280.webp",
+          "width": 1280
+        },
+        {
+          "filename": "clean-automatic-taper-article-1600.webp",
+          "width": 1600
+        }
+      ]
+    },
+    "tapeDrywallJointsArticle": {
+      "sourceFilename": "help/articles/tape-drywall-joints.webp",
+      "sourceWidth": 1672,
+      "candidates": [
+        {
+          "filename": "tape-drywall-joints-article-480.webp",
+          "width": 480
+        },
+        {
+          "filename": "tape-drywall-joints-article-640.webp",
+          "width": 640
+        },
+        {
+          "filename": "tape-drywall-joints-article-828.webp",
+          "width": 828
+        },
+        {
+          "filename": "tape-drywall-joints-article-960.webp",
+          "width": 960
+        },
+        {
+          "filename": "tape-drywall-joints-article-1080.webp",
+          "width": 1080
+        },
+        {
+          "filename": "tape-drywall-joints-article-1280.webp",
+          "width": 1280
+        },
+        {
+          "filename": "tape-drywall-joints-article-1600.webp",
+          "width": 1600
+        }
+      ]
+    },
+    "drywallTapeFailureArticle": {
+      "sourceFilename": "help/articles/diagnose-drywall-tape-failure.webp",
+      "sourceWidth": 1672,
+      "candidates": [
+        {
+          "filename": "drywall-tape-failure-article-480.webp",
+          "width": 480
+        },
+        {
+          "filename": "drywall-tape-failure-article-640.webp",
+          "width": 640
+        },
+        {
+          "filename": "drywall-tape-failure-article-828.webp",
+          "width": 828
+        },
+        {
+          "filename": "drywall-tape-failure-article-960.webp",
+          "width": 960
+        },
+        {
+          "filename": "drywall-tape-failure-article-1080.webp",
+          "width": 1080
+        },
+        {
+          "filename": "drywall-tape-failure-article-1280.webp",
+          "width": 1280
+        },
+        {
+          "filename": "drywall-tape-failure-article-1600.webp",
           "width": 1600
         }
       ]

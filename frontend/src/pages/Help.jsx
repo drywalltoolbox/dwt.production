@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import { m as Motion, useReducedMotion } from 'framer-motion';
-import { ArrowRight, Box, ChevronRight, Headphones, Mail, MessageCircle, Package, Phone, Search, Settings, ShieldCheck, Truck, UserRound, Wrench } from 'lucide-react';
+import { ArrowRight, Box, ChevronRight, Search, Settings, ShieldCheck, Truck, UserRound, Wrench } from 'lucide-react';
 import SEOHead from '../components/shared/SEOHead';
 import Accordion from '../components/ui/Accordion';
 import ToolSetBuyingGuide from '../components/catalog/ToolSetBuyingGuide.jsx';
-import HelpResourceLibrary, { HelpEquipmentBrowser, HelpFeaturedGuides } from '../components/help/HelpResourceLibrary.jsx';
+import HelpResourceLibrary, { HelpFeaturedGuides } from '../components/help/HelpResourceLibrary.jsx';
 import HelpAutomaticTaperArticle from '../components/help/HelpAutomaticTaperArticle.jsx';
 import HelpReplacementPartArticle from '../components/help/HelpReplacementPartArticle.jsx';
 import HelpWordPressArticle from '../components/help/HelpWordPressArticle.jsx';
@@ -135,29 +135,19 @@ function HelpHome() {
         <div className="help-container help-hero__inner">
           <div className="help-hero__intro"><span className="help-eyebrow">Help Center</span><h1>How can we <span>help?</span></h1><p>Find answers about repair services, shipping, warranties, account management, and product support.</p></div>
           <form className="help-search" onSubmit={submitSearch} role="search"><Search size={21} aria-hidden="true" /><label className="help-sr-only" htmlFor="help-search">Search help articles, orders, and topics</label><input id="help-search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search help articles, orders, topics..." /><button type="submit">Search</button></form>
-          <div className="help-hero__topics">{[
-            { id: 'shipping-orders', title: 'Shipping & Orders', text: 'Track orders, shipping times, and delivery info', Icon: Truck, to: '/help?category=shipping-orders' },
-            { id: 'repair-services', title: 'Repair Services', text: 'Request service and follow repair next steps', Icon: Wrench, to: '/help?category=repair-services' },
-            { id: 'warranty-returns', title: 'Warranty & Returns', text: 'Returns, warranty coverage, and eligibility', Icon: ShieldCheck, to: '/help?category=warranty-returns' },
-            { id: 'parts-schematics', title: 'Parts & Schematics', text: 'Find replacement parts and diagrams', Icon: Package, to: '/schematics' },
-            { id: 'troubleshooting', title: 'Troubleshooting', text: 'Find tool care guidance and repair options', Icon: Settings, to: '/help?category=tool-care' },
-            { id: 'contact-expert', title: 'Contact an Expert', text: 'Get help with a tool, order, or part', Icon: Headphones, to: '/contact' },
-          ].map(({ id, title, text, Icon, to }) => <Link className="help-hero-card" key={id} to={to}><span className="help-hero-card__icon"><Icon size={25} /></span><span><strong>{title}</strong><small>{text}</small></span><ChevronRight className="help-chevron" size={20} /></Link>)}</div>
         </div>
       </section>
-      <HelpEquipmentBrowser />
       <HelpFeaturedGuides />
       <section id="help-topics" className="help-content help-container">
         <nav className="help-sidebar" aria-label="Help topics"><h2>Help Topics</h2><div className="help-sidebar__items">{FAQ_CATEGORIES.map((category) => { const Icon = ICONS[category.id]; const selected = category.id === activeCategory && !search; return <button key={category.id} type="button" className={selected ? 'is-active' : ''} aria-pressed={selected} aria-controls="help-answers" onClick={() => chooseCategory(category.id)}><Icon size={21} /><span>{category.label}</span><ChevronRight size={18} className="help-sidebar__arrow" /></button>; })}</div></nav>
         <div className="help-answers" id="help-answers"><header className="help-answers__header"><span className="help-answers__icon">{search ? <Search size={30} /> : <ActiveIcon size={30} />}</span><div><h2>{search ? 'Search results' : activeData.label}</h2><p aria-live="polite">{search ? `${results.length} ${results.length === 1 ? 'result' : 'results'} for “${search}”` : `${activeData.questions.length} questions`}</p></div><p className="help-answers__description">{search ? 'Search across all help topics.' : DESCRIPTIONS[activeCategory]}</p></header>
           <Motion.div key={search ? `search-${search}` : activeCategory} initial={{ opacity: reduceMotion ? 1 : 0, y: reduceMotion ? 0 : 8 }} animate={{ opacity: 1, y: 0 }} transition={reduceMotion ? reducedTransition : dtbTransition.standard}>
             {search ? <>
-              {resourceResults.length > 0 && <div className="help-search-resources"><h3>Guides & resources</h3><div className="help-resource-grid help-resource-grid--search">{resourceResults.map((resource) => <Link className="help-search-resource" key={resource.id} to={resource.internal ? resource.href : '/help/guides'}><strong>{resource.title}</strong><span>{resource.description}</span><ArrowRight size={16} aria-hidden="true" /></Link>)}</div></div>}
+              {resourceResults.length > 0 && <div className="help-search-resources"><h3>Articles and how-to guides</h3><div className="help-resource-grid help-resource-grid--search">{resourceResults.map((resource) => <Link className="help-search-resource" key={resource.id} to={resource.href}><strong>{resource.title}</strong><span>{resource.description}</span><ArrowRight size={16} aria-hidden="true" /></Link>)}</div></div>}
               {results.length > 0 ? <><h3 className="help-search-faq-title">Help topic answers</h3><Accordion className="help-faq" variant="cards" items={results.map((item, index) => ({ id: `search-${index}`, question: `${item.category}: ${item.q}`, answer: item.a }))} /></> : resourceResults.length === 0 && <div className="help-empty"><p>No answers or guides found. Try a different search or browse the topics below.</p><button type="button" onClick={() => { setSearch(''); setQuery(''); }}>Browse help topics</button></div>}
             </> : activeCategory === 'tool-sets' ? <ToolSetBuyingGuide questions={activeData.questions} /> : <Accordion className="help-faq" variant="cards" items={activeData.questions.map((item, index) => ({ id: `${activeCategory}-${index}`, question: item.q, answer: item.a }))} />}
           </Motion.div>
         </div>
-        <aside className="help-support"><span className="help-support__icon"><Headphones size={29} /></span><h2>Still need help?</h2><p>Our team is here to help with orders, repairs, parts, and more.</p><Link className="help-support__button" to="/contact"><MessageCircle size={20} /> Contact Support</Link><div className="help-support__contact"><Phone size={19} /><span><a href="tel:+16129781007">612-978-1007</a><small>Mon–Fri 8AM–5PM EST</small></span></div><div className="help-support__contact"><Mail size={19} /><span><a href="mailto:dtb@drywalltoolbox.com">dtb@drywalltoolbox.com</a><small>We typically respond within one business day.</small></span></div></aside>
       </section>
     </div>
   );

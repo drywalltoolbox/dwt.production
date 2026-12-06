@@ -29,6 +29,11 @@ function normalizeGuide(item) {
     .filter((size) => size && typeof size.source_url === 'string' && Number(size.width) > 0)
     .sort((a, b) => Number(a.width) - Number(b.width));
   const source = safeImageUrl(media?.source_url);
+  const imageWidth = Number(media?.media_details?.width) || 0;
+  const imageHeight = Number(media?.media_details?.height) || 0;
+  const imageRatio = imageHeight > 0 ? imageWidth / imageHeight : 0;
+  const imageAlt = typeof media?.alt_text === 'string' ? decodeHtml(media.alt_text) : '';
+  if (!source || !imageAlt || imageWidth < 1200 || imageHeight < 675 || imageRatio < 1.45 || imageRatio > 2.2) return null;
   const srcSet = sizes.map((size) => `${safeImageUrl(size.source_url)} ${Number(size.width)}w`).filter((entry) => !entry.startsWith(' w')).join(', ');
   const terms = (item._embedded?.['wp:term'] || []).flat().filter((term) => term?.taxonomy === 'dtb_guide_topic');
   const excerpt = decodeHtml(item.excerpt?.rendered);
@@ -51,13 +56,13 @@ function normalizeGuide(item) {
     noindex: Boolean(meta._dtb_guide_noindex),
     relatedSlugs: Array.isArray(meta._dtb_guide_related_slugs) ? meta._dtb_guide_related_slugs.filter((slug) => /^[a-z0-9-]+$/.test(slug)) : [],
     topics: terms.filter((term) => typeof term.slug === 'string').map((term) => ({ id: Number(term.id), slug: term.slug, name: decodeHtml(term.name) })),
-    image: source ? {
+    image: {
       src: source,
       srcSet: srcSet || undefined,
-      alt: typeof media?.alt_text === 'string' ? decodeHtml(media.alt_text) : '',
-      width: Number(media?.media_details?.width) || 0,
-      height: Number(media?.media_details?.height) || 0,
-    } : null,
+      alt: imageAlt,
+      width: imageWidth,
+      height: imageHeight,
+    },
     readMinutes: Math.max(1, Math.ceil(words / 220)),
   };
 }

@@ -7,14 +7,13 @@ import {
   CircleAlert,
   Clock3,
   Droplets,
-  ExternalLink,
   Lightbulb,
   ShieldCheck,
   Wrench,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEOHead from '../shared/SEOHead.jsx';
-import automaticTapersImage from '../../assets/media/toolset/toolset-hero-automatic-tapers.webp';
+import { RESPONSIVE_HERO_MEDIA } from '../../assets/media/responsiveHeroMedia.js';
 import '../../styles/help-resources.css';
 
 const PREP_CHECKS = [
@@ -59,19 +58,22 @@ const TROUBLESHOOTING = [
 ];
 
 export default function HelpAutomaticTaperArticle() {
+  const heroImage = RESPONSIVE_HERO_MEDIA.articles.automaticTaper;
+
   return (
     <div className="help-page help-article-page help-taper-guide">
       <SEOHead
         title="Automatic Tapers: Setup, Use & Care | Drywall Toolbox"
         description="A professional, category-wide guide to preparing, loading, using, cleaning, and troubleshooting automatic drywall tapers."
         canonical="/help/guides/automatic-taper-setup"
+        og={{ type: 'article', image: heroImage.src, imageAlt: 'A drywall finisher preparing an automatic taper at a clean workshop bench.' }}
       />
 
       <article className="help-taper-guide__shell">
         <nav className="help-breadcrumbs" aria-label="Breadcrumb">
           <Link to="/help">Help Center</Link>
           <ArrowRight size={14} aria-hidden="true" />
-          <Link to="/help/guides">Guides &amp; Resources</Link>
+          <Link to="/help/guides">Blog &amp; Guides</Link>
           <ArrowRight size={14} aria-hidden="true" />
           <span aria-current="page">Automatic Tapers</span>
         </nav>
@@ -88,8 +90,7 @@ export default function HelpAutomaticTaperArticle() {
             </div>
           </div>
           <figure className="help-taper-guide__hero-image">
-            <img src={automaticTapersImage} alt="Automatic drywall tapers from several professional tool makers" />
-            <figcaption>Shared workflow. Tool-specific details checked against the maker’s guide.</figcaption>
+            <img src={heroImage.src} srcSet={heroImage.srcSet} sizes="100vw" width={heroImage.width} height={heroImage.height} alt="A drywall finisher preparing an automatic taper at a clean workshop bench." fetchPriority="high" decoding="async" />
           </figure>
         </header>
 
@@ -160,24 +161,16 @@ export default function HelpAutomaticTaperArticle() {
             </section>
 
             <section className="help-taper-guide__sources" aria-labelledby="taper-sources-title">
-              <h2 id="taper-sources-title">Need instructions for your exact taper?</h2>
-              <p>This guide covers shared professional practices. Use the tool maker’s current manual for exact loading, adjustment, service, and lubrication instructions.</p>
-              <div>
-                <a href="https://tapetech.com/document-library/" target="_blank" rel="noreferrer">TapeTech document library <ExternalLink size={15} aria-hidden="true" /></a>
-                <a href="https://www.columbiatools.com/how-to-series-videos/automatic-taper-how-to/" target="_blank" rel="noreferrer">Columbia automatic taper how-to <ExternalLink size={15} aria-hidden="true" /></a>
-                <a href="https://www.level5tools.com/blog/using-the-automatic-drywall-taper/" target="_blank" rel="noreferrer">LEVEL5 taper operation guide <ExternalLink size={15} aria-hidden="true" /></a>
-              </div>
+              <h2 id="taper-sources-title">A note about model-specific steps</h2>
+              <p>This article covers shared professional practices. Loading paths, adjustments, service procedures, and lubrication requirements vary by tool model, so treat those details as model-specific when reading any how-to guidance.</p>
             </section>
           </div>
 
           <aside className="help-taper-guide__sidebar" aria-label="Automatic taper help">
-            <span className="help-taper-guide__kicker">Keep moving</span>
-            <h2>Need a part or a hand?</h2>
-            <p>Use your tool’s exact model to verify a schematic or get repair support.</p>
-            <Link to="/schematics?category=automatic-tapers">Find a taper schematic <ArrowRight size={16} aria-hidden="true" /></Link>
-            <Link to="/parts">Browse replacement parts <ArrowRight size={16} aria-hidden="true" /></Link>
-            <Link className="help-taper-guide__repair-link" to="/repairs/start"><Wrench size={17} aria-hidden="true" />Request repair service <ArrowRight size={16} aria-hidden="true" /></Link>
-            <p className="help-taper-guide__sidebar-foot">Match the make, model, and schematic callout before ordering a replacement part.</p>
+            <span className="help-taper-guide__kicker">Related reading</span>
+            <h2>Continue with another how-to</h2>
+            <p>Read the guide to identifying the right replacement part.</p>
+            <Link to="/help/guides/find-a-replacement-part">How to identify a replacement part <ArrowRight size={16} aria-hidden="true" /></Link>
           </aside>
         </div>
 
