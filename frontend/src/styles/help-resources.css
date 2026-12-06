@@ -68,7 +68,7 @@
   color: #fff;
 }
 
-.help-section-eyebrow {
+.help-resource-page .help-section-eyebrow {
   display: block;
   margin-bottom: 8px;
   color: #8db7ff;
@@ -123,12 +123,10 @@
 
 .help-resource-filters {
   display: flex;
+  flex-wrap: wrap;
   gap: 9px;
-  overflow-x: auto;
   margin-inline: -2px;
   padding: 2px 2px 16px;
-  scrollbar-width: thin;
-  scrollbar-color: #55749b transparent;
 }
 
 .help-resource-filters button {
@@ -160,14 +158,14 @@
   margin: 0 0 15px;
 }
 
-.help-section-heading h2 {
+.help-resource-page .help-section-heading h2 {
   margin: 0 0 5px;
   color: #f5f8ff;
   font-size: clamp(1.35rem, 2.4vw, 1.85rem);
   letter-spacing: -.04em;
 }
 
-.help-section-heading p {
+.help-resource-page .help-section-heading p {
   margin: 0;
   color: var(--resource-muted);
   font-size: .9rem;
@@ -936,8 +934,7 @@
   }
 
   .help-resource-filters {
-    margin-right: -16px;
-    padding-right: 16px;
+    margin-inline: 0;
     padding-bottom: 13px;
   }
 
@@ -953,11 +950,11 @@
     gap: 8px;
   }
 
-  .help-section-heading h2 {
+  .help-resource-page .help-section-heading h2 {
     font-size: 1.28rem;
   }
 
-  .help-section-heading p {
+  .help-resource-page .help-section-heading p {
     font-size: .82rem;
   }
 
