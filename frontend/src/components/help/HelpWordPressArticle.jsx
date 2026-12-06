@@ -63,12 +63,12 @@ export default function HelpWordPressArticle() {
 
   const description = guide.seoDescription || guide.excerpt || guide.title;
   const title = guide.seoTitle || guide.title;
-  return <main className="help-page help-guide-page help-resource-shell">
+  return <main className="help-page help-article-page help-guide-page help-resource-shell">
     <SEOHead title={title} description={description} canonical={`/help/guides/${guide.slug}`} og={{ type: 'article', image: guide.image?.src, imageAlt: guide.image?.alt }} schema={schema} noindex={guide.noindex} />
     <nav className="help-breadcrumbs" aria-label="Breadcrumb"><Link to="/help">Help Center</Link><ChevronRight size={15} aria-hidden="true" /><Link to="/help/guides">Guides &amp; Resources</Link><ChevronRight size={15} aria-hidden="true" /><span aria-current="page">{guide.title}</span></nav>
     <article className="help-guide-article">
       <header className="help-guide-article__header"><span className="help-section-eyebrow">Guide &amp; Resources</span><h1>{guide.title}</h1>{guide.excerpt && <p className="help-guide-article__excerpt">{guide.excerpt}</p>}<p className="help-guide-article__meta">{formatGuideDate(guide.date) && <time dateTime={guide.date}><Clock3 size={15} aria-hidden="true" />{formatGuideDate(guide.date)}</time>}<span>{guide.readMinutes} min read</span></p>
-      {guide.image?.src && <img className="help-guide-article__image" src={guide.image.src} srcSet={guide.image.srcSet} sizes="(max-width: 760px) 100vw, 900px" alt={guide.image.alt || guide.title} width={guide.image.width || undefined} height={guide.image.height || undefined} fetchPriority="high" />}</header>
+      {guide.image?.src && <figure className="help-guide-article__hero"><img className="help-guide-article__image" src={guide.image.src} srcSet={guide.image.srcSet} sizes="100vw" alt={guide.image.alt || guide.title} width={guide.image.width || undefined} height={guide.image.height || undefined} fetchPriority="high" /></figure>}</header>
       <div className="help-guide-article__body" dangerouslySetInnerHTML={{ __html: safeContent }} />
       {guide.relatedSlugs.length > 0 && <aside className="help-guide-related"><h2>Related guides</h2><ul>{guide.relatedSlugs.map((related) => <li key={related}><Link to={`/help/guides/${related}`}>{related.replace(/-/g, ' ')}</Link></li>)}</ul></aside>}
     </article>
