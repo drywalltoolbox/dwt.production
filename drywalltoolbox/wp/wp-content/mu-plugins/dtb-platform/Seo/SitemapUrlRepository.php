@@ -46,9 +46,89 @@ final class DTB_SitemapUrlRepository {
 	public static function static_urls(): array {
 		$urls = [];
 		foreach ( array_keys( self::static_routes() ) as $path ) {
+			if ( preg_match( '~^/help/guides/([a-z0-9-]+)$~D', $path, $matches ) && self::guide_record_exists( $matches[1] ) ) {
+				continue;
+			}
 			$urls[] = [ 'loc' => home_url( $path ) ];
 		}
 		return $urls;
+	}
+
+	public static function guide_pages(): int {
+		if ( ! post_type_exists( 'dtb_guide' ) ) {
+			return 0;
+		}
+		$query = new WP_Query(
+			[
+				'post_type'      => 'dtb_guide',
+				'post_status'    => 'publish',
+				'posts_per_page' => 1,
+				'fields'         => 'ids',
+				'has_password'   => false,
+				'meta_query'     => self::guide_indexable_meta_query(),
+			]
+		);
+		return 0 === (int) $query->found_posts ? 0 : (int) ceil( (int) $query->found_posts / self::PAGE_SIZE );
+	}
+
+	/** @return array<int,array{loc:string,lastmod:string}> */
+	public static function guide_urls( int $page ): array {
+		if ( ! post_type_exists( 'dtb_guide' ) ) {
+			return [];
+		}
+		$query = new WP_Query(
+			[
+				'post_type'              => 'dtb_guide',
+				'post_status'            => 'publish',
+				'posts_per_page'         => self::PAGE_SIZE,
+				'offset'                 => ( max( 1, $page ) - 1 ) * self::PAGE_SIZE,
+				'orderby'                => 'ID',
+				'order'                  => 'ASC',
+				'has_password'           => false,
+				'ignore_sticky_posts'    => true,
+				'no_found_rows'          => true,
+				'update_post_meta_cache' => false,
+				'update_post_term_cache' => false,
+				'meta_query'             => self::guide_indexable_meta_query(),
+			]
+		);
+		$urls = [];
+		foreach ( $query->posts as $post ) {
+			if ( ! $post instanceof WP_Post || '' === $post->post_name ) {
+				continue;
+			}
+			$urls[] = [
+				'loc'     => home_url( '/help/guides/' . rawurlencode( $post->post_name ) ),
+				'lastmod' => get_post_modified_time( DATE_W3C, true, $post ),
+			];
+		}
+		return $urls;
+	}
+
+	private static function guide_record_exists( string $slug ): bool {
+		$posts = get_posts(
+			[
+				'post_type'              => 'dtb_guide',
+				'post_status'            => [ 'publish', 'future', 'draft', 'pending', 'private', 'trash' ],
+				'name'                   => sanitize_title( $slug ),
+				'posts_per_page'         => 1,
+				'fields'                 => 'ids',
+				'has_password'           => false,
+				'no_found_rows'          => true,
+				'update_post_meta_cache' => false,
+				'update_post_term_cache' => false,
+			]
+		);
+		return ! empty( $posts );
+	}
+
+	/** @return array<string,mixed> */
+	private static function guide_indexable_meta_query(): array {
+		return [
+			'relation' => 'OR',
+			[ 'key' => '_dtb_guide_noindex', 'compare' => 'NOT EXISTS' ],
+			[ 'key' => '_dtb_guide_noindex', 'value' => '1', 'compare' => '!=' ],
+		];
 	}
 
 	public static function product_pages(): int {

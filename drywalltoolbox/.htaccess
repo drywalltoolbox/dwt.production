@@ -248,9 +248,8 @@ ErrorDocument 511 /errors/511.html
   RewriteRule ^ - [R=404,L]
 
   # Serve only registered storefront route shapes from the React shell.
-  # Public SEO landing pages use the WordPress renderer so their route-specific
-  # HTML is present in the initial response. The renderer accepts only paths in
-  # the deployed storefront-public-routes.json manifest.
+  # Static editorial routes use the manifest; guide articles resolve to
+  # published WordPress records in the server renderer.
   RewriteRule ^products/$ /products [R=301,L,NE]
   RewriteRule ^products/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^products/brands/?$ wp/index.php?dtb_storefront=1 [QSA,L]
@@ -258,6 +257,7 @@ ErrorDocument 511 /errors/511.html
   # The renderer returns 404 until the deployed public manifest enables the route.
   RewriteRule ^schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?/$ /schematics/$1/$2$3 [R=301,L,NE]
   RewriteRule ^schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?$ wp/index.php?dtb_storefront=1 [QSA,L]
+  RewriteRule ^help/guides/([a-z0-9-]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^products/brands/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^products/brands/([^/]+)/categories/([^/]+)/?$ index.html [QSA,L]

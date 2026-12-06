@@ -27,6 +27,7 @@ final class DTB_SitemapService {
 		add_filter( 'robots_txt', [ self::class, 'filter_robots_txt' ], 20, 2 );
 
 		add_action( 'save_post_product', [ self::class, 'invalidate_from_post' ], 10, 3 );
+		add_action( 'save_post_dtb_guide', [ self::class, 'invalidate_from_guide' ], 10, 3 );
 		add_action( 'save_post_dtb_schematic', [ self::class, 'invalidate_from_schematic_post' ], 10, 3 );
 		add_action( 'added_option', [ self::class, 'invalidate_from_schematic_catalog_option' ] );
 		add_action( 'updated_option', [ self::class, 'invalidate_from_schematic_catalog_option' ] );
@@ -133,6 +134,14 @@ final class DTB_SitemapService {
 		self::invalidate( 'product_saved' );
 	}
 
+	public static function invalidate_from_guide( int $post_id, WP_Post $post, bool $update ): void {
+		unset( $post, $update );
+		if ( wp_is_post_revision( $post_id ) || wp_is_post_autosave( $post_id ) ) {
+			return;
+		}
+		self::invalidate( 'guide_saved' );
+	}
+
 	public static function invalidate_from_schematic_post( int $post_id, WP_Post $post, bool $update ): void {
 		unset( $post, $update );
 		if ( wp_is_post_revision( $post_id ) || wp_is_post_autosave( $post_id ) ) {
@@ -153,6 +162,8 @@ final class DTB_SitemapService {
 			self::invalidate( 'product_deleted' );
 		} elseif ( 'dtb_schematic' === $post_type ) {
 			self::invalidate( 'schematic_deleted' );
+		} elseif ( 'dtb_guide' === $post_type ) {
+			self::invalidate( 'guide_deleted' );
 		}
 	}
 
@@ -193,6 +204,10 @@ final class DTB_SitemapService {
 		switch ( $type ) {
 			case 'static':
 				return 1 === $page ? DTB_SitemapXmlRenderer::render_urlset( DTB_SitemapUrlRepository::static_urls() ) : null;
+			case 'guides':
+				return $page <= DTB_SitemapUrlRepository::guide_pages()
+					? DTB_SitemapXmlRenderer::render_urlset( DTB_SitemapUrlRepository::guide_urls( $page ) )
+					: null;
 			case 'schematics':
 				return $page <= DTB_SitemapUrlRepository::schematic_pages()
 					? DTB_SitemapXmlRenderer::render_urlset( DTB_SitemapUrlRepository::schematic_urls( $page ) )
@@ -218,6 +233,10 @@ final class DTB_SitemapService {
 	/** @return array<int,array{loc:string}> */
 	private static function index_entries(): array {
 		$entries = [ [ 'loc' => home_url( '/sitemaps/static-1.xml' ) ] ];
+		$guide_pages = DTB_SitemapUrlRepository::guide_pages();
+		for ( $page = 1; $page <= $guide_pages; $page++ ) {
+			$entries[] = [ 'loc' => home_url( '/sitemaps/guides-' . $page . '.xml' ) ];
+		}
 		foreach (
 			[
 				'products'           => DTB_SitemapUrlRepository::product_pages(),

@@ -8,6 +8,7 @@ import ToolSetBuyingGuide from '../components/catalog/ToolSetBuyingGuide.jsx';
 import HelpResourceLibrary, { HelpEquipmentBrowser, HelpFeaturedGuides } from '../components/help/HelpResourceLibrary.jsx';
 import HelpAutomaticTaperArticle from '../components/help/HelpAutomaticTaperArticle.jsx';
 import HelpReplacementPartArticle from '../components/help/HelpReplacementPartArticle.jsx';
+import HelpWordPressArticle from '../components/help/HelpWordPressArticle.jsx';
 import { HELP_RESOURCES } from '../data/helpResources.js';
 import { dtbTransition, reducedTransition } from '../motion/dtbMotion.js';
 import helpBlueprint from '../assets/media/help-center-blueprint.svg';
@@ -167,5 +168,6 @@ export default function Help() {
   if (pathname === '/help/guides') return <HelpResourceLibrary />;
   if (pathname === '/help/guides/automatic-taper-setup') return <HelpAutomaticTaperArticle />;
   if (pathname === '/help/guides/find-a-replacement-part') return <HelpReplacementPartArticle />;
+  if (pathname.startsWith('/help/guides/')) return <HelpWordPressArticle />;
   return <HelpHome />;
 }

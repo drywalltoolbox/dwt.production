@@ -1,6 +1,7 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ArrowRight, BookOpen, ChevronRight, Clock3, FileText, Play, Search, Wrench } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
+import { getGuides } from '../../api/guides.js';
 import SEOHead from '../shared/SEOHead.jsx';
 import repairServiceImage from '../../assets/media/repairs/repair-service-package.webp';
 import { HELP_EQUIPMENT, HELP_RESOURCE_FILTERS, HELP_RESOURCES } from '../../data/helpResources.js';
@@ -17,7 +18,7 @@ const RESOURCE_ICONS = {
 
 function ResourceCard({ resource }) {
   const Icon = RESOURCE_ICONS[resource.type] || BookOpen;
-  const image = resource.imageSlug === 'repair-service'
+  const image = resource.image?.src ? resource.image : resource.imageSlug === 'repair-service'
     ? { src: repairServiceImage }
     : resolveCategoryThumbnailSet({ slug: resource.imageSlug });
   const imageSrc = typeof image === 'string' ? image : image.src;
@@ -25,7 +26,7 @@ function ResourceCard({ resource }) {
   const content = (
     <>
       <span className="help-resource-card__image-wrap">
-        <img src={imageSrc} srcSet={imageSrcSet} sizes="(max-width: 680px) 80vw, 340px" alt="" loading="lazy" />
+        <img src={imageSrc} srcSet={imageSrcSet} sizes="(max-width: 680px) 80vw, 340px" alt={resource.image?.alt || ''} loading="lazy" />
       </span>
       <span className="help-resource-card__content">
         <span className="help-resource-card__type"><Icon size={13} aria-hidden="true" />{resource.type}</span>
@@ -88,11 +89,38 @@ export default function HelpResourceLibrary() {
   const activeFilter = HELP_RESOURCE_FILTERS.some(({ id }) => id === requestedFilter) ? requestedFilter : 'all';
   const [query, setQuery] = useState(searchParams.get('q') || '');
   const submittedQuery = (searchParams.get('q') || '').trim().toLowerCase();
-  const resources = useMemo(() => HELP_RESOURCES.filter((resource) => {
+  const [guidePageState, setGuidePageState] = useState({ query: submittedQuery, page: 1 });
+  const guidePage = guidePageState.query === submittedQuery ? guidePageState.page : 1;
+  const [guideAttempt, setGuideAttempt] = useState(0);
+  const guideRequestKey = `${submittedQuery}:${guidePage}:${guideAttempt}`;
+  const [guideState, setGuideState] = useState({ status: 'loading', requestKey: '', guides: [], hasMore: false });
+  useEffect(() => {
+    const controller = new AbortController();
+    getGuides({ page: guidePage, perPage: 100, search: submittedQuery, signal: controller.signal })
+      .then((guides) => {
+        if (controller.signal.aborted) return;
+        setGuideState((current) => ({
+          status: 'ready',
+          requestKey: guideRequestKey,
+          guides: guidePage === 1 ? guides : [...current.guides, ...guides],
+          hasMore: guides.length === 100,
+        }));
+      })
+      .catch(() => { if (!controller.signal.aborted) setGuideState((current) => ({ ...current, status: 'error', requestKey: guideRequestKey })); });
+    return () => controller.abort();
+  }, [submittedQuery, guidePage, guideAttempt, guideRequestKey]);
+  const requestPending = guideState.requestKey !== guideRequestKey;
+  const editorialGuides = guideState.guides.map((guide) => ({
+    id: `wp-guide-${guide.id}`, type: 'Guide', title: guide.title,
+    description: guide.excerpt, category: guide.topics[0]?.slug || 'all',
+    image: guide.image, href: `/help/guides/${guide.slug}`, internal: true,
+    readTime: `${guide.readMinutes} min read`,
+  }));
+  const resources = [...editorialGuides, ...HELP_RESOURCES].filter((resource) => {
     const categoryMatch = activeFilter === 'all' || resource.category === activeFilter;
     const queryMatch = !submittedQuery || `${resource.title} ${resource.description} ${resource.type} ${resource.category}`.toLowerCase().includes(submittedQuery);
     return categoryMatch && queryMatch;
-  }), [activeFilter, submittedQuery]);
+  });
 
   const updateFilter = (id) => {
     const next = new URLSearchParams(searchParams);
@@ -104,6 +132,7 @@ export default function HelpResourceLibrary() {
     event.preventDefault();
     const next = new URLSearchParams(searchParams);
     const nextQuery = query.trim();
+    setGuidePageState({ query: nextQuery.toLowerCase(), page: 1 });
     if (nextQuery) next.set('q', nextQuery);
     else next.delete('q');
     setSearchParams(next, { replace: true });
@@ -134,9 +163,12 @@ export default function HelpResourceLibrary() {
         <div className="help-section-heading help-resource-results-heading">
           <div><span className="help-section-eyebrow">Knowledge center</span><h2>{activeFilter === 'all' ? 'Featured Guides' : HELP_RESOURCE_FILTERS.find(({ id }) => id === activeFilter)?.label}</h2><p aria-live="polite">{resources.length} {resources.length === 1 ? 'resource' : 'resources'}{submittedQuery ? ` for “${searchParams.get('q')}”` : ''}</p></div>
         </div>
-        {resources.length ? <div className="help-resource-grid">{resources.map((resource) => <ResourceCard key={resource.id} resource={resource} />)}</div> : (
-          <div className="help-resource-empty"><BookOpen size={26} aria-hidden="true" /><p>No resources match that search. Try another word or browse all guides.</p><button type="button" onClick={() => { setQuery(''); setSearchParams({}, { replace: true }); }}>Show all resources</button></div>
-        )}
+        {!requestPending && guideState.status === 'error' && <div className="help-resource-empty" role="alert"><p>Published guides could not be loaded. Please try again.</p><button type="button" onClick={() => setGuideAttempt((current) => current + 1)}>Retry</button></div>}
+        {requestPending && <p className="help-resource-loading" role="status">Loading published guides…</p>}
+        {resources.length ? <div className="help-resource-grid">{resources.map((resource) => <ResourceCard key={resource.id} resource={resource} />)}</div> : guideState.status === 'ready' ? (
+          <div className="help-resource-empty"><BookOpen size={26} aria-hidden="true" /><p>No resources match that search. Try another word or browse all guides.</p><button type="button" onClick={() => { setQuery(''); setGuidePageState({ query: '', page: 1 }); setSearchParams({}, { replace: true }); }}>Show all resources</button></div>
+        ) : null}
+        {guideState.hasMore && guideState.status === 'ready' && <button className="help-guides-load-more" type="button" onClick={() => setGuidePageState({ query: submittedQuery, page: guidePage + 1 })}>Load more guides</button>}
         <HelpEquipmentBrowser compact />
       </div>
     </div>

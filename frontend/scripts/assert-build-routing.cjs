@@ -367,6 +367,7 @@ if (appEnv === 'production') {
   for (const routeRule of [
     'RewriteRule ^products/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
     'RewriteRule ^products/brands/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
+    'RewriteRule ^help/guides/([a-z0-9-]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
     'RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
     'RewriteRule ^catalogues/[^/]+/?$ index.html [QSA,L]',
     'RewriteRule ^products/brands/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',

@@ -197,6 +197,36 @@ final class DTB_StorefrontRouteRenderer {
 			self::render_taxonomy( $taxonomy_route['taxonomy'], $taxonomy_route['slug'], $path, $method );
 		}
 
+		$guide_route = apply_filters( 'dtb_storefront_guide_route', null, $path );
+		if ( is_array( $guide_route ) ) {
+			if ( ! empty( $guide_route['_dtb_guide_not_found'] ) ) {
+				self::not_found();
+			}
+			if ( ! empty( $guide_route['_dtb_guide_unavailable'] ) ) {
+				self::unavailable();
+			}
+			if (
+				! is_string( $guide_route['title'] ?? null )
+				|| ! is_string( $guide_route['description'] ?? null )
+				|| ! is_string( $guide_route['canonical'] ?? null )
+				|| ! is_string( $guide_route['content'] ?? null )
+			) {
+				self::unavailable();
+			}
+			self::render_route_document(
+				$guide_route['title'],
+				$guide_route['description'],
+				$guide_route['canonical'],
+				$guide_route['content'],
+				$method,
+				(bool) ( $guide_route['noindex'] ?? false ),
+				is_string( $guide_route['image'] ?? null ) ? $guide_route['image'] : '',
+				is_array( $guide_route['schema'] ?? null ) ? $guide_route['schema'] : null,
+				is_string( $guide_route['og_type'] ?? null ) ? $guide_route['og_type'] : 'website',
+				is_string( $guide_route['image_alt'] ?? null ) ? $guide_route['image_alt'] : ''
+			);
+		}
+
 		$document_root = dirname( ABSPATH );
 		$manifest_path = $document_root . '/' . self::MANIFEST_FILE;
 		$manifest_size = is_file( $manifest_path ) ? filesize( $manifest_path ) : false;
@@ -210,6 +240,9 @@ final class DTB_StorefrontRouteRenderer {
 			? ( $manifest['routes'][ $path ] ?? null )
 			: null;
 		if ( ! is_array( $route ) ) {
+			if ( preg_match( '~^/help/guides/[a-z0-9-]+$~D', $path ) ) {
+				self::not_found();
+			}
 			self::unavailable();
 		}
 
@@ -762,7 +795,7 @@ final class DTB_StorefrontRouteRenderer {
 		return $html . '</ul></nav>';
 	}
 
-	private static function render_route_document( string $title, string $description, string $canonical, string $content, string $method, bool $noindex = false, string $image_url = '', ?array $schema = null ): void {
+	private static function render_route_document( string $title, string $description, string $canonical, string $content, string $method, bool $noindex = false, string $image_url = '', ?array $schema = null, string $og_type = 'website', string $image_alt = '' ): void {
 		$document_root = dirname( ABSPATH );
 		$shell_path    = $document_root . '/index.html';
 		$shell_size    = is_file( $shell_path ) ? filesize( $shell_path ) : false;
@@ -777,12 +810,17 @@ final class DTB_StorefrontRouteRenderer {
 		$html = self::replace_seo_tag( $html, 'description', $description, 'content' );
 		$html = self::replace_seo_tag( $html, 'robots', $noindex ? 'noindex, follow' : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1', 'content' );
 		$html = self::replace_seo_tag( $html, 'canonical', $canonical, 'href' );
+		$html = self::replace_seo_tag( $html, 'og-type', $og_type, 'content' );
 		$html = self::replace_seo_tag( $html, 'og-title', $title, 'content' );
 		$html = self::replace_seo_tag( $html, 'og-description', $description, 'content' );
 		$html = self::replace_seo_tag( $html, 'og-url', $canonical, 'content' );
 		if ( '' !== $image_url ) {
 			$html = self::replace_seo_tag( $html, 'og-image', $image_url, 'content' );
 			$html = self::replace_seo_tag( $html, 'twitter-image', $image_url, 'content' );
+			if ( '' !== $image_alt ) {
+				$html = self::replace_seo_tag( $html, 'og-image-alt', $image_alt, 'content' );
+				$html = self::replace_seo_tag( $html, 'twitter-image-alt', $image_alt, 'content' );
+			}
 		}
 		$html = self::replace_seo_tag( $html, 'twitter-title', $title, 'content' );
 		$html = self::replace_seo_tag( $html, 'twitter-description', $description, 'content' );
@@ -794,7 +832,8 @@ final class DTB_StorefrontRouteRenderer {
 		if ( is_array( $schema ) ) {
 			$json = wp_json_encode( $schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT );
 			if ( is_string( $json ) ) {
-				$script = '<script id="dtb-taxonomy-structured-data" type="application/ld+json">' . $json . '</script>';
+				$script_id = 'article' === $og_type ? 'dtb-guide-structured-data' : 'dtb-taxonomy-structured-data';
+				$script = '<script id="' . esc_attr( $script_id ) . '" type="application/ld+json">' . $json . '</script>';
 				$result = preg_replace( '~</head>~i', $script . '</head>', $html, 1 );
 				$html   = is_string( $result ) ? $result : $html;
 			}

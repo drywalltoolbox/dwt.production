@@ -19,6 +19,7 @@ but remains noindex and does not publish or advertise a staging sitemap.
 The index emits only child sitemaps that currently contain eligible URLs:
 
 - `/sitemaps/static-1.xml`
+- `/sitemaps/guides-{page}.xml` when published, indexable WordPress Guides exist
 - `/sitemaps/products-{page}.xml`
 - `/sitemaps/product-categories-{page}.xml`
 - `/sitemaps/schematics-{page}.xml` when public schematic detail routes are enabled and eligible routes exist
@@ -34,6 +35,7 @@ The service maps records to the active React route contract:
 - Product categories: `/category/{term-slug}`
 - Brands: `/products/brands/{term-slug}`
 - Static routes: the explicit public allowlist in `DTB_SitemapUrlRepository::static_routes()`
+- Guides: published, non-password-protected `dtb_guide` records that are not marked noindex; the PHP renderer resolves their initial pages from those same WordPress records. See `docs/marketing/guides-publishing.md`.
 
 Production Apache routes the homepage and indexable public content paths
 through the WordPress front controller before serving the React shell. The
@@ -72,6 +74,16 @@ Only published WooCommerce products intended for indexing are included. Products
 Variations are not emitted as independent URLs; the canonical parent product route remains authoritative. Only no-slash `/products/{slug}` URLs are product-page routes. Trailing-slash product detail URLs permanently redirect to the no-slash form. Legacy `/product/{slug}` requests permanently redirect to `/products/{slug}`, and old `/products/{slug}/variations/{id}` links redirect to the canonical parent URL with `?variant={id}` after the published variation is confirmed to belong to that parent. Redirect-only paths are never emitted in the sitemap. Variation selection stays on the canonical parent URL as query state.
 
 Product sitemap cache invalidation is already tied to `save_post_product`, so changes to the DTB noindex field advance the sitemap generation with the rest of the product mutation.
+
+## Guide eligibility
+
+Guide URLs come from published `dtb_guide` records and exclude records marked
+`_dtb_guide_noindex`. Guide saves and deletions invalidate sitemap cache
+generation. Unpublished, deleted, and unknown guide slugs are not indexable;
+a known unpublished slug returns 404 even when a legacy route manifest
+contains the same path. The React guide index and article page consume the
+standard `/wp-json/wp/v2/guides` API while the PHP renderer supplies initial
+HTML and route metadata from the same source.
 
 ## Brand taxonomy detection
 

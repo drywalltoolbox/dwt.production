@@ -158,6 +158,7 @@ export default function SEOHead({
     ? (Array.isArray(schema) ? schema : [schema]).filter(Boolean)
     : [];
   const hasCollectionSchema = schemas.some((item) => item?.['@type'] === 'CollectionPage');
+  const hasArticleSchema = schemas.some((item) => item?.['@type'] === 'Article');
 
   useLayoutEffect(() => {
     // Taxonomy route HTML contains a server-generated CollectionPage graph so
@@ -166,6 +167,9 @@ export default function SEOHead({
     // richer React Helmet schema and avoid emitting duplicate entities.
     if (hasCollectionSchema) {
       document.getElementById('dtb-taxonomy-structured-data')?.remove();
+    }
+    if (hasArticleSchema) {
+      document.getElementById('dtb-guide-structured-data')?.remove();
     }
     const setContent = (key, value) => {
       const node = document.head.querySelector(`[data-dtb-seo="${key}"]`);
@@ -191,7 +195,7 @@ export default function SEOHead({
     setContent('twitter-description', safeDesc);
     setContent('twitter-image', ogImage);
     setContent('twitter-image-alt', ogImageAlt);
-  }, [fullTitle, safeDesc, noindex, pathname, canonicalUrl, ogType, ogImage, ogImageAlt, hasCollectionSchema]);
+  }, [fullTitle, safeDesc, noindex, pathname, canonicalUrl, ogType, ogImage, ogImageAlt, hasCollectionSchema, hasArticleSchema]);
 
   return (
     <Helmet>
