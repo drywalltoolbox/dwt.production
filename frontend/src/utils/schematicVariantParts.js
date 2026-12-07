@@ -1,4 +1,4 @@
-const COLUMBIA_BRAND = 'Columbia Taping Tools';
+const COLUMBIA_BRAND = 'Columbia Tools';
 
 const normalizeKey = (value) => String(value || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
 

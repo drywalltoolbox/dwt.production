@@ -59,7 +59,7 @@ function dtb_schematic_resolve_display_metadata( DTB_Schematic_Record_Entity $re
 
 	return [
 		'brand_id'      => $canonical['brand_id'] ?: $record->brand_id,
-		'brand_name'    => $record->brand_name ?: $canonical['brand_name'],
+		'brand_name'    => '' !== $record->brand_name ? dtb_schematic_normalize_brand( $record->brand_name ) : $canonical['brand_name'],
 		'category_id'   => $canonical['category_id'] ?: $record->category_id,
 		'category_name' => $record->category_name ?: $canonical['category_name'],
 		'title'         => $title,

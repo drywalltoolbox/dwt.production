@@ -424,7 +424,7 @@ def main() -> int:
     product_schematic_links = json.loads(links_text[links_start:links_end])
     products_by_schematic: dict[str, list[dict[str, str]]] = {}
     for sku, relationship in product_schematic_links.items():
-        if relationship.get("brand") != "Columbia Taping Tools":
+        if relationship.get("brand") not in ("Columbia Tools", "Columbia Taping Tools"):
             continue
         product = products_by_sku.get(sku.casefold())
         if product:

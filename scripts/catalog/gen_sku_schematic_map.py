@@ -14,9 +14,9 @@ def normalize_key(s):
 
 SCHEMATIC_BRANDS = {
     "asgard": ("asgard", "Asgard"),
-    "columbia": ("columbia", "Columbia Taping Tools"),
-    "columbiatools": ("columbia", "Columbia Taping Tools"),
-    "columbiatapingtools": ("columbia", "Columbia Taping Tools"),
+    "columbia": ("columbia", "Columbia Tools"),
+    "columbiatools": ("columbia", "Columbia Tools"),
+    "columbiatapingtools": ("columbia", "Columbia Tools"),
     "tapetech": ("tape-tech", "TapeTech"),
     "surpro": ("sur-pro", "SurPro"),
     "platinum": ("platinum", "Platinum Drywall Tools"),
@@ -41,7 +41,7 @@ def normalize_schematic_display_title(value, brand_id):
     title = (value or "").strip()
     prefixes = {
         "asgard": ("Asgard",),
-        "columbia": ("Columbia Taping Tools", "Columbia"),
+        "columbia": ("Columbia Tools", "Columbia Taping Tools", "Columbia"),
         "dura-stilts": ("Dura-Stilts", "Dura Stilts"),
         "level5": ("Level5", "Level 5"),
         "platinum": ("Platinum Drywall Tools", "Platinum"),

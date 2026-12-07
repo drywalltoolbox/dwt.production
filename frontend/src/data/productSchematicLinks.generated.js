@@ -18,7 +18,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "10FBBA": {
     "schematicId": "columbia-fat-boy-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Finishing Boxes",
     "title": "Fat Boy Box",
     "page": null,
@@ -27,7 +27,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "10FFB": {
     "schematicId": "columbia-flat-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Finishing Boxes",
     "title": "Flat Box",
     "page": null,
@@ -36,7 +36,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "10FFBA": {
     "schematicId": "columbia-automatic-flat-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Finishing Boxes",
     "title": "Automatic Flat Box",
     "page": null,
@@ -45,7 +45,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "12FBBA": {
     "schematicId": "columbia-fat-boy-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Finishing Boxes",
     "title": "Fat Boy Box",
     "page": null,
@@ -54,7 +54,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "12FFB": {
     "schematicId": "columbia-flat-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Finishing Boxes",
     "title": "Flat Box",
     "page": null,
@@ -63,7 +63,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "12FFBA": {
     "schematicId": "columbia-automatic-flat-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Finishing Boxes",
     "title": "Automatic Flat Box",
     "page": null,
@@ -72,7 +72,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "14FFB": {
     "schematicId": "columbia-flat-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Finishing Boxes",
     "title": "Flat Box",
     "page": null,
@@ -81,7 +81,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "14FFBA": {
     "schematicId": "columbia-automatic-flat-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Finishing Boxes",
     "title": "Automatic Flat Box",
     "page": null,
@@ -99,7 +99,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "2.5AH": {
     "schematicId": "columbia-angle-head",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Angleheads",
     "title": "Angle Head",
     "page": null,
@@ -108,7 +108,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "2.5CSF": {
     "schematicId": "columbia-combo-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Combo Flusher",
     "page": null,
@@ -117,7 +117,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "2.5DF": {
     "schematicId": "columbia-direct-corner-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Direct Corner Flusher",
     "page": null,
@@ -126,7 +126,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "2.5SF": {
     "schematicId": "columbia-standard-corner-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Standard Corner Flusher",
     "page": null,
@@ -135,7 +135,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "2AH": {
     "schematicId": "columbia-angle-head",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Angleheads",
     "title": "Angle Head",
     "page": null,
@@ -144,7 +144,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "3.5AH": {
     "schematicId": "columbia-angle-head",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Angleheads",
     "title": "Angle Head",
     "page": null,
@@ -153,7 +153,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "3.5CSF": {
     "schematicId": "columbia-combo-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Combo Flusher",
     "page": null,
@@ -162,7 +162,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "3.5DF": {
     "schematicId": "columbia-direct-corner-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Direct Corner Flusher",
     "page": null,
@@ -171,7 +171,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "3.5SF": {
     "schematicId": "columbia-standard-corner-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Standard Corner Flusher",
     "page": null,
@@ -180,7 +180,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "3AH": {
     "schematicId": "columbia-angle-head",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Angleheads",
     "title": "Angle Head",
     "page": null,
@@ -189,7 +189,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "3BH": {
     "schematicId": "columbia-flat-box-handle",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Handles",
     "title": "Flat Box Handle",
     "page": null,
@@ -198,7 +198,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "3CSF": {
     "schematicId": "columbia-combo-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Combo Flusher",
     "page": null,
@@ -207,7 +207,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "3DF": {
     "schematicId": "columbia-direct-corner-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Direct Corner Flusher",
     "page": null,
@@ -216,7 +216,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "3NS": {
     "schematicId": "columbia-nailspotter",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Nailspotters",
     "title": "Nailspotter",
     "page": null,
@@ -225,7 +225,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "3SF": {
     "schematicId": "columbia-standard-corner-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Standard Corner Flusher",
     "page": null,
@@ -234,7 +234,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "3WTCSF": {
     "schematicId": "columbia-combo-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Combo Flusher",
     "page": null,
@@ -243,7 +243,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "3WTDF": {
     "schematicId": "columbia-direct-corner-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Direct Corner Flusher",
     "page": null,
@@ -252,7 +252,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "3WTSF": {
     "schematicId": "columbia-standard-corner-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Standard Corner Flusher",
     "page": null,
@@ -342,7 +342,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "42BH": {
     "schematicId": "columbia-flat-box-handle",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Handles",
     "title": "Flat Box Handle",
     "page": null,
@@ -369,7 +369,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "4BH": {
     "schematicId": "columbia-flat-box-handle",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Handles",
     "title": "Flat Box Handle",
     "page": null,
@@ -378,7 +378,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "4DF": {
     "schematicId": "columbia-direct-corner-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Direct Corner Flusher",
     "page": null,
@@ -387,7 +387,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "4SF": {
     "schematicId": "columbia-standard-corner-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Standard Corner Flusher",
     "page": null,
@@ -396,7 +396,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "5.5FFB": {
     "schematicId": "columbia-flat-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Finishing Boxes",
     "title": "Flat Box",
     "page": null,
@@ -405,7 +405,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "5BH": {
     "schematicId": "columbia-flat-box-handle",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Handles",
     "title": "Flat Box Handle",
     "page": null,
@@ -414,7 +414,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "6BH": {
     "schematicId": "columbia-flat-box-handle",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Handles",
     "title": "Flat Box Handle",
     "page": null,
@@ -432,7 +432,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "7CFB": {
     "schematicId": "columbia-throttle-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Boxes",
     "title": "Throttle Box",
     "page": null,
@@ -441,7 +441,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "7FFB": {
     "schematicId": "columbia-flat-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Finishing Boxes",
     "title": "Flat Box",
     "page": null,
@@ -540,7 +540,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "8CFB": {
     "schematicId": "columbia-throttle-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Boxes",
     "title": "Throttle Box",
     "page": null,
@@ -549,7 +549,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "8FBBA": {
     "schematicId": "columbia-fat-boy-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Finishing Boxes",
     "title": "Fat Boy Box",
     "page": null,
@@ -558,7 +558,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "8FFB": {
     "schematicId": "columbia-flat-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Finishing Boxes",
     "title": "Flat Box",
     "page": null,
@@ -567,7 +567,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "8FFBA": {
     "schematicId": "columbia-automatic-flat-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Finishing Boxes",
     "title": "Automatic Flat Box",
     "page": null,
@@ -585,7 +585,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "BF": {
     "schematicId": "columbia-box-filler",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Pumps",
     "title": "Box Filler",
     "page": null,
@@ -594,7 +594,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "C1H": {
     "schematicId": "columbia-one",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Handles",
     "title": "Columbia One",
     "page": null,
@@ -603,7 +603,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "C1HEXT": {
     "schematicId": "columbia-one",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Handles",
     "title": "Columbia One",
     "page": null,
@@ -612,7 +612,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "C1HS": {
     "schematicId": "columbia-one",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Handles",
     "title": "Columbia One",
     "page": null,
@@ -621,7 +621,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "CC": {
     "schematicId": "columbia-corner-cobra",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Rollers",
     "title": "Corner Cobra",
     "page": null,
@@ -630,7 +630,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "CEXT90": {
     "schematicId": "columbia-external-corner-applicator",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Applicators",
     "title": "External Corner Applicator",
     "page": null,
@@ -639,7 +639,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "CHXL": {
     "schematicId": "columbia-long-extendable-handle",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Handles",
     "title": "Long Extendable Handle",
     "page": null,
@@ -648,7 +648,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "CLT24": {
     "schematicId": "columbia-cam-lock-tube",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Compound Tubes",
     "title": "Cam Lock Tube",
     "page": null,
@@ -657,7 +657,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "CLT32": {
     "schematicId": "columbia-cam-lock-tube",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Compound Tubes",
     "title": "Cam Lock Tube",
     "page": null,
@@ -666,7 +666,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "CLT42": {
     "schematicId": "columbia-cam-lock-tube",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Compound Tubes",
     "title": "Cam Lock Tube",
     "page": null,
@@ -675,7 +675,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "CLT55": {
     "schematicId": "columbia-cam-lock-tube",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Compound Tubes",
     "title": "Cam Lock Tube",
     "page": null,
@@ -684,7 +684,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "CMH": {
     "schematicId": "columbia-closet-monster-flat-box-handle",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Handles",
     "title": "Closet Monster Flat Box Handle",
     "page": null,
@@ -693,7 +693,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "CMT24": {
     "schematicId": "columbia-compound-tube",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Compound Tubes",
     "title": "Compound Tube",
     "page": null,
@@ -702,7 +702,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "CMT32": {
     "schematicId": "columbia-compound-tube",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Compound Tubes",
     "title": "Compound Tube",
     "page": null,
@@ -711,7 +711,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "CMT42": {
     "schematicId": "columbia-compound-tube",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Compound Tubes",
     "title": "Compound Tube",
     "page": null,
@@ -720,7 +720,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "CMT55": {
     "schematicId": "columbia-compound-tube",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Compound Tubes",
     "title": "Compound Tube",
     "page": null,
@@ -729,7 +729,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "COBCR": {
     "schematicId": "columbia-standard-outside-corner-roller",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Rollers",
     "title": "Standard Outside Corner Roller",
     "page": null,
@@ -738,7 +738,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "COL-180-GRIP-FLAT-BOX-HANDLE": {
     "schematicId": "columbia-flat-box-handle",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Handles",
     "title": "Flat Box Handle",
     "page": null,
@@ -747,7 +747,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "COL-ANGLE-HEAD": {
     "schematicId": "columbia-angle-head",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Angleheads",
     "title": "Angle Head",
     "page": null,
@@ -756,7 +756,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "COL-AUTOMATIC-FAT-BOY-BOX": {
     "schematicId": "columbia-fat-boy-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Finishing Boxes",
     "title": "Fat Boy Box",
     "page": null,
@@ -765,7 +765,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "COL-AUTOMATIC-FLAT-BOX": {
     "schematicId": "columbia-automatic-flat-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Finishing Boxes",
     "title": "Automatic Flat Box",
     "page": null,
@@ -774,7 +774,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "COL-BOX-FILLER": {
     "schematicId": "columbia-box-filler",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Pumps",
     "title": "Box Filler",
     "page": null,
@@ -783,7 +783,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "COL-CAM-LOCK-TUBE": {
     "schematicId": "columbia-cam-lock-tube",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Compound Tubes",
     "title": "Cam Lock Tube",
     "page": null,
@@ -792,7 +792,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "COL-COMBO-FLUSHER": {
     "schematicId": "columbia-combo-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Combo Flusher",
     "page": null,
@@ -801,7 +801,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "COL-COMPOUND-TUBE": {
     "schematicId": "columbia-compound-tube",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Compound Tubes",
     "title": "Compound Tube",
     "page": null,
@@ -810,7 +810,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "COL-DIRECT-FLUSHER": {
     "schematicId": "columbia-direct-corner-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Direct Corner Flusher",
     "page": null,
@@ -819,7 +819,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "COL-FLAT-FINISHER-BOX": {
     "schematicId": "columbia-flat-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Finishing Boxes",
     "title": "Flat Box",
     "page": null,
@@ -828,7 +828,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "COL-GOOSENECK": {
     "schematicId": "columbia-gooseneck-adapter",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Pumps",
     "title": "Gooseneck Adapter",
     "page": null,
@@ -837,7 +837,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "COL-ONE-HANDLE": {
     "schematicId": "columbia-one",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Handles",
     "title": "Columbia One",
     "page": null,
@@ -846,7 +846,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "COL-PREDATOR-MATRIX-HANDLE": {
     "schematicId": "columbia-matrix",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Handles",
     "title": "Predator Matrix Handle",
     "page": null,
@@ -855,7 +855,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "COL-STANDARD-FLUSHER": {
     "schematicId": "columbia-standard-corner-flusher",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Flushers",
     "title": "Standard Corner Flusher",
     "page": null,
@@ -864,7 +864,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "COL-THROTTLE-CORNER-FLUSHER-BOX": {
     "schematicId": "columbia-throttle-box",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Boxes",
     "title": "Throttle Box",
     "page": null,
@@ -873,7 +873,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "CR": {
     "schematicId": "columbia-inside-corner-roller",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Corner Rollers",
     "title": "Inside Corner Roller",
     "page": null,
@@ -990,7 +990,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "GN": {
     "schematicId": "columbia-gooseneck-adapter",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Pumps",
     "title": "Gooseneck Adapter",
     "page": null,
@@ -999,7 +999,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "HMP": {
     "schematicId": "columbia-mud-pump",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Pumps",
     "title": "Mud Pump",
     "page": null,
@@ -1008,7 +1008,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "ICA2-1": {
     "schematicId": "columbia-inside-corner-applicator",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Applicators",
     "title": "Inside Corner Applicator",
     "page": null,
@@ -1017,7 +1017,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "ICA4-1": {
     "schematicId": "columbia-inside-corner-applicator",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Applicators",
     "title": "Inside Corner Applicator",
     "page": null,
@@ -1026,7 +1026,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "ICATW": {
     "schematicId": "columbia-2-way-internal-corner",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Applicators",
     "title": "2-Way Internal Corner Applicator",
     "page": null,
@@ -1062,7 +1062,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "PMH": {
     "schematicId": "columbia-matrix",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Handles",
     "title": "Predator Matrix Handle",
     "page": null,
@@ -1071,7 +1071,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "PMHL": {
     "schematicId": "columbia-matrix",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Handles",
     "title": "Predator Matrix Handle",
     "page": null,
@@ -1080,7 +1080,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "PMHS": {
     "schematicId": "columbia-matrix",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Handles",
     "title": "Predator Matrix Handle",
     "page": null,
@@ -1197,7 +1197,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "C1PTAPER": {
     "schematicId": "columbia-predator-taper",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Automatic Tapers",
     "title": "Predator Taper",
     "page": null,
@@ -1206,7 +1206,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "PTAPER": {
     "schematicId": "columbia-predator-taper",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Automatic Tapers",
     "title": "Predator Taper",
     "page": null,
@@ -1413,7 +1413,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "SAT": {
     "schematicId": "columbia-semi-automatic-taper",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Semi-Automatic Tapers",
     "title": "Semi-Automatic Taper",
     "page": null,
@@ -1494,7 +1494,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "TBBF": {
     "schematicId": "columbia-box-filler",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Pumps",
     "title": "Box Filler",
     "page": null,
@@ -1503,7 +1503,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "TBGN": {
     "schematicId": "columbia-gooseneck-adapter",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Pumps",
     "title": "Gooseneck Adapter",
     "page": null,
@@ -1512,7 +1512,7 @@ export const PRODUCT_SCHEMATIC_LINKS = {
   },
   "TBMP": {
     "schematicId": "columbia-tall-boy-mud-pump",
-    "brand": "Columbia Taping Tools",
+    "brand": "Columbia Tools",
     "category": "Pumps",
     "title": "Tall Boy Mud Pump",
     "page": null,
@@ -1583,3 +1583,4 @@ export const PRODUCT_SCHEMATIC_LINKS = {
     "url": "/schematics?brand=tape-tech&category=handles&schematic=tapetech-xhtt"
   }
 };
+

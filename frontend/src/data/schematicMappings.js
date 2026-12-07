@@ -9,10 +9,11 @@
 
 import { PRODUCT_SCHEMATIC_LINKS } from './productSchematicLinks.generated.js';
 import { getSchematicBrandIdByName } from './schematicBrands.js';
+import { canonicalBrandLabel } from '../utils/catalogUrlState.js';
 
 // Defined schematics from Parts.jsx organized by brand
 export const SCHEMATIC_DEFINITIONS = {
-  'Columbia Taping Tools': [
+  'Columbia Tools': [
     { id: 'columbia-matrix',                        title: 'Predator Matrix Handle',           mpn: 'CTT-MH',   category: 'Handles'               },
     { id: 'columbia-one',                           title: 'Columbia One Handle',              mpn: 'CTT-C1',   category: 'Handles'               },
     { id: 'columbia-long-extendable-handle',        title: 'Long Extendable Handle',           mpn: 'CTT-LEH',  category: 'Handles'               },
@@ -117,7 +118,7 @@ export const PRODUCT_SEARCH_MAPPINGS = {
  * @returns {Array} Filtered products that have schematics
  */
 export function filterProductsWithSchematics(allProducts, brand = null) {
-  const targetBrand = brand || 'Columbia Taping Tools';
+  const targetBrand = canonicalBrandLabel(brand || 'Columbia Tools');
   const schematicsForBrand = SCHEMATIC_DEFINITIONS[targetBrand];
 
   if (!schematicsForBrand) return [];
@@ -204,7 +205,7 @@ export function getSchematicToProductMap(allProducts) {
 
 /**
  * Returns the schematic ID that best matches the given product, or null if
- * no schematic exists for it.  Covers Columbia Taping Tools, TapeTech,
+ * no schematic exists for it.  Covers Columbia Tools, TapeTech,
  * and more.
  *
  * Matching priority: SKU-exact match first (most reliable), then
@@ -254,8 +255,8 @@ export function getSchematicIdForProduct(product) {
     return null;
   }
 
-  // ── Columbia Taping Tools ─────────────────────────────────────────────────
-  if (brand !== 'Columbia Taping Tools') return null;
+  // ── Columbia Tools ─────────────────────────────────────────────────
+  if (canonicalBrandLabel(brand) !== 'Columbia Tools') return null;
 
   // ── Handles ──────────────────────────────────────────────────────────────
   if (name.includes('closet monster')) return 'columbia-closet-monster-flat-box-handle';
@@ -399,7 +400,7 @@ export function getSchematicLinkForProduct(product, { allowLegacyFallback = true
     return {
       schematicId,
       title: generated?.title || definition?.title || 'View schematic diagram',
-      brand: generated?.brand || SCHEMATIC_ID_TO_BRAND[schematicId] || product.brand || '',
+      brand: canonicalBrandLabel(generated?.brand || SCHEMATIC_ID_TO_BRAND[schematicId] || product.brand || ''),
       category,
       page: page ? Number(page) : null,
       variant: variant || null,
@@ -466,3 +467,4 @@ export function buildSchematicsUrl(schematicId, { category = '', page = null, va
   if (page) params.set('page', String(page));
   return `/schematics?${params.toString()}`;
 }
+

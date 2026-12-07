@@ -1,7 +1,7 @@
 export const SCHEMATIC_BRANDS = [
   { id: 'asgard', name: 'Asgard', slug: 'asgard', aliases: ['asgard-tools'] },
   { id: 'tape-tech', name: 'TapeTech', slug: 'tape-tech', aliases: ['tapetech'] },
-  { id: 'columbia', name: 'Columbia Taping Tools', slug: 'columbia', aliases: ['columbia-taping-tools', 'columbia-tools'] },
+  { id: 'columbia', name: 'Columbia Tools', slug: 'columbia', aliases: ['columbia-taping-tools', 'columbia-tools'] },
   { id: 'sur-pro', name: 'SurPro', slug: 'sur-pro', aliases: ['surpro'] },
   { id: 'platinum', name: 'Platinum Drywall Tools', slug: 'platinum', aliases: ['platinum-drywall-tools'] },
   { id: 'dura-stilts', name: 'Dura-Stilts', slug: 'dura-stilts', aliases: ['durastilts'] },
@@ -29,5 +29,6 @@ export function canonicalizeSchematicBrandId(value = '') {
 /** Resolve a customer-facing brand label to its canonical schematic API ID. */
 export function getSchematicBrandIdByName(name = '') {
   const normalizedName = String(name).trim().toLowerCase();
-  return SCHEMATIC_BRANDS.find(({ name: candidate }) => candidate.toLowerCase() === normalizedName)?.id || '';
+  const canonicalName = normalizedName === 'columbia taping tools' ? 'columbia tools' : normalizedName;
+  return SCHEMATIC_BRANDS.find(({ name: candidate }) => candidate.toLowerCase() === canonicalName)?.id || '';
 }

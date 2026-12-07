@@ -12,6 +12,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { fetchSchematicsCollection, SchematicApiError } from '../api/schematicsApi.js';
 import { PRODUCT_SCHEMATIC_LINKS } from '../data/productSchematicLinks.generated.js';
 import { humanizeLabel, humanizeSchematicCategoryLabel } from '../utils/string.js';
+import { canonicalBrandLabel } from '../utils/catalogUrlState.js';
 import { canonicalizeSchematicBrandId } from '../data/schematicBrands.js';
 
 // Temporary storefront suppression while Asgard schematic data is incomplete.
@@ -66,7 +67,7 @@ export function useSchematicCatalog() {
               ...item,
               title: humanizeLabel(item?.title, item?.id),
               brand: item?.brand
-                ? { ...item.brand, name: humanizeLabel(item.brand.name, item.brand.id) }
+                ? { ...item.brand, name: canonicalBrandLabel(humanizeLabel(item.brand.name, item.brand.id)) }
                 : item?.brand,
               category: item?.category
                 ? {
@@ -99,7 +100,7 @@ export function useSchematicCatalog() {
     items.forEach((item) => {
       const brand = item.brand;
       if (!brand?.id) return;
-      if (!map.has(brand.id)) map.set(brand.id, { id: brand.id, name: humanizeLabel(brand.name, brand.id), count: 0 });
+      if (!map.has(brand.id)) map.set(brand.id, { id: brand.id, name: canonicalBrandLabel(humanizeLabel(brand.name, brand.id)), count: 0 });
       map.get(brand.id).count += 1;
     });
     return Array.from(map.values()).sort((a, b) => a.name.localeCompare(b.name));
