@@ -1,44 +1,13 @@
-# Columbia Official Schematics and Manuals
+# Columbia Current Official Schematics
 
-Source directory: [https://www.columbiatools.com/dealer-resources/schematics/](https://www.columbiatools.com/dealer-resources/schematics/)
-Captured from the official page on 2026-12-02.
+Active library: 55 official schematic PDFs, with original bytes preserved. The set contains 54 distinct current selections from Columbia's US dealer schematics page and one verified New Zealand source drawing for the 180 Grip Extendable Box Handle body. The US page incorrectly labels its extension drawing as the body; the active manifest corrects that title.
 
-Saved 96 unique linked PDF resources (358 total PDF pages).
-The original PDF bytes are preserved without conversion. These files are manufacturer source references; they have not been projected to WooCommerce or used to change interactive hotspot mappings.
+The selection follows the reviewed Columbia rows in the partner print library version audit. Superseded versions, redundant copies, and five manuals/guides have been removed from this active PDF directory. No historical drawing is considered current solely because it remains on a manufacturer page. The 2014 body drawing remains because no newer correct body schematic was found in the official source material reviewed.
 
-## Resource types
+- [official-resource-manifest.csv](official-resource-manifest.csv): retained title, source, page count, size, SHA-256, and local path for all 55 PDFs.
+- [source_page_resources.json](source_page_resources.json): retained source-page resource records and the NZ body drawing source.
+- [cleanup-history-2026-12-07.csv](cleanup-history-2026-12-07.csv): all 143 original paths with title, source URL, hash, size, disposition, and replacement/provenance note.
+- [coverage-audit.md](coverage-audit.md): cleanup scope and remaining source/library boundaries.
+- [new_zealand_downloads_2026-12-07](new_zealand_downloads_2026-12-07/README.md): captured NZ source-page evidence and metadata; its redundant PDF copies were pruned.
 
-- Maintenance guide: 1
-- Operations manual: 2
-- Repair and maintenance guide: 1
-- Repair manual: 1
-- Schematic: 91
-
-## Columbia page sections
-
-- ANGLE HEADS: 5
-- APPLICATORS: 7
-- AUTOMATIC TAPERS: 12
-- COMPOUND TUBES: 6
-- CORNER FLUSHER BOXES: 3
-- CORNER FLUSHERS: 3
-- CORNER ROLLERS: 3
-- EXTENDABLE HANDLES: 2
-- FAT BOY FLAT BOXES: 4
-- FIXED HANDLES: 2
-- FLAT BOX HANDLES: 6
-- FLAT BOX HANDLES – HYDRA REACH: 8
-- FLAT BOX HANDLES – THE MATRIX: 5
-- FLAT FINISHER FLAT BOXES: 6
-- INSIDE TRACK FLAT BOXES: 1
-- NAIL SPOTTERS: 4
-- OPERATIONS MANUALS: 2
-- PUMP ACCESSORIES: 4
-- PUMPS: 7
-- REPAIR & MAINTENACE: 3
-- TAPERS: 2
-- Tomahawk Smoothing Blades: 1
-
-## Integrity and index
-
-Every local PDF is listed with its exact source URL, listed title/category, PDF page count, byte size, and SHA-256 in [official-resource-manifest.csv](official-resource-manifest.csv).
+This is a source reference library. It does not alter WooCommerce products, live schematic records, hotspot mappings, or storefront data.

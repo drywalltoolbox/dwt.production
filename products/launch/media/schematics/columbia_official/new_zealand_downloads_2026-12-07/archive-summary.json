@@ -3,8 +3,13 @@
   "captured_at_utc": "2026-12-07T12:39:55+00:00",
   "source_table_rows": 50,
   "unique_pdf_links": 47,
-  "saved": 47,
+  "saved": 0,
   "failed": 0,
-  "total_pdf_pages": 144,
-  "manifest": "official-resource-manifest.csv"
+  "total_pdf_pages": 0,
+  "manifest": "official-resource-manifest.csv",
+  "pruned_from_active_archive": 47,
+  "retained_source_metadata_rows": 47,
+  "active_pdf_files": 0,
+  "cleanup_history": "../cleanup-history-2026-12-07.csv",
+  "note": "Original PDFs were audited; current schematic records are in the parent Columbia library. The unique valid extendable box handle body drawing was moved to the parent library."
 }

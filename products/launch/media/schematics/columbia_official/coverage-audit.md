@@ -1,31 +1,22 @@
-# Columbia official library audit
+# Columbia official schematic library cleanup
 
-Audit date: 2026-12-02  
-Official source: https://www.columbiatools.com/dealer-resources/schematics/
+Audit and cleanup date: 2026-12-07
+Sources: https://www.columbiatools.com/dealer-resources/schematics/ and https://www.columbiatools.co.nz/pages/downloads
 
-## Official library capture
+## Result
 
-- Scraped all resource links in the schematics and user manuals content area.
-- Saved all 96 unique official PDF URLs locally: 91 schematic/subassembly/version drawings and 5 operating, repair, or maintenance resources.
-- The saved files contain 358 PDF pages total. Original PDF bytes are preserved; each row in `official-resource-manifest.csv` records the official URL, listed title/category, page count, file size, and SHA-256.
-- The page contains repeated links and historical/variant resources. Repeated links to the same PDF were saved once, with all observed labels retained in the manifest.
-- The Columbia page says the first two serial-number digits identify the tool's manufacture year and serial numbers beginning with a letter are pre-2000. Use that identity/version clue when deciding which drawing applies.
+- 55 schematic PDFs remain in the active Columbia folder: 54 selections from the reviewed current-version audit and one NZ body drawing that is missing/mislabeled on the US page.
+- 36 superseded versions, one identical-source duplicate, and five non-schematic manuals/guides were removed from the active library.
+- A total of 143 original source paths were recorded in [cleanup-history-2026-12-07.csv](cleanup-history-2026-12-07.csv), including source URL, title, SHA-256, size, disposition, and replacement/provenance. The unique NZ body PDF was moved into the active folder.
+- The NZ source capture remains as HTML, table rows, link evidence, manifests, and summary metadata; it contains no active PDF copies.
+- `official-resource-manifest.csv`, `source_page_resources.json`, and the root PDF directory each contain 55 retained resources.
 
-## Existing DTB Columbia records
+## Selection boundary
 
-| Surface | Current count | Audit result |
-|---|---:|---|
-| Live DTB schematic API | 28 records | Current catalog version 9859, read 2026-12-02 |
-| Tracked local source-image manifest | 33 schematic IDs / 38 page images | All 38 files exist and match their recorded SHA-256 values |
-| Frontend `schematic_data.json` | 35 records | All have part entries and positioned coordinate data |
-| Official Columbia PDF archive | 96 resources | All listed official PDF resources are saved locally |
+The current set follows the Columbia entries marked `SELECTED_CURRENT_PRINT` in `products/launch/media/schematics/partner_review_print_library/schematic-version-audit.csv`. A dated drawing remains when it is the latest verified official drawing for a distinct model/component and no newer correct replacement was found. The NZ 180 Grip Extendable Box Handle body drawing is such an exception (2014 PDF metadata); the US source page's similarly titled PDF is an extension schematic, not a body schematic.
 
-These counts describe different records and are not a one-to-one mapping. The manufacturer page groups current, classic, dated, and subassembly documents; the DTB page/API and local image manifest use different identifiers. This harvest confirms complete local availability of the official linked PDFs. It does not establish that each historical drawing belongs in the current customer-facing schematic catalog or verify each part hotspot against the correct model/year.
+The active title for `180_Grip_Extendable_Box_Handle_Extension.pdf` was corrected to “180 Grip Extendable Box Handle Extension.” The original ambiguous US page label and all source hashes remain in the cleanup record.
 
-## File integrity note
+## Existing DTB records
 
-`FlatBoxhinged-2015.pdf` is preserved exactly as served by Columbia. The PDF parser reported a malformed internal object pointer but recovered its one page. This is recorded as a source-file warning; the file was not repaired or re-saved.
-
-## Storefront changes
-
-No WooCommerce products, live schematics, hotspot mappings, or storefront records were changed.
+This source-library cleanup did not change live DTB schematic API records, catalog records, local schematic image assets, frontend data, hotspot mappings, or print-library outputs. Those are separate authorities and require their own source/fitment audit before changing.

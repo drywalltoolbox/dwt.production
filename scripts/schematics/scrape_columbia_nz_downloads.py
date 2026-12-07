@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Archive every unique schematic PDF in Columbia Tools NZ's downloads table.
+"""Capture Columbia Tools NZ's download table; PDF downloads require opt-in.
 
 Requires cloudscraper and beautifulsoup4. The script keeps original PDF bytes,
 stores a copy of the scraped source page, and writes auditable row and file
@@ -151,6 +151,11 @@ def main() -> int:
         default=DEFAULT_OUTPUT,
         help=f"archive directory (default: {DEFAULT_OUTPUT})",
     )
+    parser.add_argument(
+        "--download-pdfs",
+        action="store_true",
+        help="download the linked PDFs into the output directory (explicit opt-in)",
+    )
     parser.add_argument("--retries", type=int, default=3, help="attempts per PDF (default: 3)")
     parser.add_argument(
         "--delay-seconds",
@@ -208,6 +213,13 @@ def main() -> int:
         + "\n",
         encoding="utf-8",
     )
+
+    if not args.download_pdfs:
+        print(
+            f"Captured {len(page_rows)} source table rows and {len(unique)} unique PDF links. "
+            "No PDFs downloaded. Pass --download-pdfs to opt in."
+        )
+        return 0
 
     manifest: list[dict[str, str | int]] = []
     manifest_path = output_dir / "official-resource-manifest.csv"

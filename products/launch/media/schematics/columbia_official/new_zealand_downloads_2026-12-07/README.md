@@ -1,45 +1,13 @@
-# Columbia Tools NZ Downloads Archive
+# Columbia Tools NZ Downloads Source Capture
 
 Source page: https://www.columbiatools.co.nz/pages/downloads  
-Capture timestamp: see [archive-summary.json](archive-summary.json).
+Captured 2026-12-07. The original extraction found 50 PDF-bearing table rows and 47 unique PDF URLs.
 
-The local scraper found 50 PDF-bearing table rows and 47 unique PDF URLs in
-the page's **Product Catalogues** table. All 47 unique documents are saved
-here. The separate Columbia product catalogue link above that table is not
-included because it is a general catalogue, not a schematic-table resource.
+The PDFs were compared against the current Columbia source selection. Redundant, older, and non-schematic PDFs were pruned from this subdirectory. The unique valid “180 Grip Extendable Box Handle” body drawing was moved to the parent active library as `180_Grip_Extendable_Box_Handle.pdf`. The 47-row manifest remains as source evidence; rows are marked `archived_metadata_only` and contain original titles, URLs, hashes, and sizes.
 
-Forty-six files downloaded from the exact New Zealand page links. The
-**Extendable Box Handle Repair Manual** link returned a 553-byte HTML 404
-response despite the PDF content type. The same titled document was recovered
-from Columbia's official schematics library; the recovered bytes have the
-same SHA-256 as the existing Columbia source archive copy.
+- `source-page.html` and `source-page-table-rows.json` preserve the captured source page and its repeated table rows.
+- `source-page-links.json` preserves the Firecrawl link extraction.
+- `official-resource-manifest.csv` and `archive-summary.json` describe the source capture and cleanup disposition.
+- Parent [cleanup history](../cleanup-history-2026-12-07.csv) records every original PDF path and its disposition.
 
-The source table repeats three PDF links. It also labels one row “180 Grip
-Box Handle” while its link points to `180_Grip_Bent_Box_Handle.pdf`; the
-original row label and link are both retained in the row inventory.
-
-## Files
-
-- `*.pdf` — original PDF bytes, without conversion.
-- [official-resource-manifest.csv](official-resource-manifest.csv) — one row
-  per unique PDF URL, including page-table row, title, source and retrieval
-  URLs, local path, page count, byte size, SHA-256, and retrieval note.
-- [source-page-table-rows.json](source-page-table-rows.json) — all 50 PDF
-  table rows, including repeated links and displayed labels.
-- `source-page-links.json` — the Firecrawl link extraction retained as an
-  independent cross-check of the local `cloudscraper` discovery.
-- `source-page.html` — locally fetched source-page HTML used for extraction.
-- [archive-summary.json](archive-summary.json) — source, timestamp, and
-  coverage counts.
-
-The script is
-[scrape_columbia_nz_downloads.py](../../../../../../scripts/schematics/scrape_columbia_nz_downloads.py).
-Run it from the repository root with:
-
-```powershell
-python scripts/schematics/scrape_columbia_nz_downloads.py
-```
-
-It requires `cloudscraper` and `beautifulsoup4`; PyMuPDF is optional for page
-counts. No catalog records, storefront data, or live schematic mappings were
-changed.
+The local `cloudscraper` script now captures source evidence by default. It downloads PDFs only when explicitly invoked with `--download-pdfs`; downloads are not part of the active curated library.
