@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { ArrowUpRight, ChevronRight } from 'lucide-react';
+import { ArrowRight, ChevronRight, ContactRound, Layers3, Mail, BookOpen, Network, PackageSearch, Settings, Wrench } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import '../../styles/storefront-mobile-navigation-pages.css';
 
@@ -43,25 +43,31 @@ export default function StorefrontMobileNavigationPages({ sections, links, onNav
   const productRows = productSection?.items || [];
   const rows = current ? (current.items || []) : [productSection, ...secondarySections, ...links].filter(Boolean);
   const showCategorySkeleton = loadingCategories && productRows.length === 0 && current?.id === 'products';
+  const rootIcons = {
+    products: Wrench,
+    brands: Layers3,
+    parts: Settings,
+    repairs: PackageSearch,
+    schematics: Network,
+    'Help Center': BookOpen,
+    Contact: Mail,
+    Calculators: ContactRound,
+  };
   return (
     <nav className={`dtb-menu-pages${current ? '' : ' dtb-menu-pages--root'}`} aria-label="Mobile navigation" aria-busy={showCategorySkeleton} data-direction={direction}>
       <div className="dtb-menu-pages__heading">
         <h2 ref={headingRef} tabIndex={-1} className="dtb-menu-pages__title" key={pageTitle}>
-          {current?.to ? (
-            <Link
-              className="dtb-menu-pages__title-link"
-              to={current.to}
-              aria-label={`Open ${pageTitle} category`}
-              onClick={(event) => {
-                event.preventDefault();
-                goTo(current.to);
-              }}
-            >
-              {pageTitle}
-              <ArrowUpRight size={18} strokeWidth={2.1} aria-hidden="true" />
-            </Link>
-          ) : pageTitle}
+          {pageTitle}
         </h2>
+        {current?.to && (
+          <Link
+            className="dtb-menu-pages__view-all"
+            to={current.to}
+            onClick={(event) => { event.preventDefault(); goTo(current.to); }}
+          >
+            View all <ArrowRight size={17} strokeWidth={2.2} aria-hidden="true" />
+          </Link>
+        )}
       </div>
       <div ref={contentRef} className="dtb-menu-pages__scroll" key={stack.map((p) => p.id).join('/') || 'root'}>
         <div className="dtb-menu-pages__list" key={stack.map((p) => p.id).join('/') || 'root'}>
@@ -79,6 +85,7 @@ export default function StorefrontMobileNavigationPages({ sections, links, onNav
             const hasChildren = Array.isArray(item.items) && item.items.length > 0;
             const categoriesLoading = !current && item.id === 'products' && loadingCategories;
             const label = item.label || item.name;
+            const RootIcon = !current ? (rootIcons[item.id] || rootIcons[label]) : null;
             return (
               <button
                 type="button"
@@ -92,6 +99,7 @@ export default function StorefrontMobileNavigationPages({ sections, links, onNav
                   isParentCategory: current?.id === 'products',
                 }) : goTo(item.to)}
               >
+                {RootIcon && <RootIcon className="dtb-menu-pages__row-icon" size={25} strokeWidth={1.9} aria-hidden="true" />}
                 <span className="dtb-menu-pages__row-label">{label}</span>
                 <ChevronRight size={19} strokeWidth={2} aria-hidden="true" />
               </button>

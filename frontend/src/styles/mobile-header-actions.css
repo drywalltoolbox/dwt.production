@@ -52,13 +52,13 @@
   }
 
   .header-mobile-menu-controls__toggle,
-  .header-mobile-menu-controls__back {
+  .header-mobile-menu-controls.is-subpage .header-mobile-menu-controls__back {
     position: absolute;
     inset: 0;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    transition: opacity 600ms var(--dtb-ease-exit), transform 600ms var(--dtb-ease-exit);
+    transition: opacity 220ms var(--dtb-ease-exit), transform 220ms var(--dtb-ease-exit);
   }
 
   .header-mobile-menu-controls__back-icon {
@@ -66,6 +66,20 @@
     width: 40px;
     height: 40px;
     pointer-events: none;
+  }
+
+  .header-mobile-menu-controls__toggle .header-mobile-toggle.hamburger,
+  .header-mobile-actions-switcher__close .header-mobile-toggle.hamburger,
+  .header-mobile-menu-controls__back {
+    border: 1px solid rgba(255, 255, 255, .24);
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, .045);
+  }
+
+  .header-mobile-menu-controls__toggle .header-mobile-toggle.hamburger:active,
+  .header-mobile-actions-switcher__close .header-mobile-toggle.hamburger:active,
+  .header-mobile-menu-controls.is-subpage .header-mobile-menu-controls__back:active {
+    background-color: rgba(255, 255, 255, .12);
   }
 
   .header-mobile-menu-controls__toggle {
@@ -95,7 +109,7 @@
     opacity: 0;
     transform: translateX(-5px) scale(.94);
     visibility: hidden;
-    transition: opacity 600ms var(--dtb-ease-exit), transform 600ms var(--dtb-ease-exit), visibility 0s linear 600ms;
+    transition: opacity 220ms var(--dtb-ease-exit), transform 220ms var(--dtb-ease-exit), visibility 0s linear 220ms;
   }
 
   .header-mobile-menu-controls.is-subpage .header-mobile-menu-controls__back {
@@ -114,7 +128,7 @@
 
   .header-mobile-actions-switcher__commerce,
   .header-mobile-actions-switcher__close {
-    transition: opacity 600ms var(--dtb-ease-exit), transform 600ms var(--dtb-ease-exit);
+    transition: opacity 220ms var(--dtb-ease-exit), transform 220ms var(--dtb-ease-exit);
   }
 
   .header-mobile-actions-switcher__commerce {
@@ -167,7 +181,7 @@
     opacity: 0;
     transform: translateX(5px) scale(.94);
     visibility: hidden;
-    transition: opacity 600ms var(--dtb-ease-exit), transform 600ms var(--dtb-ease-exit), visibility 0s linear 600ms;
+    transition: opacity 220ms var(--dtb-ease-exit), transform 220ms var(--dtb-ease-exit), visibility 0s linear 220ms;
   }
 
   .header-mobile-actions-switcher.is-subpage .header-mobile-actions-switcher__close {

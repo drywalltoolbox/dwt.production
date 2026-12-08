@@ -36,7 +36,7 @@
   height: 2.5em;
   width: 2.5em;
   pointer-events: none;
-  transition: transform 600ms var(--dtb-ease-exit);
+  transition: transform 220ms var(--dtb-ease-exit);
 }
 
 .header-mobile-toggle.hamburger .line {
@@ -46,8 +46,8 @@
   stroke-linejoin: round;
   stroke-width: 3;
   transition:
-    stroke-dasharray 600ms var(--dtb-ease-exit),
-    stroke-dashoffset 600ms var(--dtb-ease-exit);
+    stroke-dasharray 220ms var(--dtb-ease-exit),
+    stroke-dashoffset 220ms var(--dtb-ease-exit);
 }
 
 .header-mobile-toggle.hamburger .line-top-bottom {
