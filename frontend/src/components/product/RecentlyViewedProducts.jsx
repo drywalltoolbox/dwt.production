@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react';
 import { getRecentlyViewed, recordRecentlyViewedProduct } from '../../utils/recentlyViewed.js';
+import { fetchCatalogProducts } from '../../services/catalogPlatformCache.js';
+import { toLegacyProductCardDTO } from '../../utils/catalogDtoAdapters.js';
 import StorefrontRail from '../storefront/StorefrontRail.jsx';
 import ProductShoppingCard from '../ui/ProductShoppingCard.jsx';
 
@@ -14,8 +16,9 @@ function toCardProduct(entry) {
   };
 }
 
-export default function RecentlyViewedProducts({ product, onOpenProduct, id = 'product-recently-viewed' }) {
+export default function RecentlyViewedProducts({ product, onAddToCart, onOpenProduct, id = 'product-recently-viewed' }) {
   const [products, setProducts] = useState(() => getRecentlyViewed().filter((entry) => entry?.slug && entry?.id));
+  const [catalogProductsById, setCatalogProductsById] = useState({});
   const productId = product?.id;
   const productSlug = product?.slug;
   const productName = product?.name;
@@ -37,6 +40,42 @@ export default function RecentlyViewedProducts({ product, onOpenProduct, id = 'p
     };
   }, [productId, productImage, productName, productPrice, productSlug]);
 
+  const includeIds = products.slice(0, 10)
+    .map(({ id: recentId }) => String(recentId).trim())
+    .filter((recentId) => /^\d+$/.test(recentId))
+    .map(Number)
+    .filter((recentId) => Number.isSafeInteger(recentId) && recentId > 0);
+  const includeIdsKey = [...new Set(includeIds)].sort((a, b) => a - b).join(',');
+
+  useEffect(() => {
+    if (!includeIdsKey) {
+      setCatalogProductsById({});
+      return undefined;
+    }
+
+    let active = true;
+    fetchCatalogProducts({
+      includeIds: includeIdsKey.split(',').map(Number),
+      perPage: 10,
+      includeTotal: false,
+    })
+      .then((payload) => {
+        if (!active) return;
+        const nextProductsById = Object.fromEntries(
+          (Array.isArray(payload?.items) ? payload.items : [])
+            .map((item) => toLegacyProductCardDTO(item))
+            .filter((item) => item?.id)
+            .map((item) => [String(item.id), item]),
+        );
+        setCatalogProductsById(nextProductsById);
+      })
+      .catch(() => {
+        if (active) setCatalogProductsById({});
+      });
+
+    return () => { active = false; };
+  }, [includeIdsKey]);
+
   const titleId = `${id}-title`;
   return (
     <section className="product-related product-related--pdp product-recently-viewed" aria-labelledby={titleId}>
@@ -46,16 +85,19 @@ export default function RecentlyViewedProducts({ product, onOpenProduct, id = 'p
       {products.length > 0 ? (
         <StorefrontRail label="Recently viewed products" className="storefront-rail--fixed-tiles storefront-rail--equal-height storefront-rail--two-up-mobile product-recently-viewed__rail">
           {products.slice(0, 10).map((entry, index) => {
-            const cardProduct = toCardProduct(entry);
+            const product = catalogProductsById[String(entry.id)] || toCardProduct(entry);
+            const cardProduct = product.cardProduct || product;
+            const hasCurrentCatalogData = Boolean(catalogProductsById[String(entry.id)]);
             return (
               <ProductShoppingCard
                 key={entry.id}
-                product={cardProduct}
+                product={product}
                 cardProduct={cardProduct}
                 variant="rail"
                 index={index}
-                hideCommerceControls
-                onOpenModal={() => onOpenProduct?.(cardProduct)}
+                hideCommerceControls={!hasCurrentCatalogData || !onAddToCart}
+                onAddToCart={(quantity) => onAddToCart?.(cardProduct, quantity)}
+                onOpenModal={() => onOpenProduct?.(product)}
               />
             );
           })}

@@ -54,7 +54,7 @@ export default function HelpWordPressArticle() {
     const busy = state.slug !== slug || state.status === 'loading';
     const title = busy ? 'Loading guide' : state.status === 'error' ? 'Guide temporarily unavailable' : 'Guide not found';
     return <main className="help-page help-resource-shell help-guide-state" aria-live="polite">
-      <SEOHead title={title} description="Drywall Toolbox blog articles and how-to guides." canonical={`/help/guides/${slug}`} noindex={!busy} />
+      {!busy && state.status === 'missing' && <SEOHead title={title} description="Drywall Toolbox blog articles and how-to guides." canonical={`/help/guides/${slug}`} noindex />}
       <p>{busy ? 'Loading this guide…' : state.status === 'error' ? 'We could not load this guide. Please try again in a moment.' : 'This guide is no longer available.'}</p>
       {state.slug === slug && state.status === 'error' && <button type="button" onClick={() => setAttempt((current) => current + 1)}>Try again</button>}
       <Link to="/help/guides"><ArrowLeft size={17} /> Browse all articles</Link>

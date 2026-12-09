@@ -1,4 +1,7 @@
-export const HOME_HERO_CAMPAIGNS = [
+// Temporary switch to keep the Parts campaign out of home-hero rendering and rotation.
+const PARTS_HOME_HERO_ENABLED = false;
+
+const ALL_HOME_HERO_CAMPAIGNS = [
   {
     id: 'tools',
     label: 'Tools',
@@ -30,5 +33,9 @@ export const HOME_HERO_CAMPAIGNS = [
     secondaryAction: { label: 'Explore Services', to: '/repairs/packages' },
   },
 ];
+
+export const HOME_HERO_CAMPAIGNS = ALL_HOME_HERO_CAMPAIGNS.filter(
+  (campaign) => PARTS_HOME_HERO_ENABLED || campaign.id !== 'parts'
+);
 
 export const HOME_HERO_CAMPAIGN_COUNT = HOME_HERO_CAMPAIGNS.length;

@@ -568,8 +568,8 @@ body,
     width: 100%;
   }
 
-  .dtb-product-grid,
-  .product-skeleton-grid {
+  .dtb-product-grid:not(.dtb-product-grid--list),
+  .product-skeleton-grid:not(.dtb-product-skeleton-grid--list) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: clamp(0.625rem, 2.8vw, 0.875rem);
   }

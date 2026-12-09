@@ -8,7 +8,7 @@ WooCommerce owns runtime product, variation, price, and availability records. Th
 
 | Route | Purpose | Result |
 | --- | --- | --- |
-| `GET /wp-json/dtb/v1/catalog/products` | Paginated product cards, filtering, and text/SKU search | Bounded `{ items, pagination }`; storefront requests use `projection=card`. Rail requests may set `include_total=0`; this skips the total-count query and returns null `pagination.total` and `pagination.totalPages`. SKU-shaped search includes visible catalog parents matched through published variation SKUs. |
+| `GET /wp-json/dtb/v1/catalog/products` | Paginated product cards, filtering, exact ID inclusion, and text/SKU search | Bounded `{ items, pagination }`; storefront requests use `projection=card`. Rail requests may set `include_total=0`; this skips the total-count query and returns null `pagination.total` and `pagination.totalPages`. `include` accepts up to 10 comma-separated published product IDs for exact, bounded card hydration. SKU-shaped search includes visible catalog parents matched through published variation SKUs. |
 | `GET /wp-json/dtb/v1/catalog/products/{slug}/detail` | Product detail page | Normalized product, variation, and related-product projections. |
 | `GET /wp-json/dtb/v1/catalog/products/{id}/variations` | Product configuration selector | Bounded normalized variation projection without gallery filesystem enrichment. |
 | `GET /wp-json/dtb/v1/catalog/resolve-sku?sku={exact}` | Exact product or variation SKU lookup, including schematic hotspots | `{ type, product, variation }`; `variation` is null for a product match. A variation match carries the parent product DTO and the exact variation DTO. |

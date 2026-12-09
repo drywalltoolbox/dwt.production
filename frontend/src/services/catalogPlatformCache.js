@@ -395,6 +395,16 @@ export function buildCatalogProductParams(query = {}) {
   if (partsScope !== null) params.is_parts = Number(partsScope);
 
   if (query.search) params.search = query.search;
+  if (Array.isArray(query.includeIds) && query.includeIds.length > 0) {
+    const includeIds = Array.from(new Set(
+      query.includeIds
+        .map((id) => String(id).trim())
+        .filter((id) => /^\d+$/.test(id))
+        .map(Number)
+        .filter((id) => Number.isSafeInteger(id) && id > 0)
+    )).slice(0, 10).sort((a, b) => a - b);
+    if (includeIds.length > 0) params.include = includeIds.join(',');
+  }
   if (query.page && query.page > 1) params.page = query.page;
   if (query.perPage) params.per_page = query.perPage;
   if (query.includeTotal === false) params.include_total = 0;

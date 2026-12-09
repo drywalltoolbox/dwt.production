@@ -202,7 +202,7 @@ function historyFilterEmptyCopy(filter) {
   return 'Product orders, repair requests, returns, and support tickets will appear here.';
 }
 
-export default function AccountHubSheet({ isOpen, onClose, user, onLogin, onRegister, authLoading, onLogout, onUnreadCountChange }) {
+export default function AccountHubSheet({ isOpen, onClose, user, onLogin, onRegister, authLoading, onLogout, onUnreadCountChange, initialAuthMode = null }) {
   const navigate = useNavigate();
   const sheetRef = useRef(null);
   const closeButtonRef = useRef(null);
@@ -222,6 +222,12 @@ export default function AccountHubSheet({ isOpen, onClose, user, onLogin, onRegi
   const [isSigningOut, setIsSigningOut] = useState(false);
   const [signOutError, setSignOutError] = useState('');
   const [guestAuthMode, setGuestAuthMode] = useState('login');
+
+  useEffect(() => {
+    if (!isOpen || user || !['login', 'register'].includes(initialAuthMode)) return;
+    setActiveTab('account');
+    setGuestAuthMode(initialAuthMode);
+  }, [initialAuthMode, isOpen, user]);
 
   const showOrdersTab = useCallback((filter = 'product') => {
     setHistoryFilter(filter);

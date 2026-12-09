@@ -119,6 +119,14 @@ final class DTB_CatalogProductRepository {
 			}
 		}
 
+		$include_ids = array_values( array_unique( array_filter( array_map( 'absint', (array) ( $filters['include_ids'] ?? [] ) ) ) ) );
+		if ( ! empty( $include_ids ) ) {
+			if ( isset( $args['post__in'] ) ) {
+				$include_ids = array_values( array_intersect( $include_ids, $args['post__in'] ) );
+			}
+			$args['post__in'] = ! empty( $include_ids ) ? $include_ids : [ 0 ];
+		}
+
 		$args = array_merge( $args, self::sort_args( $sort ) );
 		// Keep replacement parts after primary tools across every catalog page,
 		// while preserving the selected sort within each group.

@@ -98,14 +98,6 @@ function formatRemaining(milliseconds) {
   return `${dayPrefix}${pad(hours)}h ${pad(minutes)}m ${pad(remainingSeconds)}s`;
 }
 
-function formatCutoffTime(timestamp, timezone) {
-  return new Intl.DateTimeFormat('en-US', {
-    timeZone: timezone,
-    hour: 'numeric',
-    minute: '2-digit',
-  }).format(new Date(timestamp));
-}
-
 export default function ShippingCutoffBanner({ stockStatus }) {
   const [cutoff, setCutoff] = useState(null);
   const [now, setNow] = useState(0);
@@ -189,8 +181,6 @@ export default function ShippingCutoffBanner({ stockStatus }) {
     ? daysUntilCutoff === 1 && BUSINESS_DAYS.has(currentWeekday)
     : remaining === 0;
   const countdown = formatRemaining(remaining);
-  const timeZoneLabel = cutoff.timezone ? ` (${cutoff.timezone})` : '';
-  const cutoffTimeLabel = formatCutoffTime(cutoff.cutoffAt, cutoff.timezone);
   const nextWindowDay = getNextWindowDayLabel(cutoff.cutoffAt, cutoff.timezone);
 
   return (
@@ -205,7 +195,6 @@ export default function ShippingCutoffBanner({ stockStatus }) {
           <>
             <strong><span className="dtb-shipping-cutoff__stock-dot" />In stock.</strong>
             <span> Order within <time className="dtb-shipping-cutoff__timer" dateTime={new Date(cutoff.cutoffAt).toISOString()}>{countdown}</time> to ship today.</span>
-            <small>Same-day shipping cutoff: {cutoffTimeLabel}{timeZoneLabel}.</small>
           </>
         ) : (
           <>

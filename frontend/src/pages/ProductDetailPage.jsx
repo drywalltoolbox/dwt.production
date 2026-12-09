@@ -200,7 +200,6 @@ export default function ProductDetailPage() {
   if (status === 'loading' || status === 'idle') {
     return (
       <>
-        <SEOHead noindex title="Loading product…" />
         <div className="dtb-container dtb-container--wide dtb-pdp-loading" role="status" aria-label="Loading product details" aria-busy="true">
           <span className="sr-only">Loading product details</span>
           <div className="dtb-pdp-loading__gallery" aria-hidden="true" />
@@ -215,7 +214,6 @@ export default function ProductDetailPage() {
   if (status === 'error') {
     return (
       <div className="min-h-screen dtb-container dtb-container--wide py-16">
-        <SEOHead noindex title="Error loading product" />
         <div className="text-center">
           <h2 className="text-2xl font-bold mb-4">Unable to load product</h2>
           <p className="text-gray-600 mb-6">{error || 'Something went wrong.'}</p>
@@ -265,7 +263,7 @@ export default function ProductDetailPage() {
   // Variation selections use query state and canonicalize to the parent product URL.
   const seoCanon   = metaMap['_dtb_seo_canonical']
     || (selectedVariation ? `/products/${product.slug || slug}` : '');
-  const seoNoindex = !!metaMap['_dtb_seo_noindex'];
+  const seoNoindex = metaMap['_dtb_seo_noindex'] === true || String(metaMap['_dtb_seo_noindex'] ?? '') === '1';
 
   const heroImage = [
     selectedVariation?.images?.[0],
@@ -351,7 +349,7 @@ export default function ProductDetailPage() {
           onAddToCart={handleAddToCart}
           onOpenProduct={(relatedProduct) => navigate(`/products/${relatedProduct.slug}`)}
         />
-        <RecentlyViewedProducts product={product} />
+        <RecentlyViewedProducts product={product} onAddToCart={handleAddToCart} />
       </div>
 
       {toast && (

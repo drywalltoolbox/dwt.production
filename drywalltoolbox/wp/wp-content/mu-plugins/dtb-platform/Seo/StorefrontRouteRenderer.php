@@ -516,7 +516,6 @@ final class DTB_StorefrontRouteRenderer {
 				}
 			}
 		}
-		$content .= '</tbody></table>';
 		if ( 0 === $rendered_rows ) {
 			$content .= '<p>No verified part callouts are linked to this schematic yet. You can still review the diagram or <a href="' . esc_url( home_url( '/parts' ) ) . '">browse replacement parts</a>.</p>';
 		} else {

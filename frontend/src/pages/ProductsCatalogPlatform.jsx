@@ -601,6 +601,16 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     && ((isBrandSelectorRoute && brandFacets.length === 0)
       || (isBrandCategorySelectorRoute && (!selectedBrandFacet || brandCategoryCards.length === 0)));
   const categorySeoNotFound = isCategoryPageRoute && categoryMetaError?.status === 404;
+  // Match the server's indexing policy when navigating without a document load.
+  const seoParams = new URLSearchParams(location.search);
+  const taxonomyPagination = (isCategoryPageRoute || isBrandCategorySelectorRoute)
+    && (seoParams.has('page') || seoParams.has('per_page'));
+  const catalogFiltered = (isAllProductsRoute || isBrandSelectorRoute)
+    && Array.from(seoParams.keys()).some((key) => {
+      const normalized = key.toLowerCase().replace(/[^a-z0-9_-]/g, '');
+      return !['page', 'dtb_storefront', 'gclid', 'fbclid'].includes(normalized)
+        && !normalized.startsWith('utm_');
+    });
   const setQuery = useCallback((patch, options = {}) => {
     const next = { ...query, ...patch };
     if (options.resetPage !== false) next.page = patch.page ?? 1;
@@ -823,7 +833,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
           These endpoints also provide route-specific server-rendered fallbacks, so
           transient API state must not flip a public URL to noindex. Search-result
           URLs and confirmed missing taxonomy/brand routes remain excluded. */}
-      <SEOHead title={pageSeoTitle} description={pageSeoDescription} canonical={canonicalUrl} schema={pageSeoSchema} noindex={Boolean(searchQuery) || brandSeoNotFound || categorySeoNotFound} />
+      <SEOHead title={pageSeoTitle} description={pageSeoDescription} canonical={canonicalUrl} schema={pageSeoSchema} noindex={Boolean(searchQuery) || catalogFiltered || taxonomyPagination || brandSeoNotFound || categorySeoNotFound} />
       <div className={`dtb-container dtb-container--fluid py-4 pt-6${isCategoryPageRoute ? ' dtb-catalog-category-layout' : ''}${showBrandLanding ? ' dtb-catalog-brand-layout' : ''}${!isCategoryPageRoute && isCategoryProductRoute ? ' dtb-catalog-category-product-layout' : ''}`}>
         {isCategoryPageRoute && (
           categoryMeta ? (

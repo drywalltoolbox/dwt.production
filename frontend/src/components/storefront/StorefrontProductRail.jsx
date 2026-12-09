@@ -204,6 +204,7 @@ export default function StorefrontProductRail({
             />
             <RecentlyViewedProducts
               product={modalProduct.product || modalProduct}
+              onAddToCart={handleAddToCart}
               onOpenProduct={(recentProduct) => openModal(recentProduct)}
             />
           </ProductModal>

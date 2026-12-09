@@ -40,7 +40,7 @@ export default function ToolSetsKitsExperience({ category, breadcrumbs = [], pro
         <div className="dtb-toolsets-hero__copy">
           <p>Taping &amp; Finishing Tools</p>
           <h1>{category.label}</h1>
-          <div>Choose tools by the work you perform, then compare the exact items listed in each set. Review current price and product details before ordering.</div>
+          <div>Browse coordinated tool sets for drywall taping and finishing, with included items and product details listed for each configuration.</div>
         </div>
       </div>
 

@@ -91,7 +91,10 @@ export async function getGuideBySlug(slug, { signal } = {}) {
   if (typeof slug !== 'string' || !/^[a-z0-9-]+$/.test(slug)) return null;
   const data = await apiClient(queryUrl({ slug, perPage: 1 }), { globalLoading: false, signal });
   if (!Array.isArray(data)) throw new Error('The guide response was not a list.');
-  return data.length ? normalizeGuide(data[0]) : null;
+  if (!data.length) return null;
+  const guide = normalizeGuide(data[0]);
+  if (!guide) throw new Error('The guide response is incomplete.');
+  return guide;
 }
 
 export function stripGuideHtml(value = '') {

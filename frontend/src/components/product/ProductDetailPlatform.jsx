@@ -105,7 +105,7 @@ export default function ProductDetailPlatform({
         status={status}
         showStatus
       />
-      <RecentlyViewedProducts product={resolvedProduct} onOpenProduct={onOpenProduct} />
+      <RecentlyViewedProducts product={resolvedProduct} onAddToCart={onAddToCart} onOpenProduct={onOpenProduct} />
     </>
   );
 }

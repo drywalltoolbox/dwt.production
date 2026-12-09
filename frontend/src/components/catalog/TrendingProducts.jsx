@@ -289,6 +289,7 @@ export default function TrendingProducts() {
             />
             <RecentlyViewedProducts
               product={modalProduct.product || modalProduct}
+              onAddToCart={handleAddToCart}
               onOpenProduct={(recentProduct) => openModal(recentProduct)}
             />
           </ProductModal>

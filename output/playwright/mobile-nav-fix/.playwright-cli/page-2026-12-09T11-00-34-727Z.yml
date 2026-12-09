@@ -1,0 +1,483 @@
+- generic [ref=f3e2]:
+  - generic:
+    - button "Back to previous menu"
+    - generic:
+      - button "Sign in"
+      - button "Open cart"
+    - dialog "Mobile navigation" [ref=f3e1190]:
+      - navigation "Mobile navigation" [ref=f3e1191]:
+        - generic [ref=f3e1192]:
+          - button "Back to previous menu" [ref=f3e1237] [cursor=pointer]
+          - link "Drywall Toolbox home" [ref=f3e1194] [cursor=pointer]:
+            - /url: /
+            - img "Drywall Toolbox" [ref=f3e1195]
+          - generic "Close menu" [ref=f3e1197] [cursor=pointer]:
+            - checkbox "Close menu" [checked] [expanded] [ref=f3e1198]
+        - generic [ref=f3e1240]:
+          - heading "Automatic Taping Tools" [active] [level=2] [ref=f3e1282]
+          - link "View all" [ref=f3e1242] [cursor=pointer]:
+            - /url: /category/automatic-taping-tools
+        - generic [ref=f3e1284]:
+          - button "Automatic Tapers" [ref=f3e1285] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e1286]: "01"
+          - button "Flat Boxes" [ref=f3e1290] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e1291]: "02"
+          - button "Automatic Tool Sets & Kits" [ref=f3e1295] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e1296]: "03"
+          - button "Corner Finishers" [ref=f3e1300] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e1301]: "04"
+          - button "Angle Boxes & Corner Applicators" [ref=f3e1305] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e1306]: "05"
+          - button "Compound Tubes" [ref=f3e1310] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e1311]: "06"
+          - button "Powered Compound Applicators" [ref=f3e1315] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e1316]: "07"
+          - button "Applicator Heads" [ref=f3e1320] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e1321]: "08"
+          - button "Corner Flushers" [ref=f3e1325] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e1326]: "09"
+          - button "Corner Rollers" [ref=f3e1330] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e1331]: "10"
+          - button "Nail Spotters" [ref=f3e1335] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e1336]: "11"
+          - button "Loading Pumps" [ref=f3e1340] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e1341]: "12"
+          - button "Goosenecks, Box Fillers & Adapters" [ref=f3e1345] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e1346]: "13"
+          - button "Handles" [ref=f3e1350] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e1351]: "14"
+  - main [ref=f3e38]:
+    - generic [ref=f3e41]:
+      - region "The New Standard In Drywall Tools" [ref=f3e42]:
+        - generic [ref=f3e43]:
+          - region "The New Standard In Drywall Tools" [ref=f3e46]:
+            - generic [ref=f3e50]:
+              - heading "The New Standard In Drywall Tools" [level=1] [ref=f3e51]:
+                - generic [ref=f3e52]: The New
+                - generic [ref=f3e53]: Standard In
+                - generic [ref=f3e54]: Drywall Tools
+              - paragraph [ref=f3e55]: Professional drywall tools, replacement parts, and repair services—all in one place.
+              - generic "Tools actions" [ref=f3e56]:
+                - link "Shop All Tools" [ref=f3e57] [cursor=pointer]:
+                  - /url: /products
+                - link "Shop by Brand" [ref=f3e63] [cursor=pointer]:
+                  - /url: /products/brands
+          - navigation "Homepage slides" [ref=f3e69]:
+            - group "Choose homepage slide" [ref=f3e70]:
+              - button "Show Tools slide (1 of 3)" [ref=f3e71] [cursor=pointer]
+              - button "Show Parts slide (2 of 3)" [ref=f3e72] [cursor=pointer]
+              - button "Show Repairs slide (3 of 3)" [ref=f3e73] [cursor=pointer]
+      - region "Shop popular tool categories" [ref=f3e74]:
+        - generic [ref=f3e75]:
+          - generic [ref=f3e76]:
+            - generic [ref=f3e77]:
+              - heading "Shop by Tool Type" [level=2] [ref=f3e78]
+              - paragraph [ref=f3e79]: Explore drywall tools by type and find the right fit for your next project.
+            - link "View all tool types" [ref=f3e80] [cursor=pointer]:
+              - /url: /products
+          - region "Shop by tool type" [ref=f3e84]:
+            - link "Automatic Tapers" [ref=f3e85] [cursor=pointer]:
+              - /url: /category/automatic-tapers
+            - link "Flat Boxes" [ref=f3e90] [cursor=pointer]:
+              - /url: /category/flat-boxes
+            - link "Automatic Tool Sets & Kits" [ref=f3e95] [cursor=pointer]:
+              - /url: /category/automatic-tool-sets-kits
+            - link "Corner Finishers" [ref=f3e100] [cursor=pointer]:
+              - /url: /category/corner-finishers
+            - link "Angle Boxes & Corner Applicators" [ref=f3e105] [cursor=pointer]:
+              - /url: /category/angle-boxes-corner-applicators
+            - link "Compound Tubes" [ref=f3e110] [cursor=pointer]:
+              - /url: /category/compound-tubes
+            - link "Powered Compound Applicators" [ref=f3e115] [cursor=pointer]:
+              - /url: /category/powered-compound-applicators
+            - link "Applicator Heads" [ref=f3e120] [cursor=pointer]:
+              - /url: /category/applicator-heads
+            - link "Corner Flushers" [ref=f3e125] [cursor=pointer]:
+              - /url: /category/corner-flushers
+            - link "Corner Rollers" [ref=f3e130] [cursor=pointer]:
+              - /url: /category/corner-rollers
+            - link "Nail Spotters" [ref=f3e135] [cursor=pointer]:
+              - /url: /category/nail-spotters
+            - link "Loading Pumps" [ref=f3e140] [cursor=pointer]:
+              - /url: /category/loading-pumps
+            - link "Goosenecks, Box Fillers & Adapters" [ref=f3e145] [cursor=pointer]:
+              - /url: /category/goosenecks-box-fillers-adapters
+            - link "Handles" [ref=f3e150] [cursor=pointer]:
+              - /url: /category/handles
+            - link "Semi-Automatic Tapers & Banjos" [ref=f3e155] [cursor=pointer]:
+              - /url: /category/semi-automatic-tapers-banjos
+            - link "Mud Pans" [ref=f3e160] [cursor=pointer]:
+              - /url: /category/mud-pans
+            - link "Mud Pan Accessories" [ref=f3e165] [cursor=pointer]:
+              - /url: /category/mud-pan-accessories
+            - link "Mud Mixing Tools" [ref=f3e172] [cursor=pointer]:
+              - /url: /category/mud-mixing-tools
+            - link "Semi-Automatic Tool Sets & Kits" [ref=f3e179] [cursor=pointer]:
+              - /url: /category/semi-automatic-tool-sets-kits
+            - link "Bead Hoppers" [ref=f3e184] [cursor=pointer]:
+              - /url: /category/bead-hoppers
+            - link "Corner Bead Rollers" [ref=f3e189] [cursor=pointer]:
+              - /url: /category/corner-bead-rollers
+            - link "Drywall Squares" [ref=f3e194] [cursor=pointer]:
+              - /url: /category/drywall-squares
+            - link "Drywall Saws" [ref=f3e201] [cursor=pointer]:
+              - /url: /category/drywall-saws
+            - link "Drywall Stilts" [ref=f3e208] [cursor=pointer]:
+              - /url: /category/drywall-stilts
+            - link "Replacement Parts" [ref=f3e213] [cursor=pointer]:
+              - /url: /category/replacement-parts
+            - link "Tool Cases" [ref=f3e218] [cursor=pointer]:
+              - /url: /category/tool-cases
+      - generic [ref=f3e223]:
+        - generic [ref=f3e224]:
+          - generic [ref=f3e225]:
+            - generic [ref=f3e226]:
+              - generic [ref=f3e227]:
+                - heading "Featured Products" [level=2] [ref=f3e228]
+                - paragraph [ref=f3e229]: Discover featured tools, parts, and jobsite essentials from brands pros trust.
+              - link "View all" [ref=f3e230] [cursor=pointer]:
+                - /url: /products?sort=popular
+            - generic [ref=f3e234]:
+              - generic [aria-hidden] [ref=f3e236]:
+                - article [aria-hidden] [ref=f3e237]
+                - article [aria-hidden] [ref=f3e251]
+                - article [aria-hidden] [ref=f3e265]
+                - article [aria-hidden] [ref=f3e279]
+                - article [aria-hidden] [ref=f3e293]
+                - article [aria-hidden] [ref=f3e307]
+              - generic [aria-hidden]:
+                - generic:
+                  - button [disabled]:
+                    - generic [aria-hidden]: ‹
+                  - region
+                  - button [disabled]:
+                    - generic [aria-hidden]: ›
+              - status [ref=f3e321]: Loading trending products
+          - generic [ref=f3e322]:
+            - generic [ref=f3e323]:
+              - generic [ref=f3e324]:
+                - heading "New Arrivals" [level=2] [ref=f3e325]
+                - paragraph [ref=f3e326]: Explore the latest additions to our tool lineup.
+              - link "View all" [ref=f3e327] [cursor=pointer]:
+                - /url: /products?sort=newest
+            - generic [ref=f3e331]:
+              - generic [aria-hidden] [ref=f3e333]:
+                - article [aria-hidden] [ref=f3e334]
+                - article [aria-hidden] [ref=f3e348]
+                - article [aria-hidden] [ref=f3e362]
+                - article [aria-hidden] [ref=f3e376]
+                - article [aria-hidden] [ref=f3e390]
+                - article [aria-hidden] [ref=f3e404]
+              - generic [aria-hidden]:
+                - generic:
+                  - button [disabled]:
+                    - generic [aria-hidden]: ‹
+                  - region
+                  - button [disabled]:
+                    - generic [aria-hidden]: ›
+              - status [ref=f3e418]: Loading new arrivals
+        - region "SHOP BY BRANDS. TRUSTED BY PROFESSIONALS." [ref=f3e419]:
+          - heading "SHOP BY BRANDS. TRUSTED BY PROFESSIONALS." [level=2] [ref=f3e421]
+          - generic [ref=f3e423]:
+            - generic [ref=f3e424]:
+              - link "Shop TapeTech" [ref=f3e425] [cursor=pointer]:
+                - /url: /products/brands/tapetech
+                - img "TapeTech" [ref=f3e426]
+              - link "Shop Columbia Tools" [ref=f3e427] [cursor=pointer]:
+                - /url: /products/brands/columbia-taping-tools
+                - img "Columbia Tools" [ref=f3e428]
+              - link "Shop Platinum Drywall Tools" [ref=f3e429] [cursor=pointer]:
+                - /url: /products/brands/platinum
+                - img "Platinum Drywall Tools" [ref=f3e430]
+              - link "Shop LEVEL5" [ref=f3e431] [cursor=pointer]:
+                - /url: /products/brands/level5
+                - img "LEVEL5" [ref=f3e432]
+              - link "Shop SurPro" [ref=f3e433] [cursor=pointer]:
+                - /url: /products/brands/surpro
+                - img "SurPro" [ref=f3e434]
+              - link "Shop Dura-Stilts" [ref=f3e435] [cursor=pointer]:
+                - /url: /products/brands/dura-stilts
+                - img "Dura-Stilts" [ref=f3e436]
+              - link "Shop USG Sheetrock Tools" [ref=f3e437] [cursor=pointer]:
+                - /url: /products/brands/usg-sheetrock-tools
+                - img "USG Sheetrock Tools" [ref=f3e438]
+            - generic [aria-hidden] [ref=f3e439]:
+              - link [aria-hidden] [ref=f3e440] [cursor=pointer]:
+                - /url: /products/brands/tapetech
+              - link [aria-hidden] [ref=f3e441] [cursor=pointer]:
+                - /url: /products/brands/columbia-taping-tools
+              - link [aria-hidden] [ref=f3e442] [cursor=pointer]:
+                - /url: /products/brands/platinum
+              - link [aria-hidden] [ref=f3e443] [cursor=pointer]:
+                - /url: /products/brands/level5
+              - link [aria-hidden] [ref=f3e444] [cursor=pointer]:
+                - /url: /products/brands/surpro
+              - link [aria-hidden] [ref=f3e445] [cursor=pointer]:
+                - /url: /products/brands/dura-stilts
+              - link [aria-hidden] [ref=f3e446] [cursor=pointer]:
+                - /url: /products/brands/usg-sheetrock-tools
+        - generic [ref=f3e447]:
+          - generic [ref=f3e450]:
+            - heading "Shop by Brand" [level=2] [ref=f3e451]
+            - paragraph [ref=f3e452]: Shop professional tools and parts from leading brands.
+          - generic [ref=f3e453]:
+            - generic [ref=f3e454]:
+              - generic [ref=f3e455]:
+                - heading "TapeTech" [level=2]:
+                  - img "TapeTech"
+                - paragraph [ref=f3e456]: Explore tools and parts from TapeTech.
+              - link "View all" [ref=f3e457] [cursor=pointer]:
+                - /url: /products/brands/tapetech
+            - generic [ref=f3e461]:
+              - generic [aria-hidden] [ref=f3e463]:
+                - article [aria-hidden] [ref=f3e464]
+                - article [aria-hidden] [ref=f3e478]
+                - article [aria-hidden] [ref=f3e492]
+                - article [aria-hidden] [ref=f3e506]
+                - article [aria-hidden] [ref=f3e520]
+                - article [aria-hidden] [ref=f3e534]
+              - generic [aria-hidden]:
+                - generic:
+                  - button [disabled]:
+                    - generic [aria-hidden]: ‹
+                  - region
+                  - button [disabled]:
+                    - generic [aria-hidden]: ›
+              - status [ref=f3e548]: Loading tapetech products
+          - generic [ref=f3e549]:
+            - generic [ref=f3e550]:
+              - generic [ref=f3e551]:
+                - heading "Columbia Tools" [level=2]:
+                  - img "Columbia Tools"
+                - paragraph [ref=f3e552]: Explore tools and parts from Columbia Tools.
+              - link "View all" [ref=f3e553] [cursor=pointer]:
+                - /url: /products/brands/columbia-taping-tools
+            - generic [ref=f3e557]:
+              - generic [aria-hidden] [ref=f3e559]:
+                - article [aria-hidden] [ref=f3e560]
+                - article [aria-hidden] [ref=f3e574]
+                - article [aria-hidden] [ref=f3e588]
+                - article [aria-hidden] [ref=f3e602]
+                - article [aria-hidden] [ref=f3e616]
+                - article [aria-hidden] [ref=f3e630]
+              - generic [aria-hidden]:
+                - generic:
+                  - button [disabled]:
+                    - generic [aria-hidden]: ‹
+                  - region
+                  - button [disabled]:
+                    - generic [aria-hidden]: ›
+              - status [ref=f3e644]: Loading columbia tools products
+          - generic [ref=f3e645]:
+            - generic [ref=f3e646]:
+              - generic [ref=f3e647]:
+                - heading "Platinum Drywall Tools" [level=2]:
+                  - img "Platinum Drywall Tools"
+                - paragraph [ref=f3e648]: Explore tools and parts from Platinum Drywall Tools.
+              - link "View all" [ref=f3e649] [cursor=pointer]:
+                - /url: /products/brands/platinum
+            - generic [ref=f3e653]:
+              - generic [aria-hidden] [ref=f3e655]:
+                - article [aria-hidden] [ref=f3e656]
+                - article [aria-hidden] [ref=f3e670]
+                - article [aria-hidden] [ref=f3e684]
+                - article [aria-hidden] [ref=f3e698]
+                - article [aria-hidden] [ref=f3e712]
+                - article [aria-hidden] [ref=f3e726]
+              - generic [aria-hidden]:
+                - generic:
+                  - button [disabled]:
+                    - generic [aria-hidden]: ‹
+                  - region
+                  - button [disabled]:
+                    - generic [aria-hidden]: ›
+              - status [ref=f3e740]: Loading platinum drywall tools products
+          - generic [ref=f3e741]:
+            - generic [ref=f3e742]:
+              - generic [ref=f3e743]:
+                - heading "LEVEL5" [level=2]:
+                  - img "LEVEL5"
+                - paragraph [ref=f3e744]: Explore tools and parts from LEVEL5.
+              - link "View all" [ref=f3e745] [cursor=pointer]:
+                - /url: /products/brands/level5
+            - generic [ref=f3e749]:
+              - generic [aria-hidden] [ref=f3e751]:
+                - article [aria-hidden] [ref=f3e752]
+                - article [aria-hidden] [ref=f3e766]
+                - article [aria-hidden] [ref=f3e780]
+                - article [aria-hidden] [ref=f3e794]
+                - article [aria-hidden] [ref=f3e808]
+                - article [aria-hidden] [ref=f3e822]
+              - generic [aria-hidden]:
+                - generic:
+                  - button [disabled]:
+                    - generic [aria-hidden]: ‹
+                  - region
+                  - button [disabled]:
+                    - generic [aria-hidden]: ›
+              - status [ref=f3e836]: Loading level5 products
+          - generic [ref=f3e837]:
+            - generic [ref=f3e838]:
+              - generic [ref=f3e839]:
+                - heading "SurPro" [level=2]:
+                  - img "SurPro"
+                - paragraph [ref=f3e840]: Explore tools and parts from SurPro.
+              - link "View all" [ref=f3e841] [cursor=pointer]:
+                - /url: /products/brands/surpro
+            - generic [ref=f3e845]:
+              - generic [aria-hidden] [ref=f3e847]:
+                - article [aria-hidden] [ref=f3e848]
+                - article [aria-hidden] [ref=f3e862]
+                - article [aria-hidden] [ref=f3e876]
+                - article [aria-hidden] [ref=f3e890]
+                - article [aria-hidden] [ref=f3e904]
+                - article [aria-hidden] [ref=f3e918]
+              - generic [aria-hidden]:
+                - generic:
+                  - button [disabled]:
+                    - generic [aria-hidden]: ‹
+                  - region
+                  - button [disabled]:
+                    - generic [aria-hidden]: ›
+              - status [ref=f3e932]: Loading surpro products
+          - generic [ref=f3e933]:
+            - generic [ref=f3e934]:
+              - generic [ref=f3e935]:
+                - heading "Dura-Stilts" [level=2]:
+                  - img "Dura-Stilts"
+                - paragraph [ref=f3e936]: Explore tools and parts from Dura-Stilts.
+              - link "View all" [ref=f3e937] [cursor=pointer]:
+                - /url: /products/brands/dura-stilts
+            - generic [ref=f3e941]:
+              - generic [aria-hidden] [ref=f3e943]:
+                - article [aria-hidden] [ref=f3e944]
+                - article [aria-hidden] [ref=f3e958]
+                - article [aria-hidden] [ref=f3e972]
+                - article [aria-hidden] [ref=f3e986]
+                - article [aria-hidden] [ref=f3e1000]
+                - article [aria-hidden] [ref=f3e1014]
+              - generic [aria-hidden]:
+                - generic:
+                  - button [disabled]:
+                    - generic [aria-hidden]: ‹
+                  - region
+                  - button [disabled]:
+                    - generic [aria-hidden]: ›
+              - status [ref=f3e1028]: Loading dura-stilts products
+          - generic [ref=f3e1029]:
+            - generic [ref=f3e1030]:
+              - generic [ref=f3e1031]:
+                - heading "USG Sheetrock Tools" [level=2]:
+                  - img "USG Sheetrock Tools"
+                - paragraph [ref=f3e1032]: Explore tools and parts from USG Sheetrock Tools.
+              - link "View all" [ref=f3e1033] [cursor=pointer]:
+                - /url: /products/brands/usg-sheetrock-tools
+            - generic [ref=f3e1037]:
+              - generic [aria-hidden] [ref=f3e1039]:
+                - article [aria-hidden] [ref=f3e1040]
+                - article [aria-hidden] [ref=f3e1054]
+                - article [aria-hidden] [ref=f3e1068]
+                - article [aria-hidden] [ref=f3e1082]
+                - article [aria-hidden] [ref=f3e1096]
+                - article [aria-hidden] [ref=f3e1110]
+              - generic [aria-hidden]:
+                - generic:
+                  - button [disabled]:
+                    - generic [aria-hidden]: ‹
+                  - region
+                  - button [disabled]:
+                    - generic [aria-hidden]: ›
+              - status [ref=f3e1124]: Loading usg sheetrock tools products
+  - contentinfo [ref=f3e1125]:
+    - generic [ref=f3e1126]:
+      - generic [ref=f3e1127]:
+        - region "Drywall Toolbox" [ref=f3e1128]:
+          - generic [ref=f3e1129]:
+            - link "Drywall Toolbox home" [ref=f3e1130] [cursor=pointer]:
+              - /url: /
+              - img "Drywall Toolbox" [ref=f3e1131]
+            - navigation "Social media" [ref=f3e1132]:
+              - link "Instagram" [ref=f3e1133] [cursor=pointer]:
+                - /url: https://www.instagram.com/drywalltoolbox
+              - link "Facebook" [ref=f3e1137] [cursor=pointer]:
+                - /url: https://www.facebook.com/Drywalltoolbox/
+        - region "Shop" [ref=f3e1140]:
+          - heading "Shop" [level=2] [ref=f3e1141]
+          - list [ref=f3e1142]:
+            - listitem [ref=f3e1143]:
+              - link "All Products" [ref=f3e1144] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f3e1145]:
+              - link "Shop by Brand" [ref=f3e1146] [cursor=pointer]:
+                - /url: /products/brands
+            - listitem [ref=f3e1147]:
+              - link "Parts" [ref=f3e1148] [cursor=pointer]:
+                - /url: /parts
+        - region "Tools & Services" [ref=f3e1149]:
+          - heading "Tools & Services" [level=2] [ref=f3e1150]
+          - list [ref=f3e1151]:
+            - listitem [ref=f3e1152]:
+              - link "Schematics" [ref=f3e1153] [cursor=pointer]:
+                - /url: /schematics
+            - listitem [ref=f3e1154]:
+              - link "Repair Services" [ref=f3e1155] [cursor=pointer]:
+                - /url: /repairs
+            - listitem [ref=f3e1156]:
+              - link "Repair Packages" [ref=f3e1157] [cursor=pointer]:
+                - /url: /repairs/packages
+            - listitem [ref=f3e1158]:
+              - link "Project Calculators" [ref=f3e1159] [cursor=pointer]:
+                - /url: /calculators
+        - region "Customer Support" [ref=f3e1160]:
+          - heading "Customer Support" [level=2] [ref=f3e1161]
+          - list [ref=f3e1162]:
+            - listitem [ref=f3e1163]:
+              - link "Help" [ref=f3e1164] [cursor=pointer]:
+                - /url: /help
+            - listitem [ref=f3e1165]:
+              - link "Contact Us" [ref=f3e1166] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=f3e1167]:
+              - link "Shipping Information" [ref=f3e1168] [cursor=pointer]:
+                - /url: /shipping-policy
+            - listitem [ref=f3e1169]:
+              - link "Return Policy" [ref=f3e1170] [cursor=pointer]:
+                - /url: /return-policy
+            - listitem [ref=f3e1171]:
+              - link "Store Policies" [ref=f3e1172] [cursor=pointer]:
+                - /url: /policies
+        - region "My Account" [ref=f3e1173]:
+          - heading "My Account" [level=2] [ref=f3e1174]
+          - list [ref=f3e1175]:
+            - listitem [ref=f3e1176]:
+              - link "Sign In" [ref=f3e1177] [cursor=pointer]:
+                - /url: /login
+            - listitem [ref=f3e1178]:
+              - link "Account Dashboard" [ref=f3e1179] [cursor=pointer]:
+                - /url: /dashboard
+            - listitem [ref=f3e1180]:
+              - link "Track My Order" [ref=f3e1181] [cursor=pointer]:
+                - /url: /dashboard?tab=orders
+      - generic [ref=f3e1183]:
+        - paragraph [ref=f3e1184]: © 2026 Drywall Toolbox. All rights reserved.
+        - navigation "Legal" [ref=f3e1185]:
+          - link "Privacy" [ref=f3e1186] [cursor=pointer]:
+            - /url: /privacy-policy/
+          - link "Terms" [ref=f3e1187] [cursor=pointer]:
+            - /url: /terms-of-service/
+  - generic [aria-hidden]:
+    - dialog:
+      - banner:
+        - generic:
+          - heading [level=3]: Your cart
+        - generic:
+          - button
+      - generic:
+        - generic:
+          - generic:
+            - strong: Your cart is empty
+            - paragraph: Add products to get started.
+            - link:
+              - /url: /products
+              - text: Browse Products
+  - status [ref=f3e1188]

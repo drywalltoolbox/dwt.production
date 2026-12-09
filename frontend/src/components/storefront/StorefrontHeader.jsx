@@ -102,6 +102,7 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
   const [desktopNavOpen, setDesktopNavOpen] = useState(null);
   const [, setAccountDropdownOpen] = useState(false);
   const [accountHubOpen, setAccountHubOpen] = useState(false);
+  const [accountHubInitialAuthMode, setAccountHubInitialAuthMode] = useState(null);
   const [AccountHubSheetComponent, setAccountHubSheetComponent] = useState(null);
   const [accountUnreadCount, setAccountUnreadCount] = useState(0);
   const [desktopSearchOpen, setDesktopSearchOpen] = useState(false);
@@ -124,7 +125,6 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
   const desktopSearchRef = useRef(null);
   const desktopSearchInputRef = useRef(null);
   const mobileSearchInputRef = useRef(null);
-  const drawerSearchInputRef = useRef(null);
   const searchOverlayRequestIdRef = useRef(0);
   const searchOverlayResetTimerRef = useRef(null);
   const prevPathnameRef = useRef(location.pathname);
@@ -168,9 +168,10 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
     return accountHubLoadRef.current;
   }, []);
 
-  const openAccountHub = useCallback(async () => {
+  const openAccountHub = useCallback(async (initialAuthMode = null) => {
     if (!AccountHubSheetComponent && !await preloadAccountHub()) return;
     setAccountDropdownOpen(false);
+    setAccountHubInitialAuthMode(initialAuthMode);
     setAccountHubOpen(true);
   }, [AccountHubSheetComponent, preloadAccountHub]);
 
@@ -542,9 +543,9 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
     setDesktopSearchOpen(false);
   };
 
-  const handleMobileAccountClick = () => {
+  const handleMobileAccountClick = (initialAuthMode = null) => {
     closeMobileMenu();
-    void openAccountHub();
+    void openAccountHub(initialAuthMode);
   };
 
   const navigateShopDestination = useCallback((to, { closeMobile = false } = {}) => {
@@ -582,6 +583,7 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
       <header
         className="site-header site-header--no-ticker"
         data-search-open={searchOverlayOpen ? "true" : "false"}
+        data-mobile-nav-open={mobileMenuOpen ? "true" : "false"}
         role="banner"
         style={{
           '--dtb-header-background-desktop': `url("${HEADER_BACKGROUND_DESKTOP_URL}")`,
@@ -773,35 +775,16 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
       <StorefrontMobileDrawer
         isOpen={mobileMenuOpen}
         onClose={closeMobileMenu}
-        headerContent={(
-          <div className="dtb-menu-drawer-header">
-            <div className="dtb-menu-drawer-header__shipping"><UtilityIcon kind="shipping" />Free shipping on orders $50+</div>
-            <div className="dtb-menu-drawer-header__main">
-              <span className="dtb-menu-drawer-header__close header-mobile-actions-switcher__close"><MobileHamburgerToggle checked onCheckedChange={(checked) => { if (!checked) closeMobileMenu(); }} /></span>
-              <Link to="/" className="dtb-menu-drawer-header__logo" onClick={closeMobileMenu} aria-label="Drywall Toolbox home"><img src={DTB_LOGO_WHITE_MOBILE_URL} onError={handleDtbLogoFallback} alt="Drywall Toolbox" /></Link>
-              <div className="dtb-menu-drawer-header__actions">
-                <button type="button" onClick={handleMobileAccountClick} aria-label={isAuthenticated ? 'Open account hub' : 'Sign in'}><User size={21} /></button>
-                <button type="button" onClick={handleCartToggle} aria-label="Open cart"><span className="cart-icon-wrap"><ShoppingCart size={21} />{getCartCount() > 0 && <span className="cart-badge">{getCartCount()}</span>}</span></button>
-              </div>
-            </div>
-            <div className="dtb-menu-drawer-header__search">
-              <StorefrontSearchDock
-                inputRef={drawerSearchInputRef}
-                value={mobileSearchQuery}
-                active={searchOverlayOpen}
-                onChange={(event) => { const nextQuery = event.target.value; setMobileSearchQuery(nextQuery); if (nextQuery.trim() && !searchOverlayOpen) openSearchOverlay(); }}
-                onFocus={() => { setMobileMenuOpen(false); openSearchOverlay(); }}
-                onKeyDown={(event) => { if (event.key === 'Enter') { event.preventDefault(); handleMobileViewAll(); } }}
-                endAdornment={searchOverlayOpen && mobileSearchQuery.trim() ? <button type="button" className="storefront-search-dock__clear" onClick={(event) => { event.preventDefault(); event.stopPropagation(); closeSearchOverlay(); }} aria-label="Close search"><X size={16} /></button> : null}
-              />
-            </div>
-          </div>
-        )}
       >
           <StorefrontMobileNavigationPages
           onStackDepthChange={handleMobileNavigationStackChange}
           loadingCategories={navigationLoading}
           onNavigate={closeDrawerAndNavigate}
+          onClose={closeMobileMenu}
+          onAccountAction={handleMobileAccountClick}
+          isAuthenticated={isAuthenticated}
+          isLoading={isLoading}
+          accountUnreadCount={accountUnreadCount}
           links={DRAWER_NAV_ROWS}
           sections={[
             { id: 'products', label: 'Shop by Tool', to: '/products', items: drawerProductNavigation.map((item) => ({
@@ -813,13 +796,13 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
               })),
             })) },
             { id: 'brands', label: 'Shop by Brand', to: '/products/brands',
-              items: drawerBrands.map(({ name, slug }) => ({ label: name, to: buildProductsBrandRoute(slug) })) },
+              items: drawerBrands.map(({ name, slug }) => ({ label: name, to: buildProductsBrandRoute(slug), logo: getBrandLogo(slug) || getBrandLogo(name) })) },
             { id: 'parts', label: 'Replacement Parts', to: partsLandingHref,
-              items: partsBrands.map(({ name, slug }) => ({ label: name, to: buildPartsBrandRoute(slug) })) },
+              items: partsBrands.map(({ name, slug }) => ({ label: name, to: buildPartsBrandRoute(slug), logo: getBrandLogo(slug) || getBrandLogo(name) })) },
             { id: 'repairs', label: 'Repair Services', to: '/repairs',
               items: drawerRepairPackages.map(({ label, to }) => ({ label, to })) },
             { id: 'schematics', label: 'Schematics', to: '/schematics',
-              items: SCHEMATIC_BRANDS.map(({ name, slug }) => ({ label: name, to: buildSchematicsBrandRoute(slug) })) },
+              items: SCHEMATIC_BRANDS.map(({ name, slug }) => ({ label: name, to: buildSchematicsBrandRoute(slug), logo: getBrandLogo(slug) || getBrandLogo(name) })) },
           ]}
         />
       </StorefrontMobileDrawer>
@@ -837,7 +820,8 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
       {AccountHubSheetComponent ? (
         <AccountHubSheetComponent
           isOpen={accountHubOpen}
-          onClose={() => setAccountHubOpen(false)}
+          onClose={() => { setAccountHubOpen(false); setAccountHubInitialAuthMode(null); }}
+          initialAuthMode={accountHubInitialAuthMode}
           user={user}
           onLogin={login}
           onRegister={register}

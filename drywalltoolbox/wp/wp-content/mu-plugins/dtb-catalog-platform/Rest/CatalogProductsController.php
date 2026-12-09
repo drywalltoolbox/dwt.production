@@ -6,9 +6,10 @@
  *   GET /wp-json/dtb/v1/catalog/products
  *
  * Returns a paginated list of normalized DTB catalog product DTOs.
- * Supports server-side filtering by brand, category, display_category,
+ * Supports server-side filtering by exact include IDs, brand, category, display_category,
  * tool_family, product_kind, builder_eligible, builder_slot, workflow_scope,
- * search, page, per_page, and sort.
+ * search, page, per_page, and sort. The optional `include` parameter accepts
+ * up to 10 comma-separated published product IDs for bounded card hydration.
  *
  * `display_category` accepts either a single slug (e.g. `handles`) or a
  * comma-separated list of slugs (e.g. `handles,corner_tools`) for storefront
@@ -51,6 +52,9 @@ final class DTB_CatalogProductsController {
 			: null;
 		$include_total = ! $request->has_param( 'include_total' )
 			|| 1 === absint( $request->get_param( 'include_total' ) );
+		$include_ids = $request->has_param( 'include' )
+			? array_values( array_unique( array_filter( array_map( 'absint', explode( ',', (string) $request->get_param( 'include' ) ) ) ) ) )
+			: [];
 
 		if ( null !== $builder_eligible && ! in_array( $builder_eligible, [ 0, 1 ], true ) ) {
 			$builder_eligible = null;
@@ -71,6 +75,7 @@ final class DTB_CatalogProductsController {
 			'workflow_scope'   => (string) ( $request->get_param( 'workflow_scope' ) ?? '' ),
 			'is_parts'         => $is_parts,
 			'include_total'    => $include_total,
+			'include_ids'      => $include_ids,
 			'search'           => (string) ( $request->get_param( 'search' ) ?? '' ),
 			'page'             => max( 1, absint( $request->get_param( 'page' ) ?? 1 ) ),
 			'per_page'         => min( 100, max( 1, absint( $request->get_param( 'per_page' ) ?? 24 ) ) ),
@@ -249,6 +254,16 @@ final class DTB_CatalogProductsController {
 			'builder_eligible' => [ 'type' => 'integer' ],
 			'builder_slot'     => [ 'type' => 'string', 'sanitize_callback' => 'sanitize_text_field' ],
 			'workflow_scope'   => [ 'type' => 'string', 'sanitize_callback' => 'sanitize_text_field' ],
+			'include'          => [
+				'type'              => 'string',
+				'sanitize_callback' => 'sanitize_text_field',
+				'validate_callback' => static function ( $value, $request = null, $param = null ): bool {
+					$ids = explode( ',', (string) $value );
+					return strlen( (string) $value ) <= 109
+						&& count( $ids ) <= 10
+						&& array_reduce( $ids, static fn( $valid, $id ): bool => $valid && strlen( $id ) <= 10 && ctype_digit( $id ) && (int) $id > 0, true );
+				},
+			],
 			'is_parts'         => [ 'type' => 'integer' ],
 			'include_total'    => [ 'type' => 'integer', 'default' => 1 ],
 			'search'           => [

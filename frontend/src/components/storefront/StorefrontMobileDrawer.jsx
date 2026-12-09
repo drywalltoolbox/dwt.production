@@ -1,9 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { useReducedMotion } from 'framer-motion';
-import MotionBackdrop from '../motion/MotionBackdrop.jsx';
 import MotionDrawer from '../motion/MotionDrawer.jsx';
 import MotionPresence from '../motion/MotionPresence.jsx';
-import MobileHamburgerToggle from './MobileHamburgerToggle.jsx';
 
 const FOCUSABLE_SELECTOR = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
@@ -17,12 +15,11 @@ const navigationDrawerVariants = {
 
 const navigationDrawerTransition = {
   type: 'tween',
-  duration: 0.36,
-  ease: [0.22, 1, 0.36, 1],
+  duration: 0.42,
+  ease: [0.2, 0.8, 0.2, 1],
 };
 
-export default function StorefrontMobileDrawer({ isOpen, onClose, labelledBy, headerContent, children }) {
-  const closeRef = useRef(null);
+export default function StorefrontMobileDrawer({ isOpen, onClose, labelledBy, children }) {
   const panelRef = useRef(null);
   const onCloseRef = useRef(onClose);
   const reduceMotion = useReducedMotion();
@@ -40,7 +37,7 @@ export default function StorefrontMobileDrawer({ isOpen, onClose, labelledBy, he
 
     const focusFrame = window.requestAnimationFrame(() => {
       const firstControl = panelRef.current?.querySelector(FOCUSABLE_SELECTOR);
-      (closeRef.current || firstControl)?.focus({ preventScroll: true });
+      firstControl?.focus({ preventScroll: true });
     });
 
     const onKeyDown = (event) => {
@@ -57,7 +54,7 @@ export default function StorefrontMobileDrawer({ isOpen, onClose, labelledBy, he
 
       if (!focusable.length) {
         event.preventDefault();
-        (closeRef.current || panelRef.current.querySelector(FOCUSABLE_SELECTOR))?.focus({ preventScroll: true });
+        panelRef.current.querySelector(FOCUSABLE_SELECTOR)?.focus({ preventScroll: true });
         return;
       }
 
@@ -76,12 +73,21 @@ export default function StorefrontMobileDrawer({ isOpen, onClose, labelledBy, he
       }
     };
 
+    const onPointerDown = (event) => {
+      if (panelRef.current?.contains(event.target)) return;
+      event.preventDefault();
+      event.stopPropagation();
+      onCloseRef.current?.();
+    };
+
     const activePanel = panelRef.current;
     document.addEventListener('keydown', onKeyDown);
+    document.addEventListener('pointerdown', onPointerDown, true);
 
     return () => {
       window.cancelAnimationFrame(focusFrame);
       document.removeEventListener('keydown', onKeyDown);
+      document.removeEventListener('pointerdown', onPointerDown, true);
       document.body.style.overflow = previousOverflow;
 
       // Do not steal focus if navigation opened another surface while closing.
@@ -97,35 +103,19 @@ export default function StorefrontMobileDrawer({ isOpen, onClose, labelledBy, he
     <div className="storefront-mobile-drawer" data-open={isOpen ? 'true' : 'false'}>
       <MotionPresence mode="sync" initial={false}>
         {isOpen ? (
-          <>
-            <MotionBackdrop
-              className="storefront-mobile-drawer__backdrop"
-              onClick={onClose}
-              reduceMotion={reduceMotion}
-            />
-            <MotionDrawer
-              ref={panelRef}
-              variants={navigationDrawerVariants}
-              transition={navigationDrawerTransition}
-              className="storefront-mobile-drawer__panel"
-              reduceMotion={reduceMotion}
-              role="dialog"
-              aria-modal="true"
-              aria-labelledby={labelledBy}
-              aria-label={labelledBy ? undefined : 'Mobile navigation'}
-            >
-              {headerContent || <div className="storefront-mobile-drawer__top">
-                <span className="header-mobile-actions-switcher__close">
-                  <MobileHamburgerToggle
-                    inputRef={closeRef}
-                    checked
-                    onCheckedChange={(checked) => { if (!checked) onClose(); }}
-                  />
-                </span>
-              </div>}
-              {children}
-            </MotionDrawer>
-          </>
+          <MotionDrawer
+            ref={panelRef}
+            variants={navigationDrawerVariants}
+            transition={navigationDrawerTransition}
+            className="storefront-mobile-drawer__panel"
+            reduceMotion={reduceMotion}
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby={labelledBy}
+            aria-label={labelledBy ? undefined : 'Mobile navigation'}
+          >
+            {children}
+          </MotionDrawer>
         ) : null}
       </MotionPresence>
     </div>
