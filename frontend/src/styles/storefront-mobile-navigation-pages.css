@@ -225,15 +225,29 @@
 }
 
 .dtb-menu-pages__title a {
-  display: block;
-  width: 100%;
+  display: inline;
   color: inherit;
   text-decoration: none;
   overflow-wrap: anywhere;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.dtb-menu-pages__title-arrow {
+  display: inline-block;
+  width: .78em;
+  height: .78em;
+  margin-left: .34em;
+  color: #82adff;
+  vertical-align: -.035em;
+  transition: color 180ms ease, transform 220ms cubic-bezier(.2, .8, .2, 1);
 }
 
 .dtb-menu-pages__title a:active {
   color: #c4d7ff;
+}
+
+.dtb-menu-pages__title a:active .dtb-menu-pages__title-arrow {
+  transform: translateX(2px);
 }
 
 .dtb-menu-pages__scroll {
@@ -467,6 +481,11 @@
 
   .dtb-menu-pages__title a:hover {
     color: #c4d7ff;
+  }
+
+  .dtb-menu-pages__title a:hover .dtb-menu-pages__title-arrow {
+    color: #b7d1ff;
+    transform: translateX(2px);
   }
 
   .dtb-menu-pages__account-button--primary:not(:disabled):hover {

@@ -94,9 +94,12 @@ export default function StorefrontMobileNavigationPages({ sections, links, onNav
                   ref={headingRef}
                   to={current.to}
                   onClick={(event) => { event.preventDefault(); goTo(current.to); }}
-                  aria-label={`View all ${pageTitle}`}
+                  aria-label={`Browse ${pageTitle}`}
                 >
-                  {pageTitle}
+                  <span>{pageTitle}</span>
+                  <svg className="dtb-menu-pages__title-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+                    <path d="M4 10h11M10 5l5 5-5 5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
                 </Link>
               ) : (
                 <span ref={headingRef} tabIndex={-1}>{pageTitle}</span>
