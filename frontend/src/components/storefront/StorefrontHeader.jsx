@@ -7,6 +7,7 @@ import { DTB_LOGO_WHITE_URL, DTB_LOGO_WHITE_MOBILE_URL, handleDtbLogoFallback } 
 import StorefrontSearchOverlay from './StorefrontSearchOverlay';
 import StorefrontMobileDrawer from './StorefrontMobileDrawer';
 import StorefrontMobileNavigationPages from './StorefrontMobileNavigationPages.jsx';
+import MobileHamburgerToggle from './MobileHamburgerToggle.jsx';
 import { searchProducts } from '../../services/api.js';
 import StorefrontSearchDock from './StorefrontSearchDock';
 import StorefrontDesktopNavigation from './StorefrontDesktopNavigation.jsx';
@@ -39,29 +40,6 @@ const DRAWER_NAV_ROWS = [
   { to: '/help', label: 'Help Center' },
   { to: '/contact', label: 'Contact' },
 ];
-
-function MobileHamburgerToggle({ checked, onCheckedChange, className = '' }) {
-  const label = checked ? 'Close menu' : 'Open menu';
-
-  return (
-    <label className={`header-mobile-toggle header-icon hamburger${className ? ` ${className}` : ''}`} aria-label={label}>
-      <input
-        type="checkbox"
-        checked={checked}
-        onChange={(event) => onCheckedChange(event.target.checked)}
-        aria-label={label}
-        aria-expanded={checked}
-      />
-      <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-        <path
-          className="line line-top-bottom"
-          d="M27 10 13 10C10.8 10 9 8.2 9 6 9 3.5 10.8 2 13 2 15.2 2 17 3.8 17 6L17 26C17 28.2 18.8 30 21 30 23.2 30 25 28.2 25 26 25 23.8 23.2 22 21 22L7 22"
-        />
-        <path className="line" d="M7 16 27 16" />
-      </svg>
-    </label>
-  );
-}
 
 function UtilityIcon({ kind }) {
   const paths = {
@@ -146,6 +124,7 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
   const desktopSearchRef = useRef(null);
   const desktopSearchInputRef = useRef(null);
   const mobileSearchInputRef = useRef(null);
+  const drawerSearchInputRef = useRef(null);
   const searchOverlayRequestIdRef = useRef(0);
   const searchOverlayResetTimerRef = useRef(null);
   const prevPathnameRef = useRef(location.pathname);
@@ -337,13 +316,6 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
     setMobileNavigationDepth(0);
     mobileNavigationBackRef.current = null;
   }, []);
-  const handleMobileNavigationStackChange = useCallback((depth, backAction) => {
-    setMobileNavigationDepth(depth);
-    mobileNavigationBackRef.current = backAction;
-  }, []);
-  const handleMobileNavigationBack = useCallback(() => {
-    mobileNavigationBackRef.current?.();
-  }, []);
   const closeMenus = useCallback(() => {
     setDesktopNavOpen(null);
     closeMobileMenu();
@@ -384,19 +356,22 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
       onMobileMenuOpen?.();
       setAccountDropdownOpen(false);
       closeSearchOverlay();
-      setMobileNavigationDepth(0);
-      mobileNavigationBackRef.current = null;
-    } else {
-      setMobileNavigationDepth(0);
-      mobileNavigationBackRef.current = null;
     }
+    setMobileNavigationDepth(0);
+    mobileNavigationBackRef.current = null;
     setMobileMenuOpen(checked);
   }, [closeSearchOverlay, onMobileMenuOpen]);
 
+  const handleMobileNavigationStackChange = useCallback((depth, backAction) => {
+    setMobileNavigationDepth(depth);
+    mobileNavigationBackRef.current = backAction;
+  }, []);
+  const handleMobileNavigationBack = useCallback(() => {
+    mobileNavigationBackRef.current?.();
+  }, []);
+
   const handleCartToggle = useCallback(() => {
     setMobileMenuOpen(false);
-    setMobileNavigationDepth(0);
-    mobileNavigationBackRef.current = null;
     closeSearchOverlay();
     onCartToggle?.();
   }, [closeSearchOverlay, onCartToggle]);
@@ -576,8 +551,6 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
     setDesktopNavOpen(null);
     if (closeMobile) {
       setMobileMenuOpen(false);
-      setMobileNavigationDepth(0);
-      mobileNavigationBackRef.current = null;
     }
     navigate(to);
   }, [navigate]);
@@ -632,24 +605,11 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
           <div className="header-mobile-layout" style={{ display: isTablet ? 'flex' : undefined }}>
             <div className="header-mobile-slot header-mobile-slot--left">
               <div className={`header-mobile-menu-controls${mobileMenuOpen && mobileNavigationDepth > 0 ? ' is-subpage' : ''}`}>
-                <span
-                  className="header-mobile-menu-controls__toggle"
-                  aria-hidden={mobileMenuOpen && mobileNavigationDepth > 0}
-                  inert={mobileMenuOpen && mobileNavigationDepth > 0}
-                >
+                <span className="header-mobile-menu-controls__toggle">
                   <MobileHamburgerToggle checked={mobileMenuOpen} onCheckedChange={handleMobileMenuCheckedChange} />
                 </span>
-                <button
-                  type="button"
-                  className="header-mobile-menu-controls__back"
-                  onClick={handleMobileNavigationBack}
-                  aria-label="Back to previous menu"
-                  aria-hidden={!mobileMenuOpen || mobileNavigationDepth === 0}
-                  tabIndex={mobileMenuOpen && mobileNavigationDepth > 0 ? 0 : -1}
-                >
-                  <svg className="header-mobile-menu-controls__back-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false">
-                    <path d="M15 8 7 16l8 8M7 16h18" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
+                <button type="button" className="header-mobile-menu-controls__back" onClick={handleMobileNavigationBack} aria-label="Back to previous menu" aria-hidden={!mobileMenuOpen || mobileNavigationDepth === 0} tabIndex={mobileMenuOpen && mobileNavigationDepth > 0 ? 0 : -1}>
+                  <svg className="header-mobile-menu-controls__back-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false"><path d="M15 8 7 16l8 8M7 16h18" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
                 </button>
               </div>
             </div>
@@ -659,12 +619,8 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
             </Link>
 
             <div className="header-mobile-slot header-mobile-slot--right">
-              <div className={`header-mobile-actions-switcher${mobileMenuOpen && mobileNavigationDepth > 0 ? ' is-subpage' : ''}`}>
-                <div
-                  className="header-mobile-actions-switcher__commerce"
-                  aria-hidden={mobileMenuOpen && mobileNavigationDepth > 0}
-                  inert={mobileMenuOpen && mobileNavigationDepth > 0}
-                >
+              <div className="header-mobile-actions-switcher">
+                <div className="header-mobile-actions-switcher__commerce">
                   <button
                     type="button"
                     onClick={() => { if (!isLoading) handleMobileAccountClick(); }}
@@ -692,17 +648,6 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
                     </span>
                   </button>
                 </div>
-                <span
-                  className="header-mobile-actions-switcher__close header-icon"
-                  aria-hidden={!mobileMenuOpen || mobileNavigationDepth === 0}
-                  inert={!mobileMenuOpen || mobileNavigationDepth === 0}
-                >
-                  <MobileHamburgerToggle
-                    className="header-mobile-toggle--stack-close"
-                    checked={mobileMenuOpen && mobileNavigationDepth > 0}
-                    onCheckedChange={(checked) => { if (!checked) closeMobileMenu(); }}
-                  />
-                </span>
               </div>
             </div>
           </div>
@@ -802,36 +747,11 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
             inputRef={mobileSearchInputRef}
             value={mobileSearchQuery}
             active={searchOverlayOpen}
-            onChange={(event) => {
-              const nextQuery = event.target.value;
-              setMobileSearchQuery(nextQuery);
-              if (nextQuery.trim()) {
-                if (!searchOverlayOpen) openSearchOverlay();
-              }
-            }}
-            onFocus={() => {
-              setMobileMenuOpen(false);
-              openSearchOverlay();
-            }}
-            onKeyDown={(event) => {
-              if (event.key === 'Enter') {
-                event.preventDefault();
-                handleMobileViewAll();
-              }
-            }}
+            onChange={(event) => { const nextQuery = event.target.value; setMobileSearchQuery(nextQuery); if (nextQuery.trim() && !searchOverlayOpen) openSearchOverlay(); }}
+            onFocus={() => { setMobileMenuOpen(false); openSearchOverlay(); }}
+            onKeyDown={(event) => { if (event.key === 'Enter') { event.preventDefault(); handleMobileViewAll(); } }}
             endAdornment={searchOverlayOpen && mobileSearchQuery.trim() ? (
-              <button
-                type="button"
-                className="storefront-search-dock__clear"
-                onClick={(event) => {
-                  event.preventDefault();
-                  event.stopPropagation();
-                  closeSearchOverlay();
-                }}
-                aria-label="Close search"
-              >
-                <X size={16} />
-              </button>
+              <button type="button" className="storefront-search-dock__clear" onClick={(event) => { event.preventDefault(); event.stopPropagation(); closeSearchOverlay(); }} aria-label="Close search"><X size={16} /></button>
             ) : null}
           />
         </div>
@@ -850,8 +770,35 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
         aria-hidden={!desktopSearchOpen}
       />
 
-      <StorefrontMobileDrawer isOpen={mobileMenuOpen} onClose={closeMobileMenu}>
-        <StorefrontMobileNavigationPages
+      <StorefrontMobileDrawer
+        isOpen={mobileMenuOpen}
+        onClose={closeMobileMenu}
+        headerContent={(
+          <div className="dtb-menu-drawer-header">
+            <div className="dtb-menu-drawer-header__shipping"><UtilityIcon kind="shipping" />Free shipping on orders $50+</div>
+            <div className="dtb-menu-drawer-header__main">
+              <span className="dtb-menu-drawer-header__close header-mobile-actions-switcher__close"><MobileHamburgerToggle checked onCheckedChange={(checked) => { if (!checked) closeMobileMenu(); }} /></span>
+              <Link to="/" className="dtb-menu-drawer-header__logo" onClick={closeMobileMenu} aria-label="Drywall Toolbox home"><img src={DTB_LOGO_WHITE_MOBILE_URL} onError={handleDtbLogoFallback} alt="Drywall Toolbox" /></Link>
+              <div className="dtb-menu-drawer-header__actions">
+                <button type="button" onClick={handleMobileAccountClick} aria-label={isAuthenticated ? 'Open account hub' : 'Sign in'}><User size={21} /></button>
+                <button type="button" onClick={handleCartToggle} aria-label="Open cart"><span className="cart-icon-wrap"><ShoppingCart size={21} />{getCartCount() > 0 && <span className="cart-badge">{getCartCount()}</span>}</span></button>
+              </div>
+            </div>
+            <div className="dtb-menu-drawer-header__search">
+              <StorefrontSearchDock
+                inputRef={drawerSearchInputRef}
+                value={mobileSearchQuery}
+                active={searchOverlayOpen}
+                onChange={(event) => { const nextQuery = event.target.value; setMobileSearchQuery(nextQuery); if (nextQuery.trim() && !searchOverlayOpen) openSearchOverlay(); }}
+                onFocus={() => { setMobileMenuOpen(false); openSearchOverlay(); }}
+                onKeyDown={(event) => { if (event.key === 'Enter') { event.preventDefault(); handleMobileViewAll(); } }}
+                endAdornment={searchOverlayOpen && mobileSearchQuery.trim() ? <button type="button" className="storefront-search-dock__clear" onClick={(event) => { event.preventDefault(); event.stopPropagation(); closeSearchOverlay(); }} aria-label="Close search"><X size={16} /></button> : null}
+              />
+            </div>
+          </div>
+        )}
+      >
+          <StorefrontMobileNavigationPages
           onStackDepthChange={handleMobileNavigationStackChange}
           loadingCategories={navigationLoading}
           onNavigate={closeDrawerAndNavigate}

@@ -1,35 +1,28 @@
 .storefront-mobile-drawer {
   position: fixed;
-  top: var(--header-height, 0px);
-  right: 0;
-  bottom: 0;
-  left: 0;
+  inset: 0;
   z-index: 9998;
-  opacity: 0;
-  transform: translateY(-8px);
   pointer-events: none;
-  transition:
-    opacity 220ms var(--dtb-ease),
-    transform var(--dtb-normal, 320ms) var(--dtb-ease);
 }
 
 .storefront-mobile-drawer[data-open="true"] {
-  opacity: 1;
-  transform: translateY(0);
   pointer-events: auto;
 }
 
 .storefront-mobile-drawer__backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(2, 6, 23, 0.36);
+  background: rgba(2, 6, 23, 0.58);
   border: 0;
 }
 
 .storefront-mobile-drawer__panel {
   position: absolute;
-  inset: 0;
-  width: 100%;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: min(360px, 90vw);
+  max-width: 100vw;
   background: var(--dtb-drawer-bg);
   color: white;
   overflow-y: auto;
@@ -37,8 +30,8 @@
   -webkit-overflow-scrolling: touch;
   display: flex;
   flex-direction: column;
-  min-height: 100%;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  min-height: 100dvh;
+  border-right: 1px solid rgba(226, 232, 240, 0.16);
   box-shadow: 0 24px 60px rgba(2, 6, 23, 0.42);
 }
 
@@ -46,7 +39,9 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: calc(env(safe-area-inset-top, 0px) + var(--dtb-space-4)) var(--dtb-space-4) var(--dtb-space-3);
+  min-height: 96px;
+  padding: calc(env(safe-area-inset-top, 0px) + 18px) 24px 16px;
+  border-bottom: 1px solid rgba(226, 232, 240, 0.28);
 }
 
 .storefront-mobile-drawer__logo {
@@ -54,16 +49,27 @@
   align-items: center;
 }
 
+.storefront-mobile-drawer__logo img {
+  display: block;
+  width: clamp(118px, 36vw, 142px);
+  height: auto;
+}
+
 .storefront-mobile-drawer__close {
   width: var(--dtb-touch-target, 44px);
   height: var(--dtb-touch-target, 44px);
-  border-radius: 999px;
-  border: 0;
+  border-radius: 3px;
+  border: 1px solid rgba(226, 232, 240, 0.54);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: rgba(255, 255, 255, 0.12);
+  background: transparent;
   color: #fff;
+}
+
+.storefront-mobile-drawer__close:focus-visible {
+  outline: 2px solid #7da4ff;
+  outline-offset: 3px;
 }
 
 .storefront-mobile-drawer__search {

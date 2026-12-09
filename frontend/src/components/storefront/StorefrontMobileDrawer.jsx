@@ -3,18 +3,25 @@ import { useReducedMotion } from 'framer-motion';
 import MotionBackdrop from '../motion/MotionBackdrop.jsx';
 import MotionDrawer from '../motion/MotionDrawer.jsx';
 import MotionPresence from '../motion/MotionPresence.jsx';
-import { dtbDistance } from '../../motion/dtbMotion.js';
+import MobileHamburgerToggle from './MobileHamburgerToggle.jsx';
 
 const FOCUSABLE_SELECTOR = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
-// A navigation drawer settles without scaling a viewport-sized raster surface.
+// The mobile navigation follows the reference side-drawer motion while the
+// shared motion wrappers retain the storefront's reduced-motion behavior.
 const navigationDrawerVariants = {
-  hidden: { opacity: 0, y: -dtbDistance.small },
-  visible: { opacity: 1, y: 0 },
-  exit: { opacity: 0, y: -dtbDistance.small },
+  hidden: { x: '-100%' },
+  visible: { x: 0 },
+  exit: { x: '-100%' },
 };
 
-export default function StorefrontMobileDrawer({ isOpen, onClose, labelledBy, children }) {
+const navigationDrawerTransition = {
+  type: 'tween',
+  duration: 0.36,
+  ease: [0.22, 1, 0.36, 1],
+};
+
+export default function StorefrontMobileDrawer({ isOpen, onClose, labelledBy, headerContent, children }) {
   const closeRef = useRef(null);
   const panelRef = useRef(null);
   const onCloseRef = useRef(onClose);
@@ -32,7 +39,8 @@ export default function StorefrontMobileDrawer({ isOpen, onClose, labelledBy, ch
     document.body.style.overflow = 'hidden';
 
     const focusFrame = window.requestAnimationFrame(() => {
-      closeRef.current?.focus({ preventScroll: true });
+      const firstControl = panelRef.current?.querySelector(FOCUSABLE_SELECTOR);
+      (closeRef.current || firstControl)?.focus({ preventScroll: true });
     });
 
     const onKeyDown = (event) => {
@@ -49,7 +57,7 @@ export default function StorefrontMobileDrawer({ isOpen, onClose, labelledBy, ch
 
       if (!focusable.length) {
         event.preventDefault();
-        closeRef.current?.focus({ preventScroll: true });
+        (closeRef.current || panelRef.current.querySelector(FOCUSABLE_SELECTOR))?.focus({ preventScroll: true });
         return;
       }
 
@@ -85,25 +93,6 @@ export default function StorefrontMobileDrawer({ isOpen, onClose, labelledBy, ch
     };
   }, [isOpen]);
 
-  const handlePanelClick = (event) => {
-    const row = event.target.closest('.storefront-mobile-drawer__row');
-    if (!row) return;
-
-    // The title remains the navigation target. The chevron keeps its native
-    // button handler, while the rest of the row proxies to that same control.
-    if (
-      event.target.closest('.storefront-mobile-drawer__row-label')
-      || event.target.closest('.storefront-mobile-drawer__row-toggle')
-    ) {
-      return;
-    }
-
-    const toggle = row.querySelector('.storefront-mobile-drawer__row-toggle');
-    if (toggle instanceof HTMLButtonElement && !toggle.disabled) {
-      toggle.click();
-    }
-  };
-
   return (
     <div className="storefront-mobile-drawer" data-open={isOpen ? 'true' : 'false'}>
       <MotionPresence mode="sync" initial={false}>
@@ -117,22 +106,23 @@ export default function StorefrontMobileDrawer({ isOpen, onClose, labelledBy, ch
             <MotionDrawer
               ref={panelRef}
               variants={navigationDrawerVariants}
+              transition={navigationDrawerTransition}
               className="storefront-mobile-drawer__panel"
               reduceMotion={reduceMotion}
               role="dialog"
               aria-modal="true"
               aria-labelledby={labelledBy}
               aria-label={labelledBy ? undefined : 'Mobile navigation'}
-              onClick={handlePanelClick}
             >
-              <button
-                ref={closeRef}
-                type="button"
-                onClick={onClose}
-                className="sr-only"
-              >
-                Close
-              </button>
+              {headerContent || <div className="storefront-mobile-drawer__top">
+                <span className="header-mobile-actions-switcher__close">
+                  <MobileHamburgerToggle
+                    inputRef={closeRef}
+                    checked
+                    onCheckedChange={(checked) => { if (!checked) onClose(); }}
+                  />
+                </span>
+              </div>}
               {children}
             </MotionDrawer>
           </>
