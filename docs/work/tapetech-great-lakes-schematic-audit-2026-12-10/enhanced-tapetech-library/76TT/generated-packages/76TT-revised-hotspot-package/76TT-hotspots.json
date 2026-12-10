@@ -1,0 +1,1072 @@
+{
+  "model": "76TT",
+  "imageWidth": 1752,
+  "imageHeight": 897,
+  "sourceSha256": "09af443db37522ad1d473d34de6b4606621cc70bff68d0aa06b890a0c0529c25",
+  "hotspots": [
+    {
+      "id": "76TT-01",
+      "mpn": "724061F",
+      "printed_label": "724061F X 2",
+      "quantity_annotation": 2,
+      "annotation_only": false,
+      "label_bounds_px": [
+        757,
+        17,
+        91,
+        39
+      ],
+      "label_bounds": [
+        0.4320776255707763,
+        0.0189520624303233,
+        0.05194063926940639,
+        0.043478260869565216
+      ],
+      "anchor_px": [
+        697,
+        178
+      ],
+      "anchor": [
+        0.3978310502283105,
+        0.19843924191750278
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-02",
+      "mpn": "729063",
+      "printed_label": "729063 X 4",
+      "quantity_annotation": 4,
+      "annotation_only": false,
+      "label_bounds_px": [
+        560,
+        82,
+        78,
+        39
+      ],
+      "label_bounds": [
+        0.319634703196347,
+        0.09141583054626533,
+        0.04452054794520548,
+        0.043478260869565216
+      ],
+      "anchor_px": [
+        661,
+        153
+      ],
+      "anchor": [
+        0.3772831050228311,
+        0.1705685618729097
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-03",
+      "mpn": "729071",
+      "printed_label": "729071",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        1078,
+        65,
+        74,
+        18
+      ],
+      "label_bounds": [
+        0.615296803652968,
+        0.07246376811594203,
+        0.04223744292237443,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        978,
+        153
+      ],
+      "anchor": [
+        0.5582191780821918,
+        0.1705685618729097
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-04",
+      "mpn": "709006",
+      "printed_label": "709006",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        891,
+        106,
+        78,
+        17
+      ],
+      "label_bounds": [
+        0.5085616438356164,
+        0.11817168338907469,
+        0.04452054794520548,
+        0.0189520624303233
+      ],
+      "anchor_px": [
+        838,
+        252
+      ],
+      "anchor": [
+        0.478310502283105,
+        0.2809364548494983
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-05",
+      "mpn": "724065",
+      "printed_label": "724065",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        1254,
+        48,
+        96,
+        17
+      ],
+      "label_bounds": [
+        0.7157534246575342,
+        0.05351170568561873,
+        0.0547945205479452,
+        0.0189520624303233
+      ],
+      "anchor_px": [
+        1209,
+        121
+      ],
+      "anchor": [
+        0.690068493150685,
+        0.13489409141583056
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-06",
+      "mpn": "700029",
+      "printed_label": "700029",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        1440,
+        33,
+        79,
+        17
+      ],
+      "label_bounds": [
+        0.821917808219178,
+        0.03678929765886288,
+        0.04509132420091324,
+        0.0189520624303233
+      ],
+      "anchor_px": [
+        1374,
+        156
+      ],
+      "anchor": [
+        0.7842465753424658,
+        0.17391304347826086
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-07",
+      "mpn": "700037",
+      "printed_label": "700037 X 2",
+      "quantity_annotation": 2,
+      "annotation_only": false,
+      "label_bounds_px": [
+        1078,
+        139,
+        82,
+        39
+      ],
+      "label_bounds": [
+        0.615296803652968,
+        0.15496098104793757,
+        0.04680365296803653,
+        0.043478260869565216
+      ],
+      "anchor_px": [
+        1002,
+        211
+      ],
+      "anchor": [
+        0.571917808219178,
+        0.23522853957636566
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-08",
+      "mpn": "700036",
+      "printed_label": "700036 X 2",
+      "quantity_annotation": 2,
+      "annotation_only": false,
+      "label_bounds_px": [
+        1079,
+        201,
+        77,
+        39
+      ],
+      "label_bounds": [
+        0.6158675799086758,
+        0.22408026755852842,
+        0.043949771689497714,
+        0.043478260869565216
+      ],
+      "anchor_px": [
+        992,
+        269
+      ],
+      "anchor": [
+        0.5662100456621004,
+        0.29988851727982163
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-09",
+      "mpn": "700004F",
+      "printed_label": "700004F",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        1505,
+        185,
+        91,
+        17
+      ],
+      "label_bounds": [
+        0.8590182648401826,
+        0.20624303232998886,
+        0.05194063926940639,
+        0.0189520624303233
+      ],
+      "anchor_px": [
+        1438,
+        164
+      ],
+      "anchor": [
+        0.8207762557077626,
+        0.18283166109253066
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-10",
+      "mpn": "700005",
+      "printed_label": "700005",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        1416,
+        233,
+        78,
+        18
+      ],
+      "label_bounds": [
+        0.8082191780821918,
+        0.25975473801560756,
+        0.04452054794520548,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        1338,
+        211
+      ],
+      "anchor": [
+        0.7636986301369864,
+        0.23522853957636566
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-11",
+      "mpn": "722003G",
+      "printed_label": "722003G",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        316,
+        194,
+        97,
+        17
+      ],
+      "label_bounds": [
+        0.18036529680365296,
+        0.21627647714604237,
+        0.055365296803652965,
+        0.0189520624303233
+      ],
+      "anchor_px": [
+        556,
+        325
+      ],
+      "anchor": [
+        0.317351598173516,
+        0.36231884057971014
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-12",
+      "mpn": "722001",
+      "printed_label": "722001",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        1065,
+        277,
+        73,
+        18
+      ],
+      "label_bounds": [
+        0.6078767123287672,
+        0.3088071348940914,
+        0.041666666666666664,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        984,
+        342
+      ],
+      "anchor": [
+        0.5616438356164384,
+        0.38127090301003347
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-13",
+      "mpn": "709052",
+      "printed_label": "709052 X 2",
+      "quantity_annotation": 2,
+      "annotation_only": false,
+      "label_bounds_px": [
+        1394,
+        294,
+        78,
+        40
+      ],
+      "label_bounds": [
+        0.795662100456621,
+        0.3277591973244147,
+        0.04452054794520548,
+        0.044593088071348944
+      ],
+      "anchor_px": [
+        1278,
+        256
+      ],
+      "anchor": [
+        0.7294520547945206,
+        0.2853957636566332
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-14",
+      "mpn": "709055",
+      "printed_label": "709055",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        189,
+        330,
+        78,
+        18
+      ],
+      "label_bounds": [
+        0.10787671232876712,
+        0.36789297658862874,
+        0.04452054794520548,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        342,
+        487
+      ],
+      "anchor": [
+        0.1952054794520548,
+        0.5429208472686734
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-15",
+      "mpn": "700010F",
+      "printed_label": "700010F",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        135,
+        404,
+        91,
+        18
+      ],
+      "label_bounds": [
+        0.07705479452054795,
+        0.4503901895206243,
+        0.05194063926940639,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        273,
+        515
+      ],
+      "anchor": [
+        0.1558219178082192,
+        0.5741360089186176
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-16",
+      "mpn": "722011",
+      "printed_label": "722011",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        38,
+        459,
+        72,
+        17
+      ],
+      "label_bounds": [
+        0.021689497716894976,
+        0.5117056856187291,
+        0.0410958904109589,
+        0.0189520624303233
+      ],
+      "anchor_px": [
+        163,
+        528
+      ],
+      "anchor": [
+        0.0930365296803653,
+        0.5886287625418061
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-17",
+      "mpn": "729072",
+      "printed_label": "729072",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        665,
+        429,
+        83,
+        18
+      ],
+      "label_bounds": [
+        0.3795662100456621,
+        0.4782608695652174,
+        0.04737442922374429,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        810,
+        417
+      ],
+      "anchor": [
+        0.4623287671232877,
+        0.46488294314381273
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-18",
+      "mpn": "709012",
+      "printed_label": "709012",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        373,
+        547,
+        76,
+        18
+      ],
+      "label_bounds": [
+        0.21289954337899544,
+        0.6098104793756968,
+        0.04337899543378995,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        317,
+        500
+      ],
+      "anchor": [
+        0.18093607305936074,
+        0.5574136008918618
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-19",
+      "mpn": "720009",
+      "printed_label": "720009",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        548,
+        486,
+        78,
+        17
+      ],
+      "label_bounds": [
+        0.3127853881278539,
+        0.5418060200668896,
+        0.04452054794520548,
+        0.0189520624303233
+      ],
+      "anchor_px": [
+        497,
+        581
+      ],
+      "anchor": [
+        0.283675799086758,
+        0.6477146042363434
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-20",
+      "mpn": "700015F",
+      "printed_label": "700015F",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        1162,
+        429,
+        91,
+        18
+      ],
+      "label_bounds": [
+        0.66324200913242,
+        0.4782608695652174,
+        0.05194063926940639,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        1105,
+        400
+      ],
+      "anchor": [
+        0.6307077625570776,
+        0.4459308807134894
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-21",
+      "mpn": "729051",
+      "printed_label": "729051 X 2",
+      "quantity_annotation": 2,
+      "annotation_only": false,
+      "label_bounds_px": [
+        1326,
+        448,
+        74,
+        38
+      ],
+      "label_bounds": [
+        0.7568493150684932,
+        0.49944258639910816,
+        0.04223744292237443,
+        0.042363433667781496
+      ],
+      "anchor_px": [
+        1259,
+        409
+      ],
+      "anchor": [
+        0.718607305936073,
+        0.4559643255295429
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-22",
+      "mpn": "724061F",
+      "printed_label": "PART OF 724061F",
+      "quantity_annotation": null,
+      "annotation_only": true,
+      "label_bounds_px": [
+        1068,
+        468,
+        164,
+        17
+      ],
+      "label_bounds": [
+        0.6095890410958904,
+        0.5217391304347826,
+        0.09360730593607305,
+        0.0189520624303233
+      ],
+      "anchor_px": [
+        992,
+        524
+      ],
+      "anchor": [
+        0.5662100456621004,
+        0.5841694537346711
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-23",
+      "mpn": "729064",
+      "printed_label": "729064 X 2",
+      "quantity_annotation": 2,
+      "annotation_only": false,
+      "label_bounds_px": [
+        1078,
+        499,
+        77,
+        37
+      ],
+      "label_bounds": [
+        0.615296803652968,
+        0.5562987736900781,
+        0.043949771689497714,
+        0.04124860646599777
+      ],
+      "anchor_px": [
+        1015,
+        535
+      ],
+      "anchor": [
+        0.579337899543379,
+        0.5964325529542921
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-24",
+      "mpn": "726018",
+      "printed_label": "726018",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        1379,
+        519,
+        78,
+        18
+      ],
+      "label_bounds": [
+        0.7871004566210046,
+        0.5785953177257525,
+        0.04452054794520548,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        1530,
+        480
+      ],
+      "anchor": [
+        0.8732876712328768,
+        0.5351170568561873
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-25",
+      "mpn": "700002F",
+      "printed_label": "700002F",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        699,
+        564,
+        90,
+        17
+      ],
+      "label_bounds": [
+        0.398972602739726,
+        0.6287625418060201,
+        0.05136986301369863,
+        0.0189520624303233
+      ],
+      "anchor_px": null,
+      "anchor": null,
+      "source_concern": "No visible leader in enhanced artwork; source points to shaft."
+    },
+    {
+      "id": "76TT-26",
+      "mpn": "709007",
+      "printed_label": "709007",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        803,
+        564,
+        79,
+        18
+      ],
+      "label_bounds": [
+        0.4583333333333333,
+        0.6287625418060201,
+        0.04509132420091324,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        890,
+        462
+      ],
+      "anchor": [
+        0.5079908675799086,
+        0.5150501672240803
+      ],
+      "source_concern": null,
+      "additional_anchor_px": [
+        [
+          965,
+          477
+        ]
+      ]
+    },
+    {
+      "id": "76TT-27",
+      "mpn": "702070",
+      "printed_label": "702070",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        295,
+        606,
+        78,
+        18
+      ],
+      "label_bounds": [
+        0.16837899543378995,
+        0.6755852842809364,
+        0.04452054794520548,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        254,
+        590
+      ],
+      "anchor": [
+        0.1449771689497717,
+        0.6577480490523969
+      ],
+      "source_concern": "Source prints 722070; artwork mismatch."
+    },
+    {
+      "id": "76TT-28",
+      "mpn": "700010F",
+      "printed_label": "700010F",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        679,
+        621,
+        102,
+        18
+      ],
+      "label_bounds": [
+        0.3875570776255708,
+        0.6923076923076923,
+        0.05821917808219178,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        625,
+        594
+      ],
+      "anchor": [
+        0.3567351598173516,
+        0.6622073578595318
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-29",
+      "mpn": "709056",
+      "printed_label": "709056",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        190,
+        672,
+        78,
+        17
+      ],
+      "label_bounds": [
+        0.10844748858447488,
+        0.7491638795986622,
+        0.04452054794520548,
+        0.0189520624303233
+      ],
+      "anchor_px": [
+        125,
+        604
+      ],
+      "anchor": [
+        0.07134703196347032,
+        0.673355629877369
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-30",
+      "mpn": "700045",
+      "printed_label": "700045",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        628,
+        666,
+        78,
+        18
+      ],
+      "label_bounds": [
+        0.3584474885844749,
+        0.7424749163879598,
+        0.04452054794520548,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        561,
+        625
+      ],
+      "anchor": [
+        0.3202054794520548,
+        0.6967670011148273
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-31",
+      "mpn": "709023",
+      "printed_label": "709023 X 2",
+      "quantity_annotation": 2,
+      "annotation_only": false,
+      "label_bounds_px": [
+        1242,
+        636,
+        77,
+        38
+      ],
+      "label_bounds": [
+        0.708904109589041,
+        0.7090301003344481,
+        0.043949771689497714,
+        0.042363433667781496
+      ],
+      "anchor_px": [
+        1164,
+        629
+      ],
+      "anchor": [
+        0.6643835616438356,
+        0.7012263099219621
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-32",
+      "mpn": "709024",
+      "printed_label": "709024 X 2",
+      "quantity_annotation": 2,
+      "annotation_only": false,
+      "label_bounds_px": [
+        1185,
+        682,
+        79,
+        38
+      ],
+      "label_bounds": [
+        0.6763698630136986,
+        0.7603121516164995,
+        0.04509132420091324,
+        0.042363433667781496
+      ],
+      "anchor_px": [
+        1123,
+        629
+      ],
+      "anchor": [
+        0.6409817351598174,
+        0.7012263099219621
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-33",
+      "mpn": "700008",
+      "printed_label": "700008",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        520,
+        711,
+        78,
+        17
+      ],
+      "label_bounds": [
+        0.2968036529680365,
+        0.7926421404682275,
+        0.04452054794520548,
+        0.0189520624303233
+      ],
+      "anchor_px": [
+        461,
+        687
+      ],
+      "anchor": [
+        0.2631278538812785,
+        0.7658862876254181
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-34",
+      "mpn": "209030",
+      "printed_label": "209030",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        127,
+        741,
+        78,
+        18
+      ],
+      "label_bounds": [
+        0.07248858447488585,
+        0.8260869565217391,
+        0.04452054794520548,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        69,
+        638
+      ],
+      "anchor": [
+        0.039383561643835614,
+        0.7112597547380156
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-35",
+      "mpn": "700045",
+      "printed_label": "700045",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        477,
+        746,
+        78,
+        18
+      ],
+      "label_bounds": [
+        0.2722602739726027,
+        0.8316610925306578,
+        0.04452054794520548,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        417,
+        713
+      ],
+      "anchor": [
+        0.238013698630137,
+        0.7948717948717948
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-36",
+      "mpn": "706020F",
+      "printed_label": "706020F",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        1067,
+        729,
+        92,
+        17
+      ],
+      "label_bounds": [
+        0.6090182648401826,
+        0.8127090301003345,
+        0.05251141552511415,
+        0.0189520624303233
+      ],
+      "anchor_px": [
+        992,
+        675
+      ],
+      "anchor": [
+        0.5662100456621004,
+        0.7525083612040134
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-37",
+      "mpn": "709046",
+      "printed_label": "709046",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        427,
+        791,
+        75,
+        18
+      ],
+      "label_bounds": [
+        0.2437214611872146,
+        0.8818283166109253,
+        0.04280821917808219,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        357,
+        711
+      ],
+      "anchor": [
+        0.20376712328767124,
+        0.7926421404682275
+      ],
+      "source_concern": null
+    },
+    {
+      "id": "76TT-38",
+      "mpn": "709027",
+      "printed_label": "709027",
+      "quantity_annotation": null,
+      "annotation_only": false,
+      "label_bounds_px": [
+        380,
+        829,
+        68,
+        18
+      ],
+      "label_bounds": [
+        0.21689497716894976,
+        0.9241917502787068,
+        0.03881278538812785,
+        0.020066889632107024
+      ],
+      "anchor_px": [
+        313,
+        724
+      ],
+      "anchor": [
+        0.1786529680365297,
+        0.8071348940914158
+      ],
+      "source_concern": null
+    }
+  ]
+}

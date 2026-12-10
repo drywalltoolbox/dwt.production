@@ -1,0 +1,16 @@
+{
+  "source": "Uploaded original page 1, revision E",
+  "callout_occurrences": 15,
+  "distinct_mpns": 14,
+  "missing": [],
+  "extra": [],
+  "duplicate_occurrences": {
+    "159023": 2
+  },
+  "bounds_check": "passed",
+  "unique_ids": "passed",
+  "browser_runtime": "not tested",
+  "geometry": "visual approximation; exact housing/roller geometry and fastener details not certified",
+  "anchor_method": "manual visual estimates",
+  "production_approval": false
+}

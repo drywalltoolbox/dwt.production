@@ -1,0 +1,19 @@
+{
+  "original_visible_mpns": [
+    "883027",
+    "880060"
+  ],
+  "enhanced_visible_mpns": [
+    "883027",
+    "880060"
+  ],
+  "missing": [],
+  "additional": [],
+  "coverage": 1,
+  "unique_ids": true,
+  "bounds_check": "passed",
+  "physical_associations": "visually consistent with supplied original; no CAD verification",
+  "anchor_precision": "manual estimate",
+  "browser_test": "Chromium invocation timed out; interaction not verified",
+  "production_approval": "not certified"
+}

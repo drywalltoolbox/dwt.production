@@ -1,0 +1,40 @@
+{
+  "visible_callouts": 18,
+  "distinct_mpns": 18,
+  "source_mpns": [
+    "059619",
+    "883020",
+    "883011",
+    "883014",
+    "499023",
+    "882013",
+    "889017",
+    "059037",
+    "883003",
+    "889057",
+    "880053",
+    "883001G",
+    "883005",
+    "8800060",
+    "882039",
+    "059616",
+    "880061",
+    "883002"
+  ],
+  "missing": [],
+  "extra": [],
+  "association_concerns": {
+    "883011": "Source leader points to long rail; enhanced leader points to small separate object. Association discrepancy.",
+    "499023": "Source leader points to small feature at upper end of rail; enhanced leader points to rail. Association requires correction.",
+    "880053": "Source shows a small rectangular insert; enhanced leader points to a round object. Geometry/association discrepancy.",
+    "889017": "Source shows small circular fastener; enhanced depicts elongated screw. Geometry requires review."
+  },
+  "checks": {
+    "unique_ids": true,
+    "bounds_inside_image": true,
+    "source_label_set_match": true,
+    "manual_coordinate_review": true,
+    "browser_runtime_test": false,
+    "manufacturer_geometry_certified": false
+  }
+}

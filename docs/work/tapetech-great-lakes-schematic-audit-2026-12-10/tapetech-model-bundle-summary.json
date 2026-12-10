@@ -1,0 +1,18 @@
+{
+  "scope": "Great Lakes TapeTech in-scope model bundles",
+  "source_capture_date": "2026-12-10",
+  "model_bundles": 22,
+  "unique_review_candidate_identities": 13,
+  "candidate_package_representations": 19,
+  "source_pdf_count": 22,
+  "source_pdf_pages": 56,
+  "drawing_pages": 33,
+  "parts_legend_pages": 23,
+  "bundles_integrity_checked": 22,
+  "total_zip_members": 488,
+  "existing_dtb_records_snapshotted": 15,
+  "new_dtb_record_candidates": 7,
+  "invalid_existing_v2_records": 9,
+  "production_approved": false,
+  "production_mutations": 0
+}

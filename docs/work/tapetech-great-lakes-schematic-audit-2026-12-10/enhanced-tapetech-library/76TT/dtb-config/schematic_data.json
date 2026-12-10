@@ -1,0 +1,1004 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-76tt",
+    "title": "TapeTech 76TT Schematic",
+    "description": "DTB v2 staging conversion of preserved schematic package data. Callout geometry and part mapping remain subject to package QA and source reconciliation.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-1.webp",
+          "natural_width": 1752,
+          "natural_height": 897
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "724061F",
+      "display_id": "724061F",
+      "name": "Part (724061F)",
+      "sku": "724061F",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "729063",
+      "display_id": "729063",
+      "name": "Part (729063)",
+      "sku": "729063",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "729071",
+      "display_id": "729071",
+      "name": "Part (729071)",
+      "sku": "729071",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "709006",
+      "display_id": "709006",
+      "name": "Part (709006)",
+      "sku": "709006",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "724065",
+      "display_id": "724065",
+      "name": "Part (724065)",
+      "sku": "724065",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "700029",
+      "display_id": "700029",
+      "name": "Part (700029)",
+      "sku": "700029",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "700037",
+      "display_id": "700037",
+      "name": "Part (700037)",
+      "sku": "700037",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "700036",
+      "display_id": "700036",
+      "name": "Part (700036)",
+      "sku": "700036",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "700004F",
+      "display_id": "700004F",
+      "name": "Part (700004F)",
+      "sku": "700004F",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "700005",
+      "display_id": "700005",
+      "name": "Part (700005)",
+      "sku": "700005",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "722003G",
+      "display_id": "722003G",
+      "name": "Part (722003G)",
+      "sku": "722003G",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "722001",
+      "display_id": "722001",
+      "name": "722001",
+      "sku": "722001",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "709052",
+      "display_id": "709052",
+      "name": "709052 X 2",
+      "sku": "709052",
+      "quantity": 2,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "709055",
+      "display_id": "709055",
+      "name": "Part (709055)",
+      "sku": "709055",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "700010F",
+      "display_id": "700010F",
+      "name": "Part (700010F)",
+      "sku": "700010F",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "722011",
+      "display_id": "722011",
+      "name": "722011",
+      "sku": "722011",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "729072",
+      "display_id": "729072",
+      "name": "Part (729072)",
+      "sku": "729072",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "709012",
+      "display_id": "709012",
+      "name": "Part (709012)",
+      "sku": "709012",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "720009",
+      "display_id": "720009",
+      "name": "720009",
+      "sku": "720009",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "700015F",
+      "display_id": "700015F",
+      "name": "Part (700015F)",
+      "sku": "700015F",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "729051",
+      "display_id": "729051",
+      "name": "729051 X 2",
+      "sku": "729051",
+      "quantity": 2,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "729064",
+      "display_id": "729064",
+      "name": "Part (729064)",
+      "sku": "729064",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "726018",
+      "display_id": "726018",
+      "name": "Part (726018)",
+      "sku": "726018",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "700002F",
+      "display_id": "700002F",
+      "name": "Part (700002F)",
+      "sku": "700002F",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "709007",
+      "display_id": "709007",
+      "name": "Part (709007)",
+      "sku": "709007",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "702070",
+      "display_id": "702070",
+      "name": "702070",
+      "sku": "702070",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "709056",
+      "display_id": "709056",
+      "name": "Part (709056)",
+      "sku": "709056",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "700045",
+      "display_id": "700045",
+      "name": "700045",
+      "sku": "700045",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "709023",
+      "display_id": "709023",
+      "name": "Part (709023)",
+      "sku": "709023",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "709024",
+      "display_id": "709024",
+      "name": "Part (709024)",
+      "sku": "709024",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "700008",
+      "display_id": "700008",
+      "name": "700008",
+      "sku": "700008",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "209030",
+      "display_id": "209030",
+      "name": "Part (209030)",
+      "sku": "209030",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "706020F",
+      "display_id": "706020F",
+      "name": "706020F",
+      "sku": "706020F",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "709046",
+      "display_id": "709046",
+      "name": "709046",
+      "sku": "709046",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "709027",
+      "display_id": "709027",
+      "name": "709027",
+      "sku": "709027",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "76TT-1-76TT-01",
+      "part_ref": "724061F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 757.0,
+        "y_px": 17.0,
+        "width_px": 91.0,
+        "height_px": 39.0
+      },
+      "normalized": {
+        "x_pct": 43.20776255707763,
+        "y_pct": 1.89520624303233,
+        "width_pct": 5.194063926940639,
+        "height_pct": 4.3478260869565215
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-02",
+      "part_ref": "729063",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 560.0,
+        "y_px": 82.0,
+        "width_px": 78.0,
+        "height_px": 39.0
+      },
+      "normalized": {
+        "x_pct": 31.963470319634702,
+        "y_pct": 9.141583054626533,
+        "width_pct": 4.4520547945205475,
+        "height_pct": 4.3478260869565215
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-03",
+      "part_ref": "729071",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1078.0,
+        "y_px": 65.0,
+        "width_px": 74.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 61.5296803652968,
+        "y_pct": 7.246376811594203,
+        "width_pct": 4.223744292237443,
+        "height_pct": 2.0066889632107023
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-04",
+      "part_ref": "709006",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 891.0,
+        "y_px": 106.0,
+        "width_px": 78.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 50.85616438356164,
+        "y_pct": 11.817168338907468,
+        "width_pct": 4.4520547945205475,
+        "height_pct": 1.89520624303233
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-05",
+      "part_ref": "724065",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1254.0,
+        "y_px": 48.0,
+        "width_px": 96.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 71.57534246575342,
+        "y_pct": 5.351170568561873,
+        "width_pct": 5.47945205479452,
+        "height_pct": 1.89520624303233
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-06",
+      "part_ref": "700029",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1440.0,
+        "y_px": 33.0,
+        "width_px": 79.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 82.1917808219178,
+        "y_pct": 3.678929765886288,
+        "width_pct": 4.509132420091324,
+        "height_pct": 1.89520624303233
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-07",
+      "part_ref": "700037",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1078.0,
+        "y_px": 139.0,
+        "width_px": 82.0,
+        "height_px": 39.0
+      },
+      "normalized": {
+        "x_pct": 61.5296803652968,
+        "y_pct": 15.496098104793758,
+        "width_pct": 4.680365296803653,
+        "height_pct": 4.3478260869565215
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-08",
+      "part_ref": "700036",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1079.0,
+        "y_px": 201.0,
+        "width_px": 77.0,
+        "height_px": 39.0
+      },
+      "normalized": {
+        "x_pct": 61.58675799086758,
+        "y_pct": 22.40802675585284,
+        "width_pct": 4.394977168949771,
+        "height_pct": 4.3478260869565215
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-09",
+      "part_ref": "700004F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1505.0,
+        "y_px": 185.0,
+        "width_px": 91.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 85.90182648401826,
+        "y_pct": 20.624303232998887,
+        "width_pct": 5.194063926940639,
+        "height_pct": 1.89520624303233
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-10",
+      "part_ref": "700005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1416.0,
+        "y_px": 233.0,
+        "width_px": 78.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 80.82191780821918,
+        "y_pct": 25.975473801560756,
+        "width_pct": 4.4520547945205475,
+        "height_pct": 2.0066889632107023
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-11",
+      "part_ref": "722003G",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 316.0,
+        "y_px": 194.0,
+        "width_px": 97.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 18.036529680365295,
+        "y_pct": 21.627647714604237,
+        "width_pct": 5.536529680365296,
+        "height_pct": 1.89520624303233
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-12",
+      "part_ref": "722001",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1065.0,
+        "y_px": 277.0,
+        "width_px": 73.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 60.78767123287672,
+        "y_pct": 30.88071348940914,
+        "width_pct": 4.166666666666666,
+        "height_pct": 2.0066889632107023
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-13",
+      "part_ref": "709052",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1394.0,
+        "y_px": 294.0,
+        "width_px": 78.0,
+        "height_px": 40.0
+      },
+      "normalized": {
+        "x_pct": 79.5662100456621,
+        "y_pct": 32.77591973244147,
+        "width_pct": 4.4520547945205475,
+        "height_pct": 4.459308807134894
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-14",
+      "part_ref": "709055",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 189.0,
+        "y_px": 330.0,
+        "width_px": 78.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 10.787671232876713,
+        "y_pct": 36.78929765886287,
+        "width_pct": 4.4520547945205475,
+        "height_pct": 2.0066889632107023
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-15",
+      "part_ref": "700010F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 135.0,
+        "y_px": 404.0,
+        "width_px": 91.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 7.705479452054795,
+        "y_pct": 45.039018952062435,
+        "width_pct": 5.194063926940639,
+        "height_pct": 2.0066889632107023
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-16",
+      "part_ref": "722011",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 38.0,
+        "y_px": 459.0,
+        "width_px": 72.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 2.1689497716894977,
+        "y_pct": 51.17056856187291,
+        "width_pct": 4.10958904109589,
+        "height_pct": 1.89520624303233
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-17",
+      "part_ref": "729072",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 665.0,
+        "y_px": 429.0,
+        "width_px": 83.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 37.95662100456621,
+        "y_pct": 47.82608695652174,
+        "width_pct": 4.737442922374429,
+        "height_pct": 2.0066889632107023
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-18",
+      "part_ref": "709012",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 373.0,
+        "y_px": 547.0,
+        "width_px": 76.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 21.289954337899545,
+        "y_pct": 60.98104793756968,
+        "width_pct": 4.337899543378995,
+        "height_pct": 2.0066889632107023
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-19",
+      "part_ref": "720009",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 548.0,
+        "y_px": 486.0,
+        "width_px": 78.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 31.27853881278539,
+        "y_pct": 54.18060200668896,
+        "width_pct": 4.4520547945205475,
+        "height_pct": 1.89520624303233
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-20",
+      "part_ref": "700015F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1162.0,
+        "y_px": 429.0,
+        "width_px": 91.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 66.32420091324201,
+        "y_pct": 47.82608695652174,
+        "width_pct": 5.194063926940639,
+        "height_pct": 2.0066889632107023
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-21",
+      "part_ref": "729051",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1326.0,
+        "y_px": 448.0,
+        "width_px": 74.0,
+        "height_px": 38.0
+      },
+      "normalized": {
+        "x_pct": 75.68493150684932,
+        "y_pct": 49.944258639910814,
+        "width_pct": 4.223744292237443,
+        "height_pct": 4.23634336677815
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-22",
+      "part_ref": "724061F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1068.0,
+        "y_px": 468.0,
+        "width_px": 164.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 60.95890410958904,
+        "y_pct": 52.17391304347826,
+        "width_pct": 9.360730593607306,
+        "height_pct": 1.89520624303233
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-23",
+      "part_ref": "729064",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1078.0,
+        "y_px": 499.0,
+        "width_px": 77.0,
+        "height_px": 37.0
+      },
+      "normalized": {
+        "x_pct": 61.5296803652968,
+        "y_pct": 55.62987736900781,
+        "width_pct": 4.394977168949771,
+        "height_pct": 4.124860646599777
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-24",
+      "part_ref": "726018",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1379.0,
+        "y_px": 519.0,
+        "width_px": 78.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 78.71004566210046,
+        "y_pct": 57.859531772575245,
+        "width_pct": 4.4520547945205475,
+        "height_pct": 2.0066889632107023
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-25",
+      "part_ref": "700002F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 699.0,
+        "y_px": 564.0,
+        "width_px": 90.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 39.8972602739726,
+        "y_pct": 62.87625418060201,
+        "width_pct": 5.136986301369863,
+        "height_pct": 1.89520624303233
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-26",
+      "part_ref": "709007",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 803.0,
+        "y_px": 564.0,
+        "width_px": 79.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 45.83333333333333,
+        "y_pct": 62.87625418060201,
+        "width_pct": 4.509132420091324,
+        "height_pct": 2.0066889632107023
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-27",
+      "part_ref": "702070",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 295.0,
+        "y_px": 606.0,
+        "width_px": 78.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 16.837899543378995,
+        "y_pct": 67.55852842809364,
+        "width_pct": 4.4520547945205475,
+        "height_pct": 2.0066889632107023
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-28",
+      "part_ref": "700010F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 679.0,
+        "y_px": 621.0,
+        "width_px": 102.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 38.75570776255708,
+        "y_pct": 69.23076923076923,
+        "width_pct": 5.821917808219178,
+        "height_pct": 2.0066889632107023
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-29",
+      "part_ref": "709056",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 190.0,
+        "y_px": 672.0,
+        "width_px": 78.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 10.844748858447488,
+        "y_pct": 74.91638795986621,
+        "width_pct": 4.4520547945205475,
+        "height_pct": 1.89520624303233
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-30",
+      "part_ref": "700045",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 628.0,
+        "y_px": 666.0,
+        "width_px": 78.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 35.84474885844749,
+        "y_pct": 74.24749163879598,
+        "width_pct": 4.4520547945205475,
+        "height_pct": 2.0066889632107023
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-31",
+      "part_ref": "709023",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1242.0,
+        "y_px": 636.0,
+        "width_px": 77.0,
+        "height_px": 38.0
+      },
+      "normalized": {
+        "x_pct": 70.8904109589041,
+        "y_pct": 70.90301003344482,
+        "width_pct": 4.394977168949771,
+        "height_pct": 4.23634336677815
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-32",
+      "part_ref": "709024",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1185.0,
+        "y_px": 682.0,
+        "width_px": 79.0,
+        "height_px": 38.0
+      },
+      "normalized": {
+        "x_pct": 67.63698630136986,
+        "y_pct": 76.03121516164994,
+        "width_pct": 4.509132420091324,
+        "height_pct": 4.23634336677815
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-33",
+      "part_ref": "700008",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 520.0,
+        "y_px": 711.0,
+        "width_px": 78.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 29.68036529680365,
+        "y_pct": 79.26421404682274,
+        "width_pct": 4.4520547945205475,
+        "height_pct": 1.89520624303233
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-34",
+      "part_ref": "209030",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 127.0,
+        "y_px": 741.0,
+        "width_px": 78.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 7.248858447488585,
+        "y_pct": 82.6086956521739,
+        "width_pct": 4.4520547945205475,
+        "height_pct": 2.0066889632107023
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-35",
+      "part_ref": "700045",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 477.0,
+        "y_px": 746.0,
+        "width_px": 78.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 27.22602739726027,
+        "y_pct": 83.16610925306578,
+        "width_pct": 4.4520547945205475,
+        "height_pct": 2.0066889632107023
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-36",
+      "part_ref": "706020F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1067.0,
+        "y_px": 729.0,
+        "width_px": 92.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 60.901826484018265,
+        "y_pct": 81.27090301003345,
+        "width_pct": 5.251141552511415,
+        "height_pct": 1.89520624303233
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-37",
+      "part_ref": "709046",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 427.0,
+        "y_px": 791.0,
+        "width_px": 75.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 24.37214611872146,
+        "y_pct": 88.18283166109254,
+        "width_pct": 4.280821917808219,
+        "height_pct": 2.0066889632107023
+      }
+    },
+    {
+      "hotspot_id": "76TT-1-76TT-38",
+      "part_ref": "709027",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 380.0,
+        "y_px": 829.0,
+        "width_px": 68.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 21.689497716894977,
+        "y_pct": 92.41917502787068,
+        "width_pct": 3.881278538812785,
+        "height_pct": 2.0066889632107023
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

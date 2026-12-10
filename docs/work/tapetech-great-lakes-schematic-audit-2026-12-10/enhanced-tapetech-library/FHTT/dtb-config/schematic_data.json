@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-fhtt",
+    "title": "TapeTech FHTT Schematic",
+    "description": "DTB v2 staging conversion of preserved schematic package data. Callout geometry and part mapping remain subject to package QA and source reconciliation.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-1.webp",
+          "natural_width": 1558,
+          "natural_height": 1009
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "883027",
+      "display_id": "883027",
+      "name": "Long support handle",
+      "sku": "883027",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "880060",
+      "display_id": "880060",
+      "name": "Separate grip/sleeve",
+      "sku": "880060",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "FHTT-1-FH-TT-p1-01",
+      "part_ref": "883027",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 520.0,
+        "y_px": 277.0,
+        "width_px": 138.0,
+        "height_px": 31.0
+      },
+      "normalized": {
+        "x_pct": 33.37612323491656,
+        "y_pct": 27.452923686818632,
+        "width_pct": 8.857509627727858,
+        "height_pct": 3.072348860257681
+      }
+    },
+    {
+      "hotspot_id": "FHTT-1-FH-TT-p1-02",
+      "part_ref": "880060",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 387.0,
+        "y_px": 910.0,
+        "width_px": 139.0,
+        "height_px": 32.0
+      },
+      "normalized": {
+        "x_pct": 24.8395378690629,
+        "y_pct": 90.18830525272547,
+        "width_pct": 8.921694480102696,
+        "height_pct": 3.1714568880079286
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

@@ -1,0 +1,897 @@
+{
+  "model": "15TTE",
+  "source_page": 1,
+  "imageWidth": 1448,
+  "imageHeight": 1086,
+  "coordinateSystem": "top-left origin; normalized 0\u20131",
+  "imageSha256": "d9a35c351d391b858e60e737426cc00e93bbb02e792dd7e47675275918b67a87",
+  "webpSha256": "113b8a9563e4022fdff2e852c17e85ba3238e9debe575117fb02613b9a6d7a71",
+  "hotspots": [
+    {
+      "id": "15TTE-p1-01",
+      "mpn": "150009",
+      "printed_label": "150009",
+      "description": "Upper headed pin",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 237,
+        "y": 23,
+        "width": 122,
+        "height": 28
+      },
+      "label_bounds": {
+        "x": 0.16367403314917128,
+        "y": 0.02117863720073665,
+        "width": 0.08425414364640885,
+        "height": 0.02578268876611418
+      },
+      "hit_regions_px": [
+        {
+          "x": 237,
+          "y": 23,
+          "width": 122,
+          "height": 28
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.16367403314917128,
+          "y": 0.02117863720073665,
+          "width": 0.08425414364640885,
+          "height": 0.02578268876611418
+        }
+      ],
+      "anchor_px": {
+        "x": 659,
+        "y": 147
+      },
+      "anchor": {
+        "x": 0.4551104972375691,
+        "y": 0.13535911602209943
+      },
+      "leader_line_px": [
+        [
+          366,
+          39
+        ],
+        [
+          539,
+          39
+        ],
+        [
+          659,
+          147
+        ]
+      ],
+      "verification": "pixel-threshold label bounds within manual ROI; visually estimated leader vertices and arrow tip; geometry not certified"
+    },
+    {
+      "id": "15TTE-p1-02",
+      "mpn": "154007",
+      "printed_label": "154007",
+      "description": "Pivot bracket",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 237,
+        "y": 90,
+        "width": 122,
+        "height": 27
+      },
+      "label_bounds": {
+        "x": 0.16367403314917128,
+        "y": 0.08287292817679558,
+        "width": 0.08425414364640885,
+        "height": 0.024861878453038673
+      },
+      "hit_regions_px": [
+        {
+          "x": 237,
+          "y": 90,
+          "width": 122,
+          "height": 27
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.16367403314917128,
+          "y": 0.08287292817679558,
+          "width": 0.08425414364640885,
+          "height": 0.024861878453038673
+        }
+      ],
+      "anchor_px": {
+        "x": 700,
+        "y": 345
+      },
+      "anchor": {
+        "x": 0.48342541436464087,
+        "y": 0.31767955801104975
+      },
+      "leader_line_px": [
+        [
+          367,
+          108
+        ],
+        [
+          530,
+          108
+        ],
+        [
+          700,
+          345
+        ]
+      ],
+      "verification": "pixel-threshold label bounds within manual ROI; visually estimated leader vertices and arrow tip; geometry not certified"
+    },
+    {
+      "id": "15TTE-p1-03",
+      "mpn": "159026",
+      "printed_label": "159026 TORQUE TO 30 in-lb W LOCTITE 2440",
+      "description": "Small fastener below bracket",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 233,
+        "y": 153,
+        "width": 262,
+        "height": 94
+      },
+      "label_bounds": {
+        "x": 0.16091160220994474,
+        "y": 0.1408839779005525,
+        "width": 0.18093922651933703,
+        "height": 0.0865561694290976
+      },
+      "hit_regions_px": [
+        {
+          "x": 234,
+          "y": 153,
+          "width": 261,
+          "height": 29
+        },
+        {
+          "x": 233,
+          "y": 185,
+          "width": 222,
+          "height": 27
+        },
+        {
+          "x": 236,
+          "y": 221,
+          "width": 231,
+          "height": 26
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.16160220994475138,
+          "y": 0.1408839779005525,
+          "width": 0.18024861878453038,
+          "height": 0.026703499079189688
+        },
+        {
+          "x": 0.16091160220994474,
+          "y": 0.1703499079189687,
+          "width": 0.15331491712707182,
+          "height": 0.024861878453038673
+        },
+        {
+          "x": 0.16298342541436464,
+          "y": 0.20349907918968693,
+          "width": 0.1595303867403315,
+          "height": 0.02394106813996317
+        }
+      ],
+      "anchor_px": {
+        "x": 664,
+        "y": 414
+      },
+      "anchor": {
+        "x": 0.4585635359116022,
+        "y": 0.3812154696132597
+      },
+      "leader_line_px": [
+        [
+          476,
+          217
+        ],
+        [
+          539,
+          217
+        ],
+        [
+          664,
+          414
+        ]
+      ],
+      "verification": "pixel-threshold label bounds within manual ROI; visually estimated leader vertices and arrow tip; geometry not certified"
+    },
+    {
+      "id": "15TTE-p1-04",
+      "mpn": "159027",
+      "printed_label": "159027",
+      "description": "Thin retaining component",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 240,
+        "y": 278,
+        "width": 123,
+        "height": 28
+      },
+      "label_bounds": {
+        "x": 0.16574585635359115,
+        "y": 0.2559852670349908,
+        "width": 0.08494475138121547,
+        "height": 0.02578268876611418
+      },
+      "hit_regions_px": [
+        {
+          "x": 240,
+          "y": 278,
+          "width": 123,
+          "height": 28
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.16574585635359115,
+          "y": 0.2559852670349908,
+          "width": 0.08494475138121547,
+          "height": 0.02578268876611418
+        }
+      ],
+      "anchor_px": {
+        "x": 643,
+        "y": 454
+      },
+      "anchor": {
+        "x": 0.444060773480663,
+        "y": 0.4180478821362799
+      },
+      "leader_line_px": [
+        [
+          373,
+          295
+        ],
+        [
+          492,
+          295
+        ],
+        [
+          643,
+          454
+        ]
+      ],
+      "verification": "pixel-threshold label bounds within manual ROI; visually estimated leader vertices and arrow tip; geometry not certified"
+    },
+    {
+      "id": "15TTE-p1-05",
+      "mpn": "156001F",
+      "printed_label": "156001F",
+      "description": "Main housing",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 239,
+        "y": 341,
+        "width": 137,
+        "height": 28
+      },
+      "label_bounds": {
+        "x": 0.16505524861878454,
+        "y": 0.3139963167587477,
+        "width": 0.09461325966850828,
+        "height": 0.02578268876611418
+      },
+      "hit_regions_px": [
+        {
+          "x": 239,
+          "y": 341,
+          "width": 137,
+          "height": 28
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.16505524861878454,
+          "y": 0.3139963167587477,
+          "width": 0.09461325966850828,
+          "height": 0.02578268876611418
+        }
+      ],
+      "anchor_px": {
+        "x": 545,
+        "y": 454
+      },
+      "anchor": {
+        "x": 0.3763812154696133,
+        "y": 0.4180478821362799
+      },
+      "leader_line_px": [
+        [
+          393,
+          357
+        ],
+        [
+          469,
+          357
+        ],
+        [
+          545,
+          454
+        ]
+      ],
+      "verification": "pixel-threshold label bounds within manual ROI; visually estimated leader vertices and arrow tip; geometry not certified"
+    },
+    {
+      "id": "15TTE-p1-06",
+      "mpn": "150003F",
+      "printed_label": "150003F",
+      "description": "Upper cylindrical connector",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 1085,
+        "y": 70,
+        "width": 144,
+        "height": 28
+      },
+      "label_bounds": {
+        "x": 0.7493093922651933,
+        "y": 0.06445672191528545,
+        "width": 0.09944751381215469,
+        "height": 0.02578268876611418
+      },
+      "hit_regions_px": [
+        {
+          "x": 1085,
+          "y": 70,
+          "width": 144,
+          "height": 28
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7493093922651933,
+          "y": 0.06445672191528545,
+          "width": 0.09944751381215469,
+          "height": 0.02578268876611418
+        }
+      ],
+      "anchor_px": {
+        "x": 966,
+        "y": 137
+      },
+      "anchor": {
+        "x": 0.6671270718232044,
+        "y": 0.1261510128913444
+      },
+      "leader_line_px": [
+        [
+          1075,
+          85
+        ],
+        [
+          1041,
+          85
+        ],
+        [
+          966,
+          137
+        ]
+      ],
+      "verification": "pixel-threshold label bounds within manual ROI; visually estimated leader vertices and arrow tip; geometry not certified"
+    },
+    {
+      "id": "15TTE-p1-07",
+      "mpn": "059143",
+      "printed_label": "059143",
+      "description": "Retaining pin",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 1094,
+        "y": 270,
+        "width": 125,
+        "height": 29
+      },
+      "label_bounds": {
+        "x": 0.755524861878453,
+        "y": 0.24861878453038674,
+        "width": 0.08632596685082873,
+        "height": 0.026703499079189688
+      },
+      "hit_regions_px": [
+        {
+          "x": 1094,
+          "y": 270,
+          "width": 125,
+          "height": 29
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.755524861878453,
+          "y": 0.24861878453038674,
+          "width": 0.08632596685082873,
+          "height": 0.026703499079189688
+        }
+      ],
+      "anchor_px": {
+        "x": 998,
+        "y": 333
+      },
+      "anchor": {
+        "x": 0.6892265193370166,
+        "y": 0.30662983425414364
+      },
+      "leader_line_px": [
+        [
+          1084,
+          287
+        ],
+        [
+          1053,
+          287
+        ],
+        [
+          998,
+          333
+        ]
+      ],
+      "verification": "pixel-threshold label bounds within manual ROI; visually estimated leader vertices and arrow tip; geometry not certified"
+    },
+    {
+      "id": "15TTE-p1-08",
+      "mpn": "150004F",
+      "printed_label": "150004F",
+      "description": "Horizontal pivot shaft",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 1099,
+        "y": 380,
+        "width": 145,
+        "height": 29
+      },
+      "label_bounds": {
+        "x": 0.7589779005524862,
+        "y": 0.34990791896869244,
+        "width": 0.10013812154696132,
+        "height": 0.026703499079189688
+      },
+      "hit_regions_px": [
+        {
+          "x": 1099,
+          "y": 380,
+          "width": 145,
+          "height": 29
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7589779005524862,
+          "y": 0.34990791896869244,
+          "width": 0.10013812154696132,
+          "height": 0.026703499079189688
+        }
+      ],
+      "anchor_px": {
+        "x": 986,
+        "y": 441
+      },
+      "anchor": {
+        "x": 0.680939226519337,
+        "y": 0.40607734806629836
+      },
+      "leader_line_px": [
+        [
+          1088,
+          394
+        ],
+        [
+          1051,
+          394
+        ],
+        [
+          986,
+          441
+        ]
+      ],
+      "verification": "pixel-threshold label bounds within manual ROI; visually estimated leader vertices and arrow tip; geometry not certified"
+    },
+    {
+      "id": "15TTE-p1-09",
+      "mpn": "159010",
+      "printed_label": "159010",
+      "description": "Set screw",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 203,
+        "y": 801,
+        "width": 121,
+        "height": 26
+      },
+      "label_bounds": {
+        "x": 0.14019337016574585,
+        "y": 0.7375690607734806,
+        "width": 0.0835635359116022,
+        "height": 0.02394106813996317
+      },
+      "hit_regions_px": [
+        {
+          "x": 203,
+          "y": 801,
+          "width": 121,
+          "height": 26
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.14019337016574585,
+          "y": 0.7375690607734806,
+          "width": 0.0835635359116022,
+          "height": 0.02394106813996317
+        }
+      ],
+      "anchor_px": {
+        "x": 428,
+        "y": 747
+      },
+      "anchor": {
+        "x": 0.2955801104972376,
+        "y": 0.6878453038674033
+      },
+      "leader_line_px": [
+        [
+          336,
+          816
+        ],
+        [
+          378,
+          816
+        ],
+        [
+          428,
+          747
+        ]
+      ],
+      "verification": "pixel-threshold label bounds within manual ROI; visually estimated leader vertices and arrow tip; geometry not certified"
+    },
+    {
+      "id": "15TTE-p1-10",
+      "mpn": "152025",
+      "printed_label": "152025",
+      "description": "Upper spacer",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 796,
+        "y": 688,
+        "width": 114,
+        "height": 26
+      },
+      "label_bounds": {
+        "x": 0.5497237569060773,
+        "y": 0.6335174953959485,
+        "width": 0.0787292817679558,
+        "height": 0.02394106813996317
+      },
+      "hit_regions_px": [
+        {
+          "x": 796,
+          "y": 688,
+          "width": 114,
+          "height": 26
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5497237569060773,
+          "y": 0.6335174953959485,
+          "width": 0.0787292817679558,
+          "height": 0.02394106813996317
+        }
+      ],
+      "anchor_px": {
+        "x": 641,
+        "y": 702
+      },
+      "anchor": {
+        "x": 0.44267955801104975,
+        "y": 0.6464088397790055
+      },
+      "leader_line_px": [
+        [
+          785,
+          702
+        ],
+        [
+          641,
+          702
+        ]
+      ],
+      "verification": "pixel-threshold label bounds within manual ROI; visually estimated leader vertices and arrow tip; geometry not certified"
+    },
+    {
+      "id": "15TTE-p1-11",
+      "mpn": "159023",
+      "printed_label": "159023",
+      "description": "Upper washer",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 796,
+        "y": 732,
+        "width": 114,
+        "height": 26
+      },
+      "label_bounds": {
+        "x": 0.5497237569060773,
+        "y": 0.6740331491712708,
+        "width": 0.0787292817679558,
+        "height": 0.02394106813996317
+      },
+      "hit_regions_px": [
+        {
+          "x": 796,
+          "y": 732,
+          "width": 114,
+          "height": 26
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5497237569060773,
+          "y": 0.6740331491712708,
+          "width": 0.0787292817679558,
+          "height": 0.02394106813996317
+        }
+      ],
+      "anchor_px": {
+        "x": 638,
+        "y": 747
+      },
+      "anchor": {
+        "x": 0.44060773480662985,
+        "y": 0.6878453038674033
+      },
+      "leader_line_px": [
+        [
+          785,
+          747
+        ],
+        [
+          638,
+          747
+        ]
+      ],
+      "verification": "pixel-threshold label bounds within manual ROI; visually estimated leader vertices and arrow tip; geometry not certified"
+    },
+    {
+      "id": "15TTE-p1-12",
+      "mpn": "151005",
+      "printed_label": "151005",
+      "description": "Roller",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 795,
+        "y": 788,
+        "width": 117,
+        "height": 27
+      },
+      "label_bounds": {
+        "x": 0.5490331491712708,
+        "y": 0.7255985267034991,
+        "width": 0.08080110497237569,
+        "height": 0.024861878453038673
+      },
+      "hit_regions_px": [
+        {
+          "x": 795,
+          "y": 788,
+          "width": 117,
+          "height": 27
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5490331491712708,
+          "y": 0.7255985267034991,
+          "width": 0.08080110497237569,
+          "height": 0.024861878453038673
+        }
+      ],
+      "anchor_px": {
+        "x": 652,
+        "y": 819
+      },
+      "anchor": {
+        "x": 0.45027624309392267,
+        "y": 0.7541436464088398
+      },
+      "leader_line_px": [
+        [
+          782,
+          802
+        ],
+        [
+          734,
+          802
+        ],
+        [
+          652,
+          819
+        ]
+      ],
+      "verification": "pixel-threshold label bounds within manual ROI; visually estimated leader vertices and arrow tip; geometry not certified"
+    },
+    {
+      "id": "15TTE-p1-13",
+      "mpn": "151011",
+      "printed_label": "151011",
+      "description": "Inner sleeve",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 795,
+        "y": 842,
+        "width": 110,
+        "height": 26
+      },
+      "label_bounds": {
+        "x": 0.5490331491712708,
+        "y": 0.7753222836095764,
+        "width": 0.07596685082872928,
+        "height": 0.02394106813996317
+      },
+      "hit_regions_px": [
+        {
+          "x": 795,
+          "y": 842,
+          "width": 110,
+          "height": 26
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5490331491712708,
+          "y": 0.7753222836095764,
+          "width": 0.07596685082872928,
+          "height": 0.02394106813996317
+        }
+      ],
+      "anchor_px": {
+        "x": 616,
+        "y": 874
+      },
+      "anchor": {
+        "x": 0.425414364640884,
+        "y": 0.8047882136279927
+      },
+      "leader_line_px": [
+        [
+          784,
+          857
+        ],
+        [
+          734,
+          857
+        ],
+        [
+          616,
+          874
+        ]
+      ],
+      "verification": "pixel-threshold label bounds within manual ROI; visually estimated leader vertices and arrow tip; geometry not certified"
+    },
+    {
+      "id": "15TTE-p1-14",
+      "mpn": "159023",
+      "printed_label": "159023",
+      "description": "Lower washer",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 796,
+        "y": 889,
+        "width": 116,
+        "height": 26
+      },
+      "label_bounds": {
+        "x": 0.5497237569060773,
+        "y": 0.8186003683241252,
+        "width": 0.08011049723756906,
+        "height": 0.02394106813996317
+      },
+      "hit_regions_px": [
+        {
+          "x": 796,
+          "y": 889,
+          "width": 116,
+          "height": 26
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5497237569060773,
+          "y": 0.8186003683241252,
+          "width": 0.08011049723756906,
+          "height": 0.02394106813996317
+        }
+      ],
+      "anchor_px": {
+        "x": 621,
+        "y": 916
+      },
+      "anchor": {
+        "x": 0.42886740331491713,
+        "y": 0.8434622467771639
+      },
+      "leader_line_px": [
+        [
+          784,
+          903
+        ],
+        [
+          734,
+          903
+        ],
+        [
+          621,
+          916
+        ]
+      ],
+      "verification": "pixel-threshold label bounds within manual ROI; visually estimated leader vertices and arrow tip; geometry not certified"
+    },
+    {
+      "id": "15TTE-p1-15",
+      "mpn": "152006",
+      "printed_label": "152006",
+      "description": "Lower shaft",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 793,
+        "y": 958,
+        "width": 120,
+        "height": 27
+      },
+      "label_bounds": {
+        "x": 0.5476519337016574,
+        "y": 0.8821362799263351,
+        "width": 0.08287292817679558,
+        "height": 0.024861878453038673
+      },
+      "hit_regions_px": [
+        {
+          "x": 793,
+          "y": 958,
+          "width": 120,
+          "height": 27
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5476519337016574,
+          "y": 0.8821362799263351,
+          "width": 0.08287292817679558,
+          "height": 0.024861878453038673
+        }
+      ],
+      "anchor_px": {
+        "x": 603,
+        "y": 998
+      },
+      "anchor": {
+        "x": 0.4164364640883978,
+        "y": 0.9189686924493554
+      },
+      "leader_line_px": [
+        [
+          782,
+          972
+        ],
+        [
+          725,
+          972
+        ],
+        [
+          603,
+          998
+        ]
+      ],
+      "verification": "pixel-threshold label bounds within manual ROI; visually estimated leader vertices and arrow tip; geometry not certified"
+    }
+  ]
+}

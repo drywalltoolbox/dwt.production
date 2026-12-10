@@ -1,0 +1,1 @@
+76TT revised landscape artwork. Open standalone HTML. Coordinates use top-left origin, normalized fractions. Source mismatch 702070 vs 722070; floating 700002F has no assigned endpoint. Review only.

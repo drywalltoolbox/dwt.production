@@ -1,0 +1,622 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-42tt",
+    "title": "TapeTech 42TT Schematic",
+    "description": "DTB v2 staging conversion of preserved schematic package data. Callout geometry and part mapping remain subject to package QA and source reconciliation.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-1.webp",
+          "natural_width": 1558,
+          "natural_height": 1009
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "059091",
+      "display_id": "059091",
+      "name": "Screw 6-32 X 1/2 Slotted Fil. Hd., S.S.",
+      "sku": "059091",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "402002F",
+      "display_id": "402002F",
+      "name": "Spring Retainer",
+      "sku": "402002F",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "409010",
+      "display_id": "409010",
+      "name": "Spring",
+      "sku": "409010",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "402012",
+      "display_id": "402012",
+      "name": "Ball Retainer",
+      "sku": "402012",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "480017F",
+      "display_id": "480017F",
+      "name": "Center Clip",
+      "sku": "480017F",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "426001",
+      "display_id": "426001",
+      "name": "EasyRoll Head, 2.5\", Universal",
+      "sku": "426001",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "059084",
+      "display_id": "059084",
+      "name": "Setscrew",
+      "sku": "059084",
+      "quantity": 2,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "420016",
+      "display_id": "420016",
+      "name": "EasyRoll Frame, 2.5\", Right",
+      "sku": "420016",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "480002F",
+      "display_id": "480002F",
+      "name": "Wear Pad",
+      "sku": "480002F",
+      "quantity": 2,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "484014F",
+      "display_id": "484014F",
+      "name": "Center Clip Ass'Y",
+      "sku": "484014F",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "489013",
+      "display_id": "489013",
+      "name": "6-32 X 1/8 Setscrew",
+      "sku": "489013",
+      "quantity": 12,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "420009",
+      "display_id": "420009",
+      "name": "Blade, Carbide, 2.5\" C.F.",
+      "sku": "420009",
+      "quantity": 2,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "409011",
+      "display_id": "409011",
+      "name": "Skid",
+      "sku": "409011",
+      "quantity": 2,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "480230",
+      "display_id": "480230",
+      "name": "Head Frame Stop",
+      "sku": "480230",
+      "quantity": 2,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "420015",
+      "display_id": "420015",
+      "name": "EasyRoll Frame, 2.5\", Left",
+      "sku": "420015",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "402019",
+      "display_id": "402019",
+      "name": "Frame Stop",
+      "sku": "402019",
+      "quantity": 2,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "059037",
+      "display_id": "059037",
+      "name": "Screw 4-40 X 1/4 Bind Hd. S.S",
+      "sku": "059037",
+      "quantity": 4,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "480021",
+      "display_id": "480021",
+      "name": "Inside Tension Spring",
+      "sku": "480021",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "402006",
+      "display_id": "402006",
+      "name": "Insert Socket",
+      "sku": "402006",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "359005",
+      "display_id": "359005",
+      "name": "Screw: 6-32 X 1/4 Bind Hd.",
+      "sku": "359005",
+      "quantity": 2,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "489022",
+      "display_id": "489022",
+      "name": "Screw, 4-40 X 31/64",
+      "sku": "489022",
+      "quantity": 2,
+      "notes": "Quantity retained from exact current DTB record."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "42TT-1-42TT-p1-01",
+      "part_ref": "059091",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 288.0,
+        "y_px": 25.0,
+        "width_px": 93.0,
+        "height_px": 22.0
+      },
+      "normalized": {
+        "x_pct": 18.48523748395379,
+        "y_pct": 2.4777006937561943,
+        "width_pct": 5.969191270860077,
+        "height_pct": 2.180376610505451
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-02",
+      "part_ref": "402002F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 581.0,
+        "y_px": 57.0,
+        "width_px": 117.0,
+        "height_px": 22.0
+      },
+      "normalized": {
+        "x_pct": 37.291399229781774,
+        "y_pct": 5.649157581764123,
+        "width_pct": 7.509627727856226,
+        "height_pct": 2.180376610505451
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-03",
+      "part_ref": "409010",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 278.0,
+        "y_px": 171.0,
+        "width_px": 100.0,
+        "height_px": 22.0
+      },
+      "normalized": {
+        "x_pct": 17.84338896020539,
+        "y_pct": 16.94747274529237,
+        "width_pct": 6.418485237483954,
+        "height_pct": 2.180376610505451
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-04",
+      "part_ref": "402012",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 605.0,
+        "y_px": 184.0,
+        "width_px": 100.0,
+        "height_px": 23.0
+      },
+      "normalized": {
+        "x_pct": 38.83183568677792,
+        "y_pct": 18.23587710604559,
+        "width_pct": 6.418485237483954,
+        "height_pct": 2.2794846382556986
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-05",
+      "part_ref": "480017F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 225.0,
+        "y_px": 282.0,
+        "width_px": 115.0,
+        "height_px": 22.0
+      },
+      "normalized": {
+        "x_pct": 14.441591784338895,
+        "y_pct": 27.94846382556987,
+        "width_pct": 7.381258023106548,
+        "height_pct": 2.180376610505451
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-06",
+      "part_ref": "426001",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 202.0,
+        "y_px": 366.0,
+        "width_px": 94.0,
+        "height_px": 22.0
+      },
+      "normalized": {
+        "x_pct": 12.965340179717586,
+        "y_pct": 36.27353815659068,
+        "width_pct": 6.033376123234917,
+        "height_pct": 2.180376610505451
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-07",
+      "part_ref": "059084",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 163.0,
+        "y_px": 426.0,
+        "width_px": 95.0,
+        "height_px": 21.0
+      },
+      "normalized": {
+        "x_pct": 10.462130937098845,
+        "y_pct": 42.22001982160555,
+        "width_pct": 6.097560975609756,
+        "height_pct": 2.0812685827552033
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-08",
+      "part_ref": "420016",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 32.0,
+        "y_px": 492.0,
+        "width_px": 93.0,
+        "height_px": 21.0
+      },
+      "normalized": {
+        "x_pct": 2.053915275994865,
+        "y_pct": 48.761149653121905,
+        "width_pct": 5.969191270860077,
+        "height_pct": 2.0812685827552033
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-09",
+      "part_ref": "480002F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 148.0,
+        "y_px": 826.0,
+        "width_px": 112.0,
+        "height_px": 22.0
+      },
+      "normalized": {
+        "x_pct": 9.499358151476251,
+        "y_pct": 81.86323092170466,
+        "width_pct": 7.188703465982028,
+        "height_pct": 2.180376610505451
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-10",
+      "part_ref": "484014F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 192.0,
+        "y_px": 925.0,
+        "width_px": 116.0,
+        "height_px": 21.0
+      },
+      "normalized": {
+        "x_pct": 12.323491655969192,
+        "y_pct": 91.67492566897918,
+        "width_pct": 7.445442875481387,
+        "height_pct": 2.0812685827552033
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-11",
+      "part_ref": "489013",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 868.0,
+        "y_px": 158.0,
+        "width_px": 96.0,
+        "height_px": 22.0
+      },
+      "normalized": {
+        "x_pct": 55.71245186136073,
+        "y_pct": 15.659068384539149,
+        "width_pct": 6.161745827984596,
+        "height_pct": 2.180376610505451
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-12",
+      "part_ref": "420009",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 966.0,
+        "y_px": 221.0,
+        "width_px": 96.0,
+        "height_px": 21.0
+      },
+      "normalized": {
+        "x_pct": 62.002567394094996,
+        "y_pct": 21.902874132804754,
+        "width_pct": 6.161745827984596,
+        "height_pct": 2.0812685827552033
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-13",
+      "part_ref": "409011",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1072.0,
+        "y_px": 265.0,
+        "width_px": 95.0,
+        "height_px": 22.0
+      },
+      "normalized": {
+        "x_pct": 68.80616174582799,
+        "y_pct": 26.26362735381566,
+        "width_pct": 6.097560975609756,
+        "height_pct": 2.180376610505451
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-14",
+      "part_ref": "480230",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 681.0,
+        "y_px": 304.0,
+        "width_px": 95.0,
+        "height_px": 22.0
+      },
+      "normalized": {
+        "x_pct": 43.709884467265724,
+        "y_pct": 30.128840436075322,
+        "width_pct": 6.097560975609756,
+        "height_pct": 2.180376610505451
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-15",
+      "part_ref": "420015",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1155.0,
+        "y_px": 326.0,
+        "width_px": 95.0,
+        "height_px": 22.0
+      },
+      "normalized": {
+        "x_pct": 74.13350449293966,
+        "y_pct": 32.30921704658078,
+        "width_pct": 6.097560975609756,
+        "height_pct": 2.180376610505451
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-16",
+      "part_ref": "402019",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1099.0,
+        "y_px": 439.0,
+        "width_px": 100.0,
+        "height_px": 22.0
+      },
+      "normalized": {
+        "x_pct": 70.53915275994865,
+        "y_pct": 43.50842418235877,
+        "width_pct": 6.418485237483954,
+        "height_pct": 2.180376610505451
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-17",
+      "part_ref": "059037",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1195.0,
+        "y_px": 493.0,
+        "width_px": 96.0,
+        "height_px": 21.0
+      },
+      "normalized": {
+        "x_pct": 76.70089858793325,
+        "y_pct": 48.86025768087215,
+        "width_pct": 6.161745827984596,
+        "height_pct": 2.0812685827552033
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-18",
+      "part_ref": "480021",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1433.0,
+        "y_px": 412.0,
+        "width_px": 95.0,
+        "height_px": 22.0
+      },
+      "normalized": {
+        "x_pct": 91.97689345314505,
+        "y_pct": 40.83250743310208,
+        "width_pct": 6.097560975609756,
+        "height_pct": 2.180376610505451
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-19",
+      "part_ref": "402006",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1256.0,
+        "y_px": 689.0,
+        "width_px": 100.0,
+        "height_px": 22.0
+      },
+      "normalized": {
+        "x_pct": 80.61617458279846,
+        "y_pct": 68.28543111992072,
+        "width_pct": 6.418485237483954,
+        "height_pct": 2.180376610505451
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-20",
+      "part_ref": "359005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1264.0,
+        "y_px": 778.0,
+        "width_px": 98.0,
+        "height_px": 22.0
+      },
+      "normalized": {
+        "x_pct": 81.12965340179717,
+        "y_pct": 77.10604558969277,
+        "width_pct": 6.290115532734275,
+        "height_pct": 2.180376610505451
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-21",
+      "part_ref": "489022",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 881.0,
+        "y_px": 720.0,
+        "width_px": 99.0,
+        "height_px": 22.0
+      },
+      "normalized": {
+        "x_pct": 56.54685494223364,
+        "y_pct": 71.35777998017839,
+        "width_pct": 6.354300385109115,
+        "height_pct": 2.180376610505451
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-22",
+      "part_ref": "059037",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 884.0,
+        "y_px": 791.0,
+        "width_px": 99.0,
+        "height_px": 21.0
+      },
+      "normalized": {
+        "x_pct": 56.73940949935815,
+        "y_pct": 78.39444995044599,
+        "width_pct": 6.354300385109115,
+        "height_pct": 2.0812685827552033
+      }
+    },
+    {
+      "hotspot_id": "42TT-1-42TT-p1-23",
+      "part_ref": "359005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 758.0,
+        "y_px": 842.0,
+        "width_px": 95.0,
+        "height_px": 22.0
+      },
+      "normalized": {
+        "x_pct": 48.65211810012837,
+        "y_pct": 83.44895936570862,
+        "width_pct": 6.097560975609756,
+        "height_pct": 2.180376610505451
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "model": "90TT",
+  "canonical_record_id": "tapetech-90t",
+  "source_package_files": [
+    {
+      "path": "90TT\\generated-packages\\TapeTech-90T-schematic-review-package\\hotspots\\hotspots.json",
+      "sha256": "d845caecede574d12f4940f579da481ae7df8671d65fd8ef08a972197918592d",
+      "image": "90TT\\generated-packages\\TapeTech-90T-schematic-review-package\\diagram\\90T-enhanced.png",
+      "image_sha256": "698649d10560ea67a67e36f31495bd019732480556f96524700c2ec724c8dd0e",
+      "image_dimensions_px": [
+        1672,
+        941
+      ],
+      "declared_dimensions_px": [
+        1672,
+        941
+      ],
+      "dimensions_match": true,
+      "candidate_qa": "review candidate; geometry or mapping is not certified",
+      "candidate_status": null,
+      "production_approved_field": null,
+      "source_pages": [
+        1
+      ]
+    }
+  ],
+  "converted_callout_occurrences": 6,
+  "converted_hotspots": 6,
+  "unresolved_occurrences": [],
+  "schema_valid": true,
+  "schema_errors": [],
+  "qa_disposition": "staging conversion only; preserve candidate-level QA and complete source/legend/leader verification before production use",
+  "user_asserted_approval": true,
+  "independent_production_approval_verified": false,
+  "production_files_modified": false
+}

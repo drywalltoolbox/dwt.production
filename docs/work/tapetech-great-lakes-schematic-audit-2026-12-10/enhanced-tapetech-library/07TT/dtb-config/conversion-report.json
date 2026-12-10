@@ -1,0 +1,57 @@
+{
+  "model": "07TT",
+  "canonical_record_id": "tapetech-07tt",
+  "source_package_files": [
+    {
+      "path": "07TT\\generated-packages\\07TT-page1-3-unified-hotspot-package\\07TT-page1-3-unified-hotspots.json",
+      "sha256": "ab677084f83fe5fa9f914296230fdc3a3afd1cd074de048a859af0d768c91b56",
+      "image": "07TT\\generated-packages\\07TT-page1-3-unified-hotspot-package\\07TT-page1-3-unified.png",
+      "image_sha256": "3272d52f259813ee76356b0c2c55cc550e2b921b96f5a6f3b85a0de06b4d8b6c",
+      "image_dimensions_px": [
+        1448,
+        1086
+      ],
+      "declared_dimensions_px": [
+        1448,
+        1086
+      ],
+      "dimensions_match": true,
+      "candidate_qa": "review candidate; geometry or mapping is not certified",
+      "candidate_status": null,
+      "production_approved_field": null,
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "path": "07TT\\generated-packages\\07TT-page4-hotspot-package\\07TT-page4-hotspots.json",
+      "sha256": "8ff0b136f9909d8659e47e2a139323f91a9c6795c1b49b533602bf85f93264e9",
+      "image": "07TT\\generated-packages\\07TT-page4-hotspot-package\\07TT-page4.webp",
+      "image_sha256": "fcc10de2662ac3a109b6d20cb5e382cf74dc23098f439caeed64c384c47318f0",
+      "image_dimensions_px": [
+        1559,
+        1009
+      ],
+      "declared_dimensions_px": [
+        1559,
+        1009
+      ],
+      "dimensions_match": true,
+      "candidate_qa": "review candidate; geometry or mapping is not certified",
+      "candidate_status": "visual mapping draft; not manufacturer certified",
+      "production_approved_field": null,
+      "source_pages": [
+        4
+      ]
+    }
+  ],
+  "converted_callout_occurrences": 218,
+  "converted_hotspots": 218,
+  "unresolved_occurrences": [],
+  "schema_valid": true,
+  "schema_errors": [],
+  "qa_disposition": "staging conversion only; preserve candidate-level QA and complete source/legend/leader verification before production use",
+  "user_asserted_approval": true,
+  "independent_production_approval_verified": false,
+  "production_files_modified": false
+}

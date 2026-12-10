@@ -1,0 +1,1451 @@
+{
+  "model": "45TT",
+  "source_page": 1,
+  "imageWidth": 1448,
+  "imageHeight": 1086,
+  "coordinateSystem": "top-left origin; normalized x/y in [0,1]; label bounds are top-left rectangles",
+  "imageSha256": "9a476be9ae86edcfb7928f9c3b73f8c1bac8ffcec9504c8fa73a3bb07d1fe87d",
+  "webpSha256": "e80fc7a9b0a8e5e9d5681f54f5bb3164123c4fc82839b9ecc8031489eeb3c453",
+  "hotspots": [
+    {
+      "id": "45TT-p1-01",
+      "mpn": "059091",
+      "printed_label": "059091",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 357,
+        "y": 21,
+        "width": 107,
+        "height": 23
+      },
+      "label_bounds": {
+        "x": 0.24654696132596685,
+        "y": 0.019337016574585635,
+        "width": 0.0738950276243094,
+        "height": 0.02117863720073665
+      },
+      "hit_regions_px": [
+        {
+          "x": 357,
+          "y": 21,
+          "width": 107,
+          "height": 23
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.24654696132596685,
+          "y": 0.019337016574585635,
+          "width": 0.0738950276243094,
+          "height": 0.02117863720073665
+        }
+      ],
+      "anchor_px": {
+        "x": 512,
+        "y": 63
+      },
+      "anchor": {
+        "x": 0.35359116022099446,
+        "y": 0.058011049723756904
+      },
+      "leader_line_px": [
+        {
+          "x": 473,
+          "y": 33
+        },
+        {
+          "x": 512,
+          "y": 63
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.3266574585635359,
+          "y": 0.03038674033149171
+        },
+        {
+          "x": 0.35359116022099446,
+          "y": 0.058011049723756904
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-02",
+      "mpn": "402002F",
+      "printed_label": "402002F",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 626,
+        "y": 51,
+        "width": 106,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.43232044198895025,
+        "y": 0.04696132596685083,
+        "width": 0.07320441988950276,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 626,
+          "y": 51,
+          "width": 106,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.43232044198895025,
+          "y": 0.04696132596685083,
+          "width": 0.07320441988950276,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 555,
+        "y": 105
+      },
+      "anchor": {
+        "x": 0.38328729281767954,
+        "y": 0.09668508287292818
+      },
+      "leader_line_px": [
+        {
+          "x": 619,
+          "y": 62
+        },
+        {
+          "x": 613,
+          "y": 62
+        },
+        {
+          "x": 555,
+          "y": 105
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.42748618784530384,
+          "y": 0.0570902394106814
+        },
+        {
+          "x": 0.4233425414364641,
+          "y": 0.0570902394106814
+        },
+        {
+          "x": 0.38328729281767954,
+          "y": 0.09668508287292818
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-03",
+      "mpn": "409010",
+      "printed_label": "409010",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 638,
+        "y": 129,
+        "width": 91,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.44060773480662985,
+        "y": 0.11878453038674033,
+        "width": 0.06284530386740332,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 638,
+          "y": 129,
+          "width": 91,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.44060773480662985,
+          "y": 0.11878453038674033,
+          "width": 0.06284530386740332,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 562,
+        "y": 184
+      },
+      "anchor": {
+        "x": 0.38812154696132595,
+        "y": 0.1694290976058932
+      },
+      "leader_line_px": [
+        {
+          "x": 631,
+          "y": 139
+        },
+        {
+          "x": 625,
+          "y": 139
+        },
+        {
+          "x": 562,
+          "y": 184
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.43577348066298344,
+          "y": 0.1279926335174954
+        },
+        {
+          "x": 0.43162983425414364,
+          "y": 0.1279926335174954
+        },
+        {
+          "x": 0.38812154696132595,
+          "y": 0.1694290976058932
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-04",
+      "mpn": "402012",
+      "printed_label": "402012",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 626,
+        "y": 296,
+        "width": 90,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.43232044198895025,
+        "y": 0.27255985267034993,
+        "width": 0.062154696132596686,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 626,
+          "y": 296,
+          "width": 90,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.43232044198895025,
+          "y": 0.27255985267034993,
+          "width": 0.062154696132596686,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 551,
+        "y": 355
+      },
+      "anchor": {
+        "x": 0.380524861878453,
+        "y": 0.3268876611418048
+      },
+      "leader_line_px": [
+        {
+          "x": 619,
+          "y": 306
+        },
+        {
+          "x": 613,
+          "y": 306
+        },
+        {
+          "x": 551,
+          "y": 355
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.42748618784530384,
+          "y": 0.281767955801105
+        },
+        {
+          "x": 0.4233425414364641,
+          "y": 0.281767955801105
+        },
+        {
+          "x": 0.380524861878453,
+          "y": 0.3268876611418048
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-05",
+      "mpn": "402017F",
+      "printed_label": "402017F",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 245,
+        "y": 315,
+        "width": 105,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.1691988950276243,
+        "y": 0.2900552486187845,
+        "width": 0.07251381215469613,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 245,
+          "y": 315,
+          "width": 105,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.1691988950276243,
+          "y": 0.2900552486187845,
+          "width": 0.07251381215469613,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 428,
+        "y": 394
+      },
+      "anchor": {
+        "x": 0.2955801104972376,
+        "y": 0.36279926335174956
+      },
+      "leader_line_px": [
+        {
+          "x": 355,
+          "y": 325
+        },
+        {
+          "x": 428,
+          "y": 394
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.2451657458563536,
+          "y": 0.2992633517495396
+        },
+        {
+          "x": 0.2955801104972376,
+          "y": 0.36279926335174956
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-06",
+      "mpn": "059084",
+      "printed_label": "059084",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 231,
+        "y": 439,
+        "width": 90,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.1595303867403315,
+        "y": 0.40423572744014735,
+        "width": 0.062154696132596686,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 231,
+          "y": 439,
+          "width": 90,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.1595303867403315,
+          "y": 0.40423572744014735,
+          "width": 0.062154696132596686,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 366,
+        "y": 508
+      },
+      "anchor": {
+        "x": 0.2527624309392265,
+        "y": 0.4677716390423573
+      },
+      "leader_line_px": [
+        {
+          "x": 324,
+          "y": 448
+        },
+        {
+          "x": 366,
+          "y": 508
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.22375690607734808,
+          "y": 0.4125230202578269
+        },
+        {
+          "x": 0.2527624309392265,
+          "y": 0.4677716390423573
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-07",
+      "mpn": "456001",
+      "printed_label": "456001",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 706,
+        "y": 439,
+        "width": 88,
+        "height": 18
+      },
+      "label_bounds": {
+        "x": 0.48756906077348067,
+        "y": 0.40423572744014735,
+        "width": 0.06077348066298342,
+        "height": 0.016574585635359115
+      },
+      "hit_regions_px": [
+        {
+          "x": 706,
+          "y": 439,
+          "width": 88,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.48756906077348067,
+          "y": 0.40423572744014735,
+          "width": 0.06077348066298342,
+          "height": 0.016574585635359115
+        }
+      ],
+      "anchor_px": {
+        "x": 613,
+        "y": 517
+      },
+      "anchor": {
+        "x": 0.4233425414364641,
+        "y": 0.47605893186003684
+      },
+      "leader_line_px": [
+        {
+          "x": 699,
+          "y": 449
+        },
+        {
+          "x": 694,
+          "y": 449
+        },
+        {
+          "x": 613,
+          "y": 517
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.48273480662983426,
+          "y": 0.4134438305709024
+        },
+        {
+          "x": 0.47928176795580113,
+          "y": 0.4134438305709024
+        },
+        {
+          "x": 0.4233425414364641,
+          "y": 0.47605893186003684
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-08",
+      "mpn": "450005",
+      "printed_label": "450005",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 853,
+        "y": 431,
+        "width": 88,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.5890883977900553,
+        "y": 0.39686924493554326,
+        "width": 0.06077348066298342,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 853,
+          "y": 431,
+          "width": 88,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5890883977900553,
+          "y": 0.39686924493554326,
+          "width": 0.06077348066298342,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 737,
+        "y": 578
+      },
+      "anchor": {
+        "x": 0.5089779005524862,
+        "y": 0.5322283609576427
+      },
+      "leader_line_px": [
+        {
+          "x": 847,
+          "y": 442
+        },
+        {
+          "x": 841,
+          "y": 442
+        },
+        {
+          "x": 737,
+          "y": 578
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.5849447513812155,
+          "y": 0.40699815837937386
+        },
+        {
+          "x": 0.5808011049723757,
+          "y": 0.40699815837937386
+        },
+        {
+          "x": 0.5089779005524862,
+          "y": 0.5322283609576427
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-09",
+      "mpn": "450021",
+      "printed_label": "450021",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 1035,
+        "y": 448,
+        "width": 88,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.7147790055248618,
+        "y": 0.4125230202578269,
+        "width": 0.06077348066298342,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 1035,
+          "y": 448,
+          "width": 88,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7147790055248618,
+          "y": 0.4125230202578269,
+          "width": 0.06077348066298342,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 902,
+        "y": 623
+      },
+      "anchor": {
+        "x": 0.6229281767955801,
+        "y": 0.5736648250460405
+      },
+      "leader_line_px": [
+        {
+          "x": 1030,
+          "y": 459
+        },
+        {
+          "x": 1024,
+          "y": 459
+        },
+        {
+          "x": 902,
+          "y": 623
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.7113259668508287,
+          "y": 0.42265193370165743
+        },
+        {
+          "x": 0.7071823204419889,
+          "y": 0.42265193370165743
+        },
+        {
+          "x": 0.6229281767955801,
+          "y": 0.5736648250460405
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-10",
+      "mpn": "450017",
+      "printed_label": "450017",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 1136,
+        "y": 495,
+        "width": 90,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.7845303867403315,
+        "y": 0.4558011049723757,
+        "width": 0.062154696132596686,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 1136,
+          "y": 495,
+          "width": 90,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7845303867403315,
+          "y": 0.4558011049723757,
+          "width": 0.062154696132596686,
+          "height": 0.01841620626151013
+        }
+      ],
+      "anchor_px": {
+        "x": 1066,
+        "y": 540
+      },
+      "anchor": {
+        "x": 0.7361878453038674,
+        "y": 0.4972375690607735
+      },
+      "leader_line_px": [
+        {
+          "x": 1130,
+          "y": 505
+        },
+        {
+          "x": 1124,
+          "y": 505
+        },
+        {
+          "x": 1066,
+          "y": 540
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.7803867403314917,
+          "y": 0.46500920810313073
+        },
+        {
+          "x": 0.7762430939226519,
+          "y": 0.46500920810313073
+        },
+        {
+          "x": 0.7361878453038674,
+          "y": 0.4972375690607735
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-11",
+      "mpn": "409013",
+      "printed_label": "409013",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 1153,
+        "y": 574,
+        "width": 90,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.7962707182320442,
+        "y": 0.5285451197053407,
+        "width": 0.062154696132596686,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 1153,
+          "y": 574,
+          "width": 90,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7962707182320442,
+          "y": 0.5285451197053407,
+          "width": 0.062154696132596686,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 1126,
+        "y": 599
+      },
+      "anchor": {
+        "x": 0.7776243093922652,
+        "y": 0.5515653775322283
+      },
+      "leader_line_px": [
+        {
+          "x": 1149,
+          "y": 582
+        },
+        {
+          "x": 1141,
+          "y": 582
+        },
+        {
+          "x": 1126,
+          "y": 599
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.7935082872928176,
+          "y": 0.5359116022099447
+        },
+        {
+          "x": 0.7879834254143646,
+          "y": 0.5359116022099447
+        },
+        {
+          "x": 0.7776243093922652,
+          "y": 0.5515653775322283
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Fastener shape and placement not identical to source; confirm both occurrences.",
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-12",
+      "mpn": "402019",
+      "printed_label": "402019",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 1153,
+        "y": 640,
+        "width": 91,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.7962707182320442,
+        "y": 0.5893186003683242,
+        "width": 0.06284530386740332,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 1153,
+          "y": 640,
+          "width": 91,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7962707182320442,
+          "y": 0.5893186003683242,
+          "width": 0.06284530386740332,
+          "height": 0.01841620626151013
+        }
+      ],
+      "anchor_px": {
+        "x": 1080,
+        "y": 687
+      },
+      "anchor": {
+        "x": 0.7458563535911602,
+        "y": 0.6325966850828729
+      },
+      "leader_line_px": [
+        {
+          "x": 1147,
+          "y": 650
+        },
+        {
+          "x": 1139,
+          "y": 650
+        },
+        {
+          "x": 1080,
+          "y": 687
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.7921270718232044,
+          "y": 0.5985267034990792
+        },
+        {
+          "x": 0.7866022099447514,
+          "y": 0.5985267034990792
+        },
+        {
+          "x": 0.7458563535911602,
+          "y": 0.6325966850828729
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-13",
+      "mpn": "059057",
+      "printed_label": "059057",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 1096,
+        "y": 829,
+        "width": 90,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.7569060773480663,
+        "y": 0.7633517495395948,
+        "width": 0.062154696132596686,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 1096,
+          "y": 829,
+          "width": 90,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7569060773480663,
+          "y": 0.7633517495395948,
+          "width": 0.062154696132596686,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 1078,
+        "y": 794
+      },
+      "anchor": {
+        "x": 0.744475138121547,
+        "y": 0.7311233885819521
+      },
+      "leader_line_px": [
+        {
+          "x": 1091,
+          "y": 840
+        },
+        {
+          "x": 1078,
+          "y": 794
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.7534530386740331,
+          "y": 0.7734806629834254
+        },
+        {
+          "x": 0.744475138121547,
+          "y": 0.7311233885819521
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Source shows a slotted screw head; rendering resembles an open ring.",
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-14",
+      "mpn": "404014F",
+      "printed_label": "404014F",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 222,
+        "y": 702,
+        "width": 105,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.15331491712707182,
+        "y": 0.6464088397790055,
+        "width": 0.07251381215469613,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 222,
+          "y": 702,
+          "width": 105,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.15331491712707182,
+          "y": 0.6464088397790055,
+          "width": 0.07251381215469613,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 373,
+        "y": 787
+      },
+      "anchor": {
+        "x": 0.2575966850828729,
+        "y": 0.7246777163904236
+      },
+      "leader_line_px": [
+        {
+          "x": 332,
+          "y": 713
+        },
+        {
+          "x": 373,
+          "y": 787
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.2292817679558011,
+          "y": 0.6565377532228361
+        },
+        {
+          "x": 0.2575966850828729,
+          "y": 0.7246777163904236
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-15",
+      "mpn": "450009F",
+      "printed_label": "450009F",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 262,
+        "y": 856,
+        "width": 105,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.18093922651933703,
+        "y": 0.7882136279926335,
+        "width": 0.07251381215469613,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 262,
+          "y": 856,
+          "width": 105,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.18093922651933703,
+          "y": 0.7882136279926335,
+          "width": 0.07251381215469613,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 471,
+        "y": 748
+      },
+      "anchor": {
+        "x": 0.32527624309392267,
+        "y": 0.6887661141804788
+      },
+      "leader_line_px": [
+        {
+          "x": 371,
+          "y": 866
+        },
+        {
+          "x": 388,
+          "y": 864
+        },
+        {
+          "x": 471,
+          "y": 748
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.2562154696132597,
+          "y": 0.7974217311233885
+        },
+        {
+          "x": 0.26795580110497236,
+          "y": 0.7955801104972375
+        },
+        {
+          "x": 0.32527624309392267,
+          "y": 0.6887661141804788
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-16",
+      "mpn": "409011",
+      "printed_label": "409011",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 264,
+        "y": 943,
+        "width": 95,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.18232044198895028,
+        "y": 0.8683241252302025,
+        "width": 0.06560773480662983,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 264,
+          "y": 943,
+          "width": 95,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.18232044198895028,
+          "y": 0.8683241252302025,
+          "width": 0.06560773480662983,
+          "height": 0.01841620626151013
+        }
+      ],
+      "anchor_px": {
+        "x": 451,
+        "y": 879
+      },
+      "anchor": {
+        "x": 0.31146408839779005,
+        "y": 0.8093922651933702
+      },
+      "leader_line_px": [
+        {
+          "x": 364,
+          "y": 953
+        },
+        {
+          "x": 370,
+          "y": 953
+        },
+        {
+          "x": 451,
+          "y": 879
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.2513812154696133,
+          "y": 0.8775322283609577
+        },
+        {
+          "x": 0.255524861878453,
+          "y": 0.8775322283609577
+        },
+        {
+          "x": 0.31146408839779005,
+          "y": 0.8093922651933702
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Source shows a separate slender strip; rendering appears joined to lower frame by added solid crossbar.",
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-17",
+      "mpn": "409013",
+      "printed_label": "409013",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 606,
+        "y": 771,
+        "width": 90,
+        "height": 25
+      },
+      "label_bounds": {
+        "x": 0.4185082872928177,
+        "y": 0.7099447513812155,
+        "width": 0.062154696132596686,
+        "height": 0.02302025782688766
+      },
+      "hit_regions_px": [
+        {
+          "x": 606,
+          "y": 771,
+          "width": 90,
+          "height": 25
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.4185082872928177,
+          "y": 0.7099447513812155,
+          "width": 0.062154696132596686,
+          "height": 0.02302025782688766
+        }
+      ],
+      "anchor_px": {
+        "x": 583,
+        "y": 794
+      },
+      "anchor": {
+        "x": 0.4026243093922652,
+        "y": 0.7311233885819521
+      },
+      "leader_line_px": [
+        {
+          "x": 651,
+          "y": 792
+        },
+        {
+          "x": 627,
+          "y": 822
+        },
+        {
+          "x": 583,
+          "y": 794
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.449585635359116,
+          "y": 0.7292817679558011
+        },
+        {
+          "x": 0.4330110497237569,
+          "y": 0.7569060773480663
+        },
+        {
+          "x": 0.4026243093922652,
+          "y": 0.7311233885819521
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Fastener shape and placement not identical to source; confirm both occurrences.",
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-18",
+      "mpn": "402006",
+      "printed_label": "402006",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 714,
+        "y": 850,
+        "width": 90,
+        "height": 25
+      },
+      "label_bounds": {
+        "x": 0.4930939226519337,
+        "y": 0.7826887661141805,
+        "width": 0.062154696132596686,
+        "height": 0.02302025782688766
+      },
+      "hit_regions_px": [
+        {
+          "x": 714,
+          "y": 850,
+          "width": 90,
+          "height": 25
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.4930939226519337,
+          "y": 0.7826887661141805,
+          "width": 0.062154696132596686,
+          "height": 0.02302025782688766
+        }
+      ],
+      "anchor_px": {
+        "x": 736,
+        "y": 763
+      },
+      "anchor": {
+        "x": 0.5082872928176796,
+        "y": 0.7025782688766115
+      },
+      "leader_line_px": [
+        {
+          "x": 733,
+          "y": 854
+        },
+        {
+          "x": 717,
+          "y": 834
+        },
+        {
+          "x": 736,
+          "y": 763
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.5062154696132597,
+          "y": 0.7863720073664825
+        },
+        {
+          "x": 0.4951657458563536,
+          "y": 0.7679558011049724
+        },
+        {
+          "x": 0.5082872928176796,
+          "y": 0.7025782688766115
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Source depicts a rounded cup-like component with visible rear opening; rendering is a through-ring. Exact geometry unverified.",
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-19",
+      "mpn": "359005",
+      "printed_label": "359005",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 813,
+        "y": 830,
+        "width": 95,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.56146408839779,
+        "y": 0.7642725598526704,
+        "width": 0.06560773480662983,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 813,
+          "y": 830,
+          "width": 95,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.56146408839779,
+          "y": 0.7642725598526704,
+          "width": 0.06560773480662983,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 796,
+        "y": 766
+      },
+      "anchor": {
+        "x": 0.5497237569060773,
+        "y": 0.7053406998158379
+      },
+      "leader_line_px": [
+        {
+          "x": 813,
+          "y": 838
+        },
+        {
+          "x": 806,
+          "y": 838
+        },
+        {
+          "x": 796,
+          "y": 766
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.56146408839779,
+          "y": 0.7716390423572744
+        },
+        {
+          "x": 0.5566298342541437,
+          "y": 0.7716390423572744
+        },
+        {
+          "x": 0.5497237569060773,
+          "y": 0.7053406998158379
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Head shape differs from source slotted screw depiction.",
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    },
+    {
+      "id": "45TT-p1-20",
+      "mpn": "450018",
+      "printed_label": "450018",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 638,
+        "y": 1015,
+        "width": 90,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.44060773480662985,
+        "y": 0.934622467771639,
+        "width": 0.062154696132596686,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 638,
+          "y": 1015,
+          "width": 90,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.44060773480662985,
+          "y": 0.934622467771639,
+          "width": 0.062154696132596686,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 573,
+        "y": 994
+      },
+      "anchor": {
+        "x": 0.39571823204419887,
+        "y": 0.9152854511970534
+      },
+      "leader_line_px": [
+        {
+          "x": 631,
+          "y": 1026
+        },
+        {
+          "x": 624,
+          "y": 1026
+        },
+        {
+          "x": 573,
+          "y": 994
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.43577348066298344,
+          "y": 0.9447513812154696
+        },
+        {
+          "x": 0.430939226519337,
+          "y": 0.9447513812154696
+        },
+        {
+          "x": 0.39571823204419887,
+          "y": 0.9152854511970534
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Lower frame contains an apparent added solid crossbar where source shows dashed alignment guide.",
+      "verification": "Pixel threshold within manual text ROI; leader vertices/endpoints manually estimated"
+    }
+  ]
+}

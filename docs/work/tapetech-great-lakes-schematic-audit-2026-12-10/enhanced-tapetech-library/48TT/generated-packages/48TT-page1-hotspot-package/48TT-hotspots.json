@@ -1,0 +1,1966 @@
+{
+  "model": "48TT",
+  "source_page": 1,
+  "imageWidth": 1448,
+  "imageHeight": 1086,
+  "coordinateSystem": "top-left native pixels and normalized fractions",
+  "imageSha256": "9a9571e1846a4b5fe502ab7bb7d9fd2d1b82a64afb8a59304b04e3b6a3cc37dc",
+  "webpSha256": "68564afa498f62125cca5c7b078b7cf649b4d3973db975d2a8b488ac97df4fc9",
+  "hotspots": [
+    {
+      "id": "48TT-p1-01",
+      "mpn": "059091",
+      "printed_label": "059091",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 262,
+        "y": 51,
+        "width": 93,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.18093922651933703,
+        "y": 0.04696132596685083,
+        "width": 0.06422651933701658,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 262,
+          "y": 51,
+          "width": 93,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.18093922651933703,
+          "y": 0.04696132596685083,
+          "width": 0.06422651933701658,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 408,
+        "y": 56
+      },
+      "anchor": {
+        "x": 0.281767955801105,
+        "y": 0.05156537753222836
+      },
+      "leader_line_px": [
+        {
+          "x": 361,
+          "y": 61
+        },
+        {
+          "x": 388,
+          "y": 60
+        },
+        {
+          "x": 408,
+          "y": 56
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.24930939226519336,
+          "y": 0.056169429097605895
+        },
+        {
+          "x": 0.26795580110497236,
+          "y": 0.055248618784530384
+        },
+        {
+          "x": 0.281767955801105,
+          "y": 0.05156537753222836
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-02",
+      "mpn": "402002F",
+      "printed_label": "402002F",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 515,
+        "y": 99,
+        "width": 114,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.35566298342541436,
+        "y": 0.09116022099447514,
+        "width": 0.0787292817679558,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 515,
+          "y": 99,
+          "width": 114,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.35566298342541436,
+          "y": 0.09116022099447514,
+          "width": 0.0787292817679558,
+          "height": 0.019337016574585635
+        }
+      ],
+      "anchor_px": {
+        "x": 473,
+        "y": 149
+      },
+      "anchor": {
+        "x": 0.3266574585635359,
+        "y": 0.13720073664825047
+      },
+      "leader_line_px": [
+        {
+          "x": 512,
+          "y": 112
+        },
+        {
+          "x": 505,
+          "y": 113
+        },
+        {
+          "x": 473,
+          "y": 149
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.35359116022099446,
+          "y": 0.10313075506445672
+        },
+        {
+          "x": 0.34875690607734805,
+          "y": 0.10405156537753223
+        },
+        {
+          "x": 0.3266574585635359,
+          "y": 0.13720073664825047
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Leader incorrectly points to spring; source points to upper plate.",
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-03",
+      "mpn": "409010",
+      "printed_label": "409010",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 528,
+        "y": 161,
+        "width": 99,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.36464088397790057,
+        "y": 0.14825046040515655,
+        "width": 0.06837016574585636,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 528,
+          "y": 161,
+          "width": 99,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.36464088397790057,
+          "y": 0.14825046040515655,
+          "width": 0.06837016574585636,
+          "height": 0.019337016574585635
+        }
+      ],
+      "anchor_px": {
+        "x": 473,
+        "y": 200
+      },
+      "anchor": {
+        "x": 0.3266574585635359,
+        "y": 0.1841620626151013
+      },
+      "leader_line_px": [
+        {
+          "x": 523,
+          "y": 174
+        },
+        {
+          "x": 515,
+          "y": 174
+        },
+        {
+          "x": 473,
+          "y": 200
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.3611878453038674,
+          "y": 0.16022099447513813
+        },
+        {
+          "x": 0.35566298342541436,
+          "y": 0.16022099447513813
+        },
+        {
+          "x": 0.3266574585635359,
+          "y": 0.1841620626151013
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-04",
+      "mpn": "402012",
+      "printed_label": "402012",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 527,
+        "y": 224,
+        "width": 102,
+        "height": 22
+      },
+      "label_bounds": {
+        "x": 0.3639502762430939,
+        "y": 0.20626151012891344,
+        "width": 0.07044198895027624,
+        "height": 0.020257826887661142
+      },
+      "hit_regions_px": [
+        {
+          "x": 527,
+          "y": 224,
+          "width": 102,
+          "height": 22
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.3639502762430939,
+          "y": 0.20626151012891344,
+          "width": 0.07044198895027624,
+          "height": 0.020257826887661142
+        }
+      ],
+      "anchor_px": {
+        "x": 484,
+        "y": 264
+      },
+      "anchor": {
+        "x": 0.3342541436464088,
+        "y": 0.2430939226519337
+      },
+      "leader_line_px": [
+        {
+          "x": 523,
+          "y": 236
+        },
+        {
+          "x": 515,
+          "y": 236
+        },
+        {
+          "x": 484,
+          "y": 264
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.3611878453038674,
+          "y": 0.21731123388581952
+        },
+        {
+          "x": 0.35566298342541436,
+          "y": 0.21731123388581952
+        },
+        {
+          "x": 0.3342541436464088,
+          "y": 0.2430939226519337
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-05",
+      "mpn": "480002F",
+      "printed_label": "480002F",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 541,
+        "y": 301,
+        "width": 118,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.3736187845303867,
+        "y": 0.27716390423572745,
+        "width": 0.08149171270718232,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 541,
+          "y": 301,
+          "width": 118,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.3736187845303867,
+          "y": 0.27716390423572745,
+          "width": 0.08149171270718232,
+          "height": 0.019337016574585635
+        }
+      ],
+      "anchor_px": {
+        "x": 514,
+        "y": 452
+      },
+      "anchor": {
+        "x": 0.35497237569060774,
+        "y": 0.4162062615101289
+      },
+      "leader_line_px": [
+        {
+          "x": 535,
+          "y": 312
+        },
+        {
+          "x": 518,
+          "y": 312
+        },
+        {
+          "x": 514,
+          "y": 452
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.369475138121547,
+          "y": 0.287292817679558
+        },
+        {
+          "x": 0.35773480662983426,
+          "y": 0.287292817679558
+        },
+        {
+          "x": 0.35497237569060774,
+          "y": 0.4162062615101289
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-06",
+      "mpn": "480008F",
+      "printed_label": "480008F",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 570,
+        "y": 332,
+        "width": 106,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.393646408839779,
+        "y": 0.30570902394106814,
+        "width": 0.07320441988950276,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 570,
+          "y": 332,
+          "width": 106,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.393646408839779,
+          "y": 0.30570902394106814,
+          "width": 0.07320441988950276,
+          "height": 0.01841620626151013
+        }
+      ],
+      "anchor_px": {
+        "x": 528,
+        "y": 556
+      },
+      "anchor": {
+        "x": 0.36464088397790057,
+        "y": 0.5119705340699816
+      },
+      "leader_line_px": [
+        {
+          "x": 565,
+          "y": 341
+        },
+        {
+          "x": 550,
+          "y": 341
+        },
+        {
+          "x": 528,
+          "y": 556
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.39019337016574585,
+          "y": 0.3139963167587477
+        },
+        {
+          "x": 0.3798342541436464,
+          "y": 0.3139963167587477
+        },
+        {
+          "x": 0.36464088397790057,
+          "y": 0.5119705340699816
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Exact strip geometry and endpoint require confirmation.",
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-07",
+      "mpn": "486001F",
+      "printed_label": "486001F",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 627,
+        "y": 370,
+        "width": 116,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.4330110497237569,
+        "y": 0.3406998158379374,
+        "width": 0.08011049723756906,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 627,
+          "y": 370,
+          "width": 116,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.4330110497237569,
+          "y": 0.3406998158379374,
+          "width": 0.08011049723756906,
+          "height": 0.019337016574585635
+        }
+      ],
+      "anchor_px": {
+        "x": 569,
+        "y": 519
+      },
+      "anchor": {
+        "x": 0.39295580110497236,
+        "y": 0.47790055248618785
+      },
+      "leader_line_px": [
+        {
+          "x": 622,
+          "y": 382
+        },
+        {
+          "x": 613,
+          "y": 382
+        },
+        {
+          "x": 569,
+          "y": 519
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.42955801104972374,
+          "y": 0.35174953959484345
+        },
+        {
+          "x": 0.4233425414364641,
+          "y": 0.35174953959484345
+        },
+        {
+          "x": 0.39295580110497236,
+          "y": 0.47790055248618785
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-08",
+      "mpn": "489022",
+      "printed_label": "489022",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 643,
+        "y": 403,
+        "width": 99,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.444060773480663,
+        "y": 0.3710865561694291,
+        "width": 0.06837016574585636,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 643,
+          "y": 403,
+          "width": 99,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.444060773480663,
+          "y": 0.3710865561694291,
+          "width": 0.06837016574585636,
+          "height": 0.019337016574585635
+        }
+      ],
+      "anchor_px": {
+        "x": 646,
+        "y": 586
+      },
+      "anchor": {
+        "x": 0.44613259668508287,
+        "y": 0.5395948434622467
+      },
+      "leader_line_px": [
+        {
+          "x": 668,
+          "y": 430
+        },
+        {
+          "x": 658,
+          "y": 457
+        },
+        {
+          "x": 646,
+          "y": 586
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.4613259668508287,
+          "y": 0.39594843462246776
+        },
+        {
+          "x": 0.4544198895027624,
+          "y": 0.4208103130755064
+        },
+        {
+          "x": 0.44613259668508287,
+          "y": 0.5395948434622467
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-09",
+      "mpn": "480021",
+      "printed_label": "480021",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 771,
+        "y": 340,
+        "width": 107,
+        "height": 23
+      },
+      "label_bounds": {
+        "x": 0.5324585635359116,
+        "y": 0.31307550644567217,
+        "width": 0.0738950276243094,
+        "height": 0.02117863720073665
+      },
+      "hit_regions_px": [
+        {
+          "x": 771,
+          "y": 340,
+          "width": 107,
+          "height": 23
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5324585635359116,
+          "y": 0.31307550644567217,
+          "width": 0.0738950276243094,
+          "height": 0.02117863720073665
+        }
+      ],
+      "anchor_px": {
+        "x": 719,
+        "y": 553
+      },
+      "anchor": {
+        "x": 0.4965469613259669,
+        "y": 0.509208103130755
+      },
+      "leader_line_px": [
+        {
+          "x": 790,
+          "y": 366
+        },
+        {
+          "x": 781,
+          "y": 376
+        },
+        {
+          "x": 719,
+          "y": 553
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.5455801104972375,
+          "y": 0.3370165745856354
+        },
+        {
+          "x": 0.539364640883978,
+          "y": 0.3462246777163904
+        },
+        {
+          "x": 0.4965469613259669,
+          "y": 0.509208103130755
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-10",
+      "mpn": "480005",
+      "printed_label": "480005",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 897,
+        "y": 365,
+        "width": 102,
+        "height": 22
+      },
+      "label_bounds": {
+        "x": 0.619475138121547,
+        "y": 0.3360957642725598,
+        "width": 0.07044198895027624,
+        "height": 0.020257826887661142
+      },
+      "hit_regions_px": [
+        {
+          "x": 897,
+          "y": 365,
+          "width": 102,
+          "height": 22
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.619475138121547,
+          "y": 0.3360957642725598,
+          "width": 0.07044198895027624,
+          "height": 0.020257826887661142
+        }
+      ],
+      "anchor_px": {
+        "x": 825,
+        "y": 549
+      },
+      "anchor": {
+        "x": 0.5697513812154696,
+        "y": 0.505524861878453
+      },
+      "leader_line_px": [
+        {
+          "x": 893,
+          "y": 374
+        },
+        {
+          "x": 879,
+          "y": 374
+        },
+        {
+          "x": 825,
+          "y": 549
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.6167127071823204,
+          "y": 0.3443830570902394
+        },
+        {
+          "x": 0.6070441988950276,
+          "y": 0.3443830570902394
+        },
+        {
+          "x": 0.5697513812154696,
+          "y": 0.505524861878453
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-11",
+      "mpn": "480015F",
+      "printed_label": "480015F",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 1006,
+        "y": 393,
+        "width": 117,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.6947513812154696,
+        "y": 0.36187845303867405,
+        "width": 0.08080110497237569,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 1006,
+          "y": 393,
+          "width": 117,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.6947513812154696,
+          "y": 0.36187845303867405,
+          "width": 0.08080110497237569,
+          "height": 0.019337016574585635
+        }
+      ],
+      "anchor_px": {
+        "x": 951,
+        "y": 455
+      },
+      "anchor": {
+        "x": 0.6567679558011049,
+        "y": 0.4189686924493554
+      },
+      "leader_line_px": [
+        {
+          "x": 1001,
+          "y": 403
+        },
+        {
+          "x": 987,
+          "y": 403
+        },
+        {
+          "x": 951,
+          "y": 455
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.6912983425414365,
+          "y": 0.3710865561694291
+        },
+        {
+          "x": 0.6816298342541437,
+          "y": 0.3710865561694291
+        },
+        {
+          "x": 0.6567679558011049,
+          "y": 0.4189686924493554
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-12",
+      "mpn": "489013",
+      "printed_label": "489013",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 1057,
+        "y": 450,
+        "width": 100,
+        "height": 22
+      },
+      "label_bounds": {
+        "x": 0.7299723756906077,
+        "y": 0.4143646408839779,
+        "width": 0.06906077348066299,
+        "height": 0.020257826887661142
+      },
+      "hit_regions_px": [
+        {
+          "x": 1057,
+          "y": 450,
+          "width": 100,
+          "height": 22
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7299723756906077,
+          "y": 0.4143646408839779,
+          "width": 0.06906077348066299,
+          "height": 0.020257826887661142
+        }
+      ],
+      "anchor_px": {
+        "x": 1009,
+        "y": 482
+      },
+      "anchor": {
+        "x": 0.6968232044198895,
+        "y": 0.4438305709023941
+      },
+      "leader_line_px": [
+        {
+          "x": 1052,
+          "y": 461
+        },
+        {
+          "x": 1037,
+          "y": 461
+        },
+        {
+          "x": 1009,
+          "y": 482
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.7265193370165746,
+          "y": 0.4244935543278085
+        },
+        {
+          "x": 0.7161602209944752,
+          "y": 0.4244935543278085
+        },
+        {
+          "x": 0.6968232044198895,
+          "y": 0.4438305709023941
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Fastener head geometry differs from source.",
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-13",
+      "mpn": "480017F",
+      "printed_label": "480017F",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 177,
+        "y": 388,
+        "width": 119,
+        "height": 22
+      },
+      "label_bounds": {
+        "x": 0.12223756906077347,
+        "y": 0.3572744014732965,
+        "width": 0.08218232044198895,
+        "height": 0.020257826887661142
+      },
+      "hit_regions_px": [
+        {
+          "x": 177,
+          "y": 388,
+          "width": 119,
+          "height": 22
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.12223756906077347,
+          "y": 0.3572744014732965,
+          "width": 0.08218232044198895,
+          "height": 0.020257826887661142
+        }
+      ],
+      "anchor_px": {
+        "x": 339,
+        "y": 429
+      },
+      "anchor": {
+        "x": 0.2341160220994475,
+        "y": 0.39502762430939226
+      },
+      "leader_line_px": [
+        {
+          "x": 300,
+          "y": 401
+        },
+        {
+          "x": 339,
+          "y": 429
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.20718232044198895,
+          "y": 0.3692449355432781
+        },
+        {
+          "x": 0.2341160220994475,
+          "y": 0.39502762430939226
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-14",
+      "mpn": "059084",
+      "printed_label": "059084",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 125,
+        "y": 483,
+        "width": 99,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.08632596685082873,
+        "y": 0.4447513812154696,
+        "width": 0.06837016574585636,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 125,
+          "y": 483,
+          "width": 99,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.08632596685082873,
+          "y": 0.4447513812154696,
+          "width": 0.06837016574585636,
+          "height": 0.019337016574585635
+        }
+      ],
+      "anchor_px": {
+        "x": 277,
+        "y": 578
+      },
+      "anchor": {
+        "x": 0.19129834254143646,
+        "y": 0.5322283609576427
+      },
+      "leader_line_px": [
+        {
+          "x": 227,
+          "y": 494
+        },
+        {
+          "x": 240,
+          "y": 494
+        },
+        {
+          "x": 277,
+          "y": 578
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.15676795580110497,
+          "y": 0.4548802946593002
+        },
+        {
+          "x": 0.16574585635359115,
+          "y": 0.4548802946593002
+        },
+        {
+          "x": 0.19129834254143646,
+          "y": 0.5322283609576427
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-15",
+      "mpn": "402006",
+      "printed_label": "402006",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 1091,
+        "y": 523,
+        "width": 103,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.7534530386740331,
+        "y": 0.48158379373848986,
+        "width": 0.07113259668508287,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 1091,
+          "y": 523,
+          "width": 103,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7534530386740331,
+          "y": 0.48158379373848986,
+          "width": 0.07113259668508287,
+          "height": 0.019337016574585635
+        }
+      ],
+      "anchor_px": {
+        "x": 1031,
+        "y": 618
+      },
+      "anchor": {
+        "x": 0.7120165745856354,
+        "y": 0.569060773480663
+      },
+      "leader_line_px": [
+        {
+          "x": 1085,
+          "y": 534
+        },
+        {
+          "x": 1069,
+          "y": 534
+        },
+        {
+          "x": 1031,
+          "y": 618
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.7493093922651933,
+          "y": 0.49171270718232046
+        },
+        {
+          "x": 0.7382596685082873,
+          "y": 0.49171270718232046
+        },
+        {
+          "x": 0.7120165745856354,
+          "y": 0.569060773480663
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-16",
+      "mpn": "359005",
+      "printed_label": "359005",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 1140,
+        "y": 597,
+        "width": 99,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.787292817679558,
+        "y": 0.5497237569060773,
+        "width": 0.06837016574585636,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 1140,
+          "y": 597,
+          "width": 99,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.787292817679558,
+          "y": 0.5497237569060773,
+          "width": 0.06837016574585636,
+          "height": 0.019337016574585635
+        }
+      ],
+      "anchor_px": {
+        "x": 1106,
+        "y": 635
+      },
+      "anchor": {
+        "x": 0.7638121546961326,
+        "y": 0.5847145488029466
+      },
+      "leader_line_px": [
+        {
+          "x": 1134,
+          "y": 607
+        },
+        {
+          "x": 1122,
+          "y": 607
+        },
+        {
+          "x": 1106,
+          "y": 635
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.7831491712707183,
+          "y": 0.5589318600368324
+        },
+        {
+          "x": 0.7748618784530387,
+          "y": 0.5589318600368324
+        },
+        {
+          "x": 0.7638121546961326,
+          "y": 0.5847145488029466
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-17",
+      "mpn": "489023",
+      "printed_label": "489023",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 112,
+        "y": 749,
+        "width": 100,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.07734806629834254,
+        "y": 0.6896869244935543,
+        "width": 0.06906077348066299,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 112,
+          "y": 749,
+          "width": 100,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.07734806629834254,
+          "y": 0.6896869244935543,
+          "width": 0.06906077348066299,
+          "height": 0.019337016574585635
+        }
+      ],
+      "anchor_px": {
+        "x": 290,
+        "y": 731
+      },
+      "anchor": {
+        "x": 0.20027624309392264,
+        "y": 0.6731123388581952
+      },
+      "leader_line_px": [
+        {
+          "x": 217,
+          "y": 760
+        },
+        {
+          "x": 232,
+          "y": 760
+        },
+        {
+          "x": 290,
+          "y": 731
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.14986187845303867,
+          "y": 0.6998158379373849
+        },
+        {
+          "x": 0.16022099447513813,
+          "y": 0.6998158379373849
+        },
+        {
+          "x": 0.20027624309392264,
+          "y": 0.6731123388581952
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-18",
+      "mpn": "489028",
+      "printed_label": "489028",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 113,
+        "y": 808,
+        "width": 101,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.07803867403314917,
+        "y": 0.7440147329650092,
+        "width": 0.06975138121546962,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 113,
+          "y": 808,
+          "width": 101,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.07803867403314917,
+          "y": 0.7440147329650092,
+          "width": 0.06975138121546962,
+          "height": 0.019337016574585635
+        }
+      ],
+      "anchor_px": {
+        "x": 319,
+        "y": 770
+      },
+      "anchor": {
+        "x": 0.22030386740331492,
+        "y": 0.7090239410681399
+      },
+      "leader_line_px": [
+        {
+          "x": 217,
+          "y": 819
+        },
+        {
+          "x": 231,
+          "y": 819
+        },
+        {
+          "x": 319,
+          "y": 770
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.14986187845303867,
+          "y": 0.7541436464088398
+        },
+        {
+          "x": 0.1595303867403315,
+          "y": 0.7541436464088398
+        },
+        {
+          "x": 0.22030386740331492,
+          "y": 0.7090239410681399
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-19",
+      "mpn": "480026",
+      "printed_label": "480026",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 144,
+        "y": 865,
+        "width": 99,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.09944751381215469,
+        "y": 0.7965009208103131,
+        "width": 0.06837016574585636,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 144,
+          "y": 865,
+          "width": 99,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.09944751381215469,
+          "y": 0.7965009208103131,
+          "width": 0.06837016574585636,
+          "height": 0.019337016574585635
+        }
+      ],
+      "anchor_px": {
+        "x": 360,
+        "y": 787
+      },
+      "anchor": {
+        "x": 0.24861878453038674,
+        "y": 0.7246777163904236
+      },
+      "leader_line_px": [
+        {
+          "x": 248,
+          "y": 874
+        },
+        {
+          "x": 258,
+          "y": 874
+        },
+        {
+          "x": 360,
+          "y": 787
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.1712707182320442,
+          "y": 0.8047882136279927
+        },
+        {
+          "x": 0.1781767955801105,
+          "y": 0.8047882136279927
+        },
+        {
+          "x": 0.24861878453038674,
+          "y": 0.7246777163904236
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-20",
+      "mpn": "484014F",
+      "printed_label": "484014F",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 178,
+        "y": 933,
+        "width": 121,
+        "height": 22
+      },
+      "label_bounds": {
+        "x": 0.12292817679558012,
+        "y": 0.8591160220994475,
+        "width": 0.0835635359116022,
+        "height": 0.020257826887661142
+      },
+      "hit_regions_px": [
+        {
+          "x": 178,
+          "y": 933,
+          "width": 121,
+          "height": 22
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.12292817679558012,
+          "y": 0.8591160220994475,
+          "width": 0.0835635359116022,
+          "height": 0.020257826887661142
+        }
+      ],
+      "anchor_px": {
+        "x": 354,
+        "y": 904
+      },
+      "anchor": {
+        "x": 0.24447513812154695,
+        "y": 0.8324125230202578
+      },
+      "leader_line_px": [
+        {
+          "x": 300,
+          "y": 944
+        },
+        {
+          "x": 354,
+          "y": 904
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.20718232044198895,
+          "y": 0.8692449355432781
+        },
+        {
+          "x": 0.24447513812154695,
+          "y": 0.8324125230202578
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-21",
+      "mpn": "480027",
+      "printed_label": "480027",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 393,
+        "y": 859,
+        "width": 89,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.27140883977900554,
+        "y": 0.7909760589318601,
+        "width": 0.06146408839779006,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 393,
+          "y": 859,
+          "width": 89,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.27140883977900554,
+          "y": 0.7909760589318601,
+          "width": 0.06146408839779006,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 454,
+        "y": 830
+      },
+      "anchor": {
+        "x": 0.31353591160220995,
+        "y": 0.7642725598526704
+      },
+      "leader_line_px": [
+        {
+          "x": 440,
+          "y": 854
+        },
+        {
+          "x": 454,
+          "y": 830
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.30386740331491713,
+          "y": 0.7863720073664825
+        },
+        {
+          "x": 0.31353591160220995,
+          "y": 0.7642725598526704
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-22",
+      "mpn": "489023",
+      "printed_label": "489023",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 435,
+        "y": 941,
+        "width": 98,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.300414364640884,
+        "y": 0.8664825046040515,
+        "width": 0.06767955801104972,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 435,
+          "y": 941,
+          "width": 98,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.300414364640884,
+          "y": 0.8664825046040515,
+          "width": 0.06767955801104972,
+          "height": 0.01841620626151013
+        }
+      ],
+      "anchor_px": {
+        "x": 494,
+        "y": 863
+      },
+      "anchor": {
+        "x": 0.3411602209944751,
+        "y": 0.7946593001841621
+      },
+      "leader_line_px": [
+        {
+          "x": 461,
+          "y": 936
+        },
+        {
+          "x": 494,
+          "y": 863
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.31837016574585636,
+          "y": 0.861878453038674
+        },
+        {
+          "x": 0.3411602209944751,
+          "y": 0.7946593001841621
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-23",
+      "mpn": "489029",
+      "printed_label": "489029",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 551,
+        "y": 966,
+        "width": 99,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.380524861878453,
+        "y": 0.8895027624309392,
+        "width": 0.06837016574585636,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 551,
+          "y": 966,
+          "width": 99,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.380524861878453,
+          "y": 0.8895027624309392,
+          "width": 0.06837016574585636,
+          "height": 0.019337016574585635
+        }
+      ],
+      "anchor_px": {
+        "x": 542,
+        "y": 873
+      },
+      "anchor": {
+        "x": 0.3743093922651934,
+        "y": 0.8038674033149171
+      },
+      "leader_line_px": [
+        {
+          "x": 555,
+          "y": 963
+        },
+        {
+          "x": 548,
+          "y": 957
+        },
+        {
+          "x": 542,
+          "y": 873
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.38328729281767954,
+          "y": 0.8867403314917127
+        },
+        {
+          "x": 0.3784530386740331,
+          "y": 0.8812154696132597
+        },
+        {
+          "x": 0.3743093922651934,
+          "y": 0.8038674033149171
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-24",
+      "mpn": "059037",
+      "printed_label": "059037",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 561,
+        "y": 800,
+        "width": 90,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.38743093922651933,
+        "y": 0.7366482504604052,
+        "width": 0.062154696132596686,
+        "height": 0.022099447513812154
+      },
+      "hit_regions_px": [
+        {
+          "x": 561,
+          "y": 800,
+          "width": 90,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.38743093922651933,
+          "y": 0.7366482504604052,
+          "width": 0.062154696132596686,
+          "height": 0.022099447513812154
+        }
+      ],
+      "anchor_px": {
+        "x": 573,
+        "y": 759
+      },
+      "anchor": {
+        "x": 0.39571823204419887,
+        "y": 0.6988950276243094
+      },
+      "leader_line_px": [
+        {
+          "x": 586,
+          "y": 800
+        },
+        {
+          "x": 573,
+          "y": 759
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.4046961325966851,
+          "y": 0.7366482504604052
+        },
+        {
+          "x": 0.39571823204419887,
+          "y": 0.6988950276243094
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-25",
+      "mpn": "409011",
+      "printed_label": "409011",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 564,
+        "y": 883,
+        "width": 89,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.38950276243093923,
+        "y": 0.8130755064456722,
+        "width": 0.06146408839779006,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 564,
+          "y": 883,
+          "width": 89,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.38950276243093923,
+          "y": 0.8130755064456722,
+          "width": 0.06146408839779006,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 545,
+        "y": 873
+      },
+      "anchor": {
+        "x": 0.3763812154696133,
+        "y": 0.8038674033149171
+      },
+      "leader_line_px": [
+        {
+          "x": 559,
+          "y": 893
+        },
+        {
+          "x": 553,
+          "y": 893
+        },
+        {
+          "x": 545,
+          "y": 873
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.3860497237569061,
+          "y": 0.8222836095764272
+        },
+        {
+          "x": 0.3819060773480663,
+          "y": 0.8222836095764272
+        },
+        {
+          "x": 0.3763812154696133,
+          "y": 0.8038674033149171
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Leader points to roller fastener; source points to separate lower vertical strip.",
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-26",
+      "mpn": "450009F",
+      "printed_label": "450009F",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 726,
+        "y": 852,
+        "width": 104,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.5013812154696132,
+        "y": 0.7845303867403315,
+        "width": 0.0718232044198895,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 726,
+          "y": 852,
+          "width": 104,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5013812154696132,
+          "y": 0.7845303867403315,
+          "width": 0.0718232044198895,
+          "height": 0.017495395948434623
+        }
+      ],
+      "anchor_px": {
+        "x": 699,
+        "y": 811
+      },
+      "anchor": {
+        "x": 0.48273480662983426,
+        "y": 0.7467771639042358
+      },
+      "leader_line_px": [
+        {
+          "x": 723,
+          "y": 863
+        },
+        {
+          "x": 717,
+          "y": 863
+        },
+        {
+          "x": 699,
+          "y": 811
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.4993093922651934,
+          "y": 0.7946593001841621
+        },
+        {
+          "x": 0.4951657458563536,
+          "y": 0.7946593001841621
+        },
+        {
+          "x": 0.48273480662983426,
+          "y": 0.7467771639042358
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Source narrow strip is replaced by an incorrect broad solid plate.",
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    },
+    {
+      "id": "48TT-p1-27",
+      "mpn": "480016F",
+      "printed_label": "480016F",
+      "source_page": 1,
+      "source_quantity_annotation": null,
+      "label_bounds_px": {
+        "x": 703,
+        "y": 1005,
+        "width": 118,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.48549723756906077,
+        "y": 0.925414364640884,
+        "width": 0.08149171270718232,
+        "height": 0.022099447513812154
+      },
+      "hit_regions_px": [
+        {
+          "x": 703,
+          "y": 1005,
+          "width": 118,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.48549723756906077,
+          "y": 0.925414364640884,
+          "width": 0.08149171270718232,
+          "height": 0.022099447513812154
+        }
+      ],
+      "anchor_px": {
+        "x": 800,
+        "y": 972
+      },
+      "anchor": {
+        "x": 0.5524861878453039,
+        "y": 0.8950276243093923
+      },
+      "leader_line_px": [
+        {
+          "x": 777,
+          "y": 1001
+        },
+        {
+          "x": 800,
+          "y": 972
+        }
+      ],
+      "leader_line": [
+        {
+          "x": 0.5366022099447514,
+          "y": 0.921731123388582
+        },
+        {
+          "x": 0.5524861878453039,
+          "y": 0.8950276243093923
+        }
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Lower frame geometry altered by added broad plate.",
+      "verification": "Dark-pixel bounds in manual ROI; leader vertices manually estimated; not manufacturer certified"
+    }
+  ],
+  "missing_source_callouts": [
+    "480007F",
+    "489020"
+  ],
+  "production_approved": false
+}

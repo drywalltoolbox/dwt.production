@@ -1,0 +1,36 @@
+{
+  "model": "76TT",
+  "canonical_record_id": "tapetech-76tt",
+  "source_package_files": [
+    {
+      "path": "76TT\\generated-packages\\76TT-revised-hotspot-package\\76TT-hotspots.json",
+      "sha256": "4861035bd4b0f77a879d2037f4d7535d595797a3798695033ac78d5a051c5c4c",
+      "image": "76TT\\generated-packages\\76TT-revised-hotspot-package\\76TT-page1.webp",
+      "image_sha256": "7339f4d89804725bf9acb8bf8390968a703dc74b8f92241e14bc32d46751752e",
+      "image_dimensions_px": [
+        1752,
+        897
+      ],
+      "declared_dimensions_px": [
+        1752,
+        897
+      ],
+      "dimensions_match": true,
+      "candidate_qa": "review candidate; geometry or mapping is not certified",
+      "candidate_status": null,
+      "production_approved_field": null,
+      "source_pages": [
+        1
+      ]
+    }
+  ],
+  "converted_callout_occurrences": 38,
+  "converted_hotspots": 38,
+  "unresolved_occurrences": [],
+  "schema_valid": true,
+  "schema_errors": [],
+  "qa_disposition": "staging conversion only; preserve candidate-level QA and complete source/legend/leader verification before production use",
+  "user_asserted_approval": true,
+  "independent_production_approval_verified": false,
+  "production_files_modified": false
+}

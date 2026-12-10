@@ -1,0 +1,23 @@
+{
+  "status": "inspection_only",
+  "source_scope": "45TT revision E page 1, supplied manufacturer image",
+  "source_callouts": 20,
+  "mapped_callouts": 20,
+  "distinct_mpns": 19,
+  "missing_mpns": [],
+  "invented_mpns": [],
+  "repeated_mpn": "409013",
+  "bounds_check": true,
+  "lossless_webp_pixel_equality": true,
+  "source_geometry_approved": false,
+  "issues": {
+    "059057": "Source shows a slotted screw head; rendering resembles an open ring.",
+    "402006": "Source depicts a rounded cup-like component with visible rear opening; rendering is a through-ring. Exact geometry unverified.",
+    "409011": "Source shows a separate slender strip; rendering appears joined to lower frame by added solid crossbar.",
+    "409013": "Fastener shape and placement not identical to source; confirm both occurrences.",
+    "359005": "Head shape differs from source slotted screw depiction.",
+    "450018": "Lower frame contains an apparent added solid crossbar where source shows dashed alignment guide."
+  },
+  "endpoint_method": "manual visual estimation",
+  "browser_runtime": "passed: Chromium HTML content test; 20 keyboard selections, pointer selection, duplicate search, inspection, zoom, fit; no page errors. Direct file URL blocked by environment."
+}

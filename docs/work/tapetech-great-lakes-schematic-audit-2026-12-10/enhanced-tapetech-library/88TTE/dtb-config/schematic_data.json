@@ -1,0 +1,1134 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-88tte",
+    "title": "TapeTech 88TTE Schematic",
+    "description": "DTB v2 staging conversion of preserved schematic package data. Callout geometry and part mapping remain subject to package QA and source reconciliation.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-1.png",
+          "natural_width": 1536,
+          "natural_height": 1024
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "889062",
+      "display_id": "889062",
+      "name": "2X 889062\nLOCTITE 243",
+      "sku": "889062",
+      "quantity": 2,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "191006",
+      "display_id": "191006",
+      "name": "Part (191006)",
+      "sku": "191006",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "191001",
+      "display_id": "191001",
+      "name": "Part (191001)",
+      "sku": "191001",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "219080",
+      "display_id": "219080",
+      "name": "Part (219080)",
+      "sku": "219080",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "059018",
+      "display_id": "059018",
+      "name": "Part (059018)",
+      "sku": "059018",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "191007",
+      "display_id": "191007",
+      "name": "Part (191007)",
+      "sku": "191007",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "880038",
+      "display_id": "880038",
+      "name": "Part (880038)",
+      "sku": "880038",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "889027",
+      "display_id": "889027",
+      "name": "Part (889027)",
+      "sku": "889027",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "880006F",
+      "display_id": "880006F",
+      "name": "Part (880006F)",
+      "sku": "880006F",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "880028",
+      "display_id": "880028",
+      "name": "Part (880028)",
+      "sku": "880028",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "059127",
+      "display_id": "059127",
+      "name": "2X 059127\nLOCTITE 243",
+      "sku": "059127",
+      "quantity": 2,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "882002",
+      "display_id": "882002",
+      "name": "Part (882002)",
+      "sku": "882002",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "889035",
+      "display_id": "889035",
+      "name": "4X 889035\nLOCTITE 243",
+      "sku": "889035",
+      "quantity": 4,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "882039",
+      "display_id": "882039",
+      "name": "Part (882039)",
+      "sku": "882039",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "196003",
+      "display_id": "196003",
+      "name": "Part (196003)",
+      "sku": "196003",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "190002",
+      "display_id": "190002",
+      "name": "190002",
+      "sku": "190002",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "199011",
+      "display_id": "199011",
+      "name": "Part (199011)",
+      "sku": "199011",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "199010",
+      "display_id": "199010",
+      "name": "Part (199010)",
+      "sku": "199010",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "811018",
+      "display_id": "811018",
+      "name": "Part (811018)",
+      "sku": "811018",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "882001G",
+      "display_id": "882001G",
+      "name": "Part (882001G)",
+      "sku": "882001G",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "880042",
+      "display_id": "880042",
+      "name": "Part (880042)",
+      "sku": "880042",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "190034",
+      "display_id": "190034",
+      "name": "190034",
+      "sku": "190034",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "819038",
+      "display_id": "819038",
+      "name": "819038",
+      "sku": "819038",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "889055",
+      "display_id": "889055",
+      "name": "2X 889055",
+      "sku": "889055",
+      "quantity": 2,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "190036",
+      "display_id": "190036",
+      "name": "190036",
+      "sku": "190036",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "190033",
+      "display_id": "190033",
+      "name": "190033",
+      "sku": "190033",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "889016",
+      "display_id": "889016",
+      "name": "889016",
+      "sku": "889016",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "882016",
+      "display_id": "882016",
+      "name": "882016",
+      "sku": "882016",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "889015",
+      "display_id": "889015",
+      "name": "889015\nLOCTITE 243",
+      "sku": "889015",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "880004",
+      "display_id": "880004",
+      "name": "880004",
+      "sku": "880004",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "881005",
+      "display_id": "881005",
+      "name": "881005",
+      "sku": "881005",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "059037",
+      "display_id": "059037",
+      "name": "2X 059037\nLOCTITE 243",
+      "sku": "059037",
+      "quantity": 2,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "889057",
+      "display_id": "889057",
+      "name": "889057",
+      "sku": "889057",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "499023",
+      "display_id": "499023",
+      "name": "499023",
+      "sku": "499023",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "883014",
+      "display_id": "883014",
+      "name": "883014",
+      "sku": "883014",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "882013",
+      "display_id": "882013",
+      "name": "882013",
+      "sku": "882013",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "883011",
+      "display_id": "883011",
+      "name": "883011",
+      "sku": "883011",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "889017",
+      "display_id": "889017",
+      "name": "889017",
+      "sku": "889017",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "880053",
+      "display_id": "880053",
+      "name": "880053",
+      "sku": "880053",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "883003",
+      "display_id": "883003",
+      "name": "883003",
+      "sku": "883003",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C001",
+      "part_ref": "889062",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 256.0,
+        "y_px": 90.0,
+        "width_px": 113.0,
+        "height_px": 38.0
+      },
+      "normalized": {
+        "x_pct": 16.666666666666664,
+        "y_pct": 8.7890625,
+        "width_pct": 7.356770833333333,
+        "height_pct": 3.7109375
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C002",
+      "part_ref": "191006",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 255.0,
+        "y_px": 155.0,
+        "width_px": 67.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 16.6015625,
+        "y_pct": 15.13671875,
+        "width_pct": 4.361979166666666,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C003",
+      "part_ref": "191001",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 253.0,
+        "y_px": 181.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 16.471354166666664,
+        "y_pct": 17.67578125,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C004",
+      "part_ref": "219080",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 427.0,
+        "y_px": 155.0,
+        "width_px": 68.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 27.799479166666668,
+        "y_pct": 15.13671875,
+        "width_pct": 4.427083333333334,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C005",
+      "part_ref": "059018",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 427.0,
+        "y_px": 179.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 27.799479166666668,
+        "y_pct": 17.48046875,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C006",
+      "part_ref": "191007",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 429.0,
+        "y_px": 202.0,
+        "width_px": 65.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 27.9296875,
+        "y_pct": 19.7265625,
+        "width_pct": 4.231770833333334,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C007",
+      "part_ref": "880038",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 727.0,
+        "y_px": 198.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 47.33072916666667,
+        "y_pct": 19.3359375,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C008",
+      "part_ref": "889027",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 549.0,
+        "y_px": 265.0,
+        "width_px": 67.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 35.7421875,
+        "y_pct": 25.87890625,
+        "width_pct": 4.361979166666666,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C009",
+      "part_ref": "880006F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 549.0,
+        "y_px": 289.0,
+        "width_px": 78.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 35.7421875,
+        "y_pct": 28.22265625,
+        "width_pct": 5.078125,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C010",
+      "part_ref": "880028",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 358.0,
+        "y_px": 344.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 23.307291666666664,
+        "y_pct": 33.59375,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C011",
+      "part_ref": "059127",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 326.0,
+        "y_px": 365.0,
+        "width_px": 107.0,
+        "height_px": 34.0
+      },
+      "normalized": {
+        "x_pct": 21.223958333333336,
+        "y_pct": 35.64453125,
+        "width_pct": 6.966145833333333,
+        "height_pct": 3.3203125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C012",
+      "part_ref": "882002",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 907.0,
+        "y_px": 323.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 59.049479166666664,
+        "y_pct": 31.54296875,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C013",
+      "part_ref": "889035",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 657.0,
+        "y_px": 399.0,
+        "width_px": 183.0,
+        "height_px": 55.0
+      },
+      "normalized": {
+        "x_pct": 42.7734375,
+        "y_pct": 38.96484375,
+        "width_pct": 11.9140625,
+        "height_pct": 5.37109375
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C014",
+      "part_ref": "889035",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 543.0,
+        "y_px": 450.0,
+        "width_px": 105.0,
+        "height_px": 35.0
+      },
+      "normalized": {
+        "x_pct": 35.3515625,
+        "y_pct": 43.9453125,
+        "width_pct": 6.8359375,
+        "height_pct": 3.41796875
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C015",
+      "part_ref": "882039",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 524.0,
+        "y_px": 492.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 34.11458333333333,
+        "y_pct": 48.046875,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C016",
+      "part_ref": "196003",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 349.0,
+        "y_px": 494.0,
+        "width_px": 67.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 22.721354166666664,
+        "y_pct": 48.2421875,
+        "width_pct": 4.361979166666666,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C017",
+      "part_ref": "190002",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 349.0,
+        "y_px": 520.0,
+        "width_px": 67.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 22.721354166666664,
+        "y_pct": 50.78125,
+        "width_pct": 4.361979166666666,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C018",
+      "part_ref": "199011",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 349.0,
+        "y_px": 546.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 22.721354166666664,
+        "y_pct": 53.3203125,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C019",
+      "part_ref": "199010",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 349.0,
+        "y_px": 571.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 22.721354166666664,
+        "y_pct": 55.76171875,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C020",
+      "part_ref": "811018",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 349.0,
+        "y_px": 596.0,
+        "width_px": 67.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 22.721354166666664,
+        "y_pct": 58.203125,
+        "width_pct": 4.361979166666666,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C021",
+      "part_ref": "882001G",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1086.0,
+        "y_px": 466.0,
+        "width_px": 82.0,
+        "height_px": 19.0
+      },
+      "normalized": {
+        "x_pct": 70.703125,
+        "y_pct": 45.5078125,
+        "width_pct": 5.338541666666666,
+        "height_pct": 1.85546875
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C022",
+      "part_ref": "889035",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 784.0,
+        "y_px": 571.0,
+        "width_px": 112.0,
+        "height_px": 38.0
+      },
+      "normalized": {
+        "x_pct": 51.041666666666664,
+        "y_pct": 55.76171875,
+        "width_pct": 7.291666666666667,
+        "height_pct": 3.7109375
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P01-C023",
+      "part_ref": "880042",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 655.0,
+        "y_px": 619.0,
+        "width_px": 70.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 42.64322916666667,
+        "y_pct": 60.44921875,
+        "width_pct": 4.557291666666666,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C001",
+      "part_ref": "190034",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 160.0,
+        "y_px": 705.0,
+        "width_px": 61.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 10.416666666666668,
+        "y_pct": 68.84765625,
+        "width_pct": 3.9713541666666665,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C002",
+      "part_ref": "819038",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 160.0,
+        "y_px": 724.0,
+        "width_px": 61.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 10.416666666666668,
+        "y_pct": 70.703125,
+        "width_pct": 3.9713541666666665,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C003",
+      "part_ref": "889055",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 301.0,
+        "y_px": 668.0,
+        "width_px": 87.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 19.596354166666664,
+        "y_pct": 65.234375,
+        "width_pct": 5.6640625,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C004",
+      "part_ref": "190036",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 321.0,
+        "y_px": 696.0,
+        "width_px": 61.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 20.8984375,
+        "y_pct": 67.96875,
+        "width_pct": 3.9713541666666665,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C005",
+      "part_ref": "190033",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 321.0,
+        "y_px": 723.0,
+        "width_px": 61.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 20.8984375,
+        "y_pct": 70.60546875,
+        "width_pct": 3.9713541666666665,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C006",
+      "part_ref": "880006F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 160.0,
+        "y_px": 850.0,
+        "width_px": 72.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 10.416666666666668,
+        "y_pct": 83.0078125,
+        "width_pct": 4.6875,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C007",
+      "part_ref": "889016",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 527.0,
+        "y_px": 843.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 34.30989583333333,
+        "y_pct": 82.32421875,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C008",
+      "part_ref": "882016",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 119.0,
+        "y_px": 930.0,
+        "width_px": 64.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 7.747395833333333,
+        "y_pct": 90.8203125,
+        "width_pct": 4.166666666666666,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C009",
+      "part_ref": "889015",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 165.0,
+        "y_px": 965.0,
+        "width_px": 105.0,
+        "height_px": 36.0
+      },
+      "normalized": {
+        "x_pct": 10.7421875,
+        "y_pct": 94.23828125,
+        "width_pct": 6.8359375,
+        "height_pct": 3.515625
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C010",
+      "part_ref": "880004",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 409.0,
+        "y_px": 938.0,
+        "width_px": 64.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 26.627604166666668,
+        "y_pct": 91.6015625,
+        "width_pct": 4.166666666666666,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C011",
+      "part_ref": "881005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 520.0,
+        "y_px": 939.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 33.85416666666667,
+        "y_pct": 91.69921875,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C012",
+      "part_ref": "059037",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 870.0,
+        "y_px": 689.0,
+        "width_px": 105.0,
+        "height_px": 34.0
+      },
+      "normalized": {
+        "x_pct": 56.640625,
+        "y_pct": 67.28515625,
+        "width_pct": 6.8359375,
+        "height_pct": 3.3203125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C013",
+      "part_ref": "889057",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1187.0,
+        "y_px": 663.0,
+        "width_px": 62.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 77.27864583333334,
+        "y_pct": 64.74609375,
+        "width_pct": 4.036458333333334,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C014",
+      "part_ref": "499023",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1187.0,
+        "y_px": 691.0,
+        "width_px": 62.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 77.27864583333334,
+        "y_pct": 67.48046875,
+        "width_pct": 4.036458333333334,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C015",
+      "part_ref": "883014",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1187.0,
+        "y_px": 718.0,
+        "width_px": 62.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 77.27864583333334,
+        "y_pct": 70.1171875,
+        "width_pct": 4.036458333333334,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C016",
+      "part_ref": "882013",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1187.0,
+        "y_px": 742.0,
+        "width_px": 62.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 77.27864583333334,
+        "y_pct": 72.4609375,
+        "width_pct": 4.036458333333334,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C017",
+      "part_ref": "883011",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 899.0,
+        "y_px": 759.0,
+        "width_px": 62.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 58.528645833333336,
+        "y_pct": 74.12109375,
+        "width_pct": 4.036458333333334,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C018",
+      "part_ref": "889017",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 937.0,
+        "y_px": 922.0,
+        "width_px": 62.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 61.002604166666664,
+        "y_pct": 90.0390625,
+        "width_pct": 4.036458333333334,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C019",
+      "part_ref": "880053",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 940.0,
+        "y_px": 982.0,
+        "width_px": 64.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 61.197916666666664,
+        "y_pct": 95.8984375,
+        "width_pct": 4.166666666666666,
+        "height_pct": 1.7578125
+      }
+    },
+    {
+      "hotspot_id": "88TTE-1-88TTE-P02-C020",
+      "part_ref": "883003",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1165.0,
+        "y_px": 974.0,
+        "width_px": 65.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 75.84635416666666,
+        "y_pct": 95.1171875,
+        "width_pct": 4.231770833333334,
+        "height_pct": 1.7578125
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

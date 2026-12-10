@@ -1,0 +1,386 @@
+{
+  "drawing_id": "88TTE",
+  "source_file": "tapetech_88tte_source-page-002(1).webp",
+  "source_dimensions": {
+    "width_px": 2048,
+    "height_px": 1325
+  },
+  "model_or_tool": "88TTE",
+  "revision": "H",
+  "callouts": [
+    {
+      "occurrence_id": "P02-C001",
+      "printed_text": "190034",
+      "part_identifier": "190034",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.10567515,
+        0.20866935
+      ],
+      "leader_tip_xy": [
+        0.12133072,
+        0.32358871
+      ],
+      "target_description": "rod-end connection",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C002",
+      "printed_text": "819038",
+      "part_identifier": "819038",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.10502283,
+        0.22983871
+      ],
+      "leader_tip_xy": [
+        0.12524462,
+        0.33165323
+      ],
+      "target_description": "rod-end feature",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C003",
+      "printed_text": "2X 889055",
+      "part_identifier": "889055",
+      "quantity_text": "2X",
+      "leader_origin_xy": [
+        0.21330724,
+        0.17137097
+      ],
+      "leader_tip_xy": [
+        0.13046314,
+        0.29334677
+      ],
+      "target_description": "washer",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C004",
+      "printed_text": "190036",
+      "part_identifier": "190036",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.21461187,
+        0.20362903
+      ],
+      "leader_tip_xy": [
+        0.14742335,
+        0.31552419
+      ],
+      "target_description": "cross link",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C005",
+      "printed_text": "190033",
+      "part_identifier": "190033",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.21461187,
+        0.24193548
+      ],
+      "leader_tip_xy": [
+        0.18199609,
+        0.30745968
+      ],
+      "target_description": "small cylindrical end",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C006",
+      "printed_text": "880006F",
+      "part_identifier": "880006F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.10241357,
+        0.39012097
+      ],
+      "leader_tip_xy": [
+        0.09784736,
+        0.36290323
+      ],
+      "target_description": "rod-end blue connector",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C007",
+      "printed_text": "889016",
+      "part_identifier": "889016",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.36399217,
+        0.44758065
+      ],
+      "leader_tip_xy": [
+        0.40443575,
+        0.30846774
+      ],
+      "target_description": "detached pin",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C008",
+      "printed_text": "882016",
+      "part_identifier": "882016",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.13307241,
+        0.61391129
+      ],
+      "leader_tip_xy": [
+        0.1285062,
+        0.52116935
+      ],
+      "target_description": "black sleeve",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C009",
+      "printed_text": "889015\nLOCTITE 243",
+      "part_identifier": "889015",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.15720809,
+        0.65625
+      ],
+      "leader_tip_xy": [
+        0.17286367,
+        0.58669355
+      ],
+      "target_description": "lower pin",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C010",
+      "printed_text": "880004",
+      "part_identifier": "880004",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.24918461,
+        0.56451613
+      ],
+      "leader_tip_xy": [
+        0.20613177,
+        0.45564516
+      ],
+      "target_description": "silver cylinder",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C011",
+      "printed_text": "881005",
+      "part_identifier": "881005",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.33333333,
+        0.56451613
+      ],
+      "leader_tip_xy": [
+        0.28375734,
+        0.46975806
+      ],
+      "target_description": "forked handle",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C012",
+      "printed_text": "2X 059037\nLOCTITE 243",
+      "part_identifier": "059037",
+      "quantity_text": "2X",
+      "leader_origin_xy": [
+        0.61709067,
+        0.23891129
+      ],
+      "leader_tip_xy": [
+        0.67710372,
+        0.375
+      ],
+      "target_description": "two fasteners",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C013",
+      "printed_text": "889057",
+      "part_identifier": "889057",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.77364644,
+        0.16532258
+      ],
+      "leader_tip_xy": [
+        0.7136334,
+        0.2983871
+      ],
+      "target_description": "vertical pin",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C014",
+      "printed_text": "499023",
+      "part_identifier": "499023",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.77429876,
+        0.20362903
+      ],
+      "leader_tip_xy": [
+        0.73059361,
+        0.33266129
+      ],
+      "target_description": "small fastener",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C015",
+      "printed_text": "883014",
+      "part_identifier": "883014",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.80952381,
+        0.23891129
+      ],
+      "leader_tip_xy": [
+        0.85714286,
+        0.32056452
+      ],
+      "target_description": "detached rectangular block",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C016",
+      "printed_text": "882013",
+      "part_identifier": "882013",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.80887149,
+        0.27520161
+      ],
+      "leader_tip_xy": [
+        0.79843444,
+        0.39112903
+      ],
+      "target_description": "teal cylindrical part",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C017",
+      "printed_text": "883011",
+      "part_identifier": "883011",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.60143509,
+        0.31754032
+      ],
+      "leader_tip_xy": [
+        0.6803653,
+        0.42237903
+      ],
+      "target_description": "long slotted plate",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C018",
+      "printed_text": "889017",
+      "part_identifier": "889017",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.62296151,
+        0.56350806
+      ],
+      "leader_tip_xy": [
+        0.68493151,
+        0.49092742
+      ],
+      "target_description": "coil spring",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C019",
+      "printed_text": "880053",
+      "part_identifier": "880053",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.61709067,
+        0.66229839
+      ],
+      "leader_tip_xy": [
+        0.67710372,
+        0.59677419
+      ],
+      "target_description": "small rectangular plate",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P02-C020",
+      "printed_text": "883003",
+      "part_identifier": "883003",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.80234834,
+        0.66229839
+      ],
+      "leader_tip_xy": [
+        0.85779517,
+        0.49596774
+      ],
+      "target_description": "large cylindrical housing",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    }
+  ],
+  "notes": [
+    {
+      "printed_text": "DETAIL A / SCALE 3 : 4; DETAIL B / SCALE 3 : 4",
+      "location": "detail captions",
+      "verification_status": "verified"
+    }
+  ],
+  "verification_summary": {
+    "source_occurrence_count": 20,
+    "ledger_occurrence_count": 20,
+    "verified_count": 0,
+    "unresolved_count": 20,
+    "conflict_count": 0
+  }
+}

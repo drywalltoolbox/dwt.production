@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {
+      "filename": "tapetech_88tte_source-page-001(1).webp",
+      "sha256": "aa76d94dbaffb710a9d9e4f0f3134fec38d8e0613ab55f26f19a5fdeba080cff",
+      "width_px": 2048,
+      "height_px": 1325
+    },
+    {
+      "filename": "tapetech_88tte_source-page-002(1).webp",
+      "sha256": "52bb5ac6194c6eb2044a3d60cc1151b5e958b6065998283d08399a78988f86f6",
+      "width_px": 2048,
+      "height_px": 1325
+    }
+  ],
+  "revision": "H",
+  "layout": "two source pages consolidated; detail scale text retained but physical scale not guaranteed"
+}

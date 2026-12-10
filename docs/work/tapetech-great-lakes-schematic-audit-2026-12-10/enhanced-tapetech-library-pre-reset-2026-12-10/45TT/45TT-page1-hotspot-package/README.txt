@@ -1,0 +1,1 @@
+TapeTech 45TT, page 1 of 2, revision E. Inspection package only. Open HTML offline. All 20 printed callouts mapped; 19 distinct MPNs. Blue boxes are pixel-derived label bounds, red circles are estimated leader endpoints. Original source included. See validation JSON for discrepancies. No live product links or production approval.

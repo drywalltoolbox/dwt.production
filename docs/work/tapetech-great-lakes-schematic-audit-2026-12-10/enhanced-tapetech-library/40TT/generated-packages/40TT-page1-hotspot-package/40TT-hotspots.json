@@ -1,0 +1,1301 @@
+{
+  "model": "40TT",
+  "source_page": 1,
+  "imageWidth": 1426,
+  "imageHeight": 1103,
+  "coordinateSystem": "top-left native pixels and normalized fractions",
+  "imageSha256": "3fce5084c256c6b376ddef2234f61cf9c3b459881d2597fa24a376700d643a92",
+  "webpSha256": "d3b02b7b085bb62e121407b94e0b35662320d1dc85d3e577aaffc72dcd6f6cb6",
+  "hotspots": [
+    {
+      "id": "40TT-p1-01",
+      "mpn": "059091",
+      "printed_label": "059091",
+      "description": "Upper screw",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 574,
+        "y": 62,
+        "width": 98,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.40252454417952316,
+        "y": 0.056210335448776065,
+        "width": 0.06872370266479663,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 574,
+          "y": 62,
+          "width": 98,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.40252454417952316,
+          "y": 0.056210335448776065,
+          "width": 0.06872370266479663,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 450,
+        "y": 51
+      },
+      "anchor": {
+        "x": 0.3155680224403927,
+        "y": 0.04623753399818677
+      },
+      "leader_line_px": [
+        [
+          568,
+          75
+        ],
+        [
+          554,
+          75
+        ],
+        [
+          450,
+          51
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-02",
+      "mpn": "402002F",
+      "printed_label": "402002F",
+      "description": "Upper plate",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 574,
+        "y": 124,
+        "width": 120,
+        "height": 23
+      },
+      "label_bounds": {
+        "x": 0.40252454417952316,
+        "y": 0.11242067089755213,
+        "width": 0.08415147265077139,
+        "height": 0.02085222121486854
+      },
+      "hit_regions_px": [
+        {
+          "x": 574,
+          "y": 124,
+          "width": 120,
+          "height": 23
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.40252454417952316,
+          "y": 0.11242067089755213,
+          "width": 0.08415147265077139,
+          "height": 0.02085222121486854
+        }
+      ],
+      "anchor_px": {
+        "x": 496,
+        "y": 130
+      },
+      "anchor": {
+        "x": 0.34782608695652173,
+        "y": 0.11786038077969176
+      },
+      "leader_line_px": [
+        [
+          568,
+          134
+        ],
+        [
+          556,
+          134
+        ],
+        [
+          496,
+          130
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-03",
+      "mpn": "409021",
+      "printed_label": "409021",
+      "description": "Spring",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 574,
+        "y": 188,
+        "width": 101,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.40252454417952316,
+        "y": 0.17044424297370808,
+        "width": 0.07082748948106592,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 574,
+          "y": 188,
+          "width": 101,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.40252454417952316,
+          "y": 0.17044424297370808,
+          "width": 0.07082748948106592,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 475,
+        "y": 210
+      },
+      "anchor": {
+        "x": 0.3330995792426367,
+        "y": 0.19038984587488667
+      },
+      "leader_line_px": [
+        [
+          568,
+          200
+        ],
+        [
+          553,
+          200
+        ],
+        [
+          475,
+          210
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-04",
+      "mpn": "400023F",
+      "printed_label": "400023F",
+      "description": "Slotted frame",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 574,
+        "y": 270,
+        "width": 122,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.40252454417952316,
+        "y": 0.24478694469628287,
+        "width": 0.08555399719495091,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 574,
+          "y": 270,
+          "width": 122,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.40252454417952316,
+          "y": 0.24478694469628287,
+          "width": 0.08555399719495091,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 493,
+        "y": 308
+      },
+      "anchor": {
+        "x": 0.34572230014025246,
+        "y": 0.27923844061650044
+      },
+      "leader_line_px": [
+        [
+          568,
+          282
+        ],
+        [
+          554,
+          282
+        ],
+        [
+          493,
+          308
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-05",
+      "mpn": "402017F",
+      "printed_label": "402017F",
+      "description": "Upper insert",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 148,
+        "y": 284,
+        "width": 123,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.10378681626928471,
+        "y": 0.257479601087942,
+        "width": 0.08625525946704067,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 148,
+          "y": 284,
+          "width": 123,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.10378681626928471,
+          "y": 0.257479601087942,
+          "width": 0.08625525946704067,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 316,
+        "y": 343
+      },
+      "anchor": {
+        "x": 0.22159887798036465,
+        "y": 0.3109700815956482
+      },
+      "leader_line_px": [
+        [
+          277,
+          296
+        ],
+        [
+          316,
+          343
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-06",
+      "mpn": "406001",
+      "printed_label": "406001",
+      "description": "Main housing in source; artwork points to fastener",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 147,
+        "y": 409,
+        "width": 102,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.10308555399719495,
+        "y": 0.37080689029918407,
+        "width": 0.07152875175315568,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 147,
+          "y": 409,
+          "width": 102,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.10308555399719495,
+          "y": 0.37080689029918407,
+          "width": 0.07152875175315568,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 267,
+        "y": 489
+      },
+      "anchor": {
+        "x": 0.18723702664796635,
+        "y": 0.443336355394379
+      },
+      "leader_line_px": [
+        [
+          226,
+          440
+        ],
+        [
+          267,
+          489
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Incorrect leader association: source points to main housing.",
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-07",
+      "mpn": "059084",
+      "printed_label": "059084",
+      "description": "Fastener pair",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 131,
+        "y": 533,
+        "width": 102,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.09186535764375876,
+        "y": 0.48322756119673616,
+        "width": 0.07152875175315568,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 131,
+          "y": 533,
+          "width": 102,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.09186535764375876,
+          "y": 0.48322756119673616,
+          "width": 0.07152875175315568,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 262,
+        "y": 512
+      },
+      "anchor": {
+        "x": 0.18373071528751753,
+        "y": 0.4641885766092475
+      },
+      "leader_line_px": [
+        [
+          235,
+          544
+        ],
+        [
+          262,
+          512
+        ]
+      ],
+      "additional_anchors_px": [
+        {
+          "x": 262,
+          "y": 592
+        }
+      ],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-08",
+      "mpn": "404014F",
+      "printed_label": "404014F",
+      "description": "Lower insert",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 126,
+        "y": 665,
+        "width": 118,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.08835904628330996,
+        "y": 0.6029011786038078,
+        "width": 0.08274894810659186,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 126,
+          "y": 665,
+          "width": 118,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.08835904628330996,
+          "y": 0.6029011786038078,
+          "width": 0.08274894810659186,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 284,
+        "y": 734
+      },
+      "anchor": {
+        "x": 0.19915848527349228,
+        "y": 0.6654578422484134
+      },
+      "leader_line_px": [
+        [
+          242,
+          696
+        ],
+        [
+          284,
+          734
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-09",
+      "mpn": "400009F",
+      "printed_label": "400009F",
+      "description": "Upper strip",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 850,
+        "y": 269,
+        "width": 123,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.5960729312762973,
+        "y": 0.24388032638259294,
+        "width": 0.08625525946704067,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 850,
+          "y": 269,
+          "width": 123,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5960729312762973,
+          "y": 0.24388032638259294,
+          "width": 0.08625525946704067,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 877,
+        "y": 342
+      },
+      "anchor": {
+        "x": 0.615007012622721,
+        "y": 0.3100634632819583
+      },
+      "leader_line_px": [
+        [
+          895,
+          298
+        ],
+        [
+          877,
+          342
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-10",
+      "mpn": "409011",
+      "printed_label": "409011",
+      "description": "Upper rod in source; artwork points to screw",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 1092,
+        "y": 342,
+        "width": 100,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.7657784011220197,
+        "y": 0.3100634632819583,
+        "width": 0.07012622720897616,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 1092,
+          "y": 342,
+          "width": 100,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7657784011220197,
+          "y": 0.3100634632819583,
+          "width": 0.07012622720897616,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 1042,
+        "y": 384
+      },
+      "anchor": {
+        "x": 0.7307152875175316,
+        "y": 0.34814143245693563
+      },
+      "leader_line_px": [
+        [
+          1086,
+          354
+        ],
+        [
+          1075,
+          354
+        ],
+        [
+          1042,
+          384
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Upper occurrence incorrectly points to screw rather than rod.",
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-11",
+      "mpn": "409013",
+      "printed_label": "409013",
+      "description": "Upper frame hardware; association differs from source",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 1126,
+        "y": 451,
+        "width": 105,
+        "height": 25
+      },
+      "label_bounds": {
+        "x": 0.7896213183730715,
+        "y": 0.40888485947416137,
+        "width": 0.07363253856942496,
+        "height": 0.022665457842248413
+      },
+      "hit_regions_px": [
+        {
+          "x": 1126,
+          "y": 451,
+          "width": 105,
+          "height": 25
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7896213183730715,
+          "y": 0.40888485947416137,
+          "width": 0.07363253856942496,
+          "height": 0.022665457842248413
+        }
+      ],
+      "anchor_px": {
+        "x": 1059,
+        "y": 504
+      },
+      "anchor": {
+        "x": 0.7426367461430575,
+        "y": 0.45693563009972804
+      },
+      "leader_line_px": [
+        [
+          1122,
+          464
+        ],
+        [
+          1106,
+          464
+        ],
+        [
+          1059,
+          504
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Upper leader and hardware placement differ from source.",
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-12",
+      "mpn": "402019",
+      "printed_label": "402019",
+      "description": "Upper bracket",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 1111,
+        "y": 550,
+        "width": 107,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.7791023842917251,
+        "y": 0.4986400725294651,
+        "width": 0.07503506311360449,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 1111,
+          "y": 550,
+          "width": 107,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7791023842917251,
+          "y": 0.4986400725294651,
+          "width": 0.07503506311360449,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 1064,
+        "y": 594
+      },
+      "anchor": {
+        "x": 0.7461430575035063,
+        "y": 0.5385312783318223
+      },
+      "leader_line_px": [
+        [
+          1106,
+          563
+        ],
+        [
+          1092,
+          563
+        ],
+        [
+          1064,
+          594
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-13",
+      "mpn": "059057",
+      "printed_label": "059057",
+      "description": "Upper lower-end screw; artwork shape differs",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 1125,
+        "y": 671,
+        "width": 103,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.7889200561009818,
+        "y": 0.6083408884859474,
+        "width": 0.07223001402524544,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 1125,
+          "y": 671,
+          "width": 103,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7889200561009818,
+          "y": 0.6083408884859474,
+          "width": 0.07223001402524544,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 1071,
+        "y": 675
+      },
+      "anchor": {
+        "x": 0.7510518934081346,
+        "y": 0.6119673617407072
+      },
+      "leader_line_px": [
+        [
+          1117,
+          683
+        ],
+        [
+          1071,
+          675
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Screw geometry appears altered.",
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-14",
+      "mpn": "400015",
+      "printed_label": "400015",
+      "description": "Upper curved frame",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 1047,
+        "y": 736,
+        "width": 105,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.7342215988779803,
+        "y": 0.6672710788757933,
+        "width": 0.07363253856942496,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 1047,
+          "y": 736,
+          "width": 105,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7342215988779803,
+          "y": 0.6672710788757933,
+          "width": 0.07363253856942496,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 960,
+        "y": 693
+      },
+      "anchor": {
+        "x": 0.6732117812061711,
+        "y": 0.628286491387126
+      },
+      "leader_line_px": [
+        [
+          1040,
+          747
+        ],
+        [
+          1023,
+          747
+        ],
+        [
+          960,
+          693
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-15",
+      "mpn": "400005",
+      "printed_label": "400005",
+      "description": "Curved spring-like strip",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 644,
+        "y": 425,
+        "width": 102,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.45161290322580644,
+        "y": 0.38531278331822305,
+        "width": 0.07152875175315568,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 644,
+          "y": 425,
+          "width": 102,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.45161290322580644,
+          "y": 0.38531278331822305,
+          "width": 0.07152875175315568,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 740,
+        "y": 558
+      },
+      "anchor": {
+        "x": 0.5189340813464236,
+        "y": 0.5058930190389845
+      },
+      "leader_line_px": [
+        [
+          697,
+          456
+        ],
+        [
+          740,
+          558
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-16",
+      "mpn": "359005",
+      "printed_label": "359005",
+      "description": "Lower circular component screw",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 708,
+        "y": 718,
+        "width": 100,
+        "height": 23
+      },
+      "label_bounds": {
+        "x": 0.4964936886395512,
+        "y": 0.6509519492293744,
+        "width": 0.07012622720897616,
+        "height": 0.02085222121486854
+      },
+      "hit_regions_px": [
+        {
+          "x": 708,
+          "y": 718,
+          "width": 100,
+          "height": 23
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.4964936886395512,
+          "y": 0.6509519492293744,
+          "width": 0.07012622720897616,
+          "height": 0.02085222121486854
+        }
+      ],
+      "anchor_px": {
+        "x": 664,
+        "y": 720
+      },
+      "anchor": {
+        "x": 0.46563814866760167,
+        "y": 0.6527651858567544
+      },
+      "leader_line_px": [
+        [
+          702,
+          728
+        ],
+        [
+          690,
+          728
+        ],
+        [
+          664,
+          720
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-17",
+      "mpn": "402006",
+      "printed_label": "402006",
+      "description": "Circular component in source; artwork points to lower frame",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 633,
+        "y": 769,
+        "width": 104,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.4438990182328191,
+        "y": 0.6971894832275612,
+        "width": 0.0729312762973352,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 633,
+          "y": 769,
+          "width": 104,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.4438990182328191,
+          "y": 0.6971894832275612,
+          "width": 0.0729312762973352,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 573,
+        "y": 809
+      },
+      "anchor": {
+        "x": 0.4018232819074334,
+        "y": 0.7334542157751587
+      },
+      "leader_line_px": [
+        [
+          627,
+          782
+        ],
+        [
+          613,
+          782
+        ],
+        [
+          573,
+          809
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": "Incorrect leader association: source points to circular component.",
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-18",
+      "mpn": "400009F",
+      "printed_label": "400009F",
+      "description": "Lower strip",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 326,
+        "y": 802,
+        "width": 120,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.22861150070126227,
+        "y": 0.7271078875793291,
+        "width": 0.08415147265077139,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 326,
+          "y": 802,
+          "width": 120,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.22861150070126227,
+          "y": 0.7271078875793291,
+          "width": 0.08415147265077139,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 452,
+        "y": 769
+      },
+      "anchor": {
+        "x": 0.3169705469845722,
+        "y": 0.6971894832275612
+      },
+      "leader_line_px": [
+        [
+          415,
+          796
+        ],
+        [
+          452,
+          769
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-19",
+      "mpn": "409011",
+      "printed_label": "409011",
+      "description": "Lower rod",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 321,
+        "y": 882,
+        "width": 99,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.22510518934081347,
+        "y": 0.7996373526745241,
+        "width": 0.0694249649368864,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 321,
+          "y": 882,
+          "width": 99,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.22510518934081347,
+          "y": 0.7996373526745241,
+          "width": 0.0694249649368864,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 443,
+        "y": 935
+      },
+      "anchor": {
+        "x": 0.31065918653576435,
+        "y": 0.8476881233000907
+      },
+      "leader_line_px": [
+        [
+          424,
+          911
+        ],
+        [
+          443,
+          935
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-20",
+      "mpn": "409013",
+      "printed_label": "409013",
+      "description": "Lower frame hardware",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 691,
+        "y": 863,
+        "width": 103,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.4845722300140252,
+        "y": 0.7824116047144152,
+        "width": 0.07223001402524544,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 691,
+          "y": 863,
+          "width": 103,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.4845722300140252,
+          "y": 0.7824116047144152,
+          "width": 0.07223001402524544,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 578,
+        "y": 904
+      },
+      "anchor": {
+        "x": 0.4053295932678822,
+        "y": 0.8195829555757026
+      },
+      "leader_line_px": [
+        [
+          686,
+          874
+        ],
+        [
+          671,
+          874
+        ],
+        [
+          578,
+          904
+        ]
+      ],
+      "additional_anchors_px": [
+        {
+          "x": 647,
+          "y": 836
+        }
+      ],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-21",
+      "mpn": "402019",
+      "printed_label": "402019",
+      "description": "Lower bracket",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 686,
+        "y": 925,
+        "width": 107,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.48106591865357645,
+        "y": 0.8386219401631912,
+        "width": 0.07503506311360449,
+        "height": 0.021758839528558477
+      },
+      "hit_regions_px": [
+        {
+          "x": 686,
+          "y": 925,
+          "width": 107,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.48106591865357645,
+          "y": 0.8386219401631912,
+          "width": 0.07503506311360449,
+          "height": 0.021758839528558477
+        }
+      ],
+      "anchor_px": {
+        "x": 592,
+        "y": 938
+      },
+      "anchor": {
+        "x": 0.41514726507713884,
+        "y": 0.8504079782411604
+      },
+      "leader_line_px": [
+        [
+          680,
+          938
+        ],
+        [
+          592,
+          938
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    },
+    {
+      "id": "40TT-p1-22",
+      "mpn": "400016",
+      "printed_label": "400016",
+      "description": "Lower curved frame",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 690,
+        "y": 1007,
+        "width": 108,
+        "height": 25
+      },
+      "label_bounds": {
+        "x": 0.4838709677419355,
+        "y": 0.9129646418857661,
+        "width": 0.07573632538569425,
+        "height": 0.022665457842248413
+      },
+      "hit_regions_px": [
+        {
+          "x": 690,
+          "y": 1007,
+          "width": 108,
+          "height": 25
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.4838709677419355,
+          "y": 0.9129646418857661,
+          "width": 0.07573632538569425,
+          "height": 0.022665457842248413
+        }
+      ],
+      "anchor_px": {
+        "x": 600,
+        "y": 998
+      },
+      "anchor": {
+        "x": 0.42075736325385693,
+        "y": 0.9048050770625566
+      },
+      "leader_line_px": [
+        [
+          685,
+          1019
+        ],
+        [
+          668,
+          1019
+        ],
+        [
+          600,
+          998
+        ]
+      ],
+      "additional_anchors_px": [],
+      "source_association_issue": null,
+      "verification": "Dark pixel bounds within manually selected ROI; arrow endpoints visually estimated; not certified"
+    }
+  ]
+}

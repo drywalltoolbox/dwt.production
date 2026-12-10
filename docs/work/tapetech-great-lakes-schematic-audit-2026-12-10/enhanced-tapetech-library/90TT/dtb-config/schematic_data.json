@@ -1,0 +1,188 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-90t",
+    "title": "TapeTech 90TT Schematic",
+    "description": "DTB v2 staging conversion of preserved schematic package data. Callout geometry and part mapping remain subject to package QA and source reconciliation.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-1.png",
+          "natural_width": 1672,
+          "natural_height": 941
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "722039B",
+      "display_id": "722039B",
+      "name": "722039B",
+      "sku": "722039B",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "709034",
+      "display_id": "709034",
+      "name": "O'Ring 568-210 Buna",
+      "sku": "709034",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "709043",
+      "display_id": "709043",
+      "name": "#63 \"S\" Hook 18-8 S.S.",
+      "sku": "709043",
+      "quantity": 2,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "700042",
+      "display_id": "700042",
+      "name": "Lanyard",
+      "sku": "700042",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "704040",
+      "display_id": "704040",
+      "name": "Filler Tube, Assy.",
+      "sku": "704040",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "90TT-1-90T-P01-C001",
+      "part_ref": "722039B",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 539.0,
+        "y_px": 23.0,
+        "width_px": 134.0,
+        "height_px": 30.0
+      },
+      "normalized": {
+        "x_pct": 32.23684210526316,
+        "y_pct": 2.4442082890541976,
+        "width_pct": 8.014354066985646,
+        "height_pct": 3.1880977683315623
+      }
+    },
+    {
+      "hotspot_id": "90TT-1-90T-P01-C002",
+      "part_ref": "709034",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 19.0,
+        "y_px": 232.0,
+        "width_px": 109.0,
+        "height_px": 29.0
+      },
+      "normalized": {
+        "x_pct": 1.1363636363636365,
+        "y_pct": 24.654622741764083,
+        "width_pct": 6.519138755980861,
+        "height_pct": 3.0818278427205104
+      }
+    },
+    {
+      "hotspot_id": "90TT-1-90T-P01-C003",
+      "part_ref": "709043",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 637.0,
+        "y_px": 176.0,
+        "width_px": 111.0,
+        "height_px": 29.0
+      },
+      "normalized": {
+        "x_pct": 38.09808612440192,
+        "y_pct": 18.703506907545165,
+        "width_pct": 6.638755980861244,
+        "height_pct": 3.0818278427205104
+      }
+    },
+    {
+      "hotspot_id": "90TT-1-90T-P01-C004",
+      "part_ref": "700042",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1004.0,
+        "y_px": 409.0,
+        "width_px": 113.0,
+        "height_px": 29.0
+      },
+      "normalized": {
+        "x_pct": 60.04784688995215,
+        "y_pct": 43.4643995749203,
+        "width_pct": 6.758373205741627,
+        "height_pct": 3.0818278427205104
+      }
+    },
+    {
+      "hotspot_id": "90TT-1-90T-P01-C005",
+      "part_ref": "709043",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1499.0,
+        "y_px": 654.0,
+        "width_px": 113.0,
+        "height_px": 29.0
+      },
+      "normalized": {
+        "x_pct": 89.65311004784688,
+        "y_pct": 69.50053134962806,
+        "width_pct": 6.758373205741627,
+        "height_pct": 3.0818278427205104
+      }
+    },
+    {
+      "hotspot_id": "90TT-1-90T-P01-C006",
+      "part_ref": "704040",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1126.0,
+        "y_px": 819.0,
+        "width_px": 112.0,
+        "height_px": 30.0
+      },
+      "normalized": {
+        "x_pct": 67.34449760765551,
+        "y_pct": 87.03506907545164,
+        "width_pct": 6.698564593301436,
+        "height_pct": 3.1880977683315623
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

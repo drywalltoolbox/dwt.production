@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "status": "review_draft",
+  "approved_image": {
+    "filename": "diagram/88TTE-enhanced.png",
+    "sha256": "47cc722c2f7d175a3e7db4b8dab3382e3fcadbca24e20cfca82ff0a0c8f9df0f",
+    "width_px": 1536,
+    "height_px": 1024
+  },
+  "counts": {
+    "source_occurrences": 43,
+    "ledger_occurrences": 43,
+    "output_labels": 43,
+    "hotspots": 43,
+    "verified_mappings": 0,
+    "unresolved_mappings": 43
+  },
+  "checks": {
+    "exact_text": {
+      "status": "passed",
+      "evidence": "43 visible primary labels transcribed; technical notes retained."
+    },
+    "occurrence_reconciliation": {
+      "status": "passed",
+      "evidence": "23 main + 11 detail A + 9 detail B = 43 rows."
+    },
+    "mechanical_geometry": {
+      "status": "failed",
+      "evidence": "Generative material refinement changes some contours, e.g. main bracket and detail A connector."
+    },
+    "leader_targets": {
+      "status": "failed",
+      "evidence": "880028 spring callout lacks visible leader; remaining endpoints manually estimated."
+    },
+    "diagram_content_preserved": {
+      "status": "failed",
+      "evidence": "880028 leader missing; geometry differences."
+    },
+    "page_context_removed": {
+      "status": "passed",
+      "evidence": "No original title blocks or branding visible."
+    },
+    "coordinate_bounds": {
+      "status": "passed",
+      "evidence": "All recorded rectangles and vertices in image bounds."
+    },
+    "image_hash_binding": {
+      "status": "passed",
+      "evidence": "47cc722c2f7d175a3e7db4b8dab3382e3fcadbca24e20cfca82ff0a0c8f9df0f"
+    },
+    "hit_region_collisions": {
+      "status": "passed",
+      "evidence": "[]"
+    },
+    "product_references": {
+      "status": "not_applicable",
+      "evidence": "All unlinked; no catalog lookup."
+    }
+  },
+  "issues": [
+    {
+      "severity": "blocker",
+      "occurrence_id": "P01-C010",
+      "description": "880028 missing visible leader; no anchor fabricated.",
+      "required_evidence_or_action": "Restore source-faithful leader and verify"
+    },
+    {
+      "severity": "blocker",
+      "occurrence_id": null,
+      "description": "Generative geometry drift and manual coordinate estimates; no independent verification.",
+      "required_evidence_or_action": "Source-faithful geometry comparison and coordinate review"
+    }
+  ],
+  "notes": [
+    "Review extension: null anchor and empty leader arrays for missing leader; strict production manifest schema intentionally not satisfied for that row.",
+    "Browser interactions not executed.",
+    "Source coordinates approximate; no production authorization."
+  ]
+}

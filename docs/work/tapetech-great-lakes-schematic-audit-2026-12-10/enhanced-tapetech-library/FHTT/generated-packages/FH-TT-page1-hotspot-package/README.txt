@@ -1,0 +1,1 @@
+FH-TT page 1 — 2 of 2 visible source callouts mapped. PNG original enhanced artwork, lossless WebP, source reference, JSON/CSV, audit overlay, self-contained HTML and validation report. Blue rectangles = label bounds; red circles = estimated arrow tips. Coordinates use top-left origin. No live product links. Visual association review only; no CAD certification.

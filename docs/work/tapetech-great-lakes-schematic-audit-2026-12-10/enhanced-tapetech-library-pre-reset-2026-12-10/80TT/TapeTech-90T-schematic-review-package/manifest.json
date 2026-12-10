@@ -1,0 +1,499 @@
+{
+  "schema_version": "1.0",
+  "drawing": {
+    "model_or_tool": "90T",
+    "manufacturer": "TapeTech",
+    "drawing_id": "90T",
+    "drawing_title": "FILLER ASSEMBLY",
+    "revision": "D",
+    "source_page": 1,
+    "removed_context": [
+      "page frame",
+      "title block",
+      "manufacturer branding",
+      "model and revision",
+      "registration marks"
+    ]
+  },
+  "source": {
+    "filename": "tapetech_90tt_source-page-001(4).webp",
+    "sha256": "556d4e96fbe84bb0b0116ccd7a71104b19753eaf34a8e6312cc44375fad82393",
+    "width_px": 2048,
+    "height_px": 1325
+  },
+  "approved_image": {
+    "filename": "diagram/90T-enhanced.png",
+    "sha256": "698649d10560ea67a67e36f31495bd019732480556f96524700c2ec724c8dd0e",
+    "width_px": 1672,
+    "height_px": 941,
+    "mime_type": "image/png"
+  },
+  "coordinate_system": {
+    "origin": "top-left",
+    "normalized_range": "0-1",
+    "image_binding": "approved_image.sha256"
+  },
+  "approval": {
+    "user_approved_image": true,
+    "approved_at": null,
+    "technical_status": "review_draft"
+  },
+  "hotspots": [
+    {
+      "id": "90T-P01-C001",
+      "occurrence_id": "P01-C001",
+      "callout_type": "part",
+      "mpn": "722039B",
+      "printed_label": "722039B",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 539,
+        "y": 23,
+        "width": 134,
+        "height": 30
+      },
+      "label_bounds": {
+        "x": 0.32236842,
+        "y": 0.02444208,
+        "width": 0.08014354,
+        "height": 0.03188098
+      },
+      "hit_regions_px": [
+        {
+          "x": 531,
+          "y": 15,
+          "width": 150,
+          "height": 47
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.31758373,
+          "y": 0.01594049,
+          "width": 0.08971292,
+          "height": 0.04994687
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 532,
+          "y": 39
+        },
+        {
+          "x": 508,
+          "y": 39
+        },
+        {
+          "x": 442,
+          "y": 95
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.31818182,
+          "y": 0.04144527
+        },
+        {
+          "x": 0.30382775,
+          "y": 0.04144527
+        },
+        {
+          "x": 0.26435407,
+          "y": 0.10095643
+        }
+      ],
+      "target_anchor_px": {
+        "x": 442,
+        "y": 95
+      },
+      "target_anchor": {
+        "x": 0.26435407,
+        "y": 0.10095643
+      },
+      "target_description": "Upper notched housing flange",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "90T-P01-C002",
+      "occurrence_id": "P01-C002",
+      "callout_type": "part",
+      "mpn": "709034",
+      "printed_label": "709034",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 19,
+        "y": 232,
+        "width": 109,
+        "height": 29
+      },
+      "label_bounds": {
+        "x": 0.01136364,
+        "y": 0.24654623,
+        "width": 0.06519139,
+        "height": 0.03081828
+      },
+      "hit_regions_px": [
+        {
+          "x": 11,
+          "y": 224,
+          "width": 125,
+          "height": 46
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.00657895,
+          "y": 0.23804463,
+          "width": 0.07476077,
+          "height": 0.04888417
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 130,
+          "y": 246
+        },
+        {
+          "x": 154,
+          "y": 246
+        },
+        {
+          "x": 182,
+          "y": 287
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.0777512,
+          "y": 0.26142402
+        },
+        {
+          "x": 0.09210526,
+          "y": 0.26142402
+        },
+        {
+          "x": 0.10885167,
+          "y": 0.30499469
+        }
+      ],
+      "target_anchor_px": {
+        "x": 182,
+        "y": 287
+      },
+      "target_anchor": {
+        "x": 0.10885167,
+        "y": 0.30499469
+      },
+      "target_description": "Detached ring",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "90T-P01-C003",
+      "occurrence_id": "P01-C003",
+      "callout_type": "part",
+      "mpn": "709043",
+      "printed_label": "709043",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 637,
+        "y": 176,
+        "width": 111,
+        "height": 29
+      },
+      "label_bounds": {
+        "x": 0.38098086,
+        "y": 0.18703507,
+        "width": 0.06638756,
+        "height": 0.03081828
+      },
+      "hit_regions_px": [
+        {
+          "x": 629,
+          "y": 168,
+          "width": 127,
+          "height": 46
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.37619617,
+          "y": 0.17853348,
+          "width": 0.07595694,
+          "height": 0.04888417
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 629,
+          "y": 191
+        },
+        {
+          "x": 606,
+          "y": 191
+        },
+        {
+          "x": 538,
+          "y": 254
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.37619617,
+          "y": 0.20297556
+        },
+        {
+          "x": 0.36244019,
+          "y": 0.20297556
+        },
+        {
+          "x": 0.32177033,
+          "y": 0.26992561
+        }
+      ],
+      "target_anchor_px": {
+        "x": 538,
+        "y": 254
+      },
+      "target_anchor": {
+        "x": 0.32177033,
+        "y": 0.26992561
+      },
+      "target_description": "Upper cable connecting link",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "90T-P01-C004",
+      "occurrence_id": "P01-C004",
+      "callout_type": "part",
+      "mpn": "700042",
+      "printed_label": "700042",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1004,
+        "y": 409,
+        "width": 113,
+        "height": 29
+      },
+      "label_bounds": {
+        "x": 0.60047847,
+        "y": 0.434644,
+        "width": 0.06758373,
+        "height": 0.03081828
+      },
+      "hit_regions_px": [
+        {
+          "x": 996,
+          "y": 401,
+          "width": 129,
+          "height": 46
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.59569378,
+          "y": 0.4261424,
+          "width": 0.07715311,
+          "height": 0.04888417
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 995,
+          "y": 424
+        },
+        {
+          "x": 971,
+          "y": 424
+        },
+        {
+          "x": 904,
+          "y": 492
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.59509569,
+          "y": 0.45058448
+        },
+        {
+          "x": 0.58074163,
+          "y": 0.45058448
+        },
+        {
+          "x": 0.54066986,
+          "y": 0.52284803
+        }
+      ],
+      "target_anchor_px": {
+        "x": 904,
+        "y": 492
+      },
+      "target_anchor": {
+        "x": 0.54066986,
+        "y": 0.52284803
+      },
+      "target_description": "Long diagonal cable",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "90T-P01-C005",
+      "occurrence_id": "P01-C005",
+      "callout_type": "part",
+      "mpn": "709043",
+      "printed_label": "709043",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1499,
+        "y": 654,
+        "width": 113,
+        "height": 29
+      },
+      "label_bounds": {
+        "x": 0.8965311,
+        "y": 0.69500531,
+        "width": 0.06758373,
+        "height": 0.03081828
+      },
+      "hit_regions_px": [
+        {
+          "x": 1490,
+          "y": 646,
+          "width": 129,
+          "height": 46
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.89114833,
+          "y": 0.68650372,
+          "width": 0.07715311,
+          "height": 0.04888417
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1490,
+          "y": 669
+        },
+        {
+          "x": 1466,
+          "y": 669
+        },
+        {
+          "x": 1387,
+          "y": 753
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.89114833,
+          "y": 0.7109458
+        },
+        {
+          "x": 0.87679426,
+          "y": 0.7109458
+        },
+        {
+          "x": 0.82954545,
+          "y": 0.80021254
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1387,
+        "y": 753
+      },
+      "target_anchor": {
+        "x": 0.82954545,
+        "y": 0.80021254
+      },
+      "target_description": "Lower cable connecting link",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "90T-P01-C006",
+      "occurrence_id": "P01-C006",
+      "callout_type": "part",
+      "mpn": "704040",
+      "printed_label": "704040",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1126,
+        "y": 819,
+        "width": 112,
+        "height": 30
+      },
+      "label_bounds": {
+        "x": 0.67344498,
+        "y": 0.87035069,
+        "width": 0.06698565,
+        "height": 0.03188098
+      },
+      "hit_regions_px": [
+        {
+          "x": 1118,
+          "y": 811,
+          "width": 128,
+          "height": 47
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.66866029,
+          "y": 0.8618491,
+          "width": 0.07655502,
+          "height": 0.04994687
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1246,
+          "y": 834
+        },
+        {
+          "x": 1268,
+          "y": 834
+        },
+        {
+          "x": 1349,
+          "y": 857
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.74521531,
+          "y": 0.88629118
+        },
+        {
+          "x": 0.75837321,
+          "y": 0.88629118
+        },
+        {
+          "x": 0.80681818,
+          "y": 0.91073326
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1349,
+        "y": 857
+      },
+      "target_anchor": {
+        "x": 0.80681818,
+        "y": 0.91073326
+      },
+      "target_description": "Lower cylindrical end component",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    }
+  ]
+}

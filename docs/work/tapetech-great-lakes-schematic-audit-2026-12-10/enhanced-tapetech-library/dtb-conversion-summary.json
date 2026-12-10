@@ -1,0 +1,117 @@
+{
+  "models_converted": 11,
+  "records": [
+    {
+      "model": "07TT",
+      "record": "tapetech-07tt",
+      "package_sets": 2,
+      "occurrences": 218,
+      "hotspots": 218,
+      "unresolved": 0,
+      "schema_valid": true,
+      "report": "07TT\\dtb-config\\conversion-report.json"
+    },
+    {
+      "model": "15TTE",
+      "record": "tapetech-15tte",
+      "package_sets": 1,
+      "occurrences": 15,
+      "hotspots": 15,
+      "unresolved": 0,
+      "schema_valid": true,
+      "report": "15TTE\\dtb-config\\conversion-report.json"
+    },
+    {
+      "model": "40TT",
+      "record": "tapetech-40tt",
+      "package_sets": 1,
+      "occurrences": 22,
+      "hotspots": 22,
+      "unresolved": 0,
+      "schema_valid": true,
+      "report": "40TT\\dtb-config\\conversion-report.json"
+    },
+    {
+      "model": "42TT",
+      "record": "tapetech-42tt",
+      "package_sets": 1,
+      "occurrences": 23,
+      "hotspots": 23,
+      "unresolved": 0,
+      "schema_valid": true,
+      "report": "42TT\\dtb-config\\conversion-report.json"
+    },
+    {
+      "model": "45TT",
+      "record": "tapetech-45tt",
+      "package_sets": 1,
+      "occurrences": 20,
+      "hotspots": 20,
+      "unresolved": 0,
+      "schema_valid": true,
+      "report": "45TT\\dtb-config\\conversion-report.json"
+    },
+    {
+      "model": "48TT",
+      "record": "tapetech-48tt",
+      "package_sets": 1,
+      "occurrences": 27,
+      "hotspots": 27,
+      "unresolved": 0,
+      "schema_valid": true,
+      "report": "48TT\\dtb-config\\conversion-report.json"
+    },
+    {
+      "model": "76TT",
+      "record": "tapetech-76tt",
+      "package_sets": 1,
+      "occurrences": 38,
+      "hotspots": 38,
+      "unresolved": 0,
+      "schema_valid": true,
+      "report": "76TT\\dtb-config\\conversion-report.json"
+    },
+    {
+      "model": "88TTE",
+      "record": "tapetech-88tte",
+      "package_sets": 1,
+      "occurrences": 43,
+      "hotspots": 43,
+      "unresolved": 0,
+      "schema_valid": true,
+      "report": "88TTE\\dtb-config\\conversion-report.json"
+    },
+    {
+      "model": "90TT",
+      "record": "tapetech-90t",
+      "package_sets": 1,
+      "occurrences": 6,
+      "hotspots": 6,
+      "unresolved": 0,
+      "schema_valid": true,
+      "report": "90TT\\dtb-config\\conversion-report.json"
+    },
+    {
+      "model": "FHTT",
+      "record": "tapetech-fhtt",
+      "package_sets": 1,
+      "occurrences": 2,
+      "hotspots": 2,
+      "unresolved": 0,
+      "schema_valid": true,
+      "report": "FHTT\\dtb-config\\conversion-report.json"
+    },
+    {
+      "model": "XHTT",
+      "record": "tapetech-xhtt",
+      "package_sets": 1,
+      "occurrences": 18,
+      "hotspots": 18,
+      "unresolved": 0,
+      "schema_valid": true,
+      "report": "XHTT\\dtb-config\\conversion-report.json"
+    }
+  ],
+  "production_mutations": 0,
+  "source_packages_preserved": true
+}

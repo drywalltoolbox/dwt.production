@@ -1,0 +1,440 @@
+{
+  "drawing_id": "88TTE",
+  "source_file": "tapetech_88tte_source-page-001(1).webp",
+  "source_dimensions": {
+    "width_px": 2048,
+    "height_px": 1325
+  },
+  "model_or_tool": "88TTE",
+  "revision": "H",
+  "callouts": [
+    {
+      "occurrence_id": "P01-C001",
+      "printed_text": "2X 889062\nLOCTITE 243",
+      "part_identifier": "889062",
+      "quantity_text": "2X",
+      "leader_origin_xy": [
+        0.17873451,
+        0.23084677
+      ],
+      "leader_tip_xy": [
+        0.10176125,
+        0.55342742
+      ],
+      "target_description": "upper screw above black plate",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C002",
+      "printed_text": "191006",
+      "part_identifier": "191006",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.17742988,
+        0.28629032
+      ],
+      "leader_tip_xy": [
+        0.10828441,
+        0.60080645
+      ],
+      "target_description": "black plate",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C003",
+      "printed_text": "191001",
+      "part_identifier": "191001",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.17547293,
+        0.3125
+      ],
+      "leader_tip_xy": [
+        0.17221135,
+        0.54032258
+      ],
+      "target_description": "small rod bracket",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C004",
+      "printed_text": "219080",
+      "part_identifier": "219080",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.28832355,
+        0.28931452
+      ],
+      "leader_tip_xy": [
+        0.15916504,
+        0.50604839
+      ],
+      "target_description": "rod-end screw",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C005",
+      "printed_text": "059018",
+      "part_identifier": "059018",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.28962818,
+        0.31149194
+      ],
+      "leader_tip_xy": [
+        0.18851924,
+        0.53125
+      ],
+      "target_description": "rod-end nut",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C006",
+      "printed_text": "191007",
+      "part_identifier": "191007",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.29223744,
+        0.33669355
+      ],
+      "leader_tip_xy": [
+        0.24266145,
+        0.46270161
+      ],
+      "target_description": "long upper rod",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C007",
+      "printed_text": "880038",
+      "part_identifier": "880038",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.46118721,
+        0.33669355
+      ],
+      "leader_tip_xy": [
+        0.42596217,
+        0.44758065
+      ],
+      "target_description": "thin inner rod",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C008",
+      "printed_text": "889027",
+      "part_identifier": "889027",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.35942596,
+        0.41330645
+      ],
+      "leader_tip_xy": [
+        0.31572081,
+        0.54133065
+      ],
+      "target_description": "small blue-end assembly upper feature",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C009",
+      "printed_text": "880006F",
+      "part_identifier": "880006F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.35942596,
+        0.44153226
+      ],
+      "leader_tip_xy": [
+        0.32093933,
+        0.5483871
+      ],
+      "target_description": "small blue-end assembly connection",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C010",
+      "printed_text": "880028",
+      "part_identifier": "880028",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.28114808,
+        0.49596774
+      ],
+      "leader_tip_xy": [
+        0.29549902,
+        0.59274194
+      ],
+      "target_description": "loose coil spring",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C011",
+      "printed_text": "2X 059127\nLOCTITE 243",
+      "part_identifier": "059127",
+      "quantity_text": "2X",
+      "leader_origin_xy": [
+        0.22504892,
+        0.51814516
+      ],
+      "leader_tip_xy": [
+        0.18460535,
+        0.57157258
+      ],
+      "target_description": "screw near silver bracket",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C012",
+      "printed_text": "882002",
+      "part_identifier": "882002",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.56947162,
+        0.49596774
+      ],
+      "leader_tip_xy": [
+        0.51076321,
+        0.44556452
+      ],
+      "target_description": "silver outer tube",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C013",
+      "printed_text": "889035 SECURED WITH\n059018 LOCKNUT ON\nINTERIOR OF 882002",
+      "part_identifier": "889035",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.41748206,
+        0.58870968
+      ],
+      "leader_tip_xy": [
+        0.33920417,
+        0.56955645
+      ],
+      "target_description": "upper tube fastener",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C014",
+      "printed_text": "2X 889035\nLOCTITE 243",
+      "part_identifier": "889035",
+      "quantity_text": "2X",
+      "leader_origin_xy": [
+        0.35616438,
+        0.6391129
+      ],
+      "leader_tip_xy": [
+        0.32028702,
+        0.58165323
+      ],
+      "target_description": "tube-end fasteners",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C015",
+      "printed_text": "882039",
+      "part_identifier": "882039",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.34637965,
+        0.68548387
+      ],
+      "leader_tip_xy": [
+        0.31441618,
+        0.62298387
+      ],
+      "target_description": "dark tube insert",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C016",
+      "printed_text": "196003",
+      "part_identifier": "196003",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.24135682,
+        0.70262097
+      ],
+      "leader_tip_xy": [
+        0.20874103,
+        0.58971774
+      ],
+      "target_description": "silver bracket housing",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C017",
+      "printed_text": "190002",
+      "part_identifier": "190002",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.24135682,
+        0.72883065
+      ],
+      "leader_tip_xy": [
+        0.18721461,
+        0.67540323
+      ],
+      "target_description": "small block below bracket",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C018",
+      "printed_text": "199011",
+      "part_identifier": "199011",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.24135682,
+        0.75403226
+      ],
+      "leader_tip_xy": [
+        0.17938682,
+        0.68447581
+      ],
+      "target_description": "lower bracket hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C019",
+      "printed_text": "199010",
+      "part_identifier": "199010",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.24135682,
+        0.78326613
+      ],
+      "leader_tip_xy": [
+        0.17742988,
+        0.69153226
+      ],
+      "target_description": "lower screw",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C020",
+      "printed_text": "811018",
+      "part_identifier": "811018",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.24135682,
+        0.80846774
+      ],
+      "leader_tip_xy": [
+        0.15068493,
+        0.72076613
+      ],
+      "target_description": "bottom plate",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C021",
+      "printed_text": "882001G",
+      "part_identifier": "882001G",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7097195,
+        0.67137097
+      ],
+      "leader_tip_xy": [
+        0.63144162,
+        0.6078629
+      ],
+      "target_description": "gold tube",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C022",
+      "printed_text": "4X 889035\nLOCTITE 243",
+      "part_identifier": "889035",
+      "quantity_text": "4X",
+      "leader_origin_xy": [
+        0.52315721,
+        0.82762097
+      ],
+      "leader_tip_xy": [
+        0.45596869,
+        0.79939516
+      ],
+      "target_description": "gold tube screws",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "P01-C023",
+      "printed_text": "880042",
+      "part_identifier": "880042",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.46183953,
+        0.89616935
+      ],
+      "leader_tip_xy": [
+        0.38551859,
+        0.83568548
+      ],
+      "target_description": "dark sleeve",
+      "source_read_status": "clear",
+      "verification_status": "unresolved",
+      "independent_confirmation": null
+    }
+  ],
+  "notes": [
+    {
+      "printed_text": "1. LOCTITE 243 (BLUE) TO BE USED ON SCREW THREADS UNLESS OTHERWISE NOTED.",
+      "location": "top left",
+      "verification_status": "verified"
+    }
+  ],
+  "verification_summary": {
+    "source_occurrence_count": 23,
+    "ledger_occurrence_count": 23,
+    "verified_count": 0,
+    "unresolved_count": 23,
+    "conflict_count": 0
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "model": "FH-TT",
+  "source_page": 1,
+  "imageWidth": 1558,
+  "imageHeight": 1009,
+  "coordinateSystem": "top-left origin; normalized 0\u20131",
+  "imageSha256": "e40080801d98aa27e720e0e66b1a29c01d60beb5fae5caed510c9c62037f6947",
+  "webpSha256": "c93f1eda7d2da1ce48a7ba9b90dc4b4cb70f21168b0d7fbfecb829f71fb514ea",
+  "hotspots": [
+    {
+      "id": "FH-TT-p1-01",
+      "mpn": "883027",
+      "printed_label": "883027",
+      "description": "Long support handle",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 520,
+        "y": 277,
+        "width": 138,
+        "height": 31
+      },
+      "label_bounds": {
+        "x": 0.3337612323491656,
+        "y": 0.2745292368681863,
+        "width": 0.08857509627727857,
+        "height": 0.030723488602576808
+      },
+      "anchor_px": {
+        "x": 855,
+        "y": 432
+      },
+      "anchor": {
+        "x": 0.5487804878048781,
+        "y": 0.42814667988107036
+      },
+      "leader_line_px": [
+        [
+          669,
+          294
+        ],
+        [
+          691,
+          294
+        ],
+        [
+          855,
+          432
+        ]
+      ],
+      "verification": "manual visual mapping; approximate arrow tip",
+      "hit_regions": [
+        {
+          "x": 0.3337612323491656,
+          "y": 0.2745292368681863,
+          "width": 0.08857509627727857,
+          "height": 0.030723488602576808
+        }
+      ]
+    },
+    {
+      "id": "FH-TT-p1-02",
+      "mpn": "880060",
+      "printed_label": "880060",
+      "description": "Separate grip/sleeve",
+      "source_page": 1,
+      "label_bounds_px": {
+        "x": 387,
+        "y": 910,
+        "width": 139,
+        "height": 32
+      },
+      "label_bounds": {
+        "x": 0.248395378690629,
+        "y": 0.9018830525272548,
+        "width": 0.08921694480102696,
+        "height": 0.031714568880079286
+      },
+      "anchor_px": {
+        "x": 261,
+        "y": 862
+      },
+      "anchor": {
+        "x": 0.16752246469833118,
+        "y": 0.8543111992071358
+      },
+      "leader_line_px": [
+        [
+          379,
+          927
+        ],
+        [
+          355,
+          927
+        ],
+        [
+          261,
+          862
+        ]
+      ],
+      "verification": "manual visual mapping; approximate arrow tip",
+      "hit_regions": [
+        {
+          "x": 0.248395378690629,
+          "y": 0.9018830525272548,
+          "width": 0.08921694480102696,
+          "height": 0.031714568880079286
+        }
+      ]
+    }
+  ]
+}

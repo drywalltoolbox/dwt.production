@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "status": "review_draft",
+  "approved_image": {
+    "filename": "diagram/90T-enhanced.png",
+    "sha256": "698649d10560ea67a67e36f31495bd019732480556f96524700c2ec724c8dd0e",
+    "width_px": 1672,
+    "height_px": 941
+  },
+  "counts": {
+    "source_occurrences": 6,
+    "ledger_occurrences": 6,
+    "output_labels": 6,
+    "hotspots": 6,
+    "verified_mappings": 0,
+    "unresolved_mappings": 6
+  },
+  "checks": {
+    "exact_text": {
+      "status": "passed",
+      "evidence": "All six strings visually match source."
+    },
+    "occurrence_reconciliation": {
+      "status": "passed",
+      "evidence": "Six source, ledger, image and CSV occurrences; five unique MPNs."
+    },
+    "mechanical_geometry": {
+      "status": "failed",
+      "evidence": "Generative artwork changes contours, shading/features and relative positions; lower cylinder face differs from source."
+    },
+    "leader_targets": {
+      "status": "not_checked",
+      "evidence": "Visual target classes match; exact point measurements are manual approximations, pending independent pixel review."
+    },
+    "diagram_content_preserved": {
+      "status": "failed",
+      "evidence": "Mechanical feature fidelity cannot be established for generated image."
+    },
+    "page_context_removed": {
+      "status": "passed",
+      "evidence": "Visual inspection: no frame, branding, title block or registration marks."
+    },
+    "coordinate_bounds": {
+      "status": "passed",
+      "evidence": "Programmatic pixel bounds and normalized round-trip checks."
+    },
+    "image_hash_binding": {
+      "status": "passed",
+      "evidence": "SHA-256 computed from exact packaged PNG."
+    },
+    "hit_region_collisions": {
+      "status": "passed",
+      "evidence": "Pairwise nonintersection of all six hit regions."
+    },
+    "product_references": {
+      "status": "not_applicable",
+      "evidence": "No authoritative catalog lookup performed; all null."
+    }
+  },
+  "issues": [
+    {
+      "severity": "blocker",
+      "occurrence_id": null,
+      "description": "Generated image is not a geometry-locked trace; mechanical differences visible.",
+      "required_evidence_or_action": "Use deterministic source-derived artwork and remap before production."
+    },
+    {
+      "severity": "review",
+      "occurrence_id": null,
+      "description": "Manually measured coordinate estimates; independent pixel review and browser interaction test not performed.",
+      "required_evidence_or_action": "Review overlay at zoom and test viewer."
+    }
+  ],
+  "notes": [
+    "User request to package treated as artwork approval, not technical approval."
+  ]
+}

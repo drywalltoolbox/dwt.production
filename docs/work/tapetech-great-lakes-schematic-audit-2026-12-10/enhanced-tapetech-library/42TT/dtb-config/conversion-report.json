@@ -1,0 +1,36 @@
+{
+  "model": "42TT",
+  "canonical_record_id": "tapetech-42tt",
+  "source_package_files": [
+    {
+      "path": "42TT\\generated-packages\\42TT-page1-hotspot-package\\42TT-hotspots.json",
+      "sha256": "967a38f26a1ba98ed8787ed16189913853e370dc84f1140d71a68a127d47f7b7",
+      "image": "42TT\\generated-packages\\42TT-page1-hotspot-package\\42TT-page1.webp",
+      "image_sha256": "e2145a090814752a7f7df527ada4e01284555be8cb867d694fa8d72874a07d2e",
+      "image_dimensions_px": [
+        1558,
+        1009
+      ],
+      "declared_dimensions_px": [
+        1558,
+        1009
+      ],
+      "dimensions_match": true,
+      "candidate_qa": "package QA reports unresolved/failed items; see original validation files",
+      "candidate_status": null,
+      "production_approved_field": null,
+      "source_pages": [
+        1
+      ]
+    }
+  ],
+  "converted_callout_occurrences": 23,
+  "converted_hotspots": 23,
+  "unresolved_occurrences": [],
+  "schema_valid": true,
+  "schema_errors": [],
+  "qa_disposition": "staging conversion only; preserve candidate-level QA and complete source/legend/leader verification before production use",
+  "user_asserted_approval": true,
+  "independent_production_approval_verified": false,
+  "production_files_modified": false
+}

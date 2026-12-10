@@ -1,0 +1,3620 @@
+{
+  "model": "07TT",
+  "page": 4,
+  "image": "07TT-page4.webp",
+  "width": 1559,
+  "height": 1009,
+  "image_sha256": "fcc10de2662ac3a109b6d20cb5e382cf74dc23098f439caeed64c384c47318f0",
+  "coordinate_system": "top-left normalized x,y,width,height; pixel equivalents included",
+  "status": "visual mapping draft; not manufacturer certified",
+  "hotspots": [
+    {
+      "id": "07TT-p4-001",
+      "mpn": "059018",
+      "printed_label": "059018",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        277.63,
+        24.41,
+        62.03,
+        18.31
+      ],
+      "anchor_px": [
+        221.7,
+        82.39
+      ],
+      "label_bounds": [
+        0.1780821,
+        0.0241923,
+        0.0397883,
+        0.0181467
+      ],
+      "anchor": [
+        0.1422065,
+        0.0816551
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          277.63,
+          24.41,
+          62.03,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.1780821,
+          0.0241923,
+          0.0397883,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-002",
+      "mpn": "050017",
+      "printed_label": "050017",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        81.36,
+        70.18,
+        62.03,
+        18.31
+      ],
+      "anchor_px": [
+        200.34,
+        109.85
+      ],
+      "label_bounds": [
+        0.0521873,
+        0.069554,
+        0.0397883,
+        0.0181467
+      ],
+      "anchor": [
+        0.1285055,
+        0.1088702
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          81.36,
+          70.18,
+          62.03,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.0521873,
+          0.069554,
+          0.0397883,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-003",
+      "mpn": "059156",
+      "printed_label": "059156 x 2",
+      "quantity_annotation": 2,
+      "label_bounds_px": [
+        50.85,
+        116.97,
+        63.05,
+        35.6
+      ],
+      "anchor_px": [
+        158.65,
+        145.45
+      ],
+      "label_bounds": [
+        0.0326171,
+        0.1159267,
+        0.0404426,
+        0.0352825
+      ],
+      "anchor": [
+        0.101764,
+        0.1441526
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          50.85,
+          116.97,
+          63.05,
+          17.8
+        ],
+        [
+          50.85,
+          134.77,
+          63.05,
+          17.8
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.0326171,
+          0.1159267,
+          0.0404426,
+          0.0176412
+        ],
+        [
+          0.0326171,
+          0.1335679,
+          0.0404426,
+          0.0176412
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-004",
+      "mpn": "050019",
+      "printed_label": "050019",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        291.87,
+        94.59,
+        63.05,
+        18.31
+      ],
+      "anchor_px": [
+        225.77,
+        142.4
+      ],
+      "label_bounds": [
+        0.1872162,
+        0.0937463,
+        0.0404426,
+        0.0181467
+      ],
+      "anchor": [
+        0.1448172,
+        0.1411298
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          291.87,
+          94.59,
+          63.05,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.1872162,
+          0.0937463,
+          0.0404426,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-005",
+      "mpn": "052036",
+      "printed_label": "052036",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        289.83,
+        138.33,
+        63.05,
+        18.31
+      ],
+      "anchor_px": [
+        235.93,
+        171.9
+      ],
+      "label_bounds": [
+        0.1859076,
+        0.1370961,
+        0.0404426,
+        0.0181467
+      ],
+      "anchor": [
+        0.1513342,
+        0.1703667
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          289.83,
+          138.33,
+          63.05,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.1859076,
+          0.1370961,
+          0.0404426,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-006",
+      "mpn": "059020",
+      "printed_label": "059020",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        289.83,
+        185.12,
+        63.05,
+        18.31
+      ],
+      "anchor_px": [
+        219.66,
+        219.7
+      ],
+      "label_bounds": [
+        0.1859076,
+        0.1834688,
+        0.0404426,
+        0.0181467
+      ],
+      "anchor": [
+        0.140898,
+        0.2177403
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          289.83,
+          185.12,
+          63.05,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.1859076,
+          0.1834688,
+          0.0404426,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-007",
+      "mpn": "052051",
+      "printed_label": "052051",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        75.26,
+        219.7,
+        61.02,
+        18.31
+      ],
+      "anchor_px": [
+        185.09,
+        253.27
+      ],
+      "label_bounds": [
+        0.0482745,
+        0.2177403,
+        0.0391405,
+        0.0181467
+      ],
+      "anchor": [
+        0.1187235,
+        0.2510109
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          75.26,
+          219.7,
+          61.02,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.0482745,
+          0.2177403,
+          0.0391405,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-008",
+      "mpn": "059332",
+      "printed_label": "059332",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        77.29,
+        257.34,
+        62.03,
+        18.31
+      ],
+      "anchor_px": [
+        188.14,
+        285.82
+      ],
+      "label_bounds": [
+        0.0495767,
+        0.2550446,
+        0.0397883,
+        0.0181467
+      ],
+      "anchor": [
+        0.1206799,
+        0.2832706
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          77.29,
+          257.34,
+          62.03,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.0495767,
+          0.2550446,
+          0.0397883,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-009",
+      "mpn": "050034F",
+      "printed_label": "050034F",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        329.5,
+        263.44,
+        74.24,
+        18.31
+      ],
+      "anchor_px": [
+        272.55,
+        255.3
+      ],
+      "label_bounds": [
+        0.2113534,
+        0.2610902,
+        0.0476203,
+        0.0181467
+      ],
+      "anchor": [
+        0.1748236,
+        0.2530228
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          329.5,
+          263.44,
+          74.24,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.2113534,
+          0.2610902,
+          0.0476203,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-010",
+      "mpn": "050080",
+      "printed_label": "050080",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        288.82,
+        308.19,
+        64.07,
+        18.31
+      ],
+      "anchor_px": [
+        240.0,
+        326.5
+      ],
+      "label_bounds": [
+        0.1852598,
+        0.305441,
+        0.0410969,
+        0.0181467
+      ],
+      "anchor": [
+        0.1539448,
+        0.3235877
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          288.82,
+          308.19,
+          64.07,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.1852598,
+          0.305441,
+          0.0410969,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-011",
+      "mpn": "059040",
+      "printed_label": "059040",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        23.39,
+        331.59,
+        63.05,
+        18.31
+      ],
+      "anchor_px": [
+        128.14,
+        363.12
+      ],
+      "label_bounds": [
+        0.0150032,
+        0.3286323,
+        0.0404426,
+        0.0181467
+      ],
+      "anchor": [
+        0.0821937,
+        0.3598811
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          23.39,
+          331.59,
+          63.05,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.0150032,
+          0.3286323,
+          0.0404426,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-012",
+      "mpn": "050052",
+      "printed_label": "050052",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        290.85,
+        366.17,
+        63.05,
+        18.31
+      ],
+      "anchor_px": [
+        235.93,
+        400.75
+      ],
+      "label_bounds": [
+        0.1865619,
+        0.3629039,
+        0.0404426,
+        0.0181467
+      ],
+      "anchor": [
+        0.1513342,
+        0.3971754
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          290.85,
+          366.17,
+          63.05,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.1865619,
+          0.3629039,
+          0.0404426,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-013",
+      "mpn": "050041F",
+      "printed_label": "050041F",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        21.36,
+        377.36,
+        72.2,
+        18.31
+      ],
+      "anchor_px": [
+        118.98,
+        395.67
+      ],
+      "label_bounds": [
+        0.0137011,
+        0.3739941,
+        0.0463117,
+        0.0181467
+      ],
+      "anchor": [
+        0.0763182,
+        0.3921407
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          21.36,
+          377.36,
+          72.2,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.0137011,
+          0.3739941,
+          0.0463117,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-014",
+      "mpn": "050599",
+      "printed_label": "050599",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        290.85,
+        406.85,
+        62.03,
+        18.31
+      ],
+      "anchor_px": [
+        221.7,
+        438.39
+      ],
+      "label_bounds": [
+        0.1865619,
+        0.403221,
+        0.0397883,
+        0.0181467
+      ],
+      "anchor": [
+        0.1422065,
+        0.4344797
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          290.85,
+          406.85,
+          62.03,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.1865619,
+          0.403221,
+          0.0397883,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-015",
+      "mpn": "059057",
+      "printed_label": "059057, LOCTITE AND TORQUE SECURELY",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        298.99,
+        436.35,
+        163.73,
+        34.58
+      ],
+      "anchor_px": [
+        236.95,
+        460.76
+      ],
+      "label_bounds": [
+        0.1917832,
+        0.4324579,
+        0.1050225,
+        0.0342716
+      ],
+      "anchor": [
+        0.1519885,
+        0.4566501
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          298.99,
+          436.35,
+          163.73,
+          17.29
+        ],
+        [
+          298.99,
+          453.64000000000004,
+          163.73,
+          17.29
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.1917832,
+          0.4324579,
+          0.1050225,
+          0.0171358
+        ],
+        [
+          0.1917832,
+          0.4495937,
+          0.1050225,
+          0.0171358
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-016",
+      "mpn": "059264",
+      "printed_label": "059264 x 2",
+      "quantity_annotation": 2,
+      "label_bounds_px": [
+        19.32,
+        466.87,
+        63.05,
+        34.58
+      ],
+      "anchor_px": [
+        112.88,
+        498.4
+      ],
+      "label_bounds": [
+        0.0123926,
+        0.4627056,
+        0.0404426,
+        0.0342716
+      ],
+      "anchor": [
+        0.0724054,
+        0.4939544
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          19.32,
+          466.87,
+          63.05,
+          17.29
+        ],
+        [
+          19.32,
+          484.16,
+          63.05,
+          17.29
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.0123926,
+          0.4627056,
+          0.0404426,
+          0.0171358
+        ],
+        [
+          0.0123926,
+          0.4798414,
+          0.0404426,
+          0.0171358
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-017",
+      "mpn": "059102",
+      "printed_label": "059102 x 2",
+      "quantity_annotation": 2,
+      "label_bounds_px": [
+        351.87,
+        491.28,
+        64.07,
+        35.6
+      ],
+      "anchor_px": [
+        301.02,
+        503.48
+      ],
+      "label_bounds": [
+        0.2257024,
+        0.4868979,
+        0.0410969,
+        0.0352825
+      ],
+      "anchor": [
+        0.1930853,
+        0.4989891
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          351.87,
+          491.28,
+          64.07,
+          17.8
+        ],
+        [
+          351.87,
+          509.08,
+          64.07,
+          17.8
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.2257024,
+          0.4868979,
+          0.0410969,
+          0.0176412
+        ],
+        [
+          0.2257024,
+          0.5045391,
+          0.0410969,
+          0.0176412
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-018",
+      "mpn": "052055",
+      "printed_label": "052055",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        91.53,
+        594.01,
+        63.05,
+        18.31
+      ],
+      "anchor_px": [
+        186.1,
+        575.7
+      ],
+      "label_bounds": [
+        0.0587107,
+        0.5887116,
+        0.0404426,
+        0.0181467
+      ],
+      "anchor": [
+        0.1193714,
+        0.5705649
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          91.53,
+          594.01,
+          63.05,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.0587107,
+          0.5887116,
+          0.0404426,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-019",
+      "mpn": "059038",
+      "printed_label": "059038 x 2",
+      "quantity_annotation": 2,
+      "label_bounds_px": [
+        189.15,
+        600.11,
+        64.07,
+        35.6
+      ],
+      "anchor_px": [
+        269.49,
+        562.48
+      ],
+      "label_bounds": [
+        0.1213278,
+        0.5947572,
+        0.0410969,
+        0.0352825
+      ],
+      "anchor": [
+        0.1728608,
+        0.5574628
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          189.15,
+          600.11,
+          64.07,
+          17.8
+        ],
+        [
+          189.15,
+          617.91,
+          64.07,
+          17.8
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.1213278,
+          0.5947572,
+          0.0410969,
+          0.0176412
+        ],
+        [
+          0.1213278,
+          0.6123984,
+          0.0410969,
+          0.0176412
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-020",
+      "mpn": "059037",
+      "printed_label": "059037 x 2",
+      "quantity_annotation": 2,
+      "label_bounds_px": [
+        197.29,
+        660.12,
+        64.07,
+        35.6
+      ],
+      "anchor_px": [
+        292.88,
+        575.7
+      ],
+      "label_bounds": [
+        0.1265491,
+        0.6542319,
+        0.0410969,
+        0.0352825
+      ],
+      "anchor": [
+        0.187864,
+        0.5705649
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          197.29,
+          660.12,
+          64.07,
+          17.8
+        ],
+        [
+          197.29,
+          677.92,
+          64.07,
+          17.8
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.1265491,
+          0.6542319,
+          0.0410969,
+          0.0176412
+        ],
+        [
+          0.1265491,
+          0.6718731,
+          0.0410969,
+          0.0176412
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-021",
+      "mpn": "052409",
+      "printed_label": "052409",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        633.57,
+        87.47,
+        62.03,
+        18.31
+      ],
+      "anchor_px": [
+        738.31,
+        121.04
+      ],
+      "label_bounds": [
+        0.4063951,
+        0.0866898,
+        0.0397883,
+        0.0181467
+      ],
+      "anchor": [
+        0.4735792,
+        0.1199604
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          633.57,
+          87.47,
+          62.03,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.4063951,
+          0.0866898,
+          0.0397883,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-022",
+      "mpn": "052407B",
+      "printed_label": "052407B",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        840.01,
+        165.79,
+        75.26,
+        18.31
+      ],
+      "anchor_px": [
+        781.03,
+        213.6
+      ],
+      "label_bounds": [
+        0.5388133,
+        0.1643112,
+        0.0482745,
+        0.0181467
+      ],
+      "anchor": [
+        0.5009814,
+        0.2116947
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          840.01,
+          165.79,
+          75.26,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.5388133,
+          0.1643112,
+          0.0482745,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-023",
+      "mpn": "209058",
+      "printed_label": "209058",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        841.03,
+        230.89,
+        64.07,
+        18.31
+      ],
+      "anchor_px": [
+        780.01,
+        255.3
+      ],
+      "label_bounds": [
+        0.5394676,
+        0.2288305,
+        0.0410969,
+        0.0181467
+      ],
+      "anchor": [
+        0.5003271,
+        0.2530228
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          841.03,
+          230.89,
+          64.07,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.5394676,
+          0.2288305,
+          0.0410969,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-024",
+      "mpn": "050244",
+      "printed_label": "050244",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        841.03,
+        256.32,
+        64.07,
+        18.31
+      ],
+      "anchor_px": [
+        776.96,
+        268.52
+      ],
+      "label_bounds": [
+        0.5394676,
+        0.2540337,
+        0.0410969,
+        0.0181467
+      ],
+      "anchor": [
+        0.4983708,
+        0.2661249
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          841.03,
+          256.32,
+          64.07,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.5394676,
+          0.2540337,
+          0.0410969,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-025",
+      "mpn": "052404B",
+      "printed_label": "052404B",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        462.72,
+        304.12,
+        75.26,
+        18.31
+      ],
+      "anchor_px": [
+        589.84,
+        294.97
+      ],
+      "label_bounds": [
+        0.2968056,
+        0.3014073,
+        0.0482745,
+        0.0181467
+      ],
+      "anchor": [
+        0.3783451,
+        0.2923389
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          462.72,
+          304.12,
+          75.26,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.2968056,
+          0.3014073,
+          0.0482745,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-026",
+      "mpn": "050405B",
+      "printed_label": "050405B",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        535.94,
+        347.86,
+        76.27,
+        18.31
+      ],
+      "anchor_px": [
+        649.84,
+        318.36
+      ],
+      "label_bounds": [
+        0.3437716,
+        0.3447572,
+        0.0489224,
+        0.0181467
+      ],
+      "anchor": [
+        0.4168313,
+        0.3155203
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          535.94,
+          347.86,
+          76.27,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.3437716,
+          0.3447572,
+          0.0489224,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-027",
+      "mpn": "709034",
+      "printed_label": "709034",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        771.87,
+        305.14,
+        64.07,
+        18.31
+      ],
+      "anchor_px": [
+        725.09,
+        340.74
+      ],
+      "label_bounds": [
+        0.4951058,
+        0.3024182,
+        0.0410969,
+        0.0181467
+      ],
+      "anchor": [
+        0.4650994,
+        0.3377007
+      ],
+      "anchor_kind": "annotation_or_assembly_axis",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          771.87,
+          305.14,
+          64.07,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.4951058,
+          0.3024182,
+          0.0410969,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-028",
+      "mpn": "05240B",
+      "printed_label": "05240B",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        611.19,
+        387.53,
+        66.1,
+        18.31
+      ],
+      "anchor_px": [
+        706.79,
+        404.82
+      ],
+      "label_bounds": [
+        0.3920398,
+        0.3840733,
+        0.042399,
+        0.0181467
+      ],
+      "anchor": [
+        0.4533611,
+        0.4012091
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          611.19,
+          387.53,
+          66.1,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.3920398,
+          0.3840733,
+          0.042399,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-029",
+      "mpn": "0524245F",
+      "printed_label": "0524245F (051262 BUSHING) (NOT SHOWN) (REPAIR ONLY)",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        502.38,
+        437.37,
+        142.37,
+        70.18
+      ],
+      "anchor_px": [
+        466.78,
+        570.61
+      ],
+      "label_bounds": [
+        0.322245,
+        0.4334688,
+        0.0913214,
+        0.069554
+      ],
+      "anchor": [
+        0.2994099,
+        0.5655203
+      ],
+      "anchor_kind": "annotation_or_assembly_axis",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          502.38,
+          437.37,
+          142.37,
+          17.545
+        ],
+        [
+          502.38,
+          454.915,
+          142.37,
+          17.545
+        ],
+        [
+          502.38,
+          472.46000000000004,
+          142.37,
+          17.545
+        ],
+        [
+          502.38,
+          490.005,
+          142.37,
+          17.545
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.322245,
+          0.4334688,
+          0.0913214,
+          0.0173885
+        ],
+        [
+          0.322245,
+          0.4508573,
+          0.0913214,
+          0.0173885
+        ],
+        [
+          0.322245,
+          0.4682458,
+          0.0913214,
+          0.0173885
+        ],
+        [
+          0.322245,
+          0.4856343,
+          0.0913214,
+          0.0173885
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-030",
+      "mpn": "809006",
+      "printed_label": "809006",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        352.89,
+        553.32,
+        64.07,
+        18.31
+      ],
+      "anchor_px": [
+        450.51,
+        582.82
+      ],
+      "label_bounds": [
+        0.2263566,
+        0.5483845,
+        0.0410969,
+        0.0181467
+      ],
+      "anchor": [
+        0.2889737,
+        0.5776214
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          352.89,
+          553.32,
+          64.07,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.2263566,
+          0.5483845,
+          0.0410969,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-031",
+      "mpn": "709043",
+      "printed_label": "709043",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        551.19,
+        547.22,
+        65.09,
+        18.31
+      ],
+      "anchor_px": [
+        524.75,
+        568.58
+      ],
+      "label_bounds": [
+        0.3535536,
+        0.5423389,
+        0.0417511,
+        0.0181467
+      ],
+      "anchor": [
+        0.336594,
+        0.5635084
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          551.19,
+          547.22,
+          65.09,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.3535536,
+          0.5423389,
+          0.0417511,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-032",
+      "mpn": "889009",
+      "printed_label": "889009 x 2",
+      "quantity_annotation": 2,
+      "label_bounds_px": [
+        549.16,
+        596.04,
+        63.05,
+        35.6
+      ],
+      "anchor_px": [
+        682.38,
+        653.0
+      ],
+      "label_bounds": [
+        0.3522514,
+        0.5907235,
+        0.0404426,
+        0.0352825
+      ],
+      "anchor": [
+        0.4377037,
+        0.6471754
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          549.16,
+          596.04,
+          63.05,
+          17.8
+        ],
+        [
+          549.16,
+          613.8399999999999,
+          63.05,
+          17.8
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.3522514,
+          0.5907235,
+          0.0404426,
+          0.0176412
+        ],
+        [
+          0.3522514,
+          0.6083647,
+          0.0404426,
+          0.0176412
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-033",
+      "mpn": "051243",
+      "printed_label": "051243",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        372.21,
+        623.51,
+        64.07,
+        18.31
+      ],
+      "anchor_px": [
+        541.02,
+        734.37
+      ],
+      "label_bounds": [
+        0.2387492,
+        0.6179485,
+        0.0410969,
+        0.0181467
+      ],
+      "anchor": [
+        0.3470301,
+        0.7278196
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          372.21,
+          623.51,
+          64.07,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.2387492,
+          0.6179485,
+          0.0410969,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-034",
+      "mpn": "059143",
+      "printed_label": "059143",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        366.11,
+        651.98,
+        64.07,
+        18.31
+      ],
+      "anchor_px": [
+        524.75,
+        734.37
+      ],
+      "label_bounds": [
+        0.2348364,
+        0.6461645,
+        0.0410969,
+        0.0181467
+      ],
+      "anchor": [
+        0.336594,
+        0.7278196
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          366.11,
+          651.98,
+          64.07,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.2348364,
+          0.6461645,
+          0.0410969,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-035",
+      "mpn": "059201",
+      "printed_label": "059201",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        361.02,
+        683.52,
+        64.07,
+        18.31
+      ],
+      "anchor_px": [
+        510.51,
+        770.99
+      ],
+      "label_bounds": [
+        0.2315715,
+        0.6774232,
+        0.0410969,
+        0.0181467
+      ],
+      "anchor": [
+        0.3274599,
+        0.764113
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          361.02,
+          683.52,
+          64.07,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.2315715,
+          0.6774232,
+          0.0410969,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-036",
+      "mpn": "050204",
+      "printed_label": "050204",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        351.87,
+        712.0,
+        65.09,
+        18.31
+      ],
+      "anchor_px": [
+        471.87,
+        780.14
+      ],
+      "label_bounds": [
+        0.2257024,
+        0.7056492,
+        0.0417511,
+        0.0181467
+      ],
+      "anchor": [
+        0.3026748,
+        0.7731814
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          351.87,
+          712.0,
+          65.09,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.2257024,
+          0.7056492,
+          0.0417511,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-037",
+      "mpn": "052400B",
+      "printed_label": "052400B",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        516.62,
+        650.97,
+        75.26,
+        18.31
+      ],
+      "anchor_px": [
+        634.58,
+        682.5
+      ],
+      "label_bounds": [
+        0.3313791,
+        0.6451635,
+        0.0482745,
+        0.0181467
+      ],
+      "anchor": [
+        0.407043,
+        0.6764123
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          516.62,
+          650.97,
+          75.26,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.3313791,
+          0.6451635,
+          0.0482745,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-038",
+      "mpn": "059102",
+      "printed_label": "059102 x 4, LOCTITE 690 (PERMANENT) AND TORQUE SECURELY",
+      "quantity_annotation": 4,
+      "label_bounds_px": [
+        792.21,
+        370.24,
+        215.6,
+        54.93
+      ],
+      "anchor_px": [
+        957.98,
+        454.66
+      ],
+      "label_bounds": [
+        0.5081527,
+        0.3669376,
+        0.1382938,
+        0.05444
+      ],
+      "anchor": [
+        0.6144836,
+        0.4506046
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          792.21,
+          370.24,
+          97.63,
+          18.31
+        ],
+        [
+          792.21,
+          390.58,
+          212.54,
+          18.31
+        ],
+        [
+          792.21,
+          408.89,
+          186.1,
+          17.29
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.5081527,
+          0.3669376,
+          0.0626235,
+          0.0181467
+        ],
+        [
+          0.5081527,
+          0.3870961,
+          0.136331,
+          0.0181467
+        ],
+        [
+          0.5081527,
+          0.4052428,
+          0.1193714,
+          0.0171358
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-039",
+      "mpn": "052415A",
+      "printed_label": "052415A",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        949.84,
+        363.12,
+        75.26,
+        18.31
+      ],
+      "anchor_px": [
+        1049.5,
+        443.47
+      ],
+      "label_bounds": [
+        0.6092623,
+        0.3598811,
+        0.0482745,
+        0.0181467
+      ],
+      "anchor": [
+        0.6731879,
+        0.4395144
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          949.84,
+          363.12,
+          75.26,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.6092623,
+          0.3598811,
+          0.0482745,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-040",
+      "mpn": "059443",
+      "printed_label": "059443 x 2",
+      "quantity_annotation": 2,
+      "label_bounds_px": [
+        838.99,
+        683.52,
+        66.1,
+        35.6
+      ],
+      "anchor_px": [
+        788.14,
+        673.34
+      ],
+      "label_bounds": [
+        0.5381591,
+        0.6774232,
+        0.042399,
+        0.0352825
+      ],
+      "anchor": [
+        0.505542,
+        0.667334
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          838.99,
+          683.52,
+          66.1,
+          17.8
+        ],
+        [
+          838.99,
+          701.3199999999999,
+          66.1,
+          17.8
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.5381591,
+          0.6774232,
+          0.042399,
+          0.0176412
+        ],
+        [
+          0.5381591,
+          0.6950644,
+          0.042399,
+          0.0176412
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-041",
+      "mpn": "05402B",
+      "printed_label": "05402B x 2",
+      "quantity_annotation": 2,
+      "label_bounds_px": [
+        770.86,
+        729.29,
+        66.1,
+        35.6
+      ],
+      "anchor_px": [
+        728.14,
+        730.3
+      ],
+      "label_bounds": [
+        0.494458,
+        0.7227849,
+        0.042399,
+        0.0352825
+      ],
+      "anchor": [
+        0.4670558,
+        0.7237859
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          770.86,
+          729.29,
+          66.1,
+          17.8
+        ],
+        [
+          770.86,
+          747.0899999999999,
+          66.1,
+          17.8
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.494458,
+          0.7227849,
+          0.042399,
+          0.0176412
+        ],
+        [
+          0.494458,
+          0.7404262,
+          0.042399,
+          0.0176412
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-042",
+      "mpn": "054028",
+      "printed_label": "054028",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        742.38,
+        793.37,
+        65.09,
+        18.31
+      ],
+      "anchor_px": [
+        692.55,
+        795.4
+      ],
+      "label_bounds": [
+        0.4761899,
+        0.7862934,
+        0.0417511,
+        0.0181467
+      ],
+      "anchor": [
+        0.4442271,
+        0.7883053
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          742.38,
+          793.37,
+          65.09,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.4761899,
+          0.7862934,
+          0.0417511,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-043",
+      "mpn": "059238",
+      "printed_label": "059238 x 2",
+      "quantity_annotation": 2,
+      "label_bounds_px": [
+        686.45,
+        820.83,
+        65.09,
+        35.6
+      ],
+      "anchor_px": [
+        615.26,
+        795.4
+      ],
+      "label_bounds": [
+        0.4403143,
+        0.8135084,
+        0.0417511,
+        0.0352825
+      ],
+      "anchor": [
+        0.3946504,
+        0.7883053
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          686.45,
+          820.83,
+          65.09,
+          17.8
+        ],
+        [
+          686.45,
+          838.63,
+          65.09,
+          17.8
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.4403143,
+          0.8135084,
+          0.0417511,
+          0.0176412
+        ],
+        [
+          0.4403143,
+          0.8311497,
+          0.0417511,
+          0.0176412
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-044",
+      "mpn": "052403",
+      "printed_label": "052403",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        649.84,
+        865.58,
+        65.09,
+        18.31
+      ],
+      "anchor_px": [
+        567.46,
+        805.57
+      ],
+      "label_bounds": [
+        0.4168313,
+        0.8578593,
+        0.0417511,
+        0.0181467
+      ],
+      "anchor": [
+        0.3639897,
+        0.7983845
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          649.84,
+          865.58,
+          65.09,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.4168313,
+          0.8578593,
+          0.0417511,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-045",
+      "mpn": "050422",
+      "printed_label": "050422 Rubber Pad, Typ. (Repair Only)",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        607.13,
+        902.2,
+        127.12,
+        51.87
+      ],
+      "anchor_px": [
+        555.26,
+        864.57
+      ],
+      "label_bounds": [
+        0.3894355,
+        0.8941526,
+        0.0815394,
+        0.0514073
+      ],
+      "anchor": [
+        0.3561642,
+        0.8568583
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          607.13,
+          902.2,
+          127.12,
+          17.29
+        ],
+        [
+          607.13,
+          919.49,
+          127.12,
+          17.29
+        ],
+        [
+          607.13,
+          936.7800000000001,
+          127.12,
+          17.29
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.3894355,
+          0.8941526,
+          0.0815394,
+          0.0171358
+        ],
+        [
+          0.3894355,
+          0.9112884,
+          0.0815394,
+          0.0171358
+        ],
+        [
+          0.3894355,
+          0.9284242,
+          0.0815394,
+          0.0171358
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-046",
+      "mpn": "050200",
+      "printed_label": "050200",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        258.31,
+        809.64,
+        65.09,
+        18.31
+      ],
+      "anchor_px": [
+        379.33,
+        835.07
+      ],
+      "label_bounds": [
+        0.1656895,
+        0.8024182,
+        0.0417511,
+        0.0181467
+      ],
+      "anchor": [
+        0.2433162,
+        0.8276214
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          258.31,
+          809.64,
+          65.09,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.1656895,
+          0.8024182,
+          0.0417511,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-047",
+      "mpn": "050205",
+      "printed_label": "050205",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        209.49,
+        845.24,
+        65.09,
+        18.31
+      ],
+      "anchor_px": [
+        345.77,
+        877.79
+      ],
+      "label_bounds": [
+        0.1343746,
+        0.8377007,
+        0.0417511,
+        0.0181467
+      ],
+      "anchor": [
+        0.2217896,
+        0.8699604
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          209.49,
+          845.24,
+          65.09,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.1343746,
+          0.8377007,
+          0.0417511,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-048",
+      "mpn": "050203",
+      "printed_label": "050203",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        487.12,
+        929.66,
+        65.09,
+        18.31
+      ],
+      "anchor_px": [
+        455.6,
+        857.45
+      ],
+      "label_bounds": [
+        0.3124567,
+        0.9213677,
+        0.0417511,
+        0.0181467
+      ],
+      "anchor": [
+        0.2922386,
+        0.8498018
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          487.12,
+          929.66,
+          65.09,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.3124567,
+          0.9213677,
+          0.0417511,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-049",
+      "mpn": "052401B",
+      "printed_label": "052401B",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        195.26,
+        972.38,
+        75.26,
+        18.31
+      ],
+      "anchor_px": [
+        306.11,
+        941.87
+      ],
+      "label_bounds": [
+        0.125247,
+        0.9637066,
+        0.0482745,
+        0.0181467
+      ],
+      "anchor": [
+        0.1963502,
+        0.9334688
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          195.26,
+          972.38,
+          75.26,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.125247,
+          0.9637066,
+          0.0482745,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-050",
+      "mpn": "059143",
+      "printed_label": "059143",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        1227.47,
+        157.66,
+        65.09,
+        18.31
+      ],
+      "anchor_px": [
+        1347.47,
+        253.27
+      ],
+      "label_bounds": [
+        0.7873445,
+        0.1562537,
+        0.0417511,
+        0.0181467
+      ],
+      "anchor": [
+        0.8643169,
+        0.2510109
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1227.47,
+          157.66,
+          65.09,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.7873445,
+          0.1562537,
+          0.0417511,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-051",
+      "mpn": "059015",
+      "printed_label": "059015",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        1445.1,
+        137.31,
+        65.09,
+        18.31
+      ],
+      "anchor_px": [
+        1373.91,
+        244.11
+      ],
+      "label_bounds": [
+        0.9269403,
+        0.1360852,
+        0.0417511,
+        0.0181467
+      ],
+      "anchor": [
+        0.8812765,
+        0.2419326
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1445.1,
+          137.31,
+          65.09,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.9269403,
+          0.1360852,
+          0.0417511,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-052",
+      "mpn": "059164",
+      "printed_label": "059164",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        1457.3,
+        171.9,
+        65.09,
+        18.31
+      ],
+      "anchor_px": [
+        1403.41,
+        254.28
+      ],
+      "label_bounds": [
+        0.9347659,
+        0.1703667,
+        0.0417511,
+        0.0181467
+      ],
+      "anchor": [
+        0.9001988,
+        0.2520119
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1457.3,
+          171.9,
+          65.09,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.9347659,
+          0.1703667,
+          0.0417511,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-053",
+      "mpn": "050145",
+      "printed_label": "050145",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        1486.8,
+        206.48,
+        62.03,
+        18.31
+      ],
+      "anchor_px": [
+        1455.27,
+        257.34
+      ],
+      "label_bounds": [
+        0.9536883,
+        0.2046383,
+        0.0397883,
+        0.0181467
+      ],
+      "anchor": [
+        0.9334638,
+        0.2550446
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1486.8,
+          206.48,
+          62.03,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.9536883,
+          0.2046383,
+          0.0397883,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-054",
+      "mpn": "059225",
+      "printed_label": "059225 x 2",
+      "quantity_annotation": 2,
+      "label_bounds_px": [
+        1171.54,
+        192.24,
+        65.09,
+        35.6
+      ],
+      "anchor_px": [
+        1300.69,
+        298.02
+      ],
+      "label_bounds": [
+        0.7514689,
+        0.1905253,
+        0.0417511,
+        0.0352825
+      ],
+      "anchor": [
+        0.8343105,
+        0.2953617
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1171.54,
+          192.24,
+          65.09,
+          17.8
+        ],
+        [
+          1171.54,
+          210.04000000000002,
+          65.09,
+          17.8
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.7514689,
+          0.1905253,
+          0.0417511,
+          0.0176412
+        ],
+        [
+          0.7514689,
+          0.2081665,
+          0.0417511,
+          0.0176412
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-055",
+      "mpn": "052226",
+      "printed_label": "052226",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        1151.2,
+        232.92,
+        65.09,
+        18.31
+      ],
+      "anchor_px": [
+        1279.34,
+        325.48
+      ],
+      "label_bounds": [
+        0.7384221,
+        0.2308424,
+        0.0417511,
+        0.0181467
+      ],
+      "anchor": [
+        0.8206158,
+        0.3225768
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1151.2,
+          232.92,
+          65.09,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.7384221,
+          0.2308424,
+          0.0417511,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-056",
+      "mpn": "050212F",
+      "printed_label": "050212F",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        1122.72,
+        262.42,
+        76.27,
+        18.31
+      ],
+      "anchor_px": [
+        1252.89,
+        325.48
+      ],
+      "label_bounds": [
+        0.7201539,
+        0.2600793,
+        0.0489224,
+        0.0181467
+      ],
+      "anchor": [
+        0.8036498,
+        0.3225768
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1122.72,
+          262.42,
+          76.27,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.7201539,
+          0.2600793,
+          0.0489224,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-057",
+      "mpn": "059230",
+      "printed_label": "059230",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        1113.57,
+        289.88,
+        65.09,
+        18.31
+      ],
+      "anchor_px": [
+        1227.47,
+        330.57
+      ],
+      "label_bounds": [
+        0.7142848,
+        0.2872944,
+        0.0417511,
+        0.0181467
+      ],
+      "anchor": [
+        0.7873445,
+        0.3276214
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1113.57,
+          289.88,
+          65.09,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.7142848,
+          0.2872944,
+          0.0417511,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-058",
+      "mpn": "050229",
+      "printed_label": "050229",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        1087.13,
+        316.33,
+        65.09,
+        18.31
+      ],
+      "anchor_px": [
+        1202.05,
+        352.95
+      ],
+      "label_bounds": [
+        0.6973252,
+        0.3135084,
+        0.0417511,
+        0.0181467
+      ],
+      "anchor": [
+        0.7710391,
+        0.3498018
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1087.13,
+          316.33,
+          65.09,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.6973252,
+          0.3135084,
+          0.0417511,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-059",
+      "mpn": "059331",
+      "printed_label": "059331 x 2",
+      "quantity_annotation": 2,
+      "label_bounds_px": [
+        1051.54,
+        343.79,
+        65.09,
+        35.6
+      ],
+      "anchor_px": [
+        1149.17,
+        391.6
+      ],
+      "label_bounds": [
+        0.6744965,
+        0.3407235,
+        0.0417511,
+        0.0352825
+      ],
+      "anchor": [
+        0.7371199,
+        0.388107
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1051.54,
+          343.79,
+          65.09,
+          17.8
+        ],
+        [
+          1051.54,
+          361.59000000000003,
+          65.09,
+          17.8
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.6744965,
+          0.3407235,
+          0.0417511,
+          0.0176412
+        ],
+        [
+          0.6744965,
+          0.3583647,
+          0.0417511,
+          0.0176412
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-060",
+      "mpn": "050249",
+      "printed_label": "050249",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        1055.6,
+        388.55,
+        66.1,
+        18.31
+      ],
+      "anchor_px": [
+        1193.91,
+        404.82
+      ],
+      "label_bounds": [
+        0.6771007,
+        0.3850842,
+        0.042399,
+        0.0181467
+      ],
+      "anchor": [
+        0.7658178,
+        0.4012091
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1055.6,
+          388.55,
+          66.1,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.6771007,
+          0.3850842,
+          0.042399,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-061",
+      "mpn": "054219",
+      "printed_label": "054219",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        1482.73,
+        354.98,
+        65.09,
+        18.31
+      ],
+      "anchor_px": [
+        1431.88,
+        327.52
+      ],
+      "label_bounds": [
+        0.9510776,
+        0.3518137,
+        0.0417511,
+        0.0181467
+      ],
+      "anchor": [
+        0.9184606,
+        0.3245986
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1482.73,
+          354.98,
+          65.09,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.9510776,
+          0.3518137,
+          0.0417511,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-062",
+      "mpn": "059330",
+      "printed_label": "059330 x 2",
+      "quantity_annotation": 2,
+      "label_bounds_px": [
+        1365.78,
+        405.84,
+        66.1,
+        35.6
+      ],
+      "anchor_px": [
+        1316.96,
+        388.55
+      ],
+      "label_bounds": [
+        0.8760616,
+        0.40222,
+        0.042399,
+        0.0352825
+      ],
+      "anchor": [
+        0.8447466,
+        0.3850842
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1365.78,
+          405.84,
+          66.1,
+          17.8
+        ],
+        [
+          1365.78,
+          423.64,
+          66.1,
+          17.8
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.8760616,
+          0.40222,
+          0.042399,
+          0.0176412
+        ],
+        [
+          0.8760616,
+          0.4198612,
+          0.042399,
+          0.0176412
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-063",
+      "mpn": "059329",
+      "printed_label": "059329 x 2",
+      "quantity_annotation": 2,
+      "label_bounds_px": [
+        1342.39,
+        449.57,
+        66.1,
+        35.6
+      ],
+      "anchor_px": [
+        1291.54,
+        411.94
+      ],
+      "label_bounds": [
+        0.8610584,
+        0.44556,
+        0.042399,
+        0.0352825
+      ],
+      "anchor": [
+        0.8284413,
+        0.4082656
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1342.39,
+          449.57,
+          66.1,
+          17.8
+        ],
+        [
+          1342.39,
+          467.37,
+          66.1,
+          17.8
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.8610584,
+          0.44556,
+          0.042399,
+          0.0176412
+        ],
+        [
+          0.8610584,
+          0.4632012,
+          0.042399,
+          0.0176412
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-064",
+      "mpn": "052221",
+      "printed_label": "052221",
+      "quantity_annotation": null,
+      "label_bounds_px": [
+        1283.4,
+        490.26,
+        65.09,
+        18.31
+      ],
+      "anchor_px": [
+        1232.56,
+        451.61
+      ],
+      "label_bounds": [
+        0.82322,
+        0.485887,
+        0.0417511,
+        0.0181467
+      ],
+      "anchor": [
+        0.7906094,
+        0.4475818
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1283.4,
+          490.26,
+          65.09,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.82322,
+          0.485887,
+          0.0417511,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-065",
+      "mpn": "059057",
+      "printed_label": "059057 x 4",
+      "quantity_annotation": 4,
+      "label_bounds_px": [
+        1259.0,
+        531.96,
+        66.1,
+        35.6
+      ],
+      "anchor_px": [
+        1199.0,
+        519.76
+      ],
+      "label_bounds": [
+        0.807569,
+        0.5272151,
+        0.042399,
+        0.0352825
+      ],
+      "anchor": [
+        0.7690827,
+        0.5151239
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1259.0,
+          531.96,
+          66.1,
+          17.8
+        ],
+        [
+          1259.0,
+          549.76,
+          66.1,
+          17.8
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.807569,
+          0.5272151,
+          0.042399,
+          0.0176412
+        ],
+        [
+          0.807569,
+          0.5448563,
+          0.042399,
+          0.0176412
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-066",
+      "mpn": "052214",
+      "printed_label": "052214 x 4",
+      "quantity_annotation": 4,
+      "label_bounds_px": [
+        1244.76,
+        579.77,
+        66.1,
+        35.6
+      ],
+      "anchor_px": [
+        1186.79,
+        529.93
+      ],
+      "label_bounds": [
+        0.7984349,
+        0.5745986,
+        0.042399,
+        0.0352825
+      ],
+      "anchor": [
+        0.7612508,
+        0.5252032
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1244.76,
+          579.77,
+          66.1,
+          17.8
+        ],
+        [
+          1244.76,
+          597.5699999999999,
+          66.1,
+          17.8
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.7984349,
+          0.5745986,
+          0.042399,
+          0.0176412
+        ],
+        [
+          0.7984349,
+          0.5922398,
+          0.042399,
+          0.0176412
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-067",
+      "mpn": "059426",
+      "printed_label": "059426 x 2",
+      "quantity_annotation": 2,
+      "label_bounds_px": [
+        1121.71,
+        623.51,
+        93.56,
+        18.31
+      ],
+      "anchor_px": [
+        1077.98,
+        605.2
+      ],
+      "label_bounds": [
+        0.7195061,
+        0.6179485,
+        0.0600128,
+        0.0181467
+      ],
+      "anchor": [
+        0.6914561,
+        0.5998018
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1121.71,
+          623.51,
+          93.56,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.7195061,
+          0.6179485,
+          0.0600128,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-068",
+      "mpn": "050412",
+      "printed_label": "050412 x 4",
+      "quantity_annotation": 4,
+      "label_bounds_px": [
+        1109.5,
+        653.0,
+        92.54,
+        18.31
+      ],
+      "anchor_px": [
+        1059.67,
+        612.32
+      ],
+      "label_bounds": [
+        0.7116742,
+        0.6471754,
+        0.0593586,
+        0.0181467
+      ],
+      "anchor": [
+        0.6797114,
+        0.6068583
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1109.5,
+          653.0,
+          92.54,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.7116742,
+          0.6471754,
+          0.0593586,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-069",
+      "mpn": "0504108",
+      "printed_label": "0504108 x 2",
+      "quantity_annotation": 2,
+      "label_bounds_px": [
+        1094.25,
+        683.52,
+        106.78,
+        18.31
+      ],
+      "anchor_px": [
+        1025.1,
+        611.3
+      ],
+      "label_bounds": [
+        0.7018922,
+        0.6774232,
+        0.0684926,
+        0.0181467
+      ],
+      "anchor": [
+        0.6575369,
+        0.6058474
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1094.25,
+          683.52,
+          106.78,
+          18.31
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.7018922,
+          0.6774232,
+          0.0684926,
+          0.0181467
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-070",
+      "mpn": "050413",
+      "printed_label": "050413 x 8",
+      "quantity_annotation": 8,
+      "label_bounds_px": [
+        1080.01,
+        716.06,
+        66.1,
+        35.6
+      ],
+      "anchor_px": [
+        997.64,
+        613.33
+      ],
+      "label_bounds": [
+        0.6927582,
+        0.7096729,
+        0.042399,
+        0.0352825
+      ],
+      "anchor": [
+        0.639923,
+        0.6078593
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1080.01,
+          716.06,
+          66.1,
+          17.8
+        ],
+        [
+          1080.01,
+          733.8599999999999,
+          66.1,
+          17.8
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.6927582,
+          0.7096729,
+          0.042399,
+          0.0176412
+        ],
+        [
+          0.6927582,
+          0.7273142,
+          0.042399,
+          0.0176412
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    },
+    {
+      "id": "07TT-p4-071",
+      "mpn": "050418",
+      "printed_label": "050418 x 8",
+      "quantity_annotation": 8,
+      "label_bounds_px": [
+        1076.96,
+        764.89,
+        66.1,
+        35.6
+      ],
+      "anchor_px": [
+        984.42,
+        629.61
+      ],
+      "label_bounds": [
+        0.6908018,
+        0.7580674,
+        0.042399,
+        0.0352825
+      ],
+      "anchor": [
+        0.6314432,
+        0.6239941
+      ],
+      "anchor_kind": "visible_arrow_tip",
+      "verification": "manual_visual_estimate",
+      "source_page": 4,
+      "hit_regions_px": [
+        [
+          1076.96,
+          764.89,
+          66.1,
+          17.8
+        ],
+        [
+          1076.96,
+          782.6899999999999,
+          66.1,
+          17.8
+        ]
+      ],
+      "hit_regions": [
+        [
+          0.6908018,
+          0.7580674,
+          0.042399,
+          0.0176412
+        ],
+        [
+          0.6908018,
+          0.7757086,
+          0.042399,
+          0.0176412
+        ]
+      ],
+      "manufacturer_status": "not_reconciled"
+    }
+  ],
+  "known_issues": [
+    {
+      "printed": "050080",
+      "original": "052080",
+      "status": "apparent mismatch"
+    },
+    {
+      "printed": "050052",
+      "original": "052052",
+      "status": "apparent mismatch"
+    },
+    {
+      "printed": "0524245F",
+      "original": "054245F",
+      "status": "apparent mismatch"
+    },
+    {
+      "printed": "059443",
+      "original": "059323",
+      "status": "apparent mismatch"
+    },
+    {
+      "printed": "0504108",
+      "original": "050410B",
+      "status": "apparent mismatch"
+    },
+    {
+      "printed": "054028",
+      "original": "054002B",
+      "status": "requires inspection"
+    },
+    {
+      "printed": null,
+      "original": "059328",
+      "status": "not visibly labeled in enhanced artwork"
+    },
+    {
+      "printed": null,
+      "original": "059206",
+      "status": "not visibly labeled in enhanced artwork"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "captured_at_utc": "2026-12-10T11:10:00+00:00",
+  "index_url": "https://greatlakestapingtools.com/schematics",
+  "index_http_status": 200,
+  "discovered_tapetech_detail_pages": 29,
+  "unique_detail_paths": 29,
+  "in_scope_index_rows": 23,
+  "excluded_power_assist_or_maxxbox_rows": 6,
+  "unique_in_scope_pdf_urls": 22,
+  "pdfs_downloaded": true,
+  "page_count_tool": "PyMuPDF"
+}

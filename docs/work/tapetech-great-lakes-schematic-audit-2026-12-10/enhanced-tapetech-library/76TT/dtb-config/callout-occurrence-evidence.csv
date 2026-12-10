@@ -1,0 +1,39 @@
+﻿model,page,hotspot_id,source_file,source_occurrence_id,printed_label,mpn,quantity_annotation,description,label_bounds_px,target_anchor_px,leader_geometry,target_description,verification_status,source_association_issue,bounds_conversion_valid
+76TT,1,76TT-1-76TT-01,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-01,724061F X 2,724061F,2,,"[757, 17, 91, 39]","[697, 178]",null,,not specified,,True
+76TT,1,76TT-1-76TT-02,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-02,729063 X 4,729063,4,,"[560, 82, 78, 39]","[661, 153]",null,,not specified,,True
+76TT,1,76TT-1-76TT-03,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-03,729071,729071,,,"[1078, 65, 74, 18]","[978, 153]",null,,not specified,,True
+76TT,1,76TT-1-76TT-04,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-04,709006,709006,,,"[891, 106, 78, 17]","[838, 252]",null,,not specified,,True
+76TT,1,76TT-1-76TT-05,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-05,724065,724065,,,"[1254, 48, 96, 17]","[1209, 121]",null,,not specified,,True
+76TT,1,76TT-1-76TT-06,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-06,700029,700029,,,"[1440, 33, 79, 17]","[1374, 156]",null,,not specified,,True
+76TT,1,76TT-1-76TT-07,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-07,700037 X 2,700037,2,,"[1078, 139, 82, 39]","[1002, 211]",null,,not specified,,True
+76TT,1,76TT-1-76TT-08,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-08,700036 X 2,700036,2,,"[1079, 201, 77, 39]","[992, 269]",null,,not specified,,True
+76TT,1,76TT-1-76TT-09,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-09,700004F,700004F,,,"[1505, 185, 91, 17]","[1438, 164]",null,,not specified,,True
+76TT,1,76TT-1-76TT-10,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-10,700005,700005,,,"[1416, 233, 78, 18]","[1338, 211]",null,,not specified,,True
+76TT,1,76TT-1-76TT-11,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-11,722003G,722003G,,,"[316, 194, 97, 17]","[556, 325]",null,,not specified,,True
+76TT,1,76TT-1-76TT-12,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-12,722001,722001,,,"[1065, 277, 73, 18]","[984, 342]",null,,not specified,,True
+76TT,1,76TT-1-76TT-13,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-13,709052 X 2,709052,2,,"[1394, 294, 78, 40]","[1278, 256]",null,,not specified,,True
+76TT,1,76TT-1-76TT-14,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-14,709055,709055,,,"[189, 330, 78, 18]","[342, 487]",null,,not specified,,True
+76TT,1,76TT-1-76TT-15,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-15,700010F,700010F,,,"[135, 404, 91, 18]","[273, 515]",null,,not specified,,True
+76TT,1,76TT-1-76TT-16,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-16,722011,722011,,,"[38, 459, 72, 17]","[163, 528]",null,,not specified,,True
+76TT,1,76TT-1-76TT-17,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-17,729072,729072,,,"[665, 429, 83, 18]","[810, 417]",null,,not specified,,True
+76TT,1,76TT-1-76TT-18,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-18,709012,709012,,,"[373, 547, 76, 18]","[317, 500]",null,,not specified,,True
+76TT,1,76TT-1-76TT-19,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-19,720009,720009,,,"[548, 486, 78, 17]","[497, 581]",null,,not specified,,True
+76TT,1,76TT-1-76TT-20,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-20,700015F,700015F,,,"[1162, 429, 91, 18]","[1105, 400]",null,,not specified,,True
+76TT,1,76TT-1-76TT-21,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-21,729051 X 2,729051,2,,"[1326, 448, 74, 38]","[1259, 409]",null,,not specified,,True
+76TT,1,76TT-1-76TT-22,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-22,PART OF 724061F,724061F,,,"[1068, 468, 164, 17]","[992, 524]",null,,not specified,,True
+76TT,1,76TT-1-76TT-23,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-23,729064 X 2,729064,2,,"[1078, 499, 77, 37]","[1015, 535]",null,,not specified,,True
+76TT,1,76TT-1-76TT-24,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-24,726018,726018,,,"[1379, 519, 78, 18]","[1530, 480]",null,,not specified,,True
+76TT,1,76TT-1-76TT-25,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-25,700002F,700002F,,,"[699, 564, 90, 17]",null,null,,not specified,No visible leader in enhanced artwork; source points to shaft.,True
+76TT,1,76TT-1-76TT-26,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-26,709007,709007,,,"[803, 564, 79, 18]","[890, 462]",null,,not specified,,True
+76TT,1,76TT-1-76TT-27,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-27,702070,702070,,,"[295, 606, 78, 18]","[254, 590]",null,,not specified,Source prints 722070; artwork mismatch.,True
+76TT,1,76TT-1-76TT-28,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-28,700010F,700010F,,,"[679, 621, 102, 18]","[625, 594]",null,,not specified,,True
+76TT,1,76TT-1-76TT-29,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-29,709056,709056,,,"[190, 672, 78, 17]","[125, 604]",null,,not specified,,True
+76TT,1,76TT-1-76TT-30,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-30,700045,700045,,,"[628, 666, 78, 18]","[561, 625]",null,,not specified,,True
+76TT,1,76TT-1-76TT-31,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-31,709023 X 2,709023,2,,"[1242, 636, 77, 38]","[1164, 629]",null,,not specified,,True
+76TT,1,76TT-1-76TT-32,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-32,709024 X 2,709024,2,,"[1185, 682, 79, 38]","[1123, 629]",null,,not specified,,True
+76TT,1,76TT-1-76TT-33,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-33,700008,700008,,,"[520, 711, 78, 17]","[461, 687]",null,,not specified,,True
+76TT,1,76TT-1-76TT-34,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-34,209030,209030,,,"[127, 741, 78, 18]","[69, 638]",null,,not specified,,True
+76TT,1,76TT-1-76TT-35,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-35,700045,700045,,,"[477, 746, 78, 18]","[417, 713]",null,,not specified,,True
+76TT,1,76TT-1-76TT-36,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-36,706020F,706020F,,,"[1067, 729, 92, 17]","[992, 675]",null,,not specified,,True
+76TT,1,76TT-1-76TT-37,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-37,709046,709046,,,"[427, 791, 75, 18]","[357, 711]",null,,not specified,,True
+76TT,1,76TT-1-76TT-38,76TT\generated-packages\76TT-revised-hotspot-package\76TT-hotspots.json,76TT-38,709027,709027,,,"[380, 829, 68, 18]","[313, 724]",null,,not specified,,True

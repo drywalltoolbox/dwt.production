@@ -1,0 +1,40 @@
+{
+  "model": "42TT",
+  "source_page": 1,
+  "source_callout_count": 23,
+  "mapped_callout_count": 23,
+  "distinct_mpns": 21,
+  "mapped_endpoints": 24,
+  "missing": [],
+  "extra": [],
+  "quantity_annotations": "Removed visually at user request; original per-label annotations retained in manifest; repeated annotations are not summed.",
+  "coordinate_bounds": "passed",
+  "embedded_data_consistency": "passed",
+  "lossless_webp_pixel_equality": "passed",
+  "source_association_issues": [
+    {
+      "id": "42TT-p1-07",
+      "mpn": "059084",
+      "issue": "Source leader identifies small fastener(s), enhanced arrow points to adjacent plate."
+    },
+    {
+      "id": "42TT-p1-12",
+      "mpn": "420009",
+      "issue": "Source points to long strip above frame; enhanced points to fastener/rod head."
+    },
+    {
+      "id": "42TT-p1-13",
+      "mpn": "409011",
+      "issue": "Source points to slender rod, enhanced points to screw."
+    },
+    {
+      "id": "42TT-p1-14",
+      "mpn": "480230",
+      "issue": "Source branches to two small plates; enhanced points to long strip."
+    }
+  ],
+  "geometry_certified": false,
+  "browser_test": "not performed",
+  "production_approved": false,
+  "notes": "Visual comparison only; hardware geometry and additional leader associations may differ. Arrow endpoints are approximate."
+}

@@ -1,0 +1,133 @@
+{
+  "drawing_id": "90T",
+  "source_file": "tapetech_90tt_source-page-001(4).webp",
+  "source_dimensions": {
+    "width_px": 2048,
+    "height_px": 1325
+  },
+  "model_or_tool": "90T",
+  "revision": "D",
+  "callouts": [
+    {
+      "occurrence_id": "P01-C001",
+      "printed_text": "722039B",
+      "part_identifier": "722039B",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.38095238095238093,
+        0.08266129032258064
+      ],
+      "leader_tip_xy": [
+        0.3333333333333333,
+        0.12701612903225806
+      ],
+      "target_description": "Upper notched housing flange",
+      "source_read_status": "clear",
+      "verification_status": "verified"
+    },
+    {
+      "occurrence_id": "P01-C002",
+      "printed_text": "709034",
+      "part_identifier": "709034",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.18330071754729288,
+        0.2368951612903226
+      ],
+      "leader_tip_xy": [
+        0.2126549249836921,
+        0.2711693548387097
+      ],
+      "target_description": "Detached ring",
+      "source_read_status": "clear",
+      "verification_status": "verified"
+    },
+    {
+      "occurrence_id": "P01-C003",
+      "printed_text": "709043",
+      "part_identifier": "709043",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.4272667971298108,
+        0.1935483870967742
+      ],
+      "leader_tip_xy": [
+        0.3796477495107632,
+        0.23891129032258066
+      ],
+      "target_description": "Upper cable connecting link",
+      "source_read_status": "clear",
+      "verification_status": "verified"
+    },
+    {
+      "occurrence_id": "P01-C004",
+      "printed_text": "700042",
+      "part_identifier": "700042",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.6001304631441617,
+        0.3649193548387097
+      ],
+      "leader_tip_xy": [
+        0.5551206784083497,
+        0.41330645161290325
+      ],
+      "target_description": "Long diagonal cable",
+      "source_read_status": "clear",
+      "verification_status": "verified"
+    },
+    {
+      "occurrence_id": "P01-C005",
+      "printed_text": "709043",
+      "part_identifier": "709043",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.867579908675799,
+        0.561491935483871
+      ],
+      "leader_tip_xy": [
+        0.8023483365949119,
+        0.6159274193548387
+      ],
+      "target_description": "Lower cable connecting link",
+      "source_read_status": "clear",
+      "verification_status": "verified"
+    },
+    {
+      "occurrence_id": "P01-C006",
+      "printed_text": "704040",
+      "part_identifier": "704040",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7397260273972602,
+        0.6633064516129032
+      ],
+      "leader_tip_xy": [
+        0.7827788649706457,
+        0.6834677419354839
+      ],
+      "target_description": "Lower cylindrical end component",
+      "source_read_status": "clear",
+      "verification_status": "verified"
+    }
+  ],
+  "notes": [
+    {
+      "printed_text": "FILLER ASSEMBLY",
+      "location": "title block",
+      "verification_status": "verified"
+    },
+    {
+      "printed_text": "TapeTech / 90T / REV. D",
+      "location": "title block",
+      "verification_status": "verified"
+    }
+  ],
+  "verification_summary": {
+    "source_occurrence_count": 6,
+    "ledger_occurrence_count": 6,
+    "verified_count": 6,
+    "unresolved_count": 0,
+    "conflict_count": 0
+  }
+}

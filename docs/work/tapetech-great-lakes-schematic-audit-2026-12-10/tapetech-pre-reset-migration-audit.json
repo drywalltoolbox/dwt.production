@@ -1,0 +1,146 @@
+{
+  "source_scope": "all generated package folders, ZIPs and loose generated assets in the pre-reset directory, plus the retained 88TTE package",
+  "migrated_files": 78,
+  "byte_identical_files": 78,
+  "source_archive_count": 10,
+  "recovered_hotspot_json_count": 12,
+  "dtb_staging_config_count": 11,
+  "model_bundles_rebuilt_and_checked": 22,
+  "bundles": [
+    {
+      "model": "07TT",
+      "bundle": "enhanced-tapetech-library/07TT/tapetech-07tt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "07TT-C",
+      "bundle": "enhanced-tapetech-library/07TT-C/tapetech-07tt-c-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "08TT",
+      "bundle": "enhanced-tapetech-library/08TT/tapetech-ca08tt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "14TT",
+      "bundle": "enhanced-tapetech-library/14TT/tapetech-14tt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "15TTE",
+      "bundle": "enhanced-tapetech-library/15TTE/tapetech-15tte-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "40TT",
+      "bundle": "enhanced-tapetech-library/40TT/tapetech-40tt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "42TT",
+      "bundle": "enhanced-tapetech-library/42TT/tapetech-42tt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "45TT",
+      "bundle": "enhanced-tapetech-library/45TT/tapetech-45tt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "48TT",
+      "bundle": "enhanced-tapetech-library/48TT/tapetech-48tt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "48XTT",
+      "bundle": "enhanced-tapetech-library/48XTT/tapetech-48xtt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "76TT",
+      "bundle": "enhanced-tapetech-library/76TT/tapetech-76tt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "80TT",
+      "bundle": "enhanced-tapetech-library/80TT/tapetech-80xxtt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "81TT",
+      "bundle": "enhanced-tapetech-library/81TT/tapetech-81xxtt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "85TT",
+      "bundle": "enhanced-tapetech-library/85TT/tapetech-85t-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "88TTE",
+      "bundle": "enhanced-tapetech-library/88TTE/tapetech-88tte-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "90TT",
+      "bundle": "enhanced-tapetech-library/90TT/tapetech-90t-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "CA07TT",
+      "bundle": "enhanced-tapetech-library/CA07TT/tapetech-ca07tt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "EZ07TT",
+      "bundle": "enhanced-tapetech-library/EZ07TT/tapetech-ez07tt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "EZ10TT",
+      "bundle": "enhanced-tapetech-library/EZ10TT/tapetech-ez10tt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "EZ12TT",
+      "bundle": "enhanced-tapetech-library/EZ12TT/tapetech-ez12tt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "FHTT",
+      "bundle": "enhanced-tapetech-library/FHTT/tapetech-fhtt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    },
+    {
+      "model": "XHTT",
+      "bundle": "enhanced-tapetech-library/XHTT/tapetech-xhtt-complete-review-assets.zip",
+      "integrity": "passed",
+      "active_generated_files_included": true
+    }
+  ],
+  "production_mutations": 0,
+  "asset_audit_csv": "tapetech-pre-reset-migration-audit.csv",
+  "result": "all scoped package assets and archives are present byte-identically in the active library and their model bundles"
+}

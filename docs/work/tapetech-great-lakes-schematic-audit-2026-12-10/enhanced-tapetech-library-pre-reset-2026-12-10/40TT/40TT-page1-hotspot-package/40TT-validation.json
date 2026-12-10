@@ -1,0 +1,58 @@
+{
+  "source_callout_count": 22,
+  "mapped_count": 22,
+  "distinct_mpns": 18,
+  "missing": [],
+  "extra": [],
+  "source_occurrence_counts": {
+    "059091": 1,
+    "402002F": 1,
+    "409021": 1,
+    "400023F": 1,
+    "402017F": 1,
+    "406001": 1,
+    "059084": 1,
+    "404014F": 1,
+    "400009F": 2,
+    "409011": 2,
+    "409013": 2,
+    "402019": 2,
+    "059057": 1,
+    "400015": 1,
+    "400005": 1,
+    "359005": 1,
+    "402006": 1,
+    "400016": 1
+  },
+  "coordinate_bounds": "pass",
+  "association_issues": [
+    {
+      "id": "40TT-p1-06",
+      "mpn": "406001",
+      "issue": "Incorrect leader association: source points to main housing."
+    },
+    {
+      "id": "40TT-p1-10",
+      "mpn": "409011",
+      "issue": "Upper occurrence incorrectly points to screw rather than rod."
+    },
+    {
+      "id": "40TT-p1-11",
+      "mpn": "409013",
+      "issue": "Upper leader and hardware placement differ from source."
+    },
+    {
+      "id": "40TT-p1-13",
+      "mpn": "059057",
+      "issue": "Screw geometry appears altered."
+    },
+    {
+      "id": "40TT-p1-17",
+      "mpn": "402006",
+      "issue": "Incorrect leader association: source points to circular component."
+    }
+  ],
+  "browser_runtime": "not tested",
+  "geometry": "not certified; short fasteners appear lengthened and additional linework differs",
+  "production_approval": false
+}

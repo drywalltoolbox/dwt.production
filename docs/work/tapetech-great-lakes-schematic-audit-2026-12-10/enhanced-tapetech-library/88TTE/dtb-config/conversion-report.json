@@ -1,0 +1,36 @@
+{
+  "model": "88TTE",
+  "canonical_record_id": "tapetech-88tte",
+  "source_package_files": [
+    {
+      "path": "88TTE\\generated-packages\\TapeTech-88TTE-schematic-review-package\\hotspots\\hotspots.json",
+      "sha256": "a22778c968fa6903763fc905d3c6e546ff0486c48a6cc79f05f38aecbbf699f8",
+      "image": "88TTE\\generated-packages\\TapeTech-88TTE-schematic-review-package\\diagram\\88TTE-enhanced.png",
+      "image_sha256": "47cc722c2f7d175a3e7db4b8dab3382e3fcadbca24e20cfca82ff0a0c8f9df0f",
+      "image_dimensions_px": [
+        1536,
+        1024
+      ],
+      "declared_dimensions_px": [
+        1536,
+        1024
+      ],
+      "dimensions_match": true,
+      "candidate_qa": "review candidate; geometry or mapping is not certified",
+      "candidate_status": null,
+      "production_approved_field": null,
+      "source_pages": [
+        1
+      ]
+    }
+  ],
+  "converted_callout_occurrences": 43,
+  "converted_hotspots": 43,
+  "unresolved_occurrences": [],
+  "schema_valid": true,
+  "schema_errors": [],
+  "qa_disposition": "staging conversion only; preserve candidate-level QA and complete source/legend/leader verification before production use",
+  "user_asserted_approval": true,
+  "independent_production_approval_verified": false,
+  "production_files_modified": false
+}

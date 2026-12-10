@@ -1,0 +1,36 @@
+{
+  "model": "XHTT",
+  "canonical_record_id": "tapetech-xhtt",
+  "source_package_files": [
+    {
+      "path": "XHTT\\generated-packages\\XH-TT-page1-hotspot-package\\XH-TT-hotspots.json",
+      "sha256": "56f374eae0b6959a8c8eeeb1beec370a940addfc35a034fb57526a6fd3aa13f2",
+      "image": "XHTT\\generated-packages\\XH-TT-page1-hotspot-package\\XH-TT-page1.png",
+      "image_sha256": "04776724d6f9813e57bdb3aea5819c770dcdaea9fa9a5be3a71251b026708f27",
+      "image_dimensions_px": [
+        1558,
+        1009
+      ],
+      "declared_dimensions_px": [
+        1558,
+        1009
+      ],
+      "dimensions_match": true,
+      "candidate_qa": "package QA reports unresolved/failed items; see original validation files",
+      "candidate_status": "draft_not_production_approved",
+      "production_approved_field": null,
+      "source_pages": [
+        1
+      ]
+    }
+  ],
+  "converted_callout_occurrences": 18,
+  "converted_hotspots": 18,
+  "unresolved_occurrences": [],
+  "schema_valid": true,
+  "schema_errors": [],
+  "qa_disposition": "staging conversion only; preserve candidate-level QA and complete source/legend/leader verification before production use",
+  "user_asserted_approval": true,
+  "independent_production_approval_verified": false,
+  "production_files_modified": false
+}

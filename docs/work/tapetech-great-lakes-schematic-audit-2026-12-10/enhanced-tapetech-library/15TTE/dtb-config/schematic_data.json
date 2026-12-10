@@ -1,0 +1,422 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-15tte",
+    "title": "TapeTech 15TTE Schematic",
+    "description": "DTB v2 staging conversion of preserved schematic package data. Callout geometry and part mapping remain subject to package QA and source reconciliation.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-1.webp",
+          "natural_width": 1448,
+          "natural_height": 1086
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "150009",
+      "display_id": "150009",
+      "name": "Upper headed pin",
+      "sku": "150009",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "154007",
+      "display_id": "154007",
+      "name": "Pivot bracket",
+      "sku": "154007",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "159026",
+      "display_id": "159026",
+      "name": "Small fastener below bracket",
+      "sku": "159026",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "159027",
+      "display_id": "159027",
+      "name": "Thin retaining component",
+      "sku": "159027",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "156001F",
+      "display_id": "156001F",
+      "name": "Main housing",
+      "sku": "156001F",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "150003F",
+      "display_id": "150003F",
+      "name": "Upper cylindrical connector",
+      "sku": "150003F",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "059143",
+      "display_id": "059143",
+      "name": "Retaining pin",
+      "sku": "059143",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "150004F",
+      "display_id": "150004F",
+      "name": "Horizontal pivot shaft",
+      "sku": "150004F",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "159010",
+      "display_id": "159010",
+      "name": "Set screw",
+      "sku": "159010",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "152025",
+      "display_id": "152025",
+      "name": "Upper spacer",
+      "sku": "152025",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "159023",
+      "display_id": "159023",
+      "name": "Lower washer",
+      "sku": "159023",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "151005",
+      "display_id": "151005",
+      "name": "Roller",
+      "sku": "151005",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "151011",
+      "display_id": "151011",
+      "name": "Inner sleeve",
+      "sku": "151011",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "152006",
+      "display_id": "152006",
+      "name": "Lower shaft",
+      "sku": "152006",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "15TTE-1-15TTE-p1-01",
+      "part_ref": "150009",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 237.0,
+        "y_px": 23.0,
+        "width_px": 122.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 16.367403314917127,
+        "y_pct": 2.117863720073665,
+        "width_pct": 8.425414364640885,
+        "height_pct": 2.578268876611418
+      }
+    },
+    {
+      "hotspot_id": "15TTE-1-15TTE-p1-02",
+      "part_ref": "154007",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 237.0,
+        "y_px": 90.0,
+        "width_px": 122.0,
+        "height_px": 27.0
+      },
+      "normalized": {
+        "x_pct": 16.367403314917127,
+        "y_pct": 8.287292817679557,
+        "width_pct": 8.425414364640885,
+        "height_pct": 2.4861878453038675
+      }
+    },
+    {
+      "hotspot_id": "15TTE-1-15TTE-p1-03",
+      "part_ref": "159026",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 233.0,
+        "y_px": 153.0,
+        "width_px": 262.0,
+        "height_px": 94.0
+      },
+      "normalized": {
+        "x_pct": 16.091160220994475,
+        "y_pct": 14.088397790055248,
+        "width_pct": 18.093922651933703,
+        "height_pct": 8.655616942909761
+      }
+    },
+    {
+      "hotspot_id": "15TTE-1-15TTE-p1-04",
+      "part_ref": "159027",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 240.0,
+        "y_px": 278.0,
+        "width_px": 123.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 16.574585635359114,
+        "y_pct": 25.59852670349908,
+        "width_pct": 8.494475138121548,
+        "height_pct": 2.578268876611418
+      }
+    },
+    {
+      "hotspot_id": "15TTE-1-15TTE-p1-05",
+      "part_ref": "156001F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 239.0,
+        "y_px": 341.0,
+        "width_px": 137.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 16.505524861878452,
+        "y_pct": 31.39963167587477,
+        "width_pct": 9.461325966850827,
+        "height_pct": 2.578268876611418
+      }
+    },
+    {
+      "hotspot_id": "15TTE-1-15TTE-p1-06",
+      "part_ref": "150003F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1085.0,
+        "y_px": 70.0,
+        "width_px": 144.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 74.93093922651933,
+        "y_pct": 6.445672191528545,
+        "width_pct": 9.94475138121547,
+        "height_pct": 2.578268876611418
+      }
+    },
+    {
+      "hotspot_id": "15TTE-1-15TTE-p1-07",
+      "part_ref": "059143",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1094.0,
+        "y_px": 270.0,
+        "width_px": 125.0,
+        "height_px": 29.0
+      },
+      "normalized": {
+        "x_pct": 75.5524861878453,
+        "y_pct": 24.861878453038674,
+        "width_pct": 8.632596685082873,
+        "height_pct": 2.6703499079189688
+      }
+    },
+    {
+      "hotspot_id": "15TTE-1-15TTE-p1-08",
+      "part_ref": "150004F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1099.0,
+        "y_px": 380.0,
+        "width_px": 145.0,
+        "height_px": 29.0
+      },
+      "normalized": {
+        "x_pct": 75.89779005524862,
+        "y_pct": 34.99079189686925,
+        "width_pct": 10.013812154696131,
+        "height_pct": 2.6703499079189688
+      }
+    },
+    {
+      "hotspot_id": "15TTE-1-15TTE-p1-09",
+      "part_ref": "159010",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 203.0,
+        "y_px": 801.0,
+        "width_px": 121.0,
+        "height_px": 26.0
+      },
+      "normalized": {
+        "x_pct": 14.019337016574585,
+        "y_pct": 73.75690607734806,
+        "width_pct": 8.35635359116022,
+        "height_pct": 2.394106813996317
+      }
+    },
+    {
+      "hotspot_id": "15TTE-1-15TTE-p1-10",
+      "part_ref": "152025",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 796.0,
+        "y_px": 688.0,
+        "width_px": 114.0,
+        "height_px": 26.0
+      },
+      "normalized": {
+        "x_pct": 54.972375690607734,
+        "y_pct": 63.35174953959485,
+        "width_pct": 7.872928176795579,
+        "height_pct": 2.394106813996317
+      }
+    },
+    {
+      "hotspot_id": "15TTE-1-15TTE-p1-11",
+      "part_ref": "159023",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 796.0,
+        "y_px": 732.0,
+        "width_px": 114.0,
+        "height_px": 26.0
+      },
+      "normalized": {
+        "x_pct": 54.972375690607734,
+        "y_pct": 67.40331491712708,
+        "width_pct": 7.872928176795579,
+        "height_pct": 2.394106813996317
+      }
+    },
+    {
+      "hotspot_id": "15TTE-1-15TTE-p1-12",
+      "part_ref": "151005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 795.0,
+        "y_px": 788.0,
+        "width_px": 117.0,
+        "height_px": 27.0
+      },
+      "normalized": {
+        "x_pct": 54.90331491712708,
+        "y_pct": 72.55985267034991,
+        "width_pct": 8.08011049723757,
+        "height_pct": 2.4861878453038675
+      }
+    },
+    {
+      "hotspot_id": "15TTE-1-15TTE-p1-13",
+      "part_ref": "151011",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 795.0,
+        "y_px": 842.0,
+        "width_px": 110.0,
+        "height_px": 26.0
+      },
+      "normalized": {
+        "x_pct": 54.90331491712708,
+        "y_pct": 77.53222836095765,
+        "width_pct": 7.596685082872928,
+        "height_pct": 2.394106813996317
+      }
+    },
+    {
+      "hotspot_id": "15TTE-1-15TTE-p1-14",
+      "part_ref": "159023",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 796.0,
+        "y_px": 889.0,
+        "width_px": 116.0,
+        "height_px": 26.0
+      },
+      "normalized": {
+        "x_pct": 54.972375690607734,
+        "y_pct": 81.86003683241252,
+        "width_pct": 8.011049723756907,
+        "height_pct": 2.394106813996317
+      }
+    },
+    {
+      "hotspot_id": "15TTE-1-15TTE-p1-15",
+      "part_ref": "152006",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 793.0,
+        "y_px": 958.0,
+        "width_px": 120.0,
+        "height_px": 27.0
+      },
+      "normalized": {
+        "x_pct": 54.76519337016575,
+        "y_pct": 88.21362799263352,
+        "width_pct": 8.287292817679557,
+        "height_pct": 2.4861878453038675
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

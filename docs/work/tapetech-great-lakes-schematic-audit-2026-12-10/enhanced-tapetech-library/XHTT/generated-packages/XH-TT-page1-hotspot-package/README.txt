@@ -1,0 +1,2 @@
+XH-TT page 1 — draft asset package
+18 visible callouts; all 18 distinct MPNs match the supplied source drawing by visual transcription. Coordinates manually estimated from the exact enhanced artwork; not pixel-certified. Four source-association concerns in validation JSON. No browser runtime test, no product links or deployment. PNG is canonical mapped image; WebP is lossless conversion with same pixel dimensions. Source reference included.

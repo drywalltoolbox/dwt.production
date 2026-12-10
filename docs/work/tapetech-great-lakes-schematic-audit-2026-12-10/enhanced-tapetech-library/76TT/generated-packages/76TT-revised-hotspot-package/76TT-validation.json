@@ -1,0 +1,11 @@
+{
+  "mapped_regions": 38,
+  "numbered_occurrences": 37,
+  "distinct_printed_mpns": 35,
+  "source_mismatch": "702070 printed in enhanced, 722070 in original",
+  "unmapped_endpoint": "700002F",
+  "endpoint_method": "manual visual estimate",
+  "browser_test": "not performed",
+  "production_approval": false,
+  "source_note": "Compared supplied source page 1 Rev A; geometry/materials not certified."
+}

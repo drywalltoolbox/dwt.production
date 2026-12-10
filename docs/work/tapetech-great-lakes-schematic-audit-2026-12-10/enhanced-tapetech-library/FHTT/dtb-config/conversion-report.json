@@ -1,0 +1,36 @@
+{
+  "model": "FHTT",
+  "canonical_record_id": "tapetech-fhtt",
+  "source_package_files": [
+    {
+      "path": "FHTT\\generated-packages\\FH-TT-page1-hotspot-package\\FH-TT-hotspots.json",
+      "sha256": "617936c3bdf8b61b76d37d57d352d0baa70832b5441e21ceddc2c73198227268",
+      "image": "FHTT\\generated-packages\\FH-TT-page1-hotspot-package\\FH-TT-page1.webp",
+      "image_sha256": "c93f1eda7d2da1ce48a7ba9b90dc4b4cb70f21168b0d7fbfecb829f71fb514ea",
+      "image_dimensions_px": [
+        1558,
+        1009
+      ],
+      "declared_dimensions_px": [
+        1558,
+        1009
+      ],
+      "dimensions_match": true,
+      "candidate_qa": "package QA reports unresolved/failed items; see original validation files",
+      "candidate_status": null,
+      "production_approved_field": null,
+      "source_pages": [
+        1
+      ]
+    }
+  ],
+  "converted_callout_occurrences": 2,
+  "converted_hotspots": 2,
+  "unresolved_occurrences": [],
+  "schema_valid": true,
+  "schema_errors": [],
+  "qa_disposition": "staging conversion only; preserve candidate-level QA and complete source/legend/leader verification before production use",
+  "user_asserted_approval": true,
+  "independent_production_approval_verified": false,
+  "production_files_modified": false
+}

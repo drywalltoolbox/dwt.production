@@ -1,0 +1,580 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-40tt",
+    "title": "TapeTech 40TT Schematic",
+    "description": "DTB v2 staging conversion of preserved schematic package data. Callout geometry and part mapping remain subject to package QA and source reconciliation.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-1.webp",
+          "natural_width": 1426,
+          "natural_height": 1103
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "059091",
+      "display_id": "059091",
+      "name": "Upper screw",
+      "sku": "059091",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "402002F",
+      "display_id": "402002F",
+      "name": "Upper plate",
+      "sku": "402002F",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "409021",
+      "display_id": "409021",
+      "name": "Spring",
+      "sku": "409021",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "400023F",
+      "display_id": "400023F",
+      "name": "Slotted frame",
+      "sku": "400023F",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "402017F",
+      "display_id": "402017F",
+      "name": "Upper insert",
+      "sku": "402017F",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "406001",
+      "display_id": "406001",
+      "name": "Main housing in source; artwork points to fastener",
+      "sku": "406001",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "059084",
+      "display_id": "059084",
+      "name": "Fastener pair",
+      "sku": "059084",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "404014F",
+      "display_id": "404014F",
+      "name": "Lower insert",
+      "sku": "404014F",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "400009F",
+      "display_id": "400009F",
+      "name": "Lower strip",
+      "sku": "400009F",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "409011",
+      "display_id": "409011",
+      "name": "Lower rod",
+      "sku": "409011",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "409013",
+      "display_id": "409013",
+      "name": "Lower frame hardware",
+      "sku": "409013",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "402019",
+      "display_id": "402019",
+      "name": "Lower bracket",
+      "sku": "402019",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "059057",
+      "display_id": "059057",
+      "name": "Upper lower-end screw; artwork shape differs",
+      "sku": "059057",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "400015",
+      "display_id": "400015",
+      "name": "Upper curved frame",
+      "sku": "400015",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "400005",
+      "display_id": "400005",
+      "name": "Curved spring-like strip",
+      "sku": "400005",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "359005",
+      "display_id": "359005",
+      "name": "Lower circular component screw",
+      "sku": "359005",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "402006",
+      "display_id": "402006",
+      "name": "Circular component in source; artwork points to lower frame",
+      "sku": "402006",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "400016",
+      "display_id": "400016",
+      "name": "Lower curved frame",
+      "sku": "400016",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "40TT-1-40TT-p1-01",
+      "part_ref": "059091",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 574.0,
+        "y_px": 62.0,
+        "width_px": 98.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 40.252454417952315,
+        "y_pct": 5.621033544877607,
+        "width_pct": 6.872370266479663,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-02",
+      "part_ref": "402002F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 574.0,
+        "y_px": 124.0,
+        "width_px": 120.0,
+        "height_px": 23.0
+      },
+      "normalized": {
+        "x_pct": 40.252454417952315,
+        "y_pct": 11.242067089755214,
+        "width_pct": 8.415147265077138,
+        "height_pct": 2.085222121486854
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-03",
+      "part_ref": "409021",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 574.0,
+        "y_px": 188.0,
+        "width_px": 101.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 40.252454417952315,
+        "y_pct": 17.04442429737081,
+        "width_pct": 7.082748948106592,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-04",
+      "part_ref": "400023F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 574.0,
+        "y_px": 270.0,
+        "width_px": 122.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 40.252454417952315,
+        "y_pct": 24.478694469628287,
+        "width_pct": 8.55539971949509,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-05",
+      "part_ref": "402017F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 148.0,
+        "y_px": 284.0,
+        "width_px": 123.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 10.37868162692847,
+        "y_pct": 25.7479601087942,
+        "width_pct": 8.625525946704068,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-06",
+      "part_ref": "406001",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 147.0,
+        "y_px": 409.0,
+        "width_px": 102.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 10.308555399719495,
+        "y_pct": 37.0806890299184,
+        "width_pct": 7.152875175315568,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-07",
+      "part_ref": "059084",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 131.0,
+        "y_px": 533.0,
+        "width_px": 102.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 9.186535764375876,
+        "y_pct": 48.32275611967361,
+        "width_pct": 7.152875175315568,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-08",
+      "part_ref": "404014F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 126.0,
+        "y_px": 665.0,
+        "width_px": 118.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 8.835904628330995,
+        "y_pct": 60.290117860380775,
+        "width_pct": 8.274894810659186,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-09",
+      "part_ref": "400009F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 850.0,
+        "y_px": 269.0,
+        "width_px": 123.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 59.60729312762973,
+        "y_pct": 24.388032638259293,
+        "width_pct": 8.625525946704068,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-10",
+      "part_ref": "409011",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1092.0,
+        "y_px": 342.0,
+        "width_px": 100.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 76.57784011220197,
+        "y_pct": 31.00634632819583,
+        "width_pct": 7.012622720897616,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-11",
+      "part_ref": "409013",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1126.0,
+        "y_px": 451.0,
+        "width_px": 105.0,
+        "height_px": 25.0
+      },
+      "normalized": {
+        "x_pct": 78.96213183730715,
+        "y_pct": 40.888485947416136,
+        "width_pct": 7.363253856942496,
+        "height_pct": 2.2665457842248413
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-12",
+      "part_ref": "402019",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1111.0,
+        "y_px": 550.0,
+        "width_px": 107.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 77.91023842917251,
+        "y_pct": 49.86400725294651,
+        "width_pct": 7.503506311360448,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-13",
+      "part_ref": "059057",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1125.0,
+        "y_px": 671.0,
+        "width_px": 103.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 78.89200561009818,
+        "y_pct": 60.83408884859474,
+        "width_pct": 7.223001402524544,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-14",
+      "part_ref": "400015",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1047.0,
+        "y_px": 736.0,
+        "width_px": 105.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 73.42215988779803,
+        "y_pct": 66.72710788757932,
+        "width_pct": 7.363253856942496,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-15",
+      "part_ref": "400005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 644.0,
+        "y_px": 425.0,
+        "width_px": 102.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 45.16129032258064,
+        "y_pct": 38.53127833182231,
+        "width_pct": 7.152875175315568,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-16",
+      "part_ref": "359005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 708.0,
+        "y_px": 718.0,
+        "width_px": 100.0,
+        "height_px": 23.0
+      },
+      "normalized": {
+        "x_pct": 49.64936886395512,
+        "y_pct": 65.09519492293744,
+        "width_pct": 7.012622720897616,
+        "height_pct": 2.085222121486854
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-17",
+      "part_ref": "402006",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 633.0,
+        "y_px": 769.0,
+        "width_px": 104.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 44.38990182328191,
+        "y_pct": 69.71894832275612,
+        "width_pct": 7.293127629733521,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-18",
+      "part_ref": "400009F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 326.0,
+        "y_px": 802.0,
+        "width_px": 120.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 22.861150070126225,
+        "y_pct": 72.7107887579329,
+        "width_pct": 8.415147265077138,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-19",
+      "part_ref": "409011",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 321.0,
+        "y_px": 882.0,
+        "width_px": 99.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 22.510518934081347,
+        "y_pct": 79.9637352674524,
+        "width_pct": 6.9424964936886395,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-20",
+      "part_ref": "409013",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 691.0,
+        "y_px": 863.0,
+        "width_px": 103.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 48.457223001402525,
+        "y_pct": 78.24116047144152,
+        "width_pct": 7.223001402524544,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-21",
+      "part_ref": "402019",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 686.0,
+        "y_px": 925.0,
+        "width_px": 107.0,
+        "height_px": 24.0
+      },
+      "normalized": {
+        "x_pct": 48.10659186535764,
+        "y_pct": 83.86219401631912,
+        "width_pct": 7.503506311360448,
+        "height_pct": 2.175883952855848
+      }
+    },
+    {
+      "hotspot_id": "40TT-1-40TT-p1-22",
+      "part_ref": "400016",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 690.0,
+        "y_px": 1007.0,
+        "width_px": 108.0,
+        "height_px": 25.0
+      },
+      "normalized": {
+        "x_pct": 48.38709677419355,
+        "y_pct": 91.2964641885766,
+        "width_pct": 7.5736325385694245,
+        "height_pct": 2.2665457842248413
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

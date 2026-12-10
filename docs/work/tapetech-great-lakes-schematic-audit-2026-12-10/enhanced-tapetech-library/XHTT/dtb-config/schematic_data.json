@@ -1,0 +1,508 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-xhtt",
+    "title": "TapeTech XHTT Schematic",
+    "description": "DTB v2 staging conversion of preserved schematic package data. Callout geometry and part mapping remain subject to package QA and source reconciliation.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-1.png",
+          "natural_width": 1558,
+          "natural_height": 1009
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "059619",
+      "display_id": "059619",
+      "name": "059619\nX 2 W\nLOCTITE 263\n(RED)",
+      "sku": "059619",
+      "quantity": 2,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "883020",
+      "display_id": "883020",
+      "name": "Part (883020)",
+      "sku": "883020",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "883011",
+      "display_id": "883011",
+      "name": "Part (883011)",
+      "sku": "883011",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "883014",
+      "display_id": "883014",
+      "name": "Part (883014)",
+      "sku": "883014",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "499023",
+      "display_id": "499023",
+      "name": "Part (499023)",
+      "sku": "499023",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "882013",
+      "display_id": "882013",
+      "name": "Part (882013)",
+      "sku": "882013",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "889017",
+      "display_id": "889017",
+      "name": "Part (889017)",
+      "sku": "889017",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "059037",
+      "display_id": "059037",
+      "name": "059037\nX 2 W\nLOCTITE 425",
+      "sku": "059037",
+      "quantity": 2,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "883003",
+      "display_id": "883003",
+      "name": "883003",
+      "sku": "883003",
+      "quantity": 0,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "889057",
+      "display_id": "889057",
+      "name": "Part (889057)",
+      "sku": "889057",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "880053",
+      "display_id": "880053",
+      "name": "Part (880053)",
+      "sku": "880053",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "883001G",
+      "display_id": "883001G",
+      "name": "Part (883001G)",
+      "sku": "883001G",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "883005",
+      "display_id": "883005",
+      "name": "Part (883005)",
+      "sku": "883005",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "8800060",
+      "display_id": "8800060",
+      "name": "Part (8800060)",
+      "sku": "8800060",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "882039",
+      "display_id": "882039",
+      "name": "Part (882039)",
+      "sku": "882039",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "059616",
+      "display_id": "059616",
+      "name": "059616\nX 2 W\nLOCTITE 425",
+      "sku": "059616",
+      "quantity": 2,
+      "notes": "Quantity 0 means this review package did not establish the parts-list quantity; reconcile against linked Great Lakes legend before production."
+    },
+    {
+      "part_id": "880061",
+      "display_id": "880061",
+      "name": "Part (880061)",
+      "sku": "880061",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    },
+    {
+      "part_id": "883002",
+      "display_id": "883002",
+      "name": "Part (883002)",
+      "sku": "883002",
+      "quantity": 1,
+      "notes": "Quantity retained from exact current DTB record."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-001",
+      "part_ref": "059619",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 714.93,
+        "y_px": 18.31,
+        "width_px": 149.5,
+        "height_px": 103.75
+      },
+      "normalized": {
+        "x_pct": 45.88767650834403,
+        "y_pct": 1.8146679881070364,
+        "width_pct": 9.595635430038511,
+        "height_pct": 10.282457879088208
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-002",
+      "part_ref": "883020",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 940.7,
+        "y_px": 43.74,
+        "width_px": 95.58999999999992,
+        "height_px": 27.46
+      },
+      "normalized": {
+        "x_pct": 60.37869062901156,
+        "y_pct": 4.334985133795838,
+        "width_pct": 6.135430038510906,
+        "height_pct": 2.721506442021804
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-003",
+      "part_ref": "883011",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1218.33,
+        "y_px": 43.74,
+        "width_px": 93.56000000000017,
+        "height_px": 26.440000000000005
+      },
+      "normalized": {
+        "x_pct": 78.19833119383824,
+        "y_pct": 4.334985133795838,
+        "width_pct": 6.005134788189999,
+        "height_pct": 2.620416253716552
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-004",
+      "part_ref": "883014",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1410.54,
+        "y_px": 35.6,
+        "width_px": 93.55999999999995,
+        "height_px": 27.46
+      },
+      "normalized": {
+        "x_pct": 90.53530166880616,
+        "y_pct": 3.528245787908821,
+        "width_pct": 6.0051347881899835,
+        "height_pct": 2.721506442021804
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-005",
+      "part_ref": "499023",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1101.38,
+        "y_px": 109.85,
+        "width_px": 95.59999999999991,
+        "height_px": 26.450000000000017
+      },
+      "normalized": {
+        "x_pct": 70.69191270860078,
+        "y_pct": 10.887016848364716,
+        "width_pct": 6.136071887034654,
+        "height_pct": 2.621407333994055
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-006",
+      "part_ref": "882013",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1434.95,
+        "y_px": 94.59,
+        "width_px": 95.58999999999992,
+        "height_px": 28.47999999999999
+      },
+      "normalized": {
+        "x_pct": 92.10205391527599,
+        "y_pct": 9.374628344895937,
+        "width_pct": 6.135430038510906,
+        "height_pct": 2.8225966303270558
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-007",
+      "part_ref": "889017",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1081.04,
+        "y_px": 272.59,
+        "width_px": 95.60000000000014,
+        "height_px": 28.480000000000018
+      },
+      "normalized": {
+        "x_pct": 69.38639281129653,
+        "y_pct": 27.015857284440038,
+        "width_pct": 6.136071887034668,
+        "height_pct": 2.8225966303270584
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-008",
+      "part_ref": "059037",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 943.75,
+        "y_px": 303.11,
+        "width_px": 151.52999999999997,
+        "height_px": 79.32999999999998
+      },
+      "normalized": {
+        "x_pct": 60.57445442875481,
+        "y_pct": 30.040634291377604,
+        "width_pct": 9.725930680359433,
+        "height_pct": 7.862239841427154
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-009",
+      "part_ref": "883003",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1439.01,
+        "y_px": 360.07,
+        "width_px": 100.68000000000006,
+        "height_px": 28.480000000000018
+      },
+      "normalized": {
+        "x_pct": 92.36264441591784,
+        "y_pct": 35.68582755203171,
+        "width_pct": 6.462130937098849,
+        "height_pct": 2.8225966303270584
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-010",
+      "part_ref": "889057",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1402.4,
+        "y_px": 447.54,
+        "width_px": 110.84999999999991,
+        "height_px": 29.5
+      },
+      "normalized": {
+        "x_pct": 90.01283697047498,
+        "y_pct": 44.35480673934589,
+        "width_pct": 7.114890885750958,
+        "height_pct": 2.923686818632309
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-011",
+      "part_ref": "880053",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1152.23,
+        "y_px": 473.99,
+        "width_px": 98.63999999999987,
+        "height_px": 27.45999999999998
+      },
+      "normalized": {
+        "x_pct": 73.95571245186136,
+        "y_pct": 46.97621407333994,
+        "width_pct": 6.331193838254164,
+        "height_pct": 2.7215064420218016
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-012",
+      "part_ref": "883001G",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 969.17,
+        "y_px": 667.24,
+        "width_px": 127.13,
+        "height_px": 28.480000000000018
+      },
+      "normalized": {
+        "x_pct": 62.20603337612324,
+        "y_pct": 66.12884043607532,
+        "width_pct": 8.159820282413351,
+        "height_pct": 2.8225966303270584
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-013",
+      "part_ref": "883005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 297.97,
+        "y_px": 780.14,
+        "width_px": 103.72999999999996,
+        "height_px": 28.480000000000018
+      },
+      "normalized": {
+        "x_pct": 19.12516046213094,
+        "y_pct": 77.3181367690783,
+        "width_pct": 6.657894736842103,
+        "height_pct": 2.8225966303270584
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-014",
+      "part_ref": "8800060",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 139.33,
+        "y_px": 841.17,
+        "width_px": 122.03,
+        "height_px": 30.520000000000095
+      },
+      "normalized": {
+        "x_pct": 8.942875481386393,
+        "y_pct": 83.36669970267592,
+        "width_pct": 7.832477535301669,
+        "height_pct": 3.0247770069375712
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-015",
+      "part_ref": "882039",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 16.27,
+        "y_px": 654.02,
+        "width_px": 104.75,
+        "height_px": 28.480000000000018
+      },
+      "normalized": {
+        "x_pct": 1.0442875481386393,
+        "y_pct": 64.81863230921705,
+        "width_pct": 6.7233632862644415,
+        "height_pct": 2.8225966303270584
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-016",
+      "part_ref": "059616",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 38.64,
+        "y_px": 438.39,
+        "width_px": 152.55,
+        "height_px": 80.35000000000002
+      },
+      "normalized": {
+        "x_pct": 2.4801026957637995,
+        "y_pct": 43.44796828543112,
+        "width_pct": 9.791399229781772,
+        "height_pct": 7.96333002973241
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-017",
+      "part_ref": "880061",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 282.72,
+        "y_px": 455.68,
+        "width_px": 103.72999999999996,
+        "height_px": 29.49000000000001
+      },
+      "normalized": {
+        "x_pct": 18.146341463414636,
+        "y_pct": 45.16154608523291,
+        "width_pct": 6.657894736842103,
+        "height_pct": 2.9226957383548076
+      }
+    },
+    {
+      "hotspot_id": "XHTT-1-xhtt-p1-018",
+      "part_ref": "883002",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 388.48,
+        "y_px": 318.36,
+        "width_px": 102.71999999999997,
+        "height_px": 29.5
+      },
+      "normalized": {
+        "x_pct": 24.934531450577666,
+        "y_pct": 31.55203171456888,
+        "width_pct": 6.593068035943515,
+        "height_pct": 2.923686818632309
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

@@ -1,0 +1,26 @@
+﻿model,page,hotspot_id,source_file,source_occurrence_id,printed_label,mpn,quantity_annotation,description,label_bounds_px,target_anchor_px,leader_geometry,target_description,verification_status,source_association_issue,bounds_conversion_valid
+XHTT,1,XHTT-1-xhtt-p1-001,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-001,"059619
+X 2 W
+LOCTITE 263
+(RED)",059619,2,,"[714.93, 18.31, 149.5, 103.75]","[920.36, 135.28]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-002,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-002,883020,883020,,,"[940.7, 43.74, 95.58999999999992, 27.46]","[1031.21, 131.21]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-003,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-003,883011,883011,,,"[1218.33, 43.74, 93.56000000000017, 26.440000000000005]","[1270.2, 184.1]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-004,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-004,883014,883014,,,"[1410.54, 35.6, 93.55999999999995, 27.46]","[1304.77, 196.31]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-005,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-005,499023,499023,,,"[1101.38, 109.85, 95.59999999999991, 26.450000000000017]","[1217.31, 190.2]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-006,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-006,882013,882013,,,"[1434.95, 94.59, 95.58999999999992, 28.47999999999999]","[1329.18, 212.58]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-007,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-007,889017,889017,,,"[1081.04, 272.59, 95.60000000000014, 28.480000000000018]","[1240.7, 268.52]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-008,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-008,"059037
+X 2 W
+LOCTITE 425",059037,2,,"[943.75, 303.11, 151.52999999999997, 79.32999999999998]","[1125.79, 350.91]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-009,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-009,883003,883003,,,"[1439.01, 360.07, 100.68000000000006, 28.480000000000018]","[1403.42, 314.3]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-010,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-010,889057,889057,,,"[1402.4, 447.54, 110.84999999999991, 29.5]","[1358.67, 374.31]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-011,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-011,880053,880053,,,"[1152.23, 473.99, 98.63999999999987, 27.45999999999998]","[1261.04, 383.46]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-012,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-012,883001G,883001G,,,"[969.17, 667.24, 127.13, 28.480000000000018]","[874.6, 624.52]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-013,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-013,883005,883005,,,"[297.97, 780.14, 103.72999999999996, 28.480000000000018]","[392.55, 847.28]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-014,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-014,8800060,8800060,,,"[139.33, 841.17, 122.03, 30.520000000000095]","[268.48, 919.49]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-015,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-015,882039,882039,,,"[16.27, 654.02, 104.75, 28.480000000000018]","[84.41, 720.13]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-016,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-016,"059616
+X 2 W
+LOCTITE 425",059616,2,,"[38.64, 438.39, 152.55, 80.35000000000002]","[161.7, 620.45]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-017,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-017,880061,880061,,,"[282.72, 455.68, 103.72999999999996, 29.49000000000001]","[209.5, 619.44]",null,,manual_visual_estimate,,True
+XHTT,1,XHTT-1-xhtt-p1-018,XHTT\generated-packages\XH-TT-page1-hotspot-package\XH-TT-hotspots.json,xhtt-p1-018,883002,883002,,,"[388.48, 318.36, 102.71999999999997, 29.5]","[580.69, 407.87]",null,,manual_visual_estimate,,True

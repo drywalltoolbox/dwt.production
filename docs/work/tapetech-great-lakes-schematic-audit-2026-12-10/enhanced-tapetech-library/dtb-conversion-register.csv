@@ -1,0 +1,12 @@
+﻿model,record,package_sets,occurrences,hotspots,unresolved,schema_valid,report
+07TT,tapetech-07tt,2,218,218,0,True,07TT\dtb-config\conversion-report.json
+15TTE,tapetech-15tte,1,15,15,0,True,15TTE\dtb-config\conversion-report.json
+40TT,tapetech-40tt,1,22,22,0,True,40TT\dtb-config\conversion-report.json
+42TT,tapetech-42tt,1,23,23,0,True,42TT\dtb-config\conversion-report.json
+45TT,tapetech-45tt,1,20,20,0,True,45TT\dtb-config\conversion-report.json
+48TT,tapetech-48tt,1,27,27,0,True,48TT\dtb-config\conversion-report.json
+76TT,tapetech-76tt,1,38,38,0,True,76TT\dtb-config\conversion-report.json
+88TTE,tapetech-88tte,1,43,43,0,True,88TTE\dtb-config\conversion-report.json
+90TT,tapetech-90t,1,6,6,0,True,90TT\dtb-config\conversion-report.json
+FHTT,tapetech-fhtt,1,2,2,0,True,FHTT\dtb-config\conversion-report.json
+XHTT,tapetech-xhtt,1,18,18,0,True,XHTT\dtb-config\conversion-report.json
