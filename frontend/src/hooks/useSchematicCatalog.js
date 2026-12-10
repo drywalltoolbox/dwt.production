@@ -33,6 +33,13 @@ const CATEGORY_PREVIEW_OVERRIDES = new Map([
       source: 'category_override',
     },
   ],
+  [
+    'tape-tech::pumps',
+    {
+      url: 'https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_01.webp?v=v79',
+      source: 'category_override',
+    },
+  ],
 ]);
 
 /**

@@ -58,7 +58,7 @@ export default function Parts() {
   return (
     <div className="dtb-parts-page">
       <PartsHero brand={query.brands?.[0] || ''} />
-      <ProductsCatalogPlatform forceProductGrid title="Parts" isPartsFilter={1} />
+      <ProductsCatalogPlatform title="Parts" isPartsFilter={1} />
     </div>
   );
 }

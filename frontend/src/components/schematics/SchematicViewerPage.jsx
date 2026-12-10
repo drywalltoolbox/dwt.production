@@ -6,7 +6,6 @@
  * mapping table), and composes header/tabs/diagram/part-dialog.
  */
 import { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
 import SEOHead from '../shared/SEOHead';
 import { buildBreadcrumbSchema } from '../../utils/schema';
 import { AlertTriangle } from 'lucide-react';
@@ -21,7 +20,6 @@ import SchematicPageTabs from './SchematicPageTabs';
 import SchematicVariantPills, { sortVariants } from './SchematicVariantPills';
 import DiagramViewer from './DiagramViewer';
 import SchematicPartsNavigator from './SchematicPartsNavigator';
-import { brandToSlug } from '../../utils/catalogUrlState.js';
 
 export default function SchematicViewerPage({
   schematicId,
@@ -225,12 +223,6 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
                 categoryName={humanizeLabel(detail.category?.name, detail.category?.id)}
                 onBack={() => onBack(detail.brand?.id, detail.category?.id)}
               />
-              <Link
-                className="dtb-schematic-viewer__brand-parts-link"
-                to={`/parts/brands/${encodeURIComponent(brandToSlug(brandName))}`}
-              >
-                All {brandName} Parts
-              </Link>
               <SchematicVariantPills
                 variants={variantNavigation.items}
                 activeVariantId={variantNavigation.activeId}

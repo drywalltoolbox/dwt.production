@@ -258,6 +258,7 @@ function AppRoutes() {
         <Route path="/products/:slug" element={<ProductDetailPage />} />
         <Route path="/parts" element={<Parts />} />
         <Route path="/parts/brands/:brandSlug" element={<Parts />} />
+        <Route path="/parts/brands/:brandSlug/categories/:categorySlug" element={<Parts />} />
         <Route path="/parts/schematics/:brandId/:toolSlug/:variantSku?" element={<Schematics />} />
         <Route path="/category/:categoryPathSlug" element={<CategoryLandingPage />} />
         <Route path="/schematics/*" element={<LegacySchematicsRedirect />} />

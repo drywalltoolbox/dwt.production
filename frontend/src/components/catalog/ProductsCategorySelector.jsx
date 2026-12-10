@@ -272,6 +272,7 @@ export default function ProductsCategorySelector({
   onSelectCategory,
   onBack,
   includeAllProducts = true,
+  allProductsLabel = 'All Products',
   logoOnlyHeader = false,
   loading = false,
   headerTitle,
@@ -288,6 +289,7 @@ export default function ProductsCategorySelector({
 
   const allProductsCard = {
     ...ALL_PRODUCTS_CATEGORY,
+    name: allProductsLabel,
     image: '',
   };
   const displayCategories = includeAllProducts

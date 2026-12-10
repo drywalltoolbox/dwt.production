@@ -22,7 +22,7 @@ export default function SchematicsCatalog({ catalog, routeState }) {
   if (!brandId) {
     return (
       <div className="dtb-schematics-catalog" aria-busy={status === 'loading' ? 'true' : undefined}>
-        <BrandSelector brands={status === 'success' ? brands : []} schematicStatus={status} />
+        <BrandSelector />
         {status === 'loading' && <p className="dtb-schematics-status" role="status">Loading published tool diagrams…</p>}
         {status === 'error' && (
           <p className="dtb-schematics-status dtb-schematics-status--error" role="alert">
@@ -57,7 +57,7 @@ export default function SchematicsCatalog({ catalog, routeState }) {
   return (
     <div className="dtb-schematics-catalog">
       {!brandId ? (
-        <BrandSelector brands={brands} />
+        <BrandSelector />
       ) : !categoryId ? (
         <>
           <BrandPartsLink brand={currentBrand} brandId={brandId} />

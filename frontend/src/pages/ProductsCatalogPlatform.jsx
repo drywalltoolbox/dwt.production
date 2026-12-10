@@ -365,8 +365,11 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
   const isBrandSelectorRoute = location.pathname === '/products/brands';
   const isBrandCategorySelectorRoute = Boolean(brandSlug) && !categorySlug && location.pathname.startsWith('/products/brands/');
   const isPartsBrandRoute = isPartsPage && Boolean(brandSlug) && location.pathname.startsWith('/parts/brands/');
+  const isPartsAllProductsSelection = isPartsBrandRoute && new URLSearchParams(location.search).get('all') === '1';
+  const isPartsBrandSelectorRoute = isPartsBrandRoute && !categorySlug && !isPartsAllProductsSelection;
+  const isPartsBrandCategoryRoute = isPartsBrandRoute && Boolean(categorySlug);
   const isAllProductsRoute = location.pathname === '/products' && !query.search.trim();
-  const isSelectorRoute = !forceProductGrid && (isBrandSelectorRoute || isBrandCategorySelectorRoute);
+  const isSelectorRoute = !forceProductGrid && (isBrandSelectorRoute || isBrandCategorySelectorRoute || isPartsBrandSelectorRoute);
   const productsEnabled = !isSelectorRoute || Boolean(query.search);
 
   // There are two storefront catalog scopes: the general Products catalog and
@@ -513,6 +516,8 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
   const canonicalCategorySlug = categoryPathSlug || query.category || '';
   const canonicalUrl = isBrandSelectorRoute
     ? '/products/brands'
+    : isPartsBrandCategoryRoute
+      ? `/parts/brands/${brandSlug}/categories/${categorySlug}`
     : isPartsBrandRoute
       ? `/parts/brands/${brandSlug}`
     : isBrandCategorySelectorRoute
@@ -798,12 +803,12 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     setQuery(clearedQuery);
   };
 
-  const resetToBrandList = () => navigate('/products/brands');
-  const resetToCategoryCards = () => navigate(`/products/brands/${brandToSlug(selectedBrand)}`);
+  const resetToBrandList = () => navigate(isPartsPage ? '/parts' : '/products/brands');
+  const resetToCategoryCards = () => navigate(`${isPartsPage ? '/parts/brands' : '/products/brands'}/${brandToSlug(selectedBrand)}`);
   const getCardDisplayProduct = useCallback((product) => product?.cardProduct || null, []);
 
   const showBrandLanding = !forceProductGrid && isBrandSelectorRoute && !query.search;
-  const showCategoryLanding = !forceProductGrid && isBrandCategorySelectorRoute && !query.search;
+  const showCategoryLanding = !forceProductGrid && (isBrandCategorySelectorRoute || isPartsBrandSelectorRoute) && !query.search;
   const showProductGrid = !showBrandLanding && !showCategoryLanding;
 
   const handleDisplayModeChange = useCallback((mode) => {
@@ -969,9 +974,19 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
             categories={brandCategoryCards}
             loading={facetsLoading}
             onBack={resetToBrandList}
-            onSelectCategory={(cat) => cat.isAllProducts
-              ? navigate(`/products/brands/${selectedBrandFacet?.slug || brandToSlug(selectedBrand)}/categories/all-products`)
-              : navigate(buildCategoryPageUrl(cat.slug, selectedBrandFacet?.slug || selectedBrand))}
+            allProductsLabel={isPartsPage ? 'All Parts' : 'All Products'}
+            onSelectCategory={(cat) => {
+              const selectedBrandPath = selectedBrandFacet?.slug || brandToSlug(selectedBrand);
+              if (cat.isAllProducts) {
+                navigate(isPartsPage
+                  ? `/parts/brands/${encodeURIComponent(selectedBrandPath)}?all=1`
+                  : `/products/brands/${selectedBrandPath}/categories/all-products`);
+                return;
+              }
+              navigate(isPartsPage
+                ? `/parts/brands/${encodeURIComponent(selectedBrandPath)}/categories/${encodeURIComponent(cat.slug || cat.key)}`
+                : buildCategoryPageUrl(cat.slug, selectedBrandPath));
+            }}
           />
         ) : (
           <>
