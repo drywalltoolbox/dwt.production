@@ -1,0 +1,188 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-90t",
+    "title": "TapeTech 90TT Great Lakes source schematic",
+    "description": "Source-derived DTB v2 review draft. Hotspot rectangles use selectable MPN text bounding boxes from the manufacturer PDF and link only to the exact printed part identity. Leader targets, catalog products, and fitment remain subject to review.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/tapetech-90tt-source-faithful-diagram-only.png",
+          "natural_width": 4250,
+          "natural_height": 2570
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "part-709034",
+      "display_id": "709034",
+      "name": "TapeTech part 709034",
+      "sku": "709034",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-722039B",
+      "display_id": "722039B",
+      "name": "TapeTech part 722039B",
+      "sku": "722039B",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-709043",
+      "display_id": "709043",
+      "name": "TapeTech part 709043",
+      "sku": "709043",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-704040",
+      "display_id": "704040",
+      "name": "TapeTech part 704040",
+      "sku": "704040",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 704040; part MPN 704040."
+    },
+    {
+      "part_id": "part-700042",
+      "display_id": "700042",
+      "name": "TapeTech part 700042",
+      "sku": "700042",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "callout-90TT-p1-0001",
+      "part_ref": "part-709034",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 163.035,
+        "y_px": 558.636,
+        "width_px": 166.24984741210938,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 3.836117647058823,
+        "y_pct": 21.736809338521397,
+        "width_pct": 3.911761115579044,
+        "height_pct": 2.659534202011643
+      }
+    },
+    {
+      "hotspot_id": "callout-90TT-p1-0002",
+      "part_ref": "part-722039B",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1348.48,
+        "y_px": 68.531,
+        "width_px": 194.93064880371094,
+        "height_px": 68.34999720255534
+      },
+      "normalized": {
+        "x_pct": 31.728941176470588,
+        "y_pct": 2.6665758754863815,
+        "width_pct": 4.586603501263787,
+        "height_pct": 2.6595329650799746
+      }
+    },
+    {
+      "hotspot_id": "callout-90TT-p1-0003",
+      "part_ref": "part-709043",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1585.503,
+        "y_px": 426.501,
+        "width_px": 166.2506103515625,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 37.30595294117647,
+        "y_pct": 16.59536964980545,
+        "width_pct": 3.911779067095588,
+        "height_pct": 2.659534202011643
+      }
+    },
+    {
+      "hotspot_id": "callout-90TT-p1-0004",
+      "part_ref": "part-709043",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3832.42,
+        "y_px": 1641.157,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 90.17458823529412,
+        "y_pct": 63.85824902723735,
+        "width_pct": 3.911779067095588,
+        "height_pct": 2.6595317281483064
+      }
+    },
+    {
+      "hotspot_id": "callout-90TT-p1-0005",
+      "part_ref": "part-704040",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2999.102,
+        "y_px": 1973.83,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 70.56710588235295,
+        "y_pct": 76.80272373540856,
+        "width_pct": 3.911779067095588,
+        "height_pct": 2.6595317281483064
+      }
+    },
+    {
+      "hotspot_id": "callout-90TT-p1-0006",
+      "part_ref": "part-700042",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2466.275,
+        "y_px": 996.051,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 58.03,
+        "y_pct": 38.756848249027236,
+        "width_pct": 3.911779067095588,
+        "height_pct": 2.6595317281483064
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

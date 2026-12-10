@@ -12,6 +12,7 @@ import csv
 import hashlib
 import json
 import re
+import sys
 from collections import Counter
 from pathlib import Path
 
@@ -26,14 +27,20 @@ REVIEW = MODEL / "dtb-config/manual-source-visual-review"
 PDF = MODEL / "source/07TT__07TT_SCH_v11.pdf"
 PACKAGE_JSON = REVIEW / "package-reference/07TT-page1-3-unified-hotspots.json"
 OCR_INPUTS = [REVIEW / "ocr-detection-candidates.json", REVIEW / "ocr-detection-candidates-expanded.json"]
-SOURCE_PNG = REVIEW / "assets/07TT-page1-3-unified.png"
-IMAGE_OUT = REVIEW / "assets/page-01.webp"
-JSON_OUT = REVIEW / "schematic_data.json"
-TRACE_OUT = REVIEW / "unified-label-traces.csv"
-MANUAL_TRACE_INPUT = REVIEW / "manual-unified-label-traces.csv"
-REGISTER_OUT = REVIEW / "unified-package-identity-audit.csv"
-REPORT_OUT = REVIEW / "unified-review-report.json"
-OVERLAY_OUT = REVIEW / "unified-hotspot-overlay-review.png"
+ORIGINAL_SOURCE_PNG = REVIEW / "assets/07TT-page1-3-unified.png"
+CORRECTED_REVIEW_MODE = "--corrected-review" in sys.argv
+SOURCE_PNG = (REVIEW / "assets/07TT-page1-3-unified-corrected-label-review.png"
+              if CORRECTED_REVIEW_MODE else ORIGINAL_SOURCE_PNG)
+IMAGE_OUT = REVIEW / ("assets/corrected-review-page-01.webp" if CORRECTED_REVIEW_MODE else "assets/page-01.webp")
+JSON_OUT = REVIEW / ("schematic_data-corrected-review.json" if CORRECTED_REVIEW_MODE else "schematic_data.json")
+TRACE_OUT = REVIEW / ("unified-label-traces-corrected-review.csv" if CORRECTED_REVIEW_MODE else "unified-label-traces.csv")
+MANUAL_TRACE_INPUT = REVIEW / ("manual-unified-label-traces-corrected-review.csv" if CORRECTED_REVIEW_MODE else "manual-unified-label-traces.csv")
+REGISTER_OUT = REVIEW / ("unified-package-identity-audit-corrected-review.csv" if CORRECTED_REVIEW_MODE else "unified-package-identity-audit.csv")
+SOURCE_COVERAGE_OUT = REVIEW / ("source-to-unified-callout-coverage-corrected-review.csv" if CORRECTED_REVIEW_MODE else "source-to-unified-callout-coverage.csv")
+SOURCE_OCR_INPUT = REVIEW / "source-drawing-ocr-candidates.json"
+DISCREPANCY_INPUT = REVIEW / "unified-artwork-discrepancies.csv"
+REPORT_OUT = REVIEW / ("unified-review-corrected-report.json" if CORRECTED_REVIEW_MODE else "unified-review-report.json")
+OVERLAY_OUT = REVIEW / ("unified-hotspot-overlay-corrected-review.png" if CORRECTED_REVIEW_MODE else "unified-hotspot-overlay-review.png")
 MPN_RE = re.compile(r"^\d{6}[A-Z]?$")
 MIN_CONFIDENCE = 0.75
 PADDING_PX = 0.5
@@ -125,7 +132,7 @@ def collect_exact_detections(legend: dict[str, dict[str, object]]) -> list[dict[
                     "confidence": 1.0,
                     "box": box,
                     "recognized_text": row["printed_mpn"],
-                    "ocr_file": "manual-unified-label-traces.csv",
+                    "ocr_file": MANUAL_TRACE_INPUT.name,
                     "ocr_scale": 1.0,
                     "trace_method": "manual_visual_trace; exact legend identity checked",
                 })
@@ -246,7 +253,9 @@ def main() -> None:
                                            "width": round(float(ocr_x1-ocr_x0), 3), "height": round(float(ocr_y1-ocr_y0), 3)}),
             "hotspot_bounds_px": json.dumps({"x": round(x, 3), "y": round(y, 3),
                                                "width": round(w, 3), "height": round(h, 3)}),
-            "verification_status": "exact_source_legend_mpn; OCR label bounds; visual overlay review; leader endpoint/catalog link/fitment pending",
+            "verification_status": ("exact_source_legend_mpn; manual visual label trace; leader endpoint/catalog link/fitment pending"
+                                    if str(detection["trace_method"]).startswith("manual")
+                                    else "exact_source_legend_mpn; OCR label bounds; visual overlay review; leader endpoint/catalog link/fitment pending"),
             "trace_method": str(detection["trace_method"]),
         })
 
@@ -254,11 +263,11 @@ def main() -> None:
         "schema_version": "2.0",
         "diagram": {
             "id": "tapetech-07tt-unified-review",
-            "title": "TapeTech 07TT Unified Pages 1-3 Schematic Review",
-            "description": "Review-only derivative of the saved unified 07TT pages 1-3 package. Hotspots include only OCR labels that exactly match a part number in the linked Great Lakes legend. The remaining package labels are unresolved and omitted from this partial draft.",
+            "title": ("TapeTech 07TT Corrected Unified Pages 1-3 Review" if CORRECTED_REVIEW_MODE else "TapeTech 07TT Unified Pages 1-3 Schematic Review"),
+            "description": ("Review-only copy with five source-confirmed callout text corrections. Hotspots include source-legend-checked labels; remaining label extraction, leader endpoints, catalog links, and fitment are unresolved." if CORRECTED_REVIEW_MODE else "Review-only derivative of the saved unified 07TT pages 1-3 package. Hotspots include only OCR labels that exactly match a part number in the linked Great Lakes legend. The remaining package labels are unresolved and omitted from this partial draft."),
             "pages": [{
                 "page": 1,
-                "image": {"src": "assets/page-01.webp", "natural_width": width, "natural_height": height},
+                "image": {"src": ("assets/corrected-review-page-01.webp" if CORRECTED_REVIEW_MODE else "assets/page-01.webp"), "natural_width": width, "natural_height": height},
                 "coordinate_space": {"origin": "top-left", "x_axis": "right", "y_axis": "down", "unit": "px"},
             }],
         },
@@ -293,6 +302,7 @@ def main() -> None:
         writer.writerows(trace_rows)
     audit_rows = []
     accepted_by_mpn = Counter(str(row["mpn"]) for row in detections)
+    untraced_source_supported_ids = sorted(mpn for mpn in supported_package_ids if accepted_by_mpn[mpn] == 0)
     for mpn, occurrence_count in sorted(package_mpn_counts.items()):
         audit_rows.append({
             "package_mpn": mpn,
@@ -301,7 +311,8 @@ def main() -> None:
             "source_legend_description": legend.get(mpn, {}).get("name", ""),
             "source_legend_page": legend.get(mpn, {}).get("legend_page", ""),
             "accepted_unified_ocr_occurrences": accepted_by_mpn[mpn],
-            "disposition": ("source_identity_supported; occurrence boxes in review dataset" if mpn in legend
+            "disposition": (("source_identity_supported; one or more review occurrence boxes present" if accepted_by_mpn[mpn]
+                             else "source_identity_supported; no unified occurrence traced yet; do not publish") if mpn in legend
                             else "no exact part-number match in linked Great Lakes 07TT legend; do not publish"),
         })
     with REGISTER_OUT.open("w", encoding="utf-8-sig", newline="") as handle:
@@ -309,22 +320,82 @@ def main() -> None:
         writer.writeheader()
         writer.writerows(audit_rows)
 
+    # Reconcile original source-page callouts to the unified image separately
+    # from generated-package identities. This makes source omissions visible
+    # even when the recovered package never recorded a candidate hotspot.
+    source_rows: dict[str, dict[str, object]] = {}
+    for source_page in json.loads(SOURCE_OCR_INPUT.read_text(encoding="utf-8")):
+        for detection in source_page["detections"]:
+            mpn = clean_mpn(detection["text"])
+            confidence = float(detection["confidence"])
+            if mpn not in legend or confidence < 0.70:
+                continue
+            entry = source_rows.setdefault(mpn, {"pages": set(), "occurrences": 0, "max_confidence": 0.0})
+            entry["pages"].add(int(source_page["source_page"]))
+            entry["occurrences"] += 1
+            entry["max_confidence"] = max(float(entry["max_confidence"]), confidence)
+    with DISCREPANCY_INPUT.open(encoding="utf-8-sig", newline="") as handle:
+        discrepancy_rows = list(csv.DictReader(handle))
+    discrepancies_by_source = {row["source_pdf_callout_text"]: row for row in discrepancy_rows}
+    coverage_rows = []
+    for mpn, evidence in sorted(source_rows.items()):
+        count = accepted_by_mpn[mpn]
+        discrepancy = discrepancies_by_source.get(mpn, {})
+        coverage_rows.append({
+            "source_mpn": mpn,
+            "source_pages_with_exact_legend_label": ";".join(str(page) for page in sorted(evidence["pages"])),
+            "source_ocr_occurrences": evidence["occurrences"],
+            "source_ocr_max_confidence": round(float(evidence["max_confidence"]), 4),
+            "legend_description": legend[mpn]["name"],
+            "legend_page": legend[mpn]["legend_page"],
+            "unified_hotspot_occurrences": count,
+            "unified_image_printed_label_candidate": discrepancy.get("unified_artwork_text", ""),
+            "artwork_discrepancy_status": discrepancy.get("disposition", "no recorded text discrepancy"),
+            "coverage_status": ("source-supported callout has no unified hotspot; inspect label/artwork before mapping" if not count
+                                else "unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences" if count < int(evidence["occurrences"])
+                                else "source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending"),
+        })
+    with SOURCE_COVERAGE_OUT.open("w", encoding="utf-8-sig", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=list(coverage_rows[0]))
+        writer.writeheader()
+        writer.writerows(coverage_rows)
+
     report = {
         "model": "07TT",
         "source_pdf": "source/07TT__07TT_SCH_v11.pdf",
         "source_pdf_sha256": sha256(PDF),
-        "unified_package_image_sha256": sha256(SOURCE_PNG),
+        "unified_package_image_sha256": sha256(ORIGINAL_SOURCE_PNG),
+        "review_artwork_source_sha256": sha256(SOURCE_PNG),
+        "corrected_review_artwork": CORRECTED_REVIEW_MODE,
         "review_image_sha256": sha256(IMAGE_OUT),
         "source_legend_pages": "5-10",
         "source_legend_part_identities_parsed": len(legend),
+        "source_supported_callout_identities_on_pages_1_to_3_ocr_review": len(source_rows),
+        "source_supported_callout_identities_without_unified_hotspot": sum(1 for row in coverage_rows if row["unified_hotspot_occurrences"] == 0),
+        "source_page_callout_occurrences_from_exact_legend_ocr": sum(int(row["source_ocr_occurrences"]) for row in coverage_rows),
+        "unified_hotspot_occurrences_linked_to_source_page_ids": sum(int(row["unified_hotspot_occurrences"]) for row in coverage_rows),
+        "estimated_source_occurrence_deficit_for_followup": sum(max(0, int(row["source_ocr_occurrences"]) - int(row["unified_hotspot_occurrences"])) for row in coverage_rows),
+        "source_occurrence_deficit_is_estimated_from_ocr_not_independent_visual_count": True,
+        "source_to_unified_coverage_register": SOURCE_COVERAGE_OUT.name,
         "saved_unified_package_occurrences": len(package_rows),
         "saved_unified_package_unique_mpn_labels": len(package_mpn_counts),
         "saved_package_mpn_identities_without_exact_legend_match": len(unsupported_package_ids),
         "saved_package_mpn_identities_with_exact_legend_match": len(supported_package_ids),
+        "untraced_source_supported_package_mpn_identities": untraced_source_supported_ids,
         "tightly_boxed_ocr_occurrences_with_exact_legend_mpn": len(hotspots),
         "tightly_boxed_unique_source_mpn_identities": len(parts),
         "ocr_confidence_floor": MIN_CONFIDENCE,
         "manual_visual_trace_occurrences": sum(row["trace_method"].startswith("manual") for row in detections),
+        "known_unified_artwork_discrepancy_register": "unified-artwork-discrepancies.csv",
+        "catalog_evidence_register": ("corrected-label-source-catalog-evidence.csv" if CORRECTED_REVIEW_MODE else None),
+        "confirmed_source_artwork_label_errors": sum(row["disposition"].startswith("confirmed") for row in discrepancy_rows),
+        "confirmed_label_errors_corrected_in_review_copy": sum("corrected in review copy" in row["disposition"] for row in discrepancy_rows),
+        "confirmed_label_errors_unfixed_in_this_artwork": sum(
+            row["disposition"].startswith("confirmed") and
+            (not CORRECTED_REVIEW_MODE or "corrected in review copy" not in row["disposition"])
+            for row in discrepancy_rows
+        ),
+        "candidate_unresolved_artwork_mismatches_requiring_leader_confirmation": sum(row["disposition"].startswith("candidate") for row in discrepancy_rows),
         "hotspot_padding_px": PADDING_PX,
         "schema_valid": True,
         "leader_targets_verified": False,

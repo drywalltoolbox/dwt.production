@@ -1,0 +1,83 @@
+{
+  "model": "90TT",
+  "canonical_record_id": "tapetech-90t",
+  "status": "review_draft",
+  "source_image": "90TT\\diagram-pages\\tapetech_90tt_source-page-001.webp",
+  "source_image_sha256": "276b4fe8dce48097864dc609a66950a6b7f94bfbb14f701bbe7a7e763e6ed142",
+  "output_image": "dtb-config\\source-pdf-derived\\source-faithful-crop-review\\assets\\tapetech-90tt-source-faithful-diagram-only.png",
+  "output_image_sha256": "91811d35e14f72e2593f0ec88d128a1b6a160a6fc6a5774bc900f36deeed8c2d",
+  "source_dimensions_px": [
+    5100,
+    3300
+  ],
+  "crop_box_source_px": [
+    600,
+    180,
+    4850,
+    2750
+  ],
+  "output_dimensions_px": [
+    4250,
+    2570
+  ],
+  "callout_occurrences": 6,
+  "unique_printed_mpns": 5,
+  "source_label_rectangles_preserved_and_translated": true,
+  "mechanical_geometry_source_faithful": true,
+  "leader_target_review": "pending visual verification for every occurrence",
+  "catalog_resolution": "one exact published TapeTech parts SKU (704040); remaining four source identities unresolved in exact catalog reconciliation",
+  "live_catalog_readback": {
+    "verified_on": "2026-12-10",
+    "exact_sku": "704040",
+    "product_id": 37267,
+    "status": "publish",
+    "is_replacement_part": true,
+    "compatible_tool_skus": [
+      "90T"
+    ],
+    "source": "MCP DTB GET /wc/v3/products?sku=704040"
+  },
+  "quantity_and_fitment": "quantity remains unverified; exact published product 704040 explicitly identifies compatibility with 90T and lists 90T in the live compatible-tool field; remaining four MPNs have no exact published TapeTech product match",
+  "production_approved": false,
+  "note": "Deterministic crop from the Great Lakes source render; no generated or reconstructed mechanical geometry. Review-only until leader targets, product mappings, quantity/fitment evidence, and independent approval pass.",
+  "candidate_leader_traces": 6,
+  "candidate_leader_traces_independently_verified": 0,
+  "live_record_comparison": {
+    "read_on": "2026-12-10",
+    "route": "/dtb/v1/schematics/tapetech-90t",
+    "catalog_version": 79,
+    "lifecycle_state": "attached",
+    "live_part_refs": [
+      "700042",
+      "704040",
+      "709034",
+      "709043",
+      "722039"
+    ],
+    "live_hotspot_occurrences": 5,
+    "source_occurrences": 6,
+    "discrepancies": [
+      {
+        "source_mpn": "722039B",
+        "live_part_ref": "722039",
+        "live_product_id": 37164,
+        "finding": "Exact printed identifier differs; do not resolve the source callout to product SKU 722039."
+      },
+      {
+        "source_mpn": "709043",
+        "source_occurrences": 2,
+        "live_occurrences": 1,
+        "finding": "One repeated S-hook callout occurrence is absent from the current live projection."
+      }
+    ],
+    "exact_live_part_link": {
+      "mpn": "704040",
+      "product_id": 37267,
+      "status": "publish",
+      "compatible_tool_skus": [
+        "90T"
+      ]
+    },
+    "live_record_mutated": false
+  }
+}

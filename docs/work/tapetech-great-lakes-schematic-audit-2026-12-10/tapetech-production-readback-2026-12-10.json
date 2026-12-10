@@ -5,11 +5,12 @@
   "catalog_version": 9859,
   "catalog_count_all_brands": 55,
   "brand_id": "tape-tech",
-  "live_tapetech_count": 10,
+  "live_tapetech_count": 11,
   "live_tapetech_records": [
     { "id": "tapetech-xhtt", "in_active_great_lakes_target": true },
     { "id": "tapetech-quickbox-qsx", "in_active_great_lakes_target": false },
     { "id": "tapetech-maxxbox-ehc", "in_active_great_lakes_target": false },
+    { "id": "tapetech-17tt", "in_active_great_lakes_target": false },
     { "id": "tapetech-90t", "in_active_great_lakes_target": true },
     { "id": "tapetech-88tte", "in_active_great_lakes_target": true },
     { "id": "tapetech-85t", "in_active_great_lakes_target": true },
@@ -19,7 +20,7 @@
     { "id": "tapetech-42tt", "in_active_great_lakes_target": true }
   ],
   "in_scope_live_count": 8,
-  "out_of_scope_live_count": 2,
+  "out_of_scope_live_count": 3,
   "schematic_routes": {
     "collection": { "path": "/dtb/v1/schematics", "methods": ["GET"] },
     "record": { "path": "/dtb/v1/schematics/{schematic_id}", "methods": ["GET"] },
@@ -37,5 +38,9 @@
     }
   },
   "production_mutation_performed": false,
-  "interpretation": "Live catalog readback only. This does not verify source assets, hotspot accuracy, or equivalence with the active Great Lakes target library."
+  "readback_refreshed": "2026-12-10",
+  "in_scope_target_models": 22,
+  "in_scope_live_models": 8,
+  "in_scope_missing_live_models": 14,
+  "interpretation": "Fresh live catalog readback only. Eight of 22 active Great Lakes target model records are publicly listed. Three additional TapeTech records are outside the active Great Lakes target. This does not verify the live source assets, hotspot accuracy, or equivalence with the target enhanced library."
 }

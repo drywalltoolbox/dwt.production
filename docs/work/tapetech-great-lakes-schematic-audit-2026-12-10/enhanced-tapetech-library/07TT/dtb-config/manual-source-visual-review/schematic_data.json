@@ -95,11 +95,27 @@
       "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
     },
     {
+      "part_id": "part-07tt-050080f",
+      "display_id": "050080F",
+      "name": "Screw Block",
+      "sku": "050080F",
+      "quantity": 2,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
       "part_id": "part-07tt-050081f",
       "display_id": "050081F",
       "name": "Spring",
       "sku": "050081F",
       "quantity": 2,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050090f",
+      "display_id": "050090F",
+      "name": "Spacer Bar",
+      "sku": "050090F",
+      "quantity": 1,
       "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
     },
     {
@@ -207,6 +223,14 @@
       "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 7; exact storefront product and fitment not verified."
     },
     {
+      "part_id": "part-07tt-052149",
+      "display_id": "052149",
+      "name": "Sprocket Bushing",
+      "sku": "052149",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
       "part_id": "part-07tt-054101",
       "display_id": "054101",
       "name": "Tape Guide Assy.",
@@ -229,6 +253,22 @@
       "sku": "054114F",
       "quantity": 1,
       "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 7; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-054116f",
+      "display_id": "054116F",
+      "name": "Drive Dog Assy",
+      "sku": "054116F",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 7; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-056248g",
+      "display_id": "056248G",
+      "name": "Gold Taper Tube",
+      "sku": "056248G",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
     },
     {
       "part_id": "part-07tt-058126f",
@@ -447,6 +487,14 @@
       "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
     },
     {
+      "part_id": "part-07tt-059164",
+      "display_id": "059164",
+      "name": "#6 Ext. Washer",
+      "sku": "059164",
+      "quantity": 5,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
       "part_id": "part-07tt-059328",
       "display_id": "059328",
       "name": "O-Ring, 1-3/4 ID x 1-7/8 OD x 1/16 wide",
@@ -500,6 +548,24 @@
     },
     {
       "hotspot_id": "callout-07tt-unified-002",
+      "part_ref": "part-07tt-050090f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 490.5,
+        "y_px": 37.5,
+        "width_px": 77.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 33.8743093922652,
+        "y_pct": 3.4530386740331496,
+        "width_pct": 5.31767955801105,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-003",
       "part_ref": "part-07tt-059005",
       "page": 1,
       "shape": {
@@ -517,7 +583,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-003",
+      "hotspot_id": "callout-07tt-unified-004",
       "part_ref": "part-07tt-050019",
       "page": 1,
       "shape": {
@@ -535,7 +601,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-004",
+      "hotspot_id": "callout-07tt-unified-005",
       "part_ref": "part-07tt-050004",
       "page": 1,
       "shape": {
@@ -553,7 +619,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-005",
+      "hotspot_id": "callout-07tt-unified-006",
       "part_ref": "part-07tt-052036",
       "page": 1,
       "shape": {
@@ -571,7 +637,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-006",
+      "hotspot_id": "callout-07tt-unified-007",
       "part_ref": "part-07tt-054101",
       "page": 1,
       "shape": {
@@ -589,7 +655,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-007",
+      "hotspot_id": "callout-07tt-unified-008",
       "part_ref": "part-07tt-059156",
       "page": 1,
       "shape": {
@@ -607,7 +673,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-008",
+      "hotspot_id": "callout-07tt-unified-009",
       "part_ref": "part-07tt-059020",
       "page": 1,
       "shape": {
@@ -625,7 +691,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-009",
+      "hotspot_id": "callout-07tt-unified-010",
       "part_ref": "part-07tt-050003",
       "page": 1,
       "shape": {
@@ -643,7 +709,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-010",
+      "hotspot_id": "callout-07tt-unified-011",
       "part_ref": "part-07tt-059012",
       "page": 1,
       "shape": {
@@ -661,7 +727,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-011",
+      "hotspot_id": "callout-07tt-unified-012",
       "part_ref": "part-07tt-052051",
       "page": 1,
       "shape": {
@@ -679,7 +745,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-012",
+      "hotspot_id": "callout-07tt-unified-013",
       "part_ref": "part-07tt-059016",
       "page": 1,
       "shape": {
@@ -697,7 +763,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-013",
+      "hotspot_id": "callout-07tt-unified-014",
       "part_ref": "part-07tt-050058",
       "page": 1,
       "shape": {
@@ -715,7 +781,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-014",
+      "hotspot_id": "callout-07tt-unified-015",
       "part_ref": "part-07tt-059056",
       "page": 1,
       "shape": {
@@ -733,7 +799,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-015",
+      "hotspot_id": "callout-07tt-unified-016",
       "part_ref": "part-07tt-059332",
       "page": 1,
       "shape": {
@@ -751,7 +817,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-016",
+      "hotspot_id": "callout-07tt-unified-017",
       "part_ref": "part-07tt-050030",
       "page": 1,
       "shape": {
@@ -769,7 +835,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-017",
+      "hotspot_id": "callout-07tt-unified-018",
       "part_ref": "part-07tt-059429",
       "page": 1,
       "shape": {
@@ -787,7 +853,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-018",
+      "hotspot_id": "callout-07tt-unified-019",
       "part_ref": "part-07tt-059057",
       "page": 1,
       "shape": {
@@ -805,7 +871,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-019",
+      "hotspot_id": "callout-07tt-unified-020",
       "part_ref": "part-07tt-052080",
       "page": 1,
       "shape": {
@@ -823,7 +889,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-020",
+      "hotspot_id": "callout-07tt-unified-021",
       "part_ref": "part-07tt-059040",
       "page": 1,
       "shape": {
@@ -841,7 +907,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-021",
+      "hotspot_id": "callout-07tt-unified-022",
       "part_ref": "part-07tt-059013",
       "page": 1,
       "shape": {
@@ -859,7 +925,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-022",
+      "hotspot_id": "callout-07tt-unified-023",
       "part_ref": "part-07tt-050249",
       "page": 1,
       "shape": {
@@ -877,7 +943,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-023",
+      "hotspot_id": "callout-07tt-unified-024",
       "part_ref": "part-07tt-059328",
       "page": 1,
       "shape": {
@@ -895,7 +961,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-024",
+      "hotspot_id": "callout-07tt-unified-025",
       "part_ref": "part-07tt-052052",
       "page": 1,
       "shape": {
@@ -913,7 +979,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-025",
+      "hotspot_id": "callout-07tt-unified-026",
       "part_ref": "part-07tt-054111f",
       "page": 1,
       "shape": {
@@ -931,7 +997,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-026",
+      "hotspot_id": "callout-07tt-unified-027",
       "part_ref": "part-07tt-050599",
       "page": 1,
       "shape": {
@@ -949,7 +1015,25 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-027",
+      "hotspot_id": "callout-07tt-unified-028",
+      "part_ref": "part-07tt-052149",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 689.5,
+        "y_px": 295.5,
+        "width_px": 69.0,
+        "height_px": 21.0
+      },
+      "normalized": {
+        "x_pct": 47.61740331491713,
+        "y_pct": 27.209944751381215,
+        "width_pct": 4.765193370165746,
+        "height_pct": 1.9337016574585635
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-029",
       "part_ref": "part-07tt-050041f",
       "page": 1,
       "shape": {
@@ -967,7 +1051,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-028",
+      "hotspot_id": "callout-07tt-unified-030",
       "part_ref": "part-07tt-050053",
       "page": 1,
       "shape": {
@@ -985,7 +1069,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-029",
+      "hotspot_id": "callout-07tt-unified-031",
       "part_ref": "part-07tt-059102",
       "page": 1,
       "shape": {
@@ -1003,7 +1087,25 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-030",
+      "hotspot_id": "callout-07tt-unified-032",
+      "part_ref": "part-07tt-056248g",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 66.5,
+        "y_px": 352.5,
+        "width_px": 86.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 4.592541436464089,
+        "y_pct": 32.4585635359116,
+        "width_pct": 5.939226519337017,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-033",
       "part_ref": "part-07tt-052148",
       "page": 1,
       "shape": {
@@ -1021,7 +1123,25 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-031",
+      "hotspot_id": "callout-07tt-unified-034",
+      "part_ref": "part-07tt-059164",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 304.5,
+        "y_px": 355.5,
+        "width_px": 60.0,
+        "height_px": 14.0
+      },
+      "normalized": {
+        "x_pct": 21.02900552486188,
+        "y_pct": 32.73480662983425,
+        "width_pct": 4.143646408839778,
+        "height_pct": 1.289134438305709
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-035",
       "part_ref": "part-07tt-050068",
       "page": 1,
       "shape": {
@@ -1039,7 +1159,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-032",
+      "hotspot_id": "callout-07tt-unified-036",
       "part_ref": "part-07tt-059037",
       "page": 1,
       "shape": {
@@ -1057,7 +1177,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-033",
+      "hotspot_id": "callout-07tt-unified-037",
       "part_ref": "part-07tt-059127",
       "page": 1,
       "shape": {
@@ -1075,7 +1195,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-034",
+      "hotspot_id": "callout-07tt-unified-038",
       "part_ref": "part-07tt-054114f",
       "page": 1,
       "shape": {
@@ -1093,7 +1213,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-035",
+      "hotspot_id": "callout-07tt-unified-039",
       "part_ref": "part-07tt-059038",
       "page": 1,
       "shape": {
@@ -1111,7 +1231,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-036",
+      "hotspot_id": "callout-07tt-unified-040",
       "part_ref": "part-07tt-050140f",
       "page": 1,
       "shape": {
@@ -1129,7 +1249,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-037",
+      "hotspot_id": "callout-07tt-unified-041",
       "part_ref": "part-07tt-059016",
       "page": 1,
       "shape": {
@@ -1147,7 +1267,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-038",
+      "hotspot_id": "callout-07tt-unified-042",
       "part_ref": "part-07tt-052121f",
       "page": 1,
       "shape": {
@@ -1165,7 +1285,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-039",
+      "hotspot_id": "callout-07tt-unified-043",
       "part_ref": "part-07tt-059024",
       "page": 1,
       "shape": {
@@ -1183,7 +1303,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-040",
+      "hotspot_id": "callout-07tt-unified-044",
       "part_ref": "part-07tt-059107",
       "page": 1,
       "shape": {
@@ -1201,7 +1321,25 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-041",
+      "hotspot_id": "callout-07tt-unified-045",
+      "part_ref": "part-07tt-054116f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1244.5,
+        "y_px": 560.5,
+        "width_px": 74.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 85.94613259668509,
+        "y_pct": 51.61141804788214,
+        "width_pct": 5.110497237569061,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-046",
       "part_ref": "part-07tt-059015",
       "page": 1,
       "shape": {
@@ -1219,7 +1357,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-042",
+      "hotspot_id": "callout-07tt-unified-047",
       "part_ref": "part-07tt-059120",
       "page": 1,
       "shape": {
@@ -1237,7 +1375,25 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-043",
+      "hotspot_id": "callout-07tt-unified-048",
+      "part_ref": "part-07tt-050080f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 554.5,
+        "y_px": 587.5,
+        "width_px": 75.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 38.29419889502763,
+        "y_pct": 54.09760589318601,
+        "width_pct": 5.179558011049724,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-049",
       "part_ref": "part-07tt-058126f",
       "page": 1,
       "shape": {
@@ -1255,7 +1411,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-044",
+      "hotspot_id": "callout-07tt-unified-050",
       "part_ref": "part-07tt-059047",
       "page": 1,
       "shape": {
@@ -1273,7 +1429,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-045",
+      "hotspot_id": "callout-07tt-unified-051",
       "part_ref": "part-07tt-059092",
       "page": 1,
       "shape": {
@@ -1291,7 +1447,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-046",
+      "hotspot_id": "callout-07tt-unified-052",
       "part_ref": "part-07tt-059067",
       "page": 1,
       "shape": {
@@ -1309,7 +1465,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-047",
+      "hotspot_id": "callout-07tt-unified-053",
       "part_ref": "part-07tt-050132f",
       "page": 1,
       "shape": {
@@ -1327,7 +1483,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-048",
+      "hotspot_id": "callout-07tt-unified-054",
       "part_ref": "part-07tt-059143",
       "page": 1,
       "shape": {
@@ -1345,7 +1501,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-049",
+      "hotspot_id": "callout-07tt-unified-055",
       "part_ref": "part-07tt-050123",
       "page": 1,
       "shape": {
@@ -1363,7 +1519,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-050",
+      "hotspot_id": "callout-07tt-unified-056",
       "part_ref": "part-07tt-050063",
       "page": 1,
       "shape": {
@@ -1381,7 +1537,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-051",
+      "hotspot_id": "callout-07tt-unified-057",
       "part_ref": "part-07tt-059143",
       "page": 1,
       "shape": {
@@ -1399,7 +1555,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-052",
+      "hotspot_id": "callout-07tt-unified-058",
       "part_ref": "part-07tt-059161",
       "page": 1,
       "shape": {
@@ -1417,7 +1573,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-053",
+      "hotspot_id": "callout-07tt-unified-059",
       "part_ref": "part-07tt-059106",
       "page": 1,
       "shape": {
@@ -1435,7 +1591,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-054",
+      "hotspot_id": "callout-07tt-unified-060",
       "part_ref": "part-07tt-059074",
       "page": 1,
       "shape": {
@@ -1453,7 +1609,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-055",
+      "hotspot_id": "callout-07tt-unified-061",
       "part_ref": "part-07tt-509010",
       "page": 1,
       "shape": {
@@ -1471,7 +1627,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-056",
+      "hotspot_id": "callout-07tt-unified-062",
       "part_ref": "part-07tt-050081f",
       "page": 1,
       "shape": {
@@ -1489,7 +1645,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-057",
+      "hotspot_id": "callout-07tt-unified-063",
       "part_ref": "part-07tt-059102",
       "page": 1,
       "shape": {
@@ -1507,7 +1663,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-058",
+      "hotspot_id": "callout-07tt-unified-064",
       "part_ref": "part-07tt-059020",
       "page": 1,
       "shape": {
@@ -1525,7 +1681,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-059",
+      "hotspot_id": "callout-07tt-unified-065",
       "part_ref": "part-07tt-050109f",
       "page": 1,
       "shape": {
@@ -1543,7 +1699,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-060",
+      "hotspot_id": "callout-07tt-unified-066",
       "part_ref": "part-07tt-059084",
       "page": 1,
       "shape": {
@@ -1561,7 +1717,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-061",
+      "hotspot_id": "callout-07tt-unified-067",
       "part_ref": "part-07tt-059057",
       "page": 1,
       "shape": {
@@ -1579,7 +1735,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-062",
+      "hotspot_id": "callout-07tt-unified-068",
       "part_ref": "part-07tt-050093f",
       "page": 1,
       "shape": {
@@ -1597,7 +1753,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-063",
+      "hotspot_id": "callout-07tt-unified-069",
       "part_ref": "part-07tt-059092",
       "page": 1,
       "shape": {
@@ -1615,7 +1771,7 @@
       }
     },
     {
-      "hotspot_id": "callout-07tt-unified-064",
+      "hotspot_id": "callout-07tt-unified-070",
       "part_ref": "part-07tt-059074",
       "page": 1,
       "shape": {

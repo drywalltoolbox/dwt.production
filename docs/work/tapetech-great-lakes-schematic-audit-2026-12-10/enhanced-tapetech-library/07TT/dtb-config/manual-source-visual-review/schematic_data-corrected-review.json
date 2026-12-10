@@ -1,0 +1,1934 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-07tt-unified-review",
+    "title": "TapeTech 07TT Corrected Unified Pages 1-3 Review",
+    "description": "Review-only copy with five source-confirmed callout text corrections. Hotspots include source-legend-checked labels; remaining label extraction, leader endpoints, catalog links, and fitment are unresolved.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/corrected-review-page-01.webp",
+          "natural_width": 1448,
+          "natural_height": 1086
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "part-07tt-050003",
+      "display_id": "050003",
+      "name": "Wiper, Control Valve",
+      "sku": "050003",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050004",
+      "display_id": "050004",
+      "name": "Wiper, Retainer",
+      "sku": "050004",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050017",
+      "display_id": "050017",
+      "name": "Collar Bushing",
+      "sku": "050017",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050019",
+      "display_id": "050019",
+      "name": "Disengaging Cam",
+      "sku": "050019",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050030",
+      "display_id": "050030",
+      "name": "Magnet",
+      "sku": "050030",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050034f",
+      "display_id": "050034F",
+      "name": "Disengaging Rod",
+      "sku": "050034F",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050041f",
+      "display_id": "050041F",
+      "name": "Disengaging Rod Bearing",
+      "sku": "050041F",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050053",
+      "display_id": "050053",
+      "name": "Cam Gooser Release",
+      "sku": "050053",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050058",
+      "display_id": "050058",
+      "name": "Control Valve",
+      "sku": "050058",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050063",
+      "display_id": "050063",
+      "name": "Cut Off Spring Cover",
+      "sku": "050063",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050068",
+      "display_id": "050068",
+      "name": "Gooser & Cutter Chain Stop",
+      "sku": "050068",
+      "quantity": 2,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050073",
+      "display_id": "050073",
+      "name": "Creaser Wheel",
+      "sku": "050073",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050080f",
+      "display_id": "050080F",
+      "name": "Screw Block",
+      "sku": "050080F",
+      "quantity": 2,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050081f",
+      "display_id": "050081F",
+      "name": "Spring",
+      "sku": "050081F",
+      "quantity": 2,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050090f",
+      "display_id": "050090F",
+      "name": "Spacer Bar",
+      "sku": "050090F",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050093f",
+      "display_id": "050093F",
+      "name": "Taper Wheel",
+      "sku": "050093F",
+      "quantity": 2,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050109f",
+      "display_id": "050109F",
+      "name": "Hub",
+      "sku": "050109F",
+      "quantity": 2,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050123",
+      "display_id": "050123",
+      "name": "Cam",
+      "sku": "050123",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 5; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050132f",
+      "display_id": "050132F",
+      "name": "Spring, Cut Off",
+      "sku": "050132F",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 6; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050140f",
+      "display_id": "050140F",
+      "name": "Screw, 6.52 X 5.09",
+      "sku": "050140F",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 6; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050249",
+      "display_id": "050249",
+      "name": "Creaser Connector",
+      "sku": "050249",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 6; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-050599",
+      "display_id": "050599",
+      "name": "Main Shaft Washer",
+      "sku": "050599",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 6; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-051001",
+      "display_id": "051001",
+      "name": "Outlet Valve Handle",
+      "sku": "051001",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 6; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-052036",
+      "display_id": "052036",
+      "name": "Base Bracket",
+      "sku": "052036",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 6; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-052051",
+      "display_id": "052051",
+      "name": "Key",
+      "sku": "052051",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 7; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-052052",
+      "display_id": "052052",
+      "name": "Lock",
+      "sku": "052052",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 7; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-052080",
+      "display_id": "052080",
+      "name": "Snap Out Cover",
+      "sku": "052080",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 7; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-052121f",
+      "display_id": "052121F",
+      "name": "Shaft",
+      "sku": "052121F",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 7; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-052148",
+      "display_id": "052148",
+      "name": "Bushing, Plastic",
+      "sku": "052148",
+      "quantity": 2,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 7; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-052149",
+      "display_id": "052149",
+      "name": "Sprocket Bushing",
+      "sku": "052149",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-054101",
+      "display_id": "054101",
+      "name": "Tape Guide Assy.",
+      "sku": "054101",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 7; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-054111f",
+      "display_id": "054111F",
+      "name": "Gooser Guide",
+      "sku": "054111F",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 7; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-054114f",
+      "display_id": "054114F",
+      "name": "Sprocket Assembly",
+      "sku": "054114F",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 7; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-054116f",
+      "display_id": "054116F",
+      "name": "Drive Dog Assy",
+      "sku": "054116F",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 7; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-056248g",
+      "display_id": "056248G",
+      "name": "Gold Taper Tube",
+      "sku": "056248G",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-058126f",
+      "display_id": "058126F",
+      "name": "Drive Chain - S.S.",
+      "sku": "058126F",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059005",
+      "display_id": "059005",
+      "name": "Nut 4-40 Hex S.S.",
+      "sku": "059005",
+      "quantity": 2,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059012",
+      "display_id": "059012",
+      "name": "Screw 6-32 X 3/8 Fil. Hd. S.S.",
+      "sku": "059012",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059013",
+      "display_id": "059013",
+      "name": "Screw 6-32 X 5/16 Rd. Hd. S.S.",
+      "sku": "059013",
+      "quantity": 4,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059015",
+      "display_id": "059015",
+      "name": "Screw 6-32 X 1/4 Fil. Hd. S.S.",
+      "sku": "059015",
+      "quantity": 8,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059016",
+      "display_id": "059016",
+      "name": "Lockwasher, #6 Medium Spring",
+      "sku": "059016",
+      "quantity": 7,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059018",
+      "display_id": "059018",
+      "name": "Stopnut 6-32 Thin Pat.",
+      "sku": "059018",
+      "quantity": 3,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059020",
+      "display_id": "059020",
+      "name": "Screw 6-32 X 3/8 Bind Hd.",
+      "sku": "059020",
+      "quantity": 3,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059024",
+      "display_id": "059024",
+      "name": "Chain Keeper",
+      "sku": "059024",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059037",
+      "display_id": "059037",
+      "name": "Screw 4-40 X 1/4 Bind Hd. S.S",
+      "sku": "059037",
+      "quantity": 9,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059038",
+      "display_id": "059038",
+      "name": "Lockwasher 4 Med. Spring",
+      "sku": "059038",
+      "quantity": 7,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059040",
+      "display_id": "059040",
+      "name": "O Ring, 568-006 Buna",
+      "sku": "059040",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059047",
+      "display_id": "059047",
+      "name": "Screw 2-56 X 1/8 Bind Hd. S.S",
+      "sku": "059047",
+      "quantity": 2,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059056",
+      "display_id": "059056",
+      "name": "Machine Screw, 2-56 X 3/16 Fillister Hea",
+      "sku": "059056",
+      "quantity": 4,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059057",
+      "display_id": "059057",
+      "name": "Screw 4-40 x 3/16 Bind Hd. S.S",
+      "sku": "059057",
+      "quantity": 19,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059067",
+      "display_id": "059067",
+      "name": "Key Ring, .875 Diameter",
+      "sku": "059067",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059074",
+      "display_id": "059074",
+      "name": "Stopnut, 8-32 Hex, Elas., S.S.",
+      "sku": "059074",
+      "quantity": 4,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 8; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059084",
+      "display_id": "059084",
+      "name": "Setscrew",
+      "sku": "059084",
+      "quantity": 2,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059092",
+      "display_id": "059092",
+      "name": "Screw 8-32 X 1-1/2, Slotted Rd. Hd., S.S",
+      "sku": "059092",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059102",
+      "display_id": "059102",
+      "name": "Screw 4-40 X .225/.235 Fl.Hd.SST.",
+      "sku": "059102",
+      "quantity": 12,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059106",
+      "display_id": "059106",
+      "name": "Screw 4-40 X 1/8 Sltd Fl Hd SST.",
+      "sku": "059106",
+      "quantity": 2,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059107",
+      "display_id": "059107",
+      "name": "Screw 6-32 X 1/4 Fl. Hd. SST.",
+      "sku": "059107",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059120",
+      "display_id": "059120",
+      "name": "Axle, Drive Dog",
+      "sku": "059120",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059127",
+      "display_id": "059127",
+      "name": "Screw 8-32 X 5/8 Truss Hd. S.S",
+      "sku": "059127",
+      "quantity": 2,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059143",
+      "display_id": "059143",
+      "name": "Cotter Pin 1/16 X 1/2 SST.",
+      "sku": "059143",
+      "quantity": 5,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059156",
+      "display_id": "059156",
+      "name": "Screw 4-40 X 5/16 Bind. Hd. S.S",
+      "sku": "059156",
+      "quantity": 3,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059161",
+      "display_id": "059161",
+      "name": "Screw 4-40 X 3/8 Fil. Hd. S.S",
+      "sku": "059161",
+      "quantity": 4,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059164",
+      "display_id": "059164",
+      "name": "#6 Ext. Washer",
+      "sku": "059164",
+      "quantity": 5,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059264",
+      "display_id": "059264",
+      "name": "4-40 X 7/16 Binding Head Screw",
+      "sku": "059264",
+      "quantity": 2,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059328",
+      "display_id": "059328",
+      "name": "O-Ring, 1-3/4 ID x 1-7/8 OD x 1/16 wide",
+      "sku": "059328",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059332",
+      "display_id": "059332",
+      "name": "O-Ring, 1mm x 11mm",
+      "sku": "059332",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 9; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-059429",
+      "display_id": "059429",
+      "name": "O Ring,  5/16 ID x 9/16 OD x .139 Wide",
+      "sku": "059429",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 10; exact storefront product and fitment not verified."
+    },
+    {
+      "part_id": "part-07tt-509010",
+      "display_id": "509010",
+      "name": "Screw: 4-40 X 5/16 Fl. Hd. S.S.",
+      "sku": "509010",
+      "quantity": 1,
+      "notes": "MPN, description, and listed quantity transcribed from Great Lakes 07TT PDF legend page 10; exact storefront product and fitment not verified."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "callout-07tt-unified-001",
+      "part_ref": "part-07tt-059018",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1321.5,
+        "y_px": 24.5,
+        "width_px": 69.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 91.26381215469614,
+        "y_pct": 2.255985267034991,
+        "width_pct": 4.765193370165746,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-002",
+      "part_ref": "part-07tt-050090f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 490.5,
+        "y_px": 37.5,
+        "width_px": 77.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 33.8743093922652,
+        "y_pct": 3.4530386740331496,
+        "width_pct": 5.31767955801105,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-003",
+      "part_ref": "part-07tt-059005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 292.5,
+        "y_px": 46.5,
+        "width_px": 63.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 20.200276243093924,
+        "y_pct": 4.281767955801105,
+        "width_pct": 4.350828729281768,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-004",
+      "part_ref": "part-07tt-050019",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1321.5,
+        "y_px": 59.5,
+        "width_px": 70.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 91.26381215469614,
+        "y_pct": 5.4788213627992635,
+        "width_pct": 4.834254143646409,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-005",
+      "part_ref": "part-07tt-050017",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1097.5,
+        "y_px": 68.5,
+        "width_px": 74.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 75.79419889502762,
+        "y_pct": 6.30755064456722,
+        "width_pct": 5.110497237569061,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-006",
+      "part_ref": "part-07tt-050004",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 309.5,
+        "y_px": 88.5,
+        "width_px": 68.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 21.374309392265193,
+        "y_pct": 8.149171270718233,
+        "width_pct": 4.696132596685083,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-007",
+      "part_ref": "part-07tt-052036",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1325.5,
+        "y_px": 94.5,
+        "width_px": 71.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 91.54005524861878,
+        "y_pct": 8.701657458563536,
+        "width_pct": 4.903314917127072,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-008",
+      "part_ref": "part-07tt-054101",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 464.5,
+        "y_px": 96.5,
+        "width_px": 67.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 32.078729281767956,
+        "y_pct": 8.885819521178636,
+        "width_pct": 4.62707182320442,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-009",
+      "part_ref": "part-07tt-059156",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1093.5,
+        "y_px": 108.5,
+        "width_px": 69.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 75.51795580110497,
+        "y_pct": 9.990791896869244,
+        "width_pct": 4.765193370165746,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-010",
+      "part_ref": "part-07tt-051001",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 28.5,
+        "y_px": 124.5,
+        "width_px": 73.0,
+        "height_px": 19.0
+      },
+      "normalized": {
+        "x_pct": 1.9682320441988947,
+        "y_pct": 11.464088397790055,
+        "width_pct": 5.041436464088398,
+        "height_pct": 1.7495395948434622
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-011",
+      "part_ref": "part-07tt-059020",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1326.5,
+        "y_px": 131.5,
+        "width_px": 70.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 91.60911602209944,
+        "y_pct": 12.10865561694291,
+        "width_pct": 4.834254143646409,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-012",
+      "part_ref": "part-07tt-050003",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 308.5,
+        "y_px": 133.5,
+        "width_px": 69.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 21.305248618784532,
+        "y_pct": 12.292817679558011,
+        "width_pct": 4.765193370165746,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-013",
+      "part_ref": "part-07tt-059012",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 460.5,
+        "y_px": 148.5,
+        "width_px": 69.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 31.802486187845304,
+        "y_pct": 13.674033149171272,
+        "width_pct": 4.765193370165746,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-014",
+      "part_ref": "part-07tt-052051",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1109.5,
+        "y_px": 163.5,
+        "width_px": 68.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 76.62292817679558,
+        "y_pct": 15.05524861878453,
+        "width_pct": 4.696132596685083,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-015",
+      "part_ref": "part-07tt-059016",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 463.5,
+        "y_px": 174.5,
+        "width_px": 70.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 32.00966850828729,
+        "y_pct": 16.06813996316759,
+        "width_pct": 4.834254143646409,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-016",
+      "part_ref": "part-07tt-050058",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 309.5,
+        "y_px": 176.5,
+        "width_px": 71.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 21.374309392265193,
+        "y_pct": 16.25230202578269,
+        "width_pct": 4.903314917127072,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-017",
+      "part_ref": "part-07tt-059056",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 53.5,
+        "y_px": 186.5,
+        "width_px": 71.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 3.69475138121547,
+        "y_pct": 17.173112338858196,
+        "width_pct": 4.903314917127072,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-018",
+      "part_ref": "part-07tt-059332",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1114.5,
+        "y_px": 195.5,
+        "width_px": 70.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 76.96823204419888,
+        "y_pct": 18.001841620626152,
+        "width_pct": 4.834254143646409,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-019",
+      "part_ref": "part-07tt-050034f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1337.5,
+        "y_px": 191.5,
+        "width_px": 84.0,
+        "height_px": 20.0
+      },
+      "normalized": {
+        "x_pct": 92.36878453038673,
+        "y_pct": 17.63351749539595,
+        "width_pct": 5.801104972375691,
+        "height_pct": 1.841620626151013
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-020",
+      "part_ref": "part-07tt-050030",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 498.5,
+        "y_px": 201.5,
+        "width_px": 71.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 34.4267955801105,
+        "y_pct": 18.554327808471456,
+        "width_pct": 4.903314917127072,
+        "height_pct": 1.6574585635359116
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-021",
+      "part_ref": "part-07tt-059429",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 956.5,
+        "y_px": 209.5,
+        "width_px": 71.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 66.05662983425414,
+        "y_pct": 19.29097605893186,
+        "width_pct": 4.903314917127072,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-022",
+      "part_ref": "part-07tt-059057",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 56.5,
+        "y_px": 211.5,
+        "width_px": 71.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 3.9019337016574585,
+        "y_pct": 19.475138121546962,
+        "width_pct": 4.903314917127072,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-023",
+      "part_ref": "part-07tt-052080",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1323.5,
+        "y_px": 231.5,
+        "width_px": 71.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 91.40193370165746,
+        "y_pct": 21.316758747697975,
+        "width_pct": 4.903314917127072,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-024",
+      "part_ref": "part-07tt-059040",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1077.5,
+        "y_px": 234.5,
+        "width_px": 76.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 74.41298342541437,
+        "y_pct": 21.593001841620627,
+        "width_pct": 5.248618784530387,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-025",
+      "part_ref": "part-07tt-059013",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 870.5,
+        "y_px": 248.5,
+        "width_px": 59.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 60.11740331491713,
+        "y_pct": 22.882136279926335,
+        "width_pct": 4.074585635359116,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-026",
+      "part_ref": "part-07tt-050249",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 355.5,
+        "y_px": 264.5,
+        "width_px": 73.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 24.55110497237569,
+        "y_pct": 24.355432780847146,
+        "width_pct": 5.041436464088398,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-027",
+      "part_ref": "part-07tt-059328",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1082.5,
+        "y_px": 265.5,
+        "width_px": 72.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 74.75828729281768,
+        "y_pct": 24.447513812154696,
+        "width_pct": 4.972375690607735,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-028",
+      "part_ref": "part-07tt-052052",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1325.5,
+        "y_px": 273.5,
+        "width_px": 70.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 91.54005524861878,
+        "y_pct": 25.1841620626151,
+        "width_pct": 4.834254143646409,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-029",
+      "part_ref": "part-07tt-054111f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 976.5,
+        "y_px": 295.5,
+        "width_px": 76.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 67.4378453038674,
+        "y_pct": 27.209944751381215,
+        "width_pct": 5.248618784530387,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-030",
+      "part_ref": "part-07tt-050599",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1331.5,
+        "y_px": 301.5,
+        "width_px": 64.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 91.95441988950276,
+        "y_pct": 27.76243093922652,
+        "width_pct": 4.41988950276243,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-031",
+      "part_ref": "part-07tt-052149",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 689.5,
+        "y_px": 295.5,
+        "width_px": 69.0,
+        "height_px": 21.0
+      },
+      "normalized": {
+        "x_pct": 47.61740331491713,
+        "y_pct": 27.209944751381215,
+        "width_pct": 4.765193370165746,
+        "height_pct": 1.9337016574585635
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-032",
+      "part_ref": "part-07tt-050041f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1083.5,
+        "y_px": 308.5,
+        "width_px": 72.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 74.82734806629834,
+        "y_pct": 28.406998158379377,
+        "width_pct": 4.972375690607735,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-033",
+      "part_ref": "part-07tt-050053",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 990.5,
+        "y_px": 322.5,
+        "width_px": 70.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 68.40469613259668,
+        "y_pct": 29.696132596685082,
+        "width_pct": 4.834254143646409,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-034",
+      "part_ref": "part-07tt-059102",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1358.5,
+        "y_px": 345.5,
+        "width_px": 69.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 93.81906077348067,
+        "y_pct": 31.813996316758747,
+        "width_pct": 4.765193370165746,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-035",
+      "part_ref": "part-07tt-056248g",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 66.5,
+        "y_px": 352.5,
+        "width_px": 86.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 4.592541436464089,
+        "y_pct": 32.4585635359116,
+        "width_pct": 5.939226519337017,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-036",
+      "part_ref": "part-07tt-052148",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 661.5,
+        "y_px": 350.5,
+        "width_px": 57.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 45.68370165745856,
+        "y_pct": 32.2744014732965,
+        "width_pct": 3.9364640883977895,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-037",
+      "part_ref": "part-07tt-059164",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 304.5,
+        "y_px": 355.5,
+        "width_px": 60.0,
+        "height_px": 14.0
+      },
+      "normalized": {
+        "x_pct": 21.02900552486188,
+        "y_pct": 32.73480662983425,
+        "width_pct": 4.143646408839778,
+        "height_pct": 1.289134438305709
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-038",
+      "part_ref": "part-07tt-059264",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1090.5,
+        "y_px": 369.5,
+        "width_px": 76.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 75.31077348066299,
+        "y_pct": 34.02394106813996,
+        "width_pct": 5.248618784530387,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-039",
+      "part_ref": "part-07tt-050068",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 707.5,
+        "y_px": 401.5,
+        "width_px": 58.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 48.860497237569064,
+        "y_pct": 36.97053406998159,
+        "width_pct": 4.005524861878453,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-040",
+      "part_ref": "part-07tt-059037",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1356.5,
+        "y_px": 406.5,
+        "width_px": 70.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 93.68093922651933,
+        "y_pct": 37.430939226519335,
+        "width_pct": 4.834254143646409,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-041",
+      "part_ref": "part-07tt-059127",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 844.5,
+        "y_px": 418.5,
+        "width_px": 56.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 58.321823204419886,
+        "y_pct": 38.53591160220994,
+        "width_pct": 3.867403314917127,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-042",
+      "part_ref": "part-07tt-054114f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 918.5,
+        "y_px": 421.5,
+        "width_px": 67.0,
+        "height_px": 15.0
+      },
+      "normalized": {
+        "x_pct": 63.432320441988956,
+        "y_pct": 38.812154696132595,
+        "width_pct": 4.62707182320442,
+        "height_pct": 1.3812154696132597
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-043",
+      "part_ref": "part-07tt-059038",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1311.5,
+        "y_px": 441.5,
+        "width_px": 65.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 90.5732044198895,
+        "y_pct": 40.65377532228361,
+        "width_pct": 4.488950276243094,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-044",
+      "part_ref": "part-07tt-050140f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 788.5,
+        "y_px": 445.5,
+        "width_px": 64.0,
+        "height_px": 15.0
+      },
+      "normalized": {
+        "x_pct": 54.45441988950276,
+        "y_pct": 41.02209944751381,
+        "width_pct": 4.41988950276243,
+        "height_pct": 1.3812154696132597
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-045",
+      "part_ref": "part-07tt-059016",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 620.5,
+        "y_px": 467.5,
+        "width_px": 54.0,
+        "height_px": 15.0
+      },
+      "normalized": {
+        "x_pct": 42.85220994475138,
+        "y_pct": 43.047882136279924,
+        "width_pct": 3.7292817679558015,
+        "height_pct": 1.3812154696132597
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-046",
+      "part_ref": "part-07tt-052121f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 884.5,
+        "y_px": 472.5,
+        "width_px": 62.0,
+        "height_px": 15.0
+      },
+      "normalized": {
+        "x_pct": 61.08425414364641,
+        "y_pct": 43.508287292817684,
+        "width_pct": 4.281767955801105,
+        "height_pct": 1.3812154696132597
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-047",
+      "part_ref": "part-07tt-059024",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 891.5,
+        "y_px": 494.5,
+        "width_px": 60.0,
+        "height_px": 15.0
+      },
+      "normalized": {
+        "x_pct": 61.567679558011044,
+        "y_pct": 45.53406998158379,
+        "width_pct": 4.143646408839778,
+        "height_pct": 1.3812154696132597
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-048",
+      "part_ref": "part-07tt-059107",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 709.5,
+        "y_px": 501.5,
+        "width_px": 51.0,
+        "height_px": 13.0
+      },
+      "normalized": {
+        "x_pct": 48.998618784530386,
+        "y_pct": 46.17863720073665,
+        "width_pct": 3.522099447513812,
+        "height_pct": 1.1970534069981584
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-049",
+      "part_ref": "part-07tt-054116f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1244.5,
+        "y_px": 560.5,
+        "width_px": 74.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 85.94613259668509,
+        "y_pct": 51.61141804788214,
+        "width_pct": 5.110497237569061,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-050",
+      "part_ref": "part-07tt-059015",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 205.5,
+        "y_px": 560.5,
+        "width_px": 67.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 14.191988950276244,
+        "y_pct": 51.61141804788214,
+        "width_pct": 4.62707182320442,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-051",
+      "part_ref": "part-07tt-059120",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1152.5,
+        "y_px": 574.5,
+        "width_px": 67.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 79.59254143646409,
+        "y_pct": 52.90055248618785,
+        "width_pct": 4.62707182320442,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-052",
+      "part_ref": "part-07tt-050080f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 554.5,
+        "y_px": 587.5,
+        "width_px": 75.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 38.29419889502763,
+        "y_pct": 54.09760589318601,
+        "width_pct": 5.179558011049724,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-053",
+      "part_ref": "part-07tt-058126f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1103.5,
+        "y_px": 607.5,
+        "width_px": 75.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 76.2085635359116,
+        "y_pct": 55.93922651933701,
+        "width_pct": 5.179558011049724,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-054",
+      "part_ref": "part-07tt-059047",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 282.5,
+        "y_px": 624.5,
+        "width_px": 56.0,
+        "height_px": 15.0
+      },
+      "normalized": {
+        "x_pct": 19.50966850828729,
+        "y_pct": 57.50460405156538,
+        "width_pct": 3.867403314917127,
+        "height_pct": 1.3812154696132597
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-055",
+      "part_ref": "part-07tt-059092",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 576.5,
+        "y_px": 647.5,
+        "width_px": 67.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 39.81353591160221,
+        "y_pct": 59.622467771639045,
+        "width_pct": 4.62707182320442,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-056",
+      "part_ref": "part-07tt-059067",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 17.5,
+        "y_px": 649.5,
+        "width_px": 63.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 1.2085635359116023,
+        "y_pct": 59.806629834254146,
+        "width_pct": 4.350828729281768,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-057",
+      "part_ref": "part-07tt-050132f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 94.5,
+        "y_px": 667.5,
+        "width_px": 72.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 6.526243093922653,
+        "y_pct": 61.46408839779005,
+        "width_pct": 4.972375690607735,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-058",
+      "part_ref": "part-07tt-059143",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 399.5,
+        "y_px": 674.5,
+        "width_px": 56.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 27.58977900552486,
+        "y_pct": 62.10865561694291,
+        "width_pct": 3.867403314917127,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-059",
+      "part_ref": "part-07tt-050123",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 507.5,
+        "y_px": 681.5,
+        "width_px": 56.0,
+        "height_px": 15.0
+      },
+      "normalized": {
+        "x_pct": 35.04834254143646,
+        "y_pct": 62.753222836095766,
+        "width_pct": 3.867403314917127,
+        "height_pct": 1.3812154696132597
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-060",
+      "part_ref": "part-07tt-050063",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 169.5,
+        "y_px": 699.5,
+        "width_px": 61.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 11.705801104972375,
+        "y_pct": 64.41068139963167,
+        "width_pct": 4.212707182320442,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-061",
+      "part_ref": "part-07tt-059143",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 851.5,
+        "y_px": 710.5,
+        "width_px": 58.0,
+        "height_px": 15.0
+      },
+      "normalized": {
+        "x_pct": 58.80524861878453,
+        "y_pct": 65.42357274401473,
+        "width_pct": 4.005524861878453,
+        "height_pct": 1.3812154696132597
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-062",
+      "part_ref": "part-07tt-059161",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1006.5,
+        "y_px": 723.5,
+        "width_px": 57.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 69.50966850828729,
+        "y_pct": 66.6206261510129,
+        "width_pct": 3.9364640883977895,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-063",
+      "part_ref": "part-07tt-059106",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 906.5,
+        "y_px": 733.5,
+        "width_px": 59.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 62.603591160220994,
+        "y_pct": 67.5414364640884,
+        "width_pct": 4.074585635359116,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-064",
+      "part_ref": "part-07tt-059074",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 806.5,
+        "y_px": 739.5,
+        "width_px": 57.0,
+        "height_px": 15.0
+      },
+      "normalized": {
+        "x_pct": 55.697513812154696,
+        "y_pct": 68.0939226519337,
+        "width_pct": 3.9364640883977895,
+        "height_pct": 1.3812154696132597
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-065",
+      "part_ref": "part-07tt-509010",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 228.5,
+        "y_px": 744.5,
+        "width_px": 67.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 15.780386740331492,
+        "y_pct": 68.55432780847146,
+        "width_pct": 4.62707182320442,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-066",
+      "part_ref": "part-07tt-050081f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 446.5,
+        "y_px": 841.5,
+        "width_px": 63.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 30.83563535911602,
+        "y_pct": 77.48618784530386,
+        "width_pct": 4.350828729281768,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-067",
+      "part_ref": "part-07tt-059102",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 361.5,
+        "y_px": 843.5,
+        "width_px": 60.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 24.965469613259668,
+        "y_pct": 77.67034990791896,
+        "width_pct": 4.143646408839778,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-068",
+      "part_ref": "part-07tt-059020",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 589.5,
+        "y_px": 924.5,
+        "width_px": 69.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 40.71132596685083,
+        "y_pct": 85.12891344383057,
+        "width_pct": 4.765193370165746,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-069",
+      "part_ref": "part-07tt-050109f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1028.5,
+        "y_px": 940.5,
+        "width_px": 77.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 71.02900552486187,
+        "y_pct": 86.60220994475138,
+        "width_pct": 5.31767955801105,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-070",
+      "part_ref": "part-07tt-059084",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1126.5,
+        "y_px": 960.5,
+        "width_px": 66.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 77.79696132596685,
+        "y_pct": 88.44383057090239,
+        "width_pct": 4.558011049723757,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-071",
+      "part_ref": "part-07tt-059057",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 690.5,
+        "y_px": 988.5,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "normalized": {
+        "x_pct": 47.68646408839779,
+        "y_pct": 91.02209944751381,
+        "width_pct": 4.558011049723757,
+        "height_pct": 1.6574585635359116
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-072",
+      "part_ref": "part-07tt-050093f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 807.5,
+        "y_px": 999.5,
+        "width_px": 75.0,
+        "height_px": 17.0
+      },
+      "normalized": {
+        "x_pct": 55.76657458563537,
+        "y_pct": 92.03499079189686,
+        "width_pct": 5.179558011049724,
+        "height_pct": 1.5653775322283612
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-073",
+      "part_ref": "part-07tt-059092",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 531.5,
+        "y_px": 1005.5,
+        "width_px": 70.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 36.70580110497237,
+        "y_pct": 92.58747697974218,
+        "width_pct": 4.834254143646409,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-074",
+      "part_ref": "part-07tt-059074",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 68.5,
+        "y_px": 1011.5,
+        "width_px": 64.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 4.730662983425414,
+        "y_pct": 93.13996316758748,
+        "width_pct": 4.41988950276243,
+        "height_pct": 1.4732965009208103
+      }
+    },
+    {
+      "hotspot_id": "callout-07tt-unified-075",
+      "part_ref": "part-07tt-050073",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 375.5,
+        "y_px": 1039.5,
+        "width_px": 68.0,
+        "height_px": 16.0
+      },
+      "normalized": {
+        "x_pct": 25.93232044198895,
+        "y_pct": 95.71823204419888,
+        "width_pct": 4.696132596685083,
+        "height_pct": 1.4732965009208103
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

@@ -1,0 +1,96 @@
+﻿source_mpn,source_pages_with_exact_legend_label,source_ocr_occurrences,source_ocr_max_confidence,legend_description,legend_page,unified_hotspot_occurrences,unified_image_printed_label_candidate,artwork_discrepancy_status,coverage_status
+050017,3,1,1.0,Collar Bushing,5,1,059017,"confirmed source label error; corrected in review copy; leader, product, and fitment review pending",source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+050019,3,1,0.9998,Disengaging Cam,5,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+050027,1,1,0.9886,"Lock, Needle Holder",5,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+050030,1,1,0.9999,Magnet,5,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+050034F,3,1,0.9999,Disengaging Rod,5,1,059034F,"confirmed source label error; corrected in review copy; leader, product, and fitment review pending",source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+050041F,3,1,0.9796,Disengaging Rod Bearing,5,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+050043F,2,1,0.9803,Anvil,5,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+050053,1,1,1.0,Cam Gooser Release,5,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+050063,1,1,0.9996,Cut Off Spring Cover,5,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+050068,2;3,2,1.0,Gooser & Cutter Chain Stop,5,1,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+050070F,2,1,0.9971,Creaser Axle,5,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+050073,2,1,0.9658,Creaser Wheel,5,1,059073,"confirmed source label error; corrected in review copy; leader, product, and fitment review pending",source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+050081F,1,1,0.9997,Spring,5,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+050083F,2,1,0.9997,Cable Drum,5,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+050086F,2,1,0.9896,Head Bushing,5,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+050093F,2,2,0.9996,Taper Wheel,5,1,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+050099F,2;3,2,0.9964,Head Bushing,5,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+050109F,2,1,0.9949,Hub,5,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+050115F,2;3,2,0.999,"Spring, Drive Dog",5,0,054115F,candidate rendered text mismatch; confirm callout target before mapping,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+050123,2,1,0.8734,Cam,5,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+050128F,2,1,0.9016,"Bushing, Chain Roller",6,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+050132F,1,1,0.9235,"Spring, Cut Off",6,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+050134,1;2,2,0.7706,Chain Roller,6,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+050140F,2,1,0.9954,"Screw, 6.52 X 5.09",6,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+050141,2;3,2,1.0,"Support, Left Chain Roller",6,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+050144F,2,1,0.9816,Link Tube,6,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+050150F,2,2,0.9932,Hub,6,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+050154,2;3,2,1.0,Bearing Bracket,6,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+050163,2;3,2,1.0,"Guide, Main Chain",6,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+050249,1,1,1.0,Creaser Connector,6,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+050599,3,1,1.0,Main Shaft Washer,6,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+051001,3,1,0.9933,Outlet Valve Handle,6,1,05100L,"confirmed source label error; corrected in review copy; leader, product, and fitment review pending",source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+051089,1,1,1.0,"Side Plate, SST",6,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+051105,2,1,1.0,"Side Plate, SST",6,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+052011,2,1,1.0,Drip Guard,6,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+052036,3,1,1.0,Base Bracket,6,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+052052,3,1,1.0,Lock,7,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+052080,3,1,1.0,Snap Out Cover,7,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+052121F,2;3,2,0.9989,Shaft,7,1,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+052148,2;3,2,1.0,"Bushing, Plastic",7,1,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+052149,2;3,2,0.9999,Sprocket Bushing,9,1,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+052152,2,1,0.7951,Side Plate Spacer,7,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+052576,2,1,1.0,Brake Spring Mount,7,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+054028,1,1,0.9976,Gooser Assembly,7,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+054032F,1,1,0.9876,Push Rod Assy,7,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+054075,1;2,2,1.0,"Tape Runner Assy, Right",7,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+054095F,2,1,0.9995,Creaser Arm Assy,7,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+054101,1,1,0.9951,Tape Guide Assy.,7,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+054104,2,1,0.812,"Tape Runner Assy, Left",7,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+054114F,3,1,0.9933,Sprocket Assembly,7,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+054116F,3,1,0.9967,Drive Dog Assy,7,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+056100F,2,1,0.9824,"Taper Head, No Logo",8,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+056133,1,1,0.9998,"Pyramid Blade, SST",8,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+056248G,1;3,2,0.9868,Gold Taper Tube,8,1,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+059005,3,1,0.9184,Nut 4-40 Hex S.S.,8,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+059013,1;2,2,1.0,Screw 6-32 X 5/16 Rd. Hd. S.S.,8,1,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+059015,2;3,2,1.0,Screw 6-32 X 1/4 Fil. Hd. S.S.,8,1,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+059016,2,2,0.9999,"Lockwasher, #6 Medium Spring",8,2,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+059018,1,2,1.0,Stopnut 6-32 Thin Pat.,8,1,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+059020,3,1,1.0,Screw 6-32 X 3/8 Bind Hd.,8,2,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+059021,1;3,2,0.9936,"Screw, 4-40 X 5/32",8,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+059024,2,1,1.0,Chain Keeper,8,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+059025,3,1,0.9995,Cotter Pin. 5/64 X 1/2 S.S,8,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+059029,2;3,2,0.9998,Screw 6-32 X 5/8 Fl. Hd. S.S,8,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+059037,1;2;3,3,1.0,Screw 4-40 X 1/4 Bind Hd. S.S,8,1,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+059038,2;3,3,1.0,Lockwasher 4 Med. Spring,8,1,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+059040,3,1,1.0,"O Ring, 568-006 Buna",8,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+059044,2,1,1.0,Insert,8,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+059047,2;3,2,1.0,Screw 2-56 X 1/8 Bind Hd. S.S,8,1,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+059051,1,1,0.9996,Screw 6-32 X 3/16 Fil. Hd. S.S,8,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+059057,1;2;3,6,1.0,Screw 4-40 x 3/16 Bind Hd. S.S,8,2,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+059067,1,1,0.9922,"Key Ring, .875 Diameter",8,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+059074,1;2;3,5,1.0,"Stopnut, 8-32 Hex, Elas., S.S.",8,2,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+059078,2,2,1.0,Bearing Nyliner,8,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+059082,2;3,2,0.997,Drum Washer,9,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+059084,2,1,0.9543,Setscrew,9,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+059091,1,1,0.9996,"Screw 6-32 X 1/2 Slotted Fil. Hd., S.S.",9,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+059092,2,1,1.0,"Screw 8-32 X 1-1/2, Slotted Rd. Hd., S.S",9,2,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+059098,1,1,1.0,"Shim, Side Plate",9,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+059102,1,3,0.8677,Screw 4-40 X .225/.235 Fl.Hd.SST.,9,2,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+059106,1,1,0.9901,Screw 4-40 X 1/8 Sltd Fl Hd SST.,9,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+059107,3,1,0.8486,Screw 6-32 X 1/4 Fl. Hd. SST.,9,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+059127,1;2;3,3,0.9984,Screw 8-32 X 5/8 Truss Hd. S.S,9,1,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+059143,1;2;3,5,1.0,Cotter Pin 1/16 X 1/2 SST.,9,2,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+059156,3,1,1.0,Screw 4-40 X 5/16 Bind. Hd. S.S,9,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+059161,2;3,2,1.0,Screw 4-40 X 3/8 Fil. Hd. S.S,9,1,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+059164,1;2;3,3,0.9993,#6 Ext. Washer,9,1,,no recorded text discrepancy,unified hotspot count is below source-page OCR occurrence count; trace remaining occurrences
+059264,3,1,1.0,4-40 X 7/16 Binding Head Screw,9,1,059266,"confirmed source label error; corrected in review copy; leader, product, and fitment review pending",source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+059328,3,1,0.954,"O-Ring, 1-3/4 ID x 1-7/8 OD x 1/16 wide",9,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+059332,3,1,0.8182,"O-Ring, 1mm x 11mm",9,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+059333,1,1,1.0,O Ring - 5/32 ID x 9/16 OD x 1/16 Wide,9,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+059429,1,1,1.0,"O Ring,  5/16 ID x 9/16 OD x .139 Wide",10,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
+209042,2,2,1.0,#10 Brass Washer,10,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+209048,1;3,2,1.0,"Screw, 4-40 X 1/8 Bind. Hd. S.S.",10,0,,no recorded text discrepancy,source-supported callout has no unified hotspot; inspect label/artwork before mapping
+509010,1,1,0.9998,Screw: 4-40 X 5/16 Fl. Hd. S.S.,10,1,,no recorded text discrepancy,source OCR occurrence count covered by unified hotspots; leader/product/fitment review pending
