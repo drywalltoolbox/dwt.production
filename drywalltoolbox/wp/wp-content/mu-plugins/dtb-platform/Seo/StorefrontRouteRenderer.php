@@ -187,7 +187,8 @@ final class DTB_StorefrontRouteRenderer {
 			return;
 		}
 		if ( '/schematics' === $path || str_starts_with( $path, '/schematics/' ) ) {
-			$target = '/parts' . substr( $path, strlen( '/schematics' ) );
+			$legacy_suffix = substr( $path, strlen( '/schematics' ) );
+			$target         = '' === $legacy_suffix ? '/parts' : '/parts/schematics' . $legacy_suffix;
 			if ( '/parts' === $target && isset( $_GET['brand'] ) && is_string( $_GET['brand'] ) ) {
 				$_GET['schematic_brand'] = sanitize_key( wp_unslash( $_GET['brand'] ) );
 			}
