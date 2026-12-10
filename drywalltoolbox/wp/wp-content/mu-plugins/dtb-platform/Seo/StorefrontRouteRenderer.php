@@ -870,11 +870,35 @@ final class DTB_StorefrontRouteRenderer {
 					'include'    => $ids,
 					'limit'      => count( $ids ),
 					'status'     => 'publish',
-					'visibility' => 'visible',
 					'return'     => 'objects',
 				] );
 			} catch ( Throwable $error ) {
-				self::unavailable();
+				if ( class_exists( 'DTB_Logger' ) ) {
+					DTB_Logger::warning( 'Parts brand page bulk product hydration failed; using bounded per-product recovery.', [
+						'brand'     => $brand_slug,
+						'exception' => get_class( $error ),
+						'message'   => sanitize_text_field( $error->getMessage() ),
+					] );
+				}
+				$queried_products = [];
+				foreach ( $ids as $id ) {
+					try {
+						$product = wc_get_product( $id );
+					} catch ( Throwable $product_error ) {
+						if ( class_exists( 'DTB_Logger' ) ) {
+							DTB_Logger::warning( 'Parts brand page product hydration failed.', [
+								'brand'       => $brand_slug,
+								'product_id'  => $id,
+								'exception'   => get_class( $product_error ),
+								'message'     => sanitize_text_field( $product_error->getMessage() ),
+							] );
+						}
+						continue;
+					}
+					if ( $product instanceof WC_Product && 'publish' === $product->get_status() ) {
+						$queried_products[] = $product;
+					}
+				}
 			}
 			if ( ! is_array( $queried_products ) ) {
 				self::unavailable();

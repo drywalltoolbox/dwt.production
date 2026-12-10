@@ -305,10 +305,14 @@ final class DTB_SitemapUrlRepository {
 		return array_slice( $urls, $offset, self::PAGE_SIZE );
 	}
 
-	/** Return only brand routes represented by the authoritative replacement-parts catalog facet. */
+	/** Return only brand routes represented by the authoritative replacement-parts catalog query. */
 	private static function public_parts_brand_urls(): array {
 		$brand_taxonomy = self::brand_taxonomy();
-		if ( '' === $brand_taxonomy || ! class_exists( 'DTB_BrandNormalizer' ) || ! function_exists( 'rest_do_request' ) ) {
+		if (
+			'' === $brand_taxonomy
+			|| ! class_exists( 'DTB_BrandNormalizer' )
+			|| ! class_exists( 'DTB_CatalogProductRepository' )
+		) {
 			return [];
 		}
 		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
@@ -318,42 +322,40 @@ final class DTB_SitemapUrlRepository {
 			return $cached;
 		}
 
-		$request = new WP_REST_Request( 'GET', '/dtb/v1/catalog/facets' );
-		$request->set_param( 'is_parts', '1' );
-		$response = rest_do_request( $request );
-		if ( is_wp_error( $response ) || ! $response instanceof WP_REST_Response || 200 !== $response->get_status() ) {
-			return [];
-		}
-		$data   = $response->get_data();
-		$brands = is_array( $data ) ? (array) ( $data['brands'] ?? [] ) : [];
-		$terms  = get_terms( [ 'taxonomy' => $brand_taxonomy, 'hide_empty' => true, 'number' => self::PAGE_SIZE ] );
+		$terms = get_terms( [
+			'taxonomy'   => $brand_taxonomy,
+			'hide_empty' => true,
+			'number'     => self::PAGE_SIZE,
+			'orderby'    => 'term_id',
+			'order'      => 'ASC',
+		] );
 		if ( is_wp_error( $terms ) ) {
 			return [];
 		}
-		$known_route_slugs = [];
+		$urls = [];
+		$seen = [];
 		foreach ( $terms as $term ) {
 			if ( ! $term instanceof WP_Term ) {
 				continue;
 			}
-			$normalized_term = DTB_BrandNormalizer::normalize( (string) $term->name );
-			$term_route_slug = sanitize_title( (string) ( $normalized_term['slug'] ?? '' ) );
-			if ( '' !== $term_route_slug ) {
-				$known_route_slugs[ $term_route_slug ] = true;
-			}
-		}
-		$urls   = [];
-		$seen   = [];
-		foreach ( $brands as $brand ) {
-			if ( ! is_array( $brand ) || absint( $brand['productCount'] ?? 0 ) < 1 ) {
-				continue;
-			}
-			$label = trim( (string) ( $brand['label'] ?? '' ) );
+			$label = trim( (string) $term->name );
 			if ( '' === $label ) {
 				continue;
 			}
 			$normalized = DTB_BrandNormalizer::normalize( $label );
 			$slug       = sanitize_title( (string) ( $normalized['slug'] ?? '' ) );
-			if ( '' === $slug || isset( $seen[ $slug ] ) || ! isset( $known_route_slugs[ $slug ] ) ) {
+			if ( '' === $slug || isset( $seen[ $slug ] ) ) {
+				continue;
+			}
+			$result = DTB_CatalogProductRepository::find_ids( [
+				'brand'         => $slug,
+				'is_parts'      => 1,
+				'page'          => 1,
+				'per_page'      => 1,
+				'sort'          => 'az',
+				'include_total' => true,
+			] );
+			if ( absint( $result['total'] ?? 0 ) < 1 ) {
 				continue;
 			}
 			$seen[ $slug ] = true;
