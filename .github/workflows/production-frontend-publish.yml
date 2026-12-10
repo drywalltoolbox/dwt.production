@@ -120,7 +120,10 @@ jobs:
           assert "RewriteRule ^category/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]" in rules, "Product category routes do not use server rendering"
           public_route_rules = re.findall(r"^\s*RewriteRule \^\(([^)]+)\)/\?\$ wp/index\.php\?dtb_storefront=1 \[QSA,L\]\s*$", rules, re.MULTILINE)
           expected_public_routes = {route.strip("/") for route in route_manifest["routes"] if route not in {"/", "/products", "/products/brands"}}
+          # Legacy schematic URLs remain server-routed so WordPress can redirect them.
+          expected_public_routes.add("schematics")
           assert len(public_route_rules) == 1 and set(public_route_rules[0].split("|")) == expected_public_routes, "Server-rendered public route rule differs from the public route manifest"
+          assert "RewriteRule ^parts/schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?$ wp/index.php?dtb_storefront=1 [QSA,L]" in rules, "Parts-scoped schematic detail route is missing"
           assert "RewriteRule ^(preview/technical-specifications|cart|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ index.html [QSA,L]" in rules, "Explicit frontend shell routes missing or include server-rendered legal routes"
           assert "RewriteRule ^ index.html [QSA,L]" not in rules, "Retired storefront catch-all found"
           assert "RewriteRule ^products/([a-zA-Z0-9_-]+)/variations/([0-9]+)/?$ wp/index.php [QSA,L]" in rules, "Redirect-only product variation alias missing"
