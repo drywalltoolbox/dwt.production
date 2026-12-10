@@ -22,6 +22,19 @@ if (
 	$_dtb_request_path = (string) wp_parse_url( (string) ( $_SERVER['REQUEST_URI'] ?? '/' ), PHP_URL_PATH );
 	if ( preg_match( '~^/(?:staging/)?products/(?!brands(?:/|$))[a-zA-Z0-9_-]+(?:/variations/[0-9]+)?/?$~D', $_dtb_request_path ) ) {
 		require_once __DIR__ . '/Application/RegisterStorefrontProductRoute.php';
+	} elseif (
+		preg_match( '~^/(?:staging/)?parts(?:/|$)~D', $_dtb_request_path )
+		|| preg_match( '~^/(?:staging/)?sitemap\.xml$~D', $_dtb_request_path )
+		|| preg_match( '~^/(?:staging/)?sitemaps/parts-brands-[0-9]+\.xml$~D', $_dtb_request_path )
+	) {
+		// Public parts routes and their sitemap need catalog query classes without
+		// loading the full catalog platform on every ordinary storefront request.
+		$_dtb_cp = __DIR__;
+		require_once $_dtb_cp . '/Domain/ProductMeta.php';
+		require_once $_dtb_cp . '/Services/BrandNormalizer.php';
+		require_once $_dtb_cp . '/Services/CategoryNormalizer.php';
+		require_once $_dtb_cp . '/Infrastructure/CatalogProductRepository.php';
+		unset( $_dtb_cp );
 	}
 	unset( $_dtb_request_path );
 	return;
