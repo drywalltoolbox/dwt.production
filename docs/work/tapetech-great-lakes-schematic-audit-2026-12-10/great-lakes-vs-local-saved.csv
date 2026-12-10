@@ -1,0 +1,28 @@
+great_lakes_entry,model_or_size,local_saved_equivalent,local_status,scope,notes
+Automatic Taper Body,07TT,07TT_SCH_v11.pdf,SAVED_EQUIVALENT,INCLUDE,Same Great Lakes PDF link as the Automatic Taper entry below
+12 inch EasyClean Flat Box,EZ12TT,EZ12TT_SCH.pdf,SAVED_EQUIVALENT,INCLUDE,Model-specific source PDF present
+10 inch EasyClean Flat Box,EZ10TT,EZ10TT_SCH.pdf,SAVED_EQUIVALENT,INCLUDE,Model-specific source PDF present
+7 inch EasyClean Flat Box,EZ07TT,EZ07TT_SCH.pdf,SAVED_EQUIVALENT,INCLUDE,Model-specific source PDF present
+12 inch Power Assist Flat Box,PAHC12,PAHC12_SCH.pdf,SAVED_EQUIVALENT,EXCLUDE,PDF saved locally but tool family is excluded from launch scope
+10 inch Power Assist Flat Box,PAHC10,PAHC10_SCH_v2.pdf,SAVED_EQUIVALENT,EXCLUDE,PDF saved locally but tool family is excluded from launch scope
+7 inch Power Assist Flat Box,PAHC07,PAHC07_SCH.pdf,SAVED_EQUIVALENT,EXCLUDE,PDF saved locally but tool family is excluded from launch scope
+12 inch MAXXBOX Flat Box,EHC12,EHC12_SCH.pdf,SAVED_EQUIVALENT,EXCLUDE,PDF saved locally but tool family is excluded from launch scope
+10 inch MAXXBOX Flat Box,EHC10,EHC10_SCH.pdf,SAVED_EQUIVALENT,EXCLUDE,PDF saved locally but tool family is excluded from launch scope
+7 inch MAXXBOX Flat Box,EHC07,EHC07_SCH.pdf,SAVED_EQUIVALENT,EXCLUDE,PDF saved locally but tool family is excluded from launch scope
+Filler Adapter,90TT / 90T,90T_SCH.pdf; 90T_SCH_pre2014.pdf; 90T-rD.pdf,SAVED_EQUIVALENT,INCLUDE,Three local revisions; current Rev D is present
+Gooseneck,85TT,85T_SCH.pdf,SAVED_EQUIVALENT,INCLUDE,Model-specific source PDF present
+EasyFinish Box Handle,81TT,8134TT_SCH.pdf; 8142TT_SCH.pdf; 8154TT_SCH.pdf; 8172TT_SCH.pdf,SAVED_EQUIVALENT,INCLUDE,Great Lakes combines 34 42 54 and 72 inch sizes; local official set has one model-specific drawing per size
+Universal Fiberglass Handle,FHTT,FHTT_SCH.pdf,SAVED_EQUIVALENT,INCLUDE,PDF saved locally; no matching local hotspot JSON or live record in the prior comparison
+Universal Extension Handle,XHTT,XHTT_SCH.pdf,SAVED_EQUIVALENT,INCLUDE,Model-specific source PDF present
+XTender Flat Box Handle,88TTE,88TTE_SCH.pdf,SAVED_EQUIVALENT,INCLUDE,Model-specific source PDF present
+Flat Box Handle,80TT / 80XXTT,8034TT_SCH.pdf,SAVED_EQUIVALENT,INCLUDE,Official 80XXTT drawing covers the 34 42 54 and 72 inch handle family
+Loading Pump,76TT,76TT-rF.pdf,SAVED_EQUIVALENT,INCLUDE,Model-specific source PDF present
+3 inch EasyRoll Angle Head,48TT,48TT_SCH.pdf,SAVED_EQUIVALENT,INCLUDE,Model-specific source PDF present
+3.5 inch EasyRoll Angle Head,48XTT,48XTT_SCH.pdf,SAVED_EQUIVALENT,INCLUDE,Model-specific source PDF present
+3 inch Angle Head,45TT,,MISSING_EXACT,INCLUDE,Great Lakes identifies 45TT as discontinued; no exact 45TT PDF in local official archive
+2.5 inch Angle Head,42TT,42TT_SCH.pdf,SAVED_EQUIVALENT,INCLUDE,Model-specific source PDF present
+2 inch Angle Head,40TT,40XTT_SCH.pdf,REPLACEMENT_ONLY,INCLUDE,40TT itself is not saved; local 40XTT is a different replacement model
+MudRunner,14TT,MR01TT_SCH.pdf,REPLACEMENT_ONLY,INCLUDE,14TT itself is not saved; local MR01TT is a different current model
+8 inch Corner Applicator / Corner Box,08TT,CA08TT_SCH.pdf,RELATED_MODEL_ONLY,INCLUDE,CA08TT PDF is saved; equivalence to legacy 08TT is unverified and it is not an exact model match
+Automatic Taper,07TT,07TT_SCH_v11.pdf,SAVED_EQUIVALENT,INCLUDE,Same Great Lakes PDF link as the Automatic Taper Body entry above; count as one unique source PDF
+Corner Roller,15TTE,15TTE_SCH.pdf,SAVED_EQUIVALENT,INCLUDE,Model-specific source PDF present

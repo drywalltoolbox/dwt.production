@@ -1,0 +1,43 @@
+work_group,model_or_diagram,Great_Lakes_index,First_party_TapeTech_source,decision,notes
+Taper,07TT Automatic Taper,Yes,Yes,INCLUDE,Great Lakes also has a separate 07TT automatic taper body entry; compare PDFs before merging views
+Taper,03TT,No,Yes,INCLUDE,Supplemental first-party diagram required
+Taper,07TT-C / 07TTC,No,Yes,INCLUDE,Supplemental first-party diagram required
+Pumps + adapters,76TT pump,Yes,Yes,INCLUDE,Group customer-facing selector with gooseneck and filler adapters
+Pumps + adapters,85TT gooseneck,Yes,Yes,INCLUDE,Separate diagram within pump/accessory group
+Pumps + adapters,90TT / 90T filler adapter,Yes,Yes,INCLUDE,Great Lakes calls it 90TT; TapeTech calls model 90T; preserve source identity mapping
+Pumps + adapters,76XLTT pump,No,Yes,REVIEW,Supplemental TapeTech diagram; confirm current product and scope
+Pumps + adapters,76TT-CA pump,No,Yes,REVIEW,Supplemental TapeTech diagram; confirm current product and scope
+Pumps + adapters,85XLTT gooseneck,No,Yes,REVIEW,Supplemental TapeTech diagram; pair with 76XLTT if included
+Pumps + adapters,CTPMP compound pump,No,Yes,REVIEW,Distinct pump, not a compound tube; user said group pumps with adapters
+Angle heads,40TT 2 inch,Yes,Yes,LEGACY,Great Lakes says discontinued/replaced by 40XTT; retain only as clearly marked legacy
+Angle heads,40XTT 2 inch,No,Yes,INCLUDE,Current replacement model; missing from Great Lakes index
+Angle heads,42TT 2.5 inch,Yes,Yes,INCLUDE,Size-specific diagram
+Angle heads,45TT 3 inch,Yes,No in local archive,INCLUDE,Great Lakes diagram; verify actual PDF source/revision before use
+Angle heads,48TT 3 inch EasyRoll,Yes,Yes,INCLUDE,Keep distinct from 45TT 3 inch standard model
+Angle heads,48XTT 3.5 inch EasyRoll,Yes,Yes,INCLUDE,Size-specific diagram
+Flat boxes,EZ07TT 7 inch EasyClean,Yes,Yes,INCLUDE,Flat-box body diagram
+Flat boxes,EZ10TT 10 inch EasyClean,Yes,Yes,INCLUDE,Flat-box body diagram
+Flat boxes,EZ12TT 12 inch EasyClean,Yes,Yes,INCLUDE,Flat-box body diagram
+Flat boxes,EZ15TT 15 inch EasyClean,No,Yes,INCLUDE,Supplemental first-party size to complete EasyClean range
+Flat box handles,80XXTT / 8034TT 34 inch,Yes,Yes,INCLUDE,Handle schematic, not box body
+Flat box handles,80XXTT / 8042TT 42 inch,Yes,Yes,INCLUDE,Shared 80XXTT drawing
+Flat box handles,80XXTT / 8054TT 54 inch,Yes,Yes,INCLUDE,Shared 80XXTT drawing
+Flat box handles,80XXTT / 8072TT 72 inch,Yes,Yes,INCLUDE,Shared 80XXTT drawing
+Flat box handles,81XXTT / 8134TT 34 inch,Yes,Yes,INCLUDE,Shared EasyFinish handle drawing
+Flat box handles,81XXTT / 8142TT 42 inch,Yes,Yes,INCLUDE,Shared EasyFinish handle drawing
+Flat box handles,81XXTT / 8154TT 54 inch,Yes,Yes,INCLUDE,Shared EasyFinish handle drawing
+Flat box handles,81XXTT / 8172TT 72 inch,Yes,Yes,INCLUDE,Shared EasyFinish handle drawing
+Handles,88TTE XTender,Yes,Yes,INCLUDE,Extendable flat-box handle
+Handles,FHTT fiberglass handle,Yes,Yes,INCLUDE,Universal support handle
+Handles,XHTT universal extension handle,Yes,Yes,INCLUDE,Universal extension handle
+MudRunner,14TT,Yes,No in local current archive,LEGACY,Great Lakes source; reconcile against current MR01TT
+MudRunner,MR01TT,No,Yes,INCLUDE,Current first-party diagram; preserve model distinct from legacy 14TT
+Corner box,08TT 8 inch corner box,Yes,No in local current archive,REVIEW,Great Lakes schematic title and parts category indicate corner box; validate source drawing and current status
+Corner roller,15TTE,Yes,Yes,INCLUDE,Great Lakes new-style corner roller diagram
+Corner roller,17TT / 17TTE,No,Yes,REVIEW,First-party diagrams; check current/legacy status and distinct design before consolidating
+Nail spotters,NS02TT,No,Yes,INCLUDE,Great Lakes index has no TapeTech nail-spotter schematic
+Nail spotters,NS03TT,No,Yes,INCLUDE,Great Lakes index has no TapeTech nail-spotter schematic
+Excluded,PAHC07 / PAHC10 / PAHC12,Yes,Yes,EXCLUDE,Power Assist boxes
+Excluded,8000TT-PA,No,Yes,EXCLUDE,Power Assist box
+Excluded,EHC07 / EHC10 / EHC12,Yes,Yes,EXCLUDE,MAXXBOX / Mega boxes
+Excluded,CT24TT / CT36TT / CT42TT,No,Yes,EXCLUDE,Compound tubes

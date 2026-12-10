@@ -11,7 +11,10 @@ import { buildBreadcrumbSchema } from '../../utils/schema';
 import { AlertTriangle } from 'lucide-react';
 import { useSchematicDetail } from '../../hooks/useSchematicDetail';
 import { humanizeLabel, normalizePartRef } from '../../utils/string.js';
-import { canonicalizeSchematicBrandId } from '../../data/schematicBrands.js';
+import {
+  canonicalizeSchematicBrandId,
+  getSchematicToolSlug,
+} from '../../data/schematicBrands.js';
 import SchematicHeader from './SchematicHeader';
 import SchematicPageTabs from './SchematicPageTabs';
 import SchematicVariantPills, { sortVariants } from './SchematicVariantPills';
@@ -190,9 +193,7 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
       {(() => {
         const brandId = canonicalizeSchematicBrandId(detail.brand?.id || '');
         const brandName = humanizeLabel(detail.brand?.name, brandId);
-        const toolSlug = String(detail.id || '').startsWith(`${brandId}-`)
-          ? String(detail.id).slice(brandId.length + 1)
-          : detail.id;
+        const toolSlug = getSchematicToolSlug(detail.id, brandId) || detail.id;
         const toolName = detail.title || humanizeLabel(toolSlug, toolSlug);
         const activeVariant = variantNavigation.items.find(
           (item) => String(item.id) === String(variantNavigation.activeId),

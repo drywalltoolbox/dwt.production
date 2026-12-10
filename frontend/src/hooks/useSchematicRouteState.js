@@ -7,7 +7,14 @@
  */
 import { useCallback, useEffect, useMemo } from 'react';
 import { useLocation, useNavigate, useSearchParams } from 'react-router-dom';
-import { SCHEMATIC_BRANDS, canonicalizeSchematicBrandId } from '../data/schematicBrands.js';
+import {
+  SCHEMATIC_BRANDS,
+  buildSchematicDetailPath,
+  canonicalizeSchematicBrandId,
+  getSchematicIdFromRoute,
+  getSchematicIdPrefix,
+  getSchematicToolSlug,
+} from '../data/schematicBrands.js';
 
 function slug(value) {
   return String(value || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -15,35 +22,32 @@ function slug(value) {
 
 function splitSchematicId(schematicId, explicitBrandId) {
   const id = String(schematicId || '').trim().toLowerCase();
-  const candidates = [...SCHEMATIC_BRANDS].sort((a, b) => b.id.length - a.id.length);
+  const candidates = [...SCHEMATIC_BRANDS].sort(
+    (a, b) => getSchematicIdPrefix(b.id).length - getSchematicIdPrefix(a.id).length,
+  );
   const brand = explicitBrandId
     ? canonicalizeSchematicBrandId(explicitBrandId)
-    : candidates.find((item) => id.startsWith(`${item.id}-`))?.id;
-  if (!brand || !id.startsWith(`${brand}-`)) return null;
-  const toolSlug = id.slice(brand.length + 1);
+    : candidates.find((item) => getSchematicToolSlug(id, item.id) !== null)?.id;
+  if (!brand) return null;
+  const toolSlug = getSchematicToolSlug(id, brand);
   return toolSlug ? { brandId: brand, toolSlug } : null;
 }
 
-function detailPath(schematicId, brandId, variantSku) {
-  const parts = splitSchematicId(schematicId, brandId);
-  if (!parts) return null;
-  const variant = slug(variantSku);
-  return `/schematics/${encodeURIComponent(parts.brandId)}/${encodeURIComponent(parts.toolSlug)}${variant ? `/${encodeURIComponent(variant)}` : ''}`;
-}
-
 export function useSchematicRouteState() {
-  const [searchParams, setSearchParams] = useSearchParams();
+  const [searchParams] = useSearchParams();
   const location = useLocation();
   const navigate = useNavigate();
   const match = location.pathname.match(/^\/schematics\/([^/]+)\/([^/]+)(?:\/([^/]+))?\/?$/);
-  const pathBrand = match ? canonicalizeSchematicBrandId(decodeURIComponent(match[1])) : null;
+  const rawPathBrand = match ? decodeURIComponent(match[1]).toLowerCase() : null;
+  const pathBrand = match ? canonicalizeSchematicBrandId(rawPathBrand) : null;
   const pathTool = match ? decodeURIComponent(match[2]).toLowerCase() : null;
   const routeBrandId = searchParams.get('brand') || null;
   const querySchematicId = searchParams.get('schematic') || null;
-  const schematicId = match
-    ? `${pathBrand}-${pathTool}`
-    : querySchematicId;
-  const routeParts = match ? { brandId: pathBrand, toolSlug: pathTool } : splitSchematicId(querySchematicId, routeBrandId);
+  const pathSchematicId = match ? getSchematicIdFromRoute(pathBrand, pathTool) : null;
+  const schematicId = match ? pathSchematicId : querySchematicId;
+  const routeParts = match
+    ? splitSchematicId(pathSchematicId, pathBrand)
+    : splitSchematicId(querySchematicId, routeBrandId);
   const brandId = routeParts?.brandId || (routeBrandId ? canonicalizeSchematicBrandId(routeBrandId) : null);
   const categoryId = searchParams.get('category') || null;
   const pageParam = searchParams.get('page');
@@ -52,20 +56,20 @@ export function useSchematicRouteState() {
   const view = schematicId ? 'viewer' : 'catalog';
 
   useEffect(() => {
-    if (match && pathBrand && match[1] !== pathBrand) {
-      const next = detailPath(schematicId, pathBrand, match[3]);
+    if (match && pathBrand && (rawPathBrand !== pathBrand || pathTool !== routeParts?.toolSlug)) {
+      const next = buildSchematicDetailPath(schematicId, pathBrand, match[3]);
       if (next) navigate({ pathname: next, search: location.search }, { replace: true });
       return;
     }
     if (!match && querySchematicId && routeParts) {
-      const next = detailPath(querySchematicId, routeParts.brandId, searchParams.get('variant'));
+      const next = buildSchematicDetailPath(querySchematicId, routeParts.brandId, searchParams.get('variant'));
       if (next) {
         const params = new URLSearchParams();
         if (page) params.set('page', String(page));
         navigate({ pathname: next, search: params.toString() ? `?${params}` : '' }, { replace: true });
       }
     }
-  }, [match, pathBrand, schematicId, navigate, location.search, querySchematicId, routeParts, page, searchParams]);
+  }, [match, rawPathBrand, pathTool, pathBrand, schematicId, navigate, location.search, querySchematicId, routeParts, page, searchParams]);
 
   const goToCatalogRoot = useCallback(() => navigate('/schematics'), [navigate]);
   const goToBrand = useCallback((nextBrandId) => {
@@ -80,7 +84,7 @@ export function useSchematicRouteState() {
     navigate({ pathname: '/schematics', search: params.toString() ? `?${params}` : '' });
   }, [navigate]);
   const goToSchematic = useCallback((nextSchematicId, nextPage, nextBrandId) => {
-    const next = detailPath(nextSchematicId, nextBrandId);
+    const next = buildSchematicDetailPath(nextSchematicId, nextBrandId);
     if (!next) return;
     const params = new URLSearchParams();
     if (nextPage) params.set('page', String(nextPage));
@@ -94,7 +98,7 @@ export function useSchematicRouteState() {
   }, [location.pathname, navigate, searchParams]);
   const setVariant = useCallback((nextVariant) => {
     if (!schematicId || !routeParts) return;
-    const next = detailPath(schematicId, routeParts.brandId, nextVariant);
+    const next = buildSchematicDetailPath(schematicId, routeParts.brandId, nextVariant);
     if (!next) return;
     const params = new URLSearchParams(searchParams);
     params.delete('variant');

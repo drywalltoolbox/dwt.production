@@ -310,7 +310,7 @@ final class DTB_SitemapUrlRepository {
 		}
 
 		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
-		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|enabled' );
+		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|enabled|route-identity-v2' );
 		$cached     = get_transient( $cache_key );
 		if ( is_array( $cached ) ) {
 			return $cached;
@@ -332,15 +332,11 @@ final class DTB_SitemapUrlRepository {
 			}
 			$id       = sanitize_key( (string) ( $item['id'] ?? '' ) );
 			$brand_id = sanitize_key( (string) ( $item['brand']['id'] ?? '' ) );
-			$prefix   = $brand_id . '-';
-			if ( '' === $brand_id || '' === $id || ! str_starts_with( $id, $prefix ) || ! preg_match( '~^[a-z0-9_-]{1,128}$~D', $id ) ) {
+			$route_parts = DTB_StorefrontRouteRenderer::schematic_route_parts( $brand_id, $id );
+			if ( null === $route_parts ) {
 				continue;
 			}
-			$tool_slug = substr( $id, strlen( $prefix ) );
-			if ( '' === $tool_slug || ! preg_match( '~^[a-z0-9_-]{1,128}$~D', $tool_slug ) ) {
-				continue;
-			}
-			$path = '/schematics/' . rawurlencode( $brand_id ) . '/' . rawurlencode( $tool_slug );
+			$path = '/schematics/' . rawurlencode( $route_parts['brand'] ) . '/' . rawurlencode( $route_parts['tool'] );
 			if ( isset( $seen[ $path ] ) ) {
 				continue;
 			}

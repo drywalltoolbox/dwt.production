@@ -310,6 +310,37 @@ final class DTB_StorefrontRouteRenderer {
 	}
 
 	/**
+	 * Resolve a public brand and immutable schematic ID to the canonical URL
+	 * brand/tool parts. TapeTech's public brand ID differs from its record prefix.
+	 *
+	 * @return array{brand:string,tool:string}|null
+	 */
+	public static function schematic_route_parts( string $brand_id, string $schematic_id ): ?array {
+		$brand_id     = self::canonical_schematic_brand_id( $brand_id );
+		$schematic_id = sanitize_key( $schematic_id );
+		$prefix       = self::schematic_id_prefix( $brand_id ) . '-';
+		if ( '' === $brand_id || '' === $schematic_id || ! str_starts_with( $schematic_id, $prefix ) ) {
+			return null;
+		}
+
+		$tool_slug = substr( $schematic_id, strlen( $prefix ) );
+		return '' !== $tool_slug && preg_match( '~^[a-z0-9_-]{1,128}$~D', $tool_slug )
+			? [ 'brand' => $brand_id, 'tool' => $tool_slug ]
+			: null;
+	}
+
+	private static function canonical_schematic_brand_id( string $brand_id ): string {
+		$brand_id = sanitize_key( $brand_id );
+		return 'tapetech' === $brand_id ? 'tape-tech' : $brand_id;
+	}
+
+	private static function schematic_id_prefix( string $brand_id ): string {
+		return 'tape-tech' === self::canonical_schematic_brand_id( $brand_id )
+			? 'tapetech'
+			: self::canonical_schematic_brand_id( $brand_id );
+	}
+
+	/**
 	 * Keep detail routes and their sitemap inventory gated until the matching
 	 * frontend route contract is present in the deployed public manifest.
 	 */
@@ -334,7 +365,15 @@ final class DTB_StorefrontRouteRenderer {
 			self::not_found();
 		}
 
-		$schematic_id = $brand_id . '-' . $tool_slug;
+		$brand_id = self::canonical_schematic_brand_id( $brand_id );
+		$prefix   = self::schematic_id_prefix( $brand_id );
+		$tool     = sanitize_key( $tool_slug );
+		$schematic_id = str_starts_with( $tool, $prefix . '-' ) ? $tool : $prefix . '-' . $tool;
+		$route_parts  = self::schematic_route_parts( $brand_id, $schematic_id );
+		if ( null === $route_parts ) {
+			self::not_found();
+		}
+		$tool_slug = $route_parts['tool'];
 		$request      = new WP_REST_Request( 'GET', '/dtb/v1/schematics/' . rawurlencode( $schematic_id ) );
 		$response     = rest_do_request( $request );
 		if ( is_wp_error( $response ) ) {
@@ -360,7 +399,7 @@ final class DTB_StorefrontRouteRenderer {
 		if (
 			! is_array( $detail )
 			|| $schematic_id !== sanitize_key( (string) ( $detail['id'] ?? '' ) )
-			|| $brand_id !== sanitize_key( (string) ( $detail['brand']['id'] ?? '' ) )
+			|| $brand_id !== self::canonical_schematic_brand_id( (string) ( $detail['brand']['id'] ?? '' ) )
 		) {
 			self::not_found();
 		}
@@ -382,7 +421,10 @@ final class DTB_StorefrontRouteRenderer {
 		}
 
 		$brand_name = trim( (string) ( $detail['brand']['name'] ?? '' ) );
-		$tool_name  = ucwords( str_replace( '-', ' ', $tool_slug ) );
+		$tool_name  = trim( (string) ( $detail['title'] ?? '' ) );
+		if ( '' === $tool_name ) {
+			$tool_name = ucwords( str_replace( '-', ' ', $tool_slug ) );
+		}
 		if ( '' === $brand_name || '' === $tool_name ) {
 			self::unavailable();
 		}

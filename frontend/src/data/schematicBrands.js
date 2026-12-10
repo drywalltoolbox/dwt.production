@@ -1,6 +1,8 @@
 export const SCHEMATIC_BRANDS = [
   { id: 'asgard', name: 'Asgard', slug: 'asgard', aliases: ['asgard-tools'] },
-  { id: 'tape-tech', name: 'TapeTech', slug: 'tape-tech', aliases: ['tapetech'] },
+  // The public brand ID is `tape-tech`, while the immutable schematic record
+  // IDs retain the established `tapetech-` prefix.
+  { id: 'tape-tech', name: 'TapeTech', slug: 'tape-tech', aliases: ['tapetech'], schematicIdPrefix: 'tapetech' },
   { id: 'columbia', name: 'Columbia Tools', slug: 'columbia', aliases: ['columbia-taping-tools', 'columbia-tools'] },
   { id: 'sur-pro', name: 'SurPro', slug: 'sur-pro', aliases: ['surpro'] },
   { id: 'platinum', name: 'Platinum Drywall Tools', slug: 'platinum', aliases: ['platinum-drywall-tools'] },
@@ -24,6 +26,45 @@ const SCHEMATIC_BRAND_ID_BY_ALIAS = new Map(
 export function canonicalizeSchematicBrandId(value = '') {
   const key = String(value).trim().toLowerCase();
   return SCHEMATIC_BRAND_ID_BY_ALIAS.get(key) || key;
+}
+
+/** Return the immutable schematic ID prefix for a public brand route. */
+export function getSchematicIdPrefix(brandId = '') {
+  const canonicalBrandId = canonicalizeSchematicBrandId(brandId);
+  const brand = SCHEMATIC_BRANDS.find(({ id }) => id === canonicalBrandId);
+  return brand?.schematicIdPrefix || canonicalBrandId;
+}
+
+/** Extract the route tool slug from a canonical schematic ID for its brand. */
+export function getSchematicToolSlug(schematicId = '', brandId = '') {
+  const id = String(schematicId).trim().toLowerCase();
+  const prefix = getSchematicIdPrefix(brandId);
+  if (!prefix || !id.startsWith(`${prefix}-`)) return null;
+  return id.slice(prefix.length + 1) || null;
+}
+
+/** Resolve both canonical tool slugs and legacy full-ID route segments. */
+export function getSchematicIdFromRoute(brandId = '', toolSlug = '') {
+  const prefix = getSchematicIdPrefix(brandId);
+  const tool = String(toolSlug).trim().toLowerCase();
+  if (!prefix || !tool) return null;
+  return tool.startsWith(`${prefix}-`) ? tool : `${prefix}-${tool}`;
+}
+
+/** Build the canonical shareable path, retaining only validated route identity. */
+export function buildSchematicDetailPath(schematicId = '', explicitBrandId = '', variantSku = '') {
+  const id = String(schematicId).trim().toLowerCase();
+  const candidates = [...SCHEMATIC_BRANDS].sort(
+    (a, b) => getSchematicIdPrefix(b.id).length - getSchematicIdPrefix(a.id).length,
+  );
+  const brandId = explicitBrandId
+    ? canonicalizeSchematicBrandId(explicitBrandId)
+    : candidates.find(({ id: candidate }) => getSchematicToolSlug(id, candidate) !== null)?.id;
+  const toolSlug = brandId ? getSchematicToolSlug(id, brandId) : null;
+  if (!toolSlug) return null;
+
+  const variant = String(variantSku).trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return `/schematics/${encodeURIComponent(brandId)}/${encodeURIComponent(toolSlug)}${variant ? `/${encodeURIComponent(variant)}` : ''}`;
 }
 
 /** Resolve a customer-facing brand label to its canonical schematic API ID. */
