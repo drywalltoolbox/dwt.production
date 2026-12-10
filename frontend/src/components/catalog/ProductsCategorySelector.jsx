@@ -3,8 +3,6 @@ import { useEffect, useMemo, useState } from 'react';
 import { brandToSlug } from '../../utils/catalogUrlState.js';
 import { resolveCategoryThumbnail } from '../../utils/categoryThumbnailImages.js';
 import { MediaSelectorCard, SelectorGrid } from '../selectors/SelectorCards.jsx';
-import LoadingCardTransition from '../shared/LoadingCardTransition.jsx';
-import { SelectorSkeletonGrid } from './ProductShoppingCardSkeleton.jsx';
 import './products-selector.css';
 
 const ALL_PRODUCTS_CATEGORY = {
@@ -160,6 +158,18 @@ function resolvePreviewImageMeta(src = '') {
   };
 }
 
+function getSelectorOptionBadge(category) {
+  const sizeOptions = Array.isArray(category?.size_options)
+    ? category.size_options
+    : Array.isArray(category?.sizes) ? category.sizes : null;
+  if (sizeOptions?.length > 1) return `${sizeOptions.length} sizes`;
+
+  const options = Array.isArray(category?.options)
+    ? category.options
+    : Array.isArray(category?.variant_options) ? category.variant_options : null;
+  return options?.length > 1 ? `${options.length} options` : null;
+}
+
 function AllProductsSlideshow({ images }) {
   const [activeIndex, setActiveIndex] = useState(0);
   const [failedImages, setFailedImages] = useState(() => new Set());
@@ -246,8 +256,10 @@ function ProductCategoryCard({ brand, category, index, onSelectCategory, allProd
   return (
     <MediaSelectorCard
       title={category.name}
+      badge={getSelectorOptionBadge(category)}
       media={media}
       className={isAllProducts ? 'dtb-selector-card--all-products' : ''}
+      showChevron={false}
       onClick={() => onSelectCategory(category)}
     />
   );
@@ -304,24 +316,22 @@ export default function ProductsCategorySelector({
         </div>
       </div>
 
-      <LoadingCardTransition
-        loading={loading}
-        skeleton={<SelectorSkeletonGrid mode="categories" />}
-        label="Loading product categories"
+      <SelectorGrid
+        variant="categories"
+        ariaBusy={loading}
+        className={schematicSelector && displayCategories.length === 1 ? 'dtb-selector-grid--single-centered' : ''}
       >
-        <SelectorGrid variant="categories" className={schematicSelector && displayCategories.length === 1 ? 'dtb-selector-grid--single-centered' : ''}>
-          {displayCategories.map((category, index) => (
-            <ProductCategoryCard
-              key={category.key || category.slug || category.name}
-              brand={brand}
-              category={category}
-              index={index}
-              onSelectCategory={onSelectCategory}
-              allProductsImages={category.isAllProducts ? allProductsImages : []}
-            />
-          ))}
-        </SelectorGrid>
-      </LoadingCardTransition>
+        {displayCategories.map((category, index) => (
+          <ProductCategoryCard
+            key={category.key || category.slug || category.name}
+            brand={brand}
+            category={category}
+            index={index}
+            onSelectCategory={onSelectCategory}
+            allProductsImages={category.isAllProducts ? allProductsImages : []}
+          />
+        ))}
+      </SelectorGrid>
     </div>
   );
 }

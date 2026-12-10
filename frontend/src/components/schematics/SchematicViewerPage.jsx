@@ -194,9 +194,9 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
           ? String(detail.id).slice(brandId.length + 1)
           : detail.id;
         const toolName = detail.title || humanizeLabel(toolSlug, toolSlug);
-        const activeVariant = initialVariant
-          ? variantNavigation.items.find((item) => item.id === variantNavigation.activeId)
-          : null;
+        const activeVariant = variantNavigation.items.find(
+          (item) => String(item.id) === String(variantNavigation.activeId),
+        ) || null;
         const viewerTitle = activeVariant
           ? [`${activeVariant.variant_label} ${toolName}`.trim(), activeVariant.sku].filter(Boolean).join(' - ')
           : `${toolName} Schematic`;

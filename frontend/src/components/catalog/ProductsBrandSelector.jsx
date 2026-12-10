@@ -4,8 +4,6 @@ import { dedupeCatalogBrandEntries } from '../../utils/catalogFacets.js';
 import { resolveProductBrandLogo } from '../../utils/brandLogoAssets.js';
 import { resolveFeaturedBrandPresentation } from '../../utils/brandSelectorPresentation.js';
 import { BrandSelectorCard, SelectorGrid } from '../selectors/SelectorCards.jsx';
-import LoadingCardTransition from '../shared/LoadingCardTransition.jsx';
-import { SelectorSkeletonGrid } from './ProductShoppingCardSkeleton.jsx';
 import './products-selector.css';
 
 function normalizeBrandList(brands = [], { includeSchematicOnly = false } = {}) {
@@ -41,33 +39,28 @@ export default function ProductsBrandSelector({ brands, onSelectBrand, showHero 
         />
       )}
 
-      <LoadingCardTransition
-        loading={loading}
-        skeleton={<SelectorSkeletonGrid mode="brands" />}
-        label="Loading product brands"
+      <SelectorGrid
+        variant="brands"
+        ariaBusy={loading}
+        className={`products-brand-grid${sortedBrands.length === 1 ? ' products-brand-grid--single-centered' : ''}`}
       >
-        <SelectorGrid
-          variant="brands"
-          className={`products-brand-grid${sortedBrands.length === 1 ? ' products-brand-grid--single-centered' : ''}`}
-        >
-          {sortedBrands.map((brand) => {
-            const label = brand.label || brand.key || '';
-            return (
-              <BrandSelectorCard
-                key={brand.slug || brand.key || label}
-                name={label}
-                logo={brand.logo}
-                className={brand.selectorClassName}
-                style={brand.selectorStyle}
-                logoStyle={brand.selectorLogoStyle}
-                logoWidth={brand.selectorLogoWidth}
-                logoHeight={brand.selectorLogoHeight}
-                onClick={() => onSelectBrand(brand)}
-              />
-            );
-          })}
-        </SelectorGrid>
-      </LoadingCardTransition>
+        {sortedBrands.map((brand) => {
+          const label = brand.label || brand.key || '';
+          return (
+            <BrandSelectorCard
+              key={brand.slug || brand.key || label}
+              name={label}
+              logo={brand.logo}
+              className={brand.selectorClassName}
+              style={brand.selectorStyle}
+              logoStyle={brand.selectorLogoStyle}
+              logoWidth={brand.selectorLogoWidth}
+              logoHeight={brand.selectorLogoHeight}
+              onClick={() => onSelectBrand(brand)}
+            />
+          );
+        })}
+      </SelectorGrid>
     </div>
   );
 }

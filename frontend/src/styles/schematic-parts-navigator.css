@@ -124,9 +124,30 @@
 
 @media (max-width: 600px) {
   .dtb-schematics-page__content--viewer .dtb-schematic-viewer__header { min-height: 60px; }
-  .dtb-schematics-page__content--viewer .dtb-schematic-variant-pills,
-  .dtb-schematics-page__content--viewer .dtb-schematic-page-tabs { padding: 6px 10px; overflow-x: auto; flex-wrap: nowrap; }
+  .dtb-schematics-page__content--viewer .dtb-schematic-variant-pills {
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 6px 10px;
+    overflow: visible;
+  }
+  .dtb-schematics-page__content--viewer .dtb-schematic-page-tabs {
+    justify-content: flex-start;
+    padding: 6px 10px;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+  }
+  .dtb-schematics-page__content--viewer .dtb-schematic-page-tabs--centered {
+    justify-content: center;
+    width: 100%;
+    box-sizing: border-box;
+    overflow: visible;
+    flex-wrap: wrap;
+  }
   .dtb-parts-nav { height: min(83dvh, 700px); }
+}
+
+.dtb-schematics-page__content--viewer .dtb-schematic-page-tabs--centered {
+  justify-content: center;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -775,14 +796,14 @@
     align-items: center;
     justify-content: center;
     flex: 0 1 auto;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     width: 100%;
     min-width: 0;
     max-width: 100%;
     min-height: 40px;
     margin: 0;
     padding: 3px 8px;
-    overflow-x: auto;
+    overflow-x: visible;
     overscroll-behavior-x: contain;
     background: transparent;
     scrollbar-width: thin;

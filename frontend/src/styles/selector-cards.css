@@ -112,16 +112,6 @@
   transition: transform var(--dtb-motion-overlay);
 }
 
-.dtb-selector-card__image-fallback {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  display: grid;
-  place-items: center;
-  color: rgba(255, 255, 255, 0.72);
-  background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
-}
-
 /* Products keep their All Products preview-image slideshow data source, but the
    slideshow renders inside the same shared media card and follows its geometry. */
 .dtb-selector-card__slideshow {
@@ -228,12 +218,6 @@
   max-width: 88%;
   max-height: 58%;
   object-fit: contain;
-}
-
-.dtb-selector-card__brand-fallback {
-  display: grid;
-  place-items: center;
-  color: var(--dtb-muted);
 }
 
 .dtb-selector-card--brand .dtb-selector-card__title {
@@ -507,8 +491,7 @@
 
 .dtb-selector-card--media .dtb-selector-card__image,
 .dtb-selector-card--media .dtb-selector-card__slide,
-.dtb-selector-card--media .dtb-selector-card__slideshow,
-.dtb-selector-card--media .dtb-selector-card__image-fallback {
+.dtb-selector-card--media .dtb-selector-card__slideshow {
   position: absolute;
   inset: 0;
   width: 100%;

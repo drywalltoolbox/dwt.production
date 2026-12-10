@@ -60,8 +60,7 @@ export default function SchematicVariantPills({ variants, activeVariantId, onSel
   }
 
   return (
-    <div className="dtb-schematic-variant-pills" role="tablist" aria-label="Size">
-      <span className="dtb-schematic-variant-pills__label" aria-hidden="true">Size</span>
+    <div className="dtb-schematic-variant-pills" role="tablist" aria-label="Size options">
       {variants.map((variant, index) => {
         const selected = String(variant.id) === String(activeVariantId);
         return (

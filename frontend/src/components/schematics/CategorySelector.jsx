@@ -2,8 +2,8 @@
  * frontend/src/components/schematics/CategorySelector.jsx
  *
  * Schematics owns category identity/count/preview derivation. The shared
- * selector primitives own the 3:2 media-card presentation used consistently
- * by schematics and product brand/category discovery.
+ * selector primitives supply card behavior; schematics-page.css owns this
+ * brand drill-down's image-led presentation.
  */
 import ProductsCategorySelector from '../catalog/ProductsCategorySelector.jsx';
 import { resolveSchematicBrandLogo } from './BrandSelector.jsx';
@@ -23,8 +23,13 @@ export default function CategorySelector({ brandId, brandName, categories, onBac
       headerTitle={`${brandName || brandId} schematics`}
       headerDescription="Choose a category to find the diagram for your tool."
       schematicSelector
+      logoOnlyHeader
       brandLogo={resolveSchematicBrandLogo({ id: brandId, name: brandName })}
-      categories={categories.map((category) => ({ ...category, key: category.id, slug: category.id }))}
+      categories={categories.map((category) => ({
+        ...category,
+        key: category.id,
+        slug: category.id,
+      }))}
       onBack={onBack}
       onSelectCategory={(category) => onSelectCategory(category.id)}
       includeAllProducts={false}
