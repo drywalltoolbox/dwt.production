@@ -1,0 +1,3 @@
+﻿model,part_id,source_mpn,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,leader_target_verified,fitment_verified
+48TT,part-48TT,48TT,exact_match_not_published_parts,48TT,"TapeTech Corner Finisher - 3"" EasyRoll® Adjustable",1,0,False,False
+48TT,part-359005,359005,no_exact_tapetech_catalog_match,,,,,False,False

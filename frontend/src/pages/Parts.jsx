@@ -2,6 +2,7 @@ import { useMemo } from 'react';
 import { useLocation } from 'react-router-dom';
 import ProductsCatalogPlatform from './ProductsCatalogPlatform.jsx';
 import InteriorPageHero from '../components/shared/InteriorPageHero.jsx';
+import PartsDiscoverySwitch from '../components/shared/PartsDiscoverySwitch.jsx';
 import { getBrandLogo } from '../utils/brandAssets.js';
 import { canonicalBrandLabel, parseCatalogQuery } from '../utils/catalogUrlState.js';
 import './parts.css';
@@ -34,6 +35,7 @@ export default function Parts() {
   return (
     <div className="dtb-parts-page">
       <PartsHero brand={query.brands?.[0] || ''} />
+      <PartsDiscoverySwitch />
       <ProductsCatalogPlatform forceProductGrid title="Parts" isPartsFilter={1} />
     </div>
   );

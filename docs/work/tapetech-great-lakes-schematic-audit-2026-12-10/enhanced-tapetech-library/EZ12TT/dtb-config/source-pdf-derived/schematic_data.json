@@ -1,0 +1,1412 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-ez12tt",
+    "title": "TapeTech EZ12TT Great Lakes source schematic",
+    "description": "Source-derived DTB v2 review draft. Hotspot rectangles use selectable MPN text bounding boxes from the manufacturer PDF and link only to the exact printed part identity. Leader targets, catalog products, and fitment remain subject to review.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-01.webp",
+          "natural_width": 5100,
+          "natural_height": 3300
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "part-301032G",
+      "display_id": "301032G",
+      "name": "TapeTech part 301032G",
+      "sku": "301032G",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-251025G",
+      "display_id": "251025G",
+      "name": "TapeTech part 251025G",
+      "sku": "251025G",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 251025G; part MPN 251025G."
+    },
+    {
+      "part_id": "part-251023G",
+      "display_id": "251023G",
+      "name": "TapeTech part 251023G",
+      "sku": "251023G",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 251023G; part MPN 251023G."
+    },
+    {
+      "part_id": "part-305033G",
+      "display_id": "305033G",
+      "name": "TapeTech part 305033G",
+      "sku": "305033G",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-305045G",
+      "display_id": "305045G",
+      "name": "TapeTech part 305045G",
+      "sku": "305045G",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-306027G",
+      "display_id": "306027G",
+      "name": "TapeTech part 306027G",
+      "sku": "306027G",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 306027G; part MPN 306027G."
+    },
+    {
+      "part_id": "part-202044F",
+      "display_id": "202044F",
+      "name": "TapeTech part 202044F",
+      "sku": "202044F",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-304002",
+      "display_id": "304002",
+      "name": "TapeTech part 304002",
+      "sku": "304002",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-300001",
+      "display_id": "300001",
+      "name": "TapeTech part 300001",
+      "sku": "300001",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-202007",
+      "display_id": "202007",
+      "name": "TapeTech part 202007",
+      "sku": "202007",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-206003",
+      "display_id": "206003",
+      "name": "TapeTech part 206003",
+      "sku": "206003",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-304005",
+      "display_id": "304005",
+      "name": "TapeTech part 304005",
+      "sku": "304005",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-303010",
+      "display_id": "303010",
+      "name": "TapeTech part 303010",
+      "sku": "303010",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-300026F",
+      "display_id": "300026F",
+      "name": "TapeTech part 300026F",
+      "sku": "300026F",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 300026F; part MPN 300026F."
+    },
+    {
+      "part_id": "part-209042",
+      "display_id": "209042",
+      "name": "TapeTech part 209042",
+      "sku": "209042",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-809006",
+      "display_id": "809006",
+      "name": "TapeTech part 809006",
+      "sku": "809006",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-202036",
+      "display_id": "202036",
+      "name": "TapeTech part 202036",
+      "sku": "202036",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 202036; part MPN 202036."
+    },
+    {
+      "part_id": "part-219067",
+      "display_id": "219067",
+      "name": "TapeTech part 219067",
+      "sku": "219067",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-213051",
+      "display_id": "213051",
+      "name": "TapeTech part 213051",
+      "sku": "213051",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 213051; part MPN 213051."
+    },
+    {
+      "part_id": "part-179009",
+      "display_id": "179009",
+      "name": "TapeTech part 179009",
+      "sku": "179009",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 179009; part MPN 179009."
+    },
+    {
+      "part_id": "part-210073",
+      "display_id": "210073",
+      "name": "TapeTech part 210073",
+      "sku": "210073",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-209047",
+      "display_id": "209047",
+      "name": "TapeTech part 209047",
+      "sku": "209047",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 209047; part MPN 209047."
+    },
+    {
+      "part_id": "part-059225",
+      "display_id": "059225",
+      "name": "TapeTech part 059225",
+      "sku": "059225",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-300009",
+      "display_id": "300009",
+      "name": "TapeTech part 300009",
+      "sku": "300009",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 300009; part MPN 300009."
+    },
+    {
+      "part_id": "part-209048",
+      "display_id": "209048",
+      "name": "TapeTech part 209048",
+      "sku": "209048",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-209049",
+      "display_id": "209049",
+      "name": "TapeTech part 209049",
+      "sku": "209049",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-209041",
+      "display_id": "209041",
+      "name": "TapeTech part 209041",
+      "sku": "209041",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-059018",
+      "display_id": "059018",
+      "name": "TapeTech part 059018",
+      "sku": "059018",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-209058",
+      "display_id": "209058",
+      "name": "TapeTech part 209058",
+      "sku": "209058",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 209058; part MPN 209058."
+    },
+    {
+      "part_id": "part-209017",
+      "display_id": "209017",
+      "name": "TapeTech part 209017",
+      "sku": "209017",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-209046",
+      "display_id": "209046",
+      "name": "TapeTech part 209046",
+      "sku": "209046",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 209046; part MPN 209046."
+    },
+    {
+      "part_id": "part-059012",
+      "display_id": "059012",
+      "name": "TapeTech part 059012",
+      "sku": "059012",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-202020",
+      "display_id": "202020",
+      "name": "TapeTech part 202020",
+      "sku": "202020",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 202020; part MPN 202020."
+    },
+    {
+      "part_id": "part-339073",
+      "display_id": "339073",
+      "name": "TapeTech part 339073",
+      "sku": "339073",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-209030",
+      "display_id": "209030",
+      "name": "TapeTech part 209030",
+      "sku": "209030",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-202028",
+      "display_id": "202028",
+      "name": "TapeTech part 202028",
+      "sku": "202028",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 202028; part MPN 202028."
+    },
+    {
+      "part_id": "part-209039",
+      "display_id": "209039",
+      "name": "TapeTech part 209039",
+      "sku": "209039",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-202022",
+      "display_id": "202022",
+      "name": "TapeTech part 202022",
+      "sku": "202022",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-209006",
+      "display_id": "209006",
+      "name": "TapeTech part 209006",
+      "sku": "209006",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-210058F",
+      "display_id": "210058F",
+      "name": "TapeTech part 210058F",
+      "sku": "210058F",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 210058F; part MPN 210058F."
+    },
+    {
+      "part_id": "part-210059",
+      "display_id": "210059",
+      "name": "TapeTech part 210059",
+      "sku": "210059",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 210059; part MPN 210059."
+    },
+    {
+      "part_id": "part-219064",
+      "display_id": "219064",
+      "name": "TapeTech part 219064",
+      "sku": "219064",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-489023",
+      "display_id": "489023",
+      "name": "TapeTech part 489023",
+      "sku": "489023",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-209050",
+      "display_id": "209050",
+      "name": "TapeTech part 209050",
+      "sku": "209050",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 209050; part MPN 209050."
+    },
+    {
+      "part_id": "part-609012",
+      "display_id": "609012",
+      "name": "TapeTech part 609012",
+      "sku": "609012",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-300040F",
+      "display_id": "300040F",
+      "name": "TapeTech part 300040F",
+      "sku": "300040F",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 300040F; part MPN 300040F."
+    },
+    {
+      "part_id": "part-059015",
+      "display_id": "059015",
+      "name": "TapeTech part 059015",
+      "sku": "059015",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-209012",
+      "display_id": "209012",
+      "name": "TapeTech part 209012",
+      "sku": "209012",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-209016",
+      "display_id": "209016",
+      "name": "TapeTech part 209016",
+      "sku": "209016",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-202021",
+      "display_id": "202021",
+      "name": "TapeTech part 202021",
+      "sku": "202021",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0001",
+      "part_ref": "part-301032G",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.72124099731445,
+        "y_px": 683.0163319905599,
+        "width_px": 209.86102422078451,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 6.367083156810087,
+        "y_pct": 20.69746460577454,
+        "width_pct": 4.114922043544794,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0002",
+      "part_ref": "part-251025G",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 323.52123260498047,
+        "y_px": 1848.3662923177085,
+        "width_px": 209.86099243164065,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.3435535804898135,
+        "y_pct": 56.01109976720329,
+        "width_pct": 4.114921420228248,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0003",
+      "part_ref": "part-251023G",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3995.9709167480473,
+        "y_px": 1586.7663065592449,
+        "width_px": 209.86175537109378,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 78.35237091662837,
+        "y_pct": 48.08382747149227,
+        "width_pct": 4.114936379825368,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0004",
+      "part_ref": "part-305033G",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 322.9209899902344,
+        "y_px": 2303.2663981119795,
+        "width_px": 209.86102422078451,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.331784117455576,
+        "y_pct": 69.79595145793877,
+        "width_pct": 4.114922043544794,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0005",
+      "part_ref": "part-305045G",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.32098388671875,
+        "y_px": 3064.4663492838545,
+        "width_px": 209.86099243164065,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.3592349781709565,
+        "y_pct": 92.86261664496529,
+        "width_pct": 4.114921420228248,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0006",
+      "part_ref": "part-306027G",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 322.9209899902344,
+        "y_px": 2233.3663940429688,
+        "width_px": 209.86102422078451,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.331784117455576,
+        "y_pct": 67.6777695164536,
+        "width_pct": 4.114922043544794,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0007",
+      "part_ref": "part-202044F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3500.815582275391,
+        "y_px": 2279.0163675944013,
+        "width_px": 190.4362996419271,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 68.64344278971355,
+        "y_pct": 69.06110204831519,
+        "width_pct": 3.734045091018178,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0008",
+      "part_ref": "part-304002",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.6711730957031,
+        "y_px": 394.81646219889325,
+        "width_px": 166.25003814697266,
+        "height_px": 68.34999720255534
+      },
+      "normalized": {
+        "x_pct": 6.3661014332490815,
+        "y_pct": 11.96413521814828,
+        "width_pct": 3.2598046695484837,
+        "height_pct": 2.071212036441071
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0009",
+      "part_ref": "part-300001",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 323.4211603800456,
+        "y_px": 320.46648661295575,
+        "width_px": 166.25003814697266,
+        "height_px": 68.34999720255534
+      },
+      "normalized": {
+        "x_pct": 6.341591380000894,
+        "y_pct": 9.711105654938052,
+        "width_pct": 3.2598046695484837,
+        "height_pct": 2.071212036441071
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0010",
+      "part_ref": "part-202007",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 318.719482421875,
+        "y_px": 164.21648661295575,
+        "width_px": 166.19625091552734,
+        "height_px": 68.34999720255534
+      },
+      "normalized": {
+        "x_pct": 6.249401616115196,
+        "y_pct": 4.976257170089568,
+        "width_pct": 3.2587500179515163,
+        "height_pct": 2.071212036441071
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0011",
+      "part_ref": "part-206003",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3065.6712849934897,
+        "y_px": 164.21648661295575,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34999720255534
+      },
+      "normalized": {
+        "x_pct": 60.11120166653902,
+        "y_pct": 4.976257170089568,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071212036441071
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0012",
+      "part_ref": "part-304005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3475.1714070638022,
+        "y_px": 250.51638285319012,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34999720255534
+      },
+      "normalized": {
+        "x_pct": 68.14061582478044,
+        "y_pct": 7.591405541005761,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071212036441071
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0013",
+      "part_ref": "part-303010",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3475.1714070638022,
+        "y_px": 164.21648661295575,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34999720255534
+      },
+      "normalized": {
+        "x_pct": 68.14061582478044,
+        "y_pct": 4.976257170089568,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071212036441071
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0014",
+      "part_ref": "part-300026F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3463.071441650391,
+        "y_px": 983.9166005452474,
+        "width_px": 190.48690795898438,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 67.90336160098806,
+        "y_pct": 29.815654561977194,
+        "width_pct": 3.7350374109604783,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0015",
+      "part_ref": "part-209042",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.7197469075521,
+        "y_px": 2978.0166625976562,
+        "width_px": 166.19625091552734,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.367053860932395,
+        "y_pct": 90.24292916962595,
+        "width_pct": 3.2587500179515163,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0016",
+      "part_ref": "part-209042",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2590.8714294433594,
+        "y_px": 2766.216532389323,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 50.80140057732078,
+        "y_pct": 83.82474340573707,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0017",
+      "part_ref": "part-809006",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2590.8714294433594,
+        "y_px": 3012.01655069987,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 50.80140057732078,
+        "y_pct": 91.27322880908697,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0018",
+      "part_ref": "part-202036",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2590.8714294433594,
+        "y_px": 2929.1165669759116,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 50.80140057732078,
+        "y_pct": 88.76110809017914,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0019",
+      "part_ref": "part-219067",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.7197469075521,
+        "y_px": 2806.816609700521,
+        "width_px": 166.19625091552734,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.367053860932395,
+        "y_pct": 85.05504877880367,
+        "width_pct": 3.2587500179515163,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0020",
+      "part_ref": "part-213051",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.7197469075521,
+        "y_px": 2897.3164876302085,
+        "width_px": 166.19625091552734,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.367053860932395,
+        "y_pct": 87.79746932212753,
+        "width_pct": 3.2587500179515163,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0021",
+      "part_ref": "part-179009",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.7197469075521,
+        "y_px": 2643.1167602539062,
+        "width_px": 166.19625091552734,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.367053860932395,
+        "y_pct": 80.0944472804214,
+        "width_pct": 3.2587500179515163,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0022",
+      "part_ref": "part-210073",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.7197469075521,
+        "y_px": 2724.51655069987,
+        "width_px": 166.19625091552734,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.367053860932395,
+        "y_pct": 82.56110759696577,
+        "width_pct": 3.2587500179515163,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0023",
+      "part_ref": "part-209047",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2590.8714294433594,
+        "y_px": 2846.4665730794272,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 50.80140057732078,
+        "y_pct": 86.2565628205887,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0024",
+      "part_ref": "part-059225",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2590.8714294433594,
+        "y_px": 2674.1165161132812,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 50.80140057732078,
+        "y_pct": 81.03383382161459,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0025",
+      "part_ref": "part-300009",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2753.1715393066406,
+        "y_px": 2362.3667399088545,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 53.98375567267922,
+        "y_pct": 71.58687090632893,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0026",
+      "part_ref": "part-209048",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2440.9215291341147,
+        "y_px": 2362.3667399088545,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 47.861206453610095,
+        "y_pct": 71.58687090632893,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0027",
+      "part_ref": "part-209049",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.7200012207031,
+        "y_px": 2523.766581217448,
+        "width_px": 166.19625091552734,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.367058847464767,
+        "y_pct": 76.47777518840752,
+        "width_pct": 3.2587500179515163,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0028",
+      "part_ref": "part-209041",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.7200012207031,
+        "y_px": 2448.216501871745,
+        "width_px": 166.19625091552734,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.367058847464767,
+        "y_pct": 74.18837884459833,
+        "width_pct": 3.2587500179515163,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0029",
+      "part_ref": "part-059018",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.7200012207031,
+        "y_px": 2374.0666707356772,
+        "width_px": 166.19625091552734,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.367058847464767,
+        "y_pct": 71.9414142647175,
+        "width_pct": 3.2587500179515163,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0030",
+      "part_ref": "part-059018",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3535.0700378417973,
+        "y_px": 660.116449991862,
+        "width_px": 166.1956787109375,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 69.31509878121172,
+        "y_pct": 20.00352878763218,
+        "width_pct": 3.258738798253676,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0031",
+      "part_ref": "part-059018",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2666.1216735839844,
+        "y_px": 164.21648661295575,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34999720255534
+      },
+      "normalized": {
+        "x_pct": 52.27689556047028,
+        "y_pct": 4.976257170089568,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071212036441071
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0032",
+      "part_ref": "part-209058",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2299.8199462890625,
+        "y_px": 164.21648661295575,
+        "width_px": 166.1956787109375,
+        "height_px": 68.34999720255534
+      },
+      "normalized": {
+        "x_pct": 45.09450875076593,
+        "y_pct": 4.976257170089568,
+        "width_pct": 3.258738798253676,
+        "height_pct": 2.071212036441071
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0033",
+      "part_ref": "part-209017",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2409.06982421875,
+        "y_px": 1219.216537475586,
+        "width_px": 166.1956787109375,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 47.23666321997549,
+        "y_pct": 36.94595568107836,
+        "width_pct": 3.258738798253676,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0034",
+      "part_ref": "part-209046",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2409.06982421875,
+        "y_px": 1314.2164866129558,
+        "width_px": 166.1956787109375,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 47.23666321997549,
+        "y_pct": 39.82474201857442,
+        "width_pct": 3.258738798253676,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0035",
+      "part_ref": "part-059012",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.7197469075521,
+        "y_px": 963.8665517171224,
+        "width_px": 166.19625091552734,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 6.367053860932395,
+        "y_pct": 29.208077324761284,
+        "width_pct": 3.2587500179515163,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0036",
+      "part_ref": "part-202020",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.7197469075521,
+        "y_px": 1083.9664459228516,
+        "width_px": 166.19625091552734,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.367053860932395,
+        "y_pct": 32.847468058268234,
+        "width_pct": 3.2587500179515163,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0037",
+      "part_ref": "part-339073",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3500.8196512858076,
+        "y_px": 2350.1665751139326,
+        "width_px": 166.1956787109375,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 68.64352257423153,
+        "y_pct": 71.21716894284644,
+        "width_pct": 3.258738798253676,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0038",
+      "part_ref": "part-209030",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3500.8196512858076,
+        "y_px": 2423.516591389974,
+        "width_px": 166.1956787109375,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 68.64352257423153,
+        "y_pct": 73.43989670878709,
+        "width_pct": 3.258738798253676,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0039",
+      "part_ref": "part-202028",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3500.8196512858076,
+        "y_px": 2197.2666422526045,
+        "width_px": 166.1956787109375,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 68.64352257423153,
+        "y_pct": 66.58383764401832,
+        "width_pct": 3.258738798253676,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0040",
+      "part_ref": "part-209039",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.6714274088542,
+        "y_px": 1344.1164652506511,
+        "width_px": 166.25003814697266,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.366106419781454,
+        "y_pct": 40.73080197729246,
+        "width_pct": 3.2598046695484837,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0041",
+      "part_ref": "part-202022",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.719778696696,
+        "y_px": 1219.216537475586,
+        "width_px": 166.19625091552734,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.367054484248941,
+        "y_pct": 36.94595568107836,
+        "width_pct": 3.2587500179515163,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0042",
+      "part_ref": "part-209006",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 4017.771657307943,
+        "y_px": 1026.6165415445964,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 78.77983641780281,
+        "y_pct": 31.109592168018075,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0043",
+      "part_ref": "part-210058F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3535.1160685221357,
+        "y_px": 789.8665110270183,
+        "width_px": 190.4362996419271,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 69.31600134357129,
+        "y_pct": 23.935348819000556,
+        "width_pct": 3.734045091018178,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0044",
+      "part_ref": "part-210059",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3535.1198832194013,
+        "y_px": 857.9163869222006,
+        "width_px": 166.1956787109375,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 69.31607614155689,
+        "y_pct": 25.997466270369713,
+        "width_pct": 3.258738798253676,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0045",
+      "part_ref": "part-219064",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3535.1198832194013,
+        "y_px": 920.6663767496746,
+        "width_px": 166.1956787109375,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 69.31607614155689,
+        "y_pct": 27.898981113626505,
+        "width_pct": 3.258738798253676,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0046",
+      "part_ref": "part-489023",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3535.1198832194013,
+        "y_px": 724.4663238525391,
+        "width_px": 166.1956787109375,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 69.31607614155689,
+        "y_pct": 21.953524965228457,
+        "width_pct": 3.258738798253676,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0047",
+      "part_ref": "part-209050",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.7698465983073,
+        "y_px": 1956.6663106282554,
+        "width_px": 166.19625091552734,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.368036207809948,
+        "y_pct": 59.292918503886526,
+        "width_pct": 3.2587500179515163,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0048",
+      "part_ref": "part-609012",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.7698465983073,
+        "y_px": 553.5165150960287,
+        "width_px": 166.19625091552734,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 6.368036207809948,
+        "y_pct": 16.77322773018269,
+        "width_pct": 3.2587500179515163,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0049",
+      "part_ref": "part-300040F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.32149251302087,
+        "y_px": 475.61658223470056,
+        "width_px": 190.48614501953125,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 6.359244951235703,
+        "y_pct": 14.412623704081835,
+        "width_pct": 3.735022451363358,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0050",
+      "part_ref": "part-059015",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 324.76981480916345,
+        "y_px": 1738.5166168212893,
+        "width_px": 166.19625091552734,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 6.3680355844934,
+        "y_pct": 52.68232172185725,
+        "width_pct": 3.2587500179515163,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0051",
+      "part_ref": "part-209012",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3471.3696797688804,
+        "y_px": 328.1665802001953,
+        "width_px": 166.1956787109375,
+        "height_px": 68.34999720255534
+      },
+      "normalized": {
+        "x_pct": 68.06607215233099,
+        "y_pct": 9.944441824248344,
+        "width_pct": 3.258738798253676,
+        "height_pct": 2.071212036441071
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0052",
+      "part_ref": "part-209016",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 321.3222185770671,
+        "y_px": 243.3165232340495,
+        "width_px": 166.20159149169922,
+        "height_px": 68.34999720255534
+      },
+      "normalized": {
+        "x_pct": 6.300435658373864,
+        "y_pct": 7.373227976789379,
+        "width_pct": 3.258854735131357,
+        "height_pct": 2.071212036441071
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0053",
+      "part_ref": "part-059015",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 3500.8694966634116,
+        "y_px": 2486.5666707356772,
+        "width_px": 166.1956787109375,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 68.6444999345767,
+        "y_pct": 75.3505051738084,
+        "width_pct": 3.258738798253676,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-EZ12TT-p1-0054",
+      "part_ref": "part-202021",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2666.1712646484375,
+        "y_px": 234.21643575032553,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34999720255534
+      },
+      "normalized": {
+        "x_pct": 52.27786793428309,
+        "y_pct": 7.097467750009864,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071212036441071
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

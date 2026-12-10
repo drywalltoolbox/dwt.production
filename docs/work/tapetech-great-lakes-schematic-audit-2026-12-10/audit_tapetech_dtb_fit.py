@@ -22,6 +22,39 @@ SCHEMA_PATH = ROOT / "frontend/public/brands/schematic_data.schema.json"
 CANDIDATE_DIR = BASE / "prior-review-candidates/88TTE/TapeTech-88TTE-schematic-review-package"
 BUNDLE_REGISTER = BASE / "tapetech-model-bundle-register.csv"
 CANDIDATE_REGISTER = BASE / "tapetech-review-candidate-register.csv"
+SOURCE_CATEGORY_FOLDERS = {
+    "Automatic Tapers": "AutomaticTapers",
+    "Corner Tools": "CornerBoxes",
+    "Pumps": "Pumps",
+    "Handles": "Handles",
+    "Finishing Boxes": "FinishingBoxes",
+}
+SOURCE_MODEL_CATEGORIES = {
+    "08TT": "Applicators",
+    "CA07TT": "Applicators",
+    "15TTE": "CornerRollers",
+    "40TT": "CornerBoxes",
+    "42TT": "CornerBoxes",
+    "45TT": "CornerBoxes",
+    "48TT": "CornerBoxes",
+    "48XTT": "CornerBoxes",
+}
+SOURCE_MODEL_FOLDERS = {
+    "08TT": "CA08TT",
+    "80TT": "80XXTT",
+    "81TT": "81XXTT",
+    "85TT": "85T",
+    "90TT": "90T",
+}
+
+
+def planned_columbia_style_source_json(model: str, x: dict[str, str]) -> str:
+    """Return the current Columbia-style category/model source path for TapeTech."""
+    category = SOURCE_MODEL_CATEGORIES.get(model, SOURCE_CATEGORY_FOLDERS.get(x["canonical_category_group"]))
+    if not category:
+        raise ValueError(f"No Columbia-style source category folder for {model}: {x['canonical_category_group']}")
+    model_folder = SOURCE_MODEL_FOLDERS.get(model, model)
+    return f"brands/TapeTech/Schematics/{category}/{model_folder}/schematic_data.json"
 
 
 def sha(path: Path) -> str:
@@ -81,6 +114,7 @@ def main() -> None:
         page_nums = [p.get("page") for p in pages_cfg]
         old_name_refs = [p.get("image", {}).get("src", "") for p in pages_cfg]
         model_pages = [p for p in pages if p["model"] == model]
+        planned_source_json = planned_columbia_style_source_json(model, x)
         diagram_pages = [p for p in model_pages if p["page_role"] == "diagram"]
         legend_pages = [p for p in model_pages if p["page_role"] == "parts_legend"]
         pdf = BASE / "great-lakes-source-pdfs" / src["local_filename"]
@@ -139,6 +173,7 @@ def main() -> None:
                 "great_lakes_model": model,
                 "canonical_record_id": x["canonical_dtb_record_id"],
                 "canonical_group": x["canonical_category_group"],
+                "columbia_category": SOURCE_MODEL_CATEGORIES.get(model, SOURCE_CATEGORY_FOLDERS.get(x["canonical_category_group"], "")),
                 "source_pdf": src["local_filename"],
                 "source_pdf_sha256": src["sha256"],
                 "source_pdf_page": row["source_pdf_page"],
@@ -151,6 +186,7 @@ def main() -> None:
                 "format": image_format,
                 "work_render_hash_verified": render_hash_ok,
                 "current_dtb_source_json": x["existing_json"],
+                "planned_columbia_style_source_json": planned_source_json,
                 "current_dtb_page_numbers": ";".join(map(str, page_nums)),
                 "current_dtb_image_src_names": ";".join(old_name_refs),
                 "existing_production_media_match": (prod_by_record_page.get((canonical_schematic_id, diagram_page_index[int(row["source_pdf_page"])])) or {}).get("filename", "") if row["page_role"] == "diagram" else "",
@@ -164,9 +200,11 @@ def main() -> None:
             "canonical_record_id": x["canonical_dtb_record_id"],
             "api_brand_id": "tape-tech",
             "category_group": x["canonical_category_group"],
+            "columbia_category": SOURCE_MODEL_CATEGORIES.get(model, SOURCE_CATEGORY_FOLDERS.get(x["canonical_category_group"], "")),
             "source_pdf": src["local_filename"],
             "source_pdf_sha256": src["sha256"],
             "record_source_json": x["existing_json"],
+            "planned_columbia_style_source_json": planned_source_json,
             "diagram_pages": ";".join(r["source_pdf_page"] for r in diagram_pages),
             "parts_legend_pages": ";".join(r["source_pdf_page"] for r in legend_pages),
             "current_record_schema": schema_ver,
@@ -181,6 +219,7 @@ def main() -> None:
     summary = {
         "scope": "Great Lakes TapeTech in-scope set",
         "models": len(model_audit),
+        "distinct_planned_columbia_style_source_json_paths": len({row["planned_columbia_style_source_json"] for row in integration}),
         "source_pages": len(page_map),
         "drawing_pages": sum(p["page_role"] == "diagram" for p in page_map),
         "legend_pages": sum(p["page_role"] == "parts_legend" for p in page_map),
@@ -219,6 +258,10 @@ def main() -> None:
         "- Preserve current record identities for 08TT→CA08TT, 80TT→80XXTT, 81TT→81XXTT, 85TT→85T, and 90TT→90T; keep 15TTE distinct from 17TT.",
         "- Group 76TT pump, 85T gooseneck, and 90T filler adapter under the existing `Pumps` category group.",
         "- Product references must be exact authoritative catalog matches. No product URL, SKU, or relationship is inferred here.", "",
+        "## Columbia implementation parity", "",
+        "TapeTech's replacement source JSONs are planned under `frontend/public/brands/TapeTech/Schematics/{category}/{model}/schematic_data.json`, matching the category/model directory structure already used by Columbia (for example `brands/Columbia/Schematics/Angleheads/AngleHead/schematic_data.json`). The exact per-model paths are recorded in `planned_columbia_style_source_json` in both integration maps. The existing TapeTech source paths remain in their separate current-state columns for auditability; no legacy data is overwritten by generating this crosswalk.",
+        "Production diagram pages will continue using the existing canonical WebP naming and `products/launch/media/schematics/diagrams/schematic_source_manifest.csv` contract. Backend records, category/display metadata, exact product links, lifecycle publication, and public API responses remain owned by the existing `dtb-schematics` architecture; the storefront continues to consume that API. This crosswalk changes no runtime or build architecture.",
+        f"The {summary['models']} scoped records map to {summary['distinct_planned_columbia_style_source_json_paths']} distinct Columbia-style source JSON paths. 08TT and CA08TT resolve to one canonical record/path; 80TT/81TT, 85TT, and 90TT use their established canonical model folder names.", "",
         "## Audit counts", "",
         f"- Existing DTB records: {summary['existing_records']} of {summary['models']}; new record candidates: {summary['new_record_candidates']}.",
         f"- Existing record files with legacy schema shape: {summary['existing_data_files_with_legacy_schema']}.",
@@ -232,8 +275,8 @@ def main() -> None:
         "- `tapetech-model-bundle-register.csv`: per-record ZIP path, SHA-256, byte size, page counts, candidate count, and schema status.",
         "- `tapetech-review-candidate-register.csv`: every prior generated review artifact and its recorded coverage, geometry, leader, and approval state.",
         "- `tapetech-model-bundle-summary.json`: aggregate count of all per-model packages and included source pages.",
-        "- `tapetech-dtb-record-integration-config.csv`: canonical identity and page-role configuration for each model.",
-        "- `tapetech-dtb-page-integration-map.csv`: all source PDF pages, work assets, source hashes, current source JSON/image references, and production filename collision evidence.",
+        "- `tapetech-dtb-record-integration-config.csv`: canonical identity, current source path, planned Columbia-style source path, and page-role configuration for each model.",
+        "- `tapetech-dtb-page-integration-map.csv`: all source PDF pages, work assets, source hashes, current and planned source JSON paths, and production filename collision evidence.",
         "- `tapetech-dtb-record-audit.csv`: current source JSON schema/page/parts/hotspot counts and structural findings.",
         "- `enhanced-tapetech-library/`: source PDFs and complete lossless page renders, not approved isolated/redrawn production artwork.", "",
         "## Per-model ZIP packages", "",

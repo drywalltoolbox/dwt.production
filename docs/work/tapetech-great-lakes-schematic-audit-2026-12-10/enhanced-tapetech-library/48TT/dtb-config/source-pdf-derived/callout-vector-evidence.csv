@@ -1,0 +1,3 @@
+﻿hotspot_id,page,printed_label,part_ref,x_px,y_px,width_px,height_px,source_pdf_page,source_pdf_sha256,linked_legend_page,identity_basis,leader_target_verified,catalog_product_verified
+callout-48TT-p1-0001,1,48TT,part-48TT,1994.415,1065.72,109.383,199.097,1,20f5a34a64adc776f2bffb5f433c3868612577419ee418f9b2e6d42c488cd92e,2,linked_parts_legend_exact_text,False,False
+callout-48TT-p1-0002,1,359005,part-359005,1273.008,985.682,55.458,139.0,1,20f5a34a64adc776f2bffb5f433c3868612577419ee418f9b2e6d42c488cd92e,2,linked_parts_legend_exact_text,False,False

@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-45tt",
+    "title": "TapeTech 45TT Great Lakes source schematic",
+    "description": "Source-derived DTB v2 review draft. Hotspot rectangles use selectable MPN text bounding boxes from the manufacturer PDF and link only to the exact printed part identity. Leader targets, catalog products, and fitment remain subject to review.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-01.webp",
+          "natural_width": 3300,
+          "natural_height": 2550
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "part-45TT",
+      "display_id": "45TT",
+      "name": "Part Number Description",
+      "sku": "45TT",
+      "quantity": 59057,
+      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "callout-45TT-p1-0001",
+      "part_ref": "part-45TT",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1994.9220021565757,
+        "y_px": 1065.2201334635417,
+        "width_px": 109.38262939453126,
+        "height_px": 199.09731547037762
+      },
+      "normalized": {
+        "x_pct": 60.452181883532596,
+        "y_pct": 41.77333856719771,
+        "width_pct": 3.3146251331676138,
+        "height_pct": 7.807737861583436
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

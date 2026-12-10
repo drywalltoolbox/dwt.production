@@ -1,0 +1,60 @@
+{
+  "model": "XHTT",
+  "canonical_record_id": "tapetech-xhtt",
+  "source_pdf": "XHTT__XHTT Handle.pdf",
+  "source_pdf_sha256": "44b096cb5668cd95b3f3d40d0e60ed9c1e3388ceec28e444353d6ac1b43f08ee",
+  "source_diagram_webp_sha256": "0f0df56c5e40886f16a08febe853494e0e114225df4e95138ea49f48c574768c",
+  "source_dimensions_px": [
+    5100,
+    3300
+  ],
+  "source_label_occurrences_visually_traced": 2,
+  "source_identity_conflicts": 2,
+  "exact_legend_matches_for_reviewed_occurrences": 0,
+  "conflicts": [
+    {
+      "mpn": "059616",
+      "source_description": "Printed callout includes \"X 2 W LOCTITE 425\"",
+      "leader_target": "two screws on bracket",
+      "linked_legend_page": 2,
+      "nearest_legend_identity": "059619 \u2014 Screw, 6-32 x 3/8 Flat Head, SST; quantity 4",
+      "resolution": "unresolved; no exact identity/quantity match; no product link"
+    },
+    {
+      "mpn": "8800060",
+      "source_description": "Printed callout",
+      "leader_target": "rubber grip handle, closed end",
+      "linked_legend_page": 2,
+      "nearest_legend_identity": "880060 \u2014 Rubber Grip Handle, closed end; quantity 1",
+      "resolution": "unresolved; source and legend MPN differ; do not normalize without manufacturer evidence"
+    }
+  ],
+  "published_product_links": 0,
+  "fitment_verified": 0,
+  "production_approved": false,
+  "production_mutations": 0,
+  "source_label_trace_artifacts": [
+    {
+      "mpn": "059616",
+      "file": "assets/source-label-059616-review.webp",
+      "sha256": "f3094c134d7e459f7fb4b310f401a1d32f000af6e92e3a7109490cad73202283",
+      "source_bounds_px": [
+        613.352,
+        1352.083,
+        166.25,
+        68.35
+      ]
+    },
+    {
+      "mpn": "8800060",
+      "file": "assets/source-label-8800060-review.webp",
+      "sha256": "6d56e9330176dae7282d5ef25a628b0101342420868612cdf65b99a426b8dc78",
+      "source_bounds_px": [
+        1060.402,
+        2409.933,
+        193.958,
+        68.35
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "pending_uncovered_model_mpn_pairs": 118,
+  "manually_traced_model_mpn_pairs": 68,
+  "manually_traced_occurrences": 74,
+  "unresolved_manual_source_identity_conflicts": 2,
+  "source_identity_conflict_register": "tapetech-manual-source-identity-conflicts.csv",
+  "affected_models": [
+    "07TT"
+  ],
+  "candidate_occurrence_links_preserved": 133,
+  "catalog_resolution_counts": {
+    "no_exact_tapetech_catalog_match": 93,
+    "exact_published_tapetech_parts_product": 24,
+    "exact_match_not_published_parts": 1
+  },
+  "source_identity_matches_from_linked_page_audit": 118,
+  "estimated_candidate_coordinates_marked_unverified": true,
+  "fitment_verified": 0,
+  "production_mutations": 0,
+  "queue": "tapetech-visual-trace-queue.csv"
+}

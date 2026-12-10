@@ -1,0 +1,856 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-ca07tt",
+    "title": "TapeTech CA07TT schematic review candidate",
+    "description": "Isolated package conversion for review only. Callout geometry, part mapping, quantity, artwork fidelity, and catalog links are unverified.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/candidate-image.webp",
+          "natural_width": 1536,
+          "natural_height": 1024
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "part-500028",
+      "display_id": "500028",
+      "name": "Unverified part 500028",
+      "sku": "500028",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-500018",
+      "display_id": "500018",
+      "name": "Unverified part 500018",
+      "sku": "500018",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-559017",
+      "display_id": "559017",
+      "name": "Unverified part 559017",
+      "sku": "559017",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-551005",
+      "display_id": "551005",
+      "name": "Unverified part 551005",
+      "sku": "551005",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-502006",
+      "display_id": "502006",
+      "name": "Unverified part 502006",
+      "sku": "502006",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-059051",
+      "display_id": "059051",
+      "name": "Unverified part 059051",
+      "sku": "059051",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-809011",
+      "display_id": "809011",
+      "name": "Unverified part 809011",
+      "sku": "809011",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-502005F",
+      "display_id": "502005F",
+      "name": "Unverified part 502005F",
+      "sku": "502005F",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-502007",
+      "display_id": "502007",
+      "name": "Unverified part 502007",
+      "sku": "502007",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-609021",
+      "display_id": "609021",
+      "name": "Unverified part 609021",
+      "sku": "609021",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-609020",
+      "display_id": "609020",
+      "name": "Unverified part 609020",
+      "sku": "609020",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-502034",
+      "display_id": "502034",
+      "name": "Unverified part 502034",
+      "sku": "502034",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-609018",
+      "display_id": "609018",
+      "name": "Unverified part 609018",
+      "sku": "609018",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-059225",
+      "display_id": "059225",
+      "name": "Unverified part 059225",
+      "sku": "059225",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-506001G",
+      "display_id": "506001G",
+      "name": "Unverified part 506001G",
+      "sku": "506001G",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-509010",
+      "display_id": "509010",
+      "name": "Unverified part 509010",
+      "sku": "509010",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-609012",
+      "display_id": "609012",
+      "name": "Unverified part 609012",
+      "sku": "609012",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-506009",
+      "display_id": "506009",
+      "name": "Unverified part 506009",
+      "sku": "506009",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-059156",
+      "display_id": "059156",
+      "name": "Unverified part 059156",
+      "sku": "059156",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-059012",
+      "display_id": "059012",
+      "name": "Unverified part 059012",
+      "sku": "059012",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-359005",
+      "display_id": "359005",
+      "name": "Unverified part 359005",
+      "sku": "359005",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-509008",
+      "display_id": "509008",
+      "name": "Unverified part 509008",
+      "sku": "509008",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-050064",
+      "display_id": "050064",
+      "name": "Unverified part 050064",
+      "sku": "050064",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-354003F",
+      "display_id": "354003F",
+      "name": "Unverified part 354003F",
+      "sku": "354003F",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-059084",
+      "display_id": "059084",
+      "name": "Unverified part 059084",
+      "sku": "059084",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-059061F",
+      "display_id": "059061F",
+      "name": "Unverified part 059061F",
+      "sku": "059061F",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-059060",
+      "display_id": "059060",
+      "name": "Unverified part 059060",
+      "sku": "059060",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-352002F",
+      "display_id": "352002F",
+      "name": "Unverified part 352002F",
+      "sku": "352002F",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-502019",
+      "display_id": "502019",
+      "name": "Unverified part 502019",
+      "sku": "502019",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    },
+    {
+      "part_id": "part-500003F",
+      "display_id": "500003F",
+      "name": "Unverified part 500003F",
+      "sku": "500003F",
+      "quantity": 0,
+      "notes": "Review-only printed identity. Quantity and catalog SKU are not verified; reconcile against the linked Great Lakes legend and exact catalog."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "callout-CA07TT-001-1",
+      "part_ref": "part-500028",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 291.0,
+        "y_px": 37.0,
+        "width_px": 95.0,
+        "height_px": 29.0
+      },
+      "normalized": {
+        "x_pct": 18.9453125,
+        "y_pct": 3.61328125,
+        "width_pct": 6.184895833333334,
+        "height_pct": 2.83203125
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-002-2",
+      "part_ref": "part-500018",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 65.0,
+        "y_px": 278.0,
+        "width_px": 93.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 4.231770833333334,
+        "y_pct": 27.1484375,
+        "width_pct": 6.0546875,
+        "height_pct": 2.734375
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-003-3",
+      "part_ref": "part-559017",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 440.0,
+        "y_px": 220.0,
+        "width_px": 89.0,
+        "height_px": 52.0
+      },
+      "normalized": {
+        "x_pct": 28.645833333333332,
+        "y_pct": 21.484375,
+        "width_pct": 5.794270833333334,
+        "height_pct": 5.078125
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-004-4",
+      "part_ref": "part-551005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 32.0,
+        "y_px": 493.0,
+        "width_px": 94.0,
+        "height_px": 27.0
+      },
+      "normalized": {
+        "x_pct": 2.083333333333333,
+        "y_pct": 48.14453125,
+        "width_pct": 6.119791666666666,
+        "height_pct": 2.63671875
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-005-5",
+      "part_ref": "part-502006",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 294.0,
+        "y_px": 719.0,
+        "width_px": 90.0,
+        "height_px": 51.0
+      },
+      "normalized": {
+        "x_pct": 19.140625,
+        "y_pct": 70.21484375,
+        "width_pct": 5.859375,
+        "height_pct": 4.98046875
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-006-6",
+      "part_ref": "part-059051",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 351.0,
+        "y_px": 797.0,
+        "width_px": 90.0,
+        "height_px": 51.0
+      },
+      "normalized": {
+        "x_pct": 22.8515625,
+        "y_pct": 77.83203125,
+        "width_pct": 5.859375,
+        "height_pct": 4.98046875
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-007-7",
+      "part_ref": "part-809011",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 154.0,
+        "y_px": 898.0,
+        "width_px": 88.0,
+        "height_px": 27.0
+      },
+      "normalized": {
+        "x_pct": 10.026041666666668,
+        "y_pct": 87.6953125,
+        "width_pct": 5.729166666666666,
+        "height_pct": 2.63671875
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-008-8",
+      "part_ref": "part-502005F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 379.0,
+        "y_px": 876.0,
+        "width_px": 104.0,
+        "height_px": 27.0
+      },
+      "normalized": {
+        "x_pct": 24.674479166666664,
+        "y_pct": 85.546875,
+        "width_pct": 6.770833333333333,
+        "height_pct": 2.63671875
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-009-9",
+      "part_ref": "part-502007",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 400.0,
+        "y_px": 941.0,
+        "width_px": 96.0,
+        "height_px": 52.0
+      },
+      "normalized": {
+        "x_pct": 26.041666666666668,
+        "y_pct": 91.89453125,
+        "width_pct": 6.25,
+        "height_pct": 5.078125
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-010-10",
+      "part_ref": "part-609021",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 465.0,
+        "y_px": 383.0,
+        "width_px": 88.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 30.2734375,
+        "y_pct": 37.40234375,
+        "width_pct": 5.729166666666666,
+        "height_pct": 2.734375
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-011-11",
+      "part_ref": "part-609020",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 500.0,
+        "y_px": 341.0,
+        "width_px": 90.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 32.55208333333333,
+        "y_pct": 33.30078125,
+        "width_pct": 5.859375,
+        "height_pct": 2.734375
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-012-12",
+      "part_ref": "part-502034",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 555.0,
+        "y_px": 300.0,
+        "width_px": 91.0,
+        "height_px": 27.0
+      },
+      "normalized": {
+        "x_pct": 36.1328125,
+        "y_pct": 29.296875,
+        "width_pct": 5.924479166666666,
+        "height_pct": 2.63671875
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-013-13",
+      "part_ref": "part-609018",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 606.0,
+        "y_px": 250.0,
+        "width_px": 89.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 39.453125,
+        "y_pct": 24.4140625,
+        "width_pct": 5.794270833333334,
+        "height_pct": 2.734375
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-014-14",
+      "part_ref": "part-059225",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 678.0,
+        "y_px": 204.0,
+        "width_px": 89.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 44.140625,
+        "y_pct": 19.921875,
+        "width_pct": 5.794270833333334,
+        "height_pct": 2.734375
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-015-15",
+      "part_ref": "part-506001G",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 732.0,
+        "y_px": 109.0,
+        "width_px": 116.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 47.65625,
+        "y_pct": 10.64453125,
+        "width_pct": 7.552083333333333,
+        "height_pct": 2.734375
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-016-16",
+      "part_ref": "part-509010",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 964.0,
+        "y_px": 154.0,
+        "width_px": 89.0,
+        "height_px": 51.0
+      },
+      "normalized": {
+        "x_pct": 62.760416666666664,
+        "y_pct": 15.0390625,
+        "width_pct": 5.794270833333334,
+        "height_pct": 4.98046875
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-017-17",
+      "part_ref": "part-609012",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1127.0,
+        "y_px": 111.0,
+        "width_px": 89.0,
+        "height_px": 51.0
+      },
+      "normalized": {
+        "x_pct": 73.37239583333334,
+        "y_pct": 10.83984375,
+        "width_pct": 5.794270833333334,
+        "height_pct": 4.98046875
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-018-18",
+      "part_ref": "part-506009",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1428.0,
+        "y_px": 211.0,
+        "width_px": 95.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 92.96875,
+        "y_pct": 20.60546875,
+        "width_pct": 6.184895833333334,
+        "height_pct": 2.734375
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-019-19",
+      "part_ref": "part-059156",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1438.0,
+        "y_px": 545.0,
+        "width_px": 88.0,
+        "height_px": 51.0
+      },
+      "normalized": {
+        "x_pct": 93.61979166666666,
+        "y_pct": 53.22265625,
+        "width_pct": 5.729166666666666,
+        "height_pct": 4.98046875
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-020-20",
+      "part_ref": "part-609012",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1171.0,
+        "y_px": 550.0,
+        "width_px": 91.0,
+        "height_px": 50.0
+      },
+      "normalized": {
+        "x_pct": 76.23697916666666,
+        "y_pct": 53.7109375,
+        "width_pct": 5.924479166666666,
+        "height_pct": 4.8828125
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-021-21",
+      "part_ref": "part-059012",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1283.0,
+        "y_px": 576.0,
+        "width_px": 89.0,
+        "height_px": 51.0
+      },
+      "normalized": {
+        "x_pct": 83.52864583333334,
+        "y_pct": 56.25,
+        "width_pct": 5.794270833333334,
+        "height_pct": 4.98046875
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-022-22",
+      "part_ref": "part-359005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1290.0,
+        "y_px": 674.0,
+        "width_px": 91.0,
+        "height_px": 51.0
+      },
+      "normalized": {
+        "x_pct": 83.984375,
+        "y_pct": 65.8203125,
+        "width_pct": 5.924479166666666,
+        "height_pct": 4.98046875
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-023-23",
+      "part_ref": "part-359005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1281.0,
+        "y_px": 769.0,
+        "width_px": 91.0,
+        "height_px": 50.0
+      },
+      "normalized": {
+        "x_pct": 83.3984375,
+        "y_pct": 75.09765625,
+        "width_pct": 5.924479166666666,
+        "height_pct": 4.8828125
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-024-24",
+      "part_ref": "part-509008",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1196.0,
+        "y_px": 836.0,
+        "width_px": 91.0,
+        "height_px": 51.0
+      },
+      "normalized": {
+        "x_pct": 77.86458333333334,
+        "y_pct": 81.640625,
+        "width_pct": 5.924479166666666,
+        "height_pct": 4.98046875
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-025-25",
+      "part_ref": "part-050064",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 494.0,
+        "y_px": 527.0,
+        "width_px": 92.0,
+        "height_px": 27.0
+      },
+      "normalized": {
+        "x_pct": 32.16145833333333,
+        "y_pct": 51.46484375,
+        "width_pct": 5.989583333333334,
+        "height_pct": 2.63671875
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-026-26",
+      "part_ref": "part-354003F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 621.0,
+        "y_px": 531.0,
+        "width_px": 101.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 40.4296875,
+        "y_pct": 51.85546875,
+        "width_pct": 6.575520833333333,
+        "height_pct": 2.734375
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-027-27",
+      "part_ref": "part-059084",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 725.0,
+        "y_px": 491.0,
+        "width_px": 91.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 47.20052083333333,
+        "y_pct": 47.94921875,
+        "width_pct": 5.924479166666666,
+        "height_pct": 2.734375
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-028-28",
+      "part_ref": "part-059061F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 636.0,
+        "y_px": 674.0,
+        "width_px": 99.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 41.40625,
+        "y_pct": 65.8203125,
+        "width_pct": 6.4453125,
+        "height_pct": 2.734375
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-029-29",
+      "part_ref": "part-059060",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 676.0,
+        "y_px": 718.0,
+        "width_px": 91.0,
+        "height_px": 27.0
+      },
+      "normalized": {
+        "x_pct": 44.01041666666667,
+        "y_pct": 70.1171875,
+        "width_pct": 5.924479166666666,
+        "height_pct": 2.63671875
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-030-30",
+      "part_ref": "part-352002F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 717.0,
+        "y_px": 791.0,
+        "width_px": 103.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 46.6796875,
+        "y_pct": 77.24609375,
+        "width_pct": 6.705729166666667,
+        "height_pct": 2.734375
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-031-31",
+      "part_ref": "part-502019",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 791.0,
+        "y_px": 872.0,
+        "width_px": 91.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 51.497395833333336,
+        "y_pct": 85.15625,
+        "width_pct": 5.924479166666666,
+        "height_pct": 2.734375
+      }
+    },
+    {
+      "hotspot_id": "callout-CA07TT-032-32",
+      "part_ref": "part-500003F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 844.0,
+        "y_px": 940.0,
+        "width_px": 105.0,
+        "height_px": 28.0
+      },
+      "normalized": {
+        "x_pct": 54.947916666666664,
+        "y_pct": 91.796875,
+        "width_pct": 6.8359375,
+        "height_pct": 2.734375
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

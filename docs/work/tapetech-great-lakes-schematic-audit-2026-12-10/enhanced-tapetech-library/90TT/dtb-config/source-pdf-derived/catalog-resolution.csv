@@ -1,0 +1,6 @@
+﻿model,part_id,source_mpn,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,leader_target_verified,fitment_verified
+90TT,part-709034,709034,no_exact_tapetech_catalog_match,,,,,False,False
+90TT,part-722039B,722039B,no_exact_tapetech_catalog_match,,,,,False,False
+90TT,part-709043,709043,no_exact_tapetech_catalog_match,,,,,False,False
+90TT,part-704040,704040,exact_published_tapetech_parts_product,704040,TapeTech Filler Tube Assembly 704040,1,1,False,False
+90TT,part-700042,700042,no_exact_tapetech_catalog_match,,,,,False,False

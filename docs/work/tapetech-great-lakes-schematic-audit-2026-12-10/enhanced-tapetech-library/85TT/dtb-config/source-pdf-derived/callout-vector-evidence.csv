@@ -1,0 +1,5 @@
+﻿hotspot_id,page,printed_label,part_ref,x_px,y_px,width_px,height_px,source_pdf_page,source_pdf_sha256,linked_legend_page,identity_basis,leader_target_verified,catalog_product_verified
+callout-85TT-p1-0001,1,856003F,part-856003F,1214.311,1679.483,190.486,68.35,1,622bc26a7439b1a43f9351e8cb310acca05af03b34ef9cb6d6ab2253be22dcbf,,source_diagram_numeric_part_code_pattern_review_required,False,False
+callout-85TT-p1-0002,1,859016,part-859016,2848.961,753.033,166.251,68.35,1,622bc26a7439b1a43f9351e8cb310acca05af03b34ef9cb6d6ab2253be22dcbf,,source_diagram_numeric_part_code_pattern_review_required,False,False
+callout-85TT-p1-0003,1,709034,part-709034,2538.111,1123.783,166.251,68.35,1,622bc26a7439b1a43f9351e8cb310acca05af03b34ef9cb6d6ab2253be22dcbf,,source_diagram_numeric_part_code_pattern_review_required,False,False
+callout-85TT-p1-0004,1,861014,part-861014,2592.161,1477.633,166.251,68.35,1,622bc26a7439b1a43f9351e8cb310acca05af03b34ef9cb6d6ab2253be22dcbf,,source_diagram_numeric_part_code_pattern_review_required,False,False

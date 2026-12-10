@@ -1,0 +1,15 @@
+﻿model,part_id,source_mpn,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,leader_target_verified,fitment_verified
+15TTE,part-152006,152006,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-159023,159023,exact_published_tapetech_parts_product,159023,TapeTech Nylon Washer 159023,1,1,False,False
+15TTE,part-151011,151011,exact_published_tapetech_parts_product,151011,TapeTech Inner Roller 151011,1,1,False,False
+15TTE,part-159010,159010,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-150004F,150004F,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-059143,059143,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-150003F,150003F,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-150009,150009,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-154007,154007,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-152025,152025,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-151005,151005,exact_published_tapetech_parts_product,151005,TapeTech Roller 151005,1,1,False,False
+15TTE,part-156001F,156001F,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-159026,159026,exact_published_tapetech_parts_product,159026,TapeTech Special Nut 159026,1,1,False,False
+15TTE,part-159027,159027,exact_published_tapetech_parts_product,159027,TapeTech Special Washer 159027,1,1,False,False

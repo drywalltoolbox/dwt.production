@@ -1,0 +1,37 @@
+{
+  "model": "EZ07TT",
+  "canonical_record_id": "tapetech-ez07tt",
+  "source_zip": "EZ07TT\\TapeTech-EZ07TT-latest-schematic-review-package.zip",
+  "source_zip_sha256": "d368c4b19352ea5dc6eee756836efe4c804d44f577cec83d179a47c843ae76ca",
+  "package_json": "hotspots.json",
+  "package_json_sha256": "85c370ce3856bb589c557022a02df412ba1f3a887c52b68ecb2b929e0558953d",
+  "package_image": "diagram.png",
+  "package_image_sha256": "cc1408c336029b0586f4e14943c02bc16866c0452c942c2364b2157c8cac9b66",
+  "declared_image_sha256": "cc1408c336029b0586f4e14943c02bc16866c0452c942c2364b2157c8cac9b66",
+  "image_hash_matches_manifest": true,
+  "image_dimensions_px": [
+    1536,
+    1024
+  ],
+  "declared_image_dimensions_px": [
+    1536,
+    1024
+  ],
+  "source_occurrences": 56,
+  "emitted_hotspots": 55,
+  "unresolved": [
+    {
+      "occurrence": "EZ07TT-055",
+      "issue": "missing printed MPN; omitted from DTB-shape draft"
+    }
+  ],
+  "schema_valid": true,
+  "schema_errors": [],
+  "package_approval": {
+    "user_approved_image": false,
+    "technical_status": "review_draft"
+  },
+  "independent_approval_verified": false,
+  "production_mutation": false,
+  "disposition": "isolated review candidate only; source/package QA and exact legend/catalog reconciliation required"
+}

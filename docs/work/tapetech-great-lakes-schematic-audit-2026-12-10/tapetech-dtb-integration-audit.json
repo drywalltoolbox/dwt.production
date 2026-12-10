@@ -1,6 +1,7 @@
 {
   "scope": "Great Lakes TapeTech in-scope set",
   "models": 22,
+  "distinct_planned_columbia_style_source_json_paths": 22,
   "source_pages": 56,
   "drawing_pages": 33,
   "legend_pages": 23,
@@ -19,8 +20,8 @@
   "prior_88tte_candidate_verified_mappings": 0,
   "model_zip_bundles": 22,
   "model_zip_bundles_with_archive_integrity_check": 22,
-  "prior_candidate_package_representations": 19,
-  "prior_candidate_unique_model_identities": 13,
+  "prior_candidate_package_representations": 25,
+  "prior_candidate_unique_model_identities": 19,
   "production_mutations": 0,
   "hotspot_coordinates_claimed_verified": 0
 }

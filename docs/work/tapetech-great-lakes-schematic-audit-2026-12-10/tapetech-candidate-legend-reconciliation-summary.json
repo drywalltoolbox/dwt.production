@@ -1,0 +1,18 @@
+{
+  "candidate_occurrences_checked": 582,
+  "status_counts": {
+    "exact_mpn_found_in_linked_legend": 312,
+    "exact_mpn_not_found_in_linked_legend": 91,
+    "exact_mpn_found_on_source_diagram_no_legend": 179
+  },
+  "exact_legend_match_proves": "printed MPN text appears in linked Great Lakes parts legend",
+  "diagram_match_proves": "printed MPN text appears on the manufacturer source schematic where no separate legend was supplied or the legend lookup failed",
+  "does_not_prove": [
+    "leader target or hotspot coordinates",
+    "exact SKU/product link",
+    "fitment",
+    "package artwork approval"
+  ],
+  "source_pdf_hashes_included": true,
+  "output": "tapetech-candidate-legend-reconciliation.csv"
+}

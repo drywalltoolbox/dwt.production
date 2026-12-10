@@ -1,0 +1,51 @@
+﻿model,part_id,source_mpn,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,leader_target_verified,fitment_verified
+EZ12TT,part-301032G,301032G,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-251025G,251025G,exact_published_tapetech_parts_product,251025G,TapeTech Right Side Plate 251025G,1,1,False,False
+EZ12TT,part-251023G,251023G,exact_published_tapetech_parts_product,251023G,TapeTech Left Side Plate 251023G,1,1,False,False
+EZ12TT,part-305033G,305033G,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-305045G,305045G,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-306027G,306027G,exact_published_tapetech_parts_product,306027G,"TapeTech 12"" Flat Box Pressure Plate 306027G",1,1,False,False
+EZ12TT,part-202044F,202044F,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-304002,304002,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-300001,300001,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-202007,202007,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-206003,206003,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-304005,304005,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-303010,303010,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-300026F,300026F,exact_published_tapetech_parts_product,300026F,"TapeTech 12"" Flat Box Wiper 300026F",1,1,False,False
+EZ12TT,part-209042,209042,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-809006,809006,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-202036,202036,exact_published_tapetech_parts_product,202036,TapeTech Shoulder Screw 202036,1,1,False,False
+EZ12TT,part-219067,219067,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-213051,213051,exact_published_tapetech_parts_product,213051,TapeTech Side Guide Box Wheel 213051,1,1,False,False
+EZ12TT,part-179009,179009,exact_published_tapetech_parts_product,179009,"TapeTech Nyliner, 5L10-FK 179009",1,1,False,False
+EZ12TT,part-210073,210073,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209047,209047,exact_published_tapetech_parts_product,209047,TapeTech Nyliner Bearing 209047,1,1,False,False
+EZ12TT,part-059225,059225,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-300009,300009,exact_published_tapetech_parts_product,300009,"TapeTech 12"" Flat Box Shim 300009",1,1,False,False
+EZ12TT,part-209048,209048,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209049,209049,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209041,209041,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-059018,059018,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209058,209058,exact_published_tapetech_parts_product,209058,TapeTech 6-32 Brass Nut 209058,1,1,False,False
+EZ12TT,part-209017,209017,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209046,209046,exact_published_tapetech_parts_product,209046,TapeTech Flat Box Washer 209046,1,1,False,False
+EZ12TT,part-059012,059012,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-202020,202020,exact_published_tapetech_parts_product,202020,TapeTech Spring Anchor 202020,1,1,False,False
+EZ12TT,part-339073,339073,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209030,209030,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-202028,202028,exact_published_tapetech_parts_product,202028,TapeTech Threaded Washer 202028,1,1,False,False
+EZ12TT,part-209039,209039,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-202022,202022,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209006,209006,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-210058F,210058F,exact_published_tapetech_parts_product,210058F,TapeTech Latch 210058F,1,1,False,False
+EZ12TT,part-210059,210059,exact_published_tapetech_parts_product,210059,TapeTech Shoulder Screw 210059,1,1,False,False
+EZ12TT,part-219064,219064,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-489023,489023,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209050,209050,exact_published_tapetech_parts_product,209050,TapeTech 4-40 X 7/16 Flat Head Slotted Screw 209050,1,1,False,False
+EZ12TT,part-609012,609012,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-300040F,300040F,exact_published_tapetech_parts_product,300040F,"TapeTech 12"" Flat Box 4-40 Tie Rod 300040",1,1,False,False
+EZ12TT,part-059015,059015,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209012,209012,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209016,209016,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-202021,202021,no_exact_tapetech_catalog_match,,,,,False,False

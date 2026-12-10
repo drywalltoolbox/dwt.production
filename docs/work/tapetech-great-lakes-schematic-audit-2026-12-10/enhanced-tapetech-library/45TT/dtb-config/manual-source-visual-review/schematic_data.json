@@ -1,0 +1,552 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-45tt",
+    "title": "TapeTech 45TT Schematic",
+    "description": "Source-faithful cropped review drawing from Great Lakes 45TT PDF. All 20 printed callouts are mapped to exact MPNs listed on linked legend page 2; image geometry is unchanged.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-01.webp",
+          "natural_width": 1880,
+          "natural_height": 1750
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "part-45tt-059057",
+      "display_id": "059057",
+      "name": "Screw 4-40 x 3/16 Bind Hd. S.S",
+      "sku": "059057",
+      "quantity": 4,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-059084",
+      "display_id": "059084",
+      "name": "Setscrew",
+      "sku": "059084",
+      "quantity": 2,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-059091",
+      "display_id": "059091",
+      "name": "Screw 6-32 X 1/2 Slotted Fil. Hd., S.S.",
+      "sku": "059091",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-359005",
+      "display_id": "359005",
+      "name": "Screw: 6-32 X 1/4 Bind Hd.",
+      "sku": "359005",
+      "quantity": 2,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-402002f",
+      "display_id": "402002F",
+      "name": "4800Spring Retainer",
+      "sku": "402002F",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-402006",
+      "display_id": "402006",
+      "name": "Insert Socket",
+      "sku": "402006",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-402012",
+      "display_id": "402012",
+      "name": "Ball Retainer",
+      "sku": "402012",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-402017f",
+      "display_id": "402017F",
+      "name": "Center Clip, Short",
+      "sku": "402017F",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-402019",
+      "display_id": "402019",
+      "name": "Frame Stop",
+      "sku": "402019",
+      "quantity": 2,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-404014f",
+      "display_id": "404014F",
+      "name": "Center Clip Assembly",
+      "sku": "404014F",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-409010",
+      "display_id": "409010",
+      "name": "Spring",
+      "sku": "409010",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-409011",
+      "display_id": "409011",
+      "name": "Skid",
+      "sku": "409011",
+      "quantity": 2,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-409013",
+      "display_id": "409013",
+      "name": "Setscrw 4-40 X 1/8   Soc Hd Cup Pt S.S.",
+      "sku": "409013",
+      "quantity": 12,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-450005",
+      "display_id": "450005",
+      "name": "Blade Tension Spring S.S.",
+      "sku": "450005",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-450009f",
+      "display_id": "450009F",
+      "name": "Blade, Carbide, 3\" C.F.",
+      "sku": "450009F",
+      "quantity": 2,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-450017",
+      "display_id": "450017",
+      "name": "3\" CF Frame, Left, SST",
+      "sku": "450017",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-450018",
+      "display_id": "450018",
+      "name": "3\" CF Frame, Right, SST",
+      "sku": "450018",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-450021",
+      "display_id": "450021",
+      "name": "Blade Tension Spring S.S.",
+      "sku": "450021",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    },
+    {
+      "part_id": "part-45tt-456001",
+      "display_id": "456001",
+      "name": "3\" Cf Head, W/ Serial#, No Logo",
+      "sku": "456001",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 45TT source PDF page 2."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "callout-45tt-p1-01",
+      "part_ref": "part-45tt-059091",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 275,
+        "y_px": 38,
+        "width_px": 174,
+        "height_px": 45
+      },
+      "normalized": {
+        "x_pct": 14.627659574468085,
+        "y_pct": 2.1714285714285713,
+        "width_pct": 9.25531914893617,
+        "height_pct": 2.571428571428571
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-02",
+      "part_ref": "part-45tt-402002f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 645,
+        "y_px": 78,
+        "width_px": 176,
+        "height_px": 45
+      },
+      "normalized": {
+        "x_pct": 34.308510638297875,
+        "y_pct": 4.457142857142857,
+        "width_pct": 9.361702127659575,
+        "height_pct": 2.571428571428571
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-03",
+      "part_ref": "part-45tt-409010",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 645,
+        "y_px": 210,
+        "width_px": 165,
+        "height_px": 45
+      },
+      "normalized": {
+        "x_pct": 34.308510638297875,
+        "y_pct": 12.0,
+        "width_pct": 8.77659574468085,
+        "height_pct": 2.571428571428571
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-04",
+      "part_ref": "part-45tt-402012",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 638,
+        "y_px": 500,
+        "width_px": 155,
+        "height_px": 44
+      },
+      "normalized": {
+        "x_pct": 33.93617021276596,
+        "y_pct": 28.57142857142857,
+        "width_pct": 8.24468085106383,
+        "height_pct": 2.5142857142857142
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-05",
+      "part_ref": "part-45tt-402017f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 40,
+        "y_px": 530,
+        "width_px": 170,
+        "height_px": 45
+      },
+      "normalized": {
+        "x_pct": 2.127659574468085,
+        "y_pct": 30.28571428571429,
+        "width_pct": 9.042553191489363,
+        "height_pct": 2.571428571428571
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-06",
+      "part_ref": "part-45tt-059084",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 28,
+        "y_px": 722,
+        "width_px": 150,
+        "height_px": 45
+      },
+      "normalized": {
+        "x_pct": 1.4893617021276597,
+        "y_pct": 41.25714285714286,
+        "width_pct": 7.9787234042553195,
+        "height_pct": 2.571428571428571
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-07",
+      "part_ref": "part-45tt-456001",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 800,
+        "y_px": 736,
+        "width_px": 155,
+        "height_px": 45
+      },
+      "normalized": {
+        "x_pct": 42.5531914893617,
+        "y_pct": 42.05714285714286,
+        "width_pct": 8.24468085106383,
+        "height_pct": 2.571428571428571
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-08",
+      "part_ref": "part-45tt-450005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1030,
+        "y_px": 728,
+        "width_px": 145,
+        "height_px": 39
+      },
+      "normalized": {
+        "x_pct": 54.78723404255319,
+        "y_pct": 41.6,
+        "width_pct": 7.712765957446808,
+        "height_pct": 2.2285714285714286
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-09",
+      "part_ref": "part-45tt-450021",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1302,
+        "y_px": 757,
+        "width_px": 145,
+        "height_px": 39
+      },
+      "normalized": {
+        "x_pct": 69.25531914893617,
+        "y_pct": 43.25714285714285,
+        "width_pct": 7.712765957446808,
+        "height_pct": 2.2285714285714286
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-10",
+      "part_ref": "part-45tt-450017",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1450,
+        "y_px": 817,
+        "width_px": 170,
+        "height_px": 47
+      },
+      "normalized": {
+        "x_pct": 77.12765957446808,
+        "y_pct": 46.68571428571428,
+        "width_pct": 9.042553191489363,
+        "height_pct": 2.685714285714286
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-11",
+      "part_ref": "part-45tt-409013",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1450,
+        "y_px": 948,
+        "width_px": 175,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 77.12765957446808,
+        "y_pct": 54.17142857142857,
+        "width_pct": 9.308510638297872,
+        "height_pct": 2.742857142857143
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-12",
+      "part_ref": "part-45tt-402019",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1455,
+        "y_px": 1058,
+        "width_px": 170,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 77.3936170212766,
+        "y_pct": 60.457142857142856,
+        "width_pct": 9.042553191489363,
+        "height_pct": 2.742857142857143
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-13",
+      "part_ref": "part-45tt-059057",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1365,
+        "y_px": 1363,
+        "width_px": 160,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 72.6063829787234,
+        "y_pct": 77.88571428571429,
+        "width_pct": 8.51063829787234,
+        "height_pct": 2.742857142857143
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-14",
+      "part_ref": "part-45tt-404014f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 20,
+        "y_px": 1157,
+        "width_px": 190,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 1.0638297872340425,
+        "y_pct": 66.11428571428571,
+        "width_pct": 10.106382978723403,
+        "height_pct": 2.742857142857143
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-15",
+      "part_ref": "part-45tt-450009f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 22,
+        "y_px": 1431,
+        "width_px": 205,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 1.1702127659574468,
+        "y_pct": 81.77142857142857,
+        "width_pct": 10.904255319148938,
+        "height_pct": 2.742857142857143
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-16",
+      "part_ref": "part-45tt-409011",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 42,
+        "y_px": 1562,
+        "width_px": 170,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 2.2340425531914896,
+        "y_pct": 89.25714285714285,
+        "width_pct": 9.042553191489363,
+        "height_pct": 2.742857142857143
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-17",
+      "part_ref": "part-45tt-409013",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 612,
+        "y_px": 1274,
+        "width_px": 190,
+        "height_px": 50
+      },
+      "normalized": {
+        "x_pct": 32.5531914893617,
+        "y_pct": 72.8,
+        "width_pct": 10.106382978723403,
+        "height_pct": 2.857142857142857
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-18",
+      "part_ref": "part-45tt-402006",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 775,
+        "y_px": 1405,
+        "width_px": 142,
+        "height_px": 40
+      },
+      "normalized": {
+        "x_pct": 41.22340425531915,
+        "y_pct": 80.28571428571428,
+        "width_pct": 7.553191489361702,
+        "height_pct": 2.2857142857142856
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-19",
+      "part_ref": "part-45tt-359005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 913,
+        "y_px": 1378,
+        "width_px": 140,
+        "height_px": 40
+      },
+      "normalized": {
+        "x_pct": 48.56382978723404,
+        "y_pct": 78.74285714285715,
+        "width_pct": 7.446808510638298,
+        "height_pct": 2.2857142857142856
+      }
+    },
+    {
+      "hotspot_id": "callout-45tt-p1-20",
+      "part_ref": "part-45tt-450018",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 648,
+        "y_px": 1647,
+        "width_px": 180,
+        "height_px": 52
+      },
+      "normalized": {
+        "x_pct": 34.46808510638298,
+        "y_pct": 94.11428571428571,
+        "width_pct": 9.574468085106384,
+        "height_pct": 2.9714285714285715
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

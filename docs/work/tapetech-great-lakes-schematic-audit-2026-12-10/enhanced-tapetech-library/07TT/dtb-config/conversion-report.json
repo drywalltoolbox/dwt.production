@@ -51,7 +51,7 @@
   "schema_valid": true,
   "schema_errors": [],
   "qa_disposition": "staging conversion only; preserve candidate-level QA and complete source/legend/leader verification before production use",
-  "user_asserted_approval": true,
+  "user_asserted_approval": false,
   "independent_production_approval_verified": false,
   "production_files_modified": false
 }

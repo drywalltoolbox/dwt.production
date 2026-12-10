@@ -1,0 +1,32 @@
+{
+  "model": "CA07TT",
+  "canonical_record_id": "tapetech-ca07tt",
+  "source_zip": "CA07TT\\TapeTech-CA07TT-schematic-review-package.zip",
+  "source_zip_sha256": "d4ec98c7b534abd8479938176fb02287c0860c6c24be7bc14ae522080798b3bd",
+  "package_json": "hotspots/hotspots.json",
+  "package_json_sha256": "c31bb094a05f9f86daf3045f75ff728711ef6eca278755efa43a4bc3c907837b",
+  "package_image": "diagram/CA07TT-approved.webp",
+  "package_image_sha256": "51d31bdd986cbd0c2024f9c2814042e92e1f10b1ff40f6a89f9cd003694886e4",
+  "declared_image_sha256": "51d31bdd986cbd0c2024f9c2814042e92e1f10b1ff40f6a89f9cd003694886e4",
+  "image_hash_matches_manifest": true,
+  "image_dimensions_px": [
+    1536,
+    1024
+  ],
+  "declared_image_dimensions_px": [
+    1536,
+    1024
+  ],
+  "source_occurrences": 32,
+  "emitted_hotspots": 32,
+  "unresolved": [],
+  "schema_valid": true,
+  "schema_errors": [],
+  "package_approval": {
+    "user_approved_image": true,
+    "technical_status": "review_draft"
+  },
+  "independent_approval_verified": false,
+  "production_mutation": false,
+  "disposition": "isolated review candidate only; source/package QA and exact legend/catalog reconciliation required"
+}

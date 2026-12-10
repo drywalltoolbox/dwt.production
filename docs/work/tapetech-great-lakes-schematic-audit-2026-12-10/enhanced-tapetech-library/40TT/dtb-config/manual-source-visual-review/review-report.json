@@ -1,0 +1,48 @@
+{
+  "model": "40TT",
+  "canonical_record_id": "tapetech-40tt",
+  "source_pdf_sha256": "1c378362b599c368a3ad4888ad7678e23249ef51e2eda2b2abe9b1fdd8bff71f",
+  "source_diagram_webp_sha256": "49068873a9e04fd8a0109e867a84de8176dfc3b83a3772018d6f475db4378d11",
+  "isolated_review_artwork_sha256": "ec7aa23b36514004304db8dcaa7bd80d8248566b27025bb3f315049d9c0f96c7",
+  "source_dimensions_px": [
+    3300,
+    2550
+  ],
+  "isolated_dimensions_px": [
+    1510,
+    1830
+  ],
+  "source_crop_box_px": [
+    600,
+    330,
+    2110,
+    2160
+  ],
+  "whiteout_boxes_px": [
+    [
+      2000,
+      1900,
+      2110,
+      2154
+    ],
+    [
+      600,
+      2153,
+      2110,
+      2160
+    ]
+  ],
+  "artwork_operation": "lossless crop and removal of page border/title-block remnants only; no redraw or geometry generation",
+  "source_legend_page": 2,
+  "source_callout_occurrences": 22,
+  "unique_source_mpn_parts": 18,
+  "exact_source_identity_verified": true,
+  "leader_targets_visually_traced": 22,
+  "schema_valid": true,
+  "exact_published_product_links": 3,
+  "unresolved_product_links": 15,
+  "fitment_verified": 0,
+  "isolated_artwork_approved": false,
+  "production_approved": false,
+  "production_mutations": 0
+}

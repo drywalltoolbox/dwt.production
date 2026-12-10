@@ -1,0 +1,37 @@
+﻿model,part_id,source_mpn,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,leader_target_verified,fitment_verified
+76TT,part-706020F,706020F,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709024,709024,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709023,709023,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-726018,726018,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-729051,729051,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709052,709052,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-700005,700005,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-700004F,700004F,exact_published_tapetech_parts_product,700004F,TapeTech Gland 700004F,1,1,False,False
+76TT,part-700029,700029,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-724065,724065,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-700015F,700015F,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-700036,700036,exact_published_tapetech_parts_product,700036,TapeTech 5/16-24 X 1-7/16 Stud 700036,1,1,False,False
+76TT,part-700037,700037,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-729071,729071,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-729064,729064,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709007,709007,exact_published_tapetech_parts_product,709007,TapeTech 5/16-24 Hex Nut 709007,1,1,False,False
+76TT,part-729072,729072,exact_published_tapetech_parts_product,729072,TapeTech Head O-Ring 729072,1,1,False,False
+76TT,part-700002F,700002F,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-700010F,700010F,exact_published_tapetech_parts_product,700010F,TapeTech Valve Disc 700010F,1,1,False,False
+76TT,part-700045,700045,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-720009,720009,exact_published_tapetech_parts_product,720009,Piston Cup,1,1,False,False
+76TT,part-700008,700008,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709046,709046,exact_published_tapetech_parts_product,709046,Lock Clip,1,1,False,False
+76TT,part-709027,709027,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-209030,209030,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709056,709056,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-722070,722070,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-722011,722011,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709012,709012,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709055,709055,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-722003G,722003G,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-729063,729063,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-724061F,724061F,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-722001,722001,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709006,709006,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-76TT,76TT,exact_match_not_published_parts,76TT,TapeTech EasyClean® Pump - Standard,1,0,False,False

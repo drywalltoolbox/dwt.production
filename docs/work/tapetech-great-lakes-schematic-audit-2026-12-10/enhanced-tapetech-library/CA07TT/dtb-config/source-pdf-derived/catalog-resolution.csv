@@ -1,0 +1,31 @@
+﻿model,part_id,source_mpn,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,leader_target_verified,fitment_verified
+CA07TT,part-500028,500028,exact_published_tapetech_parts_product,500028,"TapeTech 7"" Angle Box Wiper 500028",1,1,False,False
+CA07TT,part-551005,551005,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-809011,809011,exact_published_tapetech_parts_product,809011,TapeTech Dog Point Thumb Screw 809011,1,1,False,False
+CA07TT,part-502006,502006,exact_published_tapetech_parts_product,502006,TapeTech Pivot Bearing 502006,1,1,False,False
+CA07TT,part-059051,059051,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-500018,500018,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-559017,559017,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-502005F,502005F,exact_published_tapetech_parts_product,502005F,TapeTech Pivot 502005F,1,1,False,False
+CA07TT,part-502007,502007,exact_published_tapetech_parts_product,502007,TapeTech 5L7D-Type 4 Nyliner Bearing 502007,1,1,False,False
+CA07TT,part-050064,050064,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-354003F,354003F,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-059084,059084,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-609021,609021,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-609020,609020,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-502034,502034,exact_published_tapetech_parts_product,502034,Latch for Corner Box,1,1,False,False
+CA07TT,part-609018,609018,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-059225,059225,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-506001G,506001G,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-509010,509010,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-609012,609012,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-506009,506009,exact_published_tapetech_parts_product,506009,TapeTech Cone Assembly 506009,1,1,False,False
+CA07TT,part-059156,059156,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-059012,059012,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-359005,359005,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-509008,509008,exact_published_tapetech_parts_product,509008,TapeTech 10-32 X 1/2 Binder Head Slot Screw 509008,1,1,False,False
+CA07TT,part-500003F,500003F,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-502019,502019,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-059061F,059061F,exact_published_tapetech_parts_product,059061F,TapeTech Valve Spring 059061F,1,1,False,False
+CA07TT,part-059060,059060,exact_published_tapetech_parts_product,059060,TapeTech 3-48 Nylock Stop Nut 059060,1,1,False,False
+CA07TT,part-352002F,352002F,no_exact_tapetech_catalog_match,,,,,False,False

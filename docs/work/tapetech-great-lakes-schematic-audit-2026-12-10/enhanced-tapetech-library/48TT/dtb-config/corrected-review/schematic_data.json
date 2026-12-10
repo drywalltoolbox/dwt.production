@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-48tt",
+    "title": "TapeTech 48TT Great Lakes source schematic",
+    "description": "Corrected source-vector review draft. Extraction false positives matching the drawing/model identity or generic parts-list headings were removed with their hotspots. Original source and extraction evidence are preserved; omitted callouts require source-led remapping before production.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-01.webp",
+          "natural_width": 3300,
+          "natural_height": 2550
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "part-359005",
+      "display_id": "359005",
+      "name": "Screw: 6-32 X 1/4 Bind Hd.",
+      "sku": "359005",
+      "quantity": 2,
+      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "callout-48TT-p1-0002",
+      "part_ref": "part-359005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1273.0083465576172,
+        "y_px": 985.6816609700521,
+        "width_px": 55.458323160807296,
+        "height_px": 138.99993896484375
+      },
+      "normalized": {
+        "x_pct": 38.57601050174598,
+        "y_pct": 38.654182783139305,
+        "width_pct": 1.680555247297191,
+        "height_pct": 5.450977998621323
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

@@ -1,0 +1,32 @@
+﻿model,part_id,source_mpn,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,leader_target_verified,fitment_verified
+48XTT,part-059091,059091,exact_published_tapetech_parts_product,059091,TapeTech 6-32 X 1/2 Fillister Hd Screw 059091,1,1,False,False
+48XTT,part-402002F,402002F,exact_published_tapetech_parts_product,402002F,TapeTech Spring Retainer Stop 402002F,1,1,False,False
+48XTT,part-409010,409010,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-402012,402012,exact_published_tapetech_parts_product,402012,"TapeTech 3"" CF Ball Retainer 402012",1,1,False,False
+48XTT,part-480017F,480017F,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-486201,486201,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480002F,480002F,exact_published_tapetech_parts_product,480002F,TapeTech Wear Pad 480002F,1,1,False,False
+48XTT,part-489013,489013,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480215,480215,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480221,480221,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480005,480005,exact_published_tapetech_parts_product,480005,TapeTech Blade Tension Spring 480005,1,1,False,False
+48XTT,part-402006,402006,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-359005,359005,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480007F,480007F,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-489020,489020,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480008F,480008F,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-059084,059084,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480216,480216,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480209,480209,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-409011,409011,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-484014F,484014F,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480026,480026,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480027,480027,exact_published_tapetech_parts_product,480027,TapeTech Wheel Bushing 480027,1,1,False,False
+48XTT,part-489023,489023,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-489029,489029,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-489028,489028,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-402019,402019,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-059037,059037,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-489022,489022,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480230,480230,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-48XTT,48XTT,exact_match_not_published_parts,48XTT,"TapeTech Corner Finisher - 3.5"" EasyRoll® Adjustable",1,0,False,False

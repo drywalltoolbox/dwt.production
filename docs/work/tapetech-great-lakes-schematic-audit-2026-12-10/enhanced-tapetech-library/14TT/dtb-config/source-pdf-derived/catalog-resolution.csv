@@ -1,0 +1,43 @@
+﻿model,part_id,source_mpn,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,leader_target_verified,fitment_verified
+14TT,part-059107,059107,exact_published_tapetech_parts_product,059107,TapeTech 6-32 X 1/4 TapeTech Flat Head Screw 059107,1,1,False,False
+14TT,part-140019,140019,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149023,149023,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-499025,499025,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140004,140004,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140002C,140002C,exact_published_tapetech_parts_product,140002C,TapeTech MudRunner Main Tube 140002C,1,1,False,False
+14TT,part-149028,149028,exact_published_tapetech_parts_product,149028,TapeTech MudRunner #6 Nylon Bushing 149028,1,1,False,False
+14TT,part-140009G,140009G,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140013,140013,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140018,140018,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149025,149025,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140014,140014,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140005,140005,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149031,149031,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149024,149024,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140012,140012,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140007,140007,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149029,149029,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-129061,129061,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149021,149021,exact_published_tapetech_parts_product,149021,TapeTech MudRunner Round Lip U-Cup 149021,1,1,False,False
+14TT,part-142016,142016,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-059156,059156,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149022,149022,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149034,149034,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149035,149035,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140010,140010,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140003,140003,exact_published_tapetech_parts_product,140003,TapeTech MudRunner Tube Cap 140003,1,1,False,False
+14TT,part-149032,149032,exact_published_tapetech_parts_product,149032,TapeTech MudRunner Large O-Ring 149032,1,1,False,False
+14TT,part-142001,142001,exact_published_tapetech_parts_product,142001,TapeTech MudRunner Tube 142001,1,1,False,False
+14TT,part-145011,145011,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140039,140039,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140038,140038,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149037,149037,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-059230,059230,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-050212F,050212F,exact_published_tapetech_parts_product,050212F,TapeTech Lock Block 050212F,1,1,False,False
+14TT,part-210059,210059,exact_published_tapetech_parts_product,210059,TapeTech Shoulder Screw 210059,1,1,False,False
+14TT,part-140008,140008,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140015,140015,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140017,140017,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-499023,499023,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140006,140006,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149020,149020,no_exact_tapetech_catalog_match,,,,,False,False

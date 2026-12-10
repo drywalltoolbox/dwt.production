@@ -1,0 +1,14 @@
+{
+  "models_audited": 22,
+  "models_with_schema_valid_source_vector_draft": 22,
+  "source_vector_hotspots": 655,
+  "review_package_occurrences": 582,
+  "review_package_unique_mpns": 486,
+  "review_mpns_with_source_vector_rectangles": 303,
+  "review_mpns_without_source_vector_rectangles": 183,
+  "leader_geometry_verified": 0,
+  "catalog_links_verified": 0,
+  "complete_callout_coverage_established": false,
+  "production_mutations": 0,
+  "register": "tapetech-source-vector-draft-register.csv"
+}

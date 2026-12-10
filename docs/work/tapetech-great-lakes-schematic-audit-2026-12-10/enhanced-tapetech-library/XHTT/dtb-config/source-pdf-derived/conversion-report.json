@@ -1,0 +1,32 @@
+{
+  "model": "XHTT",
+  "canonical_record_id": "tapetech-xhtt",
+  "source_pdf": "great-lakes-source-pdfs\\XHTT__XHTT Handle.pdf",
+  "source_pdf_sha256": "44b096cb5668cd95b3f3d40d0e60ed9c1e3388ceec28e444353d6ac1b43f08ee",
+  "diagram_source_pages": [
+    1
+  ],
+  "linked_legend_pages": [
+    2
+  ],
+  "identity_source": "linked_parts_legend_exact_text",
+  "legend_part_identities": 18,
+  "source_part_identity_count": 18,
+  "source_vector_hotspot_rectangles": 17,
+  "review_package_occurrences": 18,
+  "review_package_unique_mpns": 18,
+  "review_mpns_with_source_vector_rectangles": 16,
+  "review_mpns_without_source_vector_rectangles": 2,
+  "uncovered_review_mpns": [
+    "059616",
+    "8800060"
+  ],
+  "schema_valid": true,
+  "schema_errors": [],
+  "leader_geometry_verified": false,
+  "catalog_links_verified": false,
+  "production_approved": false,
+  "production_mutations": 0,
+  "draft_path": "XHTT\\dtb-config\\source-pdf-derived\\schematic_data.json",
+  "disposition": "partial source-derived review draft; label rectangles map selectable PDF MPN text to the same printed identity. Schema validity does not establish complete callout coverage; leader-to-component identity, exact catalog resolution, and fitment remain unverified"
+}

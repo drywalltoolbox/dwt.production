@@ -1,0 +1,41 @@
+﻿model,part_id,source_mpn,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,leader_target_verified,fitment_verified
+88TTE,part-219080,219080,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-191007,191007,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-880038,880038,exact_published_tapetech_parts_product,880038,TapeTech Connecting Rod 880038,1,1,False,False
+88TTE,part-889027,889027,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-882002,882002,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-882001G,882001G,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-880042,880042,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-889035,889035,exact_published_tapetech_parts_product,889035,TapeTech 6-32 X 1/4 Pan Head Screw 889035,1,1,False,False
+88TTE,part-191006,191006,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-811018,811018,exact_published_tapetech_parts_product,811018,TapeTech Connector Plate 811018,1,1,False,False
+88TTE,part-190002,190002,exact_published_tapetech_parts_product,190002,TapeTech Xtender Block 190002,1,1,False,False
+88TTE,part-196003,196003,exact_published_tapetech_parts_product,196003,TapeTech Xtender Hinge Assembly 196003,1,1,False,False
+88TTE,part-882039,882039,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-880028,880028,exact_published_tapetech_parts_product,880028,TapeTech Compression Spring 880028,1,1,False,False
+88TTE,part-059127,059127,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-199010,199010,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-199011,199011,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-889062,889062,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-880006F,880006F,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-059018,059018,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-191001,191001,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-499023,499023,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-889057,889057,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-059037,059037,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-883011,883011,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-880053,880053,exact_published_tapetech_parts_product,880053,TapeTech Lock Block 880053,1,1,False,False
+88TTE,part-883003,883003,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-882013,882013,exact_published_tapetech_parts_product,882013,TapeTech Locking Pin 882013,1,1,False,False
+88TTE,part-883014,883014,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-889017,889017,exact_published_tapetech_parts_product,889017,TapeTech Conical Spring 889017,1,1,False,False
+88TTE,part-190036,190036,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-889055,889055,exact_published_tapetech_parts_product,889055,TapeTech Nylon Spacer 889055,1,1,False,False
+88TTE,part-190033,190033,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-190034,190034,exact_published_tapetech_parts_product,190034,TapeTech Xtender Coupler 190034,1,1,False,False
+88TTE,part-882016,882016,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-889015,889015,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-880004,880004,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-881005,881005,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-889016,889016,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-819038,819038,exact_published_tapetech_parts_product,819038,TapeTech Grip Adjuster Spring 819038,1,1,False,False

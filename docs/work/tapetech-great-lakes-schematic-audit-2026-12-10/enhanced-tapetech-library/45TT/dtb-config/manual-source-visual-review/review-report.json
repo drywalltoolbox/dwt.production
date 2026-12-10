@@ -1,0 +1,36 @@
+{
+  "model": "45TT",
+  "source_pdf": "source/45TT__45TT Corner Finisher.pdf",
+  "source_pdf_sha256": "adc4f48aa17319b7775db6eecd7c29574ac0163a3d9145dfb40bfdf06639ee1b",
+  "source_page_image_sha256": "ebd99746e0b009174bbfa843ff8d241353e87de7eb3589a7eccef4605231308f",
+  "output_image_sha256": "55c0be6f7bc3e9bf47aaee6c5a930c5e98344dc97cc38254bee4d72605cb3e39",
+  "source_crop_px": [
+    820,
+    350,
+    2700,
+    2100
+  ],
+  "source_page_dimensions_px": [
+    3300,
+    2550
+  ],
+  "output_dimensions_px": [
+    1880,
+    1750
+  ],
+  "hotspot_overlay_review": "45tt-hotspot-overlay-review.png",
+  "legend_page": 2,
+  "unique_part_identities": 19,
+  "source_callout_occurrences": 20,
+  "repeated_callouts": {
+    "409013": 2
+  },
+  "schema_valid": true,
+  "all_targets_visually_traced": true,
+  "independent_review_complete": false,
+  "catalog_product_links_verified": false,
+  "fitment_verified": false,
+  "production_approved": false,
+  "production_mutations": 0,
+  "review_status": "source-faithful review draft; independent review, product resolution, and fitment remain required"
+}

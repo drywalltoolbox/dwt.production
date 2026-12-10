@@ -1,0 +1,42 @@
+{
+  "package_count": 4,
+  "production_mutations": 0,
+  "packages": [
+    {
+      "model": "CA07TT",
+      "package": "TapeTech-CA07TT-refined-schematic-asset-package.zip",
+      "source_zip_sha256": "50c1447ad1670e45a97cb212eea0376457fbdfdefd787c924b67aa90b144003d",
+      "source_occurrences": 32,
+      "hotspots": 32,
+      "schema_valid": true,
+      "output": "CA07TT\\dtb-config\\review-candidates\\TapeTech-CA07TT-refined-schematic-asset-package\\schematic_data.json"
+    },
+    {
+      "model": "CA07TT",
+      "package": "TapeTech-CA07TT-schematic-review-package.zip",
+      "source_zip_sha256": "d4ec98c7b534abd8479938176fb02287c0860c6c24be7bc14ae522080798b3bd",
+      "source_occurrences": 32,
+      "hotspots": 32,
+      "schema_valid": true,
+      "output": "CA07TT\\dtb-config\\review-candidates\\TapeTech-CA07TT-schematic-review-package\\schematic_data.json"
+    },
+    {
+      "model": "EZ07TT",
+      "package": "TapeTech-EZ07TT-latest-schematic-review-package.zip",
+      "source_zip_sha256": "d368c4b19352ea5dc6eee756836efe4c804d44f577cec83d179a47c843ae76ca",
+      "source_occurrences": 56,
+      "hotspots": 55,
+      "schema_valid": true,
+      "output": "EZ07TT\\dtb-config\\review-candidates\\TapeTech-EZ07TT-latest-schematic-review-package\\schematic_data.json"
+    },
+    {
+      "model": "48XTT",
+      "package": "48XTT-rebuilt-schematic-review-package.zip",
+      "source_zip_sha256": "40d71795ae4d21423b9c98579c8f28584ad4282236858742b4169e15b06d6efd",
+      "source_occurrences": 31,
+      "hotspots": 31,
+      "schema_valid": true,
+      "output": "48XTT\\dtb-config\\review-candidates\\48XTT-rebuilt-schematic-review-package\\schematic_data.json"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "models_configured": 22,
+  "review_datasets_staged": 22,
+  "datasets_with_migration_blockers": 0,
+  "migration_blocker_count": 0,
+  "staged_page_assets": 33,
+  "columbia_source_category_counts": {
+    "Applicators": 2,
+    "AutomaticTapers": 2,
+    "CornerBoxes": 5,
+    "CornerRollers": 1,
+    "FinishingBoxes": 3,
+    "Handles": 5,
+    "Pumps": 4
+  },
+  "manual_source_trace_datasets_selected": [
+    "40TT",
+    "45TT",
+    "48TT"
+  ],
+  "missing_source_drafts": 0,
+  "staging_root": "dtb-config/columbia-style-review",
+  "inside_live_source_roots": false,
+  "production_approved": false,
+  "production_mutations": 0,
+  "manifest": "tapetech-columbia-style-staging-manifest.csv"
+}

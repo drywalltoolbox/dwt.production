@@ -23,6 +23,7 @@ import { useCallback, useLayoutEffect, useRef } from 'react';
 import AppErrorBoundary from '../components/system/AppErrorBoundary';
 import SEOHead from '../components/shared/SEOHead';
 import InteriorPageHero from '../components/shared/InteriorPageHero.jsx';
+import PartsDiscoverySwitch from '../components/shared/PartsDiscoverySwitch.jsx';
 import { buildBreadcrumbSchema } from '../utils/schema';
 import { useSchematicRouteState } from '../hooks/useSchematicRouteState';
 import { useSchematicCatalog } from '../hooks/useSchematicCatalog';
@@ -138,6 +139,8 @@ function SchematicsPageInner() {
           description="Find the diagram for your tool, then select a callout to identify and order the correct replacement part."
         />
       )}
+
+      {!isViewer && <PartsDiscoverySwitch />}
 
       <div className={`dtb-schematics-page${!isViewer ? ' dtb-schematics-page--catalog' : ''}`}>
         <div ref={viewerRootRef} className={`dtb-schematics-page__content${isViewer ? ' dtb-schematics-page__content--viewer' : ' dtb-schematics-page__content--catalog'}`}>

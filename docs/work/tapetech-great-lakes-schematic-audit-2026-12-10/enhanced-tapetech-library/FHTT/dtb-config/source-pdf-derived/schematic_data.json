@@ -1,0 +1,118 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-fhtt",
+    "title": "TapeTech FHTT Great Lakes source schematic",
+    "description": "Source-derived DTB v2 review draft. Hotspot rectangles use selectable MPN text bounding boxes from the manufacturer PDF and link only to the exact printed part identity. Leader targets, catalog products, and fitment remain subject to review.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-01.webp",
+          "natural_width": 5100,
+          "natural_height": 3300
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "part-880060",
+      "display_id": "880060",
+      "name": "Rubber Grip Handle, closed end",
+      "sku": "880060",
+      "quantity": 1,
+      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
+    },
+    {
+      "part_id": "part-883027",
+      "display_id": "883027",
+      "name": "Fixed Length Support Handle, Fiberglass",
+      "sku": "883027",
+      "quantity": 1,
+      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
+    },
+    {
+      "part_id": "part-052016",
+      "display_id": "05-2016",
+      "name": "TapeTech part 05-2016",
+      "sku": "05-2016",
+      "quantity": 0,
+      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "callout-FHTT-p1-0001",
+      "part_ref": "part-880060",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1757.5696309407554,
+        "y_px": 2455.567169189453,
+        "width_px": 166.24984741210938,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 34.462149626289325,
+        "y_pct": 74.41112633907434,
+        "width_pct": 3.2598009296492036,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-FHTT-p1-0002",
+      "part_ref": "part-883027",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2077.7196248372397,
+        "y_px": 1131.3671112060547,
+        "width_px": 166.25035603841147,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 40.7396004870047,
+        "y_pct": 34.28385185472893,
+        "width_pct": 3.2598109027139506,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-FHTT-p1-0003",
+      "part_ref": "part-052016",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 435.2875073750814,
+        "y_px": 3144.9834187825522,
+        "width_px": 122.30005264282228,
+        "height_px": 45.49992879231771
+      },
+      "normalized": {
+        "x_pct": 8.535049164217282,
+        "y_pct": 95.30252784189553,
+        "width_pct": 2.398040247898476,
+        "height_pct": 1.3787857209793246
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

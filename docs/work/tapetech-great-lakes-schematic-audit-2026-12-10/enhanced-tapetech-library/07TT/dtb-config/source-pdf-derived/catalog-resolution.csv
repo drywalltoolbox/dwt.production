@@ -1,0 +1,74 @@
+﻿model,part_id,source_mpn,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,leader_target_verified,fitment_verified
+07TT,part-07TT,07TT,exact_match_not_published_parts,07TT,TapeTech EasyClean® Automatic Taper - Standard,1,0,False,False
+07TT,part-059429,059429,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059333,059333,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-42018,4-2018,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052152,052152,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052149,052149,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052055,052055,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052052,052052,exact_match_not_published_parts,052052,TapeTech Lock 052052,-1,1,False,False
+07TT,part-052080,052080,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052051,052051,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052036,052036,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059328,059328,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059332,059332,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059156,059156,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059018,059018,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050019,050019,exact_published_tapetech_parts_product,050019,TapeTech Disengaging Cam 050019,1,1,False,False
+07TT,part-059020,059020,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050034F,050034F,exact_published_tapetech_parts_product,050034F,TapeTech Disengaging Rod 050034F,1,1,False,False
+07TT,part-050041F,050041F,exact_published_tapetech_parts_product,050041F,Disengaging Rod Bearing,1,1,False,False
+07TT,part-050599,050599,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050017,050017,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059102,059102,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059037,059037,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059038,059038,exact_published_tapetech_parts_product,059038,TapeTech #4 Med Spring Lockwasher 59038,1,1,False,False
+07TT,part-059264,059264,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059040,059040,exact_published_tapetech_parts_product,059040,TapeTech Buna O-Ring 59040,1,1,False,False
+07TT,part-050145,050145,exact_published_tapetech_parts_product,050145,TapeTech Creaser Chain 050145,1,1,False,False
+07TT,part-059230,059230,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059329,059329,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050229,050229,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050212F,050212F,exact_published_tapetech_parts_product,050212F,TapeTech Lock Block 050212F,1,1,False,False
+07TT,part-059225,059225,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052226,052226,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-054219,054219,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050418,050418,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050413,050413,exact_published_tapetech_parts_product,050413,TapeTech Control Tube Wheel 050413,1,1,False,False
+07TT,part-059426,059426,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050412,050412,exact_published_tapetech_parts_product,050412,TapeTech Wheel Keeper Wireform 050412,1,1,False,False
+07TT,part-050410B,050410B,exact_published_tapetech_parts_product,050410B,"TapeTech Control Tube Flange, Black 050410B",1,1,False,False
+07TT,part-054209F,054209F,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052407B,052407B,exact_published_tapetech_parts_product,052407B,Keeper Tube Cradle,1,1,False,False
+07TT,part-052409,052409,exact_published_tapetech_parts_product,052409,Keeper Wireform,1,1,False,False
+07TT,part-709034,709034,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052408,052408,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050244,050244,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052404B,052404B,exact_published_tapetech_parts_product,052404B,TapeTech Keeper Yoke 052404B,1,1,False,False
+07TT,part-050405B,050405B,exact_published_tapetech_parts_product,050405B,"TapeTech Keeper Axle, Black 050405B",1,1,False,False
+07TT,part-889009,889009,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052400B,052400B,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059323,059323,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050402B,050402B,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059238,059238,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050249,050249,exact_published_tapetech_parts_product,050249,TapeTech Creaser Connector 050249,1,1,False,False
+07TT,part-052403,052403,exact_published_tapetech_parts_product,052403,TapeTech Plunger Stop Locking Strap,1,1,False,False
+07TT,part-052401B,052401B,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050205,050205,exact_published_tapetech_parts_product,050205,TapeTech Hex Head Cup Bolt 050205,1,1,False,False
+07TT,part-050200,050200,exact_published_tapetech_parts_product,050200,TapeTech Plastic Plunger 050200,1,1,False,False
+07TT,part-050203,050203,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050204,050204,exact_published_tapetech_parts_product,050204,TapeTech Plunger Cup Washer 050204,1,1,False,False
+07TT,part-059201,059201,exact_published_tapetech_parts_product,059201,TapeTech 1/4-20 Hex Castle Nut 59201,1,1,False,False
+07TT,part-059206,059206,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059143,059143,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-051243,051243,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-709043,709043,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-809006,809006,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-054245F,054245F,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052415A,052415A,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059330,059330,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059057,059057,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052221,052221,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059331,059331,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052214,052214,exact_published_tapetech_parts_product,052214,WHEEL ENCLOSURE,1,1,False,False
+07TT,part-209058,209058,exact_published_tapetech_parts_product,209058,TapeTech 6-32 Brass Nut 209058,1,1,False,False

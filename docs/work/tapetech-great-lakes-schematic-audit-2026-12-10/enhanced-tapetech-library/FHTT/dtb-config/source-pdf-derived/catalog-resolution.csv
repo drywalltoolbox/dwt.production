@@ -1,0 +1,4 @@
+﻿model,part_id,source_mpn,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,leader_target_verified,fitment_verified
+FHTT,part-880060,880060,no_exact_tapetech_catalog_match,,,,,False,False
+FHTT,part-883027,883027,no_exact_tapetech_catalog_match,,,,,False,False
+FHTT,part-052016,05-2016,no_exact_tapetech_catalog_match,,,,,False,False

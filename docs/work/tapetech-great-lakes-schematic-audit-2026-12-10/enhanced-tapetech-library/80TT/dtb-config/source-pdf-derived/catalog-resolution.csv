@@ -1,0 +1,3 @@
+﻿model,part_id,source_mpn,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,leader_target_verified,fitment_verified
+80TT,part-80XXTT,80XXTT,no_exact_tapetech_catalog_match,,,,,False,False
+80TT,part-059143,059143,no_exact_tapetech_catalog_match,,,,,False,False

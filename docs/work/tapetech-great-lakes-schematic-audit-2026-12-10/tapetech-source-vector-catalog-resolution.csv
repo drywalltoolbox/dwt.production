@@ -1,0 +1,589 @@
+﻿model,part_id,source_mpn,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,leader_target_verified,fitment_verified
+07TT,part-07TT,07TT,exact_match_not_published_parts,07TT,TapeTech EasyClean® Automatic Taper - Standard,1,0,False,False
+07TT,part-059429,059429,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059333,059333,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-42018,4-2018,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052152,052152,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052149,052149,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052055,052055,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052052,052052,exact_match_not_published_parts,052052,TapeTech Lock 052052,-1,1,False,False
+07TT,part-052080,052080,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052051,052051,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052036,052036,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059328,059328,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059332,059332,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059156,059156,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059018,059018,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050019,050019,exact_published_tapetech_parts_product,050019,TapeTech Disengaging Cam 050019,1,1,False,False
+07TT,part-059020,059020,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050034F,050034F,exact_published_tapetech_parts_product,050034F,TapeTech Disengaging Rod 050034F,1,1,False,False
+07TT,part-050041F,050041F,exact_published_tapetech_parts_product,050041F,Disengaging Rod Bearing,1,1,False,False
+07TT,part-050599,050599,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050017,050017,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059102,059102,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059037,059037,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059038,059038,exact_published_tapetech_parts_product,059038,TapeTech #4 Med Spring Lockwasher 59038,1,1,False,False
+07TT,part-059264,059264,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059040,059040,exact_published_tapetech_parts_product,059040,TapeTech Buna O-Ring 59040,1,1,False,False
+07TT,part-050145,050145,exact_published_tapetech_parts_product,050145,TapeTech Creaser Chain 050145,1,1,False,False
+07TT,part-059230,059230,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059329,059329,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050229,050229,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050212F,050212F,exact_published_tapetech_parts_product,050212F,TapeTech Lock Block 050212F,1,1,False,False
+07TT,part-059225,059225,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052226,052226,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-054219,054219,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050418,050418,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050413,050413,exact_published_tapetech_parts_product,050413,TapeTech Control Tube Wheel 050413,1,1,False,False
+07TT,part-059426,059426,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050412,050412,exact_published_tapetech_parts_product,050412,TapeTech Wheel Keeper Wireform 050412,1,1,False,False
+07TT,part-050410B,050410B,exact_published_tapetech_parts_product,050410B,"TapeTech Control Tube Flange, Black 050410B",1,1,False,False
+07TT,part-054209F,054209F,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052407B,052407B,exact_published_tapetech_parts_product,052407B,Keeper Tube Cradle,1,1,False,False
+07TT,part-052409,052409,exact_published_tapetech_parts_product,052409,Keeper Wireform,1,1,False,False
+07TT,part-709034,709034,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052408,052408,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050244,050244,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052404B,052404B,exact_published_tapetech_parts_product,052404B,TapeTech Keeper Yoke 052404B,1,1,False,False
+07TT,part-050405B,050405B,exact_published_tapetech_parts_product,050405B,"TapeTech Keeper Axle, Black 050405B",1,1,False,False
+07TT,part-889009,889009,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052400B,052400B,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059323,059323,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050402B,050402B,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059238,059238,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050249,050249,exact_published_tapetech_parts_product,050249,TapeTech Creaser Connector 050249,1,1,False,False
+07TT,part-052403,052403,exact_published_tapetech_parts_product,052403,TapeTech Plunger Stop Locking Strap,1,1,False,False
+07TT,part-052401B,052401B,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050205,050205,exact_published_tapetech_parts_product,050205,TapeTech Hex Head Cup Bolt 050205,1,1,False,False
+07TT,part-050200,050200,exact_published_tapetech_parts_product,050200,TapeTech Plastic Plunger 050200,1,1,False,False
+07TT,part-050203,050203,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-050204,050204,exact_published_tapetech_parts_product,050204,TapeTech Plunger Cup Washer 050204,1,1,False,False
+07TT,part-059201,059201,exact_published_tapetech_parts_product,059201,TapeTech 1/4-20 Hex Castle Nut 59201,1,1,False,False
+07TT,part-059206,059206,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059143,059143,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-051243,051243,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-709043,709043,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-809006,809006,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-054245F,054245F,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052415A,052415A,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059330,059330,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059057,059057,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052221,052221,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-059331,059331,no_exact_tapetech_catalog_match,,,,,False,False
+07TT,part-052214,052214,exact_published_tapetech_parts_product,052214,WHEEL ENCLOSURE,1,1,False,False
+07TT,part-209058,209058,exact_published_tapetech_parts_product,209058,TapeTech 6-32 Brass Nut 209058,1,1,False,False
+07TT-C,part-07TTC,07TT-C,exact_match_not_published_parts,07TT-C,TapeTech EasyClean® Automatic Taper - Carbon Fiber,1,0,False,False
+07TT-C,part-059429,059429,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059333,059333,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-JAN2019,Jan-2019,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-052152,052152,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-052149,052149,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-359005,359005,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-052055,052055,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-052052,052052,exact_match_not_published_parts,052052,TapeTech Lock 052052,-1,1,False,False
+07TT-C,part-052080,052080,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-052051,052051,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-052036,052036,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059328,059328,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059332,059332,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059156,059156,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059018,059018,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-050019,050019,exact_published_tapetech_parts_product,050019,TapeTech Disengaging Cam 050019,1,1,False,False
+07TT-C,part-059020,059020,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-050034F,050034F,exact_published_tapetech_parts_product,050034F,TapeTech Disengaging Rod 050034F,1,1,False,False
+07TT-C,part-050041F,050041F,exact_published_tapetech_parts_product,050041F,Disengaging Rod Bearing,1,1,False,False
+07TT-C,part-050599,050599,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-050017,050017,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059102,059102,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059037,059037,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059038,059038,exact_published_tapetech_parts_product,059038,TapeTech #4 Med Spring Lockwasher 59038,1,1,False,False
+07TT-C,part-059264,059264,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059040,059040,exact_published_tapetech_parts_product,059040,TapeTech Buna O-Ring 59040,1,1,False,False
+07TT-C,part-054116F,054116F,exact_published_tapetech_parts_product,054116F,TapeTech Drive Dog 054116F,1,1,False,False
+07TT-C,part-050145,050145,exact_published_tapetech_parts_product,050145,TapeTech Creaser Chain 050145,1,1,False,False
+07TT-C,part-059230,059230,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059329,059329,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-050229,050229,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-050212F,050212F,exact_published_tapetech_parts_product,050212F,TapeTech Lock Block 050212F,1,1,False,False
+07TT-C,part-059225,059225,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-052226,052226,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-054219,054219,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-050418,050418,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-050413,050413,exact_published_tapetech_parts_product,050413,TapeTech Control Tube Wheel 050413,1,1,False,False
+07TT-C,part-059426,059426,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-050412,050412,exact_published_tapetech_parts_product,050412,TapeTech Wheel Keeper Wireform 050412,1,1,False,False
+07TT-C,part-050410B,050410B,exact_published_tapetech_parts_product,050410B,"TapeTech Control Tube Flange, Black 050410B",1,1,False,False
+07TT-C,part-054209F,054209F,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-052407B,052407B,exact_published_tapetech_parts_product,052407B,Keeper Tube Cradle,1,1,False,False
+07TT-C,part-052409,052409,exact_published_tapetech_parts_product,052409,Keeper Wireform,1,1,False,False
+07TT-C,part-709034,709034,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-052408,052408,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-050244,050244,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-052404B,052404B,exact_published_tapetech_parts_product,052404B,TapeTech Keeper Yoke 052404B,1,1,False,False
+07TT-C,part-050405B,050405B,exact_published_tapetech_parts_product,050405B,"TapeTech Keeper Axle, Black 050405B",1,1,False,False
+07TT-C,part-889009,889009,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-052400B,052400B,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059323,059323,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-050402B,050402B,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059238,059238,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-050249,050249,exact_published_tapetech_parts_product,050249,TapeTech Creaser Connector 050249,1,1,False,False
+07TT-C,part-052403,052403,exact_published_tapetech_parts_product,052403,TapeTech Plunger Stop Locking Strap,1,1,False,False
+07TT-C,part-052401B,052401B,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-050205,050205,exact_published_tapetech_parts_product,050205,TapeTech Hex Head Cup Bolt 050205,1,1,False,False
+07TT-C,part-050200,050200,exact_published_tapetech_parts_product,050200,TapeTech Plastic Plunger 050200,1,1,False,False
+07TT-C,part-050203,050203,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-050204,050204,exact_published_tapetech_parts_product,050204,TapeTech Plunger Cup Washer 050204,1,1,False,False
+07TT-C,part-059201,059201,exact_published_tapetech_parts_product,059201,TapeTech 1/4-20 Hex Castle Nut 59201,1,1,False,False
+07TT-C,part-059206,059206,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059143,059143,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-051243,051243,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-709043,709043,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-809006,809006,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-054245F,054245F,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-051415,051415,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059330,059330,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059057,059057,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-052221,052221,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059331,059331,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-509010,509010,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-052214,052214,exact_published_tapetech_parts_product,052214,WHEEL ENCLOSURE,1,1,False,False
+07TT-C,part-209058,209058,exact_published_tapetech_parts_product,209058,TapeTech 6-32 Brass Nut 209058,1,1,False,False
+07TT-C,part-051252,051252,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-056100F,056100F,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-051251,051251,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-051250,051250,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059164,059164,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-059015,059015,no_exact_tapetech_catalog_match,,,,,False,False
+07TT-C,part-051248,051248,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-350008,350008,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-551005,551005,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-809011,809011,exact_published_tapetech_parts_product,809011,TapeTech Dog Point Thumb Screw 809011,1,1,False,False
+08TT,part-502006,502006,exact_published_tapetech_parts_product,502006,TapeTech Pivot Bearing 502006,1,1,False,False
+08TT,part-059051,059051,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-350034,350034,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-559017,559017,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-502005F,502005F,exact_published_tapetech_parts_product,502005F,TapeTech Pivot 502005F,1,1,False,False
+08TT,part-502007,502007,exact_published_tapetech_parts_product,502007,TapeTech 5L7D-Type 4 Nyliner Bearing 502007,1,1,False,False
+08TT,part-050064,050064,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-354003F,354003F,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-059084,059084,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-609021,609021,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-609020,609020,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-502034,502034,exact_published_tapetech_parts_product,502034,Latch for Corner Box,1,1,False,False
+08TT,part-609018,609018,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-059225,059225,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-356001G,356001G,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-509010,509010,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-609012,609012,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-506009,506009,exact_published_tapetech_parts_product,506009,TapeTech Cone Assembly 506009,1,1,False,False
+08TT,part-059156,059156,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-059012,059012,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-359005,359005,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-509008,509008,exact_published_tapetech_parts_product,509008,TapeTech 10-32 X 1/2 Binder Head Slot Screw 509008,1,1,False,False
+08TT,part-350033F,350033F,exact_published_tapetech_parts_product,350033F,TapeTech Seal Holder 350033F,1,1,False,False
+08TT,part-502019,502019,no_exact_tapetech_catalog_match,,,,,False,False
+08TT,part-059061F,059061F,exact_published_tapetech_parts_product,059061F,TapeTech Valve Spring 059061F,1,1,False,False
+08TT,part-059060,059060,exact_published_tapetech_parts_product,059060,TapeTech 3-48 Nylock Stop Nut 059060,1,1,False,False
+08TT,part-352002F,352002F,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-059107,059107,exact_published_tapetech_parts_product,059107,TapeTech 6-32 X 1/4 TapeTech Flat Head Screw 059107,1,1,False,False
+14TT,part-140019,140019,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149023,149023,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-499025,499025,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140004,140004,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140002C,140002C,exact_published_tapetech_parts_product,140002C,TapeTech MudRunner Main Tube 140002C,1,1,False,False
+14TT,part-149028,149028,exact_published_tapetech_parts_product,149028,TapeTech MudRunner #6 Nylon Bushing 149028,1,1,False,False
+14TT,part-140009G,140009G,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140013,140013,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140018,140018,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149025,149025,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140014,140014,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140005,140005,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149031,149031,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149024,149024,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140012,140012,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140007,140007,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149029,149029,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-129061,129061,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149021,149021,exact_published_tapetech_parts_product,149021,TapeTech MudRunner Round Lip U-Cup 149021,1,1,False,False
+14TT,part-142016,142016,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-059156,059156,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149022,149022,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149034,149034,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149035,149035,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140010,140010,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140003,140003,exact_published_tapetech_parts_product,140003,TapeTech MudRunner Tube Cap 140003,1,1,False,False
+14TT,part-149032,149032,exact_published_tapetech_parts_product,149032,TapeTech MudRunner Large O-Ring 149032,1,1,False,False
+14TT,part-142001,142001,exact_published_tapetech_parts_product,142001,TapeTech MudRunner Tube 142001,1,1,False,False
+14TT,part-145011,145011,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140039,140039,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140038,140038,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149037,149037,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-059230,059230,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-050212F,050212F,exact_published_tapetech_parts_product,050212F,TapeTech Lock Block 050212F,1,1,False,False
+14TT,part-210059,210059,exact_published_tapetech_parts_product,210059,TapeTech Shoulder Screw 210059,1,1,False,False
+14TT,part-140008,140008,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140015,140015,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140017,140017,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-499023,499023,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-140006,140006,no_exact_tapetech_catalog_match,,,,,False,False
+14TT,part-149020,149020,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-152006,152006,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-159023,159023,exact_published_tapetech_parts_product,159023,TapeTech Nylon Washer 159023,1,1,False,False
+15TTE,part-151011,151011,exact_published_tapetech_parts_product,151011,TapeTech Inner Roller 151011,1,1,False,False
+15TTE,part-159010,159010,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-150004F,150004F,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-059143,059143,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-150003F,150003F,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-150009,150009,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-154007,154007,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-152025,152025,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-151005,151005,exact_published_tapetech_parts_product,151005,TapeTech Roller 151005,1,1,False,False
+15TTE,part-156001F,156001F,no_exact_tapetech_catalog_match,,,,,False,False
+15TTE,part-159026,159026,exact_published_tapetech_parts_product,159026,TapeTech Special Nut 159026,1,1,False,False
+15TTE,part-159027,159027,exact_published_tapetech_parts_product,159027,TapeTech Special Washer 159027,1,1,False,False
+40TT,part-40TT,40TT,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-059091,059091,exact_published_tapetech_parts_product,059091,TapeTech 6-32 X 1/2 Fillister Hd Screw 059091,1,1,False,False
+42TT,part-402002F,402002F,exact_published_tapetech_parts_product,402002F,TapeTech Spring Retainer Stop 402002F,1,1,False,False
+42TT,part-409010,409010,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-402012,402012,exact_published_tapetech_parts_product,402012,"TapeTech 3"" CF Ball Retainer 402012",1,1,False,False
+42TT,part-480017F,480017F,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-426001,426001,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-480002F,480002F,exact_published_tapetech_parts_product,480002F,TapeTech Wear Pad 480002F,1,1,False,False
+42TT,part-489013,489013,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-420015,420015,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-480230,480230,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-480021,480021,exact_published_tapetech_parts_product,480021,TapeTech Blade Tension Spring 480021,1,1,False,False
+42TT,part-402006,402006,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-359005,359005,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-059084,059084,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-420016,420016,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-420009,420009,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-409011,409011,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-484014F,484014F,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-402019,402019,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-059037,059037,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-489022,489022,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-42TT,42TT,exact_match_not_published_parts,42TT,"TapeTech Corner Finisher - 2.5""",1,0,False,False
+45TT,part-45TT,45TT,no_exact_tapetech_catalog_match,,,,,False,False
+48TT,part-48TT,48TT,exact_match_not_published_parts,48TT,"TapeTech Corner Finisher - 3"" EasyRoll® Adjustable",1,0,False,False
+48TT,part-359005,359005,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-059091,059091,exact_published_tapetech_parts_product,059091,TapeTech 6-32 X 1/2 Fillister Hd Screw 059091,1,1,False,False
+48XTT,part-402002F,402002F,exact_published_tapetech_parts_product,402002F,TapeTech Spring Retainer Stop 402002F,1,1,False,False
+48XTT,part-409010,409010,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-402012,402012,exact_published_tapetech_parts_product,402012,"TapeTech 3"" CF Ball Retainer 402012",1,1,False,False
+48XTT,part-480017F,480017F,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-486201,486201,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480002F,480002F,exact_published_tapetech_parts_product,480002F,TapeTech Wear Pad 480002F,1,1,False,False
+48XTT,part-489013,489013,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480215,480215,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480221,480221,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480005,480005,exact_published_tapetech_parts_product,480005,TapeTech Blade Tension Spring 480005,1,1,False,False
+48XTT,part-402006,402006,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-359005,359005,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480007F,480007F,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-489020,489020,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480008F,480008F,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-059084,059084,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480216,480216,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480209,480209,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-409011,409011,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-484014F,484014F,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480026,480026,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480027,480027,exact_published_tapetech_parts_product,480027,TapeTech Wheel Bushing 480027,1,1,False,False
+48XTT,part-489023,489023,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-489029,489029,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-489028,489028,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-402019,402019,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-059037,059037,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-489022,489022,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-480230,480230,no_exact_tapetech_catalog_match,,,,,False,False
+48XTT,part-48XTT,48XTT,exact_match_not_published_parts,48XTT,"TapeTech Corner Finisher - 3.5"" EasyRoll® Adjustable",1,0,False,False
+76TT,part-706020F,706020F,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709024,709024,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709023,709023,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-726018,726018,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-729051,729051,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709052,709052,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-700005,700005,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-700004F,700004F,exact_published_tapetech_parts_product,700004F,TapeTech Gland 700004F,1,1,False,False
+76TT,part-700029,700029,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-724065,724065,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-700015F,700015F,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-700036,700036,exact_published_tapetech_parts_product,700036,TapeTech 5/16-24 X 1-7/16 Stud 700036,1,1,False,False
+76TT,part-700037,700037,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-729071,729071,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-729064,729064,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709007,709007,exact_published_tapetech_parts_product,709007,TapeTech 5/16-24 Hex Nut 709007,1,1,False,False
+76TT,part-729072,729072,exact_published_tapetech_parts_product,729072,TapeTech Head O-Ring 729072,1,1,False,False
+76TT,part-700002F,700002F,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-700010F,700010F,exact_published_tapetech_parts_product,700010F,TapeTech Valve Disc 700010F,1,1,False,False
+76TT,part-700045,700045,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-720009,720009,exact_published_tapetech_parts_product,720009,Piston Cup,1,1,False,False
+76TT,part-700008,700008,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709046,709046,exact_published_tapetech_parts_product,709046,Lock Clip,1,1,False,False
+76TT,part-709027,709027,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-209030,209030,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709056,709056,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-722070,722070,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-722011,722011,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709012,709012,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709055,709055,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-722003G,722003G,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-729063,729063,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-724061F,724061F,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-722001,722001,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-709006,709006,no_exact_tapetech_catalog_match,,,,,False,False
+76TT,part-76TT,76TT,exact_match_not_published_parts,76TT,TapeTech EasyClean® Pump - Standard,1,0,False,False
+80TT,part-80XXTT,80XXTT,no_exact_tapetech_catalog_match,,,,,False,False
+80TT,part-059143,059143,no_exact_tapetech_catalog_match,,,,,False,False
+81TT,part-81XXTT,81XXTT,no_exact_tapetech_catalog_match,,,,,False,False
+81TT,part-059143,059143,no_exact_tapetech_catalog_match,,,,,False,False
+85TT,part-856003F,856003F,no_exact_tapetech_catalog_match,,,,,False,False
+85TT,part-859016,859016,exact_match_not_published_parts,859016,"Round Vinyl Black Cap, .315- ID, 2"" DP",-1,1,False,False
+85TT,part-709034,709034,no_exact_tapetech_catalog_match,,,,,False,False
+85TT,part-861014,861014,exact_published_tapetech_parts_product,861014,TapeTech Gooseneck Spacer 861014,1,1,False,False
+88TTE,part-219080,219080,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-191007,191007,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-880038,880038,exact_published_tapetech_parts_product,880038,TapeTech Connecting Rod 880038,1,1,False,False
+88TTE,part-889027,889027,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-882002,882002,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-882001G,882001G,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-880042,880042,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-889035,889035,exact_published_tapetech_parts_product,889035,TapeTech 6-32 X 1/4 Pan Head Screw 889035,1,1,False,False
+88TTE,part-191006,191006,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-811018,811018,exact_published_tapetech_parts_product,811018,TapeTech Connector Plate 811018,1,1,False,False
+88TTE,part-190002,190002,exact_published_tapetech_parts_product,190002,TapeTech Xtender Block 190002,1,1,False,False
+88TTE,part-196003,196003,exact_published_tapetech_parts_product,196003,TapeTech Xtender Hinge Assembly 196003,1,1,False,False
+88TTE,part-882039,882039,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-880028,880028,exact_published_tapetech_parts_product,880028,TapeTech Compression Spring 880028,1,1,False,False
+88TTE,part-059127,059127,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-199010,199010,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-199011,199011,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-889062,889062,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-880006F,880006F,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-059018,059018,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-191001,191001,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-499023,499023,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-889057,889057,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-059037,059037,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-883011,883011,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-880053,880053,exact_published_tapetech_parts_product,880053,TapeTech Lock Block 880053,1,1,False,False
+88TTE,part-883003,883003,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-882013,882013,exact_published_tapetech_parts_product,882013,TapeTech Locking Pin 882013,1,1,False,False
+88TTE,part-883014,883014,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-889017,889017,exact_published_tapetech_parts_product,889017,TapeTech Conical Spring 889017,1,1,False,False
+88TTE,part-190036,190036,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-889055,889055,exact_published_tapetech_parts_product,889055,TapeTech Nylon Spacer 889055,1,1,False,False
+88TTE,part-190033,190033,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-190034,190034,exact_published_tapetech_parts_product,190034,TapeTech Xtender Coupler 190034,1,1,False,False
+88TTE,part-882016,882016,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-889015,889015,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-880004,880004,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-881005,881005,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-889016,889016,no_exact_tapetech_catalog_match,,,,,False,False
+88TTE,part-819038,819038,exact_published_tapetech_parts_product,819038,TapeTech Grip Adjuster Spring 819038,1,1,False,False
+90TT,part-709034,709034,no_exact_tapetech_catalog_match,,,,,False,False
+90TT,part-722039B,722039B,no_exact_tapetech_catalog_match,,,,,False,False
+90TT,part-709043,709043,no_exact_tapetech_catalog_match,,,,,False,False
+90TT,part-704040,704040,exact_published_tapetech_parts_product,704040,TapeTech Filler Tube Assembly 704040,1,1,False,False
+90TT,part-700042,700042,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-500028,500028,exact_published_tapetech_parts_product,500028,"TapeTech 7"" Angle Box Wiper 500028",1,1,False,False
+CA07TT,part-551005,551005,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-809011,809011,exact_published_tapetech_parts_product,809011,TapeTech Dog Point Thumb Screw 809011,1,1,False,False
+CA07TT,part-502006,502006,exact_published_tapetech_parts_product,502006,TapeTech Pivot Bearing 502006,1,1,False,False
+CA07TT,part-059051,059051,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-500018,500018,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-559017,559017,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-502005F,502005F,exact_published_tapetech_parts_product,502005F,TapeTech Pivot 502005F,1,1,False,False
+CA07TT,part-502007,502007,exact_published_tapetech_parts_product,502007,TapeTech 5L7D-Type 4 Nyliner Bearing 502007,1,1,False,False
+CA07TT,part-050064,050064,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-354003F,354003F,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-059084,059084,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-609021,609021,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-609020,609020,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-502034,502034,exact_published_tapetech_parts_product,502034,Latch for Corner Box,1,1,False,False
+CA07TT,part-609018,609018,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-059225,059225,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-506001G,506001G,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-509010,509010,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-609012,609012,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-506009,506009,exact_published_tapetech_parts_product,506009,TapeTech Cone Assembly 506009,1,1,False,False
+CA07TT,part-059156,059156,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-059012,059012,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-359005,359005,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-509008,509008,exact_published_tapetech_parts_product,509008,TapeTech 10-32 X 1/2 Binder Head Slot Screw 509008,1,1,False,False
+CA07TT,part-500003F,500003F,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-502019,502019,no_exact_tapetech_catalog_match,,,,,False,False
+CA07TT,part-059061F,059061F,exact_published_tapetech_parts_product,059061F,TapeTech Valve Spring 059061F,1,1,False,False
+CA07TT,part-059060,059060,exact_published_tapetech_parts_product,059060,TapeTech 3-48 Nylock Stop Nut 059060,1,1,False,False
+CA07TT,part-352002F,352002F,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-210073,210073,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-179009,179009,exact_published_tapetech_parts_product,179009,"TapeTech Nyliner, 5L10-FK 179009",1,1,False,False
+EZ07TT,part-213051,213051,exact_published_tapetech_parts_product,213051,TapeTech Side Guide Box Wheel 213051,1,1,False,False
+EZ07TT,part-219067,219067,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-209042,209042,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-205045G,205045G,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-202036,202036,exact_published_tapetech_parts_product,202036,TapeTech Shoulder Screw 202036,1,1,False,False
+EZ07TT,part-809006,809006,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-209047,209047,exact_published_tapetech_parts_product,209047,TapeTech Nyliner Bearing 209047,1,1,False,False
+EZ07TT,part-059225,059225,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-209049,209049,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-209041,209041,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-059018,059018,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-202044F,202044F,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-339073,339073,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-209030,209030,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-202028,202028,exact_published_tapetech_parts_product,202028,TapeTech Threaded Washer 202028,1,1,False,False
+EZ07TT,part-202020,202020,exact_published_tapetech_parts_product,202020,TapeTech Spring Anchor 202020,1,1,False,False
+EZ07TT,part-209046,209046,exact_published_tapetech_parts_product,209046,TapeTech Flat Box Washer 209046,1,1,False,False
+EZ07TT,part-209017,209017,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-210059,210059,exact_published_tapetech_parts_product,210059,TapeTech Shoulder Screw 210059,1,1,False,False
+EZ07TT,part-219064,219064,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-489023,489023,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-251023G,251023G,exact_published_tapetech_parts_product,251023G,TapeTech Left Side Plate 251023G,1,1,False,False
+EZ07TT,part-209006,209006,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-251025G,251025G,exact_published_tapetech_parts_product,251025G,TapeTech Right Side Plate 251025G,1,1,False,False
+EZ07TT,part-202022,202022,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-209039,209039,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-059015,059015,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-209050,209050,exact_published_tapetech_parts_product,209050,TapeTech 4-40 X 7/16 Flat Head Slotted Screw 209050,1,1,False,False
+EZ07TT,part-205033G,205033G,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-200026F,200026F,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-200009,200009,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-209048,209048,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-209012,209012,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-204005,204005,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-209058,209058,exact_published_tapetech_parts_product,209058,TapeTech 6-32 Brass Nut 209058,1,1,False,False
+EZ07TT,part-203010,203010,exact_published_tapetech_parts_product,203010,"TapeTech 7"" & 10"" Crown Spring 203010",1,1,False,False
+EZ07TT,part-206003,206003,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-202021,202021,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-206027G,206027G,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-210058F,210058F,exact_published_tapetech_parts_product,210058F,TapeTech Latch 210058F,1,1,False,False
+EZ07TT,part-202007,202007,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-209016,209016,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-200001,200001,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-204002,204002,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-200040F,200040F,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-201032G,201032G,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-059012,059012,no_exact_tapetech_catalog_match,,,,,False,False
+EZ07TT,part-609012,609012,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-255045G,255045G,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-202036,202036,exact_published_tapetech_parts_product,202036,TapeTech Shoulder Screw 202036,1,1,False,False
+EZ10TT,part-809006,809006,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-209047,209047,exact_published_tapetech_parts_product,209047,TapeTech Nyliner Bearing 209047,1,1,False,False
+EZ10TT,part-209042,209042,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-059225,059225,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-219067,219067,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-213051,213051,exact_published_tapetech_parts_product,213051,TapeTech Side Guide Box Wheel 213051,1,1,False,False
+EZ10TT,part-179009,179009,exact_published_tapetech_parts_product,179009,"TapeTech Nyliner, 5L10-FK 179009",1,1,False,False
+EZ10TT,part-210073,210073,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-209049,209049,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-209041,209041,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-059018,059018,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-202044F,202044F,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-202020,202020,exact_published_tapetech_parts_product,202020,TapeTech Spring Anchor 202020,1,1,False,False
+EZ10TT,part-250026F,250026F,exact_published_tapetech_parts_product,250026F,"TapeTech 10"" Flat Box Wiper 250026F",1,1,False,False
+EZ10TT,part-255033G,255033G,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-256027G,256027G,exact_published_tapetech_parts_product,256027G,"TapeTech 10"" Pressure Plate 256027G",1,1,False,False
+EZ10TT,part-251025G,251025G,exact_published_tapetech_parts_product,251025G,TapeTech Right Side Plate 251025G,1,1,False,False
+EZ10TT,part-209050,209050,exact_published_tapetech_parts_product,209050,TapeTech 4-40 X 7/16 Flat Head Slotted Screw 209050,1,1,False,False
+EZ10TT,part-059015,059015,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-209039,209039,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-202022,202022,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-609012,609012,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-251032G,251032G,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-250040F,250040F,exact_published_tapetech_parts_product,250040F,"10"" Tie Rod",1,1,False,False
+EZ10TT,part-254002,254002,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-250001,250001,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-206003,206003,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-203010,203010,exact_published_tapetech_parts_product,203010,"TapeTech 7"" & 10"" Crown Spring 203010",1,1,False,False
+EZ10TT,part-202007,202007,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-254005,254005,exact_published_tapetech_parts_product,254005,TapeTech Flat Box Clamp Assembly 254005,1,1,False,False
+EZ10TT,part-202021,202021,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-209016,209016,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-209012,209012,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-489023,489023,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-210058F,210058F,exact_published_tapetech_parts_product,210058F,TapeTech Latch 210058F,1,1,False,False
+EZ10TT,part-219064,219064,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-210059,210059,exact_published_tapetech_parts_product,210059,TapeTech Shoulder Screw 210059,1,1,False,False
+EZ10TT,part-059012,059012,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-209017,209017,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-209046,209046,exact_published_tapetech_parts_product,209046,TapeTech Flat Box Washer 209046,1,1,False,False
+EZ10TT,part-339073,339073,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-209030,209030,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-202028,202028,exact_published_tapetech_parts_product,202028,TapeTech Threaded Washer 202028,1,1,False,False
+EZ10TT,part-209048,209048,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-250009,250009,exact_published_tapetech_parts_product,250009,"TapeTech 10"" Flat Box Shim 250009",1,1,False,False
+EZ10TT,part-251023G,251023G,exact_published_tapetech_parts_product,251023G,TapeTech Left Side Plate 251023G,1,1,False,False
+EZ10TT,part-209006,209006,no_exact_tapetech_catalog_match,,,,,False,False
+EZ10TT,part-209058,209058,exact_published_tapetech_parts_product,209058,TapeTech 6-32 Brass Nut 209058,1,1,False,False
+EZ12TT,part-301032G,301032G,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-251025G,251025G,exact_published_tapetech_parts_product,251025G,TapeTech Right Side Plate 251025G,1,1,False,False
+EZ12TT,part-251023G,251023G,exact_published_tapetech_parts_product,251023G,TapeTech Left Side Plate 251023G,1,1,False,False
+EZ12TT,part-305033G,305033G,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-305045G,305045G,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-306027G,306027G,exact_published_tapetech_parts_product,306027G,"TapeTech 12"" Flat Box Pressure Plate 306027G",1,1,False,False
+EZ12TT,part-202044F,202044F,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-304002,304002,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-300001,300001,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-202007,202007,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-206003,206003,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-304005,304005,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-303010,303010,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-300026F,300026F,exact_published_tapetech_parts_product,300026F,"TapeTech 12"" Flat Box Wiper 300026F",1,1,False,False
+EZ12TT,part-209042,209042,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-809006,809006,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-202036,202036,exact_published_tapetech_parts_product,202036,TapeTech Shoulder Screw 202036,1,1,False,False
+EZ12TT,part-219067,219067,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-213051,213051,exact_published_tapetech_parts_product,213051,TapeTech Side Guide Box Wheel 213051,1,1,False,False
+EZ12TT,part-179009,179009,exact_published_tapetech_parts_product,179009,"TapeTech Nyliner, 5L10-FK 179009",1,1,False,False
+EZ12TT,part-210073,210073,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209047,209047,exact_published_tapetech_parts_product,209047,TapeTech Nyliner Bearing 209047,1,1,False,False
+EZ12TT,part-059225,059225,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-300009,300009,exact_published_tapetech_parts_product,300009,"TapeTech 12"" Flat Box Shim 300009",1,1,False,False
+EZ12TT,part-209048,209048,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209049,209049,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209041,209041,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-059018,059018,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209058,209058,exact_published_tapetech_parts_product,209058,TapeTech 6-32 Brass Nut 209058,1,1,False,False
+EZ12TT,part-209017,209017,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209046,209046,exact_published_tapetech_parts_product,209046,TapeTech Flat Box Washer 209046,1,1,False,False
+EZ12TT,part-059012,059012,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-202020,202020,exact_published_tapetech_parts_product,202020,TapeTech Spring Anchor 202020,1,1,False,False
+EZ12TT,part-339073,339073,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209030,209030,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-202028,202028,exact_published_tapetech_parts_product,202028,TapeTech Threaded Washer 202028,1,1,False,False
+EZ12TT,part-209039,209039,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-202022,202022,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209006,209006,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-210058F,210058F,exact_published_tapetech_parts_product,210058F,TapeTech Latch 210058F,1,1,False,False
+EZ12TT,part-210059,210059,exact_published_tapetech_parts_product,210059,TapeTech Shoulder Screw 210059,1,1,False,False
+EZ12TT,part-219064,219064,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-489023,489023,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209050,209050,exact_published_tapetech_parts_product,209050,TapeTech 4-40 X 7/16 Flat Head Slotted Screw 209050,1,1,False,False
+EZ12TT,part-609012,609012,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-300040F,300040F,exact_published_tapetech_parts_product,300040F,"TapeTech 12"" Flat Box 4-40 Tie Rod 300040",1,1,False,False
+EZ12TT,part-059015,059015,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209012,209012,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-209016,209016,no_exact_tapetech_catalog_match,,,,,False,False
+EZ12TT,part-202021,202021,no_exact_tapetech_catalog_match,,,,,False,False
+FHTT,part-880060,880060,no_exact_tapetech_catalog_match,,,,,False,False
+FHTT,part-883027,883027,no_exact_tapetech_catalog_match,,,,,False,False
+FHTT,part-052016,05-2016,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-883005,883005,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-883001G,883001G,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-882039,882039,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-880061,880061,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-883002,883002,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-059619,059619,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-883020,883020,exact_published_tapetech_parts_product,883020,TapeTech Extrusion Insert 883020,1,1,False,False
+XHTT,part-059037,059037,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-880053,880053,exact_published_tapetech_parts_product,880053,TapeTech Lock Block 880053,1,1,False,False
+XHTT,part-889057,889057,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-883003,883003,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-882013,882013,exact_published_tapetech_parts_product,882013,TapeTech Locking Pin 882013,1,1,False,False
+XHTT,part-883014,883014,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-883011,883011,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-889017,889017,exact_published_tapetech_parts_product,889017,TapeTech Conical Spring 889017,1,1,False,False
+XHTT,part-499023,499023,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-052016,05-2016,no_exact_tapetech_catalog_match,,,,,False,False

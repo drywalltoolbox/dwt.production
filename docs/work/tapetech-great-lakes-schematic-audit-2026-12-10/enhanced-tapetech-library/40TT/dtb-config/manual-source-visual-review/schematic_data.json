@@ -1,0 +1,580 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-40tt",
+    "title": "TapeTech 40TT 2-inch Corner Finisher",
+    "description": "Source-faithful isolated review artwork cropped from the original Great Lakes PDF render without redrawing or reshaping the tool. Callout rectangles trace printed labels; parts and quantities are transcribed from the linked legend. Product links and final approval remain incomplete.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/diagram-page-01.webp",
+          "natural_width": 1510,
+          "natural_height": 1830
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "part-059057",
+      "display_id": "059057",
+      "name": "Screw 4-40 x 3/16 Bind Hd. S.S",
+      "sku": "059057",
+      "quantity": 4,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. No exact eligible published TapeTech parts product resolved; product link remains unresolved."
+    },
+    {
+      "part_id": "part-059084",
+      "display_id": "059084",
+      "name": "Setscrew",
+      "sku": "059084",
+      "quantity": 2,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. No exact eligible published TapeTech parts product resolved; product link remains unresolved."
+    },
+    {
+      "part_id": "part-059091",
+      "display_id": "059091",
+      "name": "Screw 6-32 X 1/2 Slotted Fil. Hd., S.S.",
+      "sku": "059091",
+      "quantity": 1,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. Exact published TapeTech parts SKU 059091."
+    },
+    {
+      "part_id": "part-359005",
+      "display_id": "359005",
+      "name": "Screw: 6-32 X 1/4 Bind Hd.",
+      "sku": "359005",
+      "quantity": 2,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. No exact eligible published TapeTech parts product resolved; product link remains unresolved."
+    },
+    {
+      "part_id": "part-400005",
+      "display_id": "400005",
+      "name": "Blade Tension Spring S.S.",
+      "sku": "400005",
+      "quantity": 1,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. No exact eligible published TapeTech parts product resolved; product link remains unresolved."
+    },
+    {
+      "part_id": "part-400009F",
+      "display_id": "400009F",
+      "name": "Blade, Carbide, 2\"",
+      "sku": "400009F",
+      "quantity": 2,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. No exact eligible published TapeTech parts product resolved; product link remains unresolved."
+    },
+    {
+      "part_id": "part-400015",
+      "display_id": "400015",
+      "name": "2\" CF Frame, Left, SST",
+      "sku": "400015",
+      "quantity": 1,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. No exact eligible published TapeTech parts product resolved; product link remains unresolved."
+    },
+    {
+      "part_id": "part-400016",
+      "display_id": "400016",
+      "name": "2\" CF Frame, Right, SST",
+      "sku": "400016",
+      "quantity": 1,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. No exact eligible published TapeTech parts product resolved; product link remains unresolved."
+    },
+    {
+      "part_id": "part-400023F",
+      "display_id": "400023F",
+      "name": "2\" Cf Retainer",
+      "sku": "400023F",
+      "quantity": 1,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. No exact eligible published TapeTech parts product resolved; product link remains unresolved."
+    },
+    {
+      "part_id": "part-402002F",
+      "display_id": "402002F",
+      "name": "4800Spring Retainer",
+      "sku": "402002F",
+      "quantity": 1,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. Exact published TapeTech parts SKU 402002F."
+    },
+    {
+      "part_id": "part-402006",
+      "display_id": "402006",
+      "name": "Insert Socket",
+      "sku": "402006",
+      "quantity": 1,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. No exact eligible published TapeTech parts product resolved; product link remains unresolved."
+    },
+    {
+      "part_id": "part-402017F",
+      "display_id": "402017F",
+      "name": "Center Clip, Short",
+      "sku": "402017F",
+      "quantity": 1,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. Exact published TapeTech parts SKU 402017F."
+    },
+    {
+      "part_id": "part-402019",
+      "display_id": "402019",
+      "name": "Frame Stop",
+      "sku": "402019",
+      "quantity": 2,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. No exact eligible published TapeTech parts product resolved; product link remains unresolved."
+    },
+    {
+      "part_id": "part-404014F",
+      "display_id": "404014F",
+      "name": "Center Clip Assembly",
+      "sku": "404014F",
+      "quantity": 1,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. No exact eligible published TapeTech parts product resolved; product link remains unresolved."
+    },
+    {
+      "part_id": "part-406001",
+      "display_id": "406001",
+      "name": "2\" Cf Head, Universal W/Serial #",
+      "sku": "406001",
+      "quantity": 1,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. No exact eligible published TapeTech parts product resolved; product link remains unresolved."
+    },
+    {
+      "part_id": "part-409011",
+      "display_id": "409011",
+      "name": "Skid",
+      "sku": "409011",
+      "quantity": 2,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. No exact eligible published TapeTech parts product resolved; product link remains unresolved."
+    },
+    {
+      "part_id": "part-409013",
+      "display_id": "409013",
+      "name": "Setscrw 4-40 X 1/8   Soc Hd Cup Pt S.S.",
+      "sku": "409013",
+      "quantity": 12,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. No exact eligible published TapeTech parts product resolved; product link remains unresolved."
+    },
+    {
+      "part_id": "part-409021",
+      "display_id": "409021",
+      "name": "Spring, Retainer",
+      "sku": "409021",
+      "quantity": 1,
+      "notes": "Exact printed MPN and quantity transcribed from Great Lakes PDF page 2. No exact eligible published TapeTech parts product resolved; product link remains unresolved."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "callout-40tt-source-p1-001",
+      "part_ref": "part-059091",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 666.0,
+        "y_px": 146.0,
+        "width_px": 170.0,
+        "height_px": 38.0
+      },
+      "normalized": {
+        "x_pct": 44.10596026490066,
+        "y_pct": 7.978142076502732,
+        "width_pct": 11.258278145695364,
+        "height_pct": 2.0765027322404372
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-002",
+      "part_ref": "part-402002F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 602.0,
+        "y_px": 220.0,
+        "width_px": 188.0,
+        "height_px": 36.0
+      },
+      "normalized": {
+        "x_pct": 39.867549668874176,
+        "y_pct": 12.021857923497267,
+        "width_pct": 12.450331125827814,
+        "height_pct": 1.9672131147540985
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-003",
+      "part_ref": "part-409021",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 582.0,
+        "y_px": 337.0,
+        "width_px": 173.0,
+        "height_px": 37.0
+      },
+      "normalized": {
+        "x_pct": 38.54304635761589,
+        "y_pct": 18.415300546448087,
+        "width_pct": 11.456953642384105,
+        "height_pct": 2.021857923497268
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-004",
+      "part_ref": "part-400023F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 578.0,
+        "y_px": 478.0,
+        "width_px": 187.0,
+        "height_px": 37.0
+      },
+      "normalized": {
+        "x_pct": 38.27814569536424,
+        "y_pct": 26.120218579234972,
+        "width_pct": 12.3841059602649,
+        "height_pct": 2.021857923497268
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-005",
+      "part_ref": "part-402017F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 71.0,
+        "y_px": 526.0,
+        "width_px": 240.0,
+        "height_px": 40.0
+      },
+      "normalized": {
+        "x_pct": 4.701986754966887,
+        "y_pct": 28.743169398907103,
+        "width_pct": 15.894039735099339,
+        "height_pct": 2.185792349726776
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-006",
+      "part_ref": "part-406001",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 46.0,
+        "y_px": 718.0,
+        "width_px": 155.0,
+        "height_px": 38.0
+      },
+      "normalized": {
+        "x_pct": 3.0463576158940397,
+        "y_pct": 39.23497267759563,
+        "width_pct": 10.264900662251655,
+        "height_pct": 2.0765027322404372
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-007",
+      "part_ref": "part-400009F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 988.0,
+        "y_px": 528.0,
+        "width_px": 192.0,
+        "height_px": 39.0
+      },
+      "normalized": {
+        "x_pct": 65.43046357615894,
+        "y_pct": 28.852459016393446,
+        "width_pct": 12.71523178807947,
+        "height_pct": 2.1311475409836063
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-008",
+      "part_ref": "part-409011",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1300.0,
+        "y_px": 588.0,
+        "width_px": 126.0,
+        "height_px": 40.0
+      },
+      "normalized": {
+        "x_pct": 86.09271523178808,
+        "y_pct": 32.131147540983605,
+        "width_pct": 8.344370860927153,
+        "height_pct": 2.185792349726776
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-009",
+      "part_ref": "part-400005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 694.0,
+        "y_px": 744.0,
+        "width_px": 186.0,
+        "height_px": 50.0
+      },
+      "normalized": {
+        "x_pct": 45.96026490066225,
+        "y_pct": 40.65573770491803,
+        "width_pct": 12.317880794701987,
+        "height_pct": 2.73224043715847
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-010",
+      "part_ref": "part-409013",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1314.0,
+        "y_px": 744.0,
+        "width_px": 160.0,
+        "height_px": 46.0
+      },
+      "normalized": {
+        "x_pct": 87.01986754966887,
+        "y_pct": 40.65573770491803,
+        "width_pct": 10.596026490066226,
+        "height_pct": 2.5136612021857925
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-011",
+      "part_ref": "part-059084",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 26.0,
+        "y_px": 924.0,
+        "width_px": 174.0,
+        "height_px": 39.0
+      },
+      "normalized": {
+        "x_pct": 1.7218543046357615,
+        "y_pct": 50.49180327868853,
+        "width_pct": 11.52317880794702,
+        "height_pct": 2.1311475409836063
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-012",
+      "part_ref": "part-402019",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1298.0,
+        "y_px": 959.0,
+        "width_px": 177.0,
+        "height_px": 41.0
+      },
+      "normalized": {
+        "x_pct": 85.96026490066225,
+        "y_pct": 52.40437158469945,
+        "width_pct": 11.721854304635762,
+        "height_pct": 2.2404371584699456
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-013",
+      "part_ref": "part-404014F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 30.0,
+        "y_px": 1127.0,
+        "width_px": 182.0,
+        "height_px": 42.0
+      },
+      "normalized": {
+        "x_pct": 1.9867549668874174,
+        "y_pct": 61.58469945355192,
+        "width_pct": 12.05298013245033,
+        "height_pct": 2.2950819672131146
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-014",
+      "part_ref": "part-059057",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1314.0,
+        "y_px": 1150.0,
+        "width_px": 186.0,
+        "height_px": 42.0
+      },
+      "normalized": {
+        "x_pct": 87.01986754966887,
+        "y_pct": 62.841530054644814,
+        "width_pct": 12.317880794701987,
+        "height_pct": 2.2950819672131146
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-015",
+      "part_ref": "part-400015",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1224.0,
+        "y_px": 1217.0,
+        "width_px": 176.0,
+        "height_px": 43.0
+      },
+      "normalized": {
+        "x_pct": 81.05960264900662,
+        "y_pct": 66.50273224043715,
+        "width_pct": 11.655629139072849,
+        "height_pct": 2.349726775956284
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-016",
+      "part_ref": "part-359005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 807.0,
+        "y_px": 1237.0,
+        "width_px": 205.0,
+        "height_px": 43.0
+      },
+      "normalized": {
+        "x_pct": 53.443708609271525,
+        "y_pct": 67.59562841530055,
+        "width_pct": 13.57615894039735,
+        "height_pct": 2.349726775956284
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-017",
+      "part_ref": "part-402006",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 660.0,
+        "y_px": 1304.0,
+        "width_px": 160.0,
+        "height_px": 44.0
+      },
+      "normalized": {
+        "x_pct": 43.70860927152318,
+        "y_pct": 71.25683060109289,
+        "width_pct": 10.596026490066226,
+        "height_pct": 2.4043715846994536
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-018",
+      "part_ref": "part-400009F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 250.0,
+        "y_px": 1344.0,
+        "width_px": 230.0,
+        "height_px": 41.0
+      },
+      "normalized": {
+        "x_pct": 16.55629139072848,
+        "y_pct": 73.44262295081967,
+        "width_pct": 15.2317880794702,
+        "height_pct": 2.2404371584699456
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-019",
+      "part_ref": "part-409011",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 250.0,
+        "y_px": 1493.0,
+        "width_px": 155.0,
+        "height_px": 42.0
+      },
+      "normalized": {
+        "x_pct": 16.55629139072848,
+        "y_pct": 81.5846994535519,
+        "width_pct": 10.264900662251655,
+        "height_pct": 2.2950819672131146
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-020",
+      "part_ref": "part-409013",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 758.0,
+        "y_px": 1482.0,
+        "width_px": 142.0,
+        "height_px": 43.0
+      },
+      "normalized": {
+        "x_pct": 50.198675496688736,
+        "y_pct": 80.98360655737706,
+        "width_pct": 9.403973509933774,
+        "height_pct": 2.349726775956284
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-021",
+      "part_ref": "part-402019",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 712.0,
+        "y_px": 1576.0,
+        "width_px": 183.0,
+        "height_px": 42.0
+      },
+      "normalized": {
+        "x_pct": 47.152317880794705,
+        "y_pct": 86.12021857923497,
+        "width_pct": 12.119205298013245,
+        "height_pct": 2.2950819672131146
+      }
+    },
+    {
+      "hotspot_id": "callout-40tt-source-p1-022",
+      "part_ref": "part-400016",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 710.0,
+        "y_px": 1681.0,
+        "width_px": 155.0,
+        "height_px": 42.0
+      },
+      "normalized": {
+        "x_pct": 47.019867549668874,
+        "y_pct": 91.85792349726776,
+        "width_pct": 10.264900662251655,
+        "height_pct": 2.2950819672131146
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "model": "48XTT",
+  "canonical_record_id": "tapetech-48xtt",
+  "source_zip": "48XTT\\48XTT-rebuilt-schematic-review-package.zip",
+  "source_zip_sha256": "40d71795ae4d21423b9c98579c8f28584ad4282236858742b4169e15b06d6efd",
+  "package_json": "manifest.json",
+  "package_json_sha256": "b4b438bffb2cae7ada894355d99292ef556e41a38f1056e50d65605001a6d4c8",
+  "package_image": "48XTT-revised-review-draft.png",
+  "package_image_sha256": "e176a4bc66c7a6f9798073827fea30231c21adb94d5ecb7b5ca9d4e1947be46f",
+  "declared_image_sha256": "e176a4bc66c7a6f9798073827fea30231c21adb94d5ecb7b5ca9d4e1947be46f",
+  "image_hash_matches_manifest": true,
+  "image_dimensions_px": [
+    1557,
+    1010
+  ],
+  "declared_image_dimensions_px": [
+    1557,
+    1010
+  ],
+  "source_occurrences": 31,
+  "emitted_hotspots": 31,
+  "unresolved": [],
+  "schema_valid": true,
+  "schema_errors": [],
+  "package_approval": {
+    "user_approved_image": true,
+    "technical_status": "review_draft",
+    "approved_at": null
+  },
+  "independent_approval_verified": false,
+  "production_mutation": false,
+  "disposition": "isolated review candidate only; source/package QA and exact legend/catalog reconciliation required"
+}

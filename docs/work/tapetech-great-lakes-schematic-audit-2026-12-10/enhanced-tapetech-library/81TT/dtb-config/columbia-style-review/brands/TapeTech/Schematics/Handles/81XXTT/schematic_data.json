@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-81xxtt",
+    "title": "TapeTech 81TT Great Lakes source schematic",
+    "description": "Corrected source-vector review draft. Extraction false positives matching the drawing/model identity or generic parts-list headings were removed with their hotspots. Original source and extraction evidence are preserved; omitted callouts require source-led remapping before production.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-01.webp",
+          "natural_width": 3300,
+          "natural_height": 2550
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "part-059143",
+      "display_id": "059143",
+      "name": "Cotter Pin 1/16 X 1/2 SST.",
+      "sku": "059143",
+      "quantity": 1,
+      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "callout-81TT-p1-0002",
+      "part_ref": "part-059143",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 682.2582880655925,
+        "y_px": 1211.3263448079429,
+        "width_px": 38.13336690266927,
+        "height_px": 90.350341796875
+      },
+      "normalized": {
+        "x_pct": 20.674493577745228,
+        "y_pct": 47.50299391403697,
+        "width_pct": 1.1555565728081598,
+        "height_pct": 3.5431506587009802
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

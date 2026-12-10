@@ -1,0 +1,29 @@
+{
+  "model": "42TT",
+  "canonical_record_id": "tapetech-42tt",
+  "source_pdf": "great-lakes-source-pdfs\\42TT__42TT 2.5 Corner Finisher.pdf",
+  "source_pdf_sha256": "03ec8fa9263b270bbe32bf24d8ed39714775c793930a9db34e1a8e4df49c6241",
+  "diagram_source_pages": [
+    1
+  ],
+  "linked_legend_pages": [
+    2
+  ],
+  "identity_source": "linked_parts_legend_exact_text",
+  "legend_part_identities": 24,
+  "source_part_identity_count": 24,
+  "source_vector_hotspot_rectangles": 24,
+  "review_package_occurrences": 23,
+  "review_package_unique_mpns": 21,
+  "review_mpns_with_source_vector_rectangles": 21,
+  "review_mpns_without_source_vector_rectangles": 0,
+  "uncovered_review_mpns": [],
+  "schema_valid": true,
+  "schema_errors": [],
+  "leader_geometry_verified": false,
+  "catalog_links_verified": false,
+  "production_approved": false,
+  "production_mutations": 0,
+  "draft_path": "42TT\\dtb-config\\source-pdf-derived\\schematic_data.json",
+  "disposition": "partial source-derived review draft; label rectangles map selectable PDF MPN text to the same printed identity. Schema validity does not establish complete callout coverage; leader-to-component identity, exact catalog resolution, and fitment remain unverified"
+}

@@ -1,0 +1,29 @@
+{
+  "model": "80TT",
+  "canonical_record_id": "tapetech-80xxtt",
+  "source_pdf": "great-lakes-source-pdfs\\80TT__80TT Flat Box Handle.pdf",
+  "source_pdf_sha256": "b75dc1ddfb7b4f84e7126f1b0ddcefd71bd445ae6d4cbc396fcf3a735d36c94d",
+  "diagram_source_pages": [
+    1
+  ],
+  "linked_legend_pages": [
+    2
+  ],
+  "identity_source": "linked_parts_legend_exact_text",
+  "legend_part_identities": 32,
+  "source_part_identity_count": 32,
+  "source_vector_hotspot_rectangles": 2,
+  "review_package_occurrences": 0,
+  "review_package_unique_mpns": 0,
+  "review_mpns_with_source_vector_rectangles": 0,
+  "review_mpns_without_source_vector_rectangles": 0,
+  "uncovered_review_mpns": [],
+  "schema_valid": true,
+  "schema_errors": [],
+  "leader_geometry_verified": false,
+  "catalog_links_verified": false,
+  "production_approved": false,
+  "production_mutations": 0,
+  "draft_path": "80TT\\dtb-config\\source-pdf-derived\\schematic_data.json",
+  "disposition": "partial source-derived review draft; label rectangles map selectable PDF MPN text to the same printed identity. Schema validity does not establish complete callout coverage; leader-to-component identity, exact catalog resolution, and fitment remain unverified"
+}

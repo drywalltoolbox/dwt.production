@@ -1,0 +1,18 @@
+{
+  "source_derived_part_rows": 588,
+  "unique_source_mpns": 356,
+  "resolution_counts_by_part_occurrence": {
+    "exact_match_not_published_parts": 9,
+    "no_exact_tapetech_catalog_match": 414,
+    "exact_published_tapetech_parts_product": 165
+  },
+  "resolution_counts_by_unique_mpn": {
+    "exact_match_not_published_parts": 8,
+    "no_exact_tapetech_catalog_match": 251,
+    "exact_published_tapetech_parts_product": 97
+  },
+  "draft_sku_fields_updated_to_exact_catalog_sku": 0,
+  "runtime_or_production_mutations": 0,
+  "resolution_policy": "Exact TapeTech SKU or MPN only; eligible auto-projection requires one unique published product marked as a parts item.",
+  "report": "tapetech-source-vector-catalog-resolution.csv"
+}

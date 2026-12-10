@@ -1,0 +1,33 @@
+{
+  "model": "76TT",
+  "canonical_record_id": "tapetech-76tt",
+  "source_pdf": "76TT__76TT Pump.pdf",
+  "source_pdf_sha256": "51ae7d6a9b227b3082e3d29efa20afaa078d64f0762c9cb6b8055c36c684c573",
+  "source_diagram_webp_sha256": "ba25790e399ca95963b35e269294b47171637d6d3e234f6e94a75946ca1765a3",
+  "linked_legend_page": 2,
+  "candidate_package_mpn": "702070",
+  "visually_verified_source_mpn": "722070",
+  "source_legend_description": "Pump Foot Wireform",
+  "source_legend_quantity": 1,
+  "hotspot_bounds_source_px": [
+    1043.6742,
+    2169.9463,
+    166.24990000000003,
+    61.25
+  ],
+  "source_dimensions_px": [
+    5100,
+    3300
+  ],
+  "visual_review_crop_source_px": [
+    700,
+    1950,
+    1500,
+    2550
+  ],
+  "visual_review_artwork_sha256": "6fa25b97e6d6a3aadf526d956237a379133e047d66ccc1e5ee02459350112608",
+  "catalog_product_link": "none_exact_published_match",
+  "fitment_verified": false,
+  "production_approved": false,
+  "production_mutations": 0
+}

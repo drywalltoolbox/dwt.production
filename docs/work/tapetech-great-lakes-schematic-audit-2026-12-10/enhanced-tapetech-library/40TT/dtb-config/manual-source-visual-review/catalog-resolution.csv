@@ -1,0 +1,19 @@
+﻿model,mpn,part_id,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,fitment_verified
+40TT,059057,part-059057,no_exact_tapetech_catalog_match,,,,,False
+40TT,059084,part-059084,no_exact_tapetech_catalog_match,,,,,False
+40TT,059091,part-059091,exact_published_tapetech_parts_product,059091,TapeTech 6-32 X 1/2 Fillister Hd Screw 059091,1,1,False
+40TT,359005,part-359005,no_exact_tapetech_catalog_match,,,,,False
+40TT,400005,part-400005,no_exact_tapetech_catalog_match,,,,,False
+40TT,400009F,part-400009F,no_exact_tapetech_catalog_match,,,,,False
+40TT,400015,part-400015,no_exact_tapetech_catalog_match,,,,,False
+40TT,400016,part-400016,no_exact_tapetech_catalog_match,,,,,False
+40TT,400023F,part-400023F,no_exact_tapetech_catalog_match,,,,,False
+40TT,402002F,part-402002F,exact_published_tapetech_parts_product,402002F,TapeTech Spring Retainer Stop 402002F,1,1,False
+40TT,402006,part-402006,no_exact_tapetech_catalog_match,,,,,False
+40TT,402017F,part-402017F,exact_published_tapetech_parts_product,402017F,"TapeTech Center Clip, Short 402017F",1,1,False
+40TT,402019,part-402019,no_exact_tapetech_catalog_match,,,,,False
+40TT,404014F,part-404014F,no_exact_tapetech_catalog_match,,,,,False
+40TT,406001,part-406001,no_exact_tapetech_catalog_match,,,,,False
+40TT,409011,part-409011,no_exact_tapetech_catalog_match,,,,,False
+40TT,409013,part-409013,no_exact_tapetech_catalog_match,,,,,False
+40TT,409021,part-409021,no_exact_tapetech_catalog_match,,,,,False

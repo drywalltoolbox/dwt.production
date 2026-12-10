@@ -1,0 +1,3 @@
+﻿model,mpn,source_description,leader_target,linked_legend_page,nearest_legend_identity,resolution,review_report
+XHTT,059616,"Printed callout includes ""X 2 W LOCTITE 425""",two screws on bracket,2,"059619 — Screw, 6-32 x 3/8 Flat Head, SST; quantity 4",unresolved; no exact identity/quantity match; no product link,XHTT/dtb-config/manual-source-visual-review/review-report.json
+XHTT,8800060,Printed callout,"rubber grip handle, closed end",2,"880060 — Rubber Grip Handle, closed end; quantity 1",unresolved; source and legend MPN differ; do not normalize without manufacturer evidence,XHTT/dtb-config/manual-source-visual-review/review-report.json

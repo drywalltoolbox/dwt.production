@@ -62,9 +62,21 @@ def candidate_metadata(prefix: str, data: bytes, validation_bytes: bytes | None,
         except (UnicodeDecodeError, json.JSONDecodeError):
             manifest = {}
     approval = validation.get("production_approval", validation.get("production_approved", False))
-    geometry = validation.get("checks", {}).get("mechanical_geometry", {}).get("status")
+    checks = validation.get("checks", {})
+    geometry = checks.get("mechanical_geometry", {}).get("status")
     if geometry is None:
-        geometry = validation.get("geometry_certified", validation.get("source_geometry_approved", validation.get("geometry", "not_reported")))
+        geometry = validation.get("geometry_certified", validation.get("source_geometry_approved", validation.get("geometry")))
+    if isinstance(geometry, bool):
+        geometry = "verified" if geometry else "unverified"
+    if geometry in (None, "not_reported"):
+        for verified_key in ("geometry_verified", "mechanical_verified"):
+            verified = validation.get(verified_key, checks.get(verified_key))
+            if isinstance(verified, bool):
+                geometry = "verified" if verified else "unverified"
+                break
+    if geometry in (None, "not_reported"):
+        issue_text = " ".join(str(issue) for issue in validation.get("issues", [])) if isinstance(validation.get("issues"), list) else str(validation.get("issues", ""))
+        geometry = "unverified" if re.search(r"geometry|mechanical|contour|shape", issue_text, re.I) else "not_reported"
     leaders = validation.get("checks", {}).get("leader_targets", {}).get("status", "not_reported")
     issue_obj = validation.get("association_issues") or validation.get("source_association_issues") or validation.get("association_concerns") or validation.get("issues")
     if issue_obj:
@@ -79,7 +91,7 @@ def candidate_metadata(prefix: str, data: bytes, validation_bytes: bytes | None,
     output_aliases = validation.get("enhanced_visible_mpns", validation.get("visible_callouts", []))
     counts = validation.get("counts", {})
     occurrence_count = ""
-    for key in ("source_occurrences", "source_callouts", "source_callout_count", "callout_occurrences", "numbered_occurrences", "visible_callouts"):
+    for key in ("source_occurrences", "source_callouts", "source_callout_count", "source_count", "callout_occurrences", "numbered_occurrences", "visible_callouts"):
         if counts.get(key) not in (None, ""):
             occurrence_count = counts[key]
             break
@@ -89,7 +101,7 @@ def candidate_metadata(prefix: str, data: bytes, validation_bytes: bytes | None,
     if occurrence_count == "":
         occurrence_count = len(source_aliases) if isinstance(source_aliases, list) else source_aliases or (len(output_aliases) if isinstance(output_aliases, list) else output_aliases or "")
     mapped_count = ""
-    for key in ("hotspots", "mapped_occurrences", "mapped_callouts", "mapped_callout_count", "mapped_count", "mapped_regions"):
+    for key in ("hotspots", "hotspot_count", "output_occurrences", "mapped_occurrences", "mapped_callouts", "mapped_callout_count", "mapped_count", "mapped_regions"):
         if counts.get(key) not in (None, ""):
             mapped_count = counts[key]
             break
@@ -260,6 +272,15 @@ def discover_candidates() -> dict[str, list[dict[str, object]]]:
                 "source_path": package.relative_to(BASE).as_posix(),
                 "candidate_id": package.stem,
             })
+        loose_assets = model_dir / "generated-package-assets"
+        if loose_assets.is_dir():
+            for asset_group in sorted(path for path in loose_assets.rglob("*") if path.is_file()):
+                found.setdefault(model_key(model_dir.name), []).append({
+                    "type": "file",
+                    "path": asset_group,
+                    "source_path": asset_group.relative_to(BASE).as_posix(),
+                    "candidate_id": asset_group.name,
+                })
     return found
 
 
@@ -313,7 +334,7 @@ def main() -> None:
 
             # The active enhanced library is the consolidated staging source. Preserve
             # restored package folders and DTB-shaped conversion drafts in every bundle.
-            for folder in ("generated-packages", "generated-package-zips", "generated-package-assets", "dtb-config"):
+            for folder in ("generated-packages", "generated-package-zips", "dtb-config"):
                 source_folder = model_dir / folder
                 if source_folder.is_dir():
                     add_tree(out, source_folder, f"{model}/{folder}", bundle_members)
@@ -382,6 +403,7 @@ def main() -> None:
                 "api_brand_id": cfg["api_brand_id"],
                 "model": model,
                 "category_group": cfg["category_group"],
+                "columbia_category": cfg["columbia_category"],
                 "great_lakes_source_pdf": cfg["source_pdf"],
                 "great_lakes_source_pdf_sha256": cfg["source_pdf_sha256"],
                 "record_source_json": cfg["record_source_json"],
@@ -408,7 +430,7 @@ def main() -> None:
             bundle_members.append(f"{model}/dtb-config/model-asset-bundle-manifest.json")
             out.writestr(f"{model}/BUNDLE-README.md", (
                 f"# {model} TapeTech schematic bundle\n\n"
-                f"Canonical DTB record: `{cfg['canonical_record_id']}` (`{cfg['category_group']}`).\n\n"
+                f"Canonical DTB record: `{cfg['canonical_record_id']}` (DTB category group `{cfg['category_group']}`; Columbia-style source category `{cfg['columbia_category']}`).\n\n"
                 "This bundle includes the exact Great Lakes PDF, every source drawing page, all linked parts-list pages, the current DTB source JSON snapshot when one exists, preserved prior enhanced-artwork/hotspot candidates, restored package folders, and DTB v2 staging conversions where available. The `dtb-config/` conversion is a migration draft inside this asset package, not production source. Source pages are complete and hash-bound. Candidate QA remains attached and may flag geometry, callout, or leader issues. Nothing in this ZIP is a production publication claim.\n"
             ), compress_type=ZIP_DEFLATED, compresslevel=7)
             bundle_members.append(f"{model}/BUNDLE-README.md")

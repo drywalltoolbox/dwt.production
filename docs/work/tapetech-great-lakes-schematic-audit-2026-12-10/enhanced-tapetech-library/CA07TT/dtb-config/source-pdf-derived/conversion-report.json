@@ -1,0 +1,27 @@
+{
+  "model": "CA07TT",
+  "canonical_record_id": "tapetech-ca07tt",
+  "source_pdf": "great-lakes-source-pdfs\\CA07TT__CA07TT_SCH.pdf",
+  "source_pdf_sha256": "e86d525b893f6956c76a49ef93125bb1918b6fdec8950a154b664f16e5913d93",
+  "diagram_source_pages": [
+    1
+  ],
+  "linked_legend_pages": [],
+  "identity_source": "preserved_candidate_identity_exact_source_text",
+  "legend_part_identities": 0,
+  "source_part_identity_count": 30,
+  "source_vector_hotspot_rectangles": 32,
+  "review_package_occurrences": 64,
+  "review_package_unique_mpns": 30,
+  "review_mpns_with_source_vector_rectangles": 30,
+  "review_mpns_without_source_vector_rectangles": 0,
+  "uncovered_review_mpns": [],
+  "schema_valid": true,
+  "schema_errors": [],
+  "leader_geometry_verified": false,
+  "catalog_links_verified": false,
+  "production_approved": false,
+  "production_mutations": 0,
+  "draft_path": "CA07TT\\dtb-config\\source-pdf-derived\\schematic_data.json",
+  "disposition": "partial source-derived review draft; label rectangles map selectable PDF MPN text to the same printed identity. Schema validity does not establish complete callout coverage; leader-to-component identity, exact catalog resolution, and fitment remain unverified"
+}

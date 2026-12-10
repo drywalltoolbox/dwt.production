@@ -1,0 +1,144 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-85t",
+    "title": "TapeTech 85TT Great Lakes source schematic",
+    "description": "Source-derived DTB v2 review draft. Hotspot rectangles use selectable MPN text bounding boxes from the manufacturer PDF and link only to the exact printed part identity. Leader targets, catalog products, and fitment remain subject to review.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-01.webp",
+          "natural_width": 5100,
+          "natural_height": 3300
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "part-856003F",
+      "display_id": "856003F",
+      "name": "TapeTech part 856003F",
+      "sku": "856003F",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-859016",
+      "display_id": "859016",
+      "name": "TapeTech part 859016",
+      "sku": "859016",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-709034",
+      "display_id": "709034",
+      "name": "TapeTech part 709034",
+      "sku": "709034",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-861014",
+      "display_id": "861014",
+      "name": "TapeTech part 861014",
+      "sku": "861014",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 861014; part MPN 861014."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "callout-85TT-p1-0001",
+      "part_ref": "part-856003F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1214.3108367919922,
+        "y_px": 1679.4832865397136,
+        "width_px": 190.48614501953125,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 23.81001640768612,
+        "y_pct": 50.89343292544587,
+        "width_pct": 3.735022451363358,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-85TT-p1-0002",
+      "part_ref": "part-859016",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2848.9608764648438,
+        "y_px": 753.0333201090496,
+        "width_px": 166.2506103515625,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 55.8619779698989,
+        "y_pct": 22.819191518456048,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-85TT-p1-0003",
+      "part_ref": "part-709034",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2538.1108601888022,
+        "y_px": 1123.7832387288413,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 49.76687961154514,
+        "y_pct": 34.05403753723761,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-85TT-p1-0004",
+      "part_ref": "part-861014",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 2592.1607971191406,
+        "y_px": 1477.633285522461,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 50.82668229645374,
+        "y_pct": 44.77676622795336,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071211073133681
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

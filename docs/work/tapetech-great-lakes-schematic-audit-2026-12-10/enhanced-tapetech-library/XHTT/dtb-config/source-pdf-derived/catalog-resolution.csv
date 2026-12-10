@@ -1,0 +1,18 @@
+﻿model,part_id,source_mpn,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,leader_target_verified,fitment_verified
+XHTT,part-883005,883005,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-883001G,883001G,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-882039,882039,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-880061,880061,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-883002,883002,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-059619,059619,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-883020,883020,exact_published_tapetech_parts_product,883020,TapeTech Extrusion Insert 883020,1,1,False,False
+XHTT,part-059037,059037,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-880053,880053,exact_published_tapetech_parts_product,880053,TapeTech Lock Block 880053,1,1,False,False
+XHTT,part-889057,889057,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-883003,883003,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-882013,882013,exact_published_tapetech_parts_product,882013,TapeTech Locking Pin 882013,1,1,False,False
+XHTT,part-883014,883014,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-883011,883011,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-889017,889017,exact_published_tapetech_parts_product,889017,TapeTech Conical Spring 889017,1,1,False,False
+XHTT,part-499023,499023,no_exact_tapetech_catalog_match,,,,,False,False
+XHTT,part-052016,05-2016,no_exact_tapetech_catalog_match,,,,,False,False

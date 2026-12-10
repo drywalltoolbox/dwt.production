@@ -1,0 +1,3 @@
+﻿model,diagram_page,source_pdf_page,occurrence,candidate_mpn,mpn,x_px,y_px,width_px,height_px,label_identity_status,leader_review_status
+XHTT,1,1,1,059616,059616,613.352,1352.083,166.25,68.35,source_label_conflicts_with_linked_legend,leader_visually_traced_to_two_screws; exact MPN absent from legend; do not infer equivalence to 059619
+XHTT,1,1,2,8800060,8800060,1060.402,2409.933,193.958,68.35,source_label_conflicts_with_linked_legend,leader_visually_traced_to_rubber_grip_handle; linked legend lists 880060; do not normalize the printed source identity

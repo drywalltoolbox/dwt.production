@@ -1,0 +1,5 @@
+﻿model,part_id,source_mpn,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,leader_target_verified,fitment_verified
+85TT,part-856003F,856003F,no_exact_tapetech_catalog_match,,,,,False,False
+85TT,part-859016,859016,exact_match_not_published_parts,859016,"Round Vinyl Black Cap, .315- ID, 2"" DP",-1,1,False,False
+85TT,part-709034,709034,no_exact_tapetech_catalog_match,,,,,False,False
+85TT,part-861014,861014,exact_published_tapetech_parts_product,861014,TapeTech Gooseneck Spacer 861014,1,1,False,False

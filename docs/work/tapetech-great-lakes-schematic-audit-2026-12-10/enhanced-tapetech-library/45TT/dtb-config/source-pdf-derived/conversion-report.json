@@ -1,0 +1,49 @@
+{
+  "model": "45TT",
+  "canonical_record_id": "tapetech-45tt",
+  "source_pdf": "great-lakes-source-pdfs\\45TT__45TT Corner Finisher.pdf",
+  "source_pdf_sha256": "adc4f48aa17319b7775db6eecd7c29574ac0163a3d9145dfb40bfdf06639ee1b",
+  "diagram_source_pages": [
+    1
+  ],
+  "linked_legend_pages": [
+    2
+  ],
+  "identity_source": "linked_parts_legend_exact_text",
+  "legend_part_identities": 23,
+  "source_part_identity_count": 23,
+  "source_vector_hotspot_rectangles": 1,
+  "review_package_occurrences": 20,
+  "review_package_unique_mpns": 19,
+  "review_mpns_with_source_vector_rectangles": 0,
+  "review_mpns_without_source_vector_rectangles": 19,
+  "uncovered_review_mpns": [
+    "059057",
+    "059084",
+    "059091",
+    "359005",
+    "402002F",
+    "402006",
+    "402012",
+    "402017F",
+    "402019",
+    "404014F",
+    "409010",
+    "409011",
+    "409013",
+    "450005",
+    "450009F",
+    "450017",
+    "450018",
+    "450021",
+    "456001"
+  ],
+  "schema_valid": true,
+  "schema_errors": [],
+  "leader_geometry_verified": false,
+  "catalog_links_verified": false,
+  "production_approved": false,
+  "production_mutations": 0,
+  "draft_path": "45TT\\dtb-config\\source-pdf-derived\\schematic_data.json",
+  "disposition": "partial source-derived review draft; label rectangles map selectable PDF MPN text to the same printed identity. Schema validity does not establish complete callout coverage; leader-to-component identity, exact catalog resolution, and fitment remain unverified"
+}

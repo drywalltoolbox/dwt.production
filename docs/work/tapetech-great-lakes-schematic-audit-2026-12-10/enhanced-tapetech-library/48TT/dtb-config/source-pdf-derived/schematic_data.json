@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-48tt",
+    "title": "TapeTech 48TT Great Lakes source schematic",
+    "description": "Source-derived DTB v2 review draft. Hotspot rectangles use selectable MPN text bounding boxes from the manufacturer PDF and link only to the exact printed part identity. Leader targets, catalog products, and fitment remain subject to review.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-01.webp",
+          "natural_width": 3300,
+          "natural_height": 2550
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "part-48TT",
+      "display_id": "48TT",
+      "name": "Part Number Description",
+      "sku": "48TT",
+      "quantity": 0,
+      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
+    },
+    {
+      "part_id": "part-359005",
+      "display_id": "359005",
+      "name": "Screw: 6-32 X 1/4 Bind Hd.",
+      "sku": "359005",
+      "quantity": 2,
+      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "callout-48TT-p1-0001",
+      "part_ref": "part-48TT",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1994.414520263672,
+        "y_px": 1065.7201131184897,
+        "width_px": 109.38275655110678,
+        "height_px": 199.09744262695312
+      },
+      "normalized": {
+        "x_pct": 60.436803644353695,
+        "y_pct": 41.792945612489795,
+        "width_pct": 3.314628986397175,
+        "height_pct": 7.807742848115809
+      }
+    },
+    {
+      "hotspot_id": "callout-48TT-p1-0002",
+      "part_ref": "part-359005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1273.0083465576172,
+        "y_px": 985.6816609700521,
+        "width_px": 55.458323160807296,
+        "height_px": 138.99993896484375
+      },
+      "normalized": {
+        "x_pct": 38.57601050174598,
+        "y_pct": 38.654182783139305,
+        "width_pct": 1.680555247297191,
+        "height_pct": 5.450977998621323
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

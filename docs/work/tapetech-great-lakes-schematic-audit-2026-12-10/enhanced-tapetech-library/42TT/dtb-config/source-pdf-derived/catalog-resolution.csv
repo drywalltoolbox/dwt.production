@@ -1,0 +1,23 @@
+﻿model,part_id,source_mpn,catalog_resolution,matched_product_sku,catalog_product_name,catalog_published,catalog_is_parts,leader_target_verified,fitment_verified
+42TT,part-059091,059091,exact_published_tapetech_parts_product,059091,TapeTech 6-32 X 1/2 Fillister Hd Screw 059091,1,1,False,False
+42TT,part-402002F,402002F,exact_published_tapetech_parts_product,402002F,TapeTech Spring Retainer Stop 402002F,1,1,False,False
+42TT,part-409010,409010,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-402012,402012,exact_published_tapetech_parts_product,402012,"TapeTech 3"" CF Ball Retainer 402012",1,1,False,False
+42TT,part-480017F,480017F,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-426001,426001,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-480002F,480002F,exact_published_tapetech_parts_product,480002F,TapeTech Wear Pad 480002F,1,1,False,False
+42TT,part-489013,489013,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-420015,420015,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-480230,480230,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-480021,480021,exact_published_tapetech_parts_product,480021,TapeTech Blade Tension Spring 480021,1,1,False,False
+42TT,part-402006,402006,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-359005,359005,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-059084,059084,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-420016,420016,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-420009,420009,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-409011,409011,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-484014F,484014F,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-402019,402019,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-059037,059037,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-489022,489022,no_exact_tapetech_catalog_match,,,,,False,False
+42TT,part-42TT,42TT,exact_match_not_published_parts,42TT,"TapeTech Corner Finisher - 2.5""",1,0,False,False

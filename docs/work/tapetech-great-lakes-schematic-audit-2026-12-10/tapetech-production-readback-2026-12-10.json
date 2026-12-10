@@ -1,0 +1,41 @@
+{
+  "snapshot_date": "2026-12-10",
+  "route": "/dtb/v1/schematics",
+  "http_status": 200,
+  "catalog_version": 9859,
+  "catalog_count_all_brands": 55,
+  "brand_id": "tape-tech",
+  "live_tapetech_count": 10,
+  "live_tapetech_records": [
+    { "id": "tapetech-xhtt", "in_active_great_lakes_target": true },
+    { "id": "tapetech-quickbox-qsx", "in_active_great_lakes_target": false },
+    { "id": "tapetech-maxxbox-ehc", "in_active_great_lakes_target": false },
+    { "id": "tapetech-90t", "in_active_great_lakes_target": true },
+    { "id": "tapetech-88tte", "in_active_great_lakes_target": true },
+    { "id": "tapetech-85t", "in_active_great_lakes_target": true },
+    { "id": "tapetech-80xxtt", "in_active_great_lakes_target": true },
+    { "id": "tapetech-76tt", "in_active_great_lakes_target": true },
+    { "id": "tapetech-48tt", "in_active_great_lakes_target": true },
+    { "id": "tapetech-42tt", "in_active_great_lakes_target": true }
+  ],
+  "in_scope_live_count": 8,
+  "out_of_scope_live_count": 2,
+  "schematic_routes": {
+    "collection": { "path": "/dtb/v1/schematics", "methods": ["GET"] },
+    "record": { "path": "/dtb/v1/schematics/{schematic_id}", "methods": ["GET"] },
+    "parts": { "path": "/dtb/v1/schematics/{schematicId}/parts", "methods": ["GET"] }
+  },
+  "authoring_capability_readback": {
+    "wp_cli_command_probe": "cli has-command dtb returned exit_code 1; the site exposes no dtb custom command through WP-CLI",
+    "code_tools_addon": "not_installed",
+    "connected_build_workspace": {
+      "ready": false,
+      "source_available": false,
+      "workspace_configured": false,
+      "production_publish_enabled": false,
+      "publish_capability": false
+    }
+  },
+  "production_mutation_performed": false,
+  "interpretation": "Live catalog readback only. This does not verify source assets, hotspot accuracy, or equivalence with the active Great Lakes target library."
+}

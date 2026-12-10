@@ -1,0 +1,4 @@
+﻿hotspot_id,page,printed_label,part_ref,x_px,y_px,width_px,height_px,source_pdf_page,source_pdf_sha256,linked_legend_page,identity_basis,leader_target_verified,catalog_product_verified
+callout-FHTT-p1-0001,1,880060,part-880060,1757.57,2455.567,166.25,68.35,1,191a24a99f01f599aa2e3b03e2e4f1ce7f455a9f6972ead2f1e98fe6b19c0491,2,linked_parts_legend_exact_text,False,False
+callout-FHTT-p1-0002,1,883027,part-883027,2077.72,1131.367,166.25,68.35,1,191a24a99f01f599aa2e3b03e2e4f1ce7f455a9f6972ead2f1e98fe6b19c0491,2,linked_parts_legend_exact_text,False,False
+callout-FHTT-p1-0003,1,05-2016,part-052016,435.288,3144.983,122.3,45.5,1,191a24a99f01f599aa2e3b03e2e4f1ce7f455a9f6972ead2f1e98fe6b19c0491,2,linked_parts_legend_exact_text,False,False

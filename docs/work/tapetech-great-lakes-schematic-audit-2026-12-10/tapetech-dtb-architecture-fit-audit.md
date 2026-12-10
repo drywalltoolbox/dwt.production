@@ -16,6 +16,12 @@ This is a source-to-architecture integration configuration. The established owne
 - Group 76TT pump, 85T gooseneck, and 90T filler adapter under the existing `Pumps` category group.
 - Product references must be exact authoritative catalog matches. No product URL, SKU, or relationship is inferred here.
 
+## Columbia implementation parity
+
+TapeTech's replacement source JSONs are planned under `frontend/public/brands/TapeTech/Schematics/{category}/{model}/schematic_data.json`, matching the category/model directory structure already used by Columbia (for example `brands/Columbia/Schematics/Angleheads/AngleHead/schematic_data.json`). The exact per-model paths are recorded in `planned_columbia_style_source_json` in both integration maps. The existing TapeTech source paths remain in their separate current-state columns for auditability; no legacy data is overwritten by generating this crosswalk.
+Production diagram pages will continue using the existing canonical WebP naming and `products/launch/media/schematics/diagrams/schematic_source_manifest.csv` contract. Backend records, category/display metadata, exact product links, lifecycle publication, and public API responses remain owned by the existing `dtb-schematics` architecture; the storefront continues to consume that API. This crosswalk changes no runtime or build architecture.
+The 22 scoped records map to 22 distinct Columbia-style source JSON paths. 08TT and CA08TT resolve to one canonical record/path; 80TT/81TT, 85TT, and 90TT use their established canonical model folder names.
+
 ## Audit counts
 
 - Existing DTB records: 15 of 22; new record candidates: 7.
@@ -33,18 +39,18 @@ The v2 schema findings are source-data defects to resolve in the mapped records:
 - `tapetech-model-bundle-register.csv`: per-record ZIP path, SHA-256, byte size, page counts, candidate count, and schema status.
 - `tapetech-review-candidate-register.csv`: every prior generated review artifact and its recorded coverage, geometry, leader, and approval state.
 - `tapetech-model-bundle-summary.json`: aggregate count of all per-model packages and included source pages.
-- `tapetech-dtb-record-integration-config.csv`: canonical identity and page-role configuration for each model.
-- `tapetech-dtb-page-integration-map.csv`: all source PDF pages, work assets, source hashes, current source JSON/image references, and production filename collision evidence.
+- `tapetech-dtb-record-integration-config.csv`: canonical identity, current source path, planned Columbia-style source path, and page-role configuration for each model.
+- `tapetech-dtb-page-integration-map.csv`: all source PDF pages, work assets, source hashes, current and planned source JSON paths, and production filename collision evidence.
 - `tapetech-dtb-record-audit.csv`: current source JSON schema/page/parts/hotspot counts and structural findings.
 - `enhanced-tapetech-library/`: source PDFs and complete lossless page renders, not approved isolated/redrawn production artwork.
 
 ## Per-model ZIP packages
 
-The active model directories contain 22 complete ZIP bundles, covering all 56 source PDF pages. 22 of 22 passed ZIP integrity checks after rebuilding. The bundles preserve 13 distinct prior candidate identities across 19 package representations, plus the restored original package folders/ZIPs and `dtb-config/` conversion drafts where available. Each bundle carries its own canonical record/page/source manifest and snapshots current DTB JSON when present. The 11 staging JSON conversions passed the repository v2 schema, with 432 package callout occurrences represented. Schema validity does not certify image geometry, leader association, part identity, quantity, or production approval; see each model's conversion report and original QA files.
+The active model directories contain 22 complete ZIP bundles, covering all 56 source PDF pages. 22 of 22 passed ZIP integrity checks. The bundles include 19 distinct prior candidate identities across 25 package representations, segregated under review-candidate paths. Each bundle carries its own canonical record/page/source manifest and snapshots current DTB JSON when present.
 
 ## Existing 88TTE review candidate
 
-A prior review bundle was found nested in 88TTE. Its original remains preserved in `prior-review-candidates/88TTE/` and a copy is restored under the active model's `generated-packages/` and `generated-package-zips/`. It contains 43 occurrence rows, 0 verified mappings, and is marked `review_draft`. Its validation reports geometry and leader-target failures: generative contour drift, a missing 880028 spring leader, and estimated endpoints. It consolidates the two source pages into one 1536×1024 image, so its coordinates are not transferable to the authoritative two-page source renders. The conversion is preserved in `dtb-config/` as staging evidence only, with those defects recorded; it is not production-ready.
+A prior review bundle was found nested in 88TTE and moved intact to `prior-review-candidates/88TTE/` so it cannot be mistaken for the canonical source set. It contains 43 occurrence rows, 0 verified mappings, and is explicitly marked `review_draft`. Its own validation says mechanical geometry and leader targets failed: generative contour drift was reported, the 880028 spring leader is absent, and the remaining endpoints are estimated. It consolidates the two source pages into one 1536×1024 image, so its coordinates are not transferable to the authoritative two-page 300 DPI assets. Retain it as audit evidence; do not ingest its image or hotspot data into the DTB record.
 
 The prior candidate inventory also found a 90T review ZIP incorrectly stored under the old 80TT directory. Its internal model metadata identifies 90T, so the 90T candidate was packaged with Great Lakes 90TT / canonical `tapetech-90t`; the old archive remains evidence of the original misplacement. Two review manifests (88TTE and 90T) claim `user_approved_image: true` while leaving `approved_at` null, and their READMEs describe approval as inferred or not implied. The candidate register marks those approval claims unsupported; no candidate is treated as approved.
 

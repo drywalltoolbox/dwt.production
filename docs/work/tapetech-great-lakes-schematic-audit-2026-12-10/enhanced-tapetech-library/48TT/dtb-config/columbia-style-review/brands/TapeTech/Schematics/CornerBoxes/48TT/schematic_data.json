@@ -1,0 +1,786 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-48tt",
+    "title": "TapeTech 48TT Schematic",
+    "description": "Source-faithful cropped review drawing from the Great Lakes 48TT PDF. The source callout occurrences link to exact MPN identities on legend page 2; all drawing geometry is retained unchanged.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "assets/page-01.webp",
+          "natural_width": 2000,
+          "natural_height": 1820
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "part-48tt-059037",
+      "display_id": "059037",
+      "name": "Screw 4-40 X 1/4 Bind Hd. S.S",
+      "sku": "059037",
+      "quantity": 2,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-059084",
+      "display_id": "059084",
+      "name": "Setscrew",
+      "sku": "059084",
+      "quantity": 2,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-059091",
+      "display_id": "059091",
+      "name": "Screw 6-32 X 1/2 Slotted Fil. Hd., S.S.",
+      "sku": "059091",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-359005",
+      "display_id": "359005",
+      "name": "Screw: 6-32 X 1/4 Bind Hd.",
+      "sku": "359005",
+      "quantity": 2,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-402002f",
+      "display_id": "402002F",
+      "name": "4800Spring Retainer",
+      "sku": "402002F",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-402006",
+      "display_id": "402006",
+      "name": "Insert Socket",
+      "sku": "402006",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-402012",
+      "display_id": "402012",
+      "name": "Ball Retainer",
+      "sku": "402012",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-409010",
+      "display_id": "409010",
+      "name": "Spring",
+      "sku": "409010",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-409011",
+      "display_id": "409011",
+      "name": "Skid",
+      "sku": "409011",
+      "quantity": 2,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-450009f",
+      "display_id": "450009F",
+      "name": "Blade, Carbide, 3\" C.F.",
+      "sku": "450009F",
+      "quantity": 2,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-480002f",
+      "display_id": "480002F",
+      "name": "4040Wear Pad",
+      "sku": "480002F",
+      "quantity": 2,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-480005",
+      "display_id": "480005",
+      "name": "Outside Tension Spring",
+      "sku": "480005",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-480007f",
+      "display_id": "480007F",
+      "name": "Adjust Arm, Right",
+      "sku": "480007F",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-480008f",
+      "display_id": "480008F",
+      "name": "Adjust Arm, Left",
+      "sku": "480008F",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-480015f",
+      "display_id": "480015F",
+      "name": "Easyroll Frame, Left",
+      "sku": "480015F",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-480016f",
+      "display_id": "480016F",
+      "name": "Easyroll Frame, Right",
+      "sku": "480016F",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-480017f",
+      "display_id": "480017F",
+      "name": "Center Clip",
+      "sku": "480017F",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-480021",
+      "display_id": "480021",
+      "name": "Inside Tension Spring",
+      "sku": "480021",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-480026",
+      "display_id": "480026",
+      "name": "Wheel, Grooved",
+      "sku": "480026",
+      "quantity": 2,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-480027",
+      "display_id": "480027",
+      "name": "Bushing",
+      "sku": "480027",
+      "quantity": 2,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-484014f",
+      "display_id": "484014F",
+      "name": "Center Clip Ass'Y",
+      "sku": "484014F",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-486001f",
+      "display_id": "486001F",
+      "name": "3\" Cf Head Easyroll, No Logo",
+      "sku": "486001F",
+      "quantity": 1,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-489013",
+      "display_id": "489013",
+      "name": "6-32 X 1/8 Setscrew",
+      "sku": "489013",
+      "quantity": 12,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-489020",
+      "display_id": "489020",
+      "name": "Screw, 4-40 X 5/16 Nylock Pan Hd.",
+      "sku": "489020",
+      "quantity": 2,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-489022",
+      "display_id": "489022",
+      "name": "Screw, 4-40 X 31/64",
+      "sku": "489022",
+      "quantity": 2,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-489023",
+      "display_id": "489023",
+      "name": "Flat Washer, #6 S.S.",
+      "sku": "489023",
+      "quantity": 4,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-489028",
+      "display_id": "489028",
+      "name": "O\"Ring 568-108",
+      "sku": "489028",
+      "quantity": 4,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    },
+    {
+      "part_id": "part-48tt-489029",
+      "display_id": "489029",
+      "name": "Screw, 6-32 X 5/8 Soc. Hd. S.S.",
+      "sku": "489029",
+      "quantity": 2,
+      "notes": "Identity, description, and quantity from Great Lakes 48TT source PDF page 2."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "callout-48tt-p1-01",
+      "part_ref": "part-48tt-059091",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 300,
+        "y_px": 125,
+        "width_px": 155,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 15.0,
+        "y_pct": 6.868131868131869,
+        "width_pct": 7.75,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-02",
+      "part_ref": "part-48tt-402002f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 295,
+        "y_px": 275,
+        "width_px": 170,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 14.75,
+        "y_pct": 15.10989010989011,
+        "width_pct": 8.5,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-03",
+      "part_ref": "part-48tt-409010",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 740,
+        "y_px": 175,
+        "width_px": 175,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 37.0,
+        "y_pct": 9.615384615384617,
+        "width_pct": 8.75,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-04",
+      "part_ref": "part-48tt-402012",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 740,
+        "y_px": 325,
+        "width_px": 180,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 37.0,
+        "y_pct": 17.857142857142858,
+        "width_pct": 9.0,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-05",
+      "part_ref": "part-48tt-480002f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 785,
+        "y_px": 472,
+        "width_px": 200,
+        "height_px": 34
+      },
+      "normalized": {
+        "x_pct": 39.25,
+        "y_pct": 25.934065934065938,
+        "width_pct": 10.0,
+        "height_pct": 1.8681318681318682
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-06",
+      "part_ref": "part-48tt-480008f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 815,
+        "y_px": 507,
+        "width_px": 210,
+        "height_px": 34
+      },
+      "normalized": {
+        "x_pct": 40.75,
+        "y_pct": 27.857142857142858,
+        "width_pct": 10.5,
+        "height_pct": 1.8681318681318682
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-07",
+      "part_ref": "part-48tt-486001f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 955,
+        "y_px": 570,
+        "width_px": 190,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 47.75,
+        "y_pct": 31.318681318681318,
+        "width_pct": 9.5,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-08",
+      "part_ref": "part-48tt-489022",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 955,
+        "y_px": 635,
+        "width_px": 160,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 47.75,
+        "y_pct": 34.89010989010989,
+        "width_pct": 8.0,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-09",
+      "part_ref": "part-48tt-480021",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1160,
+        "y_px": 535,
+        "width_px": 155,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 57.99999999999999,
+        "y_pct": 29.395604395604398,
+        "width_pct": 7.75,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-10",
+      "part_ref": "part-48tt-480005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1360,
+        "y_px": 565,
+        "width_px": 165,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 68.0,
+        "y_pct": 31.043956043956044,
+        "width_pct": 8.25,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-11",
+      "part_ref": "part-48tt-480015f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1495,
+        "y_px": 615,
+        "width_px": 195,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 74.75,
+        "y_pct": 33.791208791208796,
+        "width_pct": 9.75,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-12",
+      "part_ref": "part-48tt-489013",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1595,
+        "y_px": 695,
+        "width_px": 185,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 79.75,
+        "y_pct": 38.18681318681318,
+        "width_pct": 9.25,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-13",
+      "part_ref": "part-48tt-480017f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 200,
+        "y_px": 645,
+        "width_px": 195,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 10.0,
+        "y_pct": 35.43956043956044,
+        "width_pct": 9.75,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-14",
+      "part_ref": "part-48tt-059084",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 70,
+        "y_px": 795,
+        "width_px": 170,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 3.5000000000000004,
+        "y_pct": 43.68131868131868,
+        "width_pct": 8.5,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-15",
+      "part_ref": "part-48tt-402006",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1645,
+        "y_px": 810,
+        "width_px": 180,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 82.25,
+        "y_pct": 44.505494505494504,
+        "width_pct": 9.0,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-16",
+      "part_ref": "part-48tt-359005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1765,
+        "y_px": 950,
+        "width_px": 185,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 88.25,
+        "y_pct": 52.197802197802204,
+        "width_pct": 9.25,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-17",
+      "part_ref": "part-48tt-489023",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 25,
+        "y_px": 1295,
+        "width_px": 185,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 1.25,
+        "y_pct": 71.15384615384616,
+        "width_pct": 9.25,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-18",
+      "part_ref": "part-48tt-489028",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 50,
+        "y_px": 1415,
+        "width_px": 180,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 2.5,
+        "y_pct": 77.74725274725274,
+        "width_pct": 9.0,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-19",
+      "part_ref": "part-48tt-480026",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 120,
+        "y_px": 1475,
+        "width_px": 195,
+        "height_px": 70
+      },
+      "normalized": {
+        "x_pct": 6.0,
+        "y_pct": 81.04395604395604,
+        "width_pct": 9.75,
+        "height_pct": 3.8461538461538463
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-20",
+      "part_ref": "part-48tt-484014f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 225,
+        "y_px": 1600,
+        "width_px": 205,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 11.25,
+        "y_pct": 87.91208791208791,
+        "width_pct": 10.25,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-21",
+      "part_ref": "part-48tt-480027",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 570,
+        "y_px": 1485,
+        "width_px": 190,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 28.499999999999996,
+        "y_pct": 81.5934065934066,
+        "width_pct": 9.5,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-22",
+      "part_ref": "part-48tt-489023",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 665,
+        "y_px": 1605,
+        "width_px": 195,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 33.25,
+        "y_pct": 88.18681318681318,
+        "width_pct": 9.75,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-23",
+      "part_ref": "part-48tt-489029",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 845,
+        "y_px": 1645,
+        "width_px": 180,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 42.25,
+        "y_pct": 90.38461538461539,
+        "width_pct": 9.0,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-24",
+      "part_ref": "part-48tt-059037",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 895,
+        "y_px": 1345,
+        "width_px": 165,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 44.75,
+        "y_pct": 73.9010989010989,
+        "width_pct": 8.25,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-25",
+      "part_ref": "part-48tt-409011",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 865,
+        "y_px": 1490,
+        "width_px": 170,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 43.25,
+        "y_pct": 81.86813186813187,
+        "width_pct": 8.5,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-26",
+      "part_ref": "part-48tt-450009f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1080,
+        "y_px": 1425,
+        "width_px": 195,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 54.0,
+        "y_pct": 78.2967032967033,
+        "width_pct": 9.75,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-27",
+      "part_ref": "part-48tt-480016f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1080,
+        "y_px": 1675,
+        "width_px": 195,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 54.0,
+        "y_pct": 92.03296703296702,
+        "width_pct": 9.75,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-28",
+      "part_ref": "part-48tt-480007f",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 865,
+        "y_px": 1185,
+        "width_px": 210,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 43.25,
+        "y_pct": 65.10989010989012,
+        "width_pct": 10.5,
+        "height_pct": 2.6373626373626373
+      }
+    },
+    {
+      "hotspot_id": "callout-48tt-p1-29",
+      "part_ref": "part-48tt-489020",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1305,
+        "y_px": 1165,
+        "width_px": 180,
+        "height_px": 48
+      },
+      "normalized": {
+        "x_pct": 65.25,
+        "y_pct": 64.01098901098901,
+        "width_pct": 9.0,
+        "height_pct": 2.6373626373626373
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}
