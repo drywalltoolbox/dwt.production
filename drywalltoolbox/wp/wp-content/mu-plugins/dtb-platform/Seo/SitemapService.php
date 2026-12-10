@@ -179,7 +179,7 @@ final class DTB_SitemapService {
 		$generation = max( 1, (int) get_option( self::GENERATION_OPTION, 1 ) );
 		$route_version = in_array( $type, [ 'static', 'index', 'schematics', 'parts-brands' ], true ) && class_exists( 'DTB_SitemapUrlRepository' )
 			? hash( 'sha256', wp_json_encode( [
-				'contract'     => 'route-contract-v2-parts-brands',
+				'contract'     => 'route-contract-v3-parts-brands',
 				'routes'       => DTB_SitemapUrlRepository::static_routes(),
 				'schematics'   => class_exists( 'DTB_StorefrontRouteRenderer' ) && DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled(),
 				'parts_brands' => true,

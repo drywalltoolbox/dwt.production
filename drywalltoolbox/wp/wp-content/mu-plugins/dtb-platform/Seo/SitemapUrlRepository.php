@@ -316,7 +316,7 @@ final class DTB_SitemapUrlRepository {
 			return [];
 		}
 		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
-		$cache_key  = 'dtb_parts_brand_sitemap_urls_' . md5( $generation . '|parts-brand-route-v1' );
+		$cache_key  = 'dtb_parts_brand_sitemap_urls_' . md5( $generation . '|parts-brand-route-v2' );
 		$cached     = get_transient( $cache_key );
 		if ( is_array( $cached ) ) {
 			return $cached;

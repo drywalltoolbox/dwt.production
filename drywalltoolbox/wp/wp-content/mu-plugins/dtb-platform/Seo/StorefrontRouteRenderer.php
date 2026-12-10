@@ -880,6 +880,18 @@ final class DTB_StorefrontRouteRenderer {
 						'message'   => sanitize_text_field( $error->getMessage() ),
 					] );
 				}
+				$queried_products = null;
+			}
+			if ( is_object( $queried_products ) && isset( $queried_products->products ) && is_array( $queried_products->products ) ) {
+				$queried_products = $queried_products->products;
+			}
+			if ( ! is_array( $queried_products ) ) {
+				if ( class_exists( 'DTB_Logger' ) ) {
+					DTB_Logger::warning( 'Parts brand page bulk product hydration returned an unexpected value; using bounded per-product recovery.', [
+						'brand'         => $brand_slug,
+						'result_type'   => gettype( $queried_products ),
+					] );
+				}
 				$queried_products = [];
 				foreach ( $ids as $id ) {
 					try {
@@ -887,10 +899,10 @@ final class DTB_StorefrontRouteRenderer {
 					} catch ( Throwable $product_error ) {
 						if ( class_exists( 'DTB_Logger' ) ) {
 							DTB_Logger::warning( 'Parts brand page product hydration failed.', [
-								'brand'       => $brand_slug,
-								'product_id'  => $id,
-								'exception'   => get_class( $product_error ),
-								'message'     => sanitize_text_field( $product_error->getMessage() ),
+								'brand'      => $brand_slug,
+								'product_id' => $id,
+								'exception'  => get_class( $product_error ),
+								'message'    => sanitize_text_field( $product_error->getMessage() ),
 							] );
 						}
 						continue;
@@ -899,9 +911,6 @@ final class DTB_StorefrontRouteRenderer {
 						$queried_products[] = $product;
 					}
 				}
-			}
-			if ( ! is_array( $queried_products ) ) {
-				self::unavailable();
 			}
 			$by_id = [];
 			foreach ( $queried_products as $product ) {
