@@ -660,7 +660,7 @@ final class DTB_StorefrontRouteRenderer {
 
 	private static function render_taxonomy( string $taxonomy, string $slug, string $path, string $method, bool $parts = false ): void {
 		if ( ! taxonomy_exists( $taxonomy ) ) {
-			self::unavailable();
+			self::unavailable( 'taxonomy_missing' );
 		}
 		$brand_taxonomy = class_exists( 'DTB_SitemapUrlRepository' ) ? DTB_SitemapUrlRepository::brand_taxonomy() : '';
 		// Brand URLs use the canonical brand slug (e.g. columbia-taping-tools),
@@ -675,11 +675,11 @@ final class DTB_StorefrontRouteRenderer {
 		}
 		$term = get_term_by( 'slug', $slug, $taxonomy );
 		if ( is_wp_error( $term ) ) {
-			self::unavailable();
+			self::unavailable( 'term_lookup_error' );
 		}
 		global $wpdb;
 		if ( false === $term && '' !== (string) $wpdb->last_error ) {
-			self::unavailable();
+			self::unavailable( 'term_lookup_database_error' );
 		}
 		if ( ! $term instanceof WP_Term ) {
 			status_header( 404 );
@@ -842,16 +842,16 @@ final class DTB_StorefrontRouteRenderer {
 	 */
 	private static function taxonomy_products( string $taxonomy, WP_Term $term, bool $category, int $page, bool $parts = false ): array {
 		if ( ! function_exists( 'wc_get_products' ) ) {
-			self::unavailable();
+			self::unavailable( 'woocommerce_product_query_unavailable' );
 		}
 		if ( $parts ) {
 			if ( ! class_exists( 'DTB_CatalogProductRepository' ) || ! class_exists( 'DTB_BrandNormalizer' ) ) {
-				self::unavailable();
+				self::unavailable( 'parts_catalog_dependencies_missing' );
 			}
 			$brand      = DTB_BrandNormalizer::normalize( (string) $term->name );
 			$brand_slug = sanitize_title( (string) ( $brand['slug'] ?? '' ) );
 			if ( '' === $brand_slug ) {
-				self::unavailable();
+				self::unavailable( 'parts_brand_normalization_failed' );
 			}
 			$result = DTB_CatalogProductRepository::find_ids( [
 				'brand'      => $brand_slug,
@@ -1407,7 +1407,14 @@ final class DTB_StorefrontRouteRenderer {
 		exit;
 	}
 
-	private static function unavailable(): void {
+	private static function unavailable( string $reason = 'route_runtime_unavailable' ): void {
+		if ( class_exists( 'DTB_Logger' ) ) {
+			$path = wp_parse_url( (string) ( $_SERVER['REQUEST_URI'] ?? '' ), PHP_URL_PATH );
+			DTB_Logger::error( 'Storefront route returned an unavailable response.', [
+				'reason' => sanitize_key( $reason ),
+				'path'   => is_string( $path ) ? sanitize_text_field( $path ) : '',
+			] );
+		}
 		status_header( 503 );
 		header( 'Cache-Control: no-store, max-age=0' );
 		header( 'Retry-After: 60' );
