@@ -7,6 +7,19 @@
  */
 import ProductsCategorySelector from '../catalog/ProductsCategorySelector.jsx';
 
+function resolveToolOptionMeta(tools, tool) {
+  const familyId = String(tool?.family_id || '').trim();
+  if (!familyId) return String(tool?.variant_label || '');
+
+  const family = tools.filter((item) => String(item?.family_id || '').trim() === familyId);
+  if (family.length <= 1) return String(tool?.variant_label || '');
+
+  const sizePattern = /(?:\d+(?:\.\d+)?\s*(?:["″']|in\b|mm\b|cm\b))/i;
+  const labels = family.map((item) => String(item?.variant_label || '').trim());
+  const areSizes = labels.every((label) => sizePattern.test(label));
+  return `${family.length} ${areSizes ? 'SIZES' : 'OPTIONS'}`;
+}
+
 export default function ToolSelector({ brandName, brandLogo, categoryName, tools, onBack, onSelectTool }) {
   if (tools.length === 0) {
     return (
@@ -29,6 +42,7 @@ export default function ToolSelector({ brandName, brandLogo, categoryName, tools
         slug: tool.id,
         name: tool.title,
         count: tool.page_count || 0,
+        selectorMeta: resolveToolOptionMeta(tools, tool),
       }))}
       onBack={onBack}
       onSelectCategory={(tool) => onSelectTool(tool.id)}

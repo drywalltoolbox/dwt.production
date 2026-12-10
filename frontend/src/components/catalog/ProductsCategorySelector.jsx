@@ -246,6 +246,7 @@ function ProductCategoryCard({ brand, category, index, onSelectCategory, allProd
   return (
     <MediaSelectorCard
       title={category.name}
+      meta={category.selectorMeta || undefined}
       media={media}
       className={isAllProducts ? 'dtb-selector-card--all-products' : ''}
       onClick={() => onSelectCategory(category)}
