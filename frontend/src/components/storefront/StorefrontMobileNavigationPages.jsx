@@ -1,20 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { BookOpen, HardHat, Layers, Mail, Network, Package, Wrench } from 'lucide-react';
+import { Wrench } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import MobileHamburgerToggle from './MobileHamburgerToggle.jsx';
 import HEADER_BACKGROUND_MOBILE_URL from '../../generated/storefront-chrome/dtb-header-background-mobile.webp';
 import { DTB_LOGO_WHITE_MOBILE_URL, handleDtbLogoFallback } from '../../utils/dtbLogoAssets.js';
 import '../../styles/storefront-mobile-navigation-pages.css';
-
-const ROOT_ROW_ICONS = {
-  products: Wrench,
-  brands: Layers,
-  parts: Package,
-  repairs: HardHat,
-  schematics: Network,
-  '/help': BookOpen,
-  '/contact': Mail,
-};
 
 /**
  * In-drawer navigation keeps the catalog stack inside the animated drawer shell.
@@ -73,7 +63,7 @@ export default function StorefrontMobileNavigationPages({ sections, links, onNav
         <div className={`dtb-menu-pages__top${current ? ' is-subpage' : ''}`}>
           {current ? (
             <button type="button" className="dtb-menu-pages__back" onClick={back} aria-label="Back to previous menu">
-              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false"><path d="M15 8 7 16l8 8M7 16h18" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" /></svg>
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false"><path d="m14.5 7.5-8.5 8.5 8.5 8.5M6.5 16h19" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
             </button>
           ) : (
             <Link to="/" className="dtb-menu-pages__brand" onClick={onClose} aria-label="Drywall Toolbox home">
@@ -124,8 +114,6 @@ export default function StorefrontMobileNavigationPages({ sections, links, onNav
             const categoriesLoading = !current && item.id === 'products' && loadingCategories;
             const label = item.label || item.name;
             const rowImage = item.thumbnail || item.logo;
-            const RootIcon = ROOT_ROW_ICONS[item.id] || ROOT_ROW_ICONS[item.to] || Wrench;
-            const RowIcon = current ? Wrench : RootIcon;
             return (
               <button
                 type="button"
@@ -139,9 +127,11 @@ export default function StorefrontMobileNavigationPages({ sections, links, onNav
                   isParentCategory: current?.id === 'products',
                 }) : goTo(item.to)}
               >
-                <span className={`dtb-menu-pages__row-visual${rowImage ? ' has-image' : current ? ' is-icon is-substack-icon' : ' is-icon'}`} aria-hidden="true">
-                  {rowImage ? <img src={rowImage} alt="" loading="lazy" /> : <RowIcon size={current ? 20 : 27} strokeWidth={1.8} />}
-                </span>
+                {current && (
+                  <span className={`dtb-menu-pages__row-visual${rowImage ? ' has-image' : ' is-icon is-substack-icon'}`} aria-hidden="true">
+                    {rowImage ? <img src={rowImage} alt="" loading="lazy" /> : <Wrench size={20} strokeWidth={1.8} />}
+                  </span>
+                )}
                 <span className="dtb-menu-pages__row-label">{label}</span>
               </button>
             );

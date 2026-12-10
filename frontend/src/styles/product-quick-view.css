@@ -156,6 +156,10 @@
   box-shadow: none;
 }
 
+.product-modal-content > .dtb-pdp.dtb-pdp--modal .product-image-gallery__dot--active {
+  background: var(--dtb-primary, #2255ee);
+}
+
 .product-modal-content > .dtb-pdp.dtb-pdp--modal .product-image-gallery__image {
   box-sizing: border-box;
   width: 100%;
@@ -810,8 +814,10 @@
 @media (max-width: 768px) {
   .product-modal-content > .dtb-pdp.dtb-pdp--modal .product-image-gallery__main,
   .product-modal-content > .dtb-pdp.dtb-pdp--modal .product-image-gallery__main:hover {
-    border-color: #d5dde8;
+    border-color: transparent;
+    border-radius: 0;
     background-color: #fff;
+    box-shadow: none;
   }
 
   .product-modal-content > .dtb-pdp.dtb-pdp--modal .product-image-gallery__thumb-shell,

@@ -1739,3 +1739,184 @@
   }
 }
 
+
+/* Platinum selector reference treatment. DTB retains its own records,
+   preview selection and navigation; this surface owns visual presentation. */
+.dtb-schematics-page--catalog {
+  min-height: 100%;
+  padding-bottom: clamp(2.5rem, 6vw, 5rem);
+}
+
+.dtb-schematics-page--catalog .dtb-schematics-page__content { padding-top: clamp(1rem, 2.4vw, 2rem); }
+
+.dtb-schematics-page--catalog .dtb-product-search {
+  width: min(100%, 46rem);
+  margin: 0 auto clamp(1.25rem, 3vw, 2rem);
+}
+.dtb-schematics-page--catalog .dtb-product-search__field {
+  min-height: 3.4rem;
+  border: 1px solid rgba(255, 204, 51, 0.56);
+  border-radius: 999px;
+  background: #111;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.24), inset 0 1px rgba(255, 255, 255, 0.06);
+}
+.dtb-schematics-page--catalog .dtb-product-search__icon,
+.dtb-schematics-page--catalog .dtb-product-search__input,
+.dtb-schematics-page--catalog .dtb-product-search__input::placeholder { color: #ffcc33; }
+.dtb-schematics-page--catalog .dtb-product-search__input::placeholder { opacity: 0.72; }
+.dtb-schematics-page--catalog .product-selector--schematics .product-selector-header { margin-bottom: clamp(1rem, 2vw, 1.5rem); }
+.dtb-schematics-page--catalog .product-selector--schematics .product-selector-header-copy h1 { color: #fff; }
+.dtb-schematics-page--catalog .product-selector--schematics .product-selector-header-copy p { color: rgba(255, 255, 255, 0.68); }
+.dtb-schematics-page--catalog .product-selector--schematics .dtb-product-nav-back {
+  color: #ffcc33;
+  border-color: rgba(255, 204, 51, 0.48);
+  background: #111;
+}
+
+.dtb-schematics-page--catalog .product-selector--schematics .dtb-selector-grid,
+.dtb-schematics-page--catalog .products-brand-selector > .dtb-selector-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.75rem, 1.45vw, 1.25rem);
+}
+@media (min-width: 64rem) {
+  .dtb-schematics-page--catalog .product-selector--schematics .dtb-selector-grid,
+  .dtb-schematics-page--catalog .products-brand-selector > .dtb-selector-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.dtb-schematics-page--catalog .dtb-selector-card--media {
+  aspect-ratio: 1.54 / 1;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: clamp(15px, 1.7vw, 22px);
+  background: #161616;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.26);
+}
+.dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__image,
+.dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__slide {
+  padding: 0;
+  object-fit: cover;
+  background: #333;
+  filter: grayscale(0.3) brightness(0.72) blur(2.4px);
+  transform: scale(1.045);
+  transition: filter 420ms cubic-bezier(.22, 1, .36, 1), transform 650ms cubic-bezier(.22, 1, .36, 1);
+}
+.dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__scrim {
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.48));
+}
+.dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__overlay {
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+.dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__text {
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  text-align: center;
+}
+.dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__title {
+  color: #fff;
+  font-size: clamp(0.9rem, 1.5vw, 1.35rem);
+  font-weight: 750;
+  line-height: 1.25;
+  letter-spacing: 0.015em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__text::after {
+  content: '';
+  display: block;
+  width: clamp(3.2rem, 5vw, 4.5rem);
+  height: 4px;
+  margin-top: clamp(0.55rem, 1.3vw, 0.85rem);
+  border-radius: 999px;
+  background: #ffcc33;
+  box-shadow: 0 1px 12px rgba(255, 204, 51, 0.3);
+  transition: width 300ms cubic-bezier(.22, 1, .36, 1);
+}
+.dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__meta {
+  margin-top: 0.35rem;
+  color: #ffdc70;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__chevron {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  display: grid;
+  width: clamp(2.6rem, 4vw, 3.2rem);
+  height: clamp(2.6rem, 4vw, 3.2rem);
+  place-items: center;
+  margin: 0;
+  border: 3px solid #ffcc33;
+  border-radius: 50%;
+  color: #fff;
+  transform: translateX(-50%);
+  transition: color 240ms ease, background-color 240ms ease, transform 320ms cubic-bezier(.22, 1, .36, 1);
+}
+.dtb-schematics-page--catalog .dtb-selector-grid > :nth-child(1) { animation-delay: 0ms; }
+.dtb-schematics-page--catalog .dtb-selector-grid > :nth-child(2) { animation-delay: 45ms; }
+.dtb-schematics-page--catalog .dtb-selector-grid > :nth-child(3) { animation-delay: 90ms; }
+.dtb-schematics-page--catalog .dtb-selector-grid > :nth-child(4) { animation-delay: 135ms; }
+.dtb-schematics-page--catalog .dtb-selector-grid > :nth-child(5) { animation-delay: 180ms; }
+.dtb-schematics-page--catalog .dtb-selector-grid > :nth-child(6) { animation-delay: 225ms; }
+.dtb-schematics-page--catalog .dtb-selector-grid > :nth-child(7) { animation-delay: 270ms; }
+.dtb-schematics-page--catalog .dtb-selector-grid > :nth-child(8) { animation-delay: 315ms; }
+.dtb-schematics-page--catalog .dtb-selector-card--media {
+  animation: dtb-schematic-selector-card-in 520ms cubic-bezier(.22, 1, .36, 1);
+}
+.dtb-schematics-page--catalog .products-brand-selector .dtb-selector-card--brand {
+  animation: dtb-schematic-selector-card-in 520ms cubic-bezier(.22, 1, .36, 1);
+}
+@keyframes dtb-schematic-selector-card-in {
+  from { opacity: 0; transform: translate3d(0, 16px, 0) scale(0.985); }
+  to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dtb-schematics-page--catalog .dtb-selector-card--media:hover {
+    border-color: #ffcc33;
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 204, 51, 0.14);
+    transform: translateY(-4px);
+  }
+  .dtb-schematics-page--catalog .dtb-selector-card--media:hover .dtb-selector-card__image,
+  .dtb-schematics-page--catalog .dtb-selector-card--media:hover .dtb-selector-card__slide {
+    filter: grayscale(0.08) brightness(0.88) blur(0.6px);
+    transform: scale(1.09);
+  }
+  .dtb-schematics-page--catalog .dtb-selector-card--media:hover .dtb-selector-card__text::after { width: clamp(4.5rem, 6vw, 5.4rem); }
+  .dtb-schematics-page--catalog .dtb-selector-card--media:hover .dtb-selector-card__chevron {
+    color: #111;
+    background: #ffcc33;
+    transform: translateX(-50%) scale(1.08);
+  }
+}
+
+@media (max-width: 39.99rem) {
+  .dtb-schematics-page--catalog .dtb-schematics-page__content {
+    padding-right: max(1rem, var(--dtb-viewport-gutter));
+    padding-left: max(1rem, var(--dtb-viewport-gutter));
+  }
+  .dtb-schematics-page--catalog .product-selector--schematics .dtb-selector-grid,
+  .dtb-schematics-page--catalog .products-brand-selector > .dtb-selector-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+  .dtb-schematics-page--catalog .dtb-selector-card--media { aspect-ratio: 1.12 / 1; border-radius: 14px; }
+  .dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__chevron {
+    top: 65%; width: 2.45rem; height: 2.45rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dtb-schematics-page--catalog .dtb-selector-card--media { animation: none; }
+  .dtb-schematics-page--catalog .products-brand-selector .dtb-selector-card--brand { animation: none; }
+  .dtb-schematics-page--catalog .dtb-selector-card--media,
+  .dtb-schematics-page--catalog .dtb-selector-card--media * {
+    transition-duration: 1ms !important;
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+  }
+}

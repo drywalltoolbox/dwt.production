@@ -38,7 +38,7 @@ const SHOW_CALCULATORS_NAV = false;
 const DRAWER_NAV_ROWS = [
   ...(SHOW_CALCULATORS_NAV ? [{ to: '/calculators', label: 'Calculators' }] : []),
   { to: '/help', label: 'Help Center' },
-  { to: '/contact', label: 'Contact' },
+  { to: '/contact', label: 'Contact Us' },
 ];
 
 function UtilityIcon({ kind }) {
