@@ -242,6 +242,24 @@ def discover_candidates() -> dict[str, list[dict[str, object]]]:
         elif child.suffix.lower() == ".zip":
             declared, _, _, _ = inspect_zip_identity(child)
             found.setdefault(declared or model, []).append({"type": "zip", "path": child, "source_path": child.relative_to(BASE).as_posix(), "candidate_id": child.stem})
+
+    # Newly delivered review packages may be placed directly in the active model
+    # directory. Include them as candidates, but never ingest this script's own
+    # consolidated bundle output on the next run.
+    for model_dir in sorted(ACTIVE.iterdir()):
+        if not model_dir.is_dir():
+            continue
+        for package in sorted(model_dir.glob("*.zip")):
+            if package.name.endswith("-complete-review-assets.zip"):
+                continue
+            declared, _, _, _ = inspect_zip_identity(package)
+            key = declared or model_key(model_dir.name)
+            found.setdefault(key, []).append({
+                "type": "zip",
+                "path": package,
+                "source_path": package.relative_to(BASE).as_posix(),
+                "candidate_id": package.stem,
+            })
     return found
 
 
