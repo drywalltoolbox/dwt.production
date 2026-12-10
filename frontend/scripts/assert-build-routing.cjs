@@ -293,11 +293,11 @@ const storefrontRoutes = JSON.parse(fs.readFileSync(storefrontRoutesPath, 'utf8'
 if (storefrontRoutes.version !== 1 || !storefrontRoutes.routes || typeof storefrontRoutes.routes !== 'object') {
   throw new Error('The public storefront route manifest has an unsupported shape.');
 }
-if (Object.keys(storefrontRoutes.routes).length !== 21) {
+if (Object.keys(storefrontRoutes.routes).length !== 20) {
   throw new Error('The public storefront route manifest is missing registered server-rendered routes.');
 }
 for (const routePath of [
-  '/', '/products', '/products/brands', '/parts', '/schematics', '/catalogues', '/repairs', '/repairs/start',
+  '/', '/products', '/products/brands', '/parts', '/catalogues', '/repairs', '/repairs/start',
   '/repairs/packages', '/help', '/help/guides', '/help/guides/automatic-taper-setup', '/help/guides/find-a-replacement-part', '/calculators', '/shipping-policy', '/returns',
   '/return-policy', '/policies', '/terms-of-service', '/privacy-policy', '/contact',
 ]) {
@@ -320,7 +320,7 @@ for (const routePath of [
   }
 }
 const homepageLinks = new Set(storefrontRoutes.routes['/'].links.map((link) => link.href));
-for (const routePath of ['/products', '/parts', '/schematics', '/repairs/packages', '/repairs/start']) {
+for (const routePath of ['/products', '/parts', '/repairs/packages', '/repairs/start']) {
   if (!homepageLinks.has(routePath)) {
     throw new Error(`The server-rendered homepage is missing an ordinary link to ${routePath}.`);
   }
