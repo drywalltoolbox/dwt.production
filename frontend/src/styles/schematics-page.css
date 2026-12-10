@@ -1,7 +1,7 @@
 /**
  * frontend/src/styles/schematics-page.css
  *
- * Presentation authority for the rebuilt /schematics route
+ * Presentation authority for the unified /parts replacement-parts route
  * (frontend/src/pages/SchematicsPage.jsx and
  * frontend/src/components/schematics/*). Mobile-first, fluid via
  * clamp(), built on the shared DTB tokens in storefront-tokens.css.
@@ -1901,6 +1901,218 @@
   border-color: rgba(34, 85, 238, .16);
   border-radius: clamp(13px, 1.5vw, 18px);
   box-shadow: 0 6px 20px rgba(7, 20, 42, .12);
+}
+
+/* Unified Replacement Parts landing: each manufacturer card exposes both
+   available discovery paths without nesting interactive controls. */
+.dtb-schematics-page--catalog .dtb-unified-parts-brand-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.75rem, 1.8vw, 1.1rem);
+  margin-top: 0;
+}
+
+.dtb-schematics-page--catalog .dtb-unified-parts-brand-grid .dtb-schematics-brand-card {
+  min-height: 16rem;
+  aspect-ratio: auto;
+  align-items: center;
+  justify-content: flex-start;
+  gap: .55rem;
+  padding: clamp(1rem, 2.1vw, 1.4rem);
+  border-color: rgba(15, 23, 42, .12);
+  border-radius: clamp(14px, 1.5vw, 19px);
+  text-align: center;
+}
+
+.dtb-schematics-page--catalog .dtb-unified-parts-brand-grid .dtb-schematics-brand-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.dtb-schematics-page--catalog .dtb-unified-parts-brand-grid .dtb-schematics-brand-card .dtb-selector-card__brand-logo {
+  width: min(78%, 16rem);
+  height: clamp(3.2rem, 6vw, 4.6rem);
+  max-width: min(86%, 20rem);
+  max-height: 4.6rem;
+  flex: 0 0 auto;
+  object-fit: contain;
+}
+
+.dtb-schematics-page--catalog .dtb-unified-parts-brand-grid .dtb-schematics-brand-card .dtb-selector-card__title {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  color: #fff;
+  font-size: clamp(.92rem, 1.2vw, 1.08rem);
+  font-weight: 800;
+  line-height: 1.2;
+  white-space: normal;
+}
+
+.dtb-schematics-page--catalog .dtb-unified-parts-brand-grid .dtb-schematics-brand-card__meta {
+  margin: 0;
+  color: rgba(255, 255, 255, .84);
+  font-size: .78rem;
+  line-height: 1.3;
+}
+
+.dtb-schematics-page--catalog .dtb-unified-parts-brand-grid .dtb-schematics-brand-card__actions {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .5rem;
+  margin-top: auto;
+  padding-top: .55rem;
+}
+
+.dtb-schematics-page--catalog .dtb-unified-parts-brand-grid .dtb-schematics-brand-card__action {
+  display: inline-flex;
+  min-width: 8.25rem;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  padding: .55rem .85rem;
+  border: 1px solid rgba(255, 255, 255, .76);
+  border-radius: .65rem;
+  background: rgba(11, 25, 44, .24);
+  color: #fff;
+  font-size: .82rem;
+  font-weight: 750;
+  line-height: 1.15;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.dtb-schematics-page--catalog .dtb-unified-parts-brand-grid .dtb-schematics-brand-card__action--parts {
+  border-color: #fff;
+  background: #fff;
+  color: #173553;
+}
+
+.dtb-schematics-page--catalog .dtb-unified-parts-brand-grid .dtb-schematics-brand-card__action:hover {
+  background: #fff;
+  color: #173553;
+}
+
+.dtb-schematics-page--catalog .dtb-unified-parts-brand-grid .dtb-schematics-brand-card__action:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.dtb-schematics-page--catalog .dtb-unified-parts-brand-grid .dtb-schematics-brand-card__unavailable {
+  align-self: center;
+  color: rgba(255, 255, 255, .9);
+  font-size: .8rem;
+  font-weight: 650;
+}
+
+.dtb-schematics-page--catalog .dtb-schematics-brand-card.products-brand-selector__card--platinum .dtb-selector-card__title,
+.dtb-schematics-page--catalog .dtb-schematics-brand-card.products-brand-selector__card--platinum .dtb-schematics-brand-card__meta,
+.dtb-schematics-page--catalog .dtb-schematics-brand-card.products-brand-selector__card--tapetech .dtb-selector-card__title,
+.dtb-schematics-page--catalog .dtb-schematics-brand-card.products-brand-selector__card--tapetech .dtb-schematics-brand-card__meta {
+  color: #172b42;
+}
+
+.dtb-schematics-page--catalog .dtb-schematics-brand-card.products-brand-selector__card--platinum .dtb-schematics-brand-card__action,
+.dtb-schematics-page--catalog .dtb-schematics-brand-card.products-brand-selector__card--tapetech .dtb-schematics-brand-card__action {
+  border-color: rgba(23, 43, 66, .55);
+  background: rgba(255, 255, 255, .86);
+  color: #172b42;
+}
+
+.dtb-schematics-page--catalog .dtb-schematics-brand-card__action:hover {
+  transform: translateY(-1px);
+}
+
+.dtb-schematics-page--catalog .dtb-unified-parts-brand-selector__all {
+  display: flex;
+  justify-content: center;
+  padding: clamp(1rem, 2vw, 1.5rem) 0 .25rem;
+}
+
+.dtb-schematics-page--catalog .dtb-unified-parts-brand-selector__all a {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  padding: .55rem 1rem;
+  border: 1px solid #cbd7e5;
+  border-radius: .65rem;
+  background: #fff;
+  color: #173553;
+  font-size: .88rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.dtb-schematics-page--catalog .dtb-unified-parts-brand-selector__all a:hover,
+.dtb-schematics-page--catalog .dtb-unified-parts-brand-selector__all a:focus-visible {
+  border-color: var(--dtb-primary);
+  color: var(--dtb-primary);
+}
+
+.dtb-schematics-page--catalog .dtb-schematics-brand-parts-link {
+  display: flex;
+  justify-content: flex-end;
+  margin: 0 0 .6rem;
+}
+
+.dtb-schematics-page--catalog .dtb-schematics-brand-parts-link a,
+.dtb-schematics-page__content--viewer .dtb-schematic-viewer__brand-parts-link {
+  display: inline-flex;
+  min-height: 2.65rem;
+  align-items: center;
+  justify-content: center;
+  padding: .5rem .85rem;
+  border: 1px solid #cbd7e5;
+  border-radius: .65rem;
+  background: #fff;
+  color: #173553;
+  font-size: .84rem;
+  font-weight: 750;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+
+.dtb-schematics-page--catalog .dtb-schematics-brand-parts-link a:hover,
+.dtb-schematics-page--catalog .dtb-schematics-brand-parts-link a:focus-visible,
+.dtb-schematics-page__content--viewer .dtb-schematic-viewer__brand-parts-link:hover,
+.dtb-schematics-page__content--viewer .dtb-schematic-viewer__brand-parts-link:focus-visible {
+  border-color: var(--dtb-primary);
+  color: var(--dtb-primary);
+}
+
+.dtb-schematics-page--catalog .dtb-schematics-brand-parts-link a:focus-visible,
+.dtb-schematics-page__content--viewer .dtb-schematic-viewer__brand-parts-link:focus-visible {
+  outline: 3px solid var(--dtb-focus, var(--dtb-primary));
+  outline-offset: 3px;
+}
+
+@media (max-width: 639px) {
+  .dtb-schematics-page--catalog .dtb-unified-parts-brand-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dtb-schematics-page--catalog .dtb-schematics-brand-card {
+    min-height: 14.5rem;
+  }
+
+  .dtb-schematics-page--catalog .dtb-schematics-brand-parts-link {
+    justify-content: stretch;
+  }
+
+  .dtb-schematics-page--catalog .dtb-schematics-brand-parts-link a {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dtb-schematics-page--catalog .dtb-schematics-brand-card__action { transition: none; }
 }
 
 .dtb-schematics-page--catalog .products-brand-selector .dtb-selector-card__brand-logo {

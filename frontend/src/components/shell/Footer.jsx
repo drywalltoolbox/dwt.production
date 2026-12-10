@@ -13,13 +13,12 @@ const FOOTER_GROUPS = [
     links: [
       { label: 'All Products', to: '/products' },
       { label: 'Shop by Brand', to: '/products/brands' },
-      { label: 'Parts', to: '/parts' },
+      { label: 'Replacement Parts', to: '/parts' },
     ],
   },
   {
     title: 'Tools & Services',
     links: [
-      { label: 'Schematics', to: '/schematics' },
       { label: 'Repair Services', to: '/repairs' },
       { label: 'Repair Packages', to: '/repairs/packages' },
       { label: 'Project Calculators', to: '/calculators' },

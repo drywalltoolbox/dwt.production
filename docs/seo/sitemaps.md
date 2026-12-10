@@ -23,6 +23,7 @@ The index emits only child sitemaps that currently contain eligible URLs:
 - `/sitemaps/products-{page}.xml`
 - `/sitemaps/product-categories-{page}.xml`
 - `/sitemaps/schematics-{page}.xml` when public schematic detail routes are enabled and eligible routes exist
+- `/sitemaps/parts-brands-{page}.xml` when brands have published replacement parts
 - `/sitemaps/brands-{page}.xml` when a supported brand taxonomy is registered
 
 Each child is bounded to 1,000 records. Product and taxonomy pagination is deterministic by product ID or term ID; schematic URLs are derived from the public schematic projection and sliced into bounded pages.
@@ -34,8 +35,12 @@ The service maps records to the active React route contract:
 - Products: `/products/{product-slug}`
 - Product categories: `/category/{term-slug}`
 - Brands: `/products/brands/{term-slug}`
+- Replacement-part brands: `/parts/brands/{brand-slug}`, derived from parts-scoped catalog facets
+- Schematic details: `/parts/schematics/{brand}/{tool}`, with size selections sharing the family canonical
 - Static routes: the explicit public allowlist in `DTB_SitemapUrlRepository::static_routes()`
 - Guides: published, non-password-protected `dtb_guide` records that are not marked noindex; the PHP renderer resolves their initial pages from those same WordPress records. See `docs/marketing/guides-publishing.md`.
+
+Single-brand replacement-parts filters redirect to `/parts/brands/{brand-slug}`. Search, filter, and pagination query states remain out of the index and use the clean brand route as canonical.
 
 Production Apache routes the homepage and indexable public content paths
 through the WordPress front controller before serving the React shell. The
@@ -196,8 +201,8 @@ The sitemap is an allowlist, not a mirror of every React Router route. The curre
 - `/products/brands/{brand-slug}`
 - `/products/{product-slug}`
 - `/parts`
+- `/parts/brands/{brand-slug}`
 - `/category/{term-slug}`
-- `/schematics`
 - `/catalogues`
 - `/repairs`
 - `/repairs/packages`

@@ -6,6 +6,7 @@
  * mapping table), and composes header/tabs/diagram/part-dialog.
  */
 import { useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
 import SEOHead from '../shared/SEOHead';
 import { buildBreadcrumbSchema } from '../../utils/schema';
 import { AlertTriangle } from 'lucide-react';
@@ -20,6 +21,7 @@ import SchematicPageTabs from './SchematicPageTabs';
 import SchematicVariantPills, { sortVariants } from './SchematicVariantPills';
 import DiagramViewer from './DiagramViewer';
 import SchematicPartsNavigator from './SchematicPartsNavigator';
+import { brandToSlug } from '../../utils/catalogUrlState.js';
 
 export default function SchematicViewerPage({
   schematicId,
@@ -203,7 +205,7 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
           : `${toolName} Schematic`;
         const title = `${brandName} ${toolName}${activeVariant ? ` ${activeVariant.variant_label} (${activeVariant.sku})` : ''} Parts Diagram & Schematic`;
         const description = `View the ${brandName} ${toolName} parts diagram, identify numbered callouts, and open verified replacement parts.`;
-        const canonical = `/schematics/${encodeURIComponent(brandId)}/${encodeURIComponent(toolSlug)}`;
+        const canonical = `/parts/schematics/${encodeURIComponent(brandId)}/${encodeURIComponent(toolSlug)}`;
         return (
           <>
             <SEOHead
@@ -212,7 +214,7 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
               canonical={canonical}
               schema={buildBreadcrumbSchema([
                 { name: 'Home', path: '/' },
-                { name: 'Schematics', path: '/schematics' },
+                { name: 'Replacement Parts', path: '/parts' },
                 { name: `${brandName} ${toolName}`, path: canonical },
               ])}
             />
@@ -223,6 +225,12 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
                 categoryName={humanizeLabel(detail.category?.name, detail.category?.id)}
                 onBack={() => onBack(detail.brand?.id, detail.category?.id)}
               />
+              <Link
+                className="dtb-schematic-viewer__brand-parts-link"
+                to={`/parts/brands/${encodeURIComponent(brandToSlug(brandName))}`}
+              >
+                All {brandName} Parts
+              </Link>
               <SchematicVariantPills
                 variants={variantNavigation.items}
                 activeVariantId={variantNavigation.activeId}

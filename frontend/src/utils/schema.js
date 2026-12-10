@@ -224,14 +224,17 @@ export function buildBrandDirectorySchema(brands = []) {
   };
 }
 
-export function buildBrandCollectionSchema(brand) {
+export function buildBrandCollectionSchema(brand, options = {}) {
+  const { basePath = '/products/brands', collectionLabel = 'Products' } = options || {};
   if (!brand?.label || !brand?.slug) return null;
-  const path = `/products/brands/${brand.slug}`;
+  const path = `${basePath}/${brand.slug}`;
   return {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: `Shop ${brand.label} Products`,
-    description: `Explore products from ${brand.label} by category at Drywall Toolbox.`,
+    name: `Shop ${brand.label} ${collectionLabel}`,
+    description: collectionLabel === 'Replacement Parts'
+      ? `Browse replacement parts for ${brand.label} tools at Drywall Toolbox.`
+      : `Explore products from ${brand.label} by category at Drywall Toolbox.`,
     url: canonicalSiteUrl(path),
     about: { '@type': 'Brand', name: brand.label },
   };

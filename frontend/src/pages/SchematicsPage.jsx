@@ -1,7 +1,7 @@
 /**
  * frontend/src/pages/SchematicsPage.jsx
  *
- * Live implementation of the /schematics route (Phase 7 rebuild).
+ * Unified Replacement Parts entry at /parts and schematic deep routes.
  *
  * Composition (per schematics_prompt.md "REACT FRONTEND REBUILD"):
  *   SchematicsPage
@@ -20,10 +20,10 @@
  * of this module. It is left in the repo pending Phase 9 removal.
  */
 import { useCallback, useLayoutEffect, useRef } from 'react';
+import { useLocation } from 'react-router-dom';
 import AppErrorBoundary from '../components/system/AppErrorBoundary';
 import SEOHead from '../components/shared/SEOHead';
 import InteriorPageHero from '../components/shared/InteriorPageHero.jsx';
-import PartsDiscoverySwitch from '../components/shared/PartsDiscoverySwitch.jsx';
 import { buildBreadcrumbSchema } from '../utils/schema';
 import { useSchematicRouteState } from '../hooks/useSchematicRouteState';
 import { useSchematicCatalog } from '../hooks/useSchematicCatalog';
@@ -38,6 +38,7 @@ import '../styles/schematic-diagram-fit.css';
 import '../styles/schematic-parts-navigator.css';
 
 function SchematicsPageInner() {
+  const location = useLocation();
   const viewerRootRef = useRef(null);
   const routeState = useSchematicRouteState();
   const catalog = useSchematicCatalog();
@@ -114,33 +115,32 @@ function SchematicsPageInner() {
     };
   }, [isViewer]);
 
-  const title = isViewer ? 'Schematics' : 'Parts Schematics';
+  const title = 'Replacement Parts';
   const description = isViewer
     ? 'Interactive parts schematic with linked replacement parts.'
-    : 'Browse parts schematics by brand, category, and tool.';
+    : 'Choose a manufacturer to browse replacement parts or explore published tool schematics.';
 
   return (
     <>
       {!isViewer && <SEOHead
         title={title}
         description={description}
-        canonical="/schematics"
+        canonical="/parts"
+        noindex={Boolean(location.search)}
         schema={buildBreadcrumbSchema([
           { name: 'Home', path: '/' },
-          { name: 'Schematics', path: '/schematics' },
+          { name: 'Replacement Parts', path: '/parts' },
         ])}
       />}
 
       {isCatalogLanding && (
         <InteriorPageHero
           id="dtb-schematics-hero-title"
-          breadcrumbs={[{ label: 'Home', path: '/' }, { label: 'Schematics' }]}
-          title="Parts Schematics"
-          description="Find the diagram for your tool, then select a callout to identify and order the correct replacement part."
+          breadcrumbs={[{ label: 'Home', path: '/' }, { label: 'Replacement Parts' }]}
+          title="Replacement Parts"
+          description="Choose a manufacturer to shop replacement parts or find a part through its tool schematic."
         />
       )}
-
-      {!isViewer && <PartsDiscoverySwitch />}
 
       <div className={`dtb-schematics-page${!isViewer ? ' dtb-schematics-page--catalog' : ''}`}>
         <div ref={viewerRootRef} className={`dtb-schematics-page__content${isViewer ? ' dtb-schematics-page__content--viewer' : ' dtb-schematics-page__content--catalog'}`}>

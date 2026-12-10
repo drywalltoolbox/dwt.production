@@ -177,10 +177,12 @@ final class DTB_SitemapService {
 
 	private static function document( string $type, int $page ): ?string {
 		$generation = max( 1, (int) get_option( self::GENERATION_OPTION, 1 ) );
-		$route_version = in_array( $type, [ 'static', 'index', 'schematics' ], true ) && class_exists( 'DTB_SitemapUrlRepository' )
+		$route_version = in_array( $type, [ 'static', 'index', 'schematics', 'parts-brands' ], true ) && class_exists( 'DTB_SitemapUrlRepository' )
 			? hash( 'sha256', wp_json_encode( [
-				'routes'     => DTB_SitemapUrlRepository::static_routes(),
-				'schematics' => class_exists( 'DTB_StorefrontRouteRenderer' ) && DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled(),
+				'contract'     => 'route-contract-v2-parts-brands',
+				'routes'       => DTB_SitemapUrlRepository::static_routes(),
+				'schematics'   => class_exists( 'DTB_StorefrontRouteRenderer' ) && DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled(),
+				'parts_brands' => true,
 			] ) )
 			: '';
 		$cache_key  = 'drywall_cache_sitemap_' . md5( $generation . '|' . $type . '|' . $page . '|' . home_url( '/' ) . '|' . $route_version );
@@ -225,6 +227,10 @@ final class DTB_SitemapService {
 				return '' !== $taxonomy && $page <= DTB_SitemapUrlRepository::taxonomy_pages( $taxonomy )
 					? DTB_SitemapXmlRenderer::render_urlset( DTB_SitemapUrlRepository::taxonomy_urls( $taxonomy, $page, '/products/brands' ) )
 					: null;
+			case 'parts-brands':
+				return $page <= DTB_SitemapUrlRepository::parts_brand_pages()
+					? DTB_SitemapXmlRenderer::render_urlset( DTB_SitemapUrlRepository::parts_brand_urls( $page ) )
+					: null;
 			default:
 				return null;
 		}
@@ -259,6 +265,10 @@ final class DTB_SitemapService {
 			for ( $page = 1; $page <= $pages; $page++ ) {
 				$entries[] = [ 'loc' => home_url( '/sitemaps/brands-' . $page . '.xml' ) ];
 			}
+		}
+		$parts_brand_pages = DTB_SitemapUrlRepository::parts_brand_pages();
+		for ( $page = 1; $page <= $parts_brand_pages; $page++ ) {
+			$entries[] = [ 'loc' => home_url( '/sitemaps/parts-brands-' . $page . '.xml' ) ];
 		}
 
 		return $entries;

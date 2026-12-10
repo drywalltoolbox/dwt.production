@@ -13,15 +13,15 @@ test('TapeTech route identity maps the public brand ID to its established record
   assert.equal(getSchematicIdPrefix('tape-tech'), 'tapetech');
   assert.equal(getSchematicIdFromRoute('tape-tech', '76tt'), 'tapetech-76tt');
   assert.equal(getSchematicToolSlug('tapetech-76tt', 'tape-tech'), '76tt');
-  assert.equal(buildSchematicDetailPath('tapetech-76tt', 'tape-tech'), '/schematics/tape-tech/76tt');
-  assert.equal(buildSchematicDetailPath('tapetech-80xxtt', 'tape-tech', '8034TT'), '/schematics/tape-tech/80xxtt/8034tt');
+  assert.equal(buildSchematicDetailPath('tapetech-76tt', 'tape-tech'), '/parts/schematics/tape-tech/76tt');
+  assert.equal(buildSchematicDetailPath('tapetech-80xxtt', 'tape-tech', '8034TT'), '/parts/schematics/tape-tech/80xxtt/8034tt');
 });
 
 test('legacy full-ID tool segments resolve to the same canonical record and short route slug', () => {
   const id = getSchematicIdFromRoute('tapetech', 'tapetech-76tt');
   assert.equal(id, 'tapetech-76tt');
   assert.equal(getSchematicToolSlug(id, 'tape-tech'), '76tt');
-  assert.equal(buildSchematicDetailPath(id, 'tapetech'), '/schematics/tape-tech/76tt');
+    assert.equal(buildSchematicDetailPath(id, 'tapetech'), '/parts/schematics/tape-tech/76tt');
 });
 
 test('all currently published TapeTech IDs round-trip through canonical tool routes', () => {
@@ -34,7 +34,7 @@ test('all currently published TapeTech IDs round-trip through canonical tool rou
     const toolSlug = getSchematicToolSlug(id, 'tape-tech');
     assert.ok(toolSlug, `${id} should have a route tool segment`);
     assert.equal(getSchematicIdFromRoute('tape-tech', toolSlug), id);
-    assert.equal(buildSchematicDetailPath(id, 'tape-tech'), `/schematics/tape-tech/${toolSlug}`);
+    assert.equal(buildSchematicDetailPath(id, 'tape-tech'), `/parts/schematics/tape-tech/${toolSlug}`);
   }
 });
 
@@ -42,5 +42,5 @@ test('brands whose route and record prefixes match retain their existing route i
   assert.equal(getSchematicIdPrefix('columbia'), 'columbia');
   assert.equal(getSchematicIdFromRoute('columbia', 'angle-head'), 'columbia-angle-head');
   assert.equal(getSchematicToolSlug('columbia-angle-head', 'columbia'), 'angle-head');
-  assert.equal(buildSchematicDetailPath('columbia-angle-head', 'columbia', '2.5AH'), '/schematics/columbia/angle-head/2-5ah');
+  assert.equal(buildSchematicDetailPath('columbia-angle-head', 'columbia', '2.5AH'), '/parts/schematics/columbia/angle-head/2-5ah');
 });

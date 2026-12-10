@@ -256,7 +256,7 @@ export function buildCatalogUrl(query, pathParams = {}) {
     return `/products/brands/${pathParams.brandSlug}/categories/${pathParams.categorySlug}${qs}`;
   }
   if (pathParams.brandSlug) {
-    return `/products/brands/${pathParams.brandSlug}${qs}`;
+    return `${basePath === '/parts' ? '/parts/brands' : '/products/brands'}/${pathParams.brandSlug}${qs}`;
   }
   return `${basePath}${qs}`;
 }

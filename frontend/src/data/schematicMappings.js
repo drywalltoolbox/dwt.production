@@ -448,23 +448,23 @@ const SCHEMATIC_ID_TO_BRAND = (() => {
 })();
 
 /**
- * Builds the URL path for the Schematics viewer pre-selected to a given schematic.
+ * Builds a Replacement Parts URL with the requested schematic pre-selected.
  *
  * @param {string} schematicId  - e.g. 'tapetech-07tt'
- * @returns {string} URL path   - e.g. '/schematics?brand=tapetech&schematic=tapetech-07tt'
+ * @returns {string} URL path   - e.g. '/parts?schematic_brand=tape-tech&schematic=tapetech-07tt'
  */
 export function buildSchematicsUrl(schematicId, { category = '', page = null, variant = null } = {}) {
-  if (!schematicId) return '/schematics';
+  if (!schematicId) return '/parts';
   const brand = SCHEMATIC_ID_TO_BRAND[schematicId] || '';
   const brandId = getSchematicBrandIdByName(brand);
   const params = new URLSearchParams();
-  if (brandId) params.set('brand', brandId);
+  if (brandId) params.set('schematic_brand', brandId);
   if (category) {
-    params.set('category', category.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
+    params.set('schematic_category', category.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
   }
   params.set('schematic', schematicId);
   if (variant) params.set('variant', variant);
   if (page) params.set('page', String(page));
-  return `/schematics?${params.toString()}`;
+  return `/parts?${params.toString()}`;
 }
 

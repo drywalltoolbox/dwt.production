@@ -5,13 +5,12 @@
  */
 
 import { Link, useLocation } from 'react-router-dom';
-import { Wrench, Package, Settings, Ruler, Calculator } from 'lucide-react';
+import { Wrench, Package, Settings, Calculator } from 'lucide-react';
 
 const QUICK_LINKS = [
   { id: 'repairs', label: 'Repairs', sub: 'Expert service', to: '/repairs', Icon: Wrench },
   { id: 'products', label: 'Products', sub: 'Full catalog', to: '/products', Icon: Package },
-  { id: 'parts', label: 'Parts', sub: 'Replacement parts', to: '/parts', Icon: Settings },
-  { id: 'schematics', label: 'Schematics', sub: 'Tool diagrams', to: '/schematics', Icon: Ruler },
+  { id: 'parts', label: 'Replacement Parts', sub: 'Browse parts & schematics', to: '/parts', Icon: Settings },
   { id: 'calculator', label: 'Calculator', sub: 'Estimate materials', to: '/calculators', Icon: Calculator },
 ];
 

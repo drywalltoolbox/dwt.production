@@ -64,15 +64,15 @@ def humanize_identifier(value):
 def canonical_product_schematic_url(entry):
     brand_id, _ = canonical_schematic_brand(entry.get("brand", ""))
     params = {
-        "brand": brand_id,
-        "category": to_kebab(entry.get("category", "")),
+        "schematic_brand": brand_id,
+        "schematic_category": to_kebab(entry.get("category", "")),
         "schematic": entry["schematicId"],
     }
     if entry.get("variant") not in (None, ""):
         params["variant"] = entry["variant"]
     if entry.get("page") not in (None, ""):
         params["page"] = entry["page"]
-    return "/schematics?" + urlencode(params)
+    return "/parts?" + urlencode(params)
 
 
 # =====================================================================

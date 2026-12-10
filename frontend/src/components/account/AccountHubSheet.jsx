@@ -592,7 +592,7 @@ export default function AccountHubSheet({ isOpen, onClose, user, onLogin, onRegi
                   onNavigate={closeSheet}
                   links={[
                     { to: '/repairs', label: 'Repair Services', icon: Wrench },
-                    { to: '/schematics', label: 'Schematics', icon: BookOpen },
+                    { to: '/parts', label: 'Replacement Parts', icon: BookOpen },
                     { to: '/calculators', label: 'Calculators', icon: Calculator },
                   ]}
                 />

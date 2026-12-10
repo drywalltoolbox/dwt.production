@@ -4,7 +4,9 @@
  */
 export function isScrollExperienceEnabled(pathname = '/', search = '') {
   if (/^\/checkout(?:\/|$)/.test(pathname)) return false;
-  if (/^\/schematics(?:\/|$)/.test(pathname) && new URLSearchParams(search).has('schematic')) return false;
+  if (/^\/parts\/schematics(?:\/|$)/.test(pathname)) return false;
+  if ((/^\/parts$/.test(pathname) || /^\/schematics(?:\/|$)/.test(pathname))
+    && new URLSearchParams(search).has('schematic')) return false;
   return true;
 }
 

@@ -253,9 +253,13 @@ ErrorDocument 511 /errors/511.html
   RewriteRule ^products/$ /products [R=301,L,NE]
   RewriteRule ^products/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^products/brands/?$ wp/index.php?dtb_storefront=1 [QSA,L]
-  # Schematic family routes and SKU deep links use one canonical no-slash URL.
-  # The renderer returns 404 until the deployed public manifest enables the route.
-  RewriteRule ^schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?/$ /schematics/$1/$2$3 [R=301,L,NE]
+  # Replacement Parts owns the schematic family routes and SKU deep links.
+  RewriteRule ^parts/brands/([^/]+)/$ /parts/brands/$1 [R=301,L,NE]
+  RewriteRule ^parts/brands/([^/]+)$ wp/index.php?dtb_storefront=1 [QSA,L]
+  RewriteRule ^parts/schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?/$ /parts/schematics/$1/$2$3 [R=301,L,NE]
+  RewriteRule ^parts/schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?$ wp/index.php?dtb_storefront=1 [QSA,L]
+  # Legacy schematic URLs are routed to WordPress for a permanent redirect.
+  RewriteRule ^schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?/$ /parts/schematics/$1/$2$3 [R=301,L,NE]
   RewriteRule ^schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^help/guides/([a-z0-9-]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]

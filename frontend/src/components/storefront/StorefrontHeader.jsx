@@ -72,8 +72,8 @@ function UtilityIcon({ kind }) {
 }
 
 const buildProductsBrandRoute = (slug) => `/products/brands/${slug}`;
-const buildPartsBrandRoute = (slug) => `/parts?brand=${encodeURIComponent(slug)}`;
-const buildSchematicsBrandRoute = (slug) => `/schematics?brand=${encodeURIComponent(slug)}`;
+const buildPartsBrandRoute = (slug) => `/parts/brands/${encodeURIComponent(slug)}`;
+const buildSchematicsBrandRoute = (slug) => `/parts?schematic_brand=${encodeURIComponent(slug)}`;
 
 function toSearchProduct(product) {
   return {
@@ -89,6 +89,34 @@ function mapNavigationBrands(brands = []) {
     const slug = brandToSlug(name) || String(brand?.slug || '').trim();
     return name && slug ? { name, slug } : null;
   }).filter(Boolean);
+}
+
+function buildPartsDiscoveryBrandItems(partsBrands = []) {
+  const bySlug = new Map();
+  partsBrands.forEach(({ name, slug }) => {
+    bySlug.set(slug, {
+      label: name,
+      slug,
+      to: buildPartsBrandRoute(slug),
+      description: `All ${name} replacement parts`,
+      logo: getBrandLogo(slug) || getBrandLogo(name),
+    });
+  });
+
+  SCHEMATIC_BRANDS.forEach((brand) => {
+    const slug = brandToSlug(brand.name) || brand.slug;
+    const existing = bySlug.get(slug);
+    bySlug.set(slug, {
+      ...(existing || {}),
+      label: brand.name,
+      slug,
+      to: buildSchematicsBrandRoute(brand.slug),
+      description: 'Browse tool diagrams and replacement parts',
+      logo: existing?.logo || getBrandLogo(brand.slug) || getBrandLogo(brand.name),
+    });
+  });
+
+  return Array.from(bySlug.values()).sort((a, b) => a.label.localeCompare(b.label));
 }
 
 export default function Header({ onCartToggle, onMobileMenuOpen }) {
@@ -182,6 +210,7 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
 
   const drawerBrands = useMemo(() => mapNavigationBrands(navigation?.brands), [navigation]);
   const partsBrands = useMemo(() => mapNavigationBrands(navigation?.parts?.brands), [navigation]);
+  const partsDiscoveryBrands = useMemo(() => buildPartsDiscoveryBrandItems(partsBrands), [partsBrands]);
   const repairPackageGroups = useMemo(() => getRepairPackageGroups().filter(({ id }) => id !== 'diagnostic'), []);
   const drawerRepairPackages = useMemo(() => repairPackageGroups.map(({ id, label }) => ({
     id,
@@ -203,11 +232,6 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
       thumbnail: resolveCategoryThumbnail(child),
     })),
   })), [canonicalProductNavigation]);
-  const partsLandingHref = navigation?.parts?.landing?.href === '/parts'
-    ? navigation.parts.landing.href
-    : '/parts';
-  const partsLandingLabel = navigation?.parts?.landing?.label || 'Browse all replacement parts';
-
   const desktopNavItems = useMemo(() => [
     {
       id: 'products',
@@ -243,22 +267,17 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
     },
     {
       id: 'parts',
-      label: 'Parts',
-      landingTo: partsLandingHref,
-      landingLabel: partsLandingLabel,
-      landingDescription: 'Browse our complete collection of replacement parts.',
-      eyebrow: 'Explore replacement parts',
-      description: 'Discover manufacturer-specific replacement parts and find exactly what your equipment needs.',
-      heading: 'From the smallest part to the biggest fix.',
+      label: 'Replacement Parts',
+      landingTo: '/parts',
+      landingLabel: 'Browse replacement parts',
+      landingDescription: 'Choose a manufacturer to shop replacement parts or find parts through a tool schematic.',
+      eyebrow: 'Find the right replacement part',
+      description: 'Browse by manufacturer, shop all parts, or open a tool schematic to identify a callout.',
+      heading: 'Replacement parts by brand and tool diagram.',
       size: 'wide',
       columns: 2,
-      activePrefixes: ['/parts'],
-      items: partsBrands.map(({ name, slug }) => ({
-        label: name,
-        to: buildPartsBrandRoute(slug),
-        description: `Parts for ${name}`,
-        logo: getBrandLogo(slug) || getBrandLogo(name),
-      })),
+      activePrefixes: ['/parts', '/schematics'],
+      items: partsDiscoveryBrands,
     },
     {
       id: 'repairs',
@@ -278,24 +297,6 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
         description: `View ${label} repair packages`,
       })),
     },
-    {
-      id: 'schematics',
-      label: 'Schematics',
-      landingTo: '/schematics',
-      landingLabel: 'View all schematics',
-      landingDescription: 'Browse all supported brands and tool schematics.',
-      description: 'Explore our seamless, interactive schematic diagrams to locate matching parts quickly and confidently.',
-      heading: 'Find the exact replacement part for your tool.',
-      size: 'wide',
-      columns: 2,
-      activePrefixes: ['/schematics'],
-      items: SCHEMATIC_BRANDS.map(({ name, slug }) => ({
-        label: name,
-        to: buildSchematicsBrandRoute(slug),
-        description: `View ${name} schematics`,
-        logo: getBrandLogo(slug) || getBrandLogo(name),
-      })),
-    },
     ...(SHOW_CALCULATORS_NAV ? [{
       id: 'calculators',
       label: 'Calculators',
@@ -310,7 +311,7 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
       activePrefixes: ['/contact'],
       items: [],
     },
-  ], [desktopProductNavigation, drawerBrands, partsBrands, partsLandingHref, partsLandingLabel, repairPackageGroups]);
+  ], [desktopProductNavigation, drawerBrands, partsDiscoveryBrands, repairPackageGroups]);
 
   const closeMobileMenu = useCallback(() => {
     setMobileMenuOpen(false);
@@ -797,12 +798,10 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
             })) },
             { id: 'brands', label: 'Shop by Brand', to: '/products/brands',
               items: drawerBrands.map(({ name, slug }) => ({ label: name, to: buildProductsBrandRoute(slug), logo: getBrandLogo(slug) || getBrandLogo(name) })) },
-            { id: 'parts', label: 'Replacement Parts', to: partsLandingHref,
-              items: partsBrands.map(({ name, slug }) => ({ label: name, to: buildPartsBrandRoute(slug), logo: getBrandLogo(slug) || getBrandLogo(name) })) },
+            { id: 'parts', label: 'Replacement Parts', to: '/parts',
+              items: partsDiscoveryBrands.map(({ label, to, logo }) => ({ label, to, logo })) },
             { id: 'repairs', label: 'Repair Services', to: '/repairs',
               items: drawerRepairPackages.map(({ label, to }) => ({ label, to })) },
-            { id: 'schematics', label: 'Schematics', to: '/schematics',
-              items: SCHEMATIC_BRANDS.map(({ name, slug }) => ({ label: name, to: buildSchematicsBrandRoute(slug), logo: getBrandLogo(slug) || getBrandLogo(name) })) },
           ]}
         />
       </StorefrontMobileDrawer>

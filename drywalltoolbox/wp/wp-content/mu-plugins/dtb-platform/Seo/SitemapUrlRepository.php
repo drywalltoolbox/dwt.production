@@ -24,7 +24,6 @@ final class DTB_SitemapUrlRepository {
 			'/products'         => 'products',
 			'/products/brands'  => 'brands',
 			'/parts'            => 'parts',
-			'/schematics'       => 'schematics',
 			'/catalogues'       => 'catalogues',
 			'/repairs'          => 'repairs',
 			'/repairs/packages' => 'repair-packages',
@@ -294,6 +293,79 @@ final class DTB_SitemapUrlRepository {
 		return array_slice( $urls, $offset, self::PAGE_SIZE );
 	}
 
+	public static function parts_brand_pages(): int {
+		$urls = self::public_parts_brand_urls();
+		return empty( $urls ) ? 0 : (int) ceil( count( $urls ) / self::PAGE_SIZE );
+	}
+
+	/** @return array<int,array{loc:string,label?:string}> */
+	public static function parts_brand_urls( int $page ): array {
+		$urls   = self::public_parts_brand_urls();
+		$offset = ( max( 1, $page ) - 1 ) * self::PAGE_SIZE;
+		return array_slice( $urls, $offset, self::PAGE_SIZE );
+	}
+
+	/** Return only brand routes represented by the authoritative replacement-parts catalog facet. */
+	private static function public_parts_brand_urls(): array {
+		$brand_taxonomy = self::brand_taxonomy();
+		if ( '' === $brand_taxonomy || ! class_exists( 'DTB_BrandNormalizer' ) || ! function_exists( 'rest_do_request' ) ) {
+			return [];
+		}
+		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
+		$cache_key  = 'dtb_parts_brand_sitemap_urls_' . md5( $generation . '|parts-brand-route-v1' );
+		$cached     = get_transient( $cache_key );
+		if ( is_array( $cached ) ) {
+			return $cached;
+		}
+
+		$request = new WP_REST_Request( 'GET', '/dtb/v1/catalog/facets' );
+		$request->set_param( 'is_parts', '1' );
+		$response = rest_do_request( $request );
+		if ( is_wp_error( $response ) || ! $response instanceof WP_REST_Response || 200 !== $response->get_status() ) {
+			return [];
+		}
+		$data   = $response->get_data();
+		$brands = is_array( $data ) ? (array) ( $data['brands'] ?? [] ) : [];
+		$terms  = get_terms( [ 'taxonomy' => $brand_taxonomy, 'hide_empty' => true, 'number' => self::PAGE_SIZE ] );
+		if ( is_wp_error( $terms ) ) {
+			return [];
+		}
+		$known_route_slugs = [];
+		foreach ( $terms as $term ) {
+			if ( ! $term instanceof WP_Term ) {
+				continue;
+			}
+			$normalized_term = DTB_BrandNormalizer::normalize( (string) $term->name );
+			$term_route_slug = sanitize_title( (string) ( $normalized_term['slug'] ?? '' ) );
+			if ( '' !== $term_route_slug ) {
+				$known_route_slugs[ $term_route_slug ] = true;
+			}
+		}
+		$urls   = [];
+		$seen   = [];
+		foreach ( $brands as $brand ) {
+			if ( ! is_array( $brand ) || absint( $brand['productCount'] ?? 0 ) < 1 ) {
+				continue;
+			}
+			$label = trim( (string) ( $brand['label'] ?? '' ) );
+			if ( '' === $label ) {
+				continue;
+			}
+			$normalized = DTB_BrandNormalizer::normalize( $label );
+			$slug       = sanitize_title( (string) ( $normalized['slug'] ?? '' ) );
+			if ( '' === $slug || isset( $seen[ $slug ] ) || ! isset( $known_route_slugs[ $slug ] ) ) {
+				continue;
+			}
+			$seen[ $slug ] = true;
+			$urls[]        = [
+				'loc'   => home_url( '/parts/brands/' . rawurlencode( $slug ) ),
+				'label' => sanitize_text_field( $label ),
+			];
+		}
+		set_transient( $cache_key, $urls, HOUR_IN_SECONDS );
+		return $urls;
+	}
+
 	/**
 	 * Derive only canonical family routes from the public schematic projection.
 	 * Size variants share the family URL and are not sitemap entries.
@@ -310,7 +382,7 @@ final class DTB_SitemapUrlRepository {
 		}
 
 		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
-		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|enabled|route-identity-v2' );
+		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|enabled|route-identity-v3' );
 		$cached     = get_transient( $cache_key );
 		if ( is_array( $cached ) ) {
 			return $cached;
@@ -336,7 +408,7 @@ final class DTB_SitemapUrlRepository {
 			if ( null === $route_parts ) {
 				continue;
 			}
-			$path = '/schematics/' . rawurlencode( $route_parts['brand'] ) . '/' . rawurlencode( $route_parts['tool'] );
+			$path = '/parts/schematics/' . rawurlencode( $route_parts['brand'] ) . '/' . rawurlencode( $route_parts['tool'] );
 			if ( isset( $seen[ $path ] ) ) {
 				continue;
 			}

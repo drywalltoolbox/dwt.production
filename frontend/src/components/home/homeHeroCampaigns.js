@@ -19,8 +19,8 @@ const ALL_HOME_HERO_CAMPAIGNS = [
     titleLines: ['Right Part.', 'No Guesswork.'],
     accentLine: 1,
     description: 'Browse by brand or use our interactive schematics to find the exact replacement part you need.',
-    primaryAction: { label: 'Shop Parts', to: '/parts' },
-    secondaryAction: { label: 'View Schematics', to: '/schematics' },
+    primaryAction: { label: 'Replacement Parts', to: '/parts' },
+    secondaryAction: { label: 'Shop all parts', to: '/parts?all=1' },
   },
   {
     id: 'repairs',

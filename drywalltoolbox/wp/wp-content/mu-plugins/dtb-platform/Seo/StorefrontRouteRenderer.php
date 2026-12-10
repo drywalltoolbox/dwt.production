@@ -186,6 +186,69 @@ final class DTB_StorefrontRouteRenderer {
 		if ( str_starts_with( $path, '/staging/' ) ) {
 			return;
 		}
+		if ( '/schematics' === $path || str_starts_with( $path, '/schematics/' ) ) {
+			$target = '/parts' . substr( $path, strlen( '/schematics' ) );
+			if ( '/parts' === $target && isset( $_GET['brand'] ) && is_string( $_GET['brand'] ) ) {
+				$_GET['schematic_brand'] = sanitize_key( wp_unslash( $_GET['brand'] ) );
+			}
+			if ( '/parts' === $target && isset( $_GET['category'] ) && is_string( $_GET['category'] ) ) {
+				$_GET['schematic_category'] = sanitize_key( wp_unslash( $_GET['category'] ) );
+			}
+			$query = [];
+			foreach ( [ 'schematic_brand', 'schematic_category', 'schematic', 'page', 'variant' ] as $key ) {
+				if ( isset( $_GET[ $key ] ) && is_string( $_GET[ $key ] ) ) {
+					$query[ $key ] = sanitize_text_field( wp_unslash( $_GET[ $key ] ) );
+				}
+			}
+			$url = home_url( $target );
+			if ( $query ) {
+				$url = add_query_arg( $query, $url );
+			}
+			nocache_headers();
+			wp_safe_redirect( $url, 301, 'Drywall Toolbox' );
+			exit;
+		}
+		if ( '/parts' === $path && isset( $_GET['brand'] ) && is_string( $_GET['brand'] ) && ! str_contains( (string) wp_unslash( $_GET['brand'] ), ',' ) && class_exists( 'DTB_BrandNormalizer' ) ) {
+			$brand = DTB_BrandNormalizer::normalize( sanitize_text_field( wp_unslash( $_GET['brand'] ) ) );
+			$slug  = sanitize_title( (string) ( $brand['slug'] ?? '' ) );
+			if ( '' !== $slug ) {
+				$query = [];
+				foreach ( [ 'category', 'display_category', 'tool_family', 'product_kind', 'builder_slot', 'workflow_scope', 'search', 'page', 'per_page', 'sort' ] as $key ) {
+					if ( isset( $_GET[ $key ] ) && is_string( $_GET[ $key ] ) ) {
+						$query[ $key ] = sanitize_text_field( wp_unslash( $_GET[ $key ] ) );
+					}
+				}
+				$url = home_url( '/parts/brands/' . rawurlencode( $slug ) );
+				if ( $query ) {
+					$url = add_query_arg( $query, $url );
+				}
+				nocache_headers();
+				wp_safe_redirect( $url, 301, 'Drywall Toolbox' );
+				exit;
+			}
+		}
+		if ( preg_match( '~^/parts/brands/([^/]+)$~uD', $path, $parts_brand_match ) && class_exists( 'DTB_BrandNormalizer' ) ) {
+			$label = DTB_BrandNormalizer::label_from_slug( sanitize_title( $parts_brand_match[1] ) );
+			if ( '' !== $label ) {
+				$brand = DTB_BrandNormalizer::normalize( $label );
+				$slug  = sanitize_title( (string) ( $brand['slug'] ?? '' ) );
+				if ( '' !== $slug && $slug !== $parts_brand_match[1] ) {
+					$query = [];
+					foreach ( [ 'category', 'display_category', 'tool_family', 'product_kind', 'builder_slot', 'workflow_scope', 'search', 'page', 'per_page', 'sort' ] as $key ) {
+						if ( isset( $_GET[ $key ] ) && is_string( $_GET[ $key ] ) ) {
+							$query[ $key ] = sanitize_text_field( wp_unslash( $_GET[ $key ] ) );
+						}
+					}
+					$url = home_url( '/parts/brands/' . rawurlencode( $slug ) );
+					if ( $query ) {
+						$url = add_query_arg( $query, $url );
+					}
+					nocache_headers();
+					wp_safe_redirect( $url, 301, 'Drywall Toolbox' );
+					exit;
+				}
+			}
+		}
 
 		$schematic_route = self::schematic_route( $path );
 		if ( null !== $schematic_route ) {
@@ -194,7 +257,7 @@ final class DTB_StorefrontRouteRenderer {
 
 		$taxonomy_route = self::taxonomy_route( $path );
 		if ( null !== $taxonomy_route ) {
-			self::render_taxonomy( $taxonomy_route['taxonomy'], $taxonomy_route['slug'], $path, $method );
+			self::render_taxonomy( $taxonomy_route['taxonomy'], $taxonomy_route['slug'], $path, $method, (bool) ( $taxonomy_route['parts'] ?? false ) );
 		}
 
 		$guide_route = apply_filters( 'dtb_storefront_guide_route', null, $path );
@@ -293,12 +356,12 @@ final class DTB_StorefrontRouteRenderer {
 	}
 
 	/**
-	 * Resolve /schematics/{brand}/{tool}[/{sku-slug}] public routes.
+	 * Resolve /parts/schematics/{brand}/{tool}[/{sku-slug}] public routes.
 	 *
 	 * @return array{brand:string,tool:string,variant:string}|null
 	 */
 	private static function schematic_route( string $path ): ?array {
-		if ( ! preg_match( '~^/schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(?:/([a-z0-9-]+))?$~D', $path, $matches ) ) {
+		if ( ! preg_match( '~^/parts/schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(?:/([a-z0-9-]+))?$~D', $path, $matches ) ) {
 			return null;
 		}
 
@@ -428,7 +491,7 @@ final class DTB_StorefrontRouteRenderer {
 		if ( '' === $brand_name || '' === $tool_name ) {
 			self::unavailable();
 		}
-		$canonical_path = '/schematics/' . rawurlencode( $brand_id ) . '/' . rawurlencode( $tool_slug );
+		$canonical_path = '/parts/schematics/' . rawurlencode( $brand_id ) . '/' . rawurlencode( $tool_slug );
 		$canonical      = home_url( $canonical_path );
 		$title          = $brand_name . ' ' . $tool_name . ' Parts Diagram & Schematic | Drywall Toolbox';
 		if ( is_array( $selected_variant ) ) {
@@ -442,7 +505,7 @@ final class DTB_StorefrontRouteRenderer {
 		);
 
 		$content = '<main class="dtb-home-static-fallback dtb-route-static-content dtb-schematic-static-content">';
-		$content .= '<nav aria-label="Breadcrumb"><ol><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/schematics' ) ) . '">Schematics</a></li><li aria-current="page">' . esc_html( $brand_name . ' ' . $tool_name ) . '</li></ol></nav>';
+		$content .= '<nav aria-label="Breadcrumb"><ol><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/parts' ) ) . '">Replacement Parts</a></li><li aria-current="page">' . esc_html( $brand_name . ' ' . $tool_name ) . '</li></ol></nav>';
 		$content .= '<h1>' . esc_html( $brand_name . ' ' . $tool_name . ' Parts Diagram & Schematic' ) . '</h1>';
 		$content .= '<p>' . esc_html( $description ) . '</p>';
 
@@ -566,7 +629,7 @@ final class DTB_StorefrontRouteRenderer {
 		if ( $unlinked_rows > 0 ) {
 			$content .= '<p>' . esc_html( number_format_i18n( $unlinked_rows ) ) . ' callouts do not currently have a verified public product link.</p>';
 		}
-		$content .= '</section><p><a href="' . esc_url( home_url( '/schematics' ) ) . '">Back to all schematics</a> · <a href="' . esc_url( home_url( '/parts' ) ) . '">Browse replacement parts</a></p></main>';
+		$content .= '</section><p><a href="' . esc_url( home_url( '/parts' ) ) . '">Back to Replacement Parts</a></p></main>';
 
 		self::render_route_document( $title, $description, $canonical, $content, $method, false, $first_image );
 	}
@@ -578,7 +641,7 @@ final class DTB_StorefrontRouteRenderer {
 		exit;
 	}
 
-	/** @return array{taxonomy:string,slug:string}|null */
+	/** @return array{taxonomy:string,slug:string,parts?:bool}|null */
 	private static function taxonomy_route( string $path ): ?array {
 		if ( preg_match( '~^/category/([^/]+)$~uD', $path, $matches ) ) {
 			return [ 'taxonomy' => 'product_cat', 'slug' => $matches[1] ];
@@ -587,10 +650,14 @@ final class DTB_StorefrontRouteRenderer {
 			$taxonomy = DTB_SitemapUrlRepository::brand_taxonomy();
 			return '' !== $taxonomy ? [ 'taxonomy' => $taxonomy, 'slug' => $matches[1] ] : null;
 		}
+		if ( preg_match( '~^/parts/brands/([^/]+)$~uD', $path, $matches ) && class_exists( 'DTB_SitemapUrlRepository' ) ) {
+			$taxonomy = DTB_SitemapUrlRepository::brand_taxonomy();
+			return '' !== $taxonomy ? [ 'taxonomy' => $taxonomy, 'slug' => $matches[1], 'parts' => true ] : null;
+		}
 		return null;
 	}
 
-	private static function render_taxonomy( string $taxonomy, string $slug, string $path, string $method ): void {
+	private static function render_taxonomy( string $taxonomy, string $slug, string $path, string $method, bool $parts = false ): void {
 		if ( ! taxonomy_exists( $taxonomy ) ) {
 			self::unavailable();
 		}
@@ -626,10 +693,10 @@ final class DTB_StorefrontRouteRenderer {
 		$products          = [];
 		$max_pages         = 1;
 		if ( $is_product_cat || $is_product_brand ) {
-			$product_page = self::taxonomy_products( $taxonomy, $term, $is_product_cat, $page );
+			$product_page = self::taxonomy_products( $taxonomy, $term, $is_product_cat, $page, $parts );
 			$products     = $product_page['products'];
 			$max_pages    = $product_page['max_pages'];
-			if ( empty( $products ) && 0 === (int) $term->count ) {
+			if ( empty( $products ) && ( $parts || 0 === (int) $term->count ) ) {
 				status_header( 404 );
 				header( 'Cache-Control: public, max-age=60' );
 				exit;
@@ -646,15 +713,24 @@ final class DTB_StorefrontRouteRenderer {
 		}
 
 		$description = self::plain_text( (string) $term->description );
-		if ( '' === $description ) {
+		if ( $parts ) {
+			$description = 'Browse replacement parts for ' . $term->name . ' drywall tools.' . ( '' !== $description ? ' ' . $description : ' Confirm the exact model and part number before ordering.' );
+		} elseif ( '' === $description ) {
 			$description = 'Browse ' . $term->name . ' products from Drywall Toolbox.';
 		}
 		$description = self::truncate( $description, 160 );
-		$title     = $term->name . ' | Drywall Toolbox';
+		$title     = $parts ? $term->name . ' Replacement Parts | Drywall Toolbox' : $term->name . ' | Drywall Toolbox';
 		$canonical = home_url( $path );
-		$content   = '<main class="dtb-home-static-fallback dtb-route-static-content"><h1>' . esc_html( $term->name ) . '</h1><p>' . esc_html( $description ) . '</p><p><a href="' . esc_url( home_url( '/products' ) ) . '">Browse all products</a></p>';
+		$heading   = $parts ? $term->name . ' Replacement Parts' : $term->name;
+		$browse_url = $parts ? '/parts' : '/products';
+		$browse_label = $parts ? 'Browse all replacement parts' : 'Browse all products';
+		$content   = '<main class="dtb-home-static-fallback dtb-route-static-content">';
+		if ( $parts ) {
+			$content .= '<nav aria-label="Breadcrumb"><ol><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/parts' ) ) . '">Replacement Parts</a></li><li aria-current="page">' . esc_html( $term->name . ' Replacement Parts' ) . '</li></ol></nav>';
+		}
+		$content .= '<h1>' . esc_html( $heading ) . '</h1><p>' . esc_html( $description ) . '</p><p><a href="' . esc_url( home_url( $browse_url ) ) . '">' . esc_html( $browse_label ) . '</a></p>';
 		if ( ( $is_product_cat || $is_product_brand ) && ! empty( $products ) ) {
-			$section_heading = $is_product_cat ? 'Products in ' . $term->name : 'Products from ' . $term->name;
+			$section_heading = $parts ? 'Replacement parts from ' . $term->name : ( $is_product_cat ? 'Products in ' . $term->name : 'Products from ' . $term->name );
 			$content        .= '<section aria-labelledby="dtb-taxonomy-products-heading"><h2 id="dtb-taxonomy-products-heading">' . esc_html( $section_heading ) . '</h2><ul>';
 			foreach ( $products as $product ) {
 				$product_slug = trim( (string) $product->get_slug() );
@@ -664,6 +740,9 @@ final class DTB_StorefrontRouteRenderer {
 				}
 
 				$content .= '<li><a href="' . esc_url( home_url( '/products/' . rawurlencode( $product_slug ) ) ) . '">' . esc_html( $product_name ) . '</a>';
+				if ( $parts && '' !== trim( (string) $product->get_sku() ) ) {
+					$content .= '<p>Part number: ' . esc_html( (string) $product->get_sku() ) . '</p>';
+				}
 				$product_summary = self::plain_text( (string) $product->get_short_description() );
 				if ( '' !== $product_summary ) {
 					$content .= '<p>' . esc_html( self::truncate( $product_summary, 180 ) ) . '</p>';
@@ -685,13 +764,13 @@ final class DTB_StorefrontRouteRenderer {
 			}
 		}
 		$content .= '</main>';
-		$noindex = isset( $_GET['page'] ) || isset( $_GET['per_page'] ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- public, read-only catalog pagination.
-		$schema = $noindex ? null : self::build_taxonomy_schema( $taxonomy, $term, $path, $products, $description, $is_product_cat, $is_product_brand );
+		$noindex = isset( $_GET['page'] ) || isset( $_GET['per_page'] ) || ( $parts && self::has_noncanonical_catalog_query( $path ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- public, read-only catalog filters and pagination.
+		$schema = $noindex ? null : self::build_taxonomy_schema( $taxonomy, $term, $path, $products, $description, $is_product_cat, $is_product_brand, $parts );
 		self::render_route_document( $title, $description, $canonical, $content, $method, $noindex, '', $schema );
 	}
 
 	/** Build CollectionPage, visible-item ListItem, and breadcrumb data from the rendered taxonomy page. */
-	private static function build_taxonomy_schema( string $taxonomy, WP_Term $term, string $path, array $products, string $description, bool $is_product_cat, bool $is_product_brand ): ?array {
+	private static function build_taxonomy_schema( string $taxonomy, WP_Term $term, string $path, array $products, string $description, bool $is_product_cat, bool $is_product_brand, bool $parts = false ): ?array {
 		$items = [];
 		foreach ( $products as $product ) {
 			if ( ! $product instanceof WC_Product || 'publish' !== $product->get_status() ) {
@@ -712,12 +791,12 @@ final class DTB_StorefrontRouteRenderer {
 
 		$collection = [
 			'@type'       => 'CollectionPage',
-			'name'        => (string) $term->name,
+			'name'        => $parts ? $term->name . ' Replacement Parts' : (string) $term->name,
 			'description' => $description,
 			'url'         => home_url( $path ),
 			'mainEntity'  => [
 				'@type'           => 'ItemList',
-				'name'            => (string) $term->name,
+				'name'            => $parts ? $term->name . ' Replacement Parts' : (string) $term->name,
 				'itemListElement' => $items,
 			],
 		];
@@ -726,7 +805,7 @@ final class DTB_StorefrontRouteRenderer {
 			[ '@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => home_url( '/' ) ],
 		];
 		if ( $is_product_brand ) {
-			$crumbs[] = [ '@type' => 'ListItem', 'position' => 2, 'name' => 'Brands', 'item' => home_url( '/products/brands' ) ];
+			$crumbs[] = [ '@type' => 'ListItem', 'position' => 2, 'name' => $parts ? 'Replacement Parts' : 'Brands', 'item' => home_url( $parts ? '/parts' : '/products/brands' ) ];
 		} elseif ( $is_product_cat ) {
 			$ancestor_ids = array_reverse( get_ancestors( (int) $term->term_id, $taxonomy, 'taxonomy' ) );
 			foreach ( $ancestor_ids as $ancestor_id ) {
@@ -741,7 +820,7 @@ final class DTB_StorefrontRouteRenderer {
 				}
 			}
 		}
-		$crumbs[] = [ '@type' => 'ListItem', 'position' => count( $crumbs ) + 1, 'name' => (string) $term->name, 'item' => home_url( $path ) ];
+		$crumbs[] = [ '@type' => 'ListItem', 'position' => count( $crumbs ) + 1, 'name' => $parts ? $term->name . ' Replacement Parts' : (string) $term->name, 'item' => home_url( $path ) ];
 
 		return [
 			'@context' => 'https://schema.org',
@@ -760,9 +839,58 @@ final class DTB_StorefrontRouteRenderer {
 	 * @param bool    $category Whether WooCommerce's category query should include descendants.
 	 * @return array{products:array<int,WC_Product>,max_pages:int}
 	 */
-	private static function taxonomy_products( string $taxonomy, WP_Term $term, bool $category, int $page ): array {
+	private static function taxonomy_products( string $taxonomy, WP_Term $term, bool $category, int $page, bool $parts = false ): array {
 		if ( ! function_exists( 'wc_get_products' ) ) {
 			self::unavailable();
+		}
+		if ( $parts ) {
+			if ( ! class_exists( 'DTB_CatalogProductRepository' ) || ! class_exists( 'DTB_BrandNormalizer' ) ) {
+				self::unavailable();
+			}
+			$brand      = DTB_BrandNormalizer::normalize( (string) $term->name );
+			$brand_slug = sanitize_title( (string) ( $brand['slug'] ?? '' ) );
+			if ( '' === $brand_slug ) {
+				self::unavailable();
+			}
+			$result = DTB_CatalogProductRepository::find_ids( [
+				'brand'      => $brand_slug,
+				'is_parts'   => 1,
+				'page'       => $page,
+				'per_page'   => 25,
+				'sort'       => 'popular',
+				'include_total' => true,
+			] );
+			$ids = array_values( array_filter( array_map( 'absint', (array) ( $result['ids'] ?? [] ) ) ) );
+			if ( empty( $ids ) ) {
+				return [ 'products' => [], 'max_pages' => max( 1, absint( $result['totalPages'] ?? 1 ) ) ];
+			}
+			try {
+				$queried_products = wc_get_products( [
+					'include'    => $ids,
+					'limit'      => count( $ids ),
+					'status'     => 'publish',
+					'visibility' => 'visible',
+					'return'     => 'objects',
+				] );
+			} catch ( Throwable $error ) {
+				self::unavailable();
+			}
+			if ( ! is_array( $queried_products ) ) {
+				self::unavailable();
+			}
+			$by_id = [];
+			foreach ( $queried_products as $product ) {
+				if ( $product instanceof WC_Product ) {
+					$by_id[ $product->get_id() ] = $product;
+				}
+			}
+			$products = [];
+			foreach ( $ids as $id ) {
+				if ( isset( $by_id[ $id ] ) ) {
+					$products[] = $by_id[ $id ];
+				}
+			}
+			return [ 'products' => $products, 'max_pages' => max( 1, absint( $result['totalPages'] ?? 1 ) ) ];
 		}
 
 		$args = [
@@ -784,7 +912,6 @@ final class DTB_StorefrontRouteRenderer {
 				'term_id'  => (int) $term->term_id,
 			];
 		}
-
 		try {
 			$products = wc_get_products( $args );
 		} catch ( Throwable $error ) {
@@ -805,7 +932,6 @@ final class DTB_StorefrontRouteRenderer {
 		$links = [
 			'/products'   => 'Browse all products',
 			'/parts'      => 'Find replacement parts',
-			'/schematics' => 'Browse tool schematics',
 		];
 		foreach ( array_slice( is_array( $product['categories'] ?? null ) ? $product['categories'] : [], 0, 5 ) as $category ) {
 			if ( ! is_array( $category ) || ! is_string( $category['slug'] ?? null ) || ! is_string( $category['name'] ?? null ) ) {
@@ -1059,6 +1185,20 @@ final class DTB_StorefrontRouteRenderer {
 				$html .= '</ul></nav>';
 			}
 		}
+		if ( '/parts' === $path && class_exists( 'DTB_SitemapUrlRepository' ) ) {
+			$brand_links = DTB_SitemapUrlRepository::parts_brand_urls( 1 );
+			if ( $brand_links ) {
+				$html .= '<nav aria-label="Replacement parts by brand"><h2>Browse replacement parts by brand</h2><ul>';
+				foreach ( $brand_links as $item ) {
+					$href  = wp_parse_url( (string) ( $item['loc'] ?? '' ), PHP_URL_PATH );
+					$label = trim( (string) ( $item['label'] ?? '' ) );
+					if ( is_string( $href ) && str_starts_with( $href, '/' ) && '' !== $label ) {
+						$html .= '<li><a href="' . esc_url( home_url( $href ) ) . '">' . esc_html( $label . ' Replacement Parts' ) . '</a></li>';
+					}
+				}
+				$html .= '</ul></nav>';
+			}
+		}
 		if ( '/products/brands' === $path && class_exists( 'DTB_SitemapUrlRepository' ) ) {
 			$brand_links = DTB_SitemapUrlRepository::brand_links();
 			if ( ! empty( $brand_links ) ) {
@@ -1197,7 +1337,7 @@ final class DTB_StorefrontRouteRenderer {
 	}
 
 	private static function has_noncanonical_catalog_query( string $path ): bool {
-		if ( '/products' !== $path && '/products/brands' !== $path ) {
+		if ( ! in_array( $path, [ '/products', '/products/brands', '/parts' ], true ) && ! preg_match( '~^/parts/brands/[a-z0-9-]+$~D', $path ) ) {
 			return false;
 		}
 		foreach ( array_keys( $_GET ) as $key ) {

@@ -57,7 +57,7 @@ The optimizer never creates WooCommerce products and never rewrites SKU, MPN, br
 
 When an expected source file is missing or unreadable, source projection is reported as `Not evaluable`, never `Aligned`. The optimizer records that source as an outstanding source-level issue and does not fabricate a part-level diagnosis from stale persisted data.
 
-The dashboard reports whether the SiteGround 2026 directory is detected, its bounded image count, the effective source mode, and direct links to the public catalog endpoint and `/schematics` storefront route. It never exposes an absolute server path.
+The dashboard reports whether the SiteGround 2026 directory is detected, its bounded image count, the effective source mode, and direct links to the public catalog endpoint and `/parts` storefront route. It never exposes an absolute server path.
 
 The control center does not accept arbitrary filesystem paths, edit diagram graphics, edit hotspot coordinates, create products, or write post meta directly. It delegates mutations to application services and presents operator-scoped run results.
 
@@ -123,11 +123,11 @@ This repository does not contain a live WordPress database. PHP syntax and stati
 
 ## 9. Public storefront route and discoverability contract
 
-The public schematic detail route is `/schematics/{brand}/{tool}`. The tool segment is the canonical record ID with its configured record prefix removed; for TapeTech, `/schematics/tape-tech/76tt` resolves API record `tapetech-76tt`. Inbound legacy routes that put the full record ID in the tool segment, such as `/schematics/tape-tech/tapetech-76tt`, remain readable and canonicalize to the short tool segment. A SKU-specific selection is shareable at `/schematics/{brand}/{tool}/{sku-slug}` when that SKU is present in the published schematic record. The size path is a deep link into the shared diagram record; it is not a separate schematic entity and must not create a separate sitemap URL or self-canonical page.
+Brand parts listings use `/parts/brands/{brand-slug}` and are indexable only when the parts-scoped catalog contains published products for that brand. The public schematic detail route is `/parts/schematics/{brand}/{tool}`. The tool segment is the canonical record ID with its configured record prefix removed; for TapeTech, `/parts/schematics/tape-tech/76tt` resolves API record `tapetech-76tt`. Legacy `/schematics/{brand}/{tool}` routes, including routes containing the full record ID, permanently redirect to the corresponding `/parts/schematics/` path. A SKU-specific selection is shareable at `/parts/schematics/{brand}/{tool}/{sku-slug}` when that SKU is present in the published schematic record. The size path is a deep link into the shared diagram record; it is not a separate schematic entity and must not create a separate sitemap URL or self-canonical page.
 
 The server route renderer reads only the published DTB public projection. It emits meaningful initial HTML for the diagram, available size choices, and callout list. A callout links to a WooCommerce product only after the current product/variation object is confirmed published and has a canonical storefront destination. Unresolved or unlinked callouts remain descriptive text; no product, price, stock, or compatibility claim is inferred.
 
-The family route is the canonical URL for every size selection. Trailing-slash requests redirect to the no-slash form, matching product route, sitemap, metadata, and structured URL conventions. Legacy query-string schematic links remain supported and are promoted client-side to the stable path form.
+The family route is the canonical URL for every size selection. Trailing-slash requests redirect to the no-slash form, matching product route, sitemap, metadata, and structured URL conventions. Legacy `/schematics` routes and query-string links remain supported as redirects/aliases into the unified `/parts` experience.
 
 The server renderer and sitemap inventory are guarded by `capabilities.schematic_detail_routes` in the deployed `storefront-public-routes.json` manifest. Keep this capability disabled until the matching frontend route is deployed. Once enabled, the sitemap emits only one family URL per published schematic; SKU deep links are excluded. Schematic saves and public catalog version changes invalidate the sitemap generation.
 

@@ -16,7 +16,6 @@
       "links": [
         { "label": "Shop all drywall tools", "href": "/products" },
         { "label": "Browse replacement parts", "href": "/parts" },
-        { "label": "Browse tool schematics", "href": "/schematics" },
         { "label": "Learn about drywall tool repair", "href": "/repairs" },
         { "label": "Compare repair packages", "href": "/repairs/packages" },
         { "label": "Start a repair request", "href": "/repairs/start" },
@@ -38,7 +37,7 @@
       "links": [
         { "label": "Browse brands", "href": "/products/brands" },
         { "label": "Find replacement parts", "href": "/parts" },
-        { "label": "View tool schematics", "href": "/schematics" },
+        { "label": "View tool schematics", "href": "/parts" },
         { "label": "Compare repair packages", "href": "/repairs/packages" }
       ]
     },
@@ -54,37 +53,21 @@
       "links": [
         { "label": "Shop all products", "href": "/products" },
         { "label": "Search replacement parts", "href": "/parts" },
-        { "label": "Browse schematics", "href": "/schematics" }
+        { "label": "Browse schematics", "href": "/parts" }
       ]
     },
     "/parts": {
-      "title": "Drywall Tool Replacement Parts",
-      "description": "Shop professional drywall replacement parts, service kits, and repair components from leading brands.",
-      "heading": "Find Drywall Tool Replacement Parts",
-      "intro": "Search replacement parts by manufacturer and category, or open a schematic to identify a diagram callout. Check the part number and tool model against your equipment before ordering.",
+      "title": "Drywall Tool Replacement Parts and Schematics",
+      "description": "Find replacement parts for professional drywall tools by brand and model. Browse schematics to identify callouts, then shop verified part listings.",
+      "heading": "Find Replacement Parts by Brand or Tool",
+      "intro": "Choose a manufacturer to browse replacement parts or open a tool schematic to identify a diagram callout. Check the exact part number and tool model before ordering.",
       "sections": [
         { "heading": "Identify the correct part", "text": "Use product details and tool diagrams to confirm the part you need. A shared name or appearance alone does not establish fit; verify the model and part number." },
         { "heading": "Need help with a repair?", "text": "Review repair packages and service options if your tool needs more than a replacement part." }
       ],
       "links": [
-        { "label": "Browse tool schematics", "href": "/schematics" },
         { "label": "Shop tools and supplies", "href": "/products" },
         { "label": "Compare repair packages", "href": "/repairs/packages" }
-      ]
-    },
-    "/schematics": {
-      "title": "Drywall Tool Parts Schematics",
-      "description": "Browse parts schematics by brand, category, and tool.",
-      "heading": "Drywall Tool Parts Schematics",
-      "intro": "Find a diagram for your drywall tool by brand and model. Schematics help identify part callouts and connect them with replacement parts in the catalog.",
-      "sections": [
-        { "heading": "Use a schematic to identify a part", "text": "Select a tool diagram and review its numbered callouts. Confirm the tool model and part number before ordering; a diagram supports identification but does not replace checking your equipment." },
-        { "heading": "Continue to parts or service", "text": "Open a linked replacement part or compare repair services when the tool needs inspection or repair." }
-      ],
-      "links": [
-        { "label": "Search replacement parts", "href": "/parts" },
-        { "label": "Shop drywall tools", "href": "/products" },
-        { "label": "Compare repair services", "href": "/repairs/packages" }
       ]
     },
     "/catalogues": {
@@ -160,7 +143,7 @@
       ],
       "links": [
         { "label": "Browse products", "href": "/products" },
-        { "label": "Find parts with schematics", "href": "/schematics" },
+        { "label": "Find parts with schematics", "href": "/parts" },
         { "label": "Start a return", "href": "/returns" },
         { "label": "Start a repair request", "href": "/repairs/start" },
         { "label": "Contact support", "href": "/contact" }
@@ -177,7 +160,6 @@
       ],
       "links": [
         { "label": "Read the Automatic Tapers guide", "href": "/help/guides/automatic-taper-setup" },
-        { "label": "Browse tool schematics", "href": "/schematics" },
         { "label": "Review repair services", "href": "/repairs" },
         { "label": "Visit the Help Center", "href": "/help" }
       ]
@@ -196,7 +178,7 @@
         { "heading": "Troubleshoot without forcing the tool", "text": "If tape will not advance, pause and check the roll, tape path, cutter area, and dried compound. If delivery is uneven, confirm the tool is filled and primed, the compound is workable, and the path is clear. If tape lifts or wrinkles, recheck tracking and coverage on a test surface. Stop when a jam or adjustment is unclear and follow the model guide." }
       ],
       "links": [
-        { "label": "Browse automatic taper schematics", "href": "/schematics?category=automatic-tapers" },
+        { "label": "Browse automatic taper schematics", "href": "/parts?schematic_category=automatic-tapers" },
         { "label": "Request repair service", "href": "/repairs/start" },
         { "label": "Browse more guides", "href": "/help/guides" }
       ]
@@ -213,7 +195,6 @@
         { "heading": "Pause when details do not match", "text": "If the tool label is worn, the diagram is unclear, or the part number differs, do not guess. Contact parts support with the tool model, schematic reference, and a clear photo of the old part or label so the same evidence can be checked." }
       ],
       "links": [
-        { "label": "Browse tool schematics", "href": "/schematics" },
         { "label": "Search replacement parts", "href": "/parts" },
         { "label": "Contact parts support", "href": "/contact" },
         { "label": "Browse more guides", "href": "/help/guides" }

@@ -1,8 +1,8 @@
 /**
  * URL state for the schematic catalog and canonical, shareable detail routes.
  *
- * Canonical family: /schematics/{brand}/{tool}
- * Shareable variant: /schematics/{brand}/{tool}/{sku-slug}
+ * Canonical family: /parts/schematics/{brand}/{tool}
+ * Shareable variant: /parts/schematics/{brand}/{tool}/{sku-slug}
  * Legacy query links remain readable and are promoted to the path form.
  */
 import { useCallback, useEffect, useMemo } from 'react';
@@ -37,11 +37,11 @@ export function useSchematicRouteState() {
   const [searchParams] = useSearchParams();
   const location = useLocation();
   const navigate = useNavigate();
-  const match = location.pathname.match(/^\/schematics\/([^/]+)\/([^/]+)(?:\/([^/]+))?\/?$/);
+  const match = location.pathname.match(/^\/parts\/schematics\/([^/]+)\/([^/]+)(?:\/([^/]+))?\/?$/);
   const rawPathBrand = match ? decodeURIComponent(match[1]).toLowerCase() : null;
   const pathBrand = match ? canonicalizeSchematicBrandId(rawPathBrand) : null;
   const pathTool = match ? decodeURIComponent(match[2]).toLowerCase() : null;
-  const routeBrandId = searchParams.get('brand') || null;
+  const routeBrandId = searchParams.get('schematic_brand') || null;
   const querySchematicId = searchParams.get('schematic') || null;
   const pathSchematicId = match ? getSchematicIdFromRoute(pathBrand, pathTool) : null;
   const schematicId = match ? pathSchematicId : querySchematicId;
@@ -49,7 +49,7 @@ export function useSchematicRouteState() {
     ? splitSchematicId(pathSchematicId, pathBrand)
     : splitSchematicId(querySchematicId, routeBrandId);
   const brandId = routeParts?.brandId || (routeBrandId ? canonicalizeSchematicBrandId(routeBrandId) : null);
-  const categoryId = searchParams.get('category') || null;
+  const categoryId = searchParams.get('schematic_category') || null;
   const pageParam = searchParams.get('page');
   const page = pageParam ? Number(pageParam) : null;
   const variant = match?.[3] ? slug(decodeURIComponent(match[3])) : searchParams.get('variant') || null;
@@ -71,17 +71,17 @@ export function useSchematicRouteState() {
     }
   }, [match, rawPathBrand, pathTool, pathBrand, schematicId, navigate, location.search, querySchematicId, routeParts, page, searchParams]);
 
-  const goToCatalogRoot = useCallback(() => navigate('/schematics'), [navigate]);
+  const goToCatalogRoot = useCallback(() => navigate('/parts'), [navigate]);
   const goToBrand = useCallback((nextBrandId) => {
     const params = new URLSearchParams();
-    if (nextBrandId) params.set('brand', nextBrandId);
-    navigate({ pathname: '/schematics', search: params.toString() ? `?${params}` : '' });
+    if (nextBrandId) params.set('schematic_brand', nextBrandId);
+    navigate({ pathname: '/parts', search: params.toString() ? `?${params}` : '' });
   }, [navigate]);
   const goToCategory = useCallback((nextBrandId, nextCategoryId) => {
     const params = new URLSearchParams();
-    if (nextBrandId) params.set('brand', nextBrandId);
-    if (nextCategoryId) params.set('category', nextCategoryId);
-    navigate({ pathname: '/schematics', search: params.toString() ? `?${params}` : '' });
+    if (nextBrandId) params.set('schematic_brand', nextBrandId);
+    if (nextCategoryId) params.set('schematic_category', nextCategoryId);
+    navigate({ pathname: '/parts', search: params.toString() ? `?${params}` : '' });
   }, [navigate]);
   const goToSchematic = useCallback((nextSchematicId, nextPage, nextBrandId) => {
     const next = buildSchematicDetailPath(nextSchematicId, nextBrandId);
@@ -108,7 +108,7 @@ export function useSchematicRouteState() {
     const params = new URLSearchParams();
     if (derivedBrandId) params.set('brand', canonicalizeSchematicBrandId(derivedBrandId));
     if (derivedCategoryId) params.set('category', derivedCategoryId);
-    navigate({ pathname: '/schematics', search: params.toString() ? `?${params}` : '' });
+    navigate({ pathname: '/parts', search: params.toString() ? `?${params}` : '' });
   }, [navigate]);
 
   return useMemo(() => ({

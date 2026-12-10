@@ -64,7 +64,7 @@ export function buildSchematicDetailPath(schematicId = '', explicitBrandId = '',
   if (!toolSlug) return null;
 
   const variant = String(variantSku).trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  return `/schematics/${encodeURIComponent(brandId)}/${encodeURIComponent(toolSlug)}${variant ? `/${encodeURIComponent(variant)}` : ''}`;
+  return `/parts/schematics/${encodeURIComponent(brandId)}/${encodeURIComponent(toolSlug)}${variant ? `/${encodeURIComponent(variant)}` : ''}`;
 }
 
 /** Resolve a customer-facing brand label to its canonical schematic API ID. */

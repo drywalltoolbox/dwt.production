@@ -364,6 +364,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
 
   const isBrandSelectorRoute = location.pathname === '/products/brands';
   const isBrandCategorySelectorRoute = Boolean(brandSlug) && !categorySlug && location.pathname.startsWith('/products/brands/');
+  const isPartsBrandRoute = isPartsPage && Boolean(brandSlug) && location.pathname.startsWith('/parts/brands/');
   const isAllProductsRoute = location.pathname === '/products' && !query.search.trim();
   const isSelectorRoute = !forceProductGrid && (isBrandSelectorRoute || isBrandCategorySelectorRoute);
   const productsEnabled = !isSelectorRoute || Boolean(query.search);
@@ -512,6 +513,8 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
   const canonicalCategorySlug = categoryPathSlug || query.category || '';
   const canonicalUrl = isBrandSelectorRoute
     ? '/products/brands'
+    : isPartsBrandRoute
+      ? `/parts/brands/${brandSlug}`
     : isBrandCategorySelectorRoute
       ? `/products/brands/${brandSlug}`
       : canonicalCategorySlug
@@ -566,7 +569,9 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
       ? `${selectedBrandFacet?.label ? `${selectedBrandFacet.label} ` : ''}${categoryMeta?.label || (categoryMetaError ? 'Category not found' : 'Loading category…')}`
       : pageHeading;
   const brandSeoName = selectedBrandFacet?.label || formatCategoryLabel(brandSlug);
-  const pageSeoTitle = isBrandCategorySelectorRoute
+  const pageSeoTitle = isPartsBrandRoute
+    ? `${brandSeoName} Replacement Parts | Drywall Toolbox`
+    : isBrandCategorySelectorRoute
     ? `Shop ${brandSeoName} by Category`
     : isBrandSelectorRoute
       ? 'Drywall Tool Brands'
@@ -574,7 +579,9 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
   const categorySeoDescription = isCategoryPageRoute
     ? (categoryMeta?.description || seoDescription)
     : seoDescription;
-  const pageSeoDescription = isBrandCategorySelectorRoute
+  const pageSeoDescription = isPartsBrandRoute
+    ? `Shop replacement parts for ${brandSeoName} drywall tools. Browse available parts and confirm model and part number before ordering.`
+    : isBrandCategorySelectorRoute
     ? `Explore products from ${brandSeoName} by category at Drywall Toolbox.`
     : isBrandSelectorRoute
       ? 'Browse drywall tool brands and explore the products available from Drywall Toolbox.'
@@ -582,7 +589,16 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
   const categorySeoSchema = isCategoryPageRoute
     ? [buildCategorySchema(categoryMeta, total), buildBreadcrumbSchema(categoryBreadcrumbs)].filter(Boolean)
     : buildSiteLinksSearchBoxSchema();
-  const brandSeoSchema = isBrandCategorySelectorRoute
+  const brandSeoSchema = isPartsBrandRoute
+    ? [
+      buildBrandCollectionSchema({ label: brandSeoName, slug: brandSlug }, { basePath: '/parts/brands', collectionLabel: 'Replacement Parts' }),
+      buildBreadcrumbSchema([
+        { label: 'Home', path: '/' },
+        { label: 'Replacement Parts', path: '/parts' },
+        { label: `${brandSeoName} Replacement Parts`, path: canonicalUrl },
+      ]),
+    ].filter(Boolean)
+    : isBrandCategorySelectorRoute
     ? [
       buildBrandCollectionSchema({ label: brandSeoName, slug: brandSlug }),
       buildBreadcrumbSchema([
@@ -599,13 +615,14 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
   // invalid. Empty initial state is normal while the catalog API is loading.
   const brandSeoNotFound = !facetsLoading && !facetsError
     && ((isBrandSelectorRoute && brandFacets.length === 0)
+      || (isPartsBrandRoute && (!selectedBrandFacet || (!itemsLoading && !productsError && total < 1)))
       || (isBrandCategorySelectorRoute && (!selectedBrandFacet || brandCategoryCards.length === 0)));
   const categorySeoNotFound = isCategoryPageRoute && categoryMetaError?.status === 404;
   // Match the server's indexing policy when navigating without a document load.
   const seoParams = new URLSearchParams(location.search);
-  const taxonomyPagination = (isCategoryPageRoute || isBrandCategorySelectorRoute)
+  const taxonomyPagination = (isCategoryPageRoute || isBrandCategorySelectorRoute || isPartsBrandRoute)
     && (seoParams.has('page') || seoParams.has('per_page'));
-  const catalogFiltered = (isAllProductsRoute || isBrandSelectorRoute)
+  const catalogFiltered = (isAllProductsRoute || isBrandSelectorRoute || (isPartsPage && location.pathname === '/parts') || isPartsBrandRoute || isBrandCategorySelectorRoute || isCategoryPageRoute)
     && Array.from(seoParams.keys()).some((key) => {
       const normalized = key.toLowerCase().replace(/[^a-z0-9_-]/g, '');
       return !['page', 'dtb_storefront', 'gclid', 'fbclid'].includes(normalized)
@@ -722,6 +739,10 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
       perPage: query.perPage || 25,
       page: 1,
     };
+    if (isPartsBrandRoute) {
+      navigate(nextBrand ? `/parts/brands/${encodeURIComponent(brandToSlug(nextBrand))}` : '/parts?all=1');
+      return;
+    }
     if (categorySlug) {
       navigate(buildCatalogUrl(nextQuery, { basePath: '/products' }));
       return;

@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route, useLocation, useNavigationType, useNavigate } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useLocation, useNavigationType, useNavigate } from 'react-router-dom';
 import { useState, useEffect, useLayoutEffect, Suspense, lazy, useCallback, useRef } from 'react';
 import { LazyMotion } from 'framer-motion';
 import loadMotionFeatures from './motion/asyncFeatures.js';
@@ -257,9 +257,10 @@ function AppRoutes() {
         <Route path="/products/brands/:brandSlug/categories/:categorySlug" element={productSelectorElement} />
         <Route path="/products/:slug" element={<ProductDetailPage />} />
         <Route path="/parts" element={<Parts />} />
+        <Route path="/parts/brands/:brandSlug" element={<Parts />} />
+        <Route path="/parts/schematics/:brandId/:toolSlug/:variantSku?" element={<Schematics />} />
         <Route path="/category/:categoryPathSlug" element={<CategoryLandingPage />} />
-        <Route path="/schematics" element={<Schematics />} />
-        <Route path="/schematics/:brandId/:toolSlug/:variantSku?" element={<Schematics />} />
+        <Route path="/schematics/*" element={<LegacySchematicsRedirect />} />
         <Route path="/catalogues" element={<Catalogues />} />
         <Route path="/catalogues/:slug" element={<CatalogueViewer />} />
         <Route path="/repairs" element={<Repairs />} />
@@ -311,6 +312,28 @@ function AppRoutes() {
   );
 }
 
+function LegacySchematicsRedirect() {
+  const location = useLocation();
+  const detailSuffix = location.pathname.replace(/^\/schematics/, '');
+  const params = new URLSearchParams(location.search);
+
+  if (detailSuffix) {
+    return <Navigate to={{ pathname: `/parts/schematics${detailSuffix}`, search: params.toString() ? `?${params}` : '' }} replace />;
+  }
+
+  const next = new URLSearchParams();
+  const brand = params.get('schematic_brand') || params.get('brand');
+  const category = params.get('schematic_category') || params.get('category');
+  if (brand) next.set('schematic_brand', brand);
+  if (category) next.set('schematic_category', category);
+  ['schematic', 'page', 'variant'].forEach((key) => {
+    const value = params.get(key);
+    if (value) next.set(key, value);
+  });
+
+  return <Navigate to={{ pathname: '/parts', search: next.toString() ? `?${next}` : '' }} replace />;
+}
+
 function App() {
   const [cartOpen, setCartOpen] = useState(false);
   const toggleCart = useCallback(() => setCartOpen(prev => !prev), []);
@@ -348,7 +371,8 @@ function AppShell({ cartOpen, toggleCart, closeCart }) {
 
   const isHome = location.pathname === '/';
   const minimalChrome = location.pathname === '/checkout';
-  const schematicViewer = location.pathname === '/schematics' && Boolean(new URLSearchParams(location.search).get('schematic'));
+  const schematicViewer = location.pathname.startsWith('/parts/schematics/')
+    || (location.pathname === '/parts' && Boolean(new URLSearchParams(location.search).get('schematic')));
 
   // The provider owns conversation state; suppress its launcher only while
   // high-priority storefront surfaces are active.

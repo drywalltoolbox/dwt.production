@@ -57,8 +57,8 @@ if (typeof window !== 'undefined') {
 // Note: the legacy schematicPageLabelRuntime / mobileSchematicNavRuntime
 // global DOM/history runtimes were schematics-only compatibility shims for
 // the old, now-removed frontend/src/pages/Schematics.jsx implementation.
-// The /schematics route (frontend/src/pages/SchematicsPage.jsx) owns page
-// labels and navigation directly through React state and React Router.
+// The /parts route (frontend/src/pages/SchematicsPage.jsx) owns replacement
+// parts and schematic discovery through React state and React Router.
 installRepairPackageSelectionRuntime();
 
 // The hosted Gemini widget performs multiple third-party requests. Start its
