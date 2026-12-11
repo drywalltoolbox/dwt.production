@@ -1,0 +1,2389 @@
+{
+  "schema_version": "1.0",
+  "drawing": {
+    "model_or_tool": "48XTT",
+    "manufacturer": "TapeTech",
+    "drawing_id": "48XTT",
+    "drawing_title": "3.5\" Corner Finisher",
+    "revision": "A",
+    "source_page": 1,
+    "removed_context": [
+      "page frame",
+      "title block",
+      "page branding"
+    ]
+  },
+  "source": {
+    "filename": "tapetech_48xtt_source-page-001.webp",
+    "sha256": "331a9e8dbee01fb8f252cc55a445976adab0e52c85ae4255e7ecbbf868a451cf",
+    "width_px": 2048,
+    "height_px": 1325
+  },
+  "approved_image": {
+    "filename": "48XTT-revised-review-draft.png",
+    "mime_type": "image/png",
+    "sha256": "e176a4bc66c7a6f9798073827fea30231c21adb94d5ecb7b5ca9d4e1947be46f",
+    "width_px": 1557,
+    "height_px": 1010
+  },
+  "coordinate_system": {
+    "origin": "top-left",
+    "normalized_range": "0-1",
+    "image_binding": "approved_image.sha256"
+  },
+  "approval": {
+    "user_approved_image": true,
+    "technical_status": "review_draft",
+    "approved_at": null
+  },
+  "hotspots": [
+    {
+      "id": "HS-P01-C001",
+      "occurrence_id": "P01-C001",
+      "callout_type": "part",
+      "mpn": "059091",
+      "printed_label": "059091",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 264.24,
+        "y": 24.44,
+        "width": 95.53,
+        "height": 24.44
+      },
+      "label_bounds": {
+        "x": 0.16971098,
+        "y": 0.02419802,
+        "width": 0.06135517,
+        "height": 0.02419802
+      },
+      "hit_regions_px": [
+        {
+          "x": 264.24,
+          "y": 24.44,
+          "width": 95.53,
+          "height": 24.44
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.16971098,
+          "y": 0.02419802,
+          "width": 0.06135517,
+          "height": 0.02419802
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 360.79,
+          "y": 36.65
+        },
+        {
+          "x": 388.23,
+          "y": 36.65
+        },
+        {
+          "x": 442.1,
+          "y": 86.54
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.23172126,
+          "y": 0.03628713
+        },
+        {
+          "x": 0.24934489,
+          "y": 0.03628713
+        },
+        {
+          "x": 0.28394348,
+          "y": 0.08568317
+        }
+      ],
+      "target_anchor_px": {
+        "x": 442.1,
+        "y": 86.54
+      },
+      "target_anchor": {
+        "x": 0.28394348,
+        "y": 0.08568317
+      },
+      "target_description": "upper pin",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C002",
+      "occurrence_id": "P01-C002",
+      "callout_type": "part",
+      "mpn": "402002F",
+      "printed_label": "402002F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 569.14,
+        "y": 45.82,
+        "width": 107.73,
+        "height": 23.42
+      },
+      "label_bounds": {
+        "x": 0.36553629,
+        "y": 0.04536634,
+        "width": 0.06919075,
+        "height": 0.02318812
+      },
+      "hit_regions_px": [
+        {
+          "x": 569.14,
+          "y": 45.82,
+          "width": 107.73,
+          "height": 23.42
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.36553629,
+          "y": 0.04536634,
+          "width": 0.06919075,
+          "height": 0.02318812
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 566.09,
+          "y": 58.03
+        },
+        {
+          "x": 543.73,
+          "y": 58.03
+        },
+        {
+          "x": 481.73,
+          "y": 131.34
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.36357739,
+          "y": 0.05745545
+        },
+        {
+          "x": 0.34921644,
+          "y": 0.05745545
+        },
+        {
+          "x": 0.30939627,
+          "y": 0.1300396
+        }
+      ],
+      "target_anchor_px": {
+        "x": 481.73,
+        "y": 131.34
+      },
+      "target_anchor": {
+        "x": 0.30939627,
+        "y": 0.1300396
+      },
+      "target_description": "upper plate",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C003",
+      "occurrence_id": "P01-C003",
+      "callout_type": "part",
+      "mpn": "409010",
+      "printed_label": "409010",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 274.41,
+        "y": 157.81,
+        "width": 95.53,
+        "height": 24.44
+      },
+      "label_bounds": {
+        "x": 0.17624277,
+        "y": 0.15624752,
+        "width": 0.06135517,
+        "height": 0.02419802
+      },
+      "hit_regions_px": [
+        {
+          "x": 274.41,
+          "y": 157.81,
+          "width": 95.53,
+          "height": 24.44
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.17624277,
+          "y": 0.15624752,
+          "width": 0.06135517,
+          "height": 0.02419802
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 371.97,
+          "y": 169.01
+        },
+        {
+          "x": 396.36,
+          "y": 169.01
+        },
+        {
+          "x": 458.36,
+          "y": 223.99
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.23890173,
+          "y": 0.16733663
+        },
+        {
+          "x": 0.25456647,
+          "y": 0.16733663
+        },
+        {
+          "x": 0.29438664,
+          "y": 0.22177228
+        }
+      ],
+      "target_anchor_px": {
+        "x": 458.36,
+        "y": 223.99
+      },
+      "target_anchor": {
+        "x": 0.29438664,
+        "y": 0.22177228
+      },
+      "target_description": "coil spring",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C004",
+      "occurrence_id": "P01-C004",
+      "callout_type": "part",
+      "mpn": "402012",
+      "printed_label": "402012",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 569.14,
+        "y": 150.69,
+        "width": 97.57,
+        "height": 23.42
+      },
+      "label_bounds": {
+        "x": 0.36553629,
+        "y": 0.14919802,
+        "width": 0.06266538,
+        "height": 0.02318812
+      },
+      "hit_regions_px": [
+        {
+          "x": 569.14,
+          "y": 150.69,
+          "width": 97.57,
+          "height": 23.42
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.36553629,
+          "y": 0.14919802,
+          "width": 0.06266538,
+          "height": 0.02318812
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 568.12,
+          "y": 161.89
+        },
+        {
+          "x": 553.89,
+          "y": 161.89
+        },
+        {
+          "x": 503.08,
+          "y": 277.95
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.36488118,
+          "y": 0.16028713
+        },
+        {
+          "x": 0.35574181,
+          "y": 0.16028713
+        },
+        {
+          "x": 0.32310854,
+          "y": 0.27519802
+        }
+      ],
+      "target_anchor_px": {
+        "x": 503.08,
+        "y": 277.95
+      },
+      "target_anchor": {
+        "x": 0.32310854,
+        "y": 0.27519802
+      },
+      "target_description": "oval link",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C005",
+      "occurrence_id": "P01-C005",
+      "callout_type": "part",
+      "mpn": "480017F",
+      "printed_label": "480017F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 228.67,
+        "y": 255.55,
+        "width": 109.76,
+        "height": 24.44
+      },
+      "label_bounds": {
+        "x": 0.14686577,
+        "y": 0.2530198,
+        "width": 0.07049454,
+        "height": 0.02419802
+      },
+      "hit_regions_px": [
+        {
+          "x": 228.67,
+          "y": 255.55,
+          "width": 109.76,
+          "height": 24.44
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.14686577,
+          "y": 0.2530198,
+          "width": 0.07049454,
+          "height": 0.02419802
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 339.45,
+          "y": 267.77
+        },
+        {
+          "x": 359.78,
+          "y": 267.77
+        },
+        {
+          "x": 404.49,
+          "y": 354.31
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.21801541,
+          "y": 0.26511881
+        },
+        {
+          "x": 0.23107258,
+          "y": 0.26511881
+        },
+        {
+          "x": 0.25978805,
+          "y": 0.35080198
+        }
+      ],
+      "target_anchor_px": {
+        "x": 404.49,
+        "y": 354.31
+      },
+      "target_anchor": {
+        "x": 0.25978805,
+        "y": 0.35080198
+      },
+      "target_description": "upper left block",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C006",
+      "occurrence_id": "P01-C006",
+      "callout_type": "part",
+      "mpn": "486201",
+      "printed_label": "486201",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 188.02,
+        "y": 344.13,
+        "width": 95.53,
+        "height": 24.44
+      },
+      "label_bounds": {
+        "x": 0.12075787,
+        "y": 0.34072277,
+        "width": 0.06135517,
+        "height": 0.02419802
+      },
+      "hit_regions_px": [
+        {
+          "x": 188.02,
+          "y": 344.13,
+          "width": 95.53,
+          "height": 24.44
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.12075787,
+          "y": 0.34072277,
+          "width": 0.06135517,
+          "height": 0.02419802
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 283.55,
+          "y": 355.33
+        },
+        {
+          "x": 304.9,
+          "y": 355.33
+        },
+        {
+          "x": 404.49,
+          "y": 486.67
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.18211304,
+          "y": 0.35181188
+        },
+        {
+          "x": 0.19582531,
+          "y": 0.35181188
+        },
+        {
+          "x": 0.25978805,
+          "y": 0.48185149
+        }
+      ],
+      "target_anchor_px": {
+        "x": 404.49,
+        "y": 486.67
+      },
+      "target_anchor": {
+        "x": 0.25978805,
+        "y": 0.48185149
+      },
+      "target_description": "central housing feature",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C007",
+      "occurrence_id": "P01-C007",
+      "callout_type": "part",
+      "mpn": "059084",
+      "printed_label": "059084\nX 2",
+      "quantity_text": "X 2",
+      "label_bounds_px": {
+        "x": 150.42,
+        "y": 401.15,
+        "width": 93.5,
+        "height": 48.87
+      },
+      "label_bounds": {
+        "x": 0.09660886,
+        "y": 0.39717822,
+        "width": 0.06005138,
+        "height": 0.04838614
+      },
+      "hit_regions_px": [
+        {
+          "x": 150.42,
+          "y": 401.15,
+          "width": 93.5,
+          "height": 48.87
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.09660886,
+          "y": 0.39717822,
+          "width": 0.06005138,
+          "height": 0.04838614
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 203.26,
+          "y": 455.11
+        },
+        {
+          "x": 254.08,
+          "y": 540.64
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.13054592,
+          "y": 0.45060396
+        },
+        {
+          "x": 0.16318561,
+          "y": 0.53528713
+        }
+      ],
+      "target_anchor_px": {
+        "x": 254.08,
+        "y": 540.64
+      },
+      "target_anchor": {
+        "x": 0.16318561,
+        "y": 0.53528713
+      },
+      "target_description": "left fastener (source leader not clearly visible)",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C008",
+      "occurrence_id": "P01-C008",
+      "callout_type": "part",
+      "mpn": "480216",
+      "printed_label": "480216",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 37.6,
+        "y": 477.51,
+        "width": 95.53,
+        "height": 24.44
+      },
+      "label_bounds": {
+        "x": 0.024149,
+        "y": 0.47278218,
+        "width": 0.06135517,
+        "height": 0.02419802
+      },
+      "hit_regions_px": [
+        {
+          "x": 37.6,
+          "y": 477.51,
+          "width": 95.53,
+          "height": 24.44
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.024149,
+          "y": 0.47278218,
+          "width": 0.06135517,
+          "height": 0.02419802
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 134.15,
+          "y": 488.71
+        },
+        {
+          "x": 153.46,
+          "y": 488.71
+        },
+        {
+          "x": 184.97,
+          "y": 525.36
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.08615928,
+          "y": 0.48387129
+        },
+        {
+          "x": 0.09856134,
+          "y": 0.48387129
+        },
+        {
+          "x": 0.11879897,
+          "y": 0.52015842
+        }
+      ],
+      "target_anchor_px": {
+        "x": 184.97,
+        "y": 525.36
+      },
+      "target_anchor": {
+        "x": 0.11879897,
+        "y": 0.52015842
+      },
+      "target_description": "left frame",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C009",
+      "occurrence_id": "P01-C009",
+      "callout_type": "part",
+      "mpn": "480002F",
+      "printed_label": "480002F\nX 2",
+      "quantity_text": "X 2",
+      "label_bounds_px": {
+        "x": 185.99,
+        "y": 790.08,
+        "width": 113.83,
+        "height": 47.85
+      },
+      "label_bounds": {
+        "x": 0.11945408,
+        "y": 0.78225743,
+        "width": 0.07310854,
+        "height": 0.04737624
+      },
+      "hit_regions_px": [
+        {
+          "x": 185.99,
+          "y": 790.08,
+          "width": 113.83,
+          "height": 47.85
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.11945408,
+          "y": 0.78225743,
+          "width": 0.07310854,
+          "height": 0.04737624
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 299.81,
+          "y": 801.28
+        },
+        {
+          "x": 320.14,
+          "y": 801.28
+        },
+        {
+          "x": 353.68,
+          "y": 721.86
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.1925562,
+          "y": 0.79334653
+        },
+        {
+          "x": 0.20561336,
+          "y": 0.79334653
+        },
+        {
+          "x": 0.22715478,
+          "y": 0.71471287
+        }
+      ],
+      "target_anchor_px": {
+        "x": 353.68,
+        "y": 721.86
+      },
+      "target_anchor": {
+        "x": 0.22715478,
+        "y": 0.71471287
+      },
+      "target_description": "left narrow plate",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C010",
+      "occurrence_id": "P01-C010",
+      "callout_type": "part",
+      "mpn": "484014F",
+      "printed_label": "484014F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 196.15,
+        "y": 868.48,
+        "width": 113.83,
+        "height": 24.44
+      },
+      "label_bounds": {
+        "x": 0.12597945,
+        "y": 0.85988119,
+        "width": 0.07310854,
+        "height": 0.02419802
+      },
+      "hit_regions_px": [
+        {
+          "x": 196.15,
+          "y": 868.48,
+          "width": 113.83,
+          "height": 24.44
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.12597945,
+          "y": 0.85988119,
+          "width": 0.07310854,
+          "height": 0.02419802
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 308.96,
+          "y": 879.68
+        },
+        {
+          "x": 330.3,
+          "y": 879.68
+        },
+        {
+          "x": 392.3,
+          "y": 822.66
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.19843288,
+          "y": 0.8709703
+        },
+        {
+          "x": 0.21213873,
+          "y": 0.8709703
+        },
+        {
+          "x": 0.2519589,
+          "y": 0.81451485
+        }
+      ],
+      "target_anchor_px": {
+        "x": 392.3,
+        "y": 822.66
+      },
+      "target_anchor": {
+        "x": 0.2519589,
+        "y": 0.81451485
+      },
+      "target_description": "lower vertical block",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C011",
+      "occurrence_id": "P01-C011",
+      "callout_type": "part",
+      "mpn": "480026",
+      "printed_label": "480026\nX 2",
+      "quantity_text": "X 2",
+      "label_bounds_px": {
+        "x": 350.63,
+        "y": 869.5,
+        "width": 95.53,
+        "height": 47.85
+      },
+      "label_bounds": {
+        "x": 0.22519589,
+        "y": 0.86089109,
+        "width": 0.06135517,
+        "height": 0.04737624
+      },
+      "hit_regions_px": [
+        {
+          "x": 350.63,
+          "y": 869.5,
+          "width": 95.53,
+          "height": 47.85
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.22519589,
+          "y": 0.86089109,
+          "width": 0.06135517,
+          "height": 0.04737624
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 445.15,
+          "y": 883.75
+        },
+        {
+          "x": 459.38,
+          "y": 883.75
+        },
+        {
+          "x": 523.4,
+          "y": 777.86
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.28590238,
+          "y": 0.875
+        },
+        {
+          "x": 0.29504175,
+          "y": 0.875
+        },
+        {
+          "x": 0.33615928,
+          "y": 0.77015842
+        }
+      ],
+      "target_anchor_px": {
+        "x": 523.4,
+        "y": 777.86
+      },
+      "target_anchor": {
+        "x": 0.33615928,
+        "y": 0.77015842
+      },
+      "target_description": "lower stepped collar",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C012",
+      "occurrence_id": "P01-C012",
+      "callout_type": "part",
+      "mpn": "489028",
+      "printed_label": "489028\nX 4",
+      "quantity_text": "X 4",
+      "label_bounds_px": {
+        "x": 368.92,
+        "y": 937.71,
+        "width": 95.53,
+        "height": 49.89
+      },
+      "label_bounds": {
+        "x": 0.23694284,
+        "y": 0.92842574,
+        "width": 0.06135517,
+        "height": 0.04939604
+      },
+      "hit_regions_px": [
+        {
+          "x": 368.92,
+          "y": 937.71,
+          "width": 95.53,
+          "height": 49.89
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.23694284,
+          "y": 0.92842574,
+          "width": 0.06135517,
+          "height": 0.04939604
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 462.42,
+          "y": 949.93
+        },
+        {
+          "x": 479.7,
+          "y": 949.93
+        },
+        {
+          "x": 574.22,
+          "y": 792.12
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.29699422,
+          "y": 0.94052475
+        },
+        {
+          "x": 0.30809249,
+          "y": 0.94052475
+        },
+        {
+          "x": 0.36879897,
+          "y": 0.78427723
+        }
+      ],
+      "target_anchor_px": {
+        "x": 574.22,
+        "y": 792.12
+      },
+      "target_anchor": {
+        "x": 0.36879897,
+        "y": 0.78427723
+      },
+      "target_description": "lower dark ring",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C013",
+      "occurrence_id": "P01-C013",
+      "callout_type": "part",
+      "mpn": "480027",
+      "printed_label": "480027\nX 2",
+      "quantity_text": "X 2",
+      "label_bounds_px": {
+        "x": 612.84,
+        "y": 938.73,
+        "width": 96.55,
+        "height": 48.87
+      },
+      "label_bounds": {
+        "x": 0.39360308,
+        "y": 0.92943564,
+        "width": 0.06201028,
+        "height": 0.04838614
+      },
+      "hit_regions_px": [
+        {
+          "x": 612.84,
+          "y": 938.73,
+          "width": 96.55,
+          "height": 48.87
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.39360308,
+          "y": 0.92943564,
+          "width": 0.06201028,
+          "height": 0.04838614
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 610.81,
+          "y": 950.95
+        },
+        {
+          "x": 589.46,
+          "y": 950.95
+        },
+        {
+          "x": 615.89,
+          "y": 812.48
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.39229929,
+          "y": 0.94153465
+        },
+        {
+          "x": 0.37858703,
+          "y": 0.94153465
+        },
+        {
+          "x": 0.39556198,
+          "y": 0.80443564
+        }
+      ],
+      "target_anchor_px": {
+        "x": 615.89,
+        "y": 812.48
+      },
+      "target_anchor": {
+        "x": 0.39556198,
+        "y": 0.80443564
+      },
+      "target_description": "lower spacer",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C014",
+      "occurrence_id": "P01-C014",
+      "callout_type": "part",
+      "mpn": "489023",
+      "printed_label": "489023\nX 4",
+      "quantity_text": "X 4",
+      "label_bounds_px": {
+        "x": 734.8,
+        "y": 915.31,
+        "width": 96.55,
+        "height": 49.89
+      },
+      "label_bounds": {
+        "x": 0.4719332,
+        "y": 0.90624752,
+        "width": 0.06201028,
+        "height": 0.04939604
+      },
+      "hit_regions_px": [
+        {
+          "x": 734.8,
+          "y": 915.31,
+          "width": 96.55,
+          "height": 49.89
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.4719332,
+          "y": 0.90624752,
+          "width": 0.06201028,
+          "height": 0.04939604
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 732.77,
+          "y": 927.53
+        },
+        {
+          "x": 706.34,
+          "y": 927.53
+        },
+        {
+          "x": 660.61,
+          "y": 838.95
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.47062942,
+          "y": 0.91834653
+        },
+        {
+          "x": 0.45365446,
+          "y": 0.91834653
+        },
+        {
+          "x": 0.42428388,
+          "y": 0.83064356
+        }
+      ],
+      "target_anchor_px": {
+        "x": 660.61,
+        "y": 838.95
+      },
+      "target_anchor": {
+        "x": 0.42428388,
+        "y": 0.83064356
+      },
+      "target_description": "lower washer",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C015",
+      "occurrence_id": "P01-C015",
+      "callout_type": "part",
+      "mpn": "489029",
+      "printed_label": "489029\nX 2",
+      "quantity_text": "X 2",
+      "label_bounds_px": {
+        "x": 774.43,
+        "y": 774.81,
+        "width": 96.55,
+        "height": 48.87
+      },
+      "label_bounds": {
+        "x": 0.497386,
+        "y": 0.76713861,
+        "width": 0.06201028,
+        "height": 0.04838614
+      },
+      "hit_regions_px": [
+        {
+          "x": 774.43,
+          "y": 774.81,
+          "width": 96.55,
+          "height": 48.87
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.497386,
+          "y": 0.76713861,
+          "width": 0.06201028,
+          "height": 0.04838614
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 771.39,
+          "y": 789.06
+        },
+        {
+          "x": 750.04,
+          "y": 789.06
+        },
+        {
+          "x": 719.55,
+          "y": 835.9
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.49543353,
+          "y": 0.78124752
+        },
+        {
+          "x": 0.48172126,
+          "y": 0.78124752
+        },
+        {
+          "x": 0.46213873,
+          "y": 0.82762376
+        }
+      ],
+      "target_anchor_px": {
+        "x": 719.55,
+        "y": 835.9
+      },
+      "target_anchor": {
+        "x": 0.46213873,
+        "y": 0.82762376
+      },
+      "target_description": "lower end fastener",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C016",
+      "occurrence_id": "P01-C016",
+      "callout_type": "part",
+      "mpn": "480007F",
+      "printed_label": "480007F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 563.04,
+        "y": 329.88,
+        "width": 112.81,
+        "height": 24.44
+      },
+      "label_bounds": {
+        "x": 0.3616185,
+        "y": 0.32661386,
+        "width": 0.07245344,
+        "height": 0.02419802
+      },
+      "hit_regions_px": [
+        {
+          "x": 563.04,
+          "y": 329.88,
+          "width": 112.81,
+          "height": 24.44
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.3616185,
+          "y": 0.32661386,
+          "width": 0.07245344,
+          "height": 0.02419802
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 559.99,
+          "y": 343.11
+        },
+        {
+          "x": 543.73,
+          "y": 343.11
+        },
+        {
+          "x": 513.24,
+          "y": 488.71
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.3596596,
+          "y": 0.33971287
+        },
+        {
+          "x": 0.34921644,
+          "y": 0.33971287
+        },
+        {
+          "x": 0.32963391,
+          "y": 0.48387129
+        }
+      ],
+      "target_anchor_px": {
+        "x": 513.24,
+        "y": 488.71
+      },
+      "target_anchor": {
+        "x": 0.32963391,
+        "y": 0.48387129
+      },
+      "target_description": "central diagonal feature",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C017",
+      "occurrence_id": "P01-C017",
+      "callout_type": "part",
+      "mpn": "480230",
+      "printed_label": "480230\nX 2",
+      "quantity_text": "X 2",
+      "label_bounds_px": {
+        "x": 704.31,
+        "y": 278.97,
+        "width": 95.53,
+        "height": 47.85
+      },
+      "label_bounds": {
+        "x": 0.45235067,
+        "y": 0.27620792,
+        "width": 0.06135517,
+        "height": 0.04737624
+      },
+      "hit_regions_px": [
+        {
+          "x": 704.31,
+          "y": 278.97,
+          "width": 95.53,
+          "height": 47.85
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.45235067,
+          "y": 0.27620792,
+          "width": 0.06135517,
+          "height": 0.04737624
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 701.26,
+          "y": 291.19
+        },
+        {
+          "x": 679.92,
+          "y": 291.19
+        },
+        {
+          "x": 635.2,
+          "y": 470.38
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.45039178,
+          "y": 0.28830693
+        },
+        {
+          "x": 0.43668593,
+          "y": 0.28830693
+        },
+        {
+          "x": 0.40796403,
+          "y": 0.46572277
+        }
+      ],
+      "target_anchor_px": {
+        "x": 635.2,
+        "y": 470.38
+      },
+      "target_anchor": {
+        "x": 0.40796403,
+        "y": 0.46572277
+      },
+      "target_description": "upper right housing feature",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C018",
+      "occurrence_id": "P01-C018",
+      "callout_type": "part",
+      "mpn": "489013",
+      "printed_label": "489013\nX 12",
+      "quantity_text": "X 12",
+      "label_bounds_px": {
+        "x": 817.12,
+        "y": 242.32,
+        "width": 92.48,
+        "height": 48.87
+      },
+      "label_bounds": {
+        "x": 0.52480411,
+        "y": 0.23992079,
+        "width": 0.05939627,
+        "height": 0.04838614
+      },
+      "hit_regions_px": [
+        {
+          "x": 817.12,
+          "y": 242.32,
+          "width": 92.48,
+          "height": 48.87
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.52480411,
+          "y": 0.23992079,
+          "width": 0.05939627,
+          "height": 0.04838614
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 842.53,
+          "y": 281.01
+        },
+        {
+          "x": 827.28,
+          "y": 281.01
+        },
+        {
+          "x": 775.45,
+          "y": 396.06
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.54112396,
+          "y": 0.27822772
+        },
+        {
+          "x": 0.53132948,
+          "y": 0.27822772
+        },
+        {
+          "x": 0.4980411,
+          "y": 0.39213861
+        }
+      ],
+      "target_anchor_px": {
+        "x": 775.45,
+        "y": 396.06
+      },
+      "target_anchor": {
+        "x": 0.4980411,
+        "y": 0.39213861
+      },
+      "target_description": "upper frame fastener",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C019",
+      "occurrence_id": "P01-C019",
+      "callout_type": "part",
+      "mpn": "480209",
+      "printed_label": "480209\nX 2",
+      "quantity_text": "X 2",
+      "label_bounds_px": {
+        "x": 983.8,
+        "y": 176.14,
+        "width": 95.53,
+        "height": 47.85
+      },
+      "label_bounds": {
+        "x": 0.63185613,
+        "y": 0.17439604,
+        "width": 0.06135517,
+        "height": 0.04737624
+      },
+      "hit_regions_px": [
+        {
+          "x": 983.8,
+          "y": 176.14,
+          "width": 95.53,
+          "height": 47.85
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.63185613,
+          "y": 0.17439604,
+          "width": 0.06135517,
+          "height": 0.04737624
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 979.73,
+          "y": 188.36
+        },
+        {
+          "x": 962.45,
+          "y": 188.36
+        },
+        {
+          "x": 890.3,
+          "y": 347.19
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.62924213,
+          "y": 0.18649505
+        },
+        {
+          "x": 0.61814387,
+          "y": 0.18649505
+        },
+        {
+          "x": 0.57180475,
+          "y": 0.34375248
+        }
+      ],
+      "target_anchor_px": {
+        "x": 890.3,
+        "y": 347.19
+      },
+      "target_anchor": {
+        "x": 0.57180475,
+        "y": 0.34375248
+      },
+      "target_description": "blue strip",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C020",
+      "occurrence_id": "P01-C020",
+      "callout_type": "part",
+      "mpn": "409011",
+      "printed_label": "409011\nX 2",
+      "quantity_text": "X 2",
+      "label_bounds_px": {
+        "x": 1094.58,
+        "y": 223.99,
+        "width": 96.55,
+        "height": 48.87
+      },
+      "label_bounds": {
+        "x": 0.70300578,
+        "y": 0.22177228,
+        "width": 0.06201028,
+        "height": 0.04838614
+      },
+      "hit_regions_px": [
+        {
+          "x": 1094.58,
+          "y": 223.99,
+          "width": 96.55,
+          "height": 48.87
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.70300578,
+          "y": 0.22177228,
+          "width": 0.06201028,
+          "height": 0.04838614
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1091.53,
+          "y": 238.25
+        },
+        {
+          "x": 1067.13,
+          "y": 238.25
+        },
+        {
+          "x": 902.49,
+          "y": 446.97
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.70104689,
+          "y": 0.23589109
+        },
+        {
+          "x": 0.68537572,
+          "y": 0.23589109
+        },
+        {
+          "x": 0.57963391,
+          "y": 0.44254455
+        }
+      ],
+      "target_anchor_px": {
+        "x": 902.49,
+        "y": 446.97
+      },
+      "target_anchor": {
+        "x": 0.57963391,
+        "y": 0.44254455
+      },
+      "target_description": "vertical pin",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C021",
+      "occurrence_id": "P01-C021",
+      "callout_type": "part",
+      "mpn": "480215",
+      "printed_label": "480215",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1178.93,
+        "y": 286.1,
+        "width": 95.53,
+        "height": 24.44
+      },
+      "label_bounds": {
+        "x": 0.75718048,
+        "y": 0.28326733,
+        "width": 0.06135517,
+        "height": 0.02419802
+      },
+      "hit_regions_px": [
+        {
+          "x": 1178.93,
+          "y": 286.1,
+          "width": 95.53,
+          "height": 24.44
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.75718048,
+          "y": 0.28326733,
+          "width": 0.06135517,
+          "height": 0.02419802
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1176.9,
+          "y": 298.32
+        },
+        {
+          "x": 1149.46,
+          "y": 298.32
+        },
+        {
+          "x": 991.93,
+          "y": 388.93
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.75587669,
+          "y": 0.29536634
+        },
+        {
+          "x": 0.73825305,
+          "y": 0.29536634
+        },
+        {
+          "x": 0.63707771,
+          "y": 0.38507921
+        }
+      ],
+      "target_anchor_px": {
+        "x": 991.93,
+        "y": 388.93
+      },
+      "target_anchor": {
+        "x": 0.63707771,
+        "y": 0.38507921
+      },
+      "target_description": "right frame",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C022",
+      "occurrence_id": "P01-C022",
+      "callout_type": "part",
+      "mpn": "480008F",
+      "printed_label": "480008F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 739.88,
+        "y": 459.18,
+        "width": 112.81,
+        "height": 24.44
+      },
+      "label_bounds": {
+        "x": 0.47519589,
+        "y": 0.45463366,
+        "width": 0.07245344,
+        "height": 0.02419802
+      },
+      "hit_regions_px": [
+        {
+          "x": 739.88,
+          "y": 459.18,
+          "width": 112.81,
+          "height": 24.44
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.47519589,
+          "y": 0.45463366,
+          "width": 0.07245344,
+          "height": 0.02419802
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 736.83,
+          "y": 470.38
+        },
+        {
+          "x": 716.5,
+          "y": 470.38
+        },
+        {
+          "x": 678.9,
+          "y": 518.24
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.47323699,
+          "y": 0.46572277
+        },
+        {
+          "x": 0.46017983,
+          "y": 0.46572277
+        },
+        {
+          "x": 0.43603083,
+          "y": 0.51310891
+        }
+      ],
+      "target_anchor_px": {
+        "x": 678.9,
+        "y": 518.24
+      },
+      "target_anchor": {
+        "x": 0.43603083,
+        "y": 0.51310891
+      },
+      "target_description": "diagonal narrow plate",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C023",
+      "occurrence_id": "P01-C023",
+      "callout_type": "part",
+      "mpn": "489020",
+      "printed_label": "489020\nX 2",
+      "quantity_text": "X 2",
+      "label_bounds_px": {
+        "x": 755.12,
+        "y": 684.19,
+        "width": 97.57,
+        "height": 49.89
+      },
+      "label_bounds": {
+        "x": 0.48498394,
+        "y": 0.67741584,
+        "width": 0.06266538,
+        "height": 0.04939604
+      },
+      "hit_regions_px": [
+        {
+          "x": 755.12,
+          "y": 684.19,
+          "width": 97.57,
+          "height": 49.89
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.48498394,
+          "y": 0.67741584,
+          "width": 0.06266538,
+          "height": 0.04939604
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 753.09,
+          "y": 696.41
+        },
+        {
+          "x": 733.78,
+          "y": 696.41
+        },
+        {
+          "x": 714.47,
+          "y": 559.98
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.48368015,
+          "y": 0.68951485
+        },
+        {
+          "x": 0.4712781,
+          "y": 0.68951485
+        },
+        {
+          "x": 0.45887604,
+          "y": 0.55443564
+        }
+      ],
+      "target_anchor_px": {
+        "x": 714.47,
+        "y": 559.98
+      },
+      "target_anchor": {
+        "x": 0.45887604,
+        "y": 0.55443564
+      },
+      "target_description": "center fastener",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C024",
+      "occurrence_id": "P01-C024",
+      "callout_type": "part",
+      "mpn": "489022",
+      "printed_label": "489022\nX 2",
+      "quantity_text": "X 2",
+      "label_bounds_px": {
+        "x": 930.95,
+        "y": 682.16,
+        "width": 95.53,
+        "height": 48.87
+      },
+      "label_bounds": {
+        "x": 0.59791265,
+        "y": 0.67540594,
+        "width": 0.06135517,
+        "height": 0.04838614
+      },
+      "hit_regions_px": [
+        {
+          "x": 930.95,
+          "y": 682.16,
+          "width": 95.53,
+          "height": 48.87
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.59791265,
+          "y": 0.67540594,
+          "width": 0.06135517,
+          "height": 0.04838614
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 927.9,
+          "y": 693.36
+        },
+        {
+          "x": 905.54,
+          "y": 693.36
+        },
+        {
+          "x": 821.19,
+          "y": 548.78
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.59595376,
+          "y": 0.68649505
+        },
+        {
+          "x": 0.58159281,
+          "y": 0.68649505
+        },
+        {
+          "x": 0.52741811,
+          "y": 0.54334653
+        }
+      ],
+      "target_anchor_px": {
+        "x": 821.19,
+        "y": 548.78
+      },
+      "target_anchor": {
+        "x": 0.52741811,
+        "y": 0.54334653
+      },
+      "target_description": "right center fastener",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C025",
+      "occurrence_id": "P01-C025",
+      "callout_type": "part",
+      "mpn": "059037",
+      "printed_label": "059037\nX 4",
+      "quantity_text": "X 4",
+      "label_bounds_px": {
+        "x": 916.72,
+        "y": 751.39,
+        "width": 95.53,
+        "height": 49.89
+      },
+      "label_bounds": {
+        "x": 0.58877328,
+        "y": 0.7439505,
+        "width": 0.06135517,
+        "height": 0.04939604
+      },
+      "hit_regions_px": [
+        {
+          "x": 916.72,
+          "y": 751.39,
+          "width": 95.53,
+          "height": 49.89
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.58877328,
+          "y": 0.7439505,
+          "width": 0.06135517,
+          "height": 0.04939604
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 913.67,
+          "y": 764.63
+        },
+        {
+          "x": 886.23,
+          "y": 764.63
+        },
+        {
+          "x": 824.23,
+          "y": 640.41
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.58681439,
+          "y": 0.75705941
+        },
+        {
+          "x": 0.56919075,
+          "y": 0.75705941
+        },
+        {
+          "x": 0.52937058,
+          "y": 0.63406931
+        }
+      ],
+      "target_anchor_px": {
+        "x": 824.23,
+        "y": 640.41
+      },
+      "target_anchor": {
+        "x": 0.52937058,
+        "y": 0.63406931
+      },
+      "target_description": "lower center fastener",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C026",
+      "occurrence_id": "P01-C026",
+      "callout_type": "part",
+      "mpn": "402019",
+      "printed_label": "402019\nX 2",
+      "quantity_text": "X 2",
+      "label_bounds_px": {
+        "x": 1133.2,
+        "y": 401.15,
+        "width": 96.55,
+        "height": 48.87
+      },
+      "label_bounds": {
+        "x": 0.72780989,
+        "y": 0.39717822,
+        "width": 0.06201028,
+        "height": 0.04838614
+      },
+      "hit_regions_px": [
+        {
+          "x": 1133.2,
+          "y": 401.15,
+          "width": 96.55,
+          "height": 48.87
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.72780989,
+          "y": 0.39717822,
+          "width": 0.06201028,
+          "height": 0.04838614
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1129.13,
+          "y": 414.39
+        },
+        {
+          "x": 1107.79,
+          "y": 414.39
+        },
+        {
+          "x": 1034.61,
+          "y": 497.87
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.72519589,
+          "y": 0.41028713
+        },
+        {
+          "x": 0.71149004,
+          "y": 0.41028713
+        },
+        {
+          "x": 0.6644894,
+          "y": 0.49294059
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1034.61,
+        "y": 497.87
+      },
+      "target_anchor": {
+        "x": 0.6644894,
+        "y": 0.49294059
+      },
+      "target_description": "small oval link",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C027",
+      "occurrence_id": "P01-C027",
+      "callout_type": "part",
+      "mpn": "059037",
+      "printed_label": "059037\nX 4",
+      "quantity_text": "X 4",
+      "label_bounds_px": {
+        "x": 1141.33,
+        "y": 467.33,
+        "width": 94.52,
+        "height": 48.87
+      },
+      "label_bounds": {
+        "x": 0.73303147,
+        "y": 0.46270297,
+        "width": 0.06070649,
+        "height": 0.04838614
+      },
+      "hit_regions_px": [
+        {
+          "x": 1141.33,
+          "y": 467.33,
+          "width": 94.52,
+          "height": 48.87
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.73303147,
+          "y": 0.46270297,
+          "width": 0.06070649,
+          "height": 0.04838614
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1153.52,
+          "y": 507.04
+        },
+        {
+          "x": 1137.26,
+          "y": 507.04
+        },
+        {
+          "x": 1114.9,
+          "y": 577.29
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.74086063,
+          "y": 0.5020198
+        },
+        {
+          "x": 0.73041747,
+          "y": 0.5020198
+        },
+        {
+          "x": 0.71605652,
+          "y": 0.57157426
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1114.9,
+        "y": 577.29
+      },
+      "target_anchor": {
+        "x": 0.71605652,
+        "y": 0.57157426
+      },
+      "target_description": "right fastener (source leader not clearly visible)",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C028",
+      "occurrence_id": "P01-C028",
+      "callout_type": "part",
+      "mpn": "402006",
+      "printed_label": "402006",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1169.78,
+        "y": 652.63,
+        "width": 95.53,
+        "height": 24.44
+      },
+      "label_bounds": {
+        "x": 0.75130379,
+        "y": 0.64616832,
+        "width": 0.06135517,
+        "height": 0.02419802
+      },
+      "hit_regions_px": [
+        {
+          "x": 1169.78,
+          "y": 652.63,
+          "width": 95.53,
+          "height": 24.44
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.75130379,
+          "y": 0.64616832,
+          "width": 0.06135517,
+          "height": 0.02419802
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1165.72,
+          "y": 664.85
+        },
+        {
+          "x": 1139.29,
+          "y": 664.85
+        },
+        {
+          "x": 1091.53,
+          "y": 635.32
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.74869621,
+          "y": 0.65826733
+        },
+        {
+          "x": 0.73172126,
+          "y": 0.65826733
+        },
+        {
+          "x": 0.70104689,
+          "y": 0.6290297
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1091.53,
+        "y": 635.32
+      },
+      "target_anchor": {
+        "x": 0.70104689,
+        "y": 0.6290297
+      },
+      "target_description": "round cup",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C029",
+      "occurrence_id": "P01-C029",
+      "callout_type": "part",
+      "mpn": "359005",
+      "printed_label": "359005\nX 2",
+      "quantity_text": "X 2",
+      "label_bounds_px": {
+        "x": 1199.26,
+        "y": 725.94,
+        "width": 96.55,
+        "height": 48.87
+      },
+      "label_bounds": {
+        "x": 0.77023764,
+        "y": 0.71875248,
+        "width": 0.06201028,
+        "height": 0.04838614
+      },
+      "hit_regions_px": [
+        {
+          "x": 1199.26,
+          "y": 725.94,
+          "width": 96.55,
+          "height": 48.87
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.77023764,
+          "y": 0.71875248,
+          "width": 0.06201028,
+          "height": 0.04838614
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1196.21,
+          "y": 739.17
+        },
+        {
+          "x": 1172.83,
+          "y": 739.17
+        },
+        {
+          "x": 1141.33,
+          "y": 702.52
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.76827874,
+          "y": 0.73185149
+        },
+        {
+          "x": 0.75326268,
+          "y": 0.73185149
+        },
+        {
+          "x": 0.73303147,
+          "y": 0.69556436
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1141.33,
+        "y": 702.52
+      },
+      "target_anchor": {
+        "x": 0.73303147,
+        "y": 0.69556436
+      },
+      "target_description": "lower right fastener",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C030",
+      "occurrence_id": "P01-C030",
+      "callout_type": "part",
+      "mpn": "480221",
+      "printed_label": "480221",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1436.06,
+        "y": 385.88,
+        "width": 95.53,
+        "height": 24.44
+      },
+      "label_bounds": {
+        "x": 0.92232498,
+        "y": 0.38205941,
+        "width": 0.06135517,
+        "height": 0.02419802
+      },
+      "hit_regions_px": [
+        {
+          "x": 1436.06,
+          "y": 385.88,
+          "width": 95.53,
+          "height": 24.44
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.92232498,
+          "y": 0.38205941,
+          "width": 0.06135517,
+          "height": 0.02419802
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1433.01,
+          "y": 398.09
+        },
+        {
+          "x": 1406.58,
+          "y": 398.09
+        },
+        {
+          "x": 1302.92,
+          "y": 514.16
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.92036609,
+          "y": 0.39414851
+        },
+        {
+          "x": 0.90339114,
+          "y": 0.39414851
+        },
+        {
+          "x": 0.83681439,
+          "y": 0.50906931
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1302.92,
+        "y": 514.16
+      },
+      "target_anchor": {
+        "x": 0.83681439,
+        "y": 0.50906931
+      },
+      "target_description": "left curved clip",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "HS-P01-C031",
+      "occurrence_id": "P01-C031",
+      "callout_type": "part",
+      "mpn": "480005",
+      "printed_label": "480005",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1439.11,
+        "y": 472.42,
+        "width": 95.53,
+        "height": 24.44
+      },
+      "label_bounds": {
+        "x": 0.92428388,
+        "y": 0.46774257,
+        "width": 0.06135517,
+        "height": 0.02419802
+      },
+      "hit_regions_px": [
+        {
+          "x": 1439.11,
+          "y": 472.42,
+          "width": 95.53,
+          "height": 24.44
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.92428388,
+          "y": 0.46774257,
+          "width": 0.06135517,
+          "height": 0.02419802
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1436.06,
+          "y": 485.66
+        },
+        {
+          "x": 1415.73,
+          "y": 485.66
+        },
+        {
+          "x": 1396.42,
+          "y": 527.4
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.92232498,
+          "y": 0.48085149
+        },
+        {
+          "x": 0.90926782,
+          "y": 0.48085149
+        },
+        {
+          "x": 0.89686577,
+          "y": 0.52217822
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1396.42,
+        "y": 527.4
+      },
+      "target_anchor": {
+        "x": 0.89686577,
+        "y": 0.52217822
+      },
+      "target_description": "right curved clip",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    }
+  ]
+}

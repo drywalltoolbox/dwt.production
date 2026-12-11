@@ -442,7 +442,8 @@ hotspot_path_overrides = {
     "TapeTech/Schematics/PAHC12/schematic_data.json": ("tapetech-power-assist-maxxbox", 3),
     "TapeTech/Schematics/QB06-QSX/schematic_data.json": ("tapetech-quickbox-qsx", 1),
     "TapeTech/Schematics/QB08-QSX/schematic_data.json": ("tapetech-quickbox-qsx", 2),
-    "TapeTech/Schematics/88TTE/schematic_data.json": ("tapetech-88tte", 1),
+    "TapeTech/Schematics/Handles/88TTE/schematic_data.json": ("tapetech-88tte", 1),
+    "TapeTech/Schematics/Handles/88TTE/schematic_data2.json": ("tapetech-88tte", 2),
 }
 for source, (canonical_id, page) in hotspot_path_overrides.items():
     source_abs = os.path.join(REPO, "frontend", "public", "brands", *source.split("/"))

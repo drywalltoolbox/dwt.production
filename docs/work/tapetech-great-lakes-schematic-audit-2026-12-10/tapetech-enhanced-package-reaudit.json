@@ -1,0 +1,203 @@
+{
+  "audit_version": 1,
+  "audit_scope": "All current files under enhanced-tapetech-library, including generated-package folders, every nested ZIP, loose package/source images, PDFs, and all schematic_data.json draft variants.",
+  "library_root": "D:\\AMD\\projects\\dwt.production\\docs\\work\\tapetech-great-lakes-schematic-audit-2026-12-10\\enhanced-tapetech-library",
+  "models": 22,
+  "package_artifact_rows": 26,
+  "unique_hotspot_package_payloads": 16,
+  "duplicate_package_copy_rows": 10,
+  "unique_package_hotspot_occurrences": 583,
+  "zip_archives": 36,
+  "zip_integrity_failures": 0,
+  "dtb_config_variants": 73,
+  "dtb_config_hotspot_occurrences_with_repeated_variants": 2361,
+  "source_pdf_derived_config_count": 22,
+  "source_pdf_derived_hotspot_occurrences": 655,
+  "manual_source_visual_review_config_count": 4,
+  "isolated_review_candidate_config_count": 4,
+  "missing_staged_image_refs": 0,
+  "loose_and_package_file_inventory_rows": 295,
+  "by_model": {
+    "07TT": {
+      "package_artifacts": 2,
+      "unique_hotspot_packages": 2,
+      "candidate_hotspot_occurrences": 218,
+      "verified_mappings_declared": 0,
+      "zip_archives": 1,
+      "dtb_config_variants": 5
+    },
+    "07TT-C": {
+      "package_artifacts": 0,
+      "unique_hotspot_packages": 0,
+      "candidate_hotspot_occurrences": 0,
+      "verified_mappings_declared": 0,
+      "zip_archives": 1,
+      "dtb_config_variants": 3
+    },
+    "08TT": {
+      "package_artifacts": 0,
+      "unique_hotspot_packages": 0,
+      "candidate_hotspot_occurrences": 0,
+      "verified_mappings_declared": 0,
+      "zip_archives": 1,
+      "dtb_config_variants": 2
+    },
+    "14TT": {
+      "package_artifacts": 0,
+      "unique_hotspot_packages": 0,
+      "candidate_hotspot_occurrences": 0,
+      "verified_mappings_declared": 0,
+      "zip_archives": 1,
+      "dtb_config_variants": 2
+    },
+    "15TTE": {
+      "package_artifacts": 2,
+      "unique_hotspot_packages": 1,
+      "candidate_hotspot_occurrences": 15,
+      "verified_mappings_declared": 0,
+      "zip_archives": 2,
+      "dtb_config_variants": 3
+    },
+    "40TT": {
+      "package_artifacts": 2,
+      "unique_hotspot_packages": 1,
+      "candidate_hotspot_occurrences": 22,
+      "verified_mappings_declared": 0,
+      "zip_archives": 2,
+      "dtb_config_variants": 5
+    },
+    "42TT": {
+      "package_artifacts": 2,
+      "unique_hotspot_packages": 1,
+      "candidate_hotspot_occurrences": 23,
+      "verified_mappings_declared": 0,
+      "zip_archives": 2,
+      "dtb_config_variants": 4
+    },
+    "45TT": {
+      "package_artifacts": 2,
+      "unique_hotspot_packages": 1,
+      "candidate_hotspot_occurrences": 20,
+      "verified_mappings_declared": 0,
+      "zip_archives": 2,
+      "dtb_config_variants": 5
+    },
+    "48TT": {
+      "package_artifacts": 2,
+      "unique_hotspot_packages": 1,
+      "candidate_hotspot_occurrences": 27,
+      "verified_mappings_declared": 0,
+      "zip_archives": 2,
+      "dtb_config_variants": 5
+    },
+    "48XTT": {
+      "package_artifacts": 1,
+      "unique_hotspot_packages": 1,
+      "candidate_hotspot_occurrences": 31,
+      "verified_mappings_declared": 0,
+      "zip_archives": 2,
+      "dtb_config_variants": 4
+    },
+    "76TT": {
+      "package_artifacts": 2,
+      "unique_hotspot_packages": 1,
+      "candidate_hotspot_occurrences": 38,
+      "verified_mappings_declared": 0,
+      "zip_archives": 2,
+      "dtb_config_variants": 4
+    },
+    "80TT": {
+      "package_artifacts": 0,
+      "unique_hotspot_packages": 0,
+      "candidate_hotspot_occurrences": 0,
+      "verified_mappings_declared": 0,
+      "zip_archives": 1,
+      "dtb_config_variants": 3
+    },
+    "81TT": {
+      "package_artifacts": 0,
+      "unique_hotspot_packages": 0,
+      "candidate_hotspot_occurrences": 0,
+      "verified_mappings_declared": 0,
+      "zip_archives": 1,
+      "dtb_config_variants": 3
+    },
+    "85TT": {
+      "package_artifacts": 0,
+      "unique_hotspot_packages": 0,
+      "candidate_hotspot_occurrences": 0,
+      "verified_mappings_declared": 0,
+      "zip_archives": 1,
+      "dtb_config_variants": 2
+    },
+    "88TTE": {
+      "package_artifacts": 2,
+      "unique_hotspot_packages": 1,
+      "candidate_hotspot_occurrences": 43,
+      "verified_mappings_declared": 0,
+      "zip_archives": 2,
+      "dtb_config_variants": 3
+    },
+    "90TT": {
+      "package_artifacts": 2,
+      "unique_hotspot_packages": 1,
+      "candidate_hotspot_occurrences": 6,
+      "verified_mappings_declared": 0,
+      "zip_archives": 2,
+      "dtb_config_variants": 3
+    },
+    "CA07TT": {
+      "package_artifacts": 2,
+      "unique_hotspot_packages": 2,
+      "candidate_hotspot_occurrences": 64,
+      "verified_mappings_declared": 0,
+      "zip_archives": 3,
+      "dtb_config_variants": 4
+    },
+    "EZ07TT": {
+      "package_artifacts": 1,
+      "unique_hotspot_packages": 1,
+      "candidate_hotspot_occurrences": 56,
+      "verified_mappings_declared": 0,
+      "zip_archives": 2,
+      "dtb_config_variants": 3
+    },
+    "EZ10TT": {
+      "package_artifacts": 0,
+      "unique_hotspot_packages": 0,
+      "candidate_hotspot_occurrences": 0,
+      "verified_mappings_declared": 0,
+      "zip_archives": 1,
+      "dtb_config_variants": 2
+    },
+    "EZ12TT": {
+      "package_artifacts": 0,
+      "unique_hotspot_packages": 0,
+      "candidate_hotspot_occurrences": 0,
+      "verified_mappings_declared": 0,
+      "zip_archives": 1,
+      "dtb_config_variants": 2
+    },
+    "FHTT": {
+      "package_artifacts": 2,
+      "unique_hotspot_packages": 1,
+      "candidate_hotspot_occurrences": 2,
+      "verified_mappings_declared": 0,
+      "zip_archives": 2,
+      "dtb_config_variants": 3
+    },
+    "XHTT": {
+      "package_artifacts": 2,
+      "unique_hotspot_packages": 1,
+      "candidate_hotspot_occurrences": 18,
+      "verified_mappings_declared": 0,
+      "zip_archives": 2,
+      "dtb_config_variants": 3
+    }
+  },
+  "limitations": [
+    "Counts and hashes are machine-derived from current local files; archive/manifest claims are not treated as approval.",
+    "Leader-to-component correctness, tight trace quality, source identity, exact catalog resolution, and fitment require source/visual review.",
+    "Repeated files in aggregate ZIPs and alternate DTB draft variants are inventoried separately but are not added to unique package occurrence totals."
+  ]
+}

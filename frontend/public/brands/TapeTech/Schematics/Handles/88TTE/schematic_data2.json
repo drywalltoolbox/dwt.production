@@ -1,0 +1,720 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-88tte",
+    "title": "TapeTech 88TTE Great Lakes source schematic",
+    "description": "Source-derived DTB v2 review draft. Hotspot rectangles use selectable MPN text bounding boxes from the manufacturer PDF and link only to the exact printed part identity. Leader targets, catalog products, and fitment remain subject to review.",
+    "pages": [
+      {
+        "page": 2,
+        "image": {
+          "src": "tapetech_88tte_sch-page-002.webp",
+          "natural_width": 5100,
+          "natural_height": 3300
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "part-219080",
+      "display_id": "219080",
+      "name": "TapeTech part 219080",
+      "sku": "219080",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-191007",
+      "display_id": "191007",
+      "name": "TapeTech part 191007",
+      "sku": "191007",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-880038",
+      "display_id": "880038",
+      "name": "TapeTech part 880038",
+      "sku": "880038",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 880038; part MPN 880038."
+    },
+    {
+      "part_id": "part-889027",
+      "display_id": "889027",
+      "name": "TapeTech part 889027",
+      "sku": "889027",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-882002",
+      "display_id": "882002",
+      "name": "TapeTech part 882002",
+      "sku": "882002",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-882001G",
+      "display_id": "882001G",
+      "name": "TapeTech part 882001G",
+      "sku": "882001G",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-880042",
+      "display_id": "880042",
+      "name": "TapeTech part 880042",
+      "sku": "880042",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-889035",
+      "display_id": "889035",
+      "name": "TapeTech part 889035",
+      "sku": "889035",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 889035; part MPN 889035."
+    },
+    {
+      "part_id": "part-191006",
+      "display_id": "191006",
+      "name": "TapeTech part 191006",
+      "sku": "191006",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-811018",
+      "display_id": "811018",
+      "name": "TapeTech part 811018",
+      "sku": "811018",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 811018; part MPN 811018."
+    },
+    {
+      "part_id": "part-190002",
+      "display_id": "190002",
+      "name": "TapeTech part 190002",
+      "sku": "190002",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 190002; part MPN 190002."
+    },
+    {
+      "part_id": "part-196003",
+      "display_id": "196003",
+      "name": "TapeTech part 196003",
+      "sku": "196003",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 196003; part MPN 196003."
+    },
+    {
+      "part_id": "part-882039",
+      "display_id": "882039",
+      "name": "TapeTech part 882039",
+      "sku": "882039",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-880028",
+      "display_id": "880028",
+      "name": "TapeTech part 880028",
+      "sku": "880028",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 880028; part MPN 880028."
+    },
+    {
+      "part_id": "part-059127",
+      "display_id": "059127",
+      "name": "TapeTech part 059127",
+      "sku": "059127",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-199010",
+      "display_id": "199010",
+      "name": "TapeTech part 199010",
+      "sku": "199010",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-199011",
+      "display_id": "199011",
+      "name": "TapeTech part 199011",
+      "sku": "199011",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-889062",
+      "display_id": "889062",
+      "name": "TapeTech part 889062",
+      "sku": "889062",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-880006F",
+      "display_id": "880006F",
+      "name": "TapeTech part 880006F",
+      "sku": "880006F",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-059018",
+      "display_id": "059018",
+      "name": "TapeTech part 059018",
+      "sku": "059018",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-191001",
+      "display_id": "191001",
+      "name": "TapeTech part 191001",
+      "sku": "191001",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-499023",
+      "display_id": "499023",
+      "name": "TapeTech part 499023",
+      "sku": "499023",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-889057",
+      "display_id": "889057",
+      "name": "TapeTech part 889057",
+      "sku": "889057",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-059037",
+      "display_id": "059037",
+      "name": "TapeTech part 059037",
+      "sku": "059037",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-883011",
+      "display_id": "883011",
+      "name": "TapeTech part 883011",
+      "sku": "883011",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-880053",
+      "display_id": "880053",
+      "name": "TapeTech part 880053",
+      "sku": "880053",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 880053; part MPN 880053."
+    },
+    {
+      "part_id": "part-883003",
+      "display_id": "883003",
+      "name": "TapeTech part 883003",
+      "sku": "883003",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-882013",
+      "display_id": "882013",
+      "name": "TapeTech part 882013",
+      "sku": "882013",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 882013; part MPN 882013."
+    },
+    {
+      "part_id": "part-883014",
+      "display_id": "883014",
+      "name": "TapeTech part 883014",
+      "sku": "883014",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-889017",
+      "display_id": "889017",
+      "name": "TapeTech part 889017",
+      "sku": "889017",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 889017; part MPN 889017."
+    },
+    {
+      "part_id": "part-190036",
+      "display_id": "190036",
+      "name": "TapeTech part 190036",
+      "sku": "190036",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-889055",
+      "display_id": "889055",
+      "name": "TapeTech part 889055",
+      "sku": "889055",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 889055; part MPN 889055."
+    },
+    {
+      "part_id": "part-190033",
+      "display_id": "190033",
+      "name": "TapeTech part 190033",
+      "sku": "190033",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-190034",
+      "display_id": "190034",
+      "name": "TapeTech part 190034",
+      "sku": "190034",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 190034; part MPN 190034."
+    },
+    {
+      "part_id": "part-882016",
+      "display_id": "882016",
+      "name": "TapeTech part 882016",
+      "sku": "882016",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-889015",
+      "display_id": "889015",
+      "name": "TapeTech part 889015",
+      "sku": "889015",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-880004",
+      "display_id": "880004",
+      "name": "TapeTech part 880004",
+      "sku": "880004",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-881005",
+      "display_id": "881005",
+      "name": "TapeTech part 881005",
+      "sku": "881005",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-889016",
+      "display_id": "889016",
+      "name": "TapeTech part 889016",
+      "sku": "889016",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+    },
+    {
+      "part_id": "part-819038",
+      "display_id": "819038",
+      "name": "TapeTech part 819038",
+      "sku": "819038",
+      "quantity": 0,
+      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 819038; part MPN 819038."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "callout-88TTE-p2-0026",
+      "part_ref": "part-499023",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 3955.3677876790366,
+        "y_px": 640.0620778401693,
+        "width_px": 166.2506103515625,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 77.5562311309615,
+        "y_pct": 19.39582054061119,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0027",
+      "part_ref": "part-889057",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 3955.3677876790366,
+        "y_px": 512.7119700113933,
+        "width_px": 166.2506103515625,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 77.5562311309615,
+        "y_pct": 15.536726363981614,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0028",
+      "part_ref": "part-059037",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 2932.166290283203,
+        "y_px": 704.8618316650391,
+        "width_px": 166.1956787109375,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 57.493456672219665,
+        "y_pct": 21.359449444395125,
+        "width_pct": 3.258738798253676,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0029",
+      "part_ref": "part-883011",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 2904.3678283691406,
+        "y_px": 1014.3619537353517,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 56.94838879155177,
+        "y_pct": 30.738241022283386,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0030",
+      "part_ref": "part-880053",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 2980.6678771972656,
+        "y_px": 2150.9620666503906,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 58.44446818033854,
+        "y_pct": 65.18066868637547,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0031",
+      "part_ref": "part-883003",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 3903.667704264323,
+        "y_px": 2150.9620666503906,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 76.5425040051828,
+        "y_pct": 65.18066868637547,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0032",
+      "part_ref": "part-882013",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 3955.417633056641,
+        "y_px": 872.7619171142579,
+        "width_px": 166.2506103515625,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 77.55720849130668,
+        "y_pct": 26.447330821644176,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0033",
+      "part_ref": "part-883014",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 3955.417633056641,
+        "y_px": 754.8618316650391,
+        "width_px": 166.2506103515625,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 77.55720849130668,
+        "y_pct": 22.874600959546637,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0034",
+      "part_ref": "part-889017",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 3010.3174845377607,
+        "y_px": 1823.7618764241538,
+        "width_px": 166.2506103515625,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 59.02583303015218,
+        "y_pct": 55.26551140679254,
+        "width_pct": 3.259815889246324,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0035",
+      "part_ref": "part-190036",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 1098.4174092610679,
+        "y_px": 639.5119984944662,
+        "width_px": 166.24984741210938,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 21.537596260020937,
+        "y_pct": 19.37915146952928,
+        "width_pct": 3.2598009296492036,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0036",
+      "part_ref": "part-889055",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 1169.9657440185547,
+        "y_px": 534.5119476318359,
+        "width_px": 166.19644165039062,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 22.940504784677543,
+        "y_pct": 16.197331746419273,
+        "width_pct": 3.2587537578507964,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0037",
+      "part_ref": "part-190033",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 1098.4174092610679,
+        "y_px": 767.1619415283203,
+        "width_px": 166.24984741210938,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 21.537596260020937,
+        "y_pct": 23.24733156146425,
+        "width_pct": 3.2598009296492036,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0038",
+      "part_ref": "part-190034",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 543.9674377441406,
+        "y_px": 656.5118153889974,
+        "width_px": 166.24984741210938,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 10.666028191061582,
+        "y_pct": 19.894297436030225,
+        "width_pct": 3.2598009296492036,
+        "height_pct": 2.071212999748461
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0039",
+      "part_ref": "part-880006F",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 531.8674405415853,
+        "y_px": 1253.2118479410808,
+        "width_px": 190.48617680867514,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 10.428773343952653,
+        "y_pct": 37.97611660427518,
+        "width_pct": 3.7350230746799045,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0040",
+      "part_ref": "part-882016",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 512.0174407958984,
+        "y_px": 1989.3618265787761,
+        "width_px": 166.24984741210938,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 10.039557662664675,
+        "y_pct": 60.28369171450837,
+        "width_pct": 3.2598009296492036,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0041",
+      "part_ref": "part-889015",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 512.0174407958984,
+        "y_px": 2080.561701456706,
+        "width_px": 166.24984741210938,
+        "height_px": 68.35009256998698
+      },
+      "normalized": {
+        "x_pct": 10.039557662664675,
+        "y_pct": 63.047324286566855,
+        "width_pct": 3.2598009296492036,
+        "height_pct": 2.071214926363242
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0042",
+      "part_ref": "part-880004",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 1276.4673868815105,
+        "y_px": 1829.161834716797,
+        "width_px": 166.24984741210938,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 25.028772291794322,
+        "y_pct": 55.4291465065696,
+        "width_pct": 3.2598009296492036,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0043",
+      "part_ref": "part-881005",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 1703.117370605469,
+        "y_px": 1829.161834716797,
+        "width_px": 166.24984741210938,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 33.39445824716606,
+        "y_pct": 55.4291465065696,
+        "width_pct": 3.2598009296492036,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0044",
+      "part_ref": "part-889016",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 1689.2673492431643,
+        "y_px": 1442.8118387858074,
+        "width_px": 166.24984741210938,
+        "height_px": 68.34996541341147
+      },
+      "normalized": {
+        "x_pct": 33.12288920084636,
+        "y_pct": 43.72157087229719,
+        "width_pct": 3.2598009296492036,
+        "height_pct": 2.071211073133681
+      }
+    },
+    {
+      "hotspot_id": "callout-88TTE-p2-0045",
+      "part_ref": "part-819038",
+      "page": 2,
+      "shape": {
+        "type": "rect",
+        "x_px": 543.3172861735027,
+        "y_px": 725.2618153889974,
+        "width_px": 166.24984741210938,
+        "height_px": 68.35002899169922
+      },
+      "normalized": {
+        "x_pct": 10.653280121049072,
+        "y_pct": 21.97763076936356,
+        "width_pct": 3.2598009296492036,
+        "height_pct": 2.071212999748461
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}

@@ -245,6 +245,7 @@ export function buildCatalogUrl(query, pathParams = {}) {
   if (query.search) params.set('search', query.search);
   if (query.page && query.page > 1) params.set('page', String(query.page));
   if (query.sort && query.sort !== 'popular') params.set('sort', query.sort);
+  if (pathParams.allProductsSelected) params.set('all', '1');
 
   const search = params.toString();
   const qs = search ? `?${search}` : '';
@@ -253,6 +254,9 @@ export function buildCatalogUrl(query, pathParams = {}) {
     return `/category/${encodeURIComponent(pathParams.categoryPathSlug)}${qs}`;
   }
   if (pathParams.brandSlug && pathParams.categorySlug) {
+    if (basePath === '/parts') {
+      return `/parts/brands/${encodeURIComponent(pathParams.brandSlug)}/categories/${encodeURIComponent(pathParams.categorySlug)}${qs}`;
+    }
     return `/products/brands/${pathParams.brandSlug}/categories/${pathParams.categorySlug}${qs}`;
   }
   if (pathParams.brandSlug) {

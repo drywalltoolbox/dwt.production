@@ -92,7 +92,7 @@ const CATEGORY_IMAGE_OVERRIDES = {
     'handles': '/wp-content/uploads/2026/media/tapetech_88tte_03.webp',
     'handles_extensions': '/wp-content/uploads/2026/media/tapetech_88tte_03.webp',
     'handles-extensions': '/wp-content/uploads/2026/media/tapetech_88tte_03.webp',
-    'pumps': '/wp-content/uploads/2026/media/tapetech_76ttca_01.webp',
+    'pumps': 'https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_01.webp?v=v79',
     'nail_spotters': 'https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ns02tt_02.webp',
     'nail-spotters': 'https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_ns02tt_02.webp',
   },

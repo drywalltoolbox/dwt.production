@@ -35,6 +35,10 @@ The standalone `CA08TT/CA08TT_SCH.png` file was a second folder for the same 08T
 
 See parent registers for source-to-record identity, page/legend relationships, package recovery, candidate QA, and bundle checksums.
 
+## Full saved-package re-audit — 2026-12-10
+
+The fresh re-audit covers all 22 model folders, extracted generated packages, every nested ZIP, 73 DTB staging JSON variants, all local image references, hotspot coordinates/anchors/hit regions, package CSV/JSON parity, and available linked-legend MPN evidence. It found 16 distinct hotspot package payloads (583 hotspot rows), plus 10 duplicate folder/ZIP copies; all 36 ZIP archives pass CRC validation. The separately traced 45TT source-page package is specifically confirmed as 20/20 callouts with matching CSV/JSON and image binding, while its package validation still flags six drawing/association issues. The current live WooCommerce Replacement Parts catalog was then paginated read-only (537 published products) and exact-SKU checked against 145 package model/MPN pairs for the six live target models with package data: 37 resolve and 108 do not. A separate audit checked 164 source-part identities in the eight currently active TapeTech configs: 38 resolve exactly, 112 simple MPN identities have no exact published Replacement Parts SKU, and 14 composite/non-MPN identities need review or splitting. See the [package runtime resolution register](../tapetech-live-parts-runtime-resolution-2026-12-10.csv) and [active-config part resolution register](../tapetech-live-active-config-part-resolution-2026-12-10.csv). The re-audit report and complete per-occurrence records are in the parent task folder: [`full package re-audit`](../tapetech-enhanced-package-reaudit-2026-12-10.md), [`package occurrence audit`](../tapetech-enhanced-package-hotspot-occurrences.csv), and [`reproducible audit script`](../audit_enhanced_tapetech_packages.py). All review package statuses remain separate from production approval.
+
 
 ## Pre-reset migration completeness audit
 
@@ -77,7 +81,7 @@ The 40TT manual review draft is in `40TT/dtb-config/manual-source-visual-review/
 
 ## Live production readback
 
-On 2026-12-10, the live `/dtb/v1/schematics` collection returned 10 TapeTech records: 8 match the active Great Lakes target set and 2 are out-of-scope `tapetech-quickbox-qsx` and `tapetech-maxxbox-ehc` records. The source library has 22 target model identities. The three exposed schematic routes are GET-only; native WP-CLI has no `dtb` command; the connected DTB build workspace reports unavailable, with production publishing disabled. The MCP Code Tools add-on is not installed. No production mutation was made. See [`tapetech-production-readback-2026-12-10.json`](../tapetech-production-readback-2026-12-10.json) for the point-in-time readback. This confirms current catalog shape only; it does not certify any asset or hotspot.
+On 2026-12-10, the live `/dtb/v1/schematics` collection returned 11 TapeTech records: 8 match the active Great Lakes target set and 3 are outside it (`tapetech-quickbox-qsx`, `tapetech-maxxbox-ehc`, and `tapetech-17tt`). The source library has 22 target model identities. The three exposed schematic routes are GET-only; native WP-CLI has no `dtb` command; the connected DTB build workspace reports unavailable, with production publishing disabled. The MCP Code Tools add-on is not installed. No production mutation was made. See [`tapetech-production-readback-2026-12-10.json`](../tapetech-production-readback-2026-12-10.json) for the point-in-time readback. This confirms current catalog shape only; it does not certify any asset or hotspot.
 
 ## Product-to-schematic link audit
 

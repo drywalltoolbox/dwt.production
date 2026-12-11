@@ -167,6 +167,8 @@ const COLUMBIA_PARENT_CATEGORY_PREVIEWS = {
   automatic_taping_tools: 'https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/columbia_tools_staper_03.webp',
 };
 
+const TAPETECH_PUMP_CATEGORY_PREVIEW = 'https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_01.webp?v=v79';
+
 function canonicalDisplayCategoryId(raw = '') {
   const normalized = normalizeDisplayCategorySlug(raw);
   return DISPLAY_CATEGORY_ALIASES[normalized] || normalized;
@@ -349,9 +351,18 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
 
   const isPartsPage = isPartsFilter === 1;
   const isCategoryContextRoute = Boolean(categoryPathSlug || categorySlug);
+  const isPartsAllProductsSelection = isPartsPage
+    && Boolean(brandSlug)
+    && new URLSearchParams(location.search).get('all') === '1';
   const pathParams = useMemo(
-    () => ({ brandSlug, categorySlug, categoryPathSlug, basePath: isPartsPage ? '/parts' : '/products' }),
-    [brandSlug, categorySlug, categoryPathSlug, isPartsPage],
+    () => ({
+      brandSlug,
+      categorySlug,
+      categoryPathSlug,
+      basePath: isPartsPage ? '/parts' : '/products',
+      allProductsSelected: isPartsAllProductsSelection,
+    }),
+    [brandSlug, categorySlug, categoryPathSlug, isPartsPage, isPartsAllProductsSelection],
   );
   const isCategoryPageRoute = Boolean(categoryPathSlug);
   const query = useMemo(() => parseCatalogQuery(new URLSearchParams(location.search), pathParams), [location.search, pathParams]);
@@ -365,7 +376,6 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
   const isBrandSelectorRoute = location.pathname === '/products/brands';
   const isBrandCategorySelectorRoute = Boolean(brandSlug) && !categorySlug && location.pathname.startsWith('/products/brands/');
   const isPartsBrandRoute = isPartsPage && Boolean(brandSlug) && location.pathname.startsWith('/parts/brands/');
-  const isPartsAllProductsSelection = isPartsBrandRoute && new URLSearchParams(location.search).get('all') === '1';
   const isPartsBrandSelectorRoute = isPartsBrandRoute && !categorySlug && !isPartsAllProductsSelection;
   const isPartsBrandCategoryRoute = isPartsBrandRoute && Boolean(categorySlug);
   const isAllProductsRoute = location.pathname === '/products' && !query.search.trim();
@@ -456,7 +466,12 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
         const columbiaPreview = brandToSlug(selectedBrandFacet?.slug || selectedBrand) === 'columbia-taping-tools'
           ? COLUMBIA_PARENT_CATEGORY_PREVIEWS[parentKey]
           : '';
-        const previewUrl = columbiaPreview
+        const tapetechPreview = brandToSlug(selectedBrandFacet?.slug || selectedBrand) === 'tapetech'
+          && parentKey === 'pumps'
+          ? TAPETECH_PUMP_CATEGORY_PREVIEW
+          : '';
+        const previewUrl = tapetechPreview
+          || columbiaPreview
           || group.image
           || childCategories.find((category) => category.image)?.image
           || directCategories.find((category) => category.image)?.image
@@ -777,7 +792,9 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
         category: '',
         displayCategory: next,
         page: 1,
-      }, { basePath: '/products' }));
+      }, isPartsPage
+        ? { brandSlug, basePath: '/parts', allProductsSelected: true }
+        : { basePath: '/products' }));
       return;
     }
 
@@ -796,7 +813,9 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     };
 
     if (isCategoryContextRoute) {
-      navigate(buildCatalogUrl(clearedQuery, { basePath: '/products' }));
+      navigate(buildCatalogUrl(clearedQuery, isPartsPage
+        ? { brandSlug, basePath: '/parts', allProductsSelected: true }
+        : { basePath: '/products' }));
       return;
     }
 

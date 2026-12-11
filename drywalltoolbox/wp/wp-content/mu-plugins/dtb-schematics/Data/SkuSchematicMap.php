@@ -840,28 +840,29 @@ const DTB_SCHEMATIC_HOTSPOT_SOURCE_MAP = [
 		[ 'reference' => 'brands/TapeTech/Schematics/17TT/schematic_data.json', 'page' => 1 ],
 	],
 	'tapetech-42tt' => [
-		[ 'reference' => 'brands/TapeTech/Schematics/42TT/schematic_data.json', 'page' => 1 ],
+		[ 'reference' => 'brands/TapeTech/Schematics/CornerBoxes/42TT/schematic_data.json', 'page' => 1 ],
 	],
 	'tapetech-48tt' => [
-		[ 'reference' => 'brands/TapeTech/Schematics/48TT/schematic_data.json', 'page' => 1 ],
+		[ 'reference' => 'brands/TapeTech/Schematics/CornerBoxes/48TT/schematic_data.json', 'page' => 1 ],
 	],
 	'tapetech-76tt' => [
-		[ 'reference' => 'brands/TapeTech/Schematics/76TT/schematic_data.json', 'page' => 1 ],
+		[ 'reference' => 'brands/TapeTech/Schematics/Pumps/76TT/schematic_data.json', 'page' => 1 ],
 	],
 	'tapetech-80xxtt' => [
-		[ 'reference' => 'brands/TapeTech/Schematics/80XXTT/schematic_data.json', 'page' => 1 ],
+		[ 'reference' => 'brands/TapeTech/Schematics/Handles/80XXTT/schematic_data.json', 'page' => 1 ],
 	],
 	'tapetech-81xxtt' => [
 		[ 'reference' => 'brands/TapeTech/Schematics/81XXTT/schematic_data.json', 'page' => 1 ],
 	],
 	'tapetech-85t' => [
-		[ 'reference' => 'brands/TapeTech/Schematics/85T/schematic_data.json', 'page' => 1 ],
+		[ 'reference' => 'brands/TapeTech/Schematics/Pumps/85T/schematic_data.json', 'page' => 1 ],
 	],
 	'tapetech-88tte' => [
-		[ 'reference' => 'brands/TapeTech/Schematics/88TTE/schematic_data.json', 'page' => 1 ],
+		[ 'reference' => 'brands/TapeTech/Schematics/Handles/88TTE/schematic_data.json', 'page' => 1 ],
+		[ 'reference' => 'brands/TapeTech/Schematics/Handles/88TTE/schematic_data2.json', 'page' => 2 ],
 	],
 	'tapetech-90t' => [
-		[ 'reference' => 'brands/TapeTech/Schematics/90T/schematic_data.json', 'page' => 1 ],
+		[ 'reference' => 'brands/TapeTech/Schematics/Pumps/90T/schematic_data.json', 'page' => 1 ],
 	],
 	'tapetech-easyclean-finishing-box' => [
 		[ 'reference' => 'brands/TapeTech/Schematics/EZ07TT/schematic_data.json', 'page' => 1 ],
@@ -884,7 +885,7 @@ const DTB_SCHEMATIC_HOTSPOT_SOURCE_MAP = [
 		[ 'reference' => 'brands/TapeTech/Schematics/QB08-QSX/schematic_data.json', 'page' => 2 ],
 	],
 	'tapetech-xhtt' => [
-		[ 'reference' => 'brands/TapeTech/Schematics/XHTT/schematic_data.json', 'page' => 1 ],
+		[ 'reference' => 'brands/TapeTech/Schematics/Handles/XHTT/schematic_data.json', 'page' => 1 ],
 	],
 ];
 
