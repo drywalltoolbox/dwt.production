@@ -731,7 +731,7 @@ final class DTB_StorefrontRouteRenderer {
 		}
 		$content .= '<h1>' . esc_html( $heading ) . '</h1><p>' . esc_html( $description ) . '</p><p><a href="' . esc_url( home_url( $browse_url ) ) . '">' . esc_html( $browse_label ) . '</a></p>';
 		if ( $is_product_brand && ! $parts ) {
-			$brand_category_links = self::brand_category_links( $term, $path );
+			$brand_category_links = self::brand_category_links( $term, $path, $products );
 			if ( '' !== $brand_category_links ) {
 				$content .= $brand_category_links;
 			}
@@ -778,10 +778,11 @@ final class DTB_StorefrontRouteRenderer {
 
 	/**
 	 * Render canonical category links that contain at least one product for
-	 * this brand. Each existence check is a bounded WooCommerce taxonomy query.
+	 * this brand. Membership comes from the bounded product set already rendered
+	 * by the brand route and its assigned WooCommerce product categories.
 	 */
-	private static function brand_category_links( WP_Term $brand, string $path ): string {
-		if ( ! class_exists( 'DTB_CatalogNavigationService' ) || ! class_exists( 'DTB_CatalogProductRepository' ) ) {
+	private static function brand_category_links( WP_Term $brand, string $path, array $products ): string {
+		if ( [] === $products ) {
 			return '';
 		}
 
@@ -794,62 +795,30 @@ final class DTB_StorefrontRouteRenderer {
 			return '';
 		}
 
-		$links = [];
-		foreach ( DTB_CatalogNavigationService::get_groups() as $group ) {
-			$category_slug = sanitize_title( (string) ( $group['slug'] ?? '' ) );
-			$label         = sanitize_text_field( (string) ( $group['label'] ?? '' ) );
-			if ( '' === $category_slug || '' === $label ) {
+		$categories = [];
+		foreach ( $products as $product ) {
+			if ( ! $product instanceof WC_Product ) {
 				continue;
 			}
-			$category_term = get_term_by( 'slug', $category_slug, 'product_cat' );
-			if ( ! $category_term instanceof WP_Term || is_wp_error( $category_term ) ) {
-				continue;
-			}
-
-			try {
-				$matching_products = get_posts( [
-					'post_type'              => 'product',
-					'post_status'            => 'publish',
-					'posts_per_page'         => 1,
-					'fields'                 => 'ids',
-					'no_found_rows'          => true,
-					'ignore_sticky_posts'    => true,
-					'tax_query'              => [
-						'relation' => 'AND',
-						[
-							'taxonomy'         => (string) $brand->taxonomy,
-							'field'            => 'term_id',
-							'terms'            => [ (int) $brand->term_id ],
-							'include_children' => false,
-						],
-						[
-							'taxonomy'         => 'product_cat',
-							'field'            => 'term_id',
-							'terms'            => [ (int) $category_term->term_id ],
-							'include_children' => true,
-						],
-					],
-				] );
-			} catch ( Throwable $error ) {
-				if ( class_exists( 'DTB_Logger' ) ) {
-					DTB_Logger::warning( 'Brand category link lookup failed.', [
-						'brand'     => $brand_slug,
-						'category'  => $category_slug,
-						'exception' => get_class( $error ),
-					] );
+			foreach ( array_map( 'absint', $product->get_category_ids() ) as $category_id ) {
+				$term = get_term( $category_id, 'product_cat' );
+				if ( ! $term instanceof WP_Term || is_wp_error( $term ) ) {
+					continue;
 				}
-				continue;
+				$ancestor_ids = get_ancestors( $category_id, 'product_cat', 'taxonomy' );
+				$root_id      = empty( $ancestor_ids ) ? $category_id : absint( end( $ancestor_ids ) );
+				$root         = get_term( $root_id, 'product_cat' );
+				if ( $root instanceof WP_Term && ! is_wp_error( $root ) && 0 === (int) $root->parent && 'uncategorized' !== $root->slug ) {
+					$categories[ $root->slug ] = (string) $root->name;
+				}
 			}
-			if ( ! is_array( $matching_products ) || [] === $matching_products ) {
-				continue;
-			}
-
-			$url = add_query_arg( 'brand', $brand_slug, home_url( '/category/' . rawurlencode( $category_slug ) ) );
-			$links[] = '<li><a href="' . esc_url( $url ) . '">' . esc_html( $label ) . '</a></li>';
 		}
+		asort( $categories, SORT_NATURAL | SORT_FLAG_CASE );
 
-		if ( [] === $links ) {
-			return '';
+		$links = [ '<li><a href="' . esc_url( home_url( '/products/brands/' . rawurlencode( $brand_slug ) . '/categories/all-products' ) ) . '">All Products</a></li>' ];
+		foreach ( $categories as $category_slug => $label ) {
+			$url     = add_query_arg( 'brand', $brand_slug, home_url( '/category/' . rawurlencode( $category_slug ) ) );
+			$links[] = '<li><a href="' . esc_url( $url ) . '">' . esc_html( $label ) . '</a></li>';
 		}
 
 		return '<nav aria-label="' . esc_attr( $brand->name . ' product categories' ) . '"><ul>' . implode( '', $links ) . '</ul></nav>';
