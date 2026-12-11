@@ -463,9 +463,10 @@ final class DTB_CompatiblePartsController {
 					continue;
 				}
 				$attributes = $product->get_variation_attributes();
-				$permalink = function_exists( 'get_permalink' ) ? get_permalink( $id ) : '';
-				if ( $permalink && $attributes && function_exists( 'add_query_arg' ) ) {
-					$permalink = add_query_arg( $attributes, $permalink );
+				$parent_slug = (string) get_post_field( 'post_name', $id );
+				$permalink   = '';
+				if ( '' !== $parent_slug ) {
+					$permalink = add_query_arg( 'variant', $variation_id, home_url( '/products/' . rawurlencode( $parent_slug ) ) );
 				}
 				$part_variations_by_parent[ $id ][] = [
 					'id' => $variation_id,

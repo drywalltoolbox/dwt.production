@@ -274,8 +274,20 @@ function dtb_schematic_generate_detail_response( DTB_Schematic_Record_Entity $re
 		$product_id  = (int) ( $part['product_id'] ?? 0 );
 		if ( $product_id > 0 && DTB_SCHEMATIC_PART_STATE_RESOLVED === ( $part['resolution_state'] ?? '' ) ) {
 			try {
-				$permalink = get_permalink( $product_id );
-				$product_url = $permalink ? (string) $permalink : '';
+				$projection  = $product_projections[ $product_id ] ?? null;
+				$wc_product  = is_array( $projection ) ? null : wc_get_product( $product_id );
+				$is_variation = is_array( $projection )
+					? 'variation' === ( $projection['type'] ?? '' )
+					: $wc_product instanceof WC_Product_Variation;
+				$product_slug = is_array( $projection )
+					? (string) ( $is_variation ? ( $projection['parent_slug'] ?? '' ) : ( $projection['slug'] ?? '' ) )
+					: ( $is_variation ? (string) get_post_field( 'post_name', (int) $wc_product->get_parent_id() ) : (string) get_post_field( 'post_name', $product_id ) );
+				if ( '' !== $product_slug ) {
+					$product_url = home_url( '/products/' . rawurlencode( $product_slug ) );
+					if ( $is_variation ) {
+						$product_url = add_query_arg( 'variant', $product_id, $product_url );
+					}
+				}
 			} catch ( Throwable $error ) {
 				dtb_schematic_log_public_projection_failure( $record->canonical_id, 'product_permalink', $error, $product_id );
 			}
