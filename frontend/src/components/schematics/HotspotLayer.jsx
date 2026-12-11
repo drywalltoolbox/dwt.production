@@ -88,7 +88,12 @@ export default function HotspotLayer({ hotspotDataset, parts, onSelectPart, acti
         ) || null;
         const label = occurrence.label || part?.title || 'Part';
         const sku = part?.sku || part?.mpn || '';
-        const shape = occurrence.shape_type || 'circle';
+        // The API's canonical shape name is `rect`, while storefront CSS and
+        // selected-state rules use the semantic class `rectangle`. Keep the
+        // persisted/API contract unchanged and translate only for rendering.
+        const shape = occurrence.shape_type === 'rect'
+          ? 'rectangle'
+          : occurrence.shape_type || 'circle';
         const isLinkedProduct = part?.resolution_state === 'resolved' && part?.product != null;
 
         const activate = (event) => {
