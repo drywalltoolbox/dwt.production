@@ -33,13 +33,11 @@
 .dtb-schematic-diagram-wrap.has-active-part .hotspot--selected:not(.hotspot-rectangle):not(.hotspot-polygon)::after {
   color: var(--color-primary-600, var(--dtb-primary, #2255ee));
   border: 1.5px solid currentColor;
-  background: color-mix(in srgb, currentColor 10%, transparent);
+  background: transparent;
   box-shadow:
-    inset 0 0 0 1px rgba(0, 0, 0, .15),
     0 0 0 1px rgba(0, 0, 0, .15),
-    inset 0 0 4px currentColor,
     0 0 8px currentColor;
-  animation: schematic-hotspot-ring-in 300ms cubic-bezier(.2, .8, .2, 1) both;
+  animation: schematic-hotspot-ring-in 460ms cubic-bezier(.16, 1, .3, 1) both;
 }
 .dtb-schematic-diagram-wrap.has-active-part .hotspot--selected:not(.hotspot-rectangle):not(.hotspot-polygon)::before {
   content: '';
@@ -53,7 +51,8 @@
   color: var(--color-primary-600, var(--dtb-primary, #2255ee));
   border: 1px solid currentColor;
   border-radius: 50%;
-  box-shadow: inset 0 0 3px currentColor, 0 0 7px currentColor;
+  background: transparent;
+  box-shadow: 0 0 7px currentColor;
   pointer-events: none;
   animation: schematic-hotspot-ring-pulse 760ms cubic-bezier(.16, 1, .3, 1) both;
 }
@@ -61,20 +60,20 @@
   color: var(--color-primary-600, var(--dtb-primary, #2255ee));
   outline: 1px solid currentColor;
   outline-offset: 0;
+  background: transparent;
   box-shadow:
-    inset 0 0 0 1px rgba(0, 0, 0, .15),
     0 0 0 1px rgba(0, 0, 0, .15),
-    inset 0 0 5px currentColor,
     0 0 11px currentColor;
-  animation: schematic-hotspot-region-glow 820ms ease-out both;
+  animation: schematic-hotspot-region-glow 820ms ease-out both, schematic-hotspot-region-expand 620ms cubic-bezier(.16, 1, .3, 1) both;
 }
 @keyframes schematic-focus-wash-in {
   from { opacity: 0; }
   to { opacity: 1; }
 }
 @keyframes schematic-hotspot-ring-in {
-  from { opacity: .35; transform: translate(-50%, -50%) scale(.72); }
-  to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  0% { opacity: .45; transform: translate(-50%, -50%) scale(.7); }
+  68% { opacity: 1; transform: translate(-50%, -50%) scale(1.2); }
+  100% { opacity: 1; transform: translate(-50%, -50%) scale(1.1); }
 }
 @keyframes schematic-hotspot-ring-pulse {
   0% { opacity: .82; transform: translate(-50%, -50%) scale(.8); }
@@ -82,22 +81,68 @@
 }
 @keyframes schematic-hotspot-region-glow {
   0% {
-    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15), 0 0 0 1px rgba(0, 0, 0, .15),
-      inset 0 0 2px currentColor, 0 0 3px currentColor;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, .15), 0 0 3px currentColor;
   }
   42% {
-    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15), 0 0 0 1px rgba(0, 0, 0, .15),
-      inset 0 0 7px currentColor, 0 0 18px currentColor;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, .15), 0 0 18px currentColor;
   }
   100% {
-    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15), 0 0 0 1px rgba(0, 0, 0, .15),
-      inset 0 0 5px currentColor, 0 0 11px currentColor;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, .15), 0 0 11px currentColor;
   }
+}
+@keyframes schematic-hotspot-region-expand {
+  0% { outline-offset: -1px; }
+  68% { outline-offset: 4px; }
+  100% { outline-offset: 2px; }
 }
 @media (max-width: 900px) {
   .dtb-schematic-diagram-wrap.has-active-part .hotspot--selected:not(.hotspot-rectangle):not(.hotspot-polygon)::before {
     width: 13px;
     height: 13px;
+  }
+  .dtb-schematic-diagram-wrap.has-active-part .hotspot--selected:is(.hotspot-rectangle, .hotspot-polygon) {
+    animation: schematic-hotspot-region-glow 820ms ease-out both, schematic-hotspot-region-expand-mobile 620ms cubic-bezier(.16, 1, .3, 1) both;
+  }
+}
+@keyframes schematic-hotspot-region-expand-mobile {
+  0% { outline-offset: -1px; }
+  68% { outline-offset: 2px; }
+  100% { outline-offset: 1px; }
+}
+
+/* Desktop hover gets a quiet primary-blue edge glow only. Keep the hit box
+   fixed so the effect never shifts the authored callout coordinates. */
+@media (min-width: 901px) and (hover: hover) and (pointer: fine) {
+  .dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot:not(.hotspot--selected):not(.hotspot-rectangle):not(.hotspot-polygon)::after {
+    content: '' !important;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 17px;
+    height: 17px;
+    box-sizing: border-box;
+    transform: translate(-50%, -50%) scale(.82);
+    color: var(--color-primary-600, var(--dtb-primary, #2255ee));
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    background: transparent;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, .12), 0 0 5px currentColor;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+  }
+  .dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot:not(.hotspot--selected):not(.hotspot-rectangle):not(.hotspot-polygon):hover::after {
+    transform: translate(-50%, -50%) scale(1);
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, .12), 0 0 8px currentColor;
+    opacity: 1;
+  }
+  .dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot:not(.hotspot--selected):is(.hotspot-rectangle, .hotspot-polygon):hover {
+    color: var(--color-primary-600, var(--dtb-primary, #2255ee));
+    outline: 1px solid currentColor;
+    outline-offset: 0;
+    background: transparent;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, .12), 0 0 8px currentColor;
+    transition: outline-color 180ms ease, box-shadow 180ms ease;
   }
 }
 @media (prefers-reduced-motion: reduce) {

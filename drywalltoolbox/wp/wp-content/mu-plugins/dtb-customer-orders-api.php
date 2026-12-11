@@ -311,6 +311,29 @@ function dtb_customer_orders_get_product_image_data( $product ): array {
 	];
 }
 
+function dtb_customer_orders_product_storefront_url( $product ): string {
+	if ( ! $product instanceof WC_Product ) {
+		return '';
+	}
+
+	$variation_id = $product instanceof WC_Product_Variation ? (int) $product->get_id() : 0;
+	$parent       = $variation_id > 0 ? wc_get_product( $product->get_parent_id() ) : $product;
+	if ( ! $parent instanceof WC_Product || 'publish' !== $parent->get_status() ) {
+		return '';
+	}
+
+	$slug = sanitize_title( (string) $parent->get_slug() );
+	if ( '' === $slug ) {
+		return '';
+	}
+
+	$url = home_url( '/products/' . rawurlencode( $slug ) );
+	if ( $variation_id > 0 && 'publish' === $product->get_status() ) {
+		$url = add_query_arg( 'variant', $variation_id, $url );
+	}
+	return $url;
+}
+
 function dtb_customer_orders_format_line_items( WC_Order $order ): array {
 	$items = [];
 
@@ -327,7 +350,7 @@ function dtb_customer_orders_format_line_items( WC_Order $order ): array {
 			'total'        => (string) $item->get_total(),
 			'subtotal'     => (string) $item->get_subtotal(),
 			'sku'          => $product ? (string) $product->get_sku() : '',
-			'permalink'    => $product ? (string) $product->get_permalink() : '',
+			'permalink'    => dtb_customer_orders_product_storefront_url( $product ),
 			'image'        => $image_data['src'],
 			'image_url'    => $image_data['src'],
 			'image_id'     => $image_data['id'],

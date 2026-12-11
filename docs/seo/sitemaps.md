@@ -36,7 +36,7 @@ The service maps records to the active React route contract:
 - Brands: `/products/brands/{term-slug}`
 - Replacement-part brand selector routes: `/parts/brands/{brand-slug}` remain crawlable for shoppers and crawlers but are noindex selector/filter surfaces, so they are not included in the sitemap
 - Schematic details: `/parts/schematics/{brand}/{tool}`, with size selections sharing the family canonical
-- Static routes: the explicit public allowlist in `DTB_SitemapUrlRepository::static_routes()`
+- Static routes: the explicit public allowlist in `DTB_SitemapUrlRepository::static_routes()`, excluding `/catalogues` while its no-slash request redirects instead of returning 200
 - Guides: published, non-password-protected `dtb_guide` records that are not marked noindex; the PHP renderer resolves their initial pages from those same WordPress records. See `docs/marketing/guides-publishing.md`.
 
 Single-brand replacement-parts filters may lead to `/parts/brands/{brand-slug}` for navigation. These selector routes and their query variants remain crawlable but outside the indexable sitemap contract. Add them to the sitemap only after the active React and WordPress routes both render a useful self-canonical `index,follow` landing page.
@@ -76,6 +76,8 @@ Only published WooCommerce products intended for indexing are included. Products
 - the DTB product SEO flag `_dtb_seo_noindex` is enabled.
 
 Variations are not emitted as independent URLs; the canonical parent product route remains authoritative. Only no-slash `/products/{slug}` URLs are product-page routes. Trailing-slash product detail URLs permanently redirect to the no-slash form. Legacy `/product/{slug}` requests permanently redirect to `/products/{slug}`, and old `/products/{slug}/variations/{id}` links redirect to the canonical parent URL with `?variant={id}` after the published variation is confirmed to belong to that parent. Redirect-only paths are never emitted in the sitemap. Variation selection stays on the canonical parent URL as query state.
+
+Known historical `/products/{old-slug}` paths may redirect directly to a renamed product only when an explicit alias maps to its current slug and the published target still matches the recorded SKU or MPN. Unknown aliases, missing targets, or identifier mismatches remain 404s. These compatibility paths are not sitemap entries.
 
 Product sitemap cache invalidation is already tied to `save_post_product`, so changes to the DTB noindex field advance the sitemap generation with the rest of the product mutation.
 

@@ -1802,11 +1802,13 @@
   .dtb-schematics-page--catalog .products-brand-selector > .dtb-selector-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
+/* Schematic selector previews are product cutouts on white canvases. Keep the
+   image and card surfaces white so their edges disappear into the card. */
 .dtb-schematics-page--catalog .dtb-selector-card--media {
   aspect-ratio: 1.24 / 1;
   border: 1px solid #dce5f2;
   border-radius: clamp(14px, 1.6vw, 19px);
-  background: #4b5059;
+  background: #fff;
   box-shadow: 0 4px 14px rgba(7, 20, 42, .12), 0 1px 2px rgba(7, 20, 42, .08);
 }
 .dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__image,
@@ -1814,13 +1816,13 @@
   padding: 0;
   object-fit: contain;
   object-position: center;
-  background: #4b5059;
-  filter: grayscale(.12) brightness(.94) saturate(.96);
+  background: #fff;
+  filter: none;
   transform: none;
-  transition: filter 320ms cubic-bezier(.2, .72, .2, 1);
+  transition: none;
 }
 .dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__scrim {
-  background: linear-gradient(145deg, rgba(4, 14, 32, .14), rgba(4, 14, 32, .34));
+  background: transparent;
 }
 .dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__overlay {
   inset: 0;
@@ -1836,14 +1838,14 @@
   text-align: center;
 }
 .dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__title {
-  color: #fff;
+  color: #172033;
   font-size: clamp(.88rem, 2.1vw, 1.2rem);
   font-weight: 800;
   line-height: 1.18;
   letter-spacing: .015em;
   text-transform: uppercase;
   text-wrap: balance;
-  text-shadow: 0 1px 8px rgba(0, 0, 0, .42);
+  text-shadow: none;
 }
 .dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__text::after {
   content: '';
@@ -2040,26 +2042,10 @@
     box-shadow: 0 16px 34px rgba(7, 20, 42, .3), 0 0 0 2px rgba(34, 85, 238, .18);
     transform: translateY(-4px);
   }
-  .dtb-schematics-page--catalog .dtb-selector-card--media:hover .dtb-selector-card__image,
-  .dtb-schematics-page--catalog .dtb-selector-card--media:hover .dtb-selector-card__slide {
-    filter: grayscale(.12) brightness(.98) saturate(1);
-  }
-  .dtb-schematics-page--catalog .dtb-selector-card--media:hover .dtb-selector-card__scrim {
-    background: linear-gradient(145deg, rgba(4, 14, 32, .18), rgba(4, 14, 32, .38));
-  }
   .dtb-schematics-page--catalog .dtb-selector-card--media:hover .dtb-selector-card__text::after {
     width: clamp(3.6rem, 9vw, 4.5rem);
     box-shadow: 0 0 14px rgba(34, 85, 238, .48);
   }
-}
-
-.dtb-schematics-page--catalog .dtb-selector-card--media:active .dtb-selector-card__image,
-.dtb-schematics-page--catalog .dtb-selector-card--media:active .dtb-selector-card__slide {
-  filter: grayscale(.12) brightness(.92) saturate(.94);
-}
-
-.dtb-schematics-page--catalog .dtb-selector-card--media:active .dtb-selector-card__scrim {
-  background: linear-gradient(145deg, rgba(4, 14, 32, .3), rgba(4, 14, 32, .58));
 }
 
 .dtb-schematics-catalog > .products-brand-selector,
