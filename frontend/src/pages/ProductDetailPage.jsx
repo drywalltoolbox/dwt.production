@@ -36,6 +36,7 @@ import SEOHead from '../components/shared/SEOHead';
 import Toast from '../components/ui/Toast';
 import ProductRelatedProducts from '../components/product/ProductRelatedProducts.jsx';
 import RecentlyViewedProducts from '../components/product/RecentlyViewedProducts.jsx';
+import { hasOfficialRepairModel } from '../data/repairCatalogMap.js';
 import { useState, useEffect, useCallback, useMemo } from 'react';
 import { buildVariantSearch, getVariantParam, resolveInitialVariation } from '../utils/variationUrl.js';
 // Full-page-only calibration intentionally stays out of the Quick View chunk.
@@ -140,6 +141,11 @@ export default function ProductDetailPage() {
   }, [product?.id, resolvedInitialVariation, urlVariantId, variations]);
 
   const selectedVariation = locallySelectedVariation || resolvedInitialVariation;
+  const repairSku = product?.is_variable
+    ? (selectedVariation?.sku || '')
+    : (selectedVariation?.sku || product?.sku || '');
+  const repairServiceAvailable = product?.product_kind === 'tool'
+    && hasOfficialRepairModel(product?.brand, repairSku);
   const selectedVariationRelatedProducts = selectedVariation?.id
     ? relatedProductsByVariation?.[String(selectedVariation.id)]
     : null;
@@ -315,6 +321,16 @@ export default function ProductDetailPage() {
           disableLegacyDetailFetch
           autoSelectDefaultVariation={false}
         />
+
+        {repairServiceAvailable ? (
+          <p className="mt-4 text-sm text-slate-600">
+            Need service for this tool?{' '}
+            <Link className="font-semibold text-blue-700 underline underline-offset-2" to="/repairs">
+              Explore repair services
+            </Link>
+            .
+          </p>
+        ) : null}
 
         <ProductRelatedProducts
           products={includedComponents}

@@ -174,7 +174,7 @@ export default function HelpAutomaticTaperArticle() {
           </aside>
         </div>
 
-        <footer className="help-taper-guide__footer"><Link to="/help/guides">Browse all guides <ArrowRight size={16} aria-hidden="true" /></Link><Link to="/help">Visit the Help Center <ArrowRight size={16} aria-hidden="true" /></Link></footer>
+          <footer className="help-taper-guide__footer"><Link to="/category/automatic-tapers">Shop automatic tapers <ArrowRight size={16} aria-hidden="true" /></Link><Link to="/help/guides">Browse all guides <ArrowRight size={16} aria-hidden="true" /></Link><Link to="/help">Visit the Help Center <ArrowRight size={16} aria-hidden="true" /></Link></footer>
       </article>
     </div>
   );

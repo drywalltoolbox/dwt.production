@@ -3,6 +3,14 @@ import { getRepairToolFamilyFromCategory } from './repairPackages.js';
 
 const brands = OFFICIAL_REPAIR_CATALOG?.brands || {};
 
+export function hasOfficialRepairModel(brand = '', sku = '') {
+  const brandName = Object.keys(brands).find((name) => name.toLocaleLowerCase() === String(brand).trim().toLocaleLowerCase());
+  const modelSku = String(sku).trim();
+  if (!brandName || !modelSku) return false;
+  return Object.values(brands[brandName]?.modelsByCategory || {})
+    .some((models) => models.some((model) => String(model?.sku || '') === modelSku));
+}
+
 export function getOfficialRepairBrands() {
   return Object.keys(brands).sort((a, b) => a.localeCompare(b));
 }
