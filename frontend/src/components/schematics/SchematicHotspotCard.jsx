@@ -15,9 +15,10 @@
  * SKU lookup remains only as backward compatibility while an older backend
  * response may still be cached or deployed.
  */
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ShoppingCart } from 'lucide-react';
+import { CheckCircle2, Mail, MessageSquareText, Send, ShoppingCart, UserRound, X } from 'lucide-react';
+import { apiClient } from '../../api/client';
 import { useCart } from '../../context/CartContext';
 import { useHotspotProduct } from '../../hooks/useHotspotProduct';
 import { resolveStorefrontUrl } from '../../utils/documentNavigation';
@@ -86,9 +87,115 @@ function resolveHotspotProductUrl(wcProduct, fallbackUrl = '') {
   return fallback.startsWith('/products/') ? fallback : '/products';
 }
 
+function PartRequestForm({ part, schematicContext, displayName, displayCode, image, onClose }) {
+  const [formData, setFormData] = useState({ name: '', email: '', notes: '' });
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState('');
+  const [ticketNumber, setTicketNumber] = useState('');
+  const [submitted, setSubmitted] = useState(false);
+  const submissionLock = useRef(false);
+
+  const handleSubmit = async (event) => {
+    event.preventDefault();
+    if (submissionLock.current) return;
+    submissionLock.current = true;
+    setError('');
+    setSubmitting(true);
+
+    const details = [
+      'Part request submitted from the schematic viewer.',
+      `Part: ${displayName}`,
+      `Part number: ${displayCode || 'Not provided'}`,
+      `Schematic callout: ${part.part_ref || 'Not provided'}`,
+      `Brand: ${schematicContext?.brand || 'Not provided'}`,
+      `Schematic: ${schematicContext?.title || 'Not provided'}`,
+      `Page: ${schematicContext?.pageNumber || schematicContext?.pageLabel || 'Not provided'}`,
+      `Variant: ${schematicContext?.variant || 'Not provided'}`,
+      '',
+      'Customer notes:',
+      formData.notes.trim() || 'None provided',
+    ].join('\n');
+
+    try {
+      const response = await apiClient('/wp-json/dtb/v1/support/submit', {
+        method: 'POST',
+        body: JSON.stringify({
+          name: formData.name.trim(),
+          email: formData.email.trim(),
+          subject: `Part request: ${displayCode || displayName}`.slice(0, 240),
+          message: details,
+          type: 'contact',
+          website: '',
+        }),
+      });
+      setTicketNumber(String(response?.ticket_number || ''));
+      setSubmitted(true);
+    } catch (submitError) {
+      setError(submitError?.message || 'We could not send your request. Please try again.');
+    } finally {
+      submissionLock.current = false;
+      setSubmitting(false);
+    }
+  };
+
+  return (
+    <form className="schematic-part-request" onSubmit={handleSubmit}>
+      <header className="schematic-part-request__header">
+        <div>
+          <h3>{submitted ? 'Request received' : 'Request a part'}</h3>
+          <p>{submitted ? 'Our parts team will follow up by email.' : 'Can’t find this part in our store? We’ll help you source it.'}</p>
+        </div>
+        <button type="button" className="schematic-part-request__close" onClick={onClose} aria-label="Close part request">
+          <X size={21} aria-hidden="true" />
+        </button>
+      </header>
+
+      <div className="schematic-part-request__item">
+        <div className="schematic-part-request__image">
+          {image ? <img src={image} alt="" /> : <span aria-hidden="true">PART</span>}
+        </div>
+        <div className="schematic-part-request__item-copy">
+          {schematicContext?.brand ? <strong>{schematicContext.brand}</strong> : null}
+          <span>{displayName}</span>
+          <small>Part number: {displayCode || 'Not provided'}</small>
+        </div>
+      </div>
+
+      {submitted ? (
+        <div className="schematic-part-request__success" role="status">
+          <CheckCircle2 size={24} aria-hidden="true" />
+          <span>Request submitted{ticketNumber ? ` · ${ticketNumber}` : ''}</span>
+          <button type="button" onClick={onClose}>Done</button>
+        </div>
+      ) : (
+        <>
+          <label className="schematic-part-request__field">
+            <span><UserRound size={20} aria-hidden="true" /> Your name <b aria-hidden="true">*</b></span>
+            <input autoComplete="name" name="name" value={formData.name} onChange={(event) => setFormData((current) => ({ ...current, name: event.target.value }))} placeholder="Enter your name" required maxLength={120} disabled={submitting} />
+          </label>
+          <label className="schematic-part-request__field">
+            <span><Mail size={20} aria-hidden="true" /> Email address <b aria-hidden="true">*</b></span>
+            <input type="email" autoComplete="email" name="email" value={formData.email} onChange={(event) => setFormData((current) => ({ ...current, email: event.target.value }))} placeholder="you@example.com" required maxLength={254} disabled={submitting} />
+          </label>
+          <label className="schematic-part-request__field">
+            <span><MessageSquareText size={20} aria-hidden="true" /> Notes <em>(optional)</em></span>
+            <textarea name="notes" value={formData.notes} onChange={(event) => setFormData((current) => ({ ...current, notes: event.target.value }))} placeholder="Anything else we should know?" rows={3} maxLength={1200} disabled={submitting} />
+          </label>
+          {error ? <p className="schematic-part-request__error" role="alert">{error}</p> : null}
+          <button type="submit" className="schematic-part-request__submit" disabled={submitting}>
+            <Send size={21} aria-hidden="true" />
+            {submitting ? 'Sending request…' : 'Submit part request'}
+          </button>
+        </>
+      )}
+    </form>
+  );
+}
+
 export default function SchematicHotspotCard({ part, schematicContext, isMobile = false, onClose, onAddToCart, addingToCart }) {
   const { addToCart } = useCart();
   const [localAdding, setLocalAdding] = useState(false);
+  const [requestOpen, setRequestOpen] = useState(false);
 
   const projectedProduct = part?.product && typeof part.product === 'object'
     ? part.product
@@ -126,7 +233,6 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
     && wcProduct?.purchasable !== false
     && stockStatus !== 'outofstock';
   const effectiveProductUrl = resolveHotspotProductUrl(wcProduct, part.product_url || '');
-  const isUnavailable = !isLoading && !canAddToCart && !effectiveProductUrl;
   const isAdding = addingToCart === part.part_ref || localAdding;
 
   const priceLabel = canAddToCart ? `$${parsedPrice.toFixed(2)}` : null;
@@ -188,9 +294,20 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
 
   return (
     <div
-      className={`schematic-hotspot-card${isLoading ? ' schematic-hotspot-card--resolving' : ''}`}
+      className={`schematic-hotspot-card${isLoading ? ' schematic-hotspot-card--resolving' : ''}${requestOpen ? ' schematic-hotspot-card--requesting' : ''}`}
       aria-busy={isLoading ? 'true' : 'false'}
     >
+      {requestOpen ? (
+        <PartRequestForm
+          part={part}
+          schematicContext={schematicContext}
+          displayName={displayName}
+          displayCode={displayCode}
+          image={primaryImage}
+          onClose={onClose}
+        />
+      ) : (
+        <>
       <div className="schematic-hotspot-card__product-row">
         <div className="schematic-hotspot-card__image">
           {primaryImage ? (
@@ -284,17 +401,29 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
               {isMobile && !isAdding ? <ShoppingCart className="schematic-hotspot-card__cta-icon" size={21} aria-hidden="true" /> : null}
               {isAdding ? 'Adding…' : isMobile ? 'Add to cart' : 'Add'}
             </button>
-          ) : !isUnavailable ? (
-            <Link
-              to={effectiveProductUrl}
-              onClick={(e) => { e.stopPropagation(); onClose?.(); }}
-              className="schematic-hotspot-card__cta"
-              style={{ textDecoration: 'none', textAlign: 'center' }}
-            >
-              View
-            </Link>
-          ) : null}
+          ) : (
+            <>
+              <button
+                type="button"
+                className="schematic-hotspot-card__cta schematic-hotspot-card__request-cta"
+                onClick={() => setRequestOpen(true)}
+              >
+                {isMobile ? 'Request this part' : 'Request part'}
+              </button>
+              {effectiveProductUrl ? (
+                <Link
+                  to={effectiveProductUrl}
+                  onClick={(event) => { event.stopPropagation(); onClose?.(); }}
+                  className="schematic-hotspot-card__view-link"
+                >
+                  {effectiveProductUrl === '/products' ? 'Browse parts' : 'View product'}
+                </Link>
+              ) : null}
+            </>
+          )}
         </div>
+      )}
+        </>
       )}
     </div>
   );

@@ -683,3 +683,198 @@
   }
   .schematic-hotspot-card__compatibility { display: none; }
 }
+
+.schematic-hotspot-card__request-cta { flex: 1 1 auto; }
+.schematic-hotspot-card__view-link {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  border: 1px solid #d8e1ee;
+  border-radius: 9px;
+  color: #1b3d78;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.schematic-hotspot-card__view-link:hover { background: #f3f6fb; }
+
+.schematic-part-request {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  gap: 14px;
+  padding: clamp(16px, 4vw, 24px);
+  background: #fff;
+}
+.part-modal-detached .schematic-hotspot-card--requesting {
+  display: block;
+  height: auto;
+  min-height: 0;
+  max-height: min(78vh, 720px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+.schematic-part-request__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding-right: 42px;
+  position: relative;
+}
+.schematic-part-request__header h3 {
+  margin: 0;
+  color: #102447;
+  font-size: clamp(22px, 5.4vw, 34px);
+  font-weight: 780;
+  letter-spacing: -.04em;
+  line-height: 1.1;
+}
+.schematic-part-request__header p {
+  margin: 7px 0 0;
+  color: #41536f;
+  font-size: clamp(13px, 3.6vw, 16px);
+  line-height: 1.4;
+}
+.schematic-part-request__close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: #f0f4fa;
+  color: #102447;
+  cursor: pointer;
+}
+.schematic-part-request__item {
+  display: grid;
+  grid-template-columns: minmax(86px, .8fr) minmax(0, 1.2fr);
+  min-width: 0;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 18px;
+  background: #f0f4fa;
+}
+.schematic-part-request__image {
+  display: grid;
+  width: 100%;
+  aspect-ratio: 1;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #fff;
+  color: #91a0b5;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+.schematic-part-request__image img { width: 100%; height: 100%; object-fit: contain; }
+.schematic-part-request__item-copy { display: grid; min-width: 0; gap: 5px; color: #13294c; }
+.schematic-part-request__item-copy strong { color: #142e5b; font-size: clamp(15px, 4vw, 22px); font-weight: 780; }
+.schematic-part-request__item-copy span { font-size: clamp(13px, 3.6vw, 18px); font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
+.schematic-part-request__item-copy small { width: fit-content; max-width: 100%; padding: 5px 9px; border-radius: 999px; background: #dce8ff; color: #173f9d; font-size: 11px; font-weight: 700; overflow-wrap: anywhere; }
+.schematic-part-request__field { display: grid; min-width: 0; gap: 7px; color: #13294c; }
+.schematic-part-request__field > span { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 750; }
+.schematic-part-request__field > span svg { flex: 0 0 auto; color: #102447; }
+.schematic-part-request__field b { color: #e33448; font-weight: 800; }
+.schematic-part-request__field em { color: #687992; font-style: normal; font-weight: 550; }
+.schematic-part-request__field input,
+.schematic-part-request__field textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 52px;
+  padding: 12px 14px;
+  border: 1px solid #c6d2e3;
+  border-radius: 13px;
+  outline: 0;
+  background: #fff;
+  color: #13294c;
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.35;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+.schematic-part-request__field textarea { min-height: 92px; resize: vertical; }
+.schematic-part-request__field input::placeholder,
+.schematic-part-request__field textarea::placeholder { color: #73829a; opacity: 1; }
+.schematic-part-request__field input:focus,
+.schematic-part-request__field textarea:focus { border-color: var(--color-primary-600, #2255ee); box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-primary-600, #2255ee) 13%, transparent); }
+.schematic-part-request__field input:disabled,
+.schematic-part-request__field textarea:disabled { background: #f4f6f9; }
+.schematic-part-request__error { margin: 0; color: #b42335; font-size: 13px; line-height: 1.4; }
+.schematic-part-request__submit {
+  display: inline-flex;
+  width: 100%;
+  min-height: 56px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--color-primary-600, #2255ee);
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--color-primary-600, #2255ee) 22%, transparent);
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 760;
+}
+.schematic-part-request__submit:disabled { opacity: .68; cursor: progress; }
+.schematic-part-request__submit:focus-visible,
+.schematic-part-request__close:focus-visible { outline: 3px solid #81a9ff; outline-offset: 2px; }
+.schematic-part-request__success {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 14px;
+  border-radius: 14px;
+  background: #eef8f0;
+  color: #185b2b;
+  font-weight: 700;
+}
+.schematic-part-request__success button {
+  margin-left: auto;
+  padding: 8px 12px;
+  border: 1px solid rgba(24, 91, 43, .18);
+  border-radius: 9px;
+  background: #fff;
+  color: #185b2b;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .mobile-part-modal-overlay:has(.schematic-hotspot-card--requesting) {
+    width: min(calc(100vw - 28px), 560px);
+    max-height: min(88dvh, calc(100dvh - max(16px, env(safe-area-inset-top)) - max(16px, env(safe-area-inset-bottom))));
+  }
+  .mobile-part-modal-overlay .schematic-hotspot-card--requesting {
+    display: block;
+    height: auto;
+    max-height: none;
+    padding: 0;
+    border-radius: 24px;
+    overflow: hidden;
+  }
+  .mobile-part-modal-overlay .schematic-part-request { gap: 12px; padding: clamp(16px, 4.2vw, 24px); }
+  .mobile-part-modal-overlay .schematic-part-request__header { padding-right: 42px; }
+  .mobile-part-modal-overlay .schematic-part-request__item { grid-template-columns: minmax(88px, .82fr) minmax(0, 1.18fr); gap: 12px; }
+  .mobile-part-modal-overlay .schematic-part-request__field { gap: 6px; }
+  .mobile-part-modal-overlay .schematic-part-request__field > span { font-size: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .schematic-part-request__field input,
+  .schematic-part-request__field textarea { transition: none; }
+}
