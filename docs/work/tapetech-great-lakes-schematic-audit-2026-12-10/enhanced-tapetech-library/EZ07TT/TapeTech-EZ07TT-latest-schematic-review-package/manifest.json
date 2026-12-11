@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "drawing": {
+    "model_or_tool": "EZ07TT",
+    "manufacturer": "TapeTech",
+    "drawing_id": "EZ07TT",
+    "drawing_title": "7-inch EasyClean Box",
+    "revision": "B",
+    "source_page": 1,
+    "removed_context": [
+      "page frame",
+      "title block",
+      "manufacturer logo",
+      "assembled-tool inset"
+    ]
+  },
+  "source": {
+    "filename": "tapetech_ez07tt_source-page-001(2).webp",
+    "sha256": "45885f54b6a998c996e93b385b54aac6c90cee39b6cedb8067ef874da1d09ca0",
+    "width_px": 2048,
+    "height_px": 1325
+  },
+  "approved_image": {
+    "filename": "diagram.png",
+    "mime_type": "image/png",
+    "sha256": "cc1408c336029b0586f4e14943c02bc16866c0452c942c2364b2157c8cac9b66",
+    "width_px": 1536,
+    "height_px": 1024
+  },
+  "coordinate_system": {
+    "origin": "top-left",
+    "normalized_range": "0-1",
+    "image_binding": "approved_image.sha256"
+  },
+  "approval": {
+    "user_approved_image": false,
+    "technical_status": "review_draft"
+  }
+}

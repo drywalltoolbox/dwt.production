@@ -1,0 +1,25 @@
+{
+  "status": "review_draft",
+  "image_sha256": "cc1408c336029b0586f4e14943c02bc16866c0452c942c2364b2157c8cac9b66",
+  "image_dimensions": [
+    1536,
+    1024
+  ],
+  "source_occurrences": 55,
+  "output_occurrences": 56,
+  "hotspot_count": 56,
+  "issues": [
+    "Duplicate 201032G (EZ07TT-006 and EZ07TT-056); only one source occurrence.",
+    "EZ07TT-007 and EZ07TT-042 through 047: inaccurate or ambiguous leader targets.",
+    "Geometry differs from source; no production certification.",
+    "All coordinates manually estimated; no independent mapping or browser test.",
+    "Source ledger carried forward as unresolved draft; no product links."
+  ],
+  "checks": {
+    "image_byte_preserved": true,
+    "unique_ids": true,
+    "bounds": true,
+    "browser_tested": false,
+    "mechanical_verified": false
+  }
+}

@@ -74,17 +74,16 @@
   z-index: 30;
 }
 
-.dtb-parts-nav__grab-area { padding: 25px 24px 10px; }
+.dtb-parts-nav__grab-area { padding: 17px 18px 12px; }
 .dtb-parts-nav__grabber { display: none; }
-.dtb-parts-nav__heading-row { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
-.dtb-parts-nav__eyebrow { color: var(--dtb-primary, #2255ee); letter-spacing: .13em; font-size: 10px; font-weight: 800; }
-.dtb-parts-nav h2 { margin: 5px 0 0; font: 750 clamp(21px, 2vw, 27px)/1.16 var(--dtb-font-display, var(--dtb-font-ui)); letter-spacing: -.035em; }
-.dtb-parts-nav__count { display: flex; align-items: center; gap: 7px; margin: 13px 0 0; color: #607086; font-size: 12px; font-weight: 600; }
+.dtb-parts-nav__heading-row { display: flex; justify-content: flex-start; align-items: center; gap: 10px; min-width: 0; }
+.dtb-parts-nav h2 { min-width: 0; margin: 0; font: 750 clamp(19px, 1.55vw, 24px)/1.15 var(--dtb-font-display, var(--dtb-font-ui)); letter-spacing: -.035em; }
+.dtb-parts-nav__count { display: inline-flex; flex: 0 0 auto; align-items: center; margin-left: auto; padding: 5px 9px; border: 1px solid #e1e8f1; border-radius: 999px; background: #f5f8fd; color: #52647e; font-size: 11px; line-height: 1; font-weight: 700; white-space: nowrap; }
 .dtb-parts-nav__close { display: none; }
-.dtb-parts-nav__search { display: flex; align-items: center; gap: 10px; height: 44px; margin: 10px 20px 15px; padding: 0 14px; border: 1px solid #d9e1ec; border-radius: 12px; color: #63748d; background: #f8fafc; }
-.dtb-parts-nav__search:focus-within { border-color: var(--dtb-primary, #2255ee); box-shadow: 0 0 0 3px color-mix(in srgb, var(--dtb-primary, #2255ee) 14%, transparent); }
-.dtb-parts-nav__search input { min-width: 0; width: 100%; border: 0; outline: 0; background: transparent; color: #152238; font: 500 14px/1 var(--dtb-font-ui); }
-.dtb-parts-nav__search input::placeholder { color: #8190a3; }
+.dtb-parts-nav__search { display: flex; align-items: center; gap: 10px; min-width: 0; height: 42px; margin: 0 14px 12px; padding: 0 13px; border: 1px solid #cbd6e5; border-radius: 13px; color: #2255ee; background: #fff; box-shadow: inset 0 1px 0 rgba(255,255,255,.9); }
+.dtb-parts-nav__search:focus-within { border-color: #8aa8ff; box-shadow: 0 0 0 3px color-mix(in srgb, var(--dtb-primary, #2255ee) 12%, transparent); }
+.dtb-parts-nav__search input { min-width: 0; width: 100%; border: 0; outline: 0; background: transparent; color: #152238; font: 550 13px/1.2 var(--dtb-font-ui); }
+.dtb-parts-nav__search input::placeholder { color: #75849a; opacity: 1; }
 .dtb-parts-nav__scroll { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-gutter: stable; }
 .dtb-parts-nav__list { display: grid; gap: 8px; margin: 0; padding: 0 18px 18px; list-style: none; }
 .dtb-parts-nav__item { display: grid; grid-template-columns: 66px minmax(0,1fr) 17px; align-items: center; gap: 12px; width: 100%; min-height: 78px; padding: 6px 11px 6px 6px; border: 1px solid #e5eaf1; border-radius: 12px; background: #fff; color: inherit; text-align: left; cursor: pointer; transition: border-color .16s, background-color .16s, transform .16s; }
@@ -100,7 +99,6 @@
 .dtb-parts-nav__item-body strong { font-size: 13px; line-height: 1.3; font-weight: 750; overflow-wrap: anywhere; }
 .dtb-parts-nav__item-body small { color: #667790; font-size: 11px; line-height: 1.3; }
 .dtb-parts-nav__empty { padding: 24px; text-align: center; color: #63748d; font-size: 14px; }
-.dtb-parts-nav__footer { margin: 0; padding: 12px 24px; border-top: 1px solid #e7ebf1; color: #6d7b8e; font-size: 11px; line-height: 1.4; }
 .hotspot--selected, .hotspot--selected:hover { border-color: var(--dtb-primary, #2255ee); background: color-mix(in srgb, var(--dtb-primary, #2255ee) 16%, transparent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--dtb-primary, #2255ee) 15%, transparent); }
 .part-modal--centered { top: 50%; left: 50%; transform: translate(-50%, -50%); }
 
@@ -112,14 +110,14 @@
   .dtb-parts-nav__backdrop { position: fixed; inset: 0; z-index: 1000; width: 100%; border: 0; background: rgba(10,24,45,.54); backdrop-filter: blur(3px); }
   .dtb-parts-nav { position: fixed; z-index: 1001; inset: auto 0 0; height: min(80dvh, 740px); padding-bottom: env(safe-area-inset-bottom); border: 0; border-radius: 22px 22px 0 0; box-shadow: 0 -16px 60px rgba(0,0,0,.22); visibility: hidden; transform: translateY(105%); transition: transform .28s cubic-bezier(.2,.8,.2,1), visibility .28s; }
   .dtb-parts-nav--open { visibility: visible; transform: translateY(0); }
-  .dtb-parts-nav__grab-area { padding: 9px 18px 9px; touch-action: none; }
+  .dtb-parts-nav__grab-area { padding: 9px 16px 8px; touch-action: none; }
   .dtb-parts-nav__grabber { display: block; width: 38px; height: 5px; margin: 0 auto 16px; border-radius: 99px; background: #c5ceda; }
-  .dtb-parts-nav h2 { font-size: 21px; }
+  .dtb-parts-nav h2 { font-size: clamp(18px, 4.8vw, 21px); }
+  .dtb-parts-nav__count { padding: 5px 8px; font-size: 10px; }
   .dtb-parts-nav__close { display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: 12px; background: #edf2fa; color: #223a65; cursor: pointer; }
-  .dtb-parts-nav__search { margin: 8px 18px 12px; }
+  .dtb-parts-nav__search { margin: 0 16px 10px; }
   .dtb-parts-nav__search input { font-size: 16px; }
   .dtb-parts-nav__list { padding-inline: 14px; }
-  .dtb-parts-nav__footer { padding-bottom: max(12px, env(safe-area-inset-bottom)); }
 }
 
 @media (max-width: 600px) {
@@ -260,7 +258,7 @@
   }
   .dtb-parts-nav__grab-area { padding-top: 14px; }
   .dtb-parts-nav__heading-row { align-items: center; }
-  .dtb-parts-nav__eyebrow { display: block; }
+  .dtb-parts-nav__count { margin-left: auto; }
   .dtb-parts-nav__item {
     grid-template-columns: minmax(40px, 62px) 52px minmax(0, 1fr) 16px;
     min-height: 76px;
@@ -371,10 +369,9 @@
 
 /* Desktop information density without reducing touch targets on mobile. */
 @media (min-width: 901px) {
-  .dtb-parts-nav__grab-area { padding: 17px 18px 6px; }
+  .dtb-parts-nav__grab-area { padding: 12px 14px 8px; }
   .dtb-parts-nav h2 { font-size: clamp(19px, 1.45vw, 23px); }
-  .dtb-parts-nav__count { margin-top: 8px; }
-  .dtb-parts-nav__search { height: 38px; margin: 8px 16px 10px; padding-inline: 11px; }
+  .dtb-parts-nav__search { height: 40px; margin: 0 12px 10px; padding-inline: 12px; }
   .dtb-parts-nav__list { gap: 6px; padding: 0 12px 12px; }
   .dtb-parts-nav__item {
     min-height: 64px;
@@ -387,7 +384,6 @@
   .dtb-parts-nav__item-body { gap: 3px; }
   .dtb-parts-nav__item-body strong { font-size: 12px; }
   .dtb-parts-nav__item-body small { font-size: 10.5px; }
-  .dtb-parts-nav__footer { padding: 8px 16px; }
   .dtb-schematic-workspace .dtb-schematic-zoom-controls { top: 10px; right: 12px; }
 }
 
@@ -468,11 +464,10 @@
     border-left: 1px solid #e0e8f3;
     box-shadow: none;
   }
-  .dtb-parts-nav__grab-area { padding: 20px 22px 8px; }
-  .dtb-parts-nav__eyebrow { font-size: 11px; letter-spacing: .1em; color: #2f66d6; }
-  .dtb-parts-nav h2 { font-size: clamp(22px, 1.7vw, 28px); line-height: 1.12; letter-spacing: -.035em; }
-  .dtb-parts-nav__count { margin-top: 9px; font-size: 12px; }
-  .dtb-parts-nav__search { height: 42px; margin: 12px 18px 13px; border-radius: 10px; background: #f5f8fd; }
+  .dtb-parts-nav__grab-area { padding: 15px 16px 10px; }
+  .dtb-parts-nav h2 { font-size: clamp(20px, 1.5vw, 24px); line-height: 1.12; letter-spacing: -.035em; }
+  .dtb-parts-nav__count { font-size: 11px; }
+  .dtb-parts-nav__search { height: 42px; margin: 0 14px 12px; border-radius: 13px; background: #fff; }
   .dtb-parts-nav__list { gap: 8px; padding: 0 15px 15px; }
   .dtb-parts-nav__item {
     grid-template-columns: minmax(38px, auto) 48px minmax(0,1fr) 16px;
@@ -485,7 +480,6 @@
   .dtb-parts-nav__media { width: 48px; height: 48px; }
   .dtb-parts-nav__item-body strong { font-size: 12.5px; line-height: 1.3; }
   .dtb-parts-nav__item-body small { font-size: 11px; }
-  .dtb-parts-nav__footer { padding: 10px 18px; }
 }
 
 /* Loaded after schematics-page.css: keep the new bottom-left control placement

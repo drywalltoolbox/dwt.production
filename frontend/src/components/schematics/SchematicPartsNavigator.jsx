@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { ChevronRight, List, Search, X } from 'lucide-react';
+import { ChevronRight, Search, X } from 'lucide-react';
 import { normalizePartRef } from '../../utils/string.js';
 
 const FOCUSABLE = 'button:not([disabled]), input:not([disabled]), a[href]';
@@ -101,13 +101,10 @@ export default function SchematicPartsNavigator({ parts, occurrences, activePage
         <div className="dtb-parts-nav__grab-area" onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={() => { startY.current = null; setDrag(0); }}>
           <span className="dtb-parts-nav__grabber" aria-hidden="true" />
           <div className="dtb-parts-nav__heading-row">
-            <div>
-              <span className="dtb-parts-nav__eyebrow">SCHEMATIC INDEX</span>
-              <h2 id="dtb-parts-nav-heading">Master parts list</h2>
-            </div>
+            <h2 id="dtb-parts-nav-heading">Master Parts List</h2>
+            <span className="dtb-parts-nav__count">{parts.length} {parts.length === 1 ? 'part' : 'parts'}</span>
             <button type="button" className="dtb-parts-nav__close" aria-label="Close parts list" onClick={onClose}><X size={20} /></button>
           </div>
-          <p className="dtb-parts-nav__count"><List size={15} aria-hidden="true" /> {parts.length} {parts.length === 1 ? 'part' : 'parts'} on this page</p>
         </div>
         <label className="dtb-parts-nav__search">
           <Search size={18} aria-hidden="true" />
@@ -139,7 +136,7 @@ export default function SchematicPartsNavigator({ parts, occurrences, activePage
                   </span>
                   <span className="dtb-parts-nav__item-body">
                     <strong>{part.title || `Part ${part.part_ref || ''}`}</strong>
-                    <small>{refs.length ? `${refs.length} ${refs.length === 1 ? 'location' : 'locations'} on page ${activePage?.page_number || ''}` : 'Reference only'}{part.product?.id ? ' · Product linked' : ''}</small>
+                    <small>{refs.length ? `${refs.length} ${refs.length === 1 ? 'location' : 'locations'}` : 'Reference only'}{part.product?.id ? ' · Linked' : ''}</small>
                   </span>
                   <ChevronRight size={17} aria-hidden="true" />
                 </button>
@@ -147,7 +144,6 @@ export default function SchematicPartsNavigator({ parts, occurrences, activePage
             })}
           </ol> : <p className="dtb-parts-nav__empty" role="status">{parts.length === 0 && !query ? 'No parts are assigned to this schematic page.' : 'No matching parts. Try another name or number.'}</p>}
         </div>
-        <p className="dtb-parts-nav__footer">Select a part to view its details and diagram location.</p>
       </aside>
     </>
   );

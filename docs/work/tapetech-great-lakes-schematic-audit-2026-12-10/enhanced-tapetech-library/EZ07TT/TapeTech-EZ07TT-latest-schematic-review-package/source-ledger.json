@@ -1,0 +1,961 @@
+{
+  "drawing_id": "EZ07TT",
+  "source_file": "tapetech_ez07tt_source-page-001(2).webp",
+  "source_dimensions": {
+    "width_px": 2048,
+    "height_px": 1325
+  },
+  "model_or_tool": "EZ07TT",
+  "revision": "B",
+  "callouts": [
+    {
+      "occurrence_id": "P01-C001",
+      "printed_text": "2X 202007",
+      "part_identifier": "202007",
+      "quantity_text": "2X",
+      "leader_origin_xy": [
+        0.09523809523809523,
+        0.07258064516129033
+      ],
+      "leader_tip_xy": [
+        0.3607305936073059,
+        0.19556451612903225
+      ],
+      "target_description": "upper rail hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C002",
+      "printed_text": "6X 209016",
+      "part_identifier": "209016",
+      "quantity_text": "6X",
+      "leader_origin_xy": [
+        0.09523809523809523,
+        0.10181451612903226
+      ],
+      "leader_tip_xy": [
+        0.3385518590998043,
+        0.1975806451612903
+      ],
+      "target_description": "upper rail screw group",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C003",
+      "printed_text": "200001",
+      "part_identifier": "200001",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.09523809523809523,
+        0.125
+      ],
+      "leader_tip_xy": [
+        0.30006523157208087,
+        0.22278225806451613
+      ],
+      "target_description": "upper blade strip",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C004",
+      "printed_text": "204002",
+      "part_identifier": "204002",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.09523809523809523,
+        0.14818548387096775
+      ],
+      "leader_tip_xy": [
+        0.30789302022178733,
+        0.23588709677419356
+      ],
+      "target_description": "upper end fitting",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C005",
+      "printed_text": "200040F",
+      "part_identifier": "200040F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.09523809523809523,
+        0.17137096774193547
+      ],
+      "leader_tip_xy": [
+        0.31180691454664056,
+        0.25
+      ],
+      "target_description": "upper strip",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C006",
+      "printed_text": "201032G",
+      "part_identifier": "201032G",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.11611219830397912,
+        0.19959677419354838
+      ],
+      "leader_tip_xy": [
+        0.3424657534246575,
+        0.31955645161290325
+      ],
+      "target_description": "gold upper cover",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C007",
+      "printed_text": "2X 059012",
+      "part_identifier": "059012",
+      "quantity_text": "2X",
+      "leader_origin_xy": [
+        0.09915198956294846,
+        0.22681451612903225
+      ],
+      "leader_tip_xy": [
+        0.33529028049575993,
+        0.4153225806451613
+      ],
+      "target_description": "loose screw",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C008",
+      "printed_text": "2X 609012",
+      "part_identifier": "609012",
+      "quantity_text": "2X",
+      "leader_origin_xy": [
+        0.10828440965427266,
+        0.2469758064516129
+      ],
+      "leader_tip_xy": [
+        0.21591650358773645,
+        0.4576612903225806
+      ],
+      "target_description": "left-side hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C009",
+      "printed_text": "2X 202022",
+      "part_identifier": "202022",
+      "quantity_text": "2X",
+      "leader_origin_xy": [
+        0.1095890410958904,
+        0.26814516129032256
+      ],
+      "leader_tip_xy": [
+        0.20874103065883887,
+        0.44455645161290325
+      ],
+      "target_description": "left plate",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C010",
+      "printed_text": "209039",
+      "part_identifier": "209039",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.10828440965427266,
+        0.2903225806451613
+      ],
+      "leader_tip_xy": [
+        0.18851924331376385,
+        0.4586693548387097
+      ],
+      "target_description": "left plate",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C011",
+      "printed_text": "2x 209058",
+      "part_identifier": "209058",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.40834964122635353,
+        0.0655241935483871
+      ],
+      "leader_tip_xy": [
+        0.3816046966731898,
+        0.2318548387096774
+      ],
+      "target_description": "upper fitting",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C012",
+      "printed_text": "059018",
+      "part_identifier": "059018",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.4794520547945205,
+        0.06653225806451613
+      ],
+      "leader_tip_xy": [
+        0.41291585127201563,
+        0.20262096774193547
+      ],
+      "target_description": "upper washer",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C013",
+      "printed_text": "202021",
+      "part_identifier": "202021",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.4801043705153294,
+        0.08669354838709678
+      ],
+      "leader_tip_xy": [
+        0.4337899543378995,
+        0.18951612903225806
+      ],
+      "target_description": "upper hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C014",
+      "printed_text": "206003",
+      "part_identifier": "206003",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.547945205479452,
+        0.0655241935483871
+      ],
+      "leader_tip_xy": [
+        0.4664057403783431,
+        0.2006048387096774
+      ],
+      "target_description": "upper hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C015",
+      "printed_text": "203010",
+      "part_identifier": "203010",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.6138290932811481,
+        0.0655241935483871
+      ],
+      "leader_tip_xy": [
+        0.4983692106979778,
+        0.18346774193548387
+      ],
+      "target_description": "upper screw",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C016",
+      "printed_text": "204005",
+      "part_identifier": "204005",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.6151337247227658,
+        0.12096774193548387
+      ],
+      "leader_tip_xy": [
+        0.5094585779517287,
+        0.20665322580645162
+      ],
+      "target_description": "upper rail",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C017",
+      "printed_text": "2X 209012",
+      "part_identifier": "209012",
+      "quantity_text": "2X",
+      "leader_origin_xy": [
+        0.6027397260273972,
+        0.15826612903225806
+      ],
+      "leader_tip_xy": [
+        0.5231572080887149,
+        0.23084677419354838
+      ],
+      "target_description": "upper end hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C018",
+      "printed_text": "2x 059018",
+      "part_identifier": "059018",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.6001304631441617,
+        0.2661290322580645
+      ],
+      "leader_tip_xy": [
+        0.5212002609262884,
+        0.32963709677419356
+      ],
+      "target_description": "cover hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C019",
+      "printed_text": "2x 489023",
+      "part_identifier": "489023",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.6001304631441617,
+        0.28830645161290325
+      ],
+      "leader_tip_xy": [
+        0.5290280495759948,
+        0.3538306451612903
+      ],
+      "target_description": "cover end hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C020",
+      "printed_text": "2x 219064",
+      "part_identifier": "219064",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.6001304631441617,
+        0.31149193548387094
+      ],
+      "leader_tip_xy": [
+        0.5335942596216569,
+        0.36794354838709675
+      ],
+      "target_description": "cover end hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C021",
+      "printed_text": "2x 210059",
+      "part_identifier": "210059",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.6001304631441617,
+        0.3336693548387097
+      ],
+      "leader_tip_xy": [
+        0.538160469667319,
+        0.3810483870967742
+      ],
+      "target_description": "cover end hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C022",
+      "printed_text": "2x 210058F",
+      "part_identifier": "210058F",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.6001304631441617,
+        0.35685483870967744
+      ],
+      "leader_tip_xy": [
+        0.5348988910632746,
+        0.38810483870967744
+      ],
+      "target_description": "cover end hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C023",
+      "printed_text": "200026F",
+      "part_identifier": "200026F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.6086105675146771,
+        0.37701612903225806
+      ],
+      "leader_tip_xy": [
+        0.5107632093933464,
+        0.4788306451612903
+      ],
+      "target_description": "dark frame",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C024",
+      "printed_text": "2x 209017",
+      "part_identifier": "209017",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.4116112198303979,
+        0.4022177419354839
+      ],
+      "leader_tip_xy": [
+        0.3476842791911285,
+        0.45060483870967744
+      ],
+      "target_description": "upper body fitting",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C025",
+      "printed_text": "2x 209046",
+      "part_identifier": "209046",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.4116112198303979,
+        0.4254032258064516
+      ],
+      "leader_tip_xy": [
+        0.35290280495759946,
+        0.4737903225806452
+      ],
+      "target_description": "upper body washer",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C026",
+      "printed_text": "209006",
+      "part_identifier": "209006",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.6999347684279191,
+        0.4032258064516129
+      ],
+      "leader_tip_xy": [
+        0.6653620352250489,
+        0.4425403225806452
+      ],
+      "target_description": "right outer plate",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C027",
+      "printed_text": "251023G",
+      "part_identifier": "251023G",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.6999347684279191,
+        0.5877016129032258
+      ],
+      "leader_tip_xy": [
+        0.6001304631441617,
+        0.5141129032258065
+      ],
+      "target_description": "right gold side plate",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C028",
+      "printed_text": "4X 059015",
+      "part_identifier": "059015",
+      "quantity_text": "4X",
+      "leader_origin_xy": [
+        0.10110893672537508,
+        0.5443548387096774
+      ],
+      "leader_tip_xy": [
+        0.16960208741030658,
+        0.49899193548387094
+      ],
+      "target_description": "side screws",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C029",
+      "printed_text": "251025G",
+      "part_identifier": "251025G",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.10437051532941943,
+        0.5695564516129032
+      ],
+      "leader_tip_xy": [
+        0.2100456621004566,
+        0.5453629032258065
+      ],
+      "target_description": "left gold side plate",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C030",
+      "printed_text": "205033G",
+      "part_identifier": "205033G",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.10371819960861056,
+        0.7036290322580645
+      ],
+      "leader_tip_xy": [
+        0.2896281800391389,
+        0.626008064516129
+      ],
+      "target_description": "main body",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C031",
+      "printed_text": "2X 059018",
+      "part_identifier": "059018",
+      "quantity_text": "2X",
+      "leader_origin_xy": [
+        0.09523809523809523,
+        0.7237903225806451
+      ],
+      "leader_tip_xy": [
+        0.29810828440965426,
+        0.6451612903225806
+      ],
+      "target_description": "body hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C032",
+      "printed_text": "2x 209041",
+      "part_identifier": "209041",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.09849967384213959,
+        0.7469758064516129
+      ],
+      "leader_tip_xy": [
+        0.3157208088714938,
+        0.6411290322580645
+      ],
+      "target_description": "body hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C033",
+      "printed_text": "206027G",
+      "part_identifier": "206027G",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.09980430528375733,
+        0.7691532258064516
+      ],
+      "leader_tip_xy": [
+        0.36464448793215914,
+        0.5987903225806451
+      ],
+      "target_description": "gold pressure plate",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C034",
+      "printed_text": "2x 209049",
+      "part_identifier": "209049",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.10110893672537508,
+        0.7913306451612904
+      ],
+      "leader_tip_xy": [
+        0.30919765166340507,
+        0.6975806451612904
+      ],
+      "target_description": "lower body hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C035",
+      "printed_text": "2x 210073",
+      "part_identifier": "210073",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.09915198956294846,
+        0.8245967741935484
+      ],
+      "leader_tip_xy": [
+        0.14742335290280495,
+        0.8014112903225806
+      ],
+      "target_description": "left axle",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C036",
+      "printed_text": "2x 179009",
+      "part_identifier": "179009",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.09784735812133072,
+        0.8477822580645161
+      ],
+      "leader_tip_xy": [
+        0.16764514024787996,
+        0.8004032258064516
+      ],
+      "target_description": "left axle hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C037",
+      "printed_text": "2x 213051",
+      "part_identifier": "213051",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.09915198956294846,
+        0.8719758064516129
+      ],
+      "leader_tip_xy": [
+        0.18134377038486627,
+        0.8034274193548387
+      ],
+      "target_description": "left axle hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C038",
+      "printed_text": "2x 219067",
+      "part_identifier": "219067",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.09980430528375733,
+        0.8961693548387096
+      ],
+      "leader_tip_xy": [
+        0.18786692759295498,
+        0.8034274193548387
+      ],
+      "target_description": "left axle hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C039",
+      "printed_text": "2x 209042",
+      "part_identifier": "209042",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.09980430528375733,
+        0.9193548387096774
+      ],
+      "leader_tip_xy": [
+        0.23483365949119372,
+        0.7963709677419355
+      ],
+      "target_description": "axle washer",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C040",
+      "printed_text": "205045G",
+      "part_identifier": "205045G",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.10893672537508153,
+        0.9425403225806451
+      ],
+      "leader_tip_xy": [
+        0.2517938682322244,
+        0.8024193548387096
+      ],
+      "target_description": "gold axle bar",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C041",
+      "printed_text": "8X 209050\nASSEMBLE WITH\nLOCTITE 243\nTORQUE 10-12 IN-LB",
+      "part_identifier": "209050",
+      "quantity_text": "8X",
+      "leader_origin_xy": [
+        0.15720808871493802,
+        0.6411290322580645
+      ],
+      "leader_tip_xy": [
+        0.19765166340508805,
+        0.5836693548387096
+      ],
+      "target_description": "left side screw group; assembly instruction",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C042",
+      "printed_text": "2x 202028",
+      "part_identifier": "202028",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.6177429876060013,
+        0.6784274193548387
+      ],
+      "leader_tip_xy": [
+        0.4892367906066536,
+        0.5524193548387096
+      ],
+      "target_description": "right pressure plate hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C043",
+      "printed_text": "2x 202020",
+      "part_identifier": "202020",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.6177429876060013,
+        0.7026209677419355
+      ],
+      "leader_tip_xy": [
+        0.49249836921069795,
+        0.5655241935483871
+      ],
+      "target_description": "right pressure plate hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C044",
+      "printed_text": "2x 209030",
+      "part_identifier": "209030",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.6177429876060013,
+        0.7278225806451613
+      ],
+      "leader_tip_xy": [
+        0.49510763209393344,
+        0.5796370967741935
+      ],
+      "target_description": "right pressure plate hardware",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C045",
+      "printed_text": "2x 339073",
+      "part_identifier": "339073",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.6177429876060013,
+        0.7520161290322581
+      ],
+      "leader_tip_xy": [
+        0.5303326810176126,
+        0.6098790322580645
+      ],
+      "target_description": "right spring",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C046",
+      "printed_text": "2x 202044F",
+      "part_identifier": "202044F",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.6177429876060013,
+        0.7782258064516129
+      ],
+      "leader_tip_xy": [
+        0.5172863666014351,
+        0.688508064516129
+      ],
+      "target_description": "right cylinder",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C047",
+      "printed_text": "2x 059015",
+      "part_identifier": "059015",
+      "quantity_text": "2x",
+      "leader_origin_xy": [
+        0.6177429876060013,
+        0.8044354838709677
+      ],
+      "leader_tip_xy": [
+        0.46966731898238745,
+        0.6854838709677419
+      ],
+      "target_description": "lower screw",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C048",
+      "printed_text": "209048",
+      "part_identifier": "209048",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.4096542726679713,
+        0.7389112903225806
+      ],
+      "leader_tip_xy": [
+        0.40117416829745595,
+        0.6391129032258065
+      ],
+      "target_description": "lower body fitting",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C049",
+      "printed_text": "200009",
+      "part_identifier": "200009",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.4546640574037834,
+        0.7379032258064516
+      ],
+      "leader_tip_xy": [
+        0.4337899543378995,
+        0.6229838709677419
+      ],
+      "target_description": "lower body",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C050",
+      "printed_text": "059225",
+      "part_identifier": "059225",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.3972602739726027,
+        0.8306451612903226
+      ],
+      "leader_tip_xy": [
+        0.3470319634703196,
+        0.7439516129032258
+      ],
+      "target_description": "axle stack",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C051",
+      "printed_text": "209042",
+      "part_identifier": "209042",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.3972602739726027,
+        0.8538306451612904
+      ],
+      "leader_tip_xy": [
+        0.34377038486627526,
+        0.7590725806451613
+      ],
+      "target_description": "axle stack",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C052",
+      "printed_text": "209047",
+      "part_identifier": "209047",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.3972602739726027,
+        0.8770161290322581
+      ],
+      "leader_tip_xy": [
+        0.33985649054142203,
+        0.7792338709677419
+      ],
+      "target_description": "axle stack",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C053",
+      "printed_text": "809006",
+      "part_identifier": "809006",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.3972602739726027,
+        0.9012096774193549
+      ],
+      "leader_tip_xy": [
+        0.3339856490541422,
+        0.8175403225806451
+      ],
+      "target_description": "lower washer",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C054",
+      "printed_text": "202036",
+      "part_identifier": "202036",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.3972602739726027,
+        0.9254032258064516
+      ],
+      "leader_tip_xy": [
+        0.32811480756686234,
+        0.8518145161290323
+      ],
+      "target_description": "lower fastener",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C055",
+      "printed_text": "ASSEMBLE WITH LOCTITE 243\nTORQUE TO 12-15 IN-LB",
+      "part_identifier": null,
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.5270711024135681,
+        0.8467741935483871
+      ],
+      "leader_tip_xy": [
+        0.5048923679060665,
+        0.7792338709677419
+      ],
+      "target_description": "right axle assembly instruction",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    }
+  ],
+  "notes": [
+    {
+      "printed_text": "12XXX",
+      "location": "upper cover",
+      "verification_status": "unresolved"
+    }
+  ],
+  "verification_summary": {
+    "source_occurrence_count": 55,
+    "ledger_occurrence_count": 55,
+    "verified_count": 0,
+    "unresolved_count": 55,
+    "conflict_count": 0
+  }
+}

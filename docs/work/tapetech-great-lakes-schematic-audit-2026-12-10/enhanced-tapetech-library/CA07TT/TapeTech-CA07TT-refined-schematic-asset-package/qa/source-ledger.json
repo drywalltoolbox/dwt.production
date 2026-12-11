@@ -1,0 +1,570 @@
+{
+  "drawing_id": "CA07TT",
+  "model_or_tool": "CA07TT",
+  "revision": "B",
+  "source_file": "tapetech_ca07tt_source-page-001.webp",
+  "source_dimensions": {
+    "width_px": 2048,
+    "height_px": 1325
+  },
+  "callouts": [
+    {
+      "occurrence_id": "P01-C001",
+      "printed_text": "500028",
+      "part_identifier": "500028",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.28571429,
+        0.15423387
+      ],
+      "leader_tip_xy": [
+        0.23679061,
+        0.22681452
+      ],
+      "target_description": "upper black strip",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C002",
+      "printed_text": "500018",
+      "part_identifier": "500018",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.19439008,
+        0.36491935
+      ],
+      "leader_tip_xy": [
+        0.29419439,
+        0.43850806
+      ],
+      "target_description": "angled plate",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C003",
+      "printed_text": "559017\nX 2",
+      "part_identifier": "559017",
+      "quantity_text": "X 2",
+      "leader_origin_xy": [
+        0.37377691,
+        0.32056452
+      ],
+      "leader_tip_xy": [
+        0.34898891,
+        0.3921371
+      ],
+      "target_description": "upper plate fastener",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C004",
+      "printed_text": "551005",
+      "part_identifier": "551005",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.18330072,
+        0.52419355
+      ],
+      "leader_tip_xy": [
+        0.24918461,
+        0.61693548
+      ],
+      "target_description": "black angled body",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C005",
+      "printed_text": "502006\nX 2",
+      "part_identifier": "502006",
+      "quantity_text": "X 2",
+      "leader_origin_xy": [
+        0.31637312,
+        0.7328629
+      ],
+      "leader_tip_xy": [
+        0.33724723,
+        0.6703629
+      ],
+      "target_description": "round end component",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C006",
+      "printed_text": "059051\nX 2",
+      "part_identifier": "059051",
+      "quantity_text": "X 2",
+      "leader_origin_xy": [
+        0.34377038,
+        0.80342742
+      ],
+      "leader_tip_xy": [
+        0.37638617,
+        0.72580645
+      ],
+      "target_description": "small fastener below bracket",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C007",
+      "printed_text": "809011",
+      "part_identifier": "809011",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.26940639,
+        0.84677419
+      ],
+      "leader_tip_xy": [
+        0.2902805,
+        0.81350806
+      ],
+      "target_description": "large lower screw",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C008",
+      "printed_text": "502005F",
+      "part_identifier": "502005F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.36594912,
+        0.84677419
+      ],
+      "leader_tip_xy": [
+        0.42204827,
+        0.72983871
+      ],
+      "target_description": "elongated lower bracket",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C009",
+      "printed_text": "502007\nX 2",
+      "part_identifier": "502007",
+      "quantity_text": "X 2",
+      "leader_origin_xy": [
+        0.37377691,
+        0.90725806
+      ],
+      "leader_tip_xy": [
+        0.44879322,
+        0.73487903
+      ],
+      "target_description": "small cylindrical bracket end",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C010",
+      "printed_text": "609021",
+      "part_identifier": "609021",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.40443575,
+        0.4516129
+      ],
+      "leader_tip_xy": [
+        0.46118721,
+        0.52419355
+      ],
+      "target_description": "leftmost fastener in upper small stack",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C011",
+      "printed_text": "609020",
+      "part_identifier": "609020",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.42204827,
+        0.4233871
+      ],
+      "leader_tip_xy": [
+        0.49054142,
+        0.49495968
+      ],
+      "target_description": "small washer in upper stack",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C012",
+      "printed_text": "502034",
+      "part_identifier": "502034",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.44292237,
+        0.3891129
+      ],
+      "leader_tip_xy": [
+        0.49445532,
+        0.47278226
+      ],
+      "target_description": "elongated link in upper stack",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C013",
+      "printed_text": "609018",
+      "part_identifier": "609018",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.47097195,
+        0.34778226
+      ],
+      "leader_tip_xy": [
+        0.51272016,
+        0.4546371
+      ],
+      "target_description": "round washer in upper stack",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C014",
+      "printed_text": "059225",
+      "part_identifier": "059225",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.50228311,
+        0.30342742
+      ],
+      "leader_tip_xy": [
+        0.55707763,
+        0.40725806
+      ],
+      "target_description": "small fitting on yellow housing",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C015",
+      "printed_text": "506001G",
+      "part_identifier": "506001G",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.55968689,
+        0.22177419
+      ],
+      "leader_tip_xy": [
+        0.63339856,
+        0.37903226
+      ],
+      "target_description": "yellow housing",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C016",
+      "printed_text": "509010\nX 2",
+      "part_identifier": "509010",
+      "quantity_text": "X 2",
+      "leader_origin_xy": [
+        0.64970646,
+        0.30141129
+      ],
+      "leader_tip_xy": [
+        0.69602087,
+        0.4546371
+      ],
+      "target_description": "small internal fastener in housing opening",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C017",
+      "printed_text": "609012\nX 2",
+      "part_identifier": "609012",
+      "quantity_text": "X 2",
+      "leader_origin_xy": [
+        0.71428571,
+        0.25403226
+      ],
+      "leader_tip_xy": [
+        0.7592955,
+        0.31754032
+      ],
+      "target_description": "upper adapter fasteners",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C018",
+      "printed_text": "506009",
+      "part_identifier": "506009",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.86692759,
+        0.31854839
+      ],
+      "leader_tip_xy": [
+        0.81148076,
+        0.42641129
+      ],
+      "target_description": "right flanged adapter",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C019",
+      "printed_text": "059156\nX 3",
+      "part_identifier": "059156",
+      "quantity_text": "X 3",
+      "leader_origin_xy": [
+        0.86366601,
+        0.57762097
+      ],
+      "leader_tip_xy": [
+        0.83561644,
+        0.52923387
+      ],
+      "target_description": "three adapter fasteners",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C020",
+      "printed_text": "609012\nX 3",
+      "part_identifier": "609012",
+      "quantity_text": "X 3",
+      "leader_origin_xy": [
+        0.74429224,
+        0.5766129
+      ],
+      "leader_tip_xy": [
+        0.68166993,
+        0.51612903
+      ],
+      "target_description": "three internal housing fasteners",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C021",
+      "printed_text": "059012\nX 4",
+      "part_identifier": "059012",
+      "quantity_text": "X 4",
+      "leader_origin_xy": [
+        0.7840835,
+        0.59475806
+      ],
+      "leader_tip_xy": [
+        0.74820613,
+        0.63306452
+      ],
+      "target_description": "four housing fasteners",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C022",
+      "printed_text": "359005\nX 2",
+      "part_identifier": "359005",
+      "quantity_text": "X 2",
+      "leader_origin_xy": [
+        0.78538813,
+        0.67943548
+      ],
+      "leader_tip_xy": [
+        0.72928898,
+        0.68951613
+      ],
+      "target_description": "lower pair of housing screws",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C023",
+      "printed_text": "359005\nX 2",
+      "part_identifier": "359005",
+      "quantity_text": "X 2",
+      "leader_origin_xy": [
+        0.76516634,
+        0.75604839
+      ],
+      "leader_tip_xy": [
+        0.71624266,
+        0.72177419
+      ],
+      "target_description": "small lower right cylindrical fastener",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C024",
+      "printed_text": "509008\nX 2",
+      "part_identifier": "509008",
+      "quantity_text": "X 2",
+      "leader_origin_xy": [
+        0.73972603,
+        0.80443548
+      ],
+      "leader_tip_xy": [
+        0.70319635,
+        0.70866935
+      ],
+      "target_description": "lower right round fitting",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C025",
+      "printed_text": "050064",
+      "part_identifier": "050064",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.42009132,
+        0.55846774
+      ],
+      "leader_tip_xy": [
+        0.44422701,
+        0.6108871
+      ],
+      "target_description": "round disc and stem",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C026",
+      "printed_text": "354003F",
+      "part_identifier": "354003F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.49054142,
+        0.56754032
+      ],
+      "leader_tip_xy": [
+        0.49575995,
+        0.60887097
+      ],
+      "target_description": "cylindrical body",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C027",
+      "printed_text": "059084",
+      "part_identifier": "059084",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.54142205,
+        0.53528226
+      ],
+      "leader_tip_xy": [
+        0.56490541,
+        0.58064516
+      ],
+      "target_description": "small fastener above square plate",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C028",
+      "printed_text": "059061F",
+      "part_identifier": "059061F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.49315068,
+        0.67741935
+      ],
+      "leader_tip_xy": [
+        0.52380952,
+        0.62197581
+      ],
+      "target_description": "small cylindrical insert",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C029",
+      "printed_text": "059060",
+      "part_identifier": "059060",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.51989563,
+        0.71068548
+      ],
+      "leader_tip_xy": [
+        0.54076973,
+        0.62399194
+      ],
+      "target_description": "small ring/washer",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C030",
+      "printed_text": "352002F",
+      "part_identifier": "352002F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.54533594,
+        0.77620968
+      ],
+      "leader_tip_xy": [
+        0.56947162,
+        0.65120968
+      ],
+      "target_description": "square mounting plate",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C031",
+      "printed_text": "502019",
+      "part_identifier": "502019",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.57599478,
+        0.85080645
+      ],
+      "leader_tip_xy": [
+        0.61774299,
+        0.7358871
+      ],
+      "target_description": "black lower strip",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C032",
+      "printed_text": "500003F",
+      "part_identifier": "500003F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.61056751,
+        0.90423387
+      ],
+      "leader_tip_xy": [
+        0.65035877,
+        0.78931452
+      ],
+      "target_description": "silver lower strip",
+      "source_read_status": "clear",
+      "verification_status": "unresolved"
+    }
+  ],
+  "notes": [
+    {
+      "printed_text": "CA07TT | 7\" CORNER APPLICATOR | TapeTech | REV. B",
+      "location": "removed title block",
+      "verification_status": "verified"
+    }
+  ],
+  "verification_summary": {
+    "source_occurrence_count": 32,
+    "ledger_occurrence_count": 32,
+    "verified_count": 0,
+    "unresolved_count": 32,
+    "conflict_count": 0
+  }
+}

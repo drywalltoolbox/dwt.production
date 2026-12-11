@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "status": "review_draft",
+  "approved_image": {
+    "filename": "diagram/CA07TT-refined.png",
+    "sha256": "8b7cba853a6782f485c06035ee2f010daeadcde0dab157ad19ce6ed5ee2c9645",
+    "width_px": 1536,
+    "height_px": 1024
+  },
+  "counts": {
+    "source_occurrences": 32,
+    "ledger_occurrences": 32,
+    "output_labels": 32,
+    "hotspots": 32,
+    "verified_mappings": 0,
+    "unresolved_mappings": 32
+  },
+  "checks": {
+    "exact_text": {
+      "status": "passed",
+      "evidence": "32 visible labels and quantities visually reconciled with source inventory; case of quantity notation standardized in artwork."
+    },
+    "occurrence_reconciliation": {
+      "status": "passed",
+      "evidence": "32 rows and unique occurrence IDs."
+    },
+    "mechanical_geometry": {
+      "status": "failed",
+      "evidence": "Source shows two 509010 fasteners in recess; latest rendering visibly depicts only one and changes its appearance. Upper 609012 fasteners also appear longer than source. Full geometry fidelity not established."
+    },
+    "leader_targets": {
+      "status": "not_checked",
+      "evidence": "Four previously flagged leaders now visually point to intended groups (506001G, 509010 X 2, 609012 X 3, 059012 X 4). Manual coordinates not independently checked."
+    },
+    "diagram_content_preserved": {
+      "status": "not_checked",
+      "evidence": "No independent component-by-component reconciliation."
+    },
+    "page_context_removed": {
+      "status": "passed",
+      "evidence": "No manufacturer title block or page frame visible."
+    },
+    "coordinate_bounds": {
+      "status": "passed",
+      "evidence": "All rectangles and polyline points in bounds; normalized values recomputed."
+    },
+    "image_hash_binding": {
+      "status": "passed",
+      "evidence": "SHA-256 exact latest PNG bytes: 8b7cba853a6782f485c06035ee2f010daeadcde0dab157ad19ce6ed5ee2c9645"
+    },
+    "hit_region_collisions": {
+      "status": "passed",
+      "evidence": "Pairwise rectangle intersection check found no overlaps."
+    },
+    "product_references": {
+      "status": "not_applicable",
+      "evidence": "No authoritative catalog lookup performed."
+    }
+  },
+  "issues": [
+    {
+      "severity": "blocker",
+      "occurrence_id": "P01-C016",
+      "description": "Second 509010 fastener not clearly represented; visible fastener differs from original.",
+      "required_evidence_or_action": "Reconcile both fasteners with source geometry."
+    },
+    {
+      "severity": "blocker",
+      "occurrence_id": null,
+      "description": "Generated component geometry and manual hotspot positions not independently verified.",
+      "required_evidence_or_action": "Source-derived geometry audit and independent mapping review."
+    }
+  ],
+  "notes": [
+    "Latest image preserved byte-for-byte. All 32 label occurrences mapped manually; no catalog associations or deployment. Quantity typography standardized in artwork."
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "manifest_schema": "dtb.tapetech.model-asset-bundle.v1",
+  "bundle_status": "source_complete_review_candidates_not_production_approved",
+  "source_capture_date": "2026-12-10",
+  "canonical_record_id": "tapetech-ca07tt",
+  "api_brand_id": "tape-tech",
+  "model": "CA07TT",
+  "category_group": "Corner Tools",
+  "columbia_category": "Applicators",
+  "great_lakes_source_pdf": "CA07TT__CA07TT_SCH.pdf",
+  "great_lakes_source_pdf_sha256": "e86d525b893f6956c76a49ef93125bb1918b6fdec8950a154b664f16e5913d93",
+  "record_source_json": "frontend/public/brands/TapeTech/Schematics/CA07TT/schematic_data.json",
+  "existing_source_json_sha256": "4fd7a13d62d6e7c428717969eed8ee3a544f18f3626b42639d2c1b00c8e6046e",
+  "existing_record_schema": "2.0",
+  "existing_record_schema_validation": "invalid",
+  "existing_record_schema_errors": 24,
+  "source_pages": [
+    {
+      "pdf_page": 1,
+      "role": "diagram",
+      "asset": "tapetech_ca07tt_source-page-001.webp",
+      "sha256": "04e3741b171d0e1a9c17efed9e2b6624d2cf991bb321b9861134455ac253dd69",
+      "related_pages": ""
+    }
+  ],
+  "prior_review_candidates": [
+    {
+      "candidate_id": "TapeTech-CA07TT-refined-schematic-asset-package",
+      "source_path": "enhanced-tapetech-library/CA07TT/TapeTech-CA07TT-refined-schematic-asset-package.zip",
+      "candidate_bytes": 2893843,
+      "candidate_sha256": "50c1447ad1670e45a97cb212eea0376457fbdfdefd787c924b67aa90b144003d",
+      "source_occurrences": 32,
+      "mapped_occurrences": 32,
+      "verified_mappings": 0,
+      "coverage_state": "reviewed_candidate",
+      "geometry_state": "failed",
+      "leader_state": "known_association_issues",
+      "production_approval_claim": false,
+      "validation_status": "review_draft",
+      "qa_issue_count": 2,
+      "qa_issue_summary": "{'severity': 'blocker', 'occurrence_id': 'P01-C016', 'description': 'Second 509010 fastener not clearly represented; visible fastener differs from original.', 'required_evidence_or_action': 'Reconcile both fasteners with source geometry.'} | {'severity': 'blocker', 'occurrence_id': None, 'description': 'Generated component geometry and manual hotspot positions not independently verified.', 'required_evidence_or_action': 'Source-derived geometry audit and independent mapping review.'}",
+      "image_approval_claim": true,
+      "image_approved_at": null,
+      "image_approval_evidence_state": "unsupported_claim_missing_timestamp",
+      "original_package_sha256": "50c1447ad1670e45a97cb212eea0376457fbdfdefd787c924b67aa90b144003d"
+    },
+    {
+      "candidate_id": "TapeTech-CA07TT-schematic-review-package",
+      "source_path": "enhanced-tapetech-library/CA07TT/TapeTech-CA07TT-schematic-review-package.zip",
+      "candidate_bytes": 248168,
+      "candidate_sha256": "d4ec98c7b534abd8479938176fb02287c0860c6c24be7bc14ae522080798b3bd",
+      "source_occurrences": 32,
+      "mapped_occurrences": 32,
+      "verified_mappings": 0,
+      "coverage_state": "reviewed_candidate",
+      "geometry_state": "failed",
+      "leader_state": "known_association_issues",
+      "production_approval_claim": false,
+      "validation_status": "review_draft",
+      "qa_issue_count": 3,
+      "qa_issue_summary": "{'severity': 'blocker', 'occurrence_id': 'P01-C016', 'description': '509010 leader targets housing top instead of internal fastener.', 'required_evidence_or_action': 'Correct printed leader and remap.'} | {'severity': 'blocker', 'occurrence_id': 'P01-C020', 'description': '609012 X 3 leader targets housing edge rather than internal fasteners.', 'required_evidence_or_action': 'Correct printed leader and remap.'} | {'severity': 'blocker', 'occurrence_id': None, 'description': 'Generated geometry differs from source; all mappings require independent review.', 'required_evidence_or_action': 'Source-led mechanical verification.'}",
+      "image_approval_claim": true,
+      "image_approved_at": null,
+      "image_approval_evidence_state": "unsupported_claim_missing_timestamp",
+      "original_package_sha256": "d4ec98c7b534abd8479938176fb02287c0860c6c24be7bc14ae522080798b3bd"
+    }
+  ],
+  "consolidated_staging_assets": {
+    "directory": "generated-packages/ and generated-package-zips/",
+    "dtb_conversion": "dtb-config/schematic_data.json when present; staging only",
+    "conversion_report": "dtb-config/conversion-report.json when present"
+  },
+  "product_links": "not_configured_in_this_bundle; exact authoritative catalog matches required",
+  "hotspot_state": "candidate maps are review evidence only; rebuild and remeasure against approved source-faithful art",
+  "production_state": "not_published; no production media or WordPress record changed"
+}
