@@ -987,9 +987,10 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
           />
         ) : showCategoryLanding ? (
           <ProductsCategorySelector
-            logoOnlyHeader
+            logoOnlyHeader={!isPartsBrandSelectorRoute}
+            partsSelector={isPartsBrandSelectorRoute}
             brand={selectedBrandFacet?.label || selectedBrand}
-            brandLogo={selectedBrandFacet?.logo || getBrandLogo(selectedBrand)}
+            brandLogo={isPartsBrandSelectorRoute ? null : (selectedBrandFacet?.logo || getBrandLogo(selectedBrand))}
             categories={brandCategoryCards}
             loading={facetsLoading}
             onBack={resetToBrandList}

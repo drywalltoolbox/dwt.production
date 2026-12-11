@@ -1814,12 +1814,12 @@
   padding: 0;
   object-fit: cover;
   background: #4b5059;
-  filter: grayscale(.52) blur(1.8px) brightness(.72) saturate(.74);
+  filter: grayscale(.16) blur(.45px) brightness(.9) saturate(.94);
   transform: scale(1.055);
   transition: filter 320ms cubic-bezier(.2, .72, .2, 1), transform 420ms cubic-bezier(.2, .72, .2, 1);
 }
 .dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__scrim {
-  background: linear-gradient(145deg, rgba(4, 14, 32, .22), rgba(4, 14, 32, .48));
+  background: linear-gradient(145deg, rgba(4, 14, 32, .14), rgba(4, 14, 32, .34));
 }
 .dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__overlay {
   inset: 0;
@@ -1907,36 +1907,34 @@
    that manufacturer's parts shop. Schematic discovery stays in its own flow. */
 .dtb-schematics-page--catalog .dtb-unified-parts-brand-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(.65rem, 1.6vw, 1rem);
+  gap: clamp(.85rem, 1.4vw, 1.4rem);
   margin-top: 0;
 }
 
 .dtb-schematics-page--catalog .dtb-unified-parts-brand-grid .dtb-schematics-brand-card {
-  min-height: 8.5rem;
-  aspect-ratio: 1.25 / 1;
+  min-height: 0;
+  aspect-ratio: 1.45 / 1;
   align-items: center;
   justify-content: center;
-  gap: clamp(.5rem, 1.2vw, .8rem);
-  padding: clamp(.8rem, 1.8vw, 1.2rem);
-  border-color: #d6e0eb;
-  border-radius: clamp(12px, 1.35vw, 17px);
-  background: #fff;
-  box-shadow: 0 2px 8px rgba(20, 39, 63, .05);
+  gap: 0;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  border-color: rgba(255, 255, 255, .28);
+  border-radius: clamp(14px, 1.4vw, 20px);
+  box-shadow: 0 8px 20px rgba(7, 20, 42, .15);
   text-align: center;
 }
 
 .dtb-schematics-page--catalog .dtb-unified-parts-brand-grid .dtb-schematics-brand-card:hover {
-  border-color: #9eb5d1;
-  background: #f8fbff;
-  box-shadow: 0 8px 22px rgba(20, 39, 63, .11);
-  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, .62);
+  box-shadow: 0 14px 30px rgba(7, 20, 42, .22), 0 0 0 2px rgba(34, 85, 238, .16);
+  transform: translateY(-3px);
 }
 
 .dtb-schematics-page--catalog .dtb-unified-parts-brand-grid .dtb-schematics-brand-card .dtb-selector-card__brand-logo {
-  width: min(80%, 15rem);
-  height: clamp(2.6rem, 5.5vw, 3.6rem);
-  max-width: 88%;
-  max-height: 3.6rem;
+  width: auto;
+  height: clamp(4rem, 8vw, 7rem);
+  max-width: 86%;
+  max-height: 62%;
   flex: 0 0 auto;
   object-fit: contain;
 }
@@ -1948,11 +1946,21 @@
   margin: 0;
   overflow: visible;
   clip: auto;
-  color: #172b42;
-  font-size: clamp(.78rem, 1.1vw, .96rem);
-  font-weight: 750;
-  line-height: 1.2;
-  white-space: normal;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (min-width: 48rem) {
+  .dtb-schematics-page--catalog .dtb-unified-parts-brand-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 .dtb-schematics-page--catalog .dtb-unified-parts-brand-selector__all {

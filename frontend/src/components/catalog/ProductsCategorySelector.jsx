@@ -278,6 +278,7 @@ export default function ProductsCategorySelector({
   headerTitle,
   headerDescription,
   schematicSelector = false,
+  partsSelector = false,
 }) {
   const normalizedCategories = useMemo(() => (Array.isArray(categories) ? categories : []), [categories]);
   const allProductsImages = useMemo(() => Array.from(new Set(
@@ -300,7 +301,7 @@ export default function ProductsCategorySelector({
     : normalizedCategories;
 
   return (
-    <div className={`product-selector${logoOnlyHeader ? ' product-selector--brand-products' : ''}${schematicSelector ? ' product-selector--schematics' : ''}`}>
+    <div className={`product-selector${logoOnlyHeader ? ' product-selector--brand-products' : ''}${schematicSelector ? ' product-selector--schematics' : ''}${partsSelector ? ' product-selector--parts-selector' : ''}`}>
       <div className="product-selector-header">
         <BackButton onClick={onBack} className="dtb-product-nav-back" label="Back to brands" iconOnly />
         <div className="product-selector-header-content">

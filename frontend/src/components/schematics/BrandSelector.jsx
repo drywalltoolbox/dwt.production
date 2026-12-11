@@ -48,9 +48,10 @@ function UnifiedBrandCard({ brand }) {
 
   return (
     <Link
-      className="dtb-selector-card dtb-selector-card--brand dtb-schematics-brand-card"
+      className={`dtb-selector-card dtb-selector-card--brand dtb-schematics-brand-card${presentation?.className ? ` ${presentation.className}` : ''}`}
       to={`/parts/brands/${encodeURIComponent(brand.slug)}`}
       aria-label={`Shop ${brand.label} replacement parts`}
+      style={presentation?.cardStyle}
     >
       {logo && (
         <img
@@ -64,7 +65,7 @@ function UnifiedBrandCard({ brand }) {
           decoding="async"
         />
       )}
-      <h2 className="dtb-selector-card__title">{brand.label}</h2>
+      <span className="dtb-selector-card__title dtb-selector-card__title--visually-hidden">{brand.label}</span>
     </Link>
   );
 }
