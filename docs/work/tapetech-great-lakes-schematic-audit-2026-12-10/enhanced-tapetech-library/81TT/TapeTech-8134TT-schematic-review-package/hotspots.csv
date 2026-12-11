@@ -1,0 +1,28 @@
+id,occurrence_id,expected_mpn,printed_label,x,y,width,height,target_x,target_y,mapping_status,reason
+8134TT-01,81-p1-01,800021F,800021F,1180,73,111,19,1142,115,review,Manual visual trace; independent endpoint verification pending.
+8134TT-02,81-p1-02,809017,809017,976,120,85,25,1068,232,review,Manual visual trace; independent endpoint verification pending.
+8134TT-03,81-p1-03,809012,809012,856,147,92,19,1009,201,review,Manual visual trace; independent endpoint verification pending.
+8134TT-04,81-p1-04,059012,059012,1253,138,96,19,1168,248,review,Manual visual trace; independent endpoint verification pending.
+8134TT-05,81-p1-05,800008,800008,1091,192,86,25,1140,251,unresolved,Printed leader targets screw instead of yellow bracket.
+8134TT-06,81-p1-06,059143,059143,903,229,94,19,1057,290,review,Manual visual trace; independent endpoint verification pending.
+8134TT-07,81-p1-07,808015F,808015F,810,267,108,18,975,348,review,Manual visual trace; independent endpoint verification pending.
+8134TT-08,81-p1-08,059217,059217,571,337,94,18,732,424,review,Manual visual trace; independent endpoint verification pending.
+8134TT-09,81-p1-09,810027,810027,701,312,92,17,837,425,review,Manual visual trace; independent endpoint verification pending.
+8134TT-10,81-p1-10,059260,059260,1076,433,84,23,1144,385,unresolved,Printed leader targets housing joint rather than loose hardware near plate; verify exact feature.
+8134TT-11,81-p1-11,801009,801009,979,486,89,18,940,446,review,Manual visual trace; independent endpoint verification pending.
+8134TT-12,81-p1-12,809004,809004,1121,477,93,25,1180,356,review,Manual visual trace; independent endpoint verification pending.
+8134TT-13,81-p1-13,800018F,800018F,1144,519,110,24,1281,429,review,Manual visual trace; independent endpoint verification pending.
+8134TT-14,81-p1-14,800016,800016,1212,555,94,18,1370,462,review,Manual visual trace; independent endpoint verification pending.
+8134TT-15,81-p1-15,809017,809017,1436,339,90,19,1436,433,review,Manual visual trace; independent endpoint verification pending.
+8134TT-16,81-p1-16,809012,809012,1358,563,89,25,1440,494,review,Manual visual trace; independent endpoint verification pending.
+8134TT-17,81-p1-17,809024,809024,954,536,96,18,886,498,review,Manual visual trace; independent endpoint verification pending.
+8134TT-18,81-p1-18,810029,810029,807,530,95,18,764,473,review,Manual visual trace; independent endpoint verification pending.
+8134TT-19,81-p1-19,810028,810028,748,562,94,18,723,489,review,Manual visual trace; independent endpoint verification pending.
+8134TT-20,81-p1-20,609012,609012,619,584,87,25,700,526,review,Manual visual trace; independent endpoint verification pending.
+8134TT-21,81-p1-21,818134G,818134G,393,414,120,19,560,512,review,Manual visual trace; independent endpoint verification pending.
+8134TT-22,81-p1-22,702031F,702031F,218,529,107,18,365,610,review,Manual visual trace; independent endpoint verification pending.
+8134TT-23,81-p1-23,814234,814234,161,677,89,18,171,778,unresolved,Printed leader targets lower clamp housing; manufacturer leader targets slotted connector.
+8134TT-24,81-p1-24,809025,809025,21,718,91,18,80,820,review,Manual visual trace; independent endpoint verification pending.
+8134TT-25,81-p1-25,809011,809011,536,774,97,18,491,748,review,Manual visual trace; independent endpoint verification pending.
+8134TT-26,81-p1-26,809024,809024,316,836,99,19,258,845,review,Manual visual trace; independent endpoint verification pending.
+8134TT-27,81-p1-27,804003F,804003F,268,967,114,19,213,923,review,Manual visual trace; independent endpoint verification pending.

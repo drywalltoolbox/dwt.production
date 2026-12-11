@@ -1,0 +1,2013 @@
+{
+  "schema_version": "1.0",
+  "drawing": {
+    "model_or_tool": "8154TT",
+    "manufacturer": "TapeTech",
+    "drawing_id": "81XXTT",
+    "drawing_title": "EasyFinish Handle",
+    "revision": "E",
+    "source_page": 1,
+    "removed_context": [
+      "branding",
+      "title block",
+      "page border",
+      "model compatibility note"
+    ]
+  },
+  "source": {
+    "filename": "tapetech_81tt_source-page-001(2).webp",
+    "sha256": "cbde8ffef567f3e0c5e772d07d79eeb6c4719d1d14abbf0bce345817db7effc7",
+    "width_px": 2048,
+    "height_px": 1582
+  },
+  "approved_image": {
+    "filename": "diagram.webp",
+    "mime_type": "image/webp",
+    "sha256": "6bcf9b10eaa0a5f6da8e3285c5fd679aa20ae181336941fd47b8bc5748ba4d30",
+    "width_px": 1536,
+    "height_px": 1024
+  },
+  "coordinate_system": {
+    "origin": "top-left",
+    "normalized_range": "0-1",
+    "image_binding": "approved_image.sha256"
+  },
+  "approval": {
+    "user_approved_image": true,
+    "technical_status": "review_draft"
+  },
+  "hotspots": [
+    {
+      "id": "8154TT-01",
+      "occurrence_id": "81-p1-01",
+      "callout_type": "part",
+      "mpn": "800021F",
+      "printed_label": "800021F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1180,
+        "y": 73,
+        "width": 111,
+        "height": 18
+      },
+      "label_bounds": {
+        "x": 0.76822917,
+        "y": 0.07128906,
+        "width": 0.07226562,
+        "height": 0.01757812
+      },
+      "hit_regions_px": [
+        {
+          "x": 1180,
+          "y": 73,
+          "width": 111,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.76822917,
+          "y": 0.07128906,
+          "width": 0.07226562,
+          "height": 0.01757812
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1180,
+          "y": 83
+        },
+        {
+          "x": 1166,
+          "y": 83
+        },
+        {
+          "x": 1142,
+          "y": 115
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.76822917,
+          "y": 0.08105469
+        },
+        {
+          "x": 0.75911458,
+          "y": 0.08105469
+        },
+        {
+          "x": 0.74348958,
+          "y": 0.11230469
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1142,
+        "y": 115
+      },
+      "target_anchor": {
+        "x": 0.74348958,
+        "y": 0.11230469
+      },
+      "target_description": "pin",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-02",
+      "occurrence_id": "81-p1-02",
+      "callout_type": "part",
+      "mpn": "809017",
+      "printed_label": "809017",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 976,
+        "y": 120,
+        "width": 86,
+        "height": 25
+      },
+      "label_bounds": {
+        "x": 0.63541667,
+        "y": 0.1171875,
+        "width": 0.05598958,
+        "height": 0.02441406
+      },
+      "hit_regions_px": [
+        {
+          "x": 976,
+          "y": 120,
+          "width": 86,
+          "height": 25
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.63541667,
+          "y": 0.1171875,
+          "width": 0.05598958,
+          "height": 0.02441406
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1041,
+          "y": 143
+        },
+        {
+          "x": 1068,
+          "y": 232
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.67773438,
+          "y": 0.13964844
+        },
+        {
+          "x": 0.6953125,
+          "y": 0.2265625
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1068,
+        "y": 232
+      },
+      "target_anchor": {
+        "x": 0.6953125,
+        "y": 0.2265625
+      },
+      "target_description": "washer adjacent to yellow bracket",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-03",
+      "occurrence_id": "81-p1-03",
+      "callout_type": "part",
+      "mpn": "809012",
+      "printed_label": "809012",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 856,
+        "y": 148,
+        "width": 87,
+        "height": 18
+      },
+      "label_bounds": {
+        "x": 0.55729167,
+        "y": 0.14453125,
+        "width": 0.05664062,
+        "height": 0.01757812
+      },
+      "hit_regions_px": [
+        {
+          "x": 856,
+          "y": 148,
+          "width": 87,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.55729167,
+          "y": 0.14453125,
+          "width": 0.05664062,
+          "height": 0.01757812
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 948,
+          "y": 157
+        },
+        {
+          "x": 967,
+          "y": 157
+        },
+        {
+          "x": 1009,
+          "y": 201
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.6171875,
+          "y": 0.15332031
+        },
+        {
+          "x": 0.62955729,
+          "y": 0.15332031
+        },
+        {
+          "x": 0.65690104,
+          "y": 0.19628906
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1009,
+        "y": 201
+      },
+      "target_anchor": {
+        "x": 0.65690104,
+        "y": 0.19628906
+      },
+      "target_description": "upper screw",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-04",
+      "occurrence_id": "81-p1-04",
+      "callout_type": "part",
+      "mpn": "059012",
+      "printed_label": "059012",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1259,
+        "y": 138,
+        "width": 90,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.81966146,
+        "y": 0.13476562,
+        "width": 0.05859375,
+        "height": 0.01855469
+      },
+      "hit_regions_px": [
+        {
+          "x": 1259,
+          "y": 138,
+          "width": 90,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.81966146,
+          "y": 0.13476562,
+          "width": 0.05859375,
+          "height": 0.01855469
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1255,
+          "y": 148
+        },
+        {
+          "x": 1235,
+          "y": 148
+        },
+        {
+          "x": 1168,
+          "y": 248
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.81705729,
+          "y": 0.14453125
+        },
+        {
+          "x": 0.80403646,
+          "y": 0.14453125
+        },
+        {
+          "x": 0.76041667,
+          "y": 0.2421875
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1168,
+        "y": 248
+      },
+      "target_anchor": {
+        "x": 0.76041667,
+        "y": 0.2421875
+      },
+      "target_description": "screw at plate",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-05",
+      "occurrence_id": "81-p1-05",
+      "callout_type": "part",
+      "mpn": "800008",
+      "printed_label": "800008",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1091,
+        "y": 192,
+        "width": 88,
+        "height": 25
+      },
+      "label_bounds": {
+        "x": 0.71028646,
+        "y": 0.1875,
+        "width": 0.05729167,
+        "height": 0.02441406
+      },
+      "hit_regions_px": [
+        {
+          "x": 1091,
+          "y": 192,
+          "width": 88,
+          "height": 25
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.71028646,
+          "y": 0.1875,
+          "width": 0.05729167,
+          "height": 0.02441406
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1139,
+          "y": 214
+        },
+        {
+          "x": 1140,
+          "y": 251
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.74153646,
+          "y": 0.20898438
+        },
+        {
+          "x": 0.7421875,
+          "y": 0.24511719
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1140,
+        "y": 251
+      },
+      "target_anchor": {
+        "x": 0.7421875,
+        "y": 0.24511719
+      },
+      "target_description": "yellow bracket",
+      "text_status": "verified",
+      "mapping_status": "unresolved",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-06",
+      "occurrence_id": "81-p1-06",
+      "callout_type": "part",
+      "mpn": "059143",
+      "printed_label": "059143",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 904,
+        "y": 229,
+        "width": 93,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.58854167,
+        "y": 0.22363281,
+        "width": 0.06054688,
+        "height": 0.01855469
+      },
+      "hit_regions_px": [
+        {
+          "x": 904,
+          "y": 229,
+          "width": 93,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.58854167,
+          "y": 0.22363281,
+          "width": 0.06054688,
+          "height": 0.01855469
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 995,
+          "y": 239
+        },
+        {
+          "x": 1009,
+          "y": 239
+        },
+        {
+          "x": 1057,
+          "y": 290
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.64778646,
+          "y": 0.23339844
+        },
+        {
+          "x": 0.65690104,
+          "y": 0.23339844
+        },
+        {
+          "x": 0.68815104,
+          "y": 0.28320312
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1057,
+        "y": 290
+      },
+      "target_anchor": {
+        "x": 0.68815104,
+        "y": 0.28320312
+      },
+      "target_description": "small pin at yellow bracket",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-07",
+      "occurrence_id": "81-p1-07",
+      "callout_type": "part",
+      "mpn": "808015F",
+      "printed_label": "809015F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 809,
+        "y": 267,
+        "width": 109,
+        "height": 18
+      },
+      "label_bounds": {
+        "x": 0.52669271,
+        "y": 0.26074219,
+        "width": 0.07096354,
+        "height": 0.01757812
+      },
+      "hit_regions_px": [
+        {
+          "x": 809,
+          "y": 267,
+          "width": 109,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.52669271,
+          "y": 0.26074219,
+          "width": 0.07096354,
+          "height": 0.01757812
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 913,
+          "y": 277
+        },
+        {
+          "x": 930,
+          "y": 277
+        },
+        {
+          "x": 975,
+          "y": 348
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.59440104,
+          "y": 0.27050781
+        },
+        {
+          "x": 0.60546875,
+          "y": 0.27050781
+        },
+        {
+          "x": 0.63476562,
+          "y": 0.33984375
+        }
+      ],
+      "target_anchor_px": {
+        "x": 975,
+        "y": 348
+      },
+      "target_anchor": {
+        "x": 0.63476562,
+        "y": 0.33984375
+      },
+      "target_description": "upper housing rail",
+      "text_status": "review",
+      "mapping_status": "unresolved",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-08",
+      "occurrence_id": "81-p1-08",
+      "callout_type": "part",
+      "mpn": "059217",
+      "printed_label": "059217",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 572,
+        "y": 337,
+        "width": 93,
+        "height": 18
+      },
+      "label_bounds": {
+        "x": 0.37239583,
+        "y": 0.32910156,
+        "width": 0.06054688,
+        "height": 0.01757812
+      },
+      "hit_regions_px": [
+        {
+          "x": 572,
+          "y": 337,
+          "width": 93,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.37239583,
+          "y": 0.32910156,
+          "width": 0.06054688,
+          "height": 0.01757812
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 664,
+          "y": 346
+        },
+        {
+          "x": 686,
+          "y": 346
+        },
+        {
+          "x": 732,
+          "y": 424
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.43229167,
+          "y": 0.33789062
+        },
+        {
+          "x": 0.44661458,
+          "y": 0.33789062
+        },
+        {
+          "x": 0.4765625,
+          "y": 0.4140625
+        }
+      ],
+      "target_anchor_px": {
+        "x": 732,
+        "y": 424
+      },
+      "target_anchor": {
+        "x": 0.4765625,
+        "y": 0.4140625
+      },
+      "target_description": "small central screw",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-09",
+      "occurrence_id": "81-p1-09",
+      "callout_type": "part",
+      "mpn": "810027",
+      "printed_label": "810027",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 701,
+        "y": 312,
+        "width": 92,
+        "height": 18
+      },
+      "label_bounds": {
+        "x": 0.45638021,
+        "y": 0.3046875,
+        "width": 0.05989583,
+        "height": 0.01757812
+      },
+      "hit_regions_px": [
+        {
+          "x": 701,
+          "y": 312,
+          "width": 92,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.45638021,
+          "y": 0.3046875,
+          "width": 0.05989583,
+          "height": 0.01757812
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 790,
+          "y": 322
+        },
+        {
+          "x": 801,
+          "y": 322
+        },
+        {
+          "x": 837,
+          "y": 425
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.51432292,
+          "y": 0.31445312
+        },
+        {
+          "x": 0.52148438,
+          "y": 0.31445312
+        },
+        {
+          "x": 0.54492188,
+          "y": 0.41503906
+        }
+      ],
+      "target_anchor_px": {
+        "x": 837,
+        "y": 425
+      },
+      "target_anchor": {
+        "x": 0.54492188,
+        "y": 0.41503906
+      },
+      "target_description": "central rod",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-10",
+      "occurrence_id": "81-p1-10",
+      "callout_type": "part",
+      "mpn": "059260",
+      "printed_label": "059260",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1075,
+        "y": 438,
+        "width": 87,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.69986979,
+        "y": 0.42773438,
+        "width": 0.05664062,
+        "height": 0.01855469
+      },
+      "hit_regions_px": [
+        {
+          "x": 1075,
+          "y": 438,
+          "width": 87,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.69986979,
+          "y": 0.42773438,
+          "width": 0.05664062,
+          "height": 0.01855469
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1129,
+          "y": 434
+        },
+        {
+          "x": 1144,
+          "y": 385
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.73502604,
+          "y": 0.42382812
+        },
+        {
+          "x": 0.74479167,
+          "y": 0.37597656
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1144,
+        "y": 385
+      },
+      "target_anchor": {
+        "x": 0.74479167,
+        "y": 0.37597656
+      },
+      "target_description": "hardware near plate joint",
+      "text_status": "verified",
+      "mapping_status": "unresolved",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-11",
+      "occurrence_id": "81-p1-11",
+      "callout_type": "part",
+      "mpn": "801009",
+      "printed_label": "801009",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 979,
+        "y": 485,
+        "width": 93,
+        "height": 18
+      },
+      "label_bounds": {
+        "x": 0.63736979,
+        "y": 0.47363281,
+        "width": 0.06054688,
+        "height": 0.01757812
+      },
+      "hit_regions_px": [
+        {
+          "x": 979,
+          "y": 485,
+          "width": 93,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.63736979,
+          "y": 0.47363281,
+          "width": 0.06054688,
+          "height": 0.01757812
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 981,
+          "y": 495
+        },
+        {
+          "x": 965,
+          "y": 495
+        },
+        {
+          "x": 940,
+          "y": 446
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.63867188,
+          "y": 0.48339844
+        },
+        {
+          "x": 0.62825521,
+          "y": 0.48339844
+        },
+        {
+          "x": 0.61197917,
+          "y": 0.43554688
+        }
+      ],
+      "target_anchor_px": {
+        "x": 940,
+        "y": 446
+      },
+      "target_anchor": {
+        "x": 0.61197917,
+        "y": 0.43554688
+      },
+      "target_description": "housing assembly",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-12",
+      "occurrence_id": "81-p1-12",
+      "callout_type": "part",
+      "mpn": "809004",
+      "printed_label": "809004",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1121,
+        "y": 477,
+        "width": 93,
+        "height": 25
+      },
+      "label_bounds": {
+        "x": 0.72981771,
+        "y": 0.46582031,
+        "width": 0.06054688,
+        "height": 0.02441406
+      },
+      "hit_regions_px": [
+        {
+          "x": 1121,
+          "y": 477,
+          "width": 93,
+          "height": 25
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.72981771,
+          "y": 0.46582031,
+          "width": 0.06054688,
+          "height": 0.02441406
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1218,
+          "y": 507
+        },
+        {
+          "x": 1180,
+          "y": 356
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.79296875,
+          "y": 0.49511719
+        },
+        {
+          "x": 0.76822917,
+          "y": 0.34765625
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1180,
+        "y": 356
+      },
+      "target_anchor": {
+        "x": 0.76822917,
+        "y": 0.34765625
+      },
+      "target_description": "spring or threaded hardware near plate",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-13",
+      "occurrence_id": "81-p1-13",
+      "callout_type": "part",
+      "mpn": "800018F",
+      "printed_label": "800018F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1145,
+        "y": 519,
+        "width": 109,
+        "height": 23
+      },
+      "label_bounds": {
+        "x": 0.74544271,
+        "y": 0.50683594,
+        "width": 0.07096354,
+        "height": 0.02246094
+      },
+      "hit_regions_px": [
+        {
+          "x": 1145,
+          "y": 519,
+          "width": 109,
+          "height": 23
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.74544271,
+          "y": 0.50683594,
+          "width": 0.07096354,
+          "height": 0.02246094
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1248,
+          "y": 533
+        },
+        {
+          "x": 1255,
+          "y": 533
+        },
+        {
+          "x": 1281,
+          "y": 429
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.8125,
+          "y": 0.52050781
+        },
+        {
+          "x": 0.81705729,
+          "y": 0.52050781
+        },
+        {
+          "x": 0.83398438,
+          "y": 0.41894531
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1281,
+        "y": 429
+      },
+      "target_anchor": {
+        "x": 0.83398438,
+        "y": 0.41894531
+      },
+      "target_description": "main plate",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-14",
+      "occurrence_id": "81-p1-14",
+      "callout_type": "part",
+      "mpn": "800016",
+      "printed_label": "800016",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1212,
+        "y": 554,
+        "width": 94,
+        "height": 18
+      },
+      "label_bounds": {
+        "x": 0.7890625,
+        "y": 0.54101562,
+        "width": 0.06119792,
+        "height": 0.01757812
+      },
+      "hit_regions_px": [
+        {
+          "x": 1212,
+          "y": 554,
+          "width": 94,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7890625,
+          "y": 0.54101562,
+          "width": 0.06119792,
+          "height": 0.01757812
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1304,
+          "y": 564
+        },
+        {
+          "x": 1322,
+          "y": 564
+        },
+        {
+          "x": 1370,
+          "y": 462
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.84895833,
+          "y": 0.55078125
+        },
+        {
+          "x": 0.86067708,
+          "y": 0.55078125
+        },
+        {
+          "x": 0.89192708,
+          "y": 0.45117188
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1370,
+        "y": 462
+      },
+      "target_anchor": {
+        "x": 0.89192708,
+        "y": 0.45117188
+      },
+      "target_description": "right bracket",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-15",
+      "occurrence_id": "81-p1-15",
+      "callout_type": "part",
+      "mpn": "809017",
+      "printed_label": "809017",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1436,
+        "y": 339,
+        "width": 89,
+        "height": 24
+      },
+      "label_bounds": {
+        "x": 0.93489583,
+        "y": 0.33105469,
+        "width": 0.05794271,
+        "height": 0.0234375
+      },
+      "hit_regions_px": [
+        {
+          "x": 1436,
+          "y": 339,
+          "width": 89,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.93489583,
+          "y": 0.33105469,
+          "width": 0.05794271,
+          "height": 0.0234375
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1480,
+          "y": 361
+        },
+        {
+          "x": 1436,
+          "y": 433
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.96354167,
+          "y": 0.35253906
+        },
+        {
+          "x": 0.93489583,
+          "y": 0.42285156
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1436,
+        "y": 433
+      },
+      "target_anchor": {
+        "x": 0.93489583,
+        "y": 0.42285156
+      },
+      "target_description": "right washer",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-16",
+      "occurrence_id": "81-p1-16",
+      "callout_type": "part",
+      "mpn": "809012",
+      "printed_label": "809012",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1357,
+        "y": 563,
+        "width": 91,
+        "height": 25
+      },
+      "label_bounds": {
+        "x": 0.88346354,
+        "y": 0.54980469,
+        "width": 0.05924479,
+        "height": 0.02441406
+      },
+      "hit_regions_px": [
+        {
+          "x": 1357,
+          "y": 563,
+          "width": 91,
+          "height": 25
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.88346354,
+          "y": 0.54980469,
+          "width": 0.05924479,
+          "height": 0.02441406
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1411,
+          "y": 565
+        },
+        {
+          "x": 1440,
+          "y": 494
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.91861979,
+          "y": 0.55175781
+        },
+        {
+          "x": 0.9375,
+          "y": 0.48242188
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1440,
+        "y": 494
+      },
+      "target_anchor": {
+        "x": 0.9375,
+        "y": 0.48242188
+      },
+      "target_description": "right screw",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-17",
+      "occurrence_id": "81-p1-17",
+      "callout_type": "part",
+      "mpn": "809024",
+      "printed_label": "809024",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 954,
+        "y": 537,
+        "width": 96,
+        "height": 18
+      },
+      "label_bounds": {
+        "x": 0.62109375,
+        "y": 0.52441406,
+        "width": 0.0625,
+        "height": 0.01757812
+      },
+      "hit_regions_px": [
+        {
+          "x": 954,
+          "y": 537,
+          "width": 96,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.62109375,
+          "y": 0.52441406,
+          "width": 0.0625,
+          "height": 0.01757812
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 956,
+          "y": 546
+        },
+        {
+          "x": 938,
+          "y": 546
+        },
+        {
+          "x": 886,
+          "y": 498
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.62239583,
+          "y": 0.53320312
+        },
+        {
+          "x": 0.61067708,
+          "y": 0.53320312
+        },
+        {
+          "x": 0.57682292,
+          "y": 0.48632812
+        }
+      ],
+      "target_anchor_px": {
+        "x": 886,
+        "y": 498
+      },
+      "target_anchor": {
+        "x": 0.57682292,
+        "y": 0.48632812
+      },
+      "target_description": "housing set screw",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-18",
+      "occurrence_id": "81-p1-18",
+      "callout_type": "part",
+      "mpn": "810029",
+      "printed_label": "810029",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 807,
+        "y": 529,
+        "width": 95,
+        "height": 18
+      },
+      "label_bounds": {
+        "x": 0.52539062,
+        "y": 0.51660156,
+        "width": 0.06184896,
+        "height": 0.01757812
+      },
+      "hit_regions_px": [
+        {
+          "x": 807,
+          "y": 529,
+          "width": 95,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.52539062,
+          "y": 0.51660156,
+          "width": 0.06184896,
+          "height": 0.01757812
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 811,
+          "y": 539
+        },
+        {
+          "x": 801,
+          "y": 539
+        },
+        {
+          "x": 764,
+          "y": 473
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.52799479,
+          "y": 0.52636719
+        },
+        {
+          "x": 0.52148438,
+          "y": 0.52636719
+        },
+        {
+          "x": 0.49739583,
+          "y": 0.46191406
+        }
+      ],
+      "target_anchor_px": {
+        "x": 764,
+        "y": 473
+      },
+      "target_anchor": {
+        "x": 0.49739583,
+        "y": 0.46191406
+      },
+      "target_description": "central connector",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-19",
+      "occurrence_id": "81-p1-19",
+      "callout_type": "part",
+      "mpn": "810028",
+      "printed_label": "810028",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 748,
+        "y": 563,
+        "width": 95,
+        "height": 18
+      },
+      "label_bounds": {
+        "x": 0.48697917,
+        "y": 0.54980469,
+        "width": 0.06184896,
+        "height": 0.01757812
+      },
+      "hit_regions_px": [
+        {
+          "x": 748,
+          "y": 563,
+          "width": 95,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.48697917,
+          "y": 0.54980469,
+          "width": 0.06184896,
+          "height": 0.01757812
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 750,
+          "y": 572
+        },
+        {
+          "x": 735,
+          "y": 572
+        },
+        {
+          "x": 723,
+          "y": 489
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.48828125,
+          "y": 0.55859375
+        },
+        {
+          "x": 0.47851562,
+          "y": 0.55859375
+        },
+        {
+          "x": 0.47070312,
+          "y": 0.47753906
+        }
+      ],
+      "target_anchor_px": {
+        "x": 723,
+        "y": 489
+      },
+      "target_anchor": {
+        "x": 0.47070312,
+        "y": 0.47753906
+      },
+      "target_description": "central sleeve",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-20",
+      "occurrence_id": "81-p1-20",
+      "callout_type": "part",
+      "mpn": "609012",
+      "printed_label": "609012",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 619,
+        "y": 584,
+        "width": 87,
+        "height": 25
+      },
+      "label_bounds": {
+        "x": 0.40299479,
+        "y": 0.5703125,
+        "width": 0.05664062,
+        "height": 0.02441406
+      },
+      "hit_regions_px": [
+        {
+          "x": 619,
+          "y": 584,
+          "width": 87,
+          "height": 25
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.40299479,
+          "y": 0.5703125,
+          "width": 0.05664062,
+          "height": 0.02441406
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 678,
+          "y": 587
+        },
+        {
+          "x": 700,
+          "y": 526
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.44140625,
+          "y": 0.57324219
+        },
+        {
+          "x": 0.45572917,
+          "y": 0.51367188
+        }
+      ],
+      "target_anchor_px": {
+        "x": 700,
+        "y": 526
+      },
+      "target_anchor": {
+        "x": 0.45572917,
+        "y": 0.51367188
+      },
+      "target_description": "central nut",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-21",
+      "occurrence_id": "81-p1-21",
+      "callout_type": "part",
+      "mpn": "818154G",
+      "printed_label": "818154G",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 390,
+        "y": 414,
+        "width": 118,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.25390625,
+        "y": 0.40429688,
+        "width": 0.07682292,
+        "height": 0.02050781
+      },
+      "hit_regions_px": [
+        {
+          "x": 390,
+          "y": 414,
+          "width": 118,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.25390625,
+          "y": 0.40429688,
+          "width": 0.07682292,
+          "height": 0.02050781
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 513,
+          "y": 425
+        },
+        {
+          "x": 533,
+          "y": 425
+        },
+        {
+          "x": 560,
+          "y": 512
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.33398438,
+          "y": 0.41503906
+        },
+        {
+          "x": 0.34700521,
+          "y": 0.41503906
+        },
+        {
+          "x": 0.36458333,
+          "y": 0.5
+        }
+      ],
+      "target_anchor_px": {
+        "x": 560,
+        "y": 512
+      },
+      "target_anchor": {
+        "x": 0.36458333,
+        "y": 0.5
+      },
+      "target_description": "yellow tube",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-22",
+      "occurrence_id": "81-p1-22",
+      "callout_type": "part",
+      "mpn": "702031F",
+      "printed_label": "702031F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 219,
+        "y": 529,
+        "width": 106,
+        "height": 18
+      },
+      "label_bounds": {
+        "x": 0.14257812,
+        "y": 0.51660156,
+        "width": 0.06901042,
+        "height": 0.01757812
+      },
+      "hit_regions_px": [
+        {
+          "x": 219,
+          "y": 529,
+          "width": 106,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.14257812,
+          "y": 0.51660156,
+          "width": 0.06901042,
+          "height": 0.01757812
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 324,
+          "y": 538
+        },
+        {
+          "x": 345,
+          "y": 538
+        },
+        {
+          "x": 365,
+          "y": 610
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.2109375,
+          "y": 0.52539062
+        },
+        {
+          "x": 0.22460938,
+          "y": 0.52539062
+        },
+        {
+          "x": 0.23763021,
+          "y": 0.59570312
+        }
+      ],
+      "target_anchor_px": {
+        "x": 365,
+        "y": 610
+      },
+      "target_anchor": {
+        "x": 0.23763021,
+        "y": 0.59570312
+      },
+      "target_description": "spherical component",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-23",
+      "occurrence_id": "81-p1-23",
+      "callout_type": "part",
+      "mpn": "814254",
+      "printed_label": "814254",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 157,
+        "y": 673,
+        "width": 100,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.10221354,
+        "y": 0.65722656,
+        "width": 0.06510417,
+        "height": 0.02050781
+      },
+      "hit_regions_px": [
+        {
+          "x": 157,
+          "y": 673,
+          "width": 100,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.10221354,
+          "y": 0.65722656,
+          "width": 0.06510417,
+          "height": 0.02050781
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 198,
+          "y": 702
+        },
+        {
+          "x": 171,
+          "y": 778
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.12890625,
+          "y": 0.68554688
+        },
+        {
+          "x": 0.11132812,
+          "y": 0.75976562
+        }
+      ],
+      "target_anchor_px": {
+        "x": 171,
+        "y": 778
+      },
+      "target_anchor": {
+        "x": 0.11132812,
+        "y": 0.75976562
+      },
+      "target_description": "slotted connector at lower tube",
+      "text_status": "verified",
+      "mapping_status": "unresolved",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-24",
+      "occurrence_id": "81-p1-24",
+      "callout_type": "part",
+      "mpn": "809025",
+      "printed_label": "809025",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 22,
+        "y": 716,
+        "width": 90,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.01432292,
+        "y": 0.69921875,
+        "width": 0.05859375,
+        "height": 0.01855469
+      },
+      "hit_regions_px": [
+        {
+          "x": 22,
+          "y": 716,
+          "width": 90,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.01432292,
+          "y": 0.69921875,
+          "width": 0.05859375,
+          "height": 0.01855469
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 60,
+          "y": 743
+        },
+        {
+          "x": 80,
+          "y": 820
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.0390625,
+          "y": 0.72558594
+        },
+        {
+          "x": 0.05208333,
+          "y": 0.80078125
+        }
+      ],
+      "target_anchor_px": {
+        "x": 80,
+        "y": 820
+      },
+      "target_anchor": {
+        "x": 0.05208333,
+        "y": 0.80078125
+      },
+      "target_description": "lower pin",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-25",
+      "occurrence_id": "81-p1-25",
+      "callout_type": "part",
+      "mpn": "809011",
+      "printed_label": "809011",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 543,
+        "y": 774,
+        "width": 90,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.35351562,
+        "y": 0.75585938,
+        "width": 0.05859375,
+        "height": 0.01855469
+      },
+      "hit_regions_px": [
+        {
+          "x": 543,
+          "y": 774,
+          "width": 90,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.35351562,
+          "y": 0.75585938,
+          "width": 0.05859375,
+          "height": 0.01855469
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 537,
+          "y": 783
+        },
+        {
+          "x": 515,
+          "y": 783
+        },
+        {
+          "x": 491,
+          "y": 748
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.34960938,
+          "y": 0.76464844
+        },
+        {
+          "x": 0.33528646,
+          "y": 0.76464844
+        },
+        {
+          "x": 0.31966146,
+          "y": 0.73046875
+        }
+      ],
+      "target_anchor_px": {
+        "x": 491,
+        "y": 748
+      },
+      "target_anchor": {
+        "x": 0.31966146,
+        "y": 0.73046875
+      },
+      "target_description": "thumb screw",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-26",
+      "occurrence_id": "81-p1-26",
+      "callout_type": "part",
+      "mpn": "809024",
+      "printed_label": "809024",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 323,
+        "y": 836,
+        "width": 93,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.21028646,
+        "y": 0.81640625,
+        "width": 0.06054688,
+        "height": 0.01855469
+      },
+      "hit_regions_px": [
+        {
+          "x": 323,
+          "y": 836,
+          "width": 93,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.21028646,
+          "y": 0.81640625,
+          "width": 0.06054688,
+          "height": 0.01855469
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 315,
+          "y": 845
+        },
+        {
+          "x": 258,
+          "y": 845
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.20507812,
+          "y": 0.82519531
+        },
+        {
+          "x": 0.16796875,
+          "y": 0.82519531
+        }
+      ],
+      "target_anchor_px": {
+        "x": 258,
+        "y": 845
+      },
+      "target_anchor": {
+        "x": 0.16796875,
+        "y": 0.82519531
+      },
+      "target_description": "lower set screw",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8154TT-27",
+      "occurrence_id": "81-p1-27",
+      "callout_type": "part",
+      "mpn": "804003F",
+      "printed_label": "804003F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 268,
+        "y": 967,
+        "width": 114,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.17447917,
+        "y": 0.94433594,
+        "width": 0.07421875,
+        "height": 0.01855469
+      },
+      "hit_regions_px": [
+        {
+          "x": 268,
+          "y": 967,
+          "width": 114,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.17447917,
+          "y": 0.94433594,
+          "width": 0.07421875,
+          "height": 0.01855469
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 270,
+          "y": 977
+        },
+        {
+          "x": 244,
+          "y": 977
+        },
+        {
+          "x": 213,
+          "y": 923
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.17578125,
+          "y": 0.95410156
+        },
+        {
+          "x": 0.15885417,
+          "y": 0.95410156
+        },
+        {
+          "x": 0.13867188,
+          "y": 0.90136719
+        }
+      ],
+      "target_anchor_px": {
+        "x": 213,
+        "y": 923
+      },
+      "target_anchor": {
+        "x": 0.13867188,
+        "y": 0.90136719
+      },
+      "target_description": "lower clamp",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    }
+  ]
+}

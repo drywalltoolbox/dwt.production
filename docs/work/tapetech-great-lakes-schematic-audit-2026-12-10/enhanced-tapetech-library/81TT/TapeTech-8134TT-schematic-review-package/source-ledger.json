@@ -1,0 +1,511 @@
+{
+  "drawing_id": "81XXTT",
+  "source_file": "tapetech_81tt_source-page-001(2).webp",
+  "source_dimensions": {
+    "width_px": 2048,
+    "height_px": 1582
+  },
+  "model_or_tool": "8134TT",
+  "revision": "E",
+  "callouts": [
+    {
+      "occurrence_id": "81-p1-01",
+      "printed_text": "800021F",
+      "part_identifier": "800021F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7088068181818182,
+        0.1858325666973321
+      ],
+      "leader_tip_xy": [
+        0.6995738636363636,
+        0.2014719411223551
+      ],
+      "target_description": "pin",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-02",
+      "printed_text": "809017",
+      "part_identifier": "809017",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.6690340909090909,
+        0.20791168353265868
+      ],
+      "leader_tip_xy": [
+        0.6640625,
+        0.26770929162833484
+      ],
+      "target_description": "washer adjacent to yellow bracket",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-03",
+      "printed_text": "809012",
+      "part_identifier": "809012",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.6150568181818182,
+        0.22171113155473782
+      ],
+      "leader_tip_xy": [
+        0.6519886363636364,
+        0.25666973321067155
+      ],
+      "target_description": "upper screw",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-04",
+      "printed_text": "059012",
+      "part_identifier": "059012",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7436079545454546,
+        0.21159153633854647
+      ],
+      "leader_tip_xy": [
+        0.7166193181818182,
+        0.28058877644894203
+      ],
+      "target_description": "screw at plate",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-05",
+      "printed_text": "800008",
+      "part_identifier": "800008",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.6875,
+        0.24747010119595217
+      ],
+      "leader_tip_xy": [
+        0.6789772727272727,
+        0.2704691812327507
+      ],
+      "target_description": "yellow bracket",
+      "verification_status": "conflict",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-06",
+      "printed_text": "059143",
+      "part_identifier": "059143",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.6356534090909091,
+        0.2750689972401104
+      ],
+      "leader_tip_xy": [
+        0.6676136363636364,
+        0.30818767249310025
+      ],
+      "target_description": "small pin at yellow bracket",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-07",
+      "printed_text": "808015F",
+      "part_identifier": "808015F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.5965909090909091,
+        0.2888684452621895
+      ],
+      "leader_tip_xy": [
+        0.6278409090909091,
+        0.34406623735050595
+      ],
+      "target_description": "upper housing rail",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-08",
+      "printed_text": "059217",
+      "part_identifier": "059217",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.46732954545454547,
+        0.34314627414903404
+      ],
+      "leader_tip_xy": [
+        0.4971590909090909,
+        0.40018399264029436
+      ],
+      "target_description": "small central screw",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-09",
+      "printed_text": "810027",
+      "part_identifier": "810027",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.5198863636363636,
+        0.33210671573137074
+      ],
+      "leader_tip_xy": [
+        0.5582386363636364,
+        0.39650413983440663
+      ],
+      "target_description": "central rod",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-10",
+      "printed_text": "059260",
+      "part_identifier": "059260",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7194602272727273,
+        0.4029438822447102
+      ],
+      "leader_tip_xy": [
+        0.7137784090909091,
+        0.32106715731370744
+      ],
+      "target_description": "hardware near plate joint",
+      "verification_status": "conflict",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-11",
+      "printed_text": "801009",
+      "part_identifier": "801009",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.6257102272727273,
+        0.41950321987120515
+      ],
+      "leader_tip_xy": [
+        0.6534090909090909,
+        0.3983440662373505
+      ],
+      "target_description": "housing assembly",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-12",
+      "printed_text": "809004",
+      "part_identifier": "809004",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7350852272727273,
+        0.43698252069917204
+      ],
+      "leader_tip_xy": [
+        0.7244318181818182,
+        0.33946642134314625
+      ],
+      "target_description": "spring or threaded hardware near plate",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-13",
+      "printed_text": "800018F",
+      "part_identifier": "800018F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7599431818181818,
+        0.46458141674333026
+      ],
+      "leader_tip_xy": [
+        0.7798295454545454,
+        0.3891444342226311
+      ],
+      "target_description": "main plate",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-14",
+      "printed_text": "800016",
+      "part_identifier": "800016",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7883522727272727,
+        0.4765409383624655
+      ],
+      "leader_tip_xy": [
+        0.8267045454545454,
+        0.41214351425942963
+      ],
+      "target_description": "right bracket",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-15",
+      "printed_text": "809017",
+      "part_identifier": "809017",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.8799715909090909,
+        0.35418583256669733
+      ],
+      "leader_tip_xy": [
+        0.8529829545454546,
+        0.39742410303587855
+      ],
+      "target_description": "right washer",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-16",
+      "printed_text": "809012",
+      "part_identifier": "809012",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.8544034090909091,
+        0.48942042318307266
+      ],
+      "leader_tip_xy": [
+        0.8686079545454546,
+        0.44250229990800366
+      ],
+      "target_description": "right screw",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-17",
+      "printed_text": "809024",
+      "part_identifier": "809024",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.6115056818181818,
+        0.46918123275068996
+      ],
+      "leader_tip_xy": [
+        0.5752840909090909,
+        0.43790248390064396
+      ],
+      "target_description": "housing set screw",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-18",
+      "printed_text": "810029",
+      "part_identifier": "810029",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.5390625,
+        0.47746090156393745
+      ],
+      "leader_tip_xy": [
+        0.5099431818181818,
+        0.42318307267709293
+      ],
+      "target_description": "central connector",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-19",
+      "printed_text": "810028",
+      "part_identifier": "810028",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.5028409090909091,
+        0.49126034958601655
+      ],
+      "leader_tip_xy": [
+        0.4865056818181818,
+        0.43698252069917204
+      ],
+      "target_description": "central sleeve",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-20",
+      "printed_text": "609012",
+      "part_identifier": "609012",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.484375,
+        0.5114995400183993
+      ],
+      "leader_tip_xy": [
+        0.4836647727272727,
+        0.46274149034038636
+      ],
+      "target_description": "central nut",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-21",
+      "printed_text": "818134G",
+      "part_identifier": "818134G",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.3693181818181818,
+        0.40662373505059796
+      ],
+      "leader_tip_xy": [
+        0.390625,
+        0.46826126954921804
+      ],
+      "target_description": "yellow tube",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-22",
+      "printed_text": "702031F",
+      "part_identifier": "702031F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.2734375,
+        0.47838086476540936
+      ],
+      "leader_tip_xy": [
+        0.2897727272727273,
+        0.5418583256669733
+      ],
+      "target_description": "spherical component",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-23",
+      "printed_text": "814234",
+      "part_identifier": "814234",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.19957386363636365,
+        0.5924563017479301
+      ],
+      "leader_tip_xy": [
+        0.2109375,
+        0.6586936522539099
+      ],
+      "target_description": "slotted connector at lower tube",
+      "verification_status": "conflict",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-24",
+      "printed_text": "809025",
+      "part_identifier": "809025",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.11576704545454546,
+        0.6117755289788408
+      ],
+      "leader_tip_xy": [
+        0.13707386363636365,
+        0.7019319227230911
+      ],
+      "target_description": "lower pin",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-25",
+      "printed_text": "809011",
+      "part_identifier": "809011",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.38139204545454547,
+        0.6596136154553818
+      ],
+      "leader_tip_xy": [
+        0.35014204545454547,
+        0.6366145354185833
+      ],
+      "target_description": "thumb screw",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-26",
+      "printed_text": "809024",
+      "part_identifier": "809024",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.296875,
+        0.7148114075436982
+      ],
+      "leader_tip_xy": [
+        0.22017045454545456,
+        0.7102115915363385
+      ],
+      "target_description": "lower set screw",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    },
+    {
+      "occurrence_id": "81-p1-27",
+      "printed_text": "804003F",
+      "part_identifier": "804003F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.22514204545454544,
+        0.8049678012879485
+      ],
+      "leader_tip_xy": [
+        0.20454545454545456,
+        0.7598896044158233
+      ],
+      "target_description": "lower clamp",
+      "verification_status": "unresolved",
+      "source_read_status": "clear",
+      "independent_confirmation": null
+    }
+  ],
+  "notes": [
+    {
+      "printed_text": "Use the appropriate tube and connector for the tool desired.",
+      "verification_status": "verified"
+    }
+  ],
+  "verification_summary": {
+    "source_occurrence_count": 27,
+    "ledger_occurrence_count": 27,
+    "verified_count": 0,
+    "unresolved_count": 24,
+    "conflict_count": 3
+  }
+}

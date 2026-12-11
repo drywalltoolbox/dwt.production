@@ -1,0 +1,26 @@
+{
+  "status": "review_draft",
+  "image_sha256": "c75ab19512a6570a8a3eedcb2f0ab943f771ff88d140ca486f8e34ef4b49220c",
+  "occurrence_count": 27,
+  "unique_mpn_count": 24,
+  "label_overlap_pairs": [],
+  "known_discrepancies": {
+    "8134TT-05": "Printed leader targets screw instead of yellow bracket.",
+    "8134TT-10": "Printed leader targets housing joint rather than loose hardware near plate; verify exact feature.",
+    "8134TT-23": "Printed leader targets lower clamp housing; manufacturer leader targets slotted connector."
+  },
+  "limitations": [
+    "Coordinates are manually traced estimates, with label boxes refined from image pixels; not independently verified.",
+    "Source page 2 not supplied.",
+    "Geometry and all other leader endpoints require independent review.",
+    "Browser interaction not tested.",
+    "No catalog linkage."
+  ],
+  "source_note": "Use the appropriate tube and connector for the tool desired.",
+  "structural_checks": {
+    "unique_ids": true,
+    "bounds": true,
+    "image_hash": true,
+    "overlap_count": 0
+  }
+}

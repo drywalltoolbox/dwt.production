@@ -108,7 +108,10 @@ function dtb_seo_output_head_tags(): void {
 		echo '<meta name="description" content="' . esc_attr( $description ) . '" />' . "\n";
 	}
 
-	$canonical_url = '' !== $canonical ? $canonical : get_permalink( $post_id );
+	$slug = sanitize_title( (string) get_post_field( 'post_name', $post_id ) );
+	$canonical_url = '' !== $canonical
+		? $canonical
+		: ( '' !== $slug ? home_url( '/products/' . rawurlencode( $slug ) ) : '' );
 	if ( $canonical_url ) {
 		echo '<link rel="canonical" href="' . esc_url( $canonical_url ) . '" />' . "\n";
 	}

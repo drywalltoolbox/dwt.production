@@ -730,6 +730,12 @@ final class DTB_StorefrontRouteRenderer {
 			$content .= '<nav aria-label="Breadcrumb"><ol><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/parts' ) ) . '">Replacement Parts</a></li><li aria-current="page">' . esc_html( $term->name . ' Replacement Parts' ) . '</li></ol></nav>';
 		}
 		$content .= '<h1>' . esc_html( $heading ) . '</h1><p>' . esc_html( $description ) . '</p><p><a href="' . esc_url( home_url( $browse_url ) ) . '">' . esc_html( $browse_label ) . '</a></p>';
+		if ( $is_product_brand && ! $parts ) {
+			$brand_category_links = self::brand_category_links( $term, $path );
+			if ( '' !== $brand_category_links ) {
+				$content .= $brand_category_links;
+			}
+		}
 		if ( ( $is_product_cat || $is_product_brand ) && ! empty( $products ) ) {
 			$section_heading = $parts ? 'Replacement parts from ' . $term->name : ( $is_product_cat ? 'Products in ' . $term->name : 'Products from ' . $term->name );
 			$content        .= '<section aria-labelledby="dtb-taxonomy-products-heading"><h2 id="dtb-taxonomy-products-heading">' . esc_html( $section_heading ) . '</h2><ul>';
@@ -768,6 +774,85 @@ final class DTB_StorefrontRouteRenderer {
 		$noindex = $parts || isset( $_GET['page'] ) || isset( $_GET['per_page'] ) || ( $parts && self::has_noncanonical_catalog_query( $path ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- public, read-only catalog filters and pagination.
 		$schema = $noindex ? null : self::build_taxonomy_schema( $taxonomy, $term, $path, $products, $description, $is_product_cat, $is_product_brand, $parts );
 		self::render_route_document( $title, $description, $canonical, $content, $method, $noindex, '', $schema );
+	}
+
+	/**
+	 * Render canonical category links that contain at least one product for
+	 * this brand. Each existence check is a bounded WooCommerce taxonomy query.
+	 */
+	private static function brand_category_links( WP_Term $brand, string $path ): string {
+		if ( ! class_exists( 'DTB_CatalogNavigationService' ) || ! class_exists( 'DTB_CatalogProductRepository' ) ) {
+			return '';
+		}
+
+		$brand_slug = sanitize_title( (string) basename( untrailingslashit( $path ) ) );
+		if ( '' === $brand_slug && class_exists( 'DTB_BrandNormalizer' ) ) {
+			$normalized = DTB_BrandNormalizer::normalize( (string) $brand->name );
+			$brand_slug = sanitize_title( (string) ( $normalized['slug'] ?? '' ) );
+		}
+		if ( '' === $brand_slug ) {
+			return '';
+		}
+
+		$links = [];
+		foreach ( DTB_CatalogNavigationService::get_groups() as $group ) {
+			$category_slug = sanitize_title( (string) ( $group['slug'] ?? '' ) );
+			$label         = sanitize_text_field( (string) ( $group['label'] ?? '' ) );
+			if ( '' === $category_slug || '' === $label ) {
+				continue;
+			}
+			$category_term = get_term_by( 'slug', $category_slug, 'product_cat' );
+			if ( ! $category_term instanceof WP_Term || is_wp_error( $category_term ) ) {
+				continue;
+			}
+
+			try {
+				$matching_products = get_posts( [
+					'post_type'              => 'product',
+					'post_status'            => 'publish',
+					'posts_per_page'         => 1,
+					'fields'                 => 'ids',
+					'no_found_rows'          => true,
+					'ignore_sticky_posts'    => true,
+					'tax_query'              => [
+						'relation' => 'AND',
+						[
+							'taxonomy'         => (string) $brand->taxonomy,
+							'field'            => 'term_id',
+							'terms'            => [ (int) $brand->term_id ],
+							'include_children' => false,
+						],
+						[
+							'taxonomy'         => 'product_cat',
+							'field'            => 'term_id',
+							'terms'            => [ (int) $category_term->term_id ],
+							'include_children' => true,
+						],
+					],
+				] );
+			} catch ( Throwable $error ) {
+				if ( class_exists( 'DTB_Logger' ) ) {
+					DTB_Logger::warning( 'Brand category link lookup failed.', [
+						'brand'     => $brand_slug,
+						'category'  => $category_slug,
+						'exception' => get_class( $error ),
+					] );
+				}
+				continue;
+			}
+			if ( ! is_array( $matching_products ) || [] === $matching_products ) {
+				continue;
+			}
+
+			$url = add_query_arg( 'brand', $brand_slug, home_url( '/category/' . rawurlencode( $category_slug ) ) );
+			$links[] = '<li><a href="' . esc_url( $url ) . '">' . esc_html( $label ) . '</a></li>';
+		}
+
+		if ( [] === $links ) {
+			return '';
+		}
+
+		return '<nav aria-label="' . esc_attr( $brand->name . ' product categories' ) . '"><ul>' . implode( '', $links ) . '</ul></nav>';
 	}
 
 	/** Build CollectionPage, visible-item ListItem, and breadcrumb data from the rendered taxonomy page. */
