@@ -983,30 +983,18 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
           <ProductsBrandSelector
             brands={brandFacets}
             loading={facetsLoading}
-            onSelectBrand={(brand) => navigate(`/products/brands/${brand.slug || brandToSlug(brand.label)}`)}
           />
         ) : showCategoryLanding ? (
           <ProductsCategorySelector
             logoOnlyHeader={!isPartsBrandSelectorRoute}
             partsSelector={isPartsBrandSelectorRoute}
             brand={selectedBrandFacet?.label || selectedBrand}
+            brandSlug={selectedBrandFacet?.slug || brandToSlug(selectedBrand)}
             brandLogo={isPartsBrandSelectorRoute ? null : (selectedBrandFacet?.logo || getBrandLogo(selectedBrand))}
             categories={brandCategoryCards}
             loading={facetsLoading}
             onBack={resetToBrandList}
             allProductsLabel={isPartsPage ? 'All Parts' : 'All Products'}
-            onSelectCategory={(cat) => {
-              const selectedBrandPath = selectedBrandFacet?.slug || brandToSlug(selectedBrand);
-              if (cat.isAllProducts) {
-                navigate(isPartsPage
-                  ? `/parts/brands/${encodeURIComponent(selectedBrandPath)}?all=1`
-                  : `/products/brands/${selectedBrandPath}/categories/all-products`);
-                return;
-              }
-              navigate(isPartsPage
-                ? `/parts/brands/${encodeURIComponent(selectedBrandPath)}/categories/${encodeURIComponent(cat.slug || cat.key)}`
-                : buildCategoryPageUrl(cat.slug, selectedBrandPath));
-            }}
           />
         ) : (
           <>

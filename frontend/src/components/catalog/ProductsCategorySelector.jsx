@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { brandToSlug } from '../../utils/catalogUrlState.js';
 import { resolveCategoryThumbnail } from '../../utils/categoryThumbnailImages.js';
 import { MediaSelectorCard, SelectorGrid } from '../selectors/SelectorCards.jsx';
+import { buildCategoryPageUrl } from '../../utils/catalogFacets.js';
 import './products-selector.css';
 
 const ALL_PRODUCTS_CATEGORY = {
@@ -222,7 +223,7 @@ function AllProductsSlideshow({ images }) {
   );
 }
 
-function ProductCategoryCard({ brand, category, index, onSelectCategory, allProductsImages = [] }) {
+function ProductCategoryCard({ brand, brandSlug, category, index, partsSelector = false, schematicSelector = false, onSelectCategory, allProductsImages = [] }) {
   const isAllProducts = Boolean(category?.isAllProducts);
   const resolvedImage = isAllProducts ? '' : (category?.preview?.url || resolveCategoryImage(brand, category));
   const [failedImage, setFailedImage] = useState({ key: '', src: '' });
@@ -231,6 +232,12 @@ function ProductCategoryCard({ brand, category, index, onSelectCategory, allProd
   const cardImage = failedImage.key === imageKey && failedImage.src === previewImage.src ? '' : previewImage.src;
   const hasSlideshow = isAllProducts && allProductsImages.length > 0;
   const slideshowKey = `${brandToSlug(brand)}:${allProductsImages.join('|')}`;
+  const brandPath = brandSlug || brandToSlug(brand);
+  const to = schematicSelector ? undefined : isAllProducts
+    ? (partsSelector ? `/parts/brands/${encodeURIComponent(brandPath)}?all=1` : `/products/brands/${brandPath}/categories/all-products`)
+    : (partsSelector
+      ? `/parts/brands/${encodeURIComponent(brandPath)}/categories/${encodeURIComponent(category.slug || category.key)}`
+      : buildCategoryPageUrl(category.slug, brandPath));
 
   let media;
   if (hasSlideshow) {
@@ -256,17 +263,19 @@ function ProductCategoryCard({ brand, category, index, onSelectCategory, allProd
   return (
     <MediaSelectorCard
       title={category.name}
+      to={to}
       badge={getSelectorOptionBadge(category)}
       media={media}
       className={isAllProducts ? 'dtb-selector-card--all-products' : ''}
       showChevron={false}
-      onClick={() => onSelectCategory(category)}
+      onClick={schematicSelector ? () => onSelectCategory?.(category) : undefined}
     />
   );
 }
 
 export default function ProductsCategorySelector({
   brand,
+  brandSlug,
   brandLogo,
   categories,
   onSelectCategory,
@@ -328,8 +337,11 @@ export default function ProductsCategorySelector({
           <ProductCategoryCard
             key={category.key || category.slug || category.name}
             brand={brand}
+            brandSlug={brandSlug}
             category={category}
             index={index}
+            partsSelector={partsSelector}
+            schematicSelector={schematicSelector}
             onSelectCategory={onSelectCategory}
             allProductsImages={category.isAllProducts ? allProductsImages : []}
           />

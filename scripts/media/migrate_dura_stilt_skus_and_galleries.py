@@ -160,7 +160,7 @@ def main() -> None:
                     "Meta: _dtb_seo_title": "Dura-Stilts Dura-III 38–64 in. | Extra-Tall Drywall Stilts",
                     "Meta: _dtb_seo_description": "Dura-III Adjustable 38–64 in. stilts for specialized extra-tall drywall, painting, and high-ceiling work.",
                     "Meta: _dtb_seo_focus_kw": "Dura-III 38-64 drywall stilts",
-                    "Meta: _dtb_seo_canonical": "/product/dura-stilts-dura-iii-adjustable-38-64/",
+                    "Meta: _dtb_seo_canonical": "/products/dura-stilts-dura-iii-adjustable-38-64/",
                 }
             )
         for column, value_to_set in updates.items():

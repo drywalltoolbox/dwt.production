@@ -381,7 +381,7 @@ function AppShell({ cartOpen, toggleCart, closeCart }) {
     const root = document.documentElement;
     root.dataset.dtbAiCartOpen = String(cartOpen);
     root.dataset.dtbAiCheckout = String(minimalChrome);
-    root.dataset.dtbAiProduct = String(/^\/product(?:s)?\//.test(location.pathname));
+    root.dataset.dtbAiProduct = String(/^\/products\//.test(location.pathname));
     return () => {
       delete root.dataset.dtbAiCartOpen;
       delete root.dataset.dtbAiCheckout;

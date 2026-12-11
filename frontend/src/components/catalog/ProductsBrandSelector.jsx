@@ -3,6 +3,7 @@ import InteriorPageHero from '../shared/InteriorPageHero.jsx';
 import { dedupeCatalogBrandEntries } from '../../utils/catalogFacets.js';
 import { resolveProductBrandLogo } from '../../utils/brandLogoAssets.js';
 import { resolveFeaturedBrandPresentation } from '../../utils/brandSelectorPresentation.js';
+import { brandToSlug } from '../../utils/catalogUrlState.js';
 import { BrandSelectorCard, SelectorGrid } from '../selectors/SelectorCards.jsx';
 import './products-selector.css';
 
@@ -22,7 +23,7 @@ function normalizeBrandList(brands = [], { includeSchematicOnly = false } = {}) 
   });
 }
 
-export default function ProductsBrandSelector({ brands, onSelectBrand, showHero = true, includeSchematicOnly = false, loading = false }) {
+export default function ProductsBrandSelector({ brands, showHero = true, includeSchematicOnly = false, loading = false }) {
   const sortedBrands = useMemo(
     () => normalizeBrandList(brands, { includeSchematicOnly }),
     [brands, includeSchematicOnly],
@@ -50,13 +51,13 @@ export default function ProductsBrandSelector({ brands, onSelectBrand, showHero 
             <BrandSelectorCard
               key={brand.slug || brand.key || label}
               name={label}
+              to={`/products/brands/${brand.slug || brandToSlug(label)}`}
               logo={brand.logo}
               className={brand.selectorClassName}
               style={brand.selectorStyle}
               logoStyle={brand.selectorLogoStyle}
               logoWidth={brand.selectorLogoWidth}
               logoHeight={brand.selectorLogoHeight}
-              onClick={() => onSelectBrand(brand)}
             />
           );
         })}

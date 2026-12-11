@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { Check, ChevronDown, Eye } from 'lucide-react';
 import { createPortal } from 'react-dom';
 import ProductCardImage from '../product/ProductCardImage';
@@ -283,9 +283,11 @@ export default function StorefrontProductTile({ product, cardProduct, onOpenModa
   return (
     <article className={`dtb-product-card dtb-product-card--${variant} storefront-motion-card${isVariable ? ' dtb-product-card--variable' : ''}${overlayActive ? ' dtb-product-card--hover-open' : ''}`} style={{ '--dtb-card-delay': `${Math.min(index, 8) * 30}ms` }} onPointerEnter={handlePointerEnter} onPointerLeave={handleMouseLeave} onClick={openModalFromMobileCard}>
       <div className="dtb-product-card__image">
-        <div ref={imageButtonRef} role="button" tabIndex={0} className="dtb-product-card__image-hit" onFocus={warmProductRoute} onPointerEnter={handlePointerIntent} onClick={handleImageClick} onKeyDown={(e) => { if (e.target !== e.currentTarget) return; if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); handleImageClick(e); } }} aria-label={isMobile ? `Quick view ${name}` : `View ${name}`}>
+        {productUrl ? <Link ref={imageButtonRef} to={productUrl} className="dtb-product-card__image-hit" onFocus={warmProductRoute} onPointerEnter={handlePointerIntent} aria-label={`View ${name}`}>
           <ProductCardImage product={displayProduct} src={image} srcSet={imageSrcset} sizes={variant === 'rail' ? '(max-width: 767px) min(80vw, 290px), 240px' : variant === 'list' ? '(max-width: 767px) 32vw, 240px' : '(max-width: 767px) 50vw, (max-width: 1024px) 33vw, 240px'} alt={name} className="dtb-product-card__img" padding="0" fit="contain" mobileFit={isMobile && variant !== 'list'} eager={false} />
-        </div>
+        </Link> : <div className="dtb-product-card__image-hit">
+          <ProductCardImage product={displayProduct} src={image} srcSet={imageSrcset} sizes={variant === 'rail' ? '(max-width: 767px) min(80vw, 290px), 240px' : variant === 'list' ? '(max-width: 767px) 32vw, 240px' : '(max-width: 767px) 50vw, (max-width: 1024px) 33vw, 240px'} alt={name} className="dtb-product-card__img" padding="0" fit="contain" mobileFit={isMobile && variant !== 'list'} eager={false} />
+        </div>}
         {secondaryImageRequested && secondaryImage ? (
           <img
             src={secondaryImage}
@@ -334,7 +336,7 @@ export default function StorefrontProductTile({ product, cardProduct, onOpenModa
         )}
       </div>
       <div className="dtb-product-card__meta">
-        <button type="button" onClick={handleTitleClick} className="dtb-product-card__name" onFocus={warmProductRoute} onPointerEnter={handlePointerIntent} data-dtb-card-action="title" aria-label={isMobile ? `Open full page for ${name}` : `View product details for ${name}`}>{name}</button>
+        {productUrl ? <Link to={productUrl} className="dtb-product-card__name" onFocus={warmProductRoute} onPointerEnter={handlePointerIntent} aria-label={`View product details for ${name}`}>{name}</Link> : <span className="dtb-product-card__name">{name}</span>}
         <span className={`dtb-product-card__sku${isVariable ? ' dtb-product-card__sku--options' : sku ? '' : ' dtb-product-card__sku--empty'}`} aria-hidden={!isVariable && !sku ? true : undefined}>
           {isVariable ? 'Multiple options available' : sku ? `SKU: ${sku}` : '\u00a0'}
         </span>

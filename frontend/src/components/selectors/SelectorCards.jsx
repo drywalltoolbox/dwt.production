@@ -68,15 +68,17 @@ export function BrandSelectorCard({
   logo,
   meta,
   onClick,
+  to,
   className = '',
   style,
   logoStyle,
   logoWidth,
   logoHeight,
 }) {
+  const Element = to ? Link : 'button';
   return (
-    <button
-      type="button"
+    <Element
+      {...(to ? { to } : { type: 'button' })}
       className={`dtb-selector-card dtb-selector-card--brand${className ? ` ${className}` : ''}`}
       aria-label={name}
       style={style}
@@ -96,6 +98,6 @@ export function BrandSelectorCard({
       ) : null}
       <span className={`dtb-selector-card__title${logo ? ' dtb-selector-card__title--visually-hidden' : ''}`}>{name}</span>
       {meta ? <span className="dtb-selector-card__brand-meta">{meta}</span> : null}
-    </button>
+    </Element>
   );
 }
