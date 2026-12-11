@@ -59,6 +59,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
   const cameraRef = useRef({ scale: 1, offset: { x: 0, y: 0 } });
 
   const imageBoundsRef = useRef(null);
+  const focusWashRef = useRef(null);
 
   const [scale, setScale] = useState(1);
   const [offset, setOffset] = useState({ x: 0, y: 0 });
@@ -92,6 +93,33 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
 
   const reduceMotion = typeof window !== 'undefined'
     && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+
+  useLayoutEffect(() => {
+    const wash = focusWashRef.current;
+    const imageBounds = imageBoundsRef.current;
+    if (!activePart || !wash || !imageBounds || !imageLoaded) return;
+
+    const selectedHotspots = Array.from(imageBounds.querySelectorAll('.hotspot--selected'));
+    const selectedHotspot = selectedHotspots.find(
+      (hotspot) => hotspot.dataset.hotspotId === String(selectedHotspotId || ''),
+    ) || selectedHotspots[0];
+    if (!selectedHotspot) {
+      wash.classList.remove('has-focus-point');
+      return;
+    }
+
+    const imageRect = imageBounds.getBoundingClientRect();
+    const hotspotRect = selectedHotspot.getBoundingClientRect();
+    if (!imageRect.width || !imageRect.height) return;
+
+    const focusX = ((hotspotRect.left + hotspotRect.width / 2 - imageRect.left) / imageRect.width) * 100;
+    const focusY = ((hotspotRect.top + hotspotRect.height / 2 - imageRect.top) / imageRect.height) * 100;
+    const focusRadius = Math.max(38, Math.min(72, Math.max(selectedHotspot.offsetWidth, selectedHotspot.offsetHeight) / 2 + 12));
+    wash.style.setProperty('--focus-x', `${focusX}%`);
+    wash.style.setProperty('--focus-y', `${focusY}%`);
+    wash.style.setProperty('--focus-radius', `${focusRadius}px`);
+    wash.classList.add('has-focus-point');
+  }, [activePart, activePartRef, imageLoaded, offset, page?.page_id, scale, selectedHotspotId]);
 
   // Reset zoom/pan/load state when the active page changes. Adjusted
   // synchronously during render (not in an effect) so the reset is visible
@@ -467,7 +495,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
   const hotspotDataset = page.hotspot_dataset;
 
   return (
-    <div className="dtb-schematic-diagram-wrap" ref={wrapRef}>
+    <div className={`dtb-schematic-diagram-wrap${activePart ? ' has-active-part' : ''}`} ref={wrapRef}>
       <div
         ref={containerRef}
         className="dtb-schematic-diagram"
@@ -521,6 +549,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
               }}
               imgRef={imgRef}
             />
+            {activePart && <div ref={focusWashRef} className="dtb-schematic-focus-wash" aria-hidden="true" />}
             {imageLoaded && (
               <HotspotLayer
                 hotspotDataset={hotspotDataset}

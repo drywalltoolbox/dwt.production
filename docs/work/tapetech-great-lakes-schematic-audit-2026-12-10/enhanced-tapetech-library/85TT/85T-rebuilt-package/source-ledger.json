@@ -1,0 +1,98 @@
+{
+  "drawing_id": "85T",
+  "source_file": "image(20261211-093812).webp",
+  "source_dimensions": {
+    "width_px": 2048,
+    "height_px": 1325
+  },
+  "model_or_tool": "85T Gooseneck Assembly",
+  "revision": "E",
+  "callouts": [
+    {
+      "occurrence_id": "P01-C001",
+      "printed_text": "856003F",
+      "part_identifier": "856003F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.276988636,
+        0.51701427
+      ],
+      "leader_tip_xy": [
+        0.354403409,
+        0.424807903
+      ],
+      "target_description": "Main tube shaft",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C002",
+      "printed_text": "859016\nX 2",
+      "part_identifier": "859016",
+      "quantity_text": "X 2",
+      "leader_origin_xy": [
+        0.556818182,
+        0.236004391
+      ],
+      "leader_tip_xy": [
+        0.510653409,
+        0.181119649
+      ],
+      "target_description": "Right black cylindrical sleeve; quantity covers both sleeves",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C003",
+      "printed_text": "709034",
+      "part_identifier": "709034",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.496448864,
+        0.349066959
+      ],
+      "leader_tip_xy": [
+        0.434659091,
+        0.495060373
+      ],
+      "target_description": "Black ring",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C004",
+      "printed_text": "861014",
+      "part_identifier": "861014",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.506392045,
+        0.455543359
+      ],
+      "leader_tip_xy": [
+        0.444602273,
+        0.557628979
+      ],
+      "target_description": "White annular component",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    }
+  ],
+  "notes": [
+    {
+      "printed_text": "85T | Gooseneck Assembly | TapeTech | REV. E",
+      "location": "title block",
+      "verification_status": "verified"
+    }
+  ],
+  "verification_summary": {
+    "source_occurrence_count": 4,
+    "ledger_occurrence_count": 4,
+    "verified_count": 0,
+    "unresolved_count": 4,
+    "conflict_count": 0
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-90t",
+    "title": "TapeTech 90T enhanced schematic review package",
+    "description": "Package-derived review source. Use package image and occurrence hotspots as supplied; no production approval or exact product matches are asserted.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "tapetech-90t--page-1.webp",
+          "natural_width": 1672,
+          "natural_height": 941
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "722039B",
+      "display_id": "722039B",
+      "name": "TapeTech part 722039B",
+      "sku": "722039B",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "709034",
+      "display_id": "709034",
+      "name": "TapeTech part 709034",
+      "sku": "709034",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "709043",
+      "display_id": "709043",
+      "name": "TapeTech part 709043",
+      "sku": "709043",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "700042",
+      "display_id": "700042",
+      "name": "TapeTech part 700042",
+      "sku": "700042",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "704040",
+      "display_id": "704040",
+      "name": "TapeTech part 704040",
+      "sku": "704040",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "90T-P01-C001",
+      "part_ref": "722039B",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 531.0,
+        "y_px": 15.0,
+        "width_px": 150.0,
+        "height_px": 47.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 101,
+      "normalized": {
+        "x_pct": 31.758373205741623,
+        "y_pct": 1.5940488841657812,
+        "width_pct": 8.971291866028707,
+        "height_pct": 4.994686503719448
+      },
+      "label": "722039B",
+      "source_occurrence_id": "P01-C001",
+      "printed_label": "722039B",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.31818182,
+          "y": 0.04144527
+        },
+        {
+          "x": 0.30382775,
+          "y": 0.04144527
+        },
+        {
+          "x": 0.26435407,
+          "y": 0.10095643
+        }
+      ],
+      "target_anchor": {
+        "x": 0.26435407,
+        "y": 0.10095643
+      },
+      "target_description": "Upper notched housing flange",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "90T-P01-C002",
+      "part_ref": "709034",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 11.0,
+        "y_px": 224.0,
+        "width_px": 125.0,
+        "height_px": 46.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 102,
+      "normalized": {
+        "x_pct": 0.6578947368421052,
+        "y_pct": 23.804463336875664,
+        "width_pct": 7.476076555023924,
+        "height_pct": 4.888416578108395
+      },
+      "label": "709034",
+      "source_occurrence_id": "P01-C002",
+      "printed_label": "709034",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.0777512,
+          "y": 0.26142402
+        },
+        {
+          "x": 0.09210526,
+          "y": 0.26142402
+        },
+        {
+          "x": 0.10885167,
+          "y": 0.30499469
+        }
+      ],
+      "target_anchor": {
+        "x": 0.10885167,
+        "y": 0.30499469
+      },
+      "target_description": "Detached ring",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "90T-P01-C003",
+      "part_ref": "709043",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 629.0,
+        "y_px": 168.0,
+        "width_px": 127.0,
+        "height_px": 46.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 103,
+      "normalized": {
+        "x_pct": 37.61961722488038,
+        "y_pct": 17.85334750265675,
+        "width_pct": 7.595693779904305,
+        "height_pct": 4.888416578108395
+      },
+      "label": "709043",
+      "source_occurrence_id": "P01-C003",
+      "printed_label": "709043",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.37619617,
+          "y": 0.20297556
+        },
+        {
+          "x": 0.36244019,
+          "y": 0.20297556
+        },
+        {
+          "x": 0.32177033,
+          "y": 0.26992561
+        }
+      ],
+      "target_anchor": {
+        "x": 0.32177033,
+        "y": 0.26992561
+      },
+      "target_description": "Upper cable connecting link",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "90T-P01-C004",
+      "part_ref": "700042",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 996.0,
+        "y_px": 401.0,
+        "width_px": 129.0,
+        "height_px": 46.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 104,
+      "normalized": {
+        "x_pct": 59.569377990430624,
+        "y_pct": 42.61424017003188,
+        "width_pct": 7.715311004784689,
+        "height_pct": 4.888416578108395
+      },
+      "label": "700042",
+      "source_occurrence_id": "P01-C004",
+      "printed_label": "700042",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.59509569,
+          "y": 0.45058448
+        },
+        {
+          "x": 0.58074163,
+          "y": 0.45058448
+        },
+        {
+          "x": 0.54066986,
+          "y": 0.52284803
+        }
+      ],
+      "target_anchor": {
+        "x": 0.54066986,
+        "y": 0.52284803
+      },
+      "target_description": "Long diagonal cable",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "90T-P01-C005",
+      "part_ref": "709043",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1490.0,
+        "y_px": 646.0,
+        "width_px": 129.0,
+        "height_px": 46.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 105,
+      "normalized": {
+        "x_pct": 89.11483253588517,
+        "y_pct": 68.65037194473965,
+        "width_pct": 7.715311004784689,
+        "height_pct": 4.888416578108395
+      },
+      "label": "709043",
+      "source_occurrence_id": "P01-C005",
+      "printed_label": "709043",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.89114833,
+          "y": 0.7109458
+        },
+        {
+          "x": 0.87679426,
+          "y": 0.7109458
+        },
+        {
+          "x": 0.82954545,
+          "y": 0.80021254
+        }
+      ],
+      "target_anchor": {
+        "x": 0.82954545,
+        "y": 0.80021254
+      },
+      "target_description": "Lower cable connecting link",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "90T-P01-C006",
+      "part_ref": "704040",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1118.0,
+        "y_px": 811.0,
+        "width_px": 128.0,
+        "height_px": 47.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 106,
+      "normalized": {
+        "x_pct": 66.86602870813397,
+        "y_pct": 86.18490967056323,
+        "width_pct": 7.655502392344498,
+        "height_pct": 4.994686503719448
+      },
+      "label": "704040",
+      "source_occurrence_id": "P01-C006",
+      "printed_label": "704040",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.74521531,
+          "y": 0.88629118
+        },
+        {
+          "x": 0.75837321,
+          "y": 0.88629118
+        },
+        {
+          "x": 0.80681818,
+          "y": 0.91073326
+        }
+      ],
+      "target_anchor": {
+        "x": 0.80681818,
+        "y": 0.91073326
+      },
+      "target_description": "Lower cylindrical end component",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    }
+  ],
+  "source_package": {
+    "image_sha256": "698649d10560ea67a67e36f31495bd019732480556f96524700c2ec724c8dd0e",
+    "package_hotspots_sha256": "d845caecede574d12f4940f579da481ae7df8671d65fd8ef08a972197918592d",
+    "package_review_status": "review_draft",
+    "hotspot_source_file": "docs/work/tapetech-great-lakes-schematic-audit-2026-12-10/enhanced-tapetech-library/90TT/generated-packages/TapeTech-90T-schematic-review-package/hotspots/hotspots.json"
+  }
+}

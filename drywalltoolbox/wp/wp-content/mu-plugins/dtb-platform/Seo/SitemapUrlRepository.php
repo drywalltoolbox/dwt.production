@@ -294,10 +294,12 @@ final class DTB_SitemapUrlRepository {
 	}
 
 	public static function parts_brand_pages(): int {
-		$urls = self::public_parts_brand_urls();
-		return empty( $urls ) ? 0 : (int) ceil( count( $urls ) / self::PAGE_SIZE );
+		// Parts-brand routes are selector/filter surfaces. The active React route
+		// marks them noindex, so they remain crawlable but are not sitemap URLs.
+		return 0;
 	}
 
+	/** Return parts-brand links for the public Parts navigation, not the sitemap. */
 	/** @return array<int,array{loc:string,label?:string}> */
 	public static function parts_brand_urls( int $page ): array {
 		$urls   = self::public_parts_brand_urls();
@@ -316,7 +318,7 @@ final class DTB_SitemapUrlRepository {
 			return [];
 		}
 		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
-		$cache_key  = 'dtb_parts_brand_sitemap_urls_' . md5( $generation . '|parts-brand-route-v2' );
+		$cache_key  = 'dtb_parts_brand_links_' . md5( $generation . '|parts-brand-links-v3' );
 		$cached     = get_transient( $cache_key );
 		if ( is_array( $cached ) ) {
 			return $cached;

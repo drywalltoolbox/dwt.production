@@ -72,6 +72,8 @@ export default function HelpReplacementPartArticle() {
             <Link className="help-article-sidebar-link" to="/help/guides/automatic-taper-setup">Automatic taper setup, use &amp; care <ArrowRight size={16} aria-hidden="true" /></Link>
             <p>Use the tool model and schematic callout to check the matching part listing.</p>
             <Link className="help-article-sidebar-link" to="/parts">Browse schematics and replacement parts <ArrowRight size={16} aria-hidden="true" /></Link>
+            <p>If the tool needs inspection or repair, review the available service options.</p>
+            <Link className="help-article-sidebar-link" to="/repairs">Explore repair services <ArrowRight size={16} aria-hidden="true" /></Link>
           </aside>
         </div>
         <section className="help-article-next" aria-labelledby="help-part-next-title">

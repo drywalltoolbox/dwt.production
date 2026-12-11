@@ -765,7 +765,7 @@ final class DTB_StorefrontRouteRenderer {
 			}
 		}
 		$content .= '</main>';
-		$noindex = isset( $_GET['page'] ) || isset( $_GET['per_page'] ) || ( $parts && self::has_noncanonical_catalog_query( $path ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- public, read-only catalog filters and pagination.
+		$noindex = $parts || isset( $_GET['page'] ) || isset( $_GET['per_page'] ) || ( $parts && self::has_noncanonical_catalog_query( $path ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- public, read-only catalog filters and pagination.
 		$schema = $noindex ? null : self::build_taxonomy_schema( $taxonomy, $term, $path, $products, $description, $is_product_cat, $is_product_brand, $parts );
 		self::render_route_document( $title, $description, $canonical, $content, $method, $noindex, '', $schema );
 	}

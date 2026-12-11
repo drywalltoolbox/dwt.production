@@ -1,0 +1,346 @@
+{
+  "schema_version": "1.0",
+  "drawing": {
+    "model_or_tool": "85T",
+    "manufacturer": "TapeTech",
+    "drawing_id": "85T",
+    "drawing_title": "Gooseneck Assembly",
+    "revision": "E",
+    "source_page": 1,
+    "removed_context": [
+      "page frame",
+      "title block",
+      "manufacturer logo",
+      "revision panel",
+      "registration marks"
+    ]
+  },
+  "source": {
+    "filename": "image(20261211-093812).webp",
+    "sha256": "1d10abbcf5d1645b4ad17431ec15f3a9f0b7a9a7b5690a1460a3838b23b629a6",
+    "width_px": 2048,
+    "height_px": 1325
+  },
+  "approved_image": {
+    "filename": "85T-enhanced-review-draft.png",
+    "sha256": "75b8b79cc5e6386cdfe4508a59ca00d987a18cab812ade41610a5e75841ee315",
+    "width_px": 1448,
+    "height_px": 1086,
+    "mime_type": "image/png"
+  },
+  "coordinate_system": {
+    "origin": "top-left",
+    "normalized_range": "0-1",
+    "image_binding": "approved_image.sha256"
+  },
+  "approval": {
+    "user_approved_image": true,
+    "technical_status": "review_draft"
+  },
+  "hotspots": [
+    {
+      "id": "85T-P01-C001",
+      "occurrence_id": "P01-C001",
+      "callout_type": "part",
+      "mpn": "856003F",
+      "printed_label": "856003F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 235,
+        "y": 528,
+        "width": 153,
+        "height": 29
+      },
+      "label_bounds": {
+        "x": 0.162292818,
+        "y": 0.486187845,
+        "width": 0.105662983,
+        "height": 0.026703499
+      },
+      "hit_regions_px": [
+        {
+          "x": 232,
+          "y": 525,
+          "width": 159,
+          "height": 35
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.160220994,
+          "y": 0.483425414,
+          "width": 0.10980663,
+          "height": 0.032228361
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 395,
+          "y": 544
+        },
+        {
+          "x": 425,
+          "y": 544
+        },
+        {
+          "x": 526,
+          "y": 426
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.272790055,
+          "y": 0.50092081
+        },
+        {
+          "x": 0.293508287,
+          "y": 0.50092081
+        },
+        {
+          "x": 0.363259669,
+          "y": 0.392265193
+        }
+      ],
+      "target_anchor_px": {
+        "x": 526,
+        "y": 426
+      },
+      "target_anchor": {
+        "x": 0.363259669,
+        "y": 0.392265193
+      },
+      "target_description": "Main tube shaft",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "85T-P01-C002",
+      "occurrence_id": "P01-C002",
+      "callout_type": "part",
+      "mpn": "859016",
+      "printed_label": "859016\nX 2",
+      "quantity_text": "X 2",
+      "label_bounds_px": {
+        "x": 1025,
+        "y": 150,
+        "width": 132,
+        "height": 68
+      },
+      "label_bounds": {
+        "x": 0.707872928,
+        "y": 0.138121547,
+        "width": 0.091160221,
+        "height": 0.062615101
+      },
+      "hit_regions_px": [
+        {
+          "x": 1022,
+          "y": 147,
+          "width": 138,
+          "height": 74
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.705801105,
+          "y": 0.135359116,
+          "width": 0.095303867,
+          "height": 0.068139963
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1013,
+          "y": 169
+        },
+        {
+          "x": 966,
+          "y": 169
+        },
+        {
+          "x": 898,
+          "y": 101
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.699585635,
+          "y": 0.155616943
+        },
+        {
+          "x": 0.667127072,
+          "y": 0.155616943
+        },
+        {
+          "x": 0.620165746,
+          "y": 0.093001842
+        }
+      ],
+      "target_anchor_px": {
+        "x": 898,
+        "y": 101
+      },
+      "target_anchor": {
+        "x": 0.620165746,
+        "y": 0.093001842
+      },
+      "target_description": "Right black cylindrical sleeve; quantity covers both sleeves",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "85T-P01-C003",
+      "occurrence_id": "P01-C003",
+      "callout_type": "part",
+      "mpn": "709034",
+      "printed_label": "709034",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 889,
+        "y": 305,
+        "width": 132,
+        "height": 29
+      },
+      "label_bounds": {
+        "x": 0.613950276,
+        "y": 0.280847145,
+        "width": 0.091160221,
+        "height": 0.026703499
+      },
+      "hit_regions_px": [
+        {
+          "x": 886,
+          "y": 302,
+          "width": 138,
+          "height": 35
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.611878453,
+          "y": 0.278084715,
+          "width": 0.095303867,
+          "height": 0.032228361
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 881,
+          "y": 319
+        },
+        {
+          "x": 849,
+          "y": 319
+        },
+        {
+          "x": 725,
+          "y": 535
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.608425414,
+          "y": 0.29373849
+        },
+        {
+          "x": 0.586325967,
+          "y": 0.29373849
+        },
+        {
+          "x": 0.500690608,
+          "y": 0.492633517
+        }
+      ],
+      "target_anchor_px": {
+        "x": 725,
+        "y": 535
+      },
+      "target_anchor": {
+        "x": 0.500690608,
+        "y": 0.492633517
+      },
+      "target_description": "Black ring",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "85T-P01-C004",
+      "occurrence_id": "P01-C004",
+      "callout_type": "part",
+      "mpn": "861014",
+      "printed_label": "861014",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 911,
+        "y": 469,
+        "width": 132,
+        "height": 30
+      },
+      "label_bounds": {
+        "x": 0.629143646,
+        "y": 0.431860037,
+        "width": 0.091160221,
+        "height": 0.027624309
+      },
+      "hit_regions_px": [
+        {
+          "x": 908,
+          "y": 466,
+          "width": 138,
+          "height": 36
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.627071823,
+          "y": 0.429097606,
+          "width": 0.095303867,
+          "height": 0.033149171
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 900,
+          "y": 485
+        },
+        {
+          "x": 861,
+          "y": 485
+        },
+        {
+          "x": 751,
+          "y": 613
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.621546961,
+          "y": 0.446593002
+        },
+        {
+          "x": 0.59461326,
+          "y": 0.446593002
+        },
+        {
+          "x": 0.518646409,
+          "y": 0.564456722
+        }
+      ],
+      "target_anchor_px": {
+        "x": 751,
+        "y": 613
+      },
+      "target_anchor": {
+        "x": 0.518646409,
+        "y": 0.564456722
+      },
+      "target_description": "White annular component",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    }
+  ]
+}

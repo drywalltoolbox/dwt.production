@@ -1,0 +1,2359 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-88tte",
+    "title": "TapeTech 88TTE enhanced schematic review package",
+    "description": "Package-derived review source. Use package image and occurrence hotspots as supplied; no production approval or exact product matches are asserted.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "tapetech-88tte--page-1.webp",
+          "natural_width": 1536,
+          "natural_height": 1024
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "889062",
+      "display_id": "889062",
+      "name": "TapeTech part 889062",
+      "sku": "889062",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "191006",
+      "display_id": "191006",
+      "name": "TapeTech part 191006",
+      "sku": "191006",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "191001",
+      "display_id": "191001",
+      "name": "TapeTech part 191001",
+      "sku": "191001",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "219080",
+      "display_id": "219080",
+      "name": "TapeTech part 219080",
+      "sku": "219080",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "059018",
+      "display_id": "059018",
+      "name": "TapeTech part 059018",
+      "sku": "059018",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "191007",
+      "display_id": "191007",
+      "name": "TapeTech part 191007",
+      "sku": "191007",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "880038",
+      "display_id": "880038",
+      "name": "TapeTech part 880038",
+      "sku": "880038",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "889027",
+      "display_id": "889027",
+      "name": "TapeTech part 889027",
+      "sku": "889027",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "880006F",
+      "display_id": "880006F",
+      "name": "TapeTech part 880006F",
+      "sku": "880006F",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "880028",
+      "display_id": "880028",
+      "name": "TapeTech part 880028",
+      "sku": "880028",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "059127",
+      "display_id": "059127",
+      "name": "TapeTech part 059127",
+      "sku": "059127",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "882002",
+      "display_id": "882002",
+      "name": "TapeTech part 882002",
+      "sku": "882002",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "889035",
+      "display_id": "889035",
+      "name": "TapeTech part 889035",
+      "sku": "889035",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "882039",
+      "display_id": "882039",
+      "name": "TapeTech part 882039",
+      "sku": "882039",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "196003",
+      "display_id": "196003",
+      "name": "TapeTech part 196003",
+      "sku": "196003",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "190002",
+      "display_id": "190002",
+      "name": "TapeTech part 190002",
+      "sku": "190002",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "199011",
+      "display_id": "199011",
+      "name": "TapeTech part 199011",
+      "sku": "199011",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "199010",
+      "display_id": "199010",
+      "name": "TapeTech part 199010",
+      "sku": "199010",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "811018",
+      "display_id": "811018",
+      "name": "TapeTech part 811018",
+      "sku": "811018",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "882001G",
+      "display_id": "882001G",
+      "name": "TapeTech part 882001G",
+      "sku": "882001G",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "880042",
+      "display_id": "880042",
+      "name": "TapeTech part 880042",
+      "sku": "880042",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "190034",
+      "display_id": "190034",
+      "name": "TapeTech part 190034",
+      "sku": "190034",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "819038",
+      "display_id": "819038",
+      "name": "TapeTech part 819038",
+      "sku": "819038",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "889055",
+      "display_id": "889055",
+      "name": "TapeTech part 889055",
+      "sku": "889055",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "190036",
+      "display_id": "190036",
+      "name": "TapeTech part 190036",
+      "sku": "190036",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "190033",
+      "display_id": "190033",
+      "name": "TapeTech part 190033",
+      "sku": "190033",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "889016",
+      "display_id": "889016",
+      "name": "TapeTech part 889016",
+      "sku": "889016",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "882016",
+      "display_id": "882016",
+      "name": "TapeTech part 882016",
+      "sku": "882016",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "889015",
+      "display_id": "889015",
+      "name": "TapeTech part 889015",
+      "sku": "889015",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "880004",
+      "display_id": "880004",
+      "name": "TapeTech part 880004",
+      "sku": "880004",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "881005",
+      "display_id": "881005",
+      "name": "TapeTech part 881005",
+      "sku": "881005",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "059037",
+      "display_id": "059037",
+      "name": "TapeTech part 059037",
+      "sku": "059037",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "889057",
+      "display_id": "889057",
+      "name": "TapeTech part 889057",
+      "sku": "889057",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "499023",
+      "display_id": "499023",
+      "name": "TapeTech part 499023",
+      "sku": "499023",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "883014",
+      "display_id": "883014",
+      "name": "TapeTech part 883014",
+      "sku": "883014",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "882013",
+      "display_id": "882013",
+      "name": "TapeTech part 882013",
+      "sku": "882013",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "883011",
+      "display_id": "883011",
+      "name": "TapeTech part 883011",
+      "sku": "883011",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "889017",
+      "display_id": "889017",
+      "name": "TapeTech part 889017",
+      "sku": "889017",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "880053",
+      "display_id": "880053",
+      "name": "TapeTech part 880053",
+      "sku": "880053",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    },
+    {
+      "part_id": "883003",
+      "display_id": "883003",
+      "name": "TapeTech part 883003",
+      "sku": "883003",
+      "quantity": null,
+      "notes": "Part label and occurrence data are preserved in source package; exact product linkage is unresolved unless separately verified."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "88TTE-P01-C001",
+      "part_ref": "889062",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 256.0,
+        "y_px": 90.0,
+        "width_px": 113.0,
+        "height_px": 38.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 101,
+      "normalized": {
+        "x_pct": 16.666666666666664,
+        "y_pct": 8.7890625,
+        "width_pct": 7.356770833333333,
+        "height_pct": 3.7109375
+      },
+      "label": "2X 889062\nLOCTITE 243",
+      "source_occurrence_id": "P01-C001",
+      "printed_label": "2X 889062\nLOCTITE 243",
+      "quantity_text": "2X",
+      "leader_polyline": [
+        {
+          "x": 0.162760417,
+          "y": 0.104492188
+        },
+        {
+          "x": 0.130208333,
+          "y": 0.104492188
+        },
+        {
+          "x": 0.09375,
+          "y": 0.376953125
+        }
+      ],
+      "target_anchor": {
+        "x": 0.09375,
+        "y": 0.376953125
+      },
+      "target_description": "upper screw above black plate",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C002",
+      "part_ref": "191006",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 255.0,
+        "y_px": 155.0,
+        "width_px": 67.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 102,
+      "normalized": {
+        "x_pct": 16.6015625,
+        "y_pct": 15.13671875,
+        "width_pct": 4.361979166666666,
+        "height_pct": 1.7578125
+      },
+      "label": "191006",
+      "source_occurrence_id": "P01-C002",
+      "printed_label": "191006",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.162760417,
+          "y": 0.159179688
+        },
+        {
+          "x": 0.13671875,
+          "y": 0.159179688
+        },
+        {
+          "x": 0.097005208,
+          "y": 0.416992188
+        }
+      ],
+      "target_anchor": {
+        "x": 0.097005208,
+        "y": 0.416992188
+      },
+      "target_description": "black plate",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C003",
+      "part_ref": "191001",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 253.0,
+        "y_px": 181.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 103,
+      "normalized": {
+        "x_pct": 16.471354166666664,
+        "y_pct": 17.67578125,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      },
+      "label": "191001",
+      "source_occurrence_id": "P01-C003",
+      "printed_label": "191001",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.162109375,
+          "y": 0.184570312
+        },
+        {
+          "x": 0.145833333,
+          "y": 0.184570312
+        },
+        {
+          "x": 0.128255208,
+          "y": 0.3515625
+        },
+        {
+          "x": 0.157552083,
+          "y": 0.373046875
+        }
+      ],
+      "target_anchor": {
+        "x": 0.157552083,
+        "y": 0.373046875
+      },
+      "target_description": "small rod bracket",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C004",
+      "part_ref": "219080",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 427.0,
+        "y_px": 155.0,
+        "width_px": 68.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 104,
+      "normalized": {
+        "x_pct": 27.799479166666668,
+        "y_pct": 15.13671875,
+        "width_pct": 4.427083333333334,
+        "height_pct": 1.7578125
+      },
+      "label": "219080",
+      "source_occurrence_id": "P01-C004",
+      "printed_label": "219080",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.274739583,
+          "y": 0.16015625
+        },
+        {
+          "x": 0.23046875,
+          "y": 0.16015625
+        },
+        {
+          "x": 0.157552083,
+          "y": 0.342773438
+        }
+      ],
+      "target_anchor": {
+        "x": 0.157552083,
+        "y": 0.342773438
+      },
+      "target_description": "rod-end screw",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C005",
+      "part_ref": "059018",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 427.0,
+        "y_px": 179.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 105,
+      "normalized": {
+        "x_pct": 27.799479166666668,
+        "y_pct": 17.48046875,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      },
+      "label": "059018",
+      "source_occurrence_id": "P01-C005",
+      "printed_label": "059018",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.275390625,
+          "y": 0.182617188
+        },
+        {
+          "x": 0.247395833,
+          "y": 0.182617188
+        },
+        {
+          "x": 0.182291667,
+          "y": 0.342773438
+        }
+      ],
+      "target_anchor": {
+        "x": 0.182291667,
+        "y": 0.342773438
+      },
+      "target_description": "rod-end nut",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C006",
+      "part_ref": "191007",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 429.0,
+        "y_px": 202.0,
+        "width_px": 65.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 106,
+      "normalized": {
+        "x_pct": 27.9296875,
+        "y_pct": 19.7265625,
+        "width_pct": 4.231770833333334,
+        "height_pct": 1.7578125
+      },
+      "label": "191007",
+      "source_occurrence_id": "P01-C006",
+      "printed_label": "191007",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.275390625,
+          "y": 0.206054688
+        },
+        {
+          "x": 0.261067708,
+          "y": 0.206054688
+        },
+        {
+          "x": 0.23046875,
+          "y": 0.311523438
+        }
+      ],
+      "target_anchor": {
+        "x": 0.23046875,
+        "y": 0.311523438
+      },
+      "target_description": "long upper rod",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C007",
+      "part_ref": "880038",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 727.0,
+        "y_px": 198.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 107,
+      "normalized": {
+        "x_pct": 47.33072916666667,
+        "y_pct": 19.3359375,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      },
+      "label": "880038",
+      "source_occurrence_id": "P01-C007",
+      "printed_label": "880038",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.471354167,
+          "y": 0.201171875
+        },
+        {
+          "x": 0.455729167,
+          "y": 0.201171875
+        },
+        {
+          "x": 0.434895833,
+          "y": 0.296875
+        }
+      ],
+      "target_anchor": {
+        "x": 0.434895833,
+        "y": 0.296875
+      },
+      "target_description": "thin inner rod",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C008",
+      "part_ref": "889027",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 549.0,
+        "y_px": 265.0,
+        "width_px": 67.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 108,
+      "normalized": {
+        "x_pct": 35.7421875,
+        "y_pct": 25.87890625,
+        "width_pct": 4.361979166666666,
+        "height_pct": 1.7578125
+      },
+      "label": "889027",
+      "source_occurrence_id": "P01-C008",
+      "printed_label": "889027",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.354817708,
+          "y": 0.266601562
+        },
+        {
+          "x": 0.340494792,
+          "y": 0.266601562
+        },
+        {
+          "x": 0.311197917,
+          "y": 0.3671875
+        }
+      ],
+      "target_anchor": {
+        "x": 0.311197917,
+        "y": 0.3671875
+      },
+      "target_description": "small blue-end assembly upper feature",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C009",
+      "part_ref": "880006F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 549.0,
+        "y_px": 289.0,
+        "width_px": 78.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 109,
+      "normalized": {
+        "x_pct": 35.7421875,
+        "y_pct": 28.22265625,
+        "width_pct": 5.078125,
+        "height_pct": 1.7578125
+      },
+      "label": "880006F",
+      "source_occurrence_id": "P01-C009",
+      "printed_label": "880006F",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.354817708,
+          "y": 0.2890625
+        },
+        {
+          "x": 0.34375,
+          "y": 0.2890625
+        },
+        {
+          "x": 0.317057292,
+          "y": 0.37109375
+        }
+      ],
+      "target_anchor": {
+        "x": 0.317057292,
+        "y": 0.37109375
+      },
+      "target_description": "small blue-end assembly connection",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C010",
+      "part_ref": "880028",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 358.0,
+        "y_px": 344.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 110,
+      "normalized": {
+        "x_pct": 23.307291666666664,
+        "y_pct": 33.59375,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      },
+      "label": "880028",
+      "source_occurrence_id": "P01-C010",
+      "printed_label": "880028",
+      "quantity_text": null,
+      "leader_polyline": [],
+      "target_anchor": null,
+      "target_description": "loose coil spring",
+      "text_status": "verified",
+      "mapping_status": "unresolved",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C011",
+      "part_ref": "059127",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 326.0,
+        "y_px": 365.0,
+        "width_px": 107.0,
+        "height_px": 34.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 111,
+      "normalized": {
+        "x_pct": 21.223958333333336,
+        "y_pct": 35.64453125,
+        "width_pct": 6.966145833333333,
+        "height_pct": 3.3203125
+      },
+      "label": "2X 059127\nLOCTITE 243",
+      "source_occurrence_id": "P01-C011",
+      "printed_label": "2X 059127\nLOCTITE 243",
+      "quantity_text": "2X",
+      "leader_polyline": [
+        {
+          "x": 0.210286458,
+          "y": 0.36328125
+        },
+        {
+          "x": 0.197265625,
+          "y": 0.36328125
+        },
+        {
+          "x": 0.17578125,
+          "y": 0.400390625
+        }
+      ],
+      "target_anchor": {
+        "x": 0.17578125,
+        "y": 0.400390625
+      },
+      "target_description": "screw near silver bracket",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C012",
+      "part_ref": "882002",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 907.0,
+        "y_px": 323.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 112,
+      "normalized": {
+        "x_pct": 59.049479166666664,
+        "y_pct": 31.54296875,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      },
+      "label": "882002",
+      "source_occurrence_id": "P01-C012",
+      "printed_label": "882002",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.586588542,
+          "y": 0.323242188
+        },
+        {
+          "x": 0.568359375,
+          "y": 0.323242188
+        },
+        {
+          "x": 0.535807292,
+          "y": 0.294921875
+        }
+      ],
+      "target_anchor": {
+        "x": 0.535807292,
+        "y": 0.294921875
+      },
+      "target_description": "silver outer tube",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C013",
+      "part_ref": "889035",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 657.0,
+        "y_px": 399.0,
+        "width_px": 183.0,
+        "height_px": 55.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 113,
+      "normalized": {
+        "x_pct": 42.7734375,
+        "y_pct": 38.96484375,
+        "width_pct": 11.9140625,
+        "height_pct": 5.37109375
+      },
+      "label": "889035 SECURED WITH\n059018 LOCKNUT ON\nINTERIOR OF 882002",
+      "source_occurrence_id": "P01-C013",
+      "printed_label": "889035 SECURED WITH\n059018 LOCKNUT ON\nINTERIOR OF 882002",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.425130208,
+          "y": 0.407226562
+        },
+        {
+          "x": 0.401692708,
+          "y": 0.407226562
+        },
+        {
+          "x": 0.342447917,
+          "y": 0.393554688
+        }
+      ],
+      "target_anchor": {
+        "x": 0.342447917,
+        "y": 0.393554688
+      },
+      "target_description": "upper tube fastener",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C014",
+      "part_ref": "889035",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 543.0,
+        "y_px": 450.0,
+        "width_px": 105.0,
+        "height_px": 35.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 114,
+      "normalized": {
+        "x_pct": 35.3515625,
+        "y_pct": 43.9453125,
+        "width_pct": 6.8359375,
+        "height_pct": 3.41796875
+      },
+      "label": "2X 889035\nLOCTITE 243",
+      "source_occurrence_id": "P01-C014",
+      "printed_label": "2X 889035\nLOCTITE 243",
+      "quantity_text": "2X",
+      "leader_polyline": [
+        {
+          "x": 0.350911458,
+          "y": 0.452148438
+        },
+        {
+          "x": 0.338541667,
+          "y": 0.452148438
+        },
+        {
+          "x": 0.319010417,
+          "y": 0.40625
+        }
+      ],
+      "target_anchor": {
+        "x": 0.319010417,
+        "y": 0.40625
+      },
+      "target_description": "tube-end fasteners",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C015",
+      "part_ref": "882039",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 524.0,
+        "y_px": 492.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 115,
+      "normalized": {
+        "x_pct": 34.11458333333333,
+        "y_pct": 48.046875,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      },
+      "label": "882039",
+      "source_occurrence_id": "P01-C015",
+      "printed_label": "882039",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.338541667,
+          "y": 0.489257812
+        },
+        {
+          "x": 0.326822917,
+          "y": 0.489257812
+        },
+        {
+          "x": 0.315755208,
+          "y": 0.4453125
+        }
+      ],
+      "target_anchor": {
+        "x": 0.315755208,
+        "y": 0.4453125
+      },
+      "target_description": "dark tube insert",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C016",
+      "part_ref": "196003",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 349.0,
+        "y_px": 494.0,
+        "width_px": 67.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 116,
+      "normalized": {
+        "x_pct": 22.721354166666664,
+        "y_pct": 48.2421875,
+        "width_pct": 4.361979166666666,
+        "height_pct": 1.7578125
+      },
+      "label": "196003",
+      "source_occurrence_id": "P01-C016",
+      "printed_label": "196003",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.224609375,
+          "y": 0.491210938
+        },
+        {
+          "x": 0.213541667,
+          "y": 0.491210938
+        },
+        {
+          "x": 0.198567708,
+          "y": 0.443359375
+        }
+      ],
+      "target_anchor": {
+        "x": 0.198567708,
+        "y": 0.443359375
+      },
+      "target_description": "silver bracket housing",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C017",
+      "part_ref": "190002",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 349.0,
+        "y_px": 520.0,
+        "width_px": 67.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 117,
+      "normalized": {
+        "x_pct": 22.721354166666664,
+        "y_pct": 50.78125,
+        "width_pct": 4.361979166666666,
+        "height_pct": 1.7578125
+      },
+      "label": "190002",
+      "source_occurrence_id": "P01-C017",
+      "printed_label": "190002",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.224609375,
+          "y": 0.516601562
+        },
+        {
+          "x": 0.209635417,
+          "y": 0.516601562
+        },
+        {
+          "x": 0.1796875,
+          "y": 0.489257812
+        }
+      ],
+      "target_anchor": {
+        "x": 0.1796875,
+        "y": 0.489257812
+      },
+      "target_description": "small block below bracket",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C018",
+      "part_ref": "199011",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 349.0,
+        "y_px": 546.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 118,
+      "normalized": {
+        "x_pct": 22.721354166666664,
+        "y_pct": 53.3203125,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      },
+      "label": "199011",
+      "source_occurrence_id": "P01-C018",
+      "printed_label": "199011",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.224609375,
+          "y": 0.541015625
+        },
+        {
+          "x": 0.207682292,
+          "y": 0.541015625
+        },
+        {
+          "x": 0.172526042,
+          "y": 0.50390625
+        }
+      ],
+      "target_anchor": {
+        "x": 0.172526042,
+        "y": 0.50390625
+      },
+      "target_description": "lower bracket hardware",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C019",
+      "part_ref": "199010",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 349.0,
+        "y_px": 571.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 119,
+      "normalized": {
+        "x_pct": 22.721354166666664,
+        "y_pct": 55.76171875,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      },
+      "label": "199010",
+      "source_occurrence_id": "P01-C019",
+      "printed_label": "199010",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.224609375,
+          "y": 0.564453125
+        },
+        {
+          "x": 0.203125,
+          "y": 0.564453125
+        },
+        {
+          "x": 0.166015625,
+          "y": 0.506835938
+        }
+      ],
+      "target_anchor": {
+        "x": 0.166015625,
+        "y": 0.506835938
+      },
+      "target_description": "lower screw",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C020",
+      "part_ref": "811018",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 349.0,
+        "y_px": 596.0,
+        "width_px": 67.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 120,
+      "normalized": {
+        "x_pct": 22.721354166666664,
+        "y_pct": 58.203125,
+        "width_pct": 4.361979166666666,
+        "height_pct": 1.7578125
+      },
+      "label": "811018",
+      "source_occurrence_id": "P01-C020",
+      "printed_label": "811018",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.224609375,
+          "y": 0.588867188
+        },
+        {
+          "x": 0.197916667,
+          "y": 0.588867188
+        },
+        {
+          "x": 0.13671875,
+          "y": 0.521484375
+        }
+      ],
+      "target_anchor": {
+        "x": 0.13671875,
+        "y": 0.521484375
+      },
+      "target_description": "bottom plate",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C021",
+      "part_ref": "882001G",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1086.0,
+        "y_px": 466.0,
+        "width_px": 82.0,
+        "height_px": 19.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 121,
+      "normalized": {
+        "x_pct": 70.703125,
+        "y_pct": 45.5078125,
+        "width_pct": 5.338541666666666,
+        "height_pct": 1.85546875
+      },
+      "label": "882001G",
+      "source_occurrence_id": "P01-C021",
+      "printed_label": "882001G",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.705078125,
+          "y": 0.463867188
+        },
+        {
+          "x": 0.690104167,
+          "y": 0.463867188
+        },
+        {
+          "x": 0.645833333,
+          "y": 0.416992188
+        }
+      ],
+      "target_anchor": {
+        "x": 0.645833333,
+        "y": 0.416992188
+      },
+      "target_description": "gold tube",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C022",
+      "part_ref": "889035",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 784.0,
+        "y_px": 571.0,
+        "width_px": 112.0,
+        "height_px": 38.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 122,
+      "normalized": {
+        "x_pct": 51.041666666666664,
+        "y_pct": 55.76171875,
+        "width_pct": 7.291666666666667,
+        "height_pct": 3.7109375
+      },
+      "label": "4X 889035\nLOCTITE 243",
+      "source_occurrence_id": "P01-C022",
+      "printed_label": "4X 889035\nLOCTITE 243",
+      "quantity_text": "4X",
+      "leader_polyline": [
+        {
+          "x": 0.5078125,
+          "y": 0.571289062
+        },
+        {
+          "x": 0.490885417,
+          "y": 0.571289062
+        },
+        {
+          "x": 0.461588542,
+          "y": 0.559570312
+        }
+      ],
+      "target_anchor": {
+        "x": 0.461588542,
+        "y": 0.559570312
+      },
+      "target_description": "gold tube screws",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P01-C023",
+      "part_ref": "880042",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 655.0,
+        "y_px": 619.0,
+        "width_px": 70.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 123,
+      "normalized": {
+        "x_pct": 42.64322916666667,
+        "y_pct": 60.44921875,
+        "width_pct": 4.557291666666666,
+        "height_pct": 1.7578125
+      },
+      "label": "880042",
+      "source_occurrence_id": "P01-C023",
+      "printed_label": "880042",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.423828125,
+          "y": 0.61328125
+        },
+        {
+          "x": 0.409505208,
+          "y": 0.61328125
+        },
+        {
+          "x": 0.384765625,
+          "y": 0.581054688
+        }
+      ],
+      "target_anchor": {
+        "x": 0.384765625,
+        "y": 0.581054688
+      },
+      "target_description": "dark sleeve",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C001",
+      "part_ref": "190034",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 160.0,
+        "y_px": 705.0,
+        "width_px": 61.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 124,
+      "normalized": {
+        "x_pct": 10.416666666666668,
+        "y_pct": 68.84765625,
+        "width_pct": 3.9713541666666665,
+        "height_pct": 1.7578125
+      },
+      "label": "190034",
+      "source_occurrence_id": "P02-C001",
+      "printed_label": "190034",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.102213542,
+          "y": 0.697265625
+        },
+        {
+          "x": 0.069010417,
+          "y": 0.697265625
+        },
+        {
+          "x": 0.12109375,
+          "y": 0.779296875
+        }
+      ],
+      "target_anchor": {
+        "x": 0.12109375,
+        "y": 0.779296875
+      },
+      "target_description": "rod-end connection",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C002",
+      "part_ref": "819038",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 160.0,
+        "y_px": 724.0,
+        "width_px": 61.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 125,
+      "normalized": {
+        "x_pct": 10.416666666666668,
+        "y_pct": 70.703125,
+        "width_pct": 3.9713541666666665,
+        "height_pct": 1.7578125
+      },
+      "label": "819038",
+      "source_occurrence_id": "P02-C002",
+      "printed_label": "819038",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.102213542,
+          "y": 0.715820312
+        },
+        {
+          "x": 0.088541667,
+          "y": 0.715820312
+        },
+        {
+          "x": 0.125,
+          "y": 0.788085938
+        }
+      ],
+      "target_anchor": {
+        "x": 0.125,
+        "y": 0.788085938
+      },
+      "target_description": "rod-end feature",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C003",
+      "part_ref": "889055",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 301.0,
+        "y_px": 668.0,
+        "width_px": 87.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 126,
+      "normalized": {
+        "x_pct": 19.596354166666664,
+        "y_pct": 65.234375,
+        "width_pct": 5.6640625,
+        "height_pct": 1.7578125
+      },
+      "label": "2X 889055",
+      "source_occurrence_id": "P02-C003",
+      "printed_label": "2X 889055",
+      "quantity_text": "2X",
+      "leader_polyline": [
+        {
+          "x": 0.193359375,
+          "y": 0.663085938
+        },
+        {
+          "x": 0.176432292,
+          "y": 0.663085938
+        },
+        {
+          "x": 0.137369792,
+          "y": 0.749023438
+        }
+      ],
+      "target_anchor": {
+        "x": 0.137369792,
+        "y": 0.749023438
+      },
+      "target_description": "washer",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C004",
+      "part_ref": "190036",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 321.0,
+        "y_px": 696.0,
+        "width_px": 61.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 127,
+      "normalized": {
+        "x_pct": 20.8984375,
+        "y_pct": 67.96875,
+        "width_pct": 3.9713541666666665,
+        "height_pct": 1.7578125
+      },
+      "label": "190036",
+      "source_occurrence_id": "P02-C004",
+      "printed_label": "190036",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.206380208,
+          "y": 0.690429688
+        },
+        {
+          "x": 0.188151042,
+          "y": 0.690429688
+        },
+        {
+          "x": 0.149739583,
+          "y": 0.778320312
+        }
+      ],
+      "target_anchor": {
+        "x": 0.149739583,
+        "y": 0.778320312
+      },
+      "target_description": "cross link",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C005",
+      "part_ref": "190033",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 321.0,
+        "y_px": 723.0,
+        "width_px": 61.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 128,
+      "normalized": {
+        "x_pct": 20.8984375,
+        "y_pct": 70.60546875,
+        "width_pct": 3.9713541666666665,
+        "height_pct": 1.7578125
+      },
+      "label": "190033",
+      "source_occurrence_id": "P02-C005",
+      "printed_label": "190033",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.206380208,
+          "y": 0.715820312
+        },
+        {
+          "x": 0.195963542,
+          "y": 0.715820312
+        },
+        {
+          "x": 0.182291667,
+          "y": 0.763671875
+        }
+      ],
+      "target_anchor": {
+        "x": 0.182291667,
+        "y": 0.763671875
+      },
+      "target_description": "small cylindrical end",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C006",
+      "part_ref": "880006F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 160.0,
+        "y_px": 850.0,
+        "width_px": 72.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 129,
+      "normalized": {
+        "x_pct": 10.416666666666668,
+        "y_pct": 83.0078125,
+        "width_pct": 4.6875,
+        "height_pct": 1.7578125
+      },
+      "label": "880006F",
+      "source_occurrence_id": "P02-C006",
+      "printed_label": "880006F",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.102213542,
+          "y": 0.8359375
+        },
+        {
+          "x": 0.08984375,
+          "y": 0.8359375
+        },
+        {
+          "x": 0.098307292,
+          "y": 0.813476562
+        }
+      ],
+      "target_anchor": {
+        "x": 0.098307292,
+        "y": 0.813476562
+      },
+      "target_description": "rod-end blue connector",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C007",
+      "part_ref": "889016",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 527.0,
+        "y_px": 843.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 130,
+      "normalized": {
+        "x_pct": 34.30989583333333,
+        "y_pct": 82.32421875,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      },
+      "label": "889016",
+      "source_occurrence_id": "P02-C007",
+      "printed_label": "889016",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.384114583,
+          "y": 0.821289062
+        },
+        {
+          "x": 0.39453125,
+          "y": 0.763671875
+        }
+      ],
+      "target_anchor": {
+        "x": 0.39453125,
+        "y": 0.763671875
+      },
+      "target_description": "detached pin",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C008",
+      "part_ref": "882016",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 119.0,
+        "y_px": 930.0,
+        "width_px": 64.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 131,
+      "normalized": {
+        "x_pct": 7.747395833333333,
+        "y_pct": 90.8203125,
+        "width_pct": 4.166666666666666,
+        "height_pct": 1.7578125
+      },
+      "label": "882016",
+      "source_occurrence_id": "P02-C008",
+      "printed_label": "882016",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.119140625,
+          "y": 0.915039062
+        },
+        {
+          "x": 0.12890625,
+          "y": 0.915039062
+        },
+        {
+          "x": 0.136067708,
+          "y": 0.907226562
+        }
+      ],
+      "target_anchor": {
+        "x": 0.136067708,
+        "y": 0.907226562
+      },
+      "target_description": "black sleeve",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C009",
+      "part_ref": "889015",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 165.0,
+        "y_px": 965.0,
+        "width_px": 105.0,
+        "height_px": 36.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 132,
+      "normalized": {
+        "x_pct": 10.7421875,
+        "y_pct": 94.23828125,
+        "width_pct": 6.8359375,
+        "height_pct": 3.515625
+      },
+      "label": "889015\nLOCTITE 243",
+      "source_occurrence_id": "P02-C009",
+      "printed_label": "889015\nLOCTITE 243",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.176432292,
+          "y": 0.971679688
+        },
+        {
+          "x": 0.196614583,
+          "y": 0.971679688
+        },
+        {
+          "x": 0.202473958,
+          "y": 0.961914062
+        }
+      ],
+      "target_anchor": {
+        "x": 0.202473958,
+        "y": 0.961914062
+      },
+      "target_description": "lower pin",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C010",
+      "part_ref": "880004",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 409.0,
+        "y_px": 938.0,
+        "width_px": 64.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 133,
+      "normalized": {
+        "x_pct": 26.627604166666668,
+        "y_pct": 91.6015625,
+        "width_pct": 4.166666666666666,
+        "height_pct": 1.7578125
+      },
+      "label": "880004",
+      "source_occurrence_id": "P02-C010",
+      "printed_label": "880004",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.263671875,
+          "y": 0.922851562
+        },
+        {
+          "x": 0.254557292,
+          "y": 0.922851562
+        },
+        {
+          "x": 0.235026042,
+          "y": 0.857421875
+        }
+      ],
+      "target_anchor": {
+        "x": 0.235026042,
+        "y": 0.857421875
+      },
+      "target_description": "silver cylinder",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C011",
+      "part_ref": "881005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 520.0,
+        "y_px": 939.0,
+        "width_px": 66.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 134,
+      "normalized": {
+        "x_pct": 33.85416666666667,
+        "y_pct": 91.69921875,
+        "width_pct": 4.296875,
+        "height_pct": 1.7578125
+      },
+      "label": "881005",
+      "source_occurrence_id": "P02-C011",
+      "printed_label": "881005",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.337239583,
+          "y": 0.923828125
+        },
+        {
+          "x": 0.324869792,
+          "y": 0.923828125
+        },
+        {
+          "x": 0.302083333,
+          "y": 0.870117188
+        }
+      ],
+      "target_anchor": {
+        "x": 0.302083333,
+        "y": 0.870117188
+      },
+      "target_description": "forked handle",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C012",
+      "part_ref": "059037",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 870.0,
+        "y_px": 689.0,
+        "width_px": 105.0,
+        "height_px": 34.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 135,
+      "normalized": {
+        "x_pct": 56.640625,
+        "y_pct": 67.28515625,
+        "width_pct": 6.8359375,
+        "height_pct": 3.3203125
+      },
+      "label": "2X 059037\nLOCTITE 243",
+      "source_occurrence_id": "P02-C012",
+      "printed_label": "2X 059037\nLOCTITE 243",
+      "quantity_text": "2X",
+      "leader_polyline": [
+        {
+          "x": 0.636067708,
+          "y": 0.6953125
+        },
+        {
+          "x": 0.654296875,
+          "y": 0.6953125
+        },
+        {
+          "x": 0.681640625,
+          "y": 0.783203125
+        }
+      ],
+      "target_anchor": {
+        "x": 0.681640625,
+        "y": 0.783203125
+      },
+      "target_description": "two fasteners",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C013",
+      "part_ref": "889057",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1187.0,
+        "y_px": 663.0,
+        "width_px": 62.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 136,
+      "normalized": {
+        "x_pct": 77.27864583333334,
+        "y_pct": 64.74609375,
+        "width_pct": 4.036458333333334,
+        "height_pct": 1.7578125
+      },
+      "label": "889057",
+      "source_occurrence_id": "P02-C013",
+      "printed_label": "889057",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.770182292,
+          "y": 0.65625
+        },
+        {
+          "x": 0.755208333,
+          "y": 0.65625
+        },
+        {
+          "x": 0.716145833,
+          "y": 0.7265625
+        }
+      ],
+      "target_anchor": {
+        "x": 0.716145833,
+        "y": 0.7265625
+      },
+      "target_description": "vertical pin",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C014",
+      "part_ref": "499023",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1187.0,
+        "y_px": 691.0,
+        "width_px": 62.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 137,
+      "normalized": {
+        "x_pct": 77.27864583333334,
+        "y_pct": 67.48046875,
+        "width_pct": 4.036458333333334,
+        "height_pct": 1.7578125
+      },
+      "label": "499023",
+      "source_occurrence_id": "P02-C014",
+      "printed_label": "499023",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.770182292,
+          "y": 0.68359375
+        },
+        {
+          "x": 0.759114583,
+          "y": 0.68359375
+        },
+        {
+          "x": 0.735026042,
+          "y": 0.750976562
+        }
+      ],
+      "target_anchor": {
+        "x": 0.735026042,
+        "y": 0.750976562
+      },
+      "target_description": "small fastener",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C015",
+      "part_ref": "883014",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1187.0,
+        "y_px": 718.0,
+        "width_px": 62.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 138,
+      "normalized": {
+        "x_pct": 77.27864583333334,
+        "y_pct": 70.1171875,
+        "width_pct": 4.036458333333334,
+        "height_pct": 1.7578125
+      },
+      "label": "883014",
+      "source_occurrence_id": "P02-C015",
+      "printed_label": "883014",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.815104167,
+          "y": 0.708984375
+        },
+        {
+          "x": 0.83203125,
+          "y": 0.708984375
+        },
+        {
+          "x": 0.853515625,
+          "y": 0.747070312
+        }
+      ],
+      "target_anchor": {
+        "x": 0.853515625,
+        "y": 0.747070312
+      },
+      "target_description": "detached rectangular block",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C016",
+      "part_ref": "882013",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1187.0,
+        "y_px": 742.0,
+        "width_px": 62.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 139,
+      "normalized": {
+        "x_pct": 77.27864583333334,
+        "y_pct": 72.4609375,
+        "width_pct": 4.036458333333334,
+        "height_pct": 1.7578125
+      },
+      "label": "882013",
+      "source_occurrence_id": "P02-C016",
+      "printed_label": "882013",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.815104167,
+          "y": 0.732421875
+        },
+        {
+          "x": 0.824869792,
+          "y": 0.732421875
+        },
+        {
+          "x": 0.794921875,
+          "y": 0.797851562
+        }
+      ],
+      "target_anchor": {
+        "x": 0.794921875,
+        "y": 0.797851562
+      },
+      "target_description": "teal cylindrical part",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C017",
+      "part_ref": "883011",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 899.0,
+        "y_px": 759.0,
+        "width_px": 62.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 140,
+      "normalized": {
+        "x_pct": 58.528645833333336,
+        "y_pct": 74.12109375,
+        "width_pct": 4.036458333333334,
+        "height_pct": 1.7578125
+      },
+      "label": "883011",
+      "source_occurrence_id": "P02-C017",
+      "printed_label": "883011",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.627604167,
+          "y": 0.748046875
+        },
+        {
+          "x": 0.638020833,
+          "y": 0.748046875
+        },
+        {
+          "x": 0.681640625,
+          "y": 0.825195312
+        }
+      ],
+      "target_anchor": {
+        "x": 0.681640625,
+        "y": 0.825195312
+      },
+      "target_description": "long slotted plate",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C018",
+      "part_ref": "889017",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 937.0,
+        "y_px": 922.0,
+        "width_px": 62.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 141,
+      "normalized": {
+        "x_pct": 61.002604166666664,
+        "y_pct": 90.0390625,
+        "width_pct": 4.036458333333334,
+        "height_pct": 1.7578125
+      },
+      "label": "889017",
+      "source_occurrence_id": "P02-C018",
+      "printed_label": "889017",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.651041667,
+          "y": 0.907226562
+        },
+        {
+          "x": 0.6640625,
+          "y": 0.907226562
+        },
+        {
+          "x": 0.6953125,
+          "y": 0.872070312
+        }
+      ],
+      "target_anchor": {
+        "x": 0.6953125,
+        "y": 0.872070312
+      },
+      "target_description": "coil spring",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C019",
+      "part_ref": "880053",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 940.0,
+        "y_px": 982.0,
+        "width_px": 64.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 142,
+      "normalized": {
+        "x_pct": 61.197916666666664,
+        "y_pct": 95.8984375,
+        "width_pct": 4.166666666666666,
+        "height_pct": 1.7578125
+      },
+      "label": "880053",
+      "source_occurrence_id": "P02-C019",
+      "printed_label": "880053",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.655598958,
+          "y": 0.967773438
+        },
+        {
+          "x": 0.67578125,
+          "y": 0.967773438
+        },
+        {
+          "x": 0.686197917,
+          "y": 0.953125
+        }
+      ],
+      "target_anchor": {
+        "x": 0.686197917,
+        "y": 0.953125
+      },
+      "target_description": "small rectangular plate",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "hotspot_id": "88TTE-P02-C020",
+      "part_ref": "883003",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1165.0,
+        "y_px": 974.0,
+        "width_px": 65.0,
+        "height_px": 18.0
+      },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 143,
+      "normalized": {
+        "x_pct": 75.84635416666666,
+        "y_pct": 95.1171875,
+        "width_pct": 4.231770833333334,
+        "height_pct": 1.7578125
+      },
+      "label": "883003",
+      "source_occurrence_id": "P02-C020",
+      "printed_label": "883003",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.803385417,
+          "y": 0.959960938
+        },
+        {
+          "x": 0.824869792,
+          "y": 0.959960938
+        },
+        {
+          "x": 0.841145833,
+          "y": 0.900390625
+        }
+      ],
+      "target_anchor": {
+        "x": 0.841145833,
+        "y": 0.900390625
+      },
+      "target_description": "large cylindrical housing",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    }
+  ],
+  "source_package": {
+    "image_sha256": "47cc722c2f7d175a3e7db4b8dab3382e3fcadbca24e20cfca82ff0a0c8f9df0f",
+    "package_hotspots_sha256": "a22778c968fa6903763fc905d3c6e546ff0486c48a6cc79f05f38aecbbf699f8",
+    "package_review_status": "review_draft",
+    "hotspot_source_file": "docs/work/tapetech-great-lakes-schematic-audit-2026-12-10/enhanced-tapetech-library/88TTE/generated-packages/TapeTech-88TTE-schematic-review-package/hotspots/hotspots.json"
+  }
+}

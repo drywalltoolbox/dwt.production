@@ -89,6 +89,19 @@ export default function SchematicPartDialog({ part, schematicContext, anchorRect
   }, [isMobile, onClose]);
 
   useEffect(() => {
+    if (!hasPart) return undefined;
+
+    const handleOutsidePointerDown = (event) => {
+      const dialog = isMobile ? mobileDialogRef.current : cardRef.current;
+      if (dialog?.contains(event.target)) return;
+      onCloseRef.current?.();
+    };
+
+    document.addEventListener('pointerdown', handleOutsidePointerDown, true);
+    return () => document.removeEventListener('pointerdown', handleOutsidePointerDown, true);
+  }, [hasPart, isMobile, part?.part_ref]);
+
+  useEffect(() => {
     if (!isMobile || !hasPart) return undefined;
 
     const opener = document.activeElement;

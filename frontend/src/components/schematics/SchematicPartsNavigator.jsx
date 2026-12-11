@@ -106,10 +106,12 @@ export default function SchematicPartsNavigator({ parts, occurrences, activePage
             <button type="button" className="dtb-parts-nav__close" aria-label="Close parts list" onClick={onClose}><X size={20} /></button>
           </div>
         </div>
-        <label className="dtb-parts-nav__search">
-          <Search size={18} aria-hidden="true" />
+        <label className="dtb-parts-nav__search dtb-desktop-search-pill">
+          <span className="dtb-desktop-search-icon-wrap" aria-hidden="true">
+            <Search className="dtb-desktop-search-icon" />
+          </span>
           <span className="sr-only">Search parts by name or number</span>
-          <input type="search" value={query} onChange={(event) => setSearchState((current) => ({ ...current, query: event.target.value }))} placeholder="Search name or part number" />
+          <input className="dtb-desktop-search-input" type="search" value={query} onChange={(event) => setSearchState((current) => ({ ...current, query: event.target.value }))} placeholder="Search name or part number" />
         </label>
         <div className="dtb-parts-nav__scroll">
           {rows.length ? <ol className="dtb-parts-nav__list">

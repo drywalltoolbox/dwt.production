@@ -104,6 +104,7 @@ export default function HotspotLayer({ hotspotDataset, parts, onSelectPart, acti
           <div
             key={occurrence.hotspot_id}
             className={`hotspot hotspot-${shape}${showLinkedProductGlow && isLinkedProduct ? ' hotspot--linked-product' : ''}${(activeHotspotId ? String(activeHotspotId) === String(occurrence.hotspot_id) : activePartRef && normalizePartRef(activePartRef) === normalizePartRef(occurrence.part_ref)) ? ' hotspot--selected' : ''}`}
+            data-hotspot-id={occurrence.hotspot_id}
             role="button"
             tabIndex={0}
             style={{

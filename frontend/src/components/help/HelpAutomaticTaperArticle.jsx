@@ -163,6 +163,9 @@ export default function HelpAutomaticTaperArticle() {
             <section className="help-taper-guide__sources" aria-labelledby="taper-sources-title">
               <h2 id="taper-sources-title">A note about model-specific steps</h2>
               <p>This article covers shared professional practices. Loading paths, adjustments, service procedures, and lubrication requirements vary by tool model, so treat those details as model-specific when reading any how-to guidance.</p>
+              <div>
+                <Link to="/repairs">Explore repair services <ArrowRight size={16} aria-hidden="true" /></Link>
+              </div>
             </section>
           </div>
 

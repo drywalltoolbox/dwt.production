@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "status": "review_draft",
+  "approved_image": {
+    "filename": "85T-enhanced-review-draft.png",
+    "sha256": "75b8b79cc5e6386cdfe4508a59ca00d987a18cab812ade41610a5e75841ee315",
+    "width_px": 1448,
+    "height_px": 1086
+  },
+  "counts": {
+    "source_occurrences": 4,
+    "ledger_occurrences": 4,
+    "output_labels": 4,
+    "hotspots": 4,
+    "verified_mappings": 0,
+    "unresolved_mappings": 4
+  },
+  "checks": {
+    "exact_text": {
+      "status": "passed",
+      "evidence": "Four identifiers and X 2 confirmed visually"
+    },
+    "occurrence_reconciliation": {
+      "status": "passed",
+      "evidence": "Four source labels, four output labels, four ledger rows and four hotspots"
+    },
+    "mechanical_geometry": {
+      "status": "failed",
+      "evidence": "859016 source sleeve side hole absent in rendered artwork; 861014 bore and profile differ visibly; exact contours not established"
+    },
+    "leader_targets": {
+      "status": "not_checked",
+      "evidence": "Visual target correspondence checked; independent pixel-level review pending"
+    },
+    "diagram_content_preserved": {
+      "status": "failed",
+      "evidence": "Sleeve side hole and ring profile differ"
+    },
+    "page_context_removed": {
+      "status": "passed",
+      "evidence": "No page frame or title block visible"
+    },
+    "coordinate_bounds": {
+      "status": "passed",
+      "evidence": "All pixel regions and vertices inside image"
+    },
+    "image_hash_binding": {
+      "status": "passed",
+      "evidence": "Original enhanced PNG bytes preserved and hashed"
+    },
+    "hit_region_collisions": {
+      "status": "passed",
+      "evidence": "Pairwise rectangle checks found no overlap"
+    },
+    "product_references": {
+      "status": "not_applicable",
+      "evidence": "No authoritative catalog linkage supplied"
+    }
+  },
+  "issues": [
+    {
+      "severity": "blocker",
+      "occurrence_id": "P01-C002",
+      "description": "Source shows small side hole on right sleeve; enhanced image does not visibly retain it.",
+      "required_evidence_or_action": "Restore source feature and remap if image changes."
+    },
+    {
+      "severity": "blocker",
+      "occurrence_id": "P01-C004",
+      "description": "White ring has visibly smaller bore and thicker profile than source.",
+      "required_evidence_or_action": "Confirm source contour and restore geometry."
+    },
+    {
+      "severity": "review",
+      "occurrence_id": null,
+      "description": "All leader vertices visually measured, not independently pixel-verified; browser interaction not executed.",
+      "required_evidence_or_action": "Independent overlay and browser review."
+    }
+  ]
+}

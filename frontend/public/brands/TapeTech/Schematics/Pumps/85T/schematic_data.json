@@ -2,15 +2,15 @@
   "schema_version": "2.0",
   "diagram": {
     "id": "tapetech-85t",
-    "title": "TapeTech 85TT Great Lakes source schematic",
-    "description": "Source-derived DTB v2 review draft. Hotspot rectangles use selectable MPN text bounding boxes from the manufacturer PDF and link only to the exact printed part identity. Leader targets, catalog products, and fitment remain subject to review.",
+    "title": "TapeTech 85T Gooseneck Assembly",
+    "description": "Enhanced TapeTech 85T schematic with four part callout hotspots converted from the supplied rebuilt package. Exact part links are resolved by the DTB catalog at runtime.",
     "pages": [
       {
         "page": 1,
         "image": {
           "src": "tapetech_85t_sch-page-001.webp",
-          "natural_width": 5100,
-          "natural_height": 3300
+          "natural_width": 1448.0,
+          "natural_height": 1086.0
         },
         "coordinate_space": {
           "origin": "top-left",
@@ -23,109 +23,121 @@
   },
   "parts_catalog": [
     {
-      "part_id": "part-856003F",
+      "part_id": "856003F",
       "display_id": "856003F",
       "name": "TapeTech part 856003F",
       "sku": "856003F",
       "quantity": 0,
-      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+      "notes": "Callout from the supplied 85T rebuilt package. Product linkage remains unresolved until an exact catalog match is available."
     },
     {
-      "part_id": "part-859016",
+      "part_id": "859016",
       "display_id": "859016",
       "name": "TapeTech part 859016",
       "sku": "859016",
-      "quantity": 0,
-      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+      "quantity": 2,
+      "notes": "Callout from the supplied 85T rebuilt package. Product linkage remains unresolved until an exact catalog match is available."
     },
     {
-      "part_id": "part-709034",
+      "part_id": "709034",
       "display_id": "709034",
       "name": "TapeTech part 709034",
       "sku": "709034",
       "quantity": 0,
-      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified."
+      "notes": "Callout from the supplied 85T rebuilt package. Product linkage remains unresolved until an exact catalog match is available."
     },
     {
-      "part_id": "part-861014",
+      "part_id": "861014",
       "display_id": "861014",
       "name": "TapeTech part 861014",
       "sku": "861014",
       "quantity": 0,
-      "notes": "Printed MPN extracted from the Great Lakes source schematic. No separate linked parts legend is present in the source PDF; quantity and exact catalog SKU/product match remain unverified. Exact official catalog match: published TapeTech parts SKU 861014; part MPN 861014."
+      "notes": "Callout from the supplied 85T rebuilt package. Product linkage remains unresolved until an exact catalog match is available."
     }
   ],
   "hotspots": [
     {
-      "hotspot_id": "callout-85TT-p1-0001",
-      "part_ref": "part-856003F",
+      "hotspot_id": "85t-p1-856003f-01",
+      "part_ref": "856003F",
       "page": 1,
       "shape": {
         "type": "rect",
-        "x_px": 1214.3108367919922,
-        "y_px": 1679.4832865397136,
-        "width_px": 190.48614501953125,
-        "height_px": 68.34996541341147
+        "x_px": 232.0,
+        "y_px": 525.0,
+        "width_px": 159.0,
+        "height_px": 35.0
       },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 101,
       "normalized": {
-        "x_pct": 23.81001640768612,
-        "y_pct": 50.89343292544587,
-        "width_pct": 3.735022451363358,
-        "height_pct": 2.071211073133681
+        "x_pct": 16.022099400000002,
+        "y_pct": 48.3425414,
+        "width_pct": 10.980663,
+        "height_pct": 3.2228361
       }
     },
     {
-      "hotspot_id": "callout-85TT-p1-0002",
-      "part_ref": "part-859016",
+      "hotspot_id": "85t-p1-859016-02",
+      "part_ref": "859016",
       "page": 1,
       "shape": {
         "type": "rect",
-        "x_px": 2848.9608764648438,
-        "y_px": 753.0333201090496,
-        "width_px": 166.2506103515625,
-        "height_px": 68.35002899169922
+        "x_px": 1022.0,
+        "y_px": 147.0,
+        "width_px": 138.0,
+        "height_px": 74.0
       },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 102,
       "normalized": {
-        "x_pct": 55.8619779698989,
-        "y_pct": 22.819191518456048,
-        "width_pct": 3.259815889246324,
-        "height_pct": 2.071212999748461
+        "x_pct": 70.5801105,
+        "y_pct": 13.5359116,
+        "width_pct": 9.5303867,
+        "height_pct": 6.8139962999999995
       }
     },
     {
-      "hotspot_id": "callout-85TT-p1-0003",
-      "part_ref": "part-709034",
+      "hotspot_id": "85t-p1-709034-03",
+      "part_ref": "709034",
       "page": 1,
       "shape": {
         "type": "rect",
-        "x_px": 2538.1108601888022,
-        "y_px": 1123.7832387288413,
-        "width_px": 166.2506103515625,
-        "height_px": 68.34996541341147
+        "x_px": 886.0,
+        "y_px": 302.0,
+        "width_px": 138.0,
+        "height_px": 35.0
       },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 103,
       "normalized": {
-        "x_pct": 49.76687961154514,
-        "y_pct": 34.05403753723761,
-        "width_pct": 3.259815889246324,
-        "height_pct": 2.071211073133681
+        "x_pct": 61.1878453,
+        "y_pct": 27.8084715,
+        "width_pct": 9.5303867,
+        "height_pct": 3.2228361
       }
     },
     {
-      "hotspot_id": "callout-85TT-p1-0004",
-      "part_ref": "part-861014",
+      "hotspot_id": "85t-p1-861014-04",
+      "part_ref": "861014",
       "page": 1,
       "shape": {
         "type": "rect",
-        "x_px": 2592.1607971191406,
-        "y_px": 1477.633285522461,
-        "width_px": 166.2506103515625,
-        "height_px": 68.34996541341147
+        "x_px": 908.0,
+        "y_px": 466.0,
+        "width_px": 138.0,
+        "height_px": 36.0
       },
+      "rotation_deg": 0,
+      "anchor": "center",
+      "z_index": 104,
       "normalized": {
-        "x_pct": 50.82668229645374,
-        "y_pct": 44.77676622795336,
-        "width_pct": 3.259815889246324,
-        "height_pct": 2.071211073133681
+        "x_pct": 62.7071823,
+        "y_pct": 42.9097606,
+        "width_pct": 9.5303867,
+        "height_pct": 3.3149170999999997
       }
     }
   ],
@@ -138,7 +150,7 @@
   "validation": {
     "require_unique_hotspot_id": true,
     "require_part_ref_exists": true,
-    "clamp_hotspots_to_page_bounds": false,
+    "clamp_hotspots_to_page_bounds": true,
     "normalized_is_derived_from_px": true
   }
 }

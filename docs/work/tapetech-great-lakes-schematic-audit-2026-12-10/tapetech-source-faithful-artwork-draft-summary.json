@@ -1,0 +1,8 @@
+{
+  "models": 22,
+  "diagram_pages": 33,
+  "pixel_exact_crops": 33,
+  "qa_state": "draft_unreviewed",
+  "register": "tapetech-source-faithful-artwork-draft-register.csv",
+  "method": "Deterministic crop of manifest-bound lossless Great Lakes PDF page renders; no image generation or geometry edits."
+}

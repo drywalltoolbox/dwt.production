@@ -1,0 +1,33 @@
+{
+  "viewer": "85T-interactive.html",
+  "browser": "Chromium",
+  "technical_geometry_status": "unchanged",
+  "tests": [
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "offline_html_content_image_load": true,
+      "all_occurrences_selectable": 4,
+      "keyboard": true,
+      "search": true,
+      "zoom_fit": true,
+      "first_region_alignment_at_two_scales": true,
+      "js_errors": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "offline_html_content_image_load": true,
+      "all_occurrences_selectable": 4,
+      "keyboard": true,
+      "search": true,
+      "zoom_fit": true,
+      "first_region_alignment_at_two_scales": true,
+      "js_errors": []
+    }
+  ]
+}
