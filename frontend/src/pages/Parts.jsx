@@ -5,6 +5,7 @@ import ProductsCatalogPlatform from './ProductsCatalogPlatform.jsx';
 import InteriorPageHero from '../components/shared/InteriorPageHero.jsx';
 import { getBrandLogo } from '../utils/brandAssets.js';
 import { brandToSlug, canonicalBrandLabel, parseCatalogQuery } from '../utils/catalogUrlState.js';
+import { canonicalizeSchematicBrandId, SCHEMATIC_BRANDS } from '../data/schematicBrands.js';
 import './parts.css';
 
 function PartsHero({ brand = '' }) {
@@ -28,7 +29,7 @@ function PartsHero({ brand = '' }) {
 
 export default function Parts() {
   const location = useLocation();
-  const { brandSlug = '' } = useParams();
+  const { brandSlug = '', categorySlug = '' } = useParams();
   const searchParams = useMemo(() => new URLSearchParams(location.search), [location.search]);
   const hasSchematicRouteState = location.pathname.startsWith('/parts/schematics/')
     || ['schematic_brand', 'schematic_category', 'schematic'].some((key) => searchParams.has(key));
@@ -39,12 +40,22 @@ export default function Parts() {
   );
 
   const canonicalRouteBrand = brandSlug ? brandToSlug(brandSlug) : '';
+  const isAllPartsSelection = searchParams.get('all') === '1';
   if (brandSlug && canonicalRouteBrand && canonicalRouteBrand !== brandSlug) {
     return <Navigate to={{ pathname: `/parts/brands/${encodeURIComponent(canonicalRouteBrand)}`, search: location.search }} replace />;
   }
 
+  if (brandSlug && !isAllPartsSelection) {
+    const schematicBrandId = canonicalizeSchematicBrandId(brandSlug);
+    if (SCHEMATIC_BRANDS.some((brand) => brand.id === schematicBrandId)) {
+      const params = new URLSearchParams({ schematic_brand: schematicBrandId });
+      if (categorySlug) params.set('schematic_category', categorySlug);
+      return <Navigate to={{ pathname: '/parts', search: `?${params}` }} replace />;
+    }
+  }
+
   const legacyBrand = location.pathname === '/parts' ? searchParams.get('brand') : null;
-  if (legacyBrand && !legacyBrand.includes(',')) {
+  if (legacyBrand && !legacyBrand.includes(',') && !isAllPartsSelection) {
     const canonicalSlug = brandToSlug(legacyBrand);
     if (canonicalSlug) {
       const remaining = new URLSearchParams(location.search);

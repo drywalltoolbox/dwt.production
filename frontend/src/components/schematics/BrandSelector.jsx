@@ -1,14 +1,9 @@
 /**
  * frontend/src/components/schematics/BrandSelector.jsx
  *
- * Replacement Parts brand cards route directly to each brand's parts catalog.
- * Schematic discovery remains available through the separate schematic flow.
+ * Replacement Parts brand cards lead into each brand's published schematic flow.
  */
 import { Link } from 'react-router-dom';
-import { useCatalogFacets } from '../../hooks/useCatalogFacets.js';
-import { useStorefrontNavigation } from '../../hooks/useStorefrontNavigation.js';
-import { dedupeCatalogBrandEntries } from '../../utils/catalogFacets.js';
-import { brandToSlug, canonicalBrandLabel } from '../../utils/catalogUrlState.js';
 import { resolveBrandLogo, resolveProductBrandLogo } from '../../utils/brandLogoAssets.js';
 import { resolveFeaturedBrandPresentation } from '../../utils/brandSelectorPresentation.js';
 import { SelectorGrid } from '../selectors/SelectorCards.jsx';
@@ -36,12 +31,6 @@ export function SchematicBrandLogo({ brand, className = '' }) {
   );
 }
 
-function normalizePartsBrand(raw = {}) {
-  const label = canonicalBrandLabel(raw.label || raw.name || raw.key || raw.slug || '');
-  const slug = brandToSlug(label);
-  return label && slug ? { label, slug } : null;
-}
-
 function UnifiedBrandCard({ brand }) {
   const presentation = resolveFeaturedBrandPresentation(brand);
   const logo = presentation?.logo || resolveProductBrandLogo(brand) || resolveBrandLogo(brand);
@@ -49,8 +38,8 @@ function UnifiedBrandCard({ brand }) {
   return (
     <Link
       className={`dtb-selector-card dtb-selector-card--brand dtb-schematics-brand-card${presentation?.className ? ` ${presentation.className}` : ''}`}
-      to={`/parts/brands/${encodeURIComponent(brand.slug)}`}
-      aria-label={`Shop ${brand.label} replacement parts`}
+      to={`/parts?schematic_brand=${encodeURIComponent(brand.id)}`}
+      aria-label={`Browse ${brand.name} tool schematics and replacement parts`}
       style={presentation?.cardStyle}
     >
       {logo && (
@@ -65,60 +54,42 @@ function UnifiedBrandCard({ brand }) {
           decoding="async"
         />
       )}
-      <span className="dtb-selector-card__title dtb-selector-card__title--visually-hidden">{brand.label}</span>
+      <span className="dtb-selector-card__title dtb-selector-card__title--visually-hidden">{brand.name}</span>
     </Link>
   );
 }
 
-export default function BrandSelector() {
-  const { facets, loading: facetsLoading, error: facetsError } = useCatalogFacets({ isParts: 1 });
-  const { navigation, loading: navigationLoading, error: navigationError } = useStorefrontNavigation();
-  const facetBrands = Array.isArray(facets?.brands) ? facets.brands : null;
-  const rawPartsBrands = facetBrands?.length
-    ? facetBrands
-    : (navigation?.parts?.brands || facetBrands || []);
-  const partsBrands = dedupeCatalogBrandEntries(rawPartsBrands)
-    .map(normalizePartsBrand)
-    .filter(Boolean);
-  const unifiedBrands = partsBrands
-    .sort((a, b) => a.label.localeCompare(b.label));
-
-  if (unifiedBrands.length === 0) {
-    if (facetsLoading || navigationLoading) {
-      return (
-        <div className="dtb-schematics-empty" role="status" aria-live="polite">
-          <p>Loading replacement part brands…</p>
-        </div>
-      );
-    }
-
-    if (facetsError || navigationError) {
-      return (
-        <div className="dtb-schematics-empty" role="alert">
-          <p>Replacement part brands could not be loaded. Please try again shortly.</p>
-        </div>
-      );
-    }
-
-    return (
-      <div className="dtb-schematics-empty" role="status">
-        <p>No replacement-part brands are available right now.</p>
-      </div>
-    );
-  }
+export default function BrandSelector({ brands = [], status = 'success' }) {
+  const unifiedBrands = [...brands].sort((a, b) => a.name.localeCompare(b.name));
+  const statusMessage = status === 'loading'
+    ? 'Loading published tool diagrams…'
+    : status === 'error'
+      ? 'Tool schematics could not be loaded. Please try again shortly.'
+      : status === 'empty'
+        ? 'No tool schematic brands are published right now.'
+        : '';
 
   return (
     <div className="products-brand-selector dtb-unified-parts-brand-selector">
+      {statusMessage && (
+        <p className="dtb-schematics-status" role={status === 'error' ? 'alert' : 'status'} aria-live="polite">
+          {statusMessage}
+        </p>
+      )}
       <SelectorGrid
         variant="brands"
         className="products-brand-grid dtb-unified-parts-brand-grid"
-        ariaBusy={!facets && !navigation}
+        ariaBusy={status === 'loading'}
       >
-        {unifiedBrands.map((brand) => <UnifiedBrandCard key={brand.slug} brand={brand} />)}
+        <Link
+          className="dtb-selector-card dtb-selector-card--brand dtb-selector-card--all-products"
+          to="/parts?all=1"
+          aria-label="Shop all replacement parts"
+        >
+          <span className="dtb-selector-card__title">All Parts</span>
+        </Link>
+        {unifiedBrands.map((brand) => <UnifiedBrandCard key={brand.id} brand={brand} />)}
       </SelectorGrid>
-      <div className="dtb-unified-parts-brand-selector__all">
-        <Link to="/parts?all=1">Browse all replacement parts</Link>
-      </div>
     </div>
   );
 }

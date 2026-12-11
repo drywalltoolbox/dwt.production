@@ -31,8 +31,9 @@ export default function CategorySelector({ brandId, brandName, categories, onBac
         slug: category.id,
       }))}
       onBack={onBack}
-      onSelectCategory={(category) => onSelectCategory(category.id)}
-      includeAllProducts={false}
+      onSelectCategory={onSelectCategory}
+      includeAllProducts
+      allProductsLabel="All Parts"
     />
   );
 }

@@ -6,13 +6,14 @@
  * useSchematicRouteState; no data fetching of its own.
  */
 import BrandSelector, { resolveSchematicBrandLogo } from './BrandSelector';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { brandToSlug } from '../../utils/catalogUrlState.js';
 import { SCHEMATIC_BRANDS } from '../../data/schematicBrands.js';
 import CategorySelector from './CategorySelector';
 import ToolSelector from './ToolSelector';
 
 export default function SchematicsCatalog({ catalog, routeState }) {
+  const navigate = useNavigate();
   const { status, error, brands, getCategoriesForBrand, getToolsForBrandCategory } = catalog;
   const { brandId, categoryId, goToBrand, goToCategory, goToSchematic, goToCatalogRoot } = routeState;
   const currentBrand = brandId ? brands.find((b) => b.id === brandId) : null;
@@ -22,14 +23,7 @@ export default function SchematicsCatalog({ catalog, routeState }) {
   if (!brandId) {
     return (
       <div className="dtb-schematics-catalog" aria-busy={status === 'loading' ? 'true' : undefined}>
-        <BrandSelector />
-        {status === 'loading' && <p className="dtb-schematics-status" role="status">Loading published tool diagrams…</p>}
-        {status === 'error' && (
-          <p className="dtb-schematics-status dtb-schematics-status--error" role="alert">
-            {error || 'Tool diagrams could not be loaded. Replacement-part catalog links remain available.'}
-          </p>
-        )}
-        {status === 'empty' && <p className="dtb-schematics-status" role="status">No tool diagrams are published right now. Browse replacement parts by brand above.</p>}
+        <BrandSelector brands={brands} status={status} />
       </div>
     );
   }
@@ -57,7 +51,7 @@ export default function SchematicsCatalog({ catalog, routeState }) {
   return (
     <div className="dtb-schematics-catalog">
       {!brandId ? (
-        <BrandSelector />
+        <BrandSelector brands={brands} status={status} />
       ) : !categoryId ? (
         <>
           <BrandPartsLink brand={currentBrand} brandId={brandId} />
@@ -66,7 +60,14 @@ export default function SchematicsCatalog({ catalog, routeState }) {
             brandName={currentBrand?.name}
             categories={categories}
             onBack={goToCatalogRoot}
-            onSelectCategory={(id) => goToCategory(brandId, id)}
+            onSelectCategory={(category) => {
+              if (category.isAllProducts) {
+                const slug = brandToSlug(currentBrand?.name || brandId);
+                navigate(`/parts/brands/${encodeURIComponent(slug)}?all=1`);
+                return;
+              }
+              goToCategory(brandId, category.id);
+            }}
           />
         </>
       ) : (
@@ -93,7 +94,7 @@ function BrandPartsLink({ brand, brandId }) {
 
   return (
     <div className="dtb-schematics-brand-parts-link">
-      <Link to={`/parts/brands/${encodeURIComponent(slug)}`}>All {label} Replacement Parts</Link>
+      <Link to={`/parts/brands/${encodeURIComponent(slug)}?all=1`}>All {label} Replacement Parts</Link>
     </div>
   );
 }
