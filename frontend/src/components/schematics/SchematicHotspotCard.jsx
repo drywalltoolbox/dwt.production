@@ -17,6 +17,7 @@
  */
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { ShoppingCart } from 'lucide-react';
 import { useCart } from '../../context/CartContext';
 import { useHotspotProduct } from '../../hooks/useHotspotProduct';
 import { resolveStorefrontUrl } from '../../utils/documentNavigation';
@@ -85,7 +86,7 @@ function resolveHotspotProductUrl(wcProduct, fallbackUrl = '') {
   return fallback.startsWith('/products/') ? fallback : '/products';
 }
 
-export default function SchematicHotspotCard({ part, schematicContext, onClose, onAddToCart, addingToCart }) {
+export default function SchematicHotspotCard({ part, schematicContext, isMobile = false, onClose, onAddToCart, addingToCart }) {
   const { addToCart } = useCart();
   const [localAdding, setLocalAdding] = useState(false);
 
@@ -129,6 +130,9 @@ export default function SchematicHotspotCard({ part, schematicContext, onClose, 
   const isAdding = addingToCart === part.part_ref || localAdding;
 
   const priceLabel = canAddToCart ? `$${parsedPrice.toFixed(2)}` : null;
+  const compatibilityLabel = schematicContext?.brand
+    ? `Shown in selected ${schematicContext.brand} schematic`
+    : 'Shown in selected schematic';
 
   const titleNode = effectiveProductUrl ? (
     <Link
@@ -187,15 +191,16 @@ export default function SchematicHotspotCard({ part, schematicContext, onClose, 
       className={`schematic-hotspot-card${isLoading ? ' schematic-hotspot-card--resolving' : ''}`}
       aria-busy={isLoading ? 'true' : 'false'}
     >
-      <div className="schematic-hotspot-card__image">
-        {primaryImage ? (
-          <img src={primaryImage} alt={displayName} className="hotspot-modal-image" />
-        ) : isLoading ? (
-          <div className="hotspot-modal-image-skeleton" aria-hidden="true" />
-        ) : null}
-      </div>
+      <div className="schematic-hotspot-card__product-row">
+        <div className="schematic-hotspot-card__image">
+          {primaryImage ? (
+            <img src={primaryImage} alt={displayName} className="hotspot-modal-image" />
+          ) : isLoading ? (
+            <div className="hotspot-modal-image-skeleton" aria-hidden="true" />
+          ) : null}
+        </div>
 
-      <div className="schematic-hotspot-card__info">
+        <div className="schematic-hotspot-card__info">
         {onClose && (
           <button
             type="button"
@@ -241,36 +246,56 @@ export default function SchematicHotspotCard({ part, schematicContext, onClose, 
               </div>
             ) : null}
 
-            <div className="schematic-hotspot-card__footer">
-              {canAddToCart ? (
-                <>
-                  <span className="schematic-hotspot-card__price-group">
-                    <span className="schematic-hotspot-card__price">{priceLabel}</span>
-                  </span>
-                  <button
-                    type="button"
-                    className="schematic-hotspot-card__cta"
-                    disabled={isAdding}
-                    onClick={handleAdd}
-                    data-dtb-cart-action="add"
-                  >
-                    {isAdding ? 'Adding…' : 'Add'}
-                  </button>
-                </>
-              ) : !isUnavailable ? (
-                <Link
-                  to={effectiveProductUrl}
-                  onClick={(e) => { e.stopPropagation(); onClose?.(); }}
-                  className="schematic-hotspot-card__cta"
-                  style={{ textDecoration: 'none', textAlign: 'center' }}
-                >
-                  View
-                </Link>
-              ) : null}
-            </div>
+            {isMobile && canAddToCart ? (
+              <div className="schematic-hotspot-card__price-group">
+                <span className="schematic-hotspot-card__price">{priceLabel}</span>
+              </div>
+            ) : null}
           </>
         )}
+        </div>
       </div>
+
+      {!isLoading && isMobile && (
+        <div className="schematic-hotspot-card__compatibility">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="9" />
+            <path d="m8 12 2.5 2.5L16.5 9" />
+          </svg>
+          <span>{compatibilityLabel}</span>
+        </div>
+      )}
+
+      {!isLoading && (
+        <div className="schematic-hotspot-card__footer">
+          {!isMobile && canAddToCart ? (
+            <span className="schematic-hotspot-card__price-group">
+              <span className="schematic-hotspot-card__price">{priceLabel}</span>
+            </span>
+          ) : null}
+          {canAddToCart ? (
+            <button
+              type="button"
+              className="schematic-hotspot-card__cta"
+              disabled={isAdding}
+              onClick={handleAdd}
+              data-dtb-cart-action="add"
+            >
+              {isMobile && !isAdding ? <ShoppingCart className="schematic-hotspot-card__cta-icon" size={21} aria-hidden="true" /> : null}
+              {isAdding ? 'Adding…' : isMobile ? 'Add to cart' : 'Add'}
+            </button>
+          ) : !isUnavailable ? (
+            <Link
+              to={effectiveProductUrl}
+              onClick={(e) => { e.stopPropagation(); onClose?.(); }}
+              className="schematic-hotspot-card__cta"
+              style={{ textDecoration: 'none', textAlign: 'center' }}
+            >
+              View
+            </Link>
+          ) : null}
+        </div>
+      )}
     </div>
   );
 }
