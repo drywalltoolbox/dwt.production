@@ -256,11 +256,12 @@
 .product-selector--parts-selector .dtb-selector-card--media .dtb-selector-card__image,
 .product-selector--parts-selector .dtb-selector-card--media .dtb-selector-card__slide {
   padding: 0;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
   background: #4b5059;
-  filter: grayscale(.16) blur(.45px) brightness(.9) saturate(.94);
-  transform: scale(1.055);
-  transition: filter 320ms cubic-bezier(.2, .72, .2, 1), transform 420ms cubic-bezier(.2, .72, .2, 1);
+  filter: grayscale(.12) brightness(.94) saturate(.96);
+  transform: none;
+  transition: filter 320ms cubic-bezier(.2, .72, .2, 1);
 }
 
 .product-selector--parts-selector .dtb-selector-card--media .dtb-selector-card__scrim {
@@ -322,8 +323,7 @@
 
   .product-selector--parts-selector .dtb-selector-card--media:hover .dtb-selector-card__image,
   .product-selector--parts-selector .dtb-selector-card--media:hover .dtb-selector-card__slide {
-    filter: grayscale(.28) blur(0) brightness(.88) saturate(.9);
-    transform: scale(1.09);
+    filter: grayscale(.12) brightness(.98) saturate(1);
   }
 
   .product-selector--parts-selector .dtb-selector-card--media:hover .dtb-selector-card__text::after {
@@ -956,10 +956,11 @@
 .dtb-products-page .product-selector .dtb-selector-card--media .dtb-selector-card__image,
 .dtb-products-page .product-selector .dtb-selector-card--media .dtb-selector-card__slide {
   padding: 0;
-  object-fit: cover;
-  filter: blur(.45px) brightness(.9) saturate(.94);
-  transform: scale(1.045);
-  transition: filter 320ms cubic-bezier(.2, .72, .2, 1), transform 420ms cubic-bezier(.2, .72, .2, 1);
+  object-fit: contain;
+  object-position: center;
+  filter: brightness(.94) saturate(.96);
+  transform: none;
+  transition: filter 320ms cubic-bezier(.2, .72, .2, 1);
 }
 
 .dtb-products-page .product-selector .dtb-selector-card--media .dtb-selector-card__scrim {
@@ -1085,8 +1086,8 @@
 
   .dtb-products-page .product-selector .dtb-selector-card--media:hover .dtb-selector-card__image,
   .dtb-products-page .product-selector .dtb-selector-card--media:hover .dtb-selector-card__slide {
-    filter: blur(0) brightness(.9) saturate(.94);
-    transform: scale(1.075);
+    filter: brightness(.98) saturate(1);
+    transform: none;
   }
 
   .dtb-products-page .product-selector .dtb-selector-card--media:hover .dtb-selector-card__scrim {
@@ -1102,8 +1103,8 @@
 
 .dtb-products-page .product-selector .dtb-selector-card--media:active .dtb-selector-card__image,
 .dtb-products-page .product-selector .dtb-selector-card--media:active .dtb-selector-card__slide {
-  filter: blur(.35px) brightness(.86) saturate(.92);
-  transform: scale(1.025);
+  filter: brightness(.92) saturate(.94);
+  transform: none;
 }
 
 .dtb-products-page .product-selector .dtb-selector-card--media:active .dtb-selector-card__scrim {
@@ -1149,7 +1150,7 @@
   .dtb-products-page .product-selector .dtb-selector-card--media:hover .dtb-selector-card__slide,
   .dtb-products-page .product-selector .dtb-selector-card--media:active .dtb-selector-card__image,
   .dtb-products-page .product-selector .dtb-selector-card--media:active .dtb-selector-card__slide {
-    filter: blur(.45px) brightness(.9) saturate(.94) !important;
-    transform: scale(1.045) !important;
+    filter: brightness(.94) saturate(.96) !important;
+    transform: none !important;
   }
 }

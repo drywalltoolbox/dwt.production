@@ -6,9 +6,8 @@
  * useSchematicRouteState; no data fetching of its own.
  */
 import BrandSelector, { resolveSchematicBrandLogo } from './BrandSelector';
-import { Link, useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import { brandToSlug } from '../../utils/catalogUrlState.js';
-import { SCHEMATIC_BRANDS } from '../../data/schematicBrands.js';
 import CategorySelector from './CategorySelector';
 import ToolSelector from './ToolSelector';
 
@@ -53,48 +52,30 @@ export default function SchematicsCatalog({ catalog, routeState }) {
       {!brandId ? (
         <BrandSelector brands={brands} status={status} />
       ) : !categoryId ? (
-        <>
-          <BrandPartsLink brand={currentBrand} brandId={brandId} />
-          <CategorySelector
-            brandId={brandId}
-            brandName={currentBrand?.name}
-            categories={categories}
-            onBack={goToCatalogRoot}
-            onSelectCategory={(category) => {
-              if (category.isAllProducts) {
-                const slug = brandToSlug(currentBrand?.name || brandId);
-                navigate(`/parts/brands/${encodeURIComponent(slug)}?all=1`);
-                return;
-              }
-              goToCategory(brandId, category.id);
-            }}
-          />
-        </>
+        <CategorySelector
+          brandId={brandId}
+          brandName={currentBrand?.name}
+          categories={categories}
+          onBack={goToCatalogRoot}
+          onSelectCategory={(category) => {
+            if (category.isAllProducts) {
+              const slug = brandToSlug(currentBrand?.name || brandId);
+              navigate(`/parts/brands/${encodeURIComponent(slug)}?all=1`);
+              return;
+            }
+            goToCategory(brandId, category.id);
+          }}
+        />
       ) : (
-        <>
-          <BrandPartsLink brand={currentBrand} brandId={brandId} />
-          <ToolSelector
-            brandName={currentBrand?.name || brandId}
-            brandLogo={resolveSchematicBrandLogo(currentBrand || { id: brandId, name: brandId })}
-            categoryName={currentCategory?.name}
-            tools={tools}
-            onBack={() => goToBrand(brandId)}
-            onSelectTool={(id) => goToSchematic(id)}
-          />
-        </>
+        <ToolSelector
+          brandName={currentBrand?.name || brandId}
+          brandLogo={resolveSchematicBrandLogo(currentBrand || { id: brandId, name: brandId })}
+          categoryName={currentCategory?.name}
+          tools={tools}
+          onBack={() => goToBrand(brandId)}
+          onSelectTool={(id) => goToSchematic(id)}
+        />
       )}
-    </div>
-  );
-}
-
-function BrandPartsLink({ brand, brandId }) {
-  const label = brand?.name || SCHEMATIC_BRANDS.find((item) => item.id === brandId)?.name || brandId;
-  const slug = brandToSlug(label);
-  if (!slug) return null;
-
-  return (
-    <div className="dtb-schematics-brand-parts-link">
-      <Link to={`/parts/brands/${encodeURIComponent(slug)}?all=1`}>All {label} Replacement Parts</Link>
     </div>
   );
 }
