@@ -458,3 +458,228 @@
     animation: none !important;
   }
 }
+
+/* Mobile part detail layout: product identity first, schematic context second,
+   and the existing primary action across the full card width. */
+@media (max-width: 768px) {
+  .mobile-part-modal-overlay {
+    width: min(calc(100vw - 28px), 560px);
+    max-width: min(calc(100vw - max(14px, env(safe-area-inset-left)) - max(14px, env(safe-area-inset-right))), 560px);
+    max-height: min(84dvh, calc(100dvh - max(20px, env(safe-area-inset-top)) - max(24px, env(safe-area-inset-bottom))));
+    overflow-y: auto;
+    padding: 4px;
+    overscroll-behavior: contain;
+    scrollbar-width: none;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card {
+    display: grid;
+    grid-template-columns: minmax(0, .96fr) minmax(0, 1.04fr);
+    grid-template-rows: auto auto auto;
+    align-items: stretch;
+    gap: 0;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    padding: clamp(14px, 3.6vw, 20px);
+    border: 1px solid rgba(15, 35, 67, .08);
+    border-radius: clamp(20px, 5vw, 26px);
+    background: #fff;
+    box-shadow: 0 24px 70px rgba(8, 22, 45, .24), 0 4px 14px rgba(8, 22, 45, .1);
+    overflow: hidden;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__product-row { display: contents; }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__image {
+    grid-column: 1;
+    grid-row: 1;
+    width: auto;
+    min-width: 0;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 1;
+    align-self: center;
+    flex: none;
+    border: 0;
+    border-radius: 16px;
+    background: #f0f4fa;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__image img,
+  .mobile-part-modal-overlay .schematic-hotspot-card__image .hotspot-modal-image,
+  .mobile-part-modal-overlay .schematic-hotspot-card__image .hotspot-modal-image-skeleton {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    max-width: 100%;
+    max-height: 100%;
+    margin: 0;
+    padding: 9px;
+    box-sizing: border-box;
+    object-fit: contain;
+    border-radius: 16px;
+    background: transparent;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__info {
+    grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    min-width: 0;
+    height: auto;
+    min-height: 0;
+    flex: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 7px;
+    padding: 30px 4px 8px clamp(12px, 3vw, 18px);
+    overflow: visible;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__title {
+    margin: 0;
+    padding: 0 0 0 1px;
+    font-size: clamp(12px, calc(var(--hotspot-title-font-size, 16px) * 1.08), 19px);
+    line-height: 1.14;
+    letter-spacing: -.025em;
+    font-weight: 760;
+    text-wrap: pretty;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__sku {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: #eaf0ff;
+    color: #173f9d;
+    font-size: clamp(10px, 2.8vw, 12px);
+    font-weight: 750;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__price-group {
+    margin-top: auto;
+    padding: 8px 0 0 1px;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__price {
+    color: var(--color-primary-600, #2255ee);
+    font-size: clamp(22px, 6vw, 32px);
+    line-height: 1;
+    letter-spacing: -.04em;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__close {
+    top: 7px;
+    right: 7px;
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    min-height: 36px;
+    border: 0;
+    border-radius: 50%;
+    background: #f0f4fa;
+    color: #11294c;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__close svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__compatibility {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: flex;
+    min-width: 0;
+    min-height: 58px;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    padding: 11px 4px;
+    border-top: 1px solid #e3eaf4;
+    border-bottom: 1px solid #e3eaf4;
+    color: #142b50;
+    font-size: clamp(13px, 3.7vw, 16px);
+    font-weight: 650;
+    line-height: 1.35;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__compatibility svg {
+    width: 25px;
+    height: 25px;
+    flex: 0 0 25px;
+    fill: none;
+    stroke: var(--color-primary-600, #2255ee);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__footer {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    display: flex;
+    width: 100%;
+    margin: 0;
+    padding: 15px 0 0;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__cta {
+    display: inline-flex;
+    width: 100%;
+    min-height: 56px;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    padding: 12px 18px;
+    border-radius: 14px;
+    background: var(--color-primary-600, #2255ee);
+    box-shadow: 0 8px 20px color-mix(in srgb, var(--color-primary-600, #2255ee) 22%, transparent);
+    color: #fff;
+    font-size: clamp(15px, 4.3vw, 18px);
+    font-weight: 750;
+    line-height: 1.2;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__cta-icon { flex: 0 0 auto; }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__footer--loading {
+    width: 100%;
+    padding-top: 8px;
+  }
+}
+
+@media (min-width: 769px) {
+  .schematic-hotspot-card {
+    display: grid;
+    grid-template-columns: minmax(136px, 34%) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto;
+  }
+  .schematic-hotspot-card__product-row { display: contents; }
+  .schematic-hotspot-card__image {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    width: auto;
+    min-width: 0;
+    flex: none;
+  }
+  .schematic-hotspot-card__info { grid-column: 2; grid-row: 1; }
+  .schematic-hotspot-card__footer {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: end;
+    padding: 0 16px 13px;
+  }
+  .schematic-hotspot-card__compatibility { display: none; }
+}
