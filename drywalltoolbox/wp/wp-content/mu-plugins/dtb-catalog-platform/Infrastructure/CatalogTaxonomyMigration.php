@@ -11,6 +11,8 @@ final class DTB_CatalogTaxonomyMigration {
 
 	private const OPTION_VERSION = 'dtb_catalog_taxonomy_migration_version';
 	private const PUBLIC_CATEGORY_COUNT_REPAIR_OPTION = 'dtb_catalog_public_category_counts_repaired';
+	private const PUBLIC_CATEGORY_COUNT_REPAIR_ATTEMPT_OPTION = 'dtb_catalog_public_category_count_repair_last_attempt';
+	private const PUBLIC_CATEGORY_COUNT_REPAIR_RETRY_SECONDS = 6 * 60 * 60;
 	/*
 	 * Version 1 could complete before a later catalog import recreated the
 	 * historical `goosenecks` term. Bump the idempotent migration so existing
@@ -60,6 +62,16 @@ final class DTB_CatalogTaxonomyMigration {
 			return;
 		}
 
+		// maybe_run() is hooked to init, which also runs on public requests. Keep
+		// a failed recount from repeating its taxonomy queries and log entry on
+		// every request; a later request can retry after this bounded interval.
+		$now           = time();
+		$last_attempt  = (int) get_option( self::PUBLIC_CATEGORY_COUNT_REPAIR_ATTEMPT_OPTION, 0 );
+		if ( $last_attempt > 0 && ( $now - $last_attempt ) < self::PUBLIC_CATEGORY_COUNT_REPAIR_RETRY_SECONDS ) {
+			return;
+		}
+		update_option( self::PUBLIC_CATEGORY_COUNT_REPAIR_ATTEMPT_OPTION, $now, false );
+
 		$slugs = [ 'corner-bead-tools', 'taping-finishing-tools' ];
 		$terms = get_terms(
 			[
@@ -81,15 +93,22 @@ final class DTB_CatalogTaxonomyMigration {
 		clean_term_cache( $term_ids, 'product_cat' );
 
 		$counts = [];
+		$missing_term_ids = [];
 		foreach ( $term_ids as $term_id ) {
 			$term = get_term( $term_id, 'product_cat' );
 			if ( $term instanceof WP_Term ) {
 				$counts[ $term->slug ] = (int) $term->count;
+			} else {
+				$missing_term_ids[] = $term_id;
 			}
 		}
 		if ( count( $counts ) !== count( $slugs ) || in_array( 0, $counts, true ) ) {
 			if ( class_exists( 'DTB_Logger' ) ) {
-				DTB_Logger::error( 'Public catalog category count repair did not restore expected counts', [ 'slugs' => $slugs ] );
+				DTB_Logger::error( 'Public catalog category count repair returned missing or zero counts', [
+					'slugs'            => $slugs,
+					'counts'           => $counts,
+					'missing_term_ids' => $missing_term_ids,
+				] );
 			}
 			return;
 		}

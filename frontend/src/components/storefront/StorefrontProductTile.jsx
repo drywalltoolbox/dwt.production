@@ -70,7 +70,6 @@ export default function StorefrontProductTile({ product, cardProduct, onOpenModa
   // A real variation SKU belongs to the selected variation and is surfaced by the PDP/selector.
   const sku = isVariable ? '' : (displayProduct.sku || commerceProduct.sku || '');
   const [overlayActive, setOverlayActive] = useState(false);
-  const [overlayHasFocus, setOverlayHasFocus] = useState(false);
   const [secondaryImageRequested, setSecondaryImageRequested] = useState(false);
   const [secondaryImageReadyState, setSecondaryImageReadyState] = useState({ source: '', ready: false });
   const isMobile = useIsMobile();
@@ -300,12 +299,7 @@ export default function StorefrontProductTile({ product, cardProduct, onOpenModa
         {showDesktopOverlay && (
           <div
             ref={overlayRef}
-            aria-hidden={!overlayActive && !overlayHasFocus}
             className={`dtb-product-card__qv-overlay${overlayActive ? ' dtb-product-card__qv-overlay--active' : ''}`}
-            onFocusCapture={() => setOverlayHasFocus(true)}
-            onBlurCapture={(event) => {
-              if (!event.currentTarget.contains(event.relatedTarget)) setOverlayHasFocus(false);
-            }}
             onClick={(event) => {
               event.stopPropagation();
               closeOverlay();
@@ -315,7 +309,6 @@ export default function StorefrontProductTile({ product, cardProduct, onOpenModa
             <div className={`dtb-product-card__qv-actions${overlayActive ? ' dtb-product-card__qv-actions--active' : ''}`}>
               <button
                 type="button"
-                tabIndex={overlayActive ? 0 : -1}
                 className="dtb-product-card__qv-btn"
                 onClick={handleQuickView}
                 aria-label={`Quick view ${name}`}

@@ -160,6 +160,10 @@
       ],
       "links": [
         { "label": "Read the Automatic Tapers guide", "href": "/help/guides/automatic-taper-setup" },
+        { "label": "Read the replacement parts guide", "href": "/help/guides/find-a-replacement-part" },
+        { "label": "Shop automatic tapers", "href": "/category/automatic-tapers" },
+        { "label": "Browse replacement parts", "href": "/category/replacement-parts" },
+        { "label": "View automatic taper schematics", "href": "/parts?schematic_category=automatic-tapers" },
         { "label": "Review repair services", "href": "/repairs" },
         { "label": "Visit the Help Center", "href": "/help" }
       ]

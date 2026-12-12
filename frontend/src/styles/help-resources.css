@@ -284,6 +284,39 @@
   margin-top: 18px;
 }
 
+.help-resource-shortcuts {
+  margin-top: 34px;
+  padding-top: 22px;
+  border-top: 1px solid var(--resource-line);
+}
+
+.help-resource-shortcuts h2 {
+  margin: 0 0 12px;
+  color: var(--resource-ink);
+  font-size: 1.08rem;
+  letter-spacing: -.02em;
+}
+
+.help-resource-shortcuts ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.help-resource-shortcuts a {
+  color: var(--resource-blue);
+  font-size: .9rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.help-resource-shortcuts a:hover {
+  text-decoration: underline;
+}
+
 .help-resource-results-heading {
   margin: 6px 0 15px;
 }

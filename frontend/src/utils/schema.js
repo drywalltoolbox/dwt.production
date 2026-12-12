@@ -225,19 +225,33 @@ export function buildBrandDirectorySchema(brands = []) {
 }
 
 export function buildBrandCollectionSchema(brand, options = {}) {
-  const { basePath = '/products/brands', collectionLabel = 'Products' } = options || {};
+  const { basePath = '/products/brands', collectionLabel = 'Products', description: customDescription } = options || {};
   if (!brand?.label || !brand?.slug) return null;
   const path = `${basePath}/${brand.slug}`;
   return {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
     name: `Shop ${brand.label} ${collectionLabel}`,
-    description: collectionLabel === 'Replacement Parts'
+    description: customDescription || (collectionLabel === 'Replacement Parts'
       ? `Browse replacement parts for ${brand.label} tools at Drywall Toolbox.`
-      : `Explore products from ${brand.label} by category at Drywall Toolbox.`,
+      : `Explore products from ${brand.label} by category at Drywall Toolbox.`),
     url: canonicalSiteUrl(path),
     about: { '@type': 'Brand', name: brand.label },
   };
+}
+
+export function buildBrandCategoryDescription(brandLabel, categoryNames = []) {
+  const labels = Array.from(new Set((Array.isArray(categoryNames) ? categoryNames : [])
+    .map((category) => typeof category === 'string' ? category : category?.name)
+    .map((name) => String(name || '').trim())
+    .filter(Boolean)))
+    .slice(0, 2);
+
+  if (labels.length === 0) {
+    return `Browse ${brandLabel} by category and find replacement parts by tool model.`;
+  }
+
+  return `Browse ${brandLabel} by category: ${labels.join(', ')}. Find replacement parts by tool model.`;
 }
 
 /**

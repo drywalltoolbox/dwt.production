@@ -713,20 +713,26 @@ final class DTB_StorefrontRouteRenderer {
 			exit;
 		}
 
+		$brand_category_labels = [];
+		$brand_category_links  = '';
+		if ( $is_product_brand && ! $parts ) {
+			$brand_category_links = self::brand_category_links( $term, $path, $brand_category_labels );
+		}
+
 		$description = self::plain_text( (string) $term->description );
 		if ( $parts ) {
 			$description = 'Browse replacement parts for ' . $term->name . ' drywall tools.' . ( '' !== $description ? ' ' . $description : ' Confirm the exact model and part number before ordering.' );
+		} elseif ( $is_product_brand ) {
+			$description = self::brand_category_description( $term->name, $brand_category_labels );
 		} elseif ( '' === $description ) {
 			$description = 'Browse ' . $term->name . ' products from Drywall Toolbox.';
 		}
-		$description = self::truncate( $description, 160 );
 		$title     = $parts ? $term->name . ' Replacement Parts | Drywall Toolbox' : $term->name . ' | Drywall Toolbox';
 		if ( $is_product_brand && ! $parts ) {
-			// Keep the first-response metadata aligned with ProductsCatalogPlatform's
-			// brand-category selector metadata after React hydrates.
+			// Keep first-response metadata aligned with the brand categories React renders.
 			$title       = 'Shop ' . $term->name . ' by Category | Drywall Toolbox';
-			$description = self::truncate( 'Explore products from ' . $term->name . ' by category at Drywall Toolbox.', 160 );
 		}
+		$description = self::truncate( $description, 160 );
 		$canonical = home_url( $path );
 		$heading   = $parts ? $term->name . ' Replacement Parts' : ( $is_product_brand ? 'Shop ' . $term->name . ' by category' : $term->name );
 		$browse_url = $parts ? '/parts' : '/products';
@@ -740,7 +746,9 @@ final class DTB_StorefrontRouteRenderer {
 			$content .= '<p>Need service for your equipment? <a href="' . esc_url( home_url( '/repairs' ) ) . '">Explore tool repair services</a></p>';
 		}
 		if ( $is_product_brand && ! $parts ) {
-			$brand_category_links = self::brand_category_links( $term, $path );
+			$content .= '<p>Looking for a replacement part? <a href="' . esc_url( home_url( '/parts' ) ) . '">Find replacement parts by brand or tool</a></p>';
+		}
+		if ( $is_product_brand && ! $parts ) {
 			if ( '' !== $brand_category_links ) {
 				$content .= $brand_category_links;
 			}
@@ -786,7 +794,8 @@ final class DTB_StorefrontRouteRenderer {
 	}
 
 	/** Render canonical categories with visible products for this brand. */
-	private static function brand_category_links( WP_Term $brand, string $path ): string {
+	private static function brand_category_links( WP_Term $brand, string $path, array &$category_labels ): string {
+		$category_labels = [];
 		$brand_slug = sanitize_title( (string) basename( untrailingslashit( $path ) ) );
 		if ( '' === $brand_slug && class_exists( 'DTB_BrandNormalizer' ) ) {
 			$normalized = DTB_BrandNormalizer::normalize( (string) $brand->name );
@@ -859,11 +868,22 @@ final class DTB_StorefrontRouteRenderer {
 				continue;
 			}
 
+			$category_labels[] = $label;
 			$url     = add_query_arg( 'brand', $brand_slug, home_url( '/category/' . rawurlencode( $category_slug ) ) );
 			$links[] = '<li><a href="' . esc_url( $url ) . '">' . esc_html( $label ) . '</a></li>';
 		}
 
 		return '<nav aria-label="' . esc_attr( $brand->name . ' product categories' ) . '"><ul>' . implode( '', $links ) . '</ul></nav>';
+	}
+
+	/** Build brand-specific metadata from the same visible category links. */
+	private static function brand_category_description( string $brand_name, array $category_labels ): string {
+		$category_labels = array_slice( array_values( array_unique( array_filter( array_map( 'sanitize_text_field', $category_labels ) ) ) ), 0, 2 );
+		if ( empty( $category_labels ) ) {
+			return 'Browse ' . $brand_name . ' by category and find replacement parts by tool model.';
+		}
+
+		return 'Browse ' . $brand_name . ' by category: ' . implode( ', ', $category_labels ) . '. Find replacement parts by tool model.';
 	}
 
 	/** Build CollectionPage, visible-item ListItem, and breadcrumb data from the rendered taxonomy page. */

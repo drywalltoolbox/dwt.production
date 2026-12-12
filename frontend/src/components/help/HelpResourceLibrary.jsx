@@ -132,6 +132,15 @@ export default function HelpResourceLibrary() {
         {resources.length ? <div className="help-resource-grid">{resources.map((resource) => <ResourceCard key={resource.id} resource={resource} />)}</div> : guideState.status === 'ready' ? (
           <div className="help-resource-empty"><BookOpen size={26} aria-hidden="true" /><p>No articles match that search. Try another phrase or browse all articles.</p><button type="button" onClick={() => { setQuery(''); setGuidePageState({ query: '', page: 1 }); setSearchParams({}, { replace: true }); }}>Show all articles</button></div>
         ) : null}
+        <nav className="help-resource-shortcuts" aria-label="Related tools and services">
+          <h2>Continue with a tool or service</h2>
+          <ul>
+            <li><Link to="/category/automatic-tapers">Shop automatic tapers</Link></li>
+            <li><Link to="/category/replacement-parts">Browse replacement parts</Link></li>
+            <li><Link to="/parts?schematic_category=automatic-tapers">View automatic taper schematics</Link></li>
+            <li><Link to="/repairs">Review repair services</Link></li>
+          </ul>
+        </nav>
         {guideState.hasMore && guideState.status === 'ready' && <button className="help-guides-load-more" type="button" onClick={() => setGuidePageState({ query: submittedQuery, page: guidePage + 1 })}>Load more articles</button>}
       </main>
     </div>

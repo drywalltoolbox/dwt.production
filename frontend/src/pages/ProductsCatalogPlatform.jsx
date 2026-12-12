@@ -25,7 +25,7 @@ import { useCatalogCategory } from '../hooks/useCatalogCategory';
 import { useStorefrontNavigation } from '../hooks/useStorefrontNavigation.js';
 import { useCart } from '../context/CartContext';
 import { useWorkflowTransition } from '../context/WorkflowTransitionContext.jsx';
-import { buildBrandCollectionSchema, buildBrandDirectorySchema, buildBreadcrumbSchema, buildCategorySchema, buildSiteLinksSearchBoxSchema } from '../utils/schema';
+import { buildBrandCategoryDescription, buildBrandCollectionSchema, buildBrandDirectorySchema, buildBreadcrumbSchema, buildCategorySchema, buildSiteLinksSearchBoxSchema } from '../utils/schema';
 import { getBrandLogo } from '../utils/brandAssets.js';
 import {
   brandToSlug,
@@ -609,7 +609,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
   const pageSeoDescription = isPartsBrandRoute
     ? `Shop replacement parts for ${brandSeoName} drywall tools. Browse available parts and confirm model and part number before ordering.`
     : isBrandCategorySelectorRoute
-    ? `Explore products from ${brandSeoName} by category at Drywall Toolbox.`
+    ? buildBrandCategoryDescription(brandSeoName, brandCategoryCards.map((category) => category.name))
     : isBrandSelectorRoute
       ? 'Browse drywall tool brands and explore the products available from Drywall Toolbox.'
       : categorySeoDescription;
@@ -627,7 +627,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     ].filter(Boolean)
     : isBrandCategorySelectorRoute
     ? [
-      buildBrandCollectionSchema({ label: brandSeoName, slug: brandSlug }),
+      buildBrandCollectionSchema({ label: brandSeoName, slug: brandSlug }, { description: pageSeoDescription }),
       buildBreadcrumbSchema([
         { label: 'Home', path: '/' },
         { label: 'Brands', path: '/products/brands' },
