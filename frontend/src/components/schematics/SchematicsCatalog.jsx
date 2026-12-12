@@ -29,8 +29,11 @@ export default function SchematicsCatalog({ catalog, routeState }) {
 
   if (status === 'loading') {
     return (
-      <div className="dtb-schematics-catalog" aria-busy="true">
-        <p className="dtb-schematics-status" role="status">Loading tool diagrams…</p>
+      <div className="dtb-schematics-catalog dtb-schematics-catalog--loading" aria-busy="true">
+        <div className="dtb-schematic-loader" role="status" aria-label="Loading tool diagrams">
+          <span className="dtb-schematic-loader__spinner" aria-hidden="true" />
+          <span className="dtb-schematic-loader__label">Loading tool diagrams</span>
+        </div>
       </div>
     );
   }

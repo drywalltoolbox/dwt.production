@@ -1,0 +1,20 @@
+{
+  "audit_date": "2026-12-12",
+  "source": "Live public DTB catalog products API, projection=full, 7 pages of up to 100",
+  "live_sitemap": "https://drywalltoolbox.com/sitemap.xml and five current child sitemap responses",
+  "api_rows": 665,
+  "unique_product_slugs": 665,
+  "sitemap_product_rows": 665,
+  "unique_sitemap_product_slugs": 665,
+  "api_sitemap_exact_slug_set_match": true,
+  "slug_deltas": 0,
+  "no_screen_flag_retain_current_inclusion": 629,
+  "manual_review_before_eligibility_change": 36,
+  "missing_both_sku_and_mpn": 0,
+  "limited_content_signal": 4,
+  "parts_without_explicit_compatibility_or_schematic": 32,
+  "live_noindex_flagged_in_result": 0,
+  "criteria": "Screen flags missing SKU and MPN, very limited detail (<30 description words AND <2 feature rows AND <3 spec rows), or parts with no explicit compatibility/replacement/schematic relationship. A flag is a manual-review prompt, not an automatic noindex recommendation.",
+  "limitations": "SKU/MPN presence and catalog relationships are recorded from the live API but not independently validated against manufacturer documents for every product; automated screen does not judge originality, usefulness, duplication, or search demand.",
+  "output_file": "docs/work/dtb-frontend-seo-audit-2026-12-03/live-product-sitemap-eligibility-inventory-2026-12-12.csv"
+}

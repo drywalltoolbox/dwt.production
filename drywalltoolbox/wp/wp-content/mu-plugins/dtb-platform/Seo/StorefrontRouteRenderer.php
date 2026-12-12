@@ -721,8 +721,14 @@ final class DTB_StorefrontRouteRenderer {
 		}
 		$description = self::truncate( $description, 160 );
 		$title     = $parts ? $term->name . ' Replacement Parts | Drywall Toolbox' : $term->name . ' | Drywall Toolbox';
+		if ( $is_product_brand && ! $parts ) {
+			// Keep the first-response metadata aligned with ProductsCatalogPlatform's
+			// brand-category selector metadata after React hydrates.
+			$title       = 'Shop ' . $term->name . ' by Category | Drywall Toolbox';
+			$description = self::truncate( 'Explore products from ' . $term->name . ' by category at Drywall Toolbox.', 160 );
+		}
 		$canonical = home_url( $path );
-		$heading   = $parts ? $term->name . ' Replacement Parts' : $term->name;
+		$heading   = $parts ? $term->name . ' Replacement Parts' : ( $is_product_brand ? 'Shop ' . $term->name . ' by category' : $term->name );
 		$browse_url = $parts ? '/parts' : '/products';
 		$browse_label = $parts ? 'Browse all replacement parts' : 'Browse all products';
 		$content   = '<main class="dtb-home-static-fallback dtb-route-static-content">';
@@ -730,6 +736,9 @@ final class DTB_StorefrontRouteRenderer {
 			$content .= '<nav aria-label="Breadcrumb"><ol><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/parts' ) ) . '">Replacement Parts</a></li><li aria-current="page">' . esc_html( $term->name . ' Replacement Parts' ) . '</li></ol></nav>';
 		}
 		$content .= '<h1>' . esc_html( $heading ) . '</h1><p>' . esc_html( $description ) . '</p><p><a href="' . esc_url( home_url( $browse_url ) ) . '">' . esc_html( $browse_label ) . '</a></p>';
+		if ( $is_product_cat || $is_product_brand ) {
+			$content .= '<p>Need service for your equipment? <a href="' . esc_url( home_url( '/repairs' ) ) . '">Explore tool repair services</a></p>';
+		}
 		if ( $is_product_brand && ! $parts ) {
 			$brand_category_links = self::brand_category_links( $term, $path );
 			if ( '' !== $brand_category_links ) {

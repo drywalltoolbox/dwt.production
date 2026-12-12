@@ -124,12 +124,14 @@ function dtb_catalog_serve_storefront_product_route(): void {
 function dtb_catalog_legacy_product_route_alias( string $slug ): ?array {
 	$aliases = [
 		'columbia-tools-cfb3-side-plate' => [ 'slug' => 'side-plate', 'identifier' => 'CFB3' ],
+		'columbia-tools-door-spring' => [ 'slug' => 'door-spring', 'identifier' => 'FFB17' ],
 		'columbia-tools-door-stop-cfb11a' => [ 'slug' => 'door-stop', 'identifier' => 'CFB11A' ],
 		'columbia-tools-ffb9-flat-finishing-box-blade' => [ 'slug' => 'flat-finishing-box-blade', 'identifier' => 'FFB9' ],
 		'columbia-tools-hns7-hinged-nailspotter-blade' => [ 'slug' => 'hinged-nailspotter-blade', 'identifier' => 'HNS7' ],
 		'columbia-tools-nylatron-bushing-hffb4d' => [ 'slug' => 'nylatron-bushing', 'identifier' => 'HFFB4D' ],
 		'columbia-tools-o-ring-ct121a' => [ 'slug' => 'o-ring', 'identifier' => 'CT121A' ],
 		'columbia-tools-return-spring-ah1b' => [ 'slug' => 'return-spring', 'identifier' => 'AH1B' ],
+		'taper-piston-cup-also-cmt7' => [ 'slug' => 'taper-piston-cup', 'identifier' => 'CT111' ],
 		'platinum-10-flat-box-door-rubber-wiper-gasket-2nd-generation-fb-26-10' => [ 'slug' => 'platinum-10-flat-box-door-rubber-wiper-gasket-2nd-generation', 'identifier' => 'FB-26-10' ],
 		'platinum-2-inch-3-inch-nail-spotter-domed-hex-cap-nut-ns-34' => [ 'slug' => 'platinum-2-inch-3-inch-nail-spotter-domed-hex-cap-nut', 'identifier' => 'NS-34' ],
 		'platinum-2-inch-3-inch-nail-spotter-linkage-arm-assembly-ns-33' => [ 'slug' => 'platinum-2-inch-3-inch-nail-spotter-linkage-arm-assembly', 'identifier' => 'NS-33' ],

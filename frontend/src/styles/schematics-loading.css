@@ -20,6 +20,13 @@
   animation: dtb-schematics-content-enter var(--dtb-document-fade-duration, 180ms) var(--dtb-loading-ease, var(--dtb-ease-exit)) both;
 }
 
+.dtb-schematics-catalog--loading {
+  display: grid;
+  place-items: center;
+  min-height: clamp(18rem, 52dvh, 34rem);
+  animation: dtb-schematics-content-enter var(--dtb-document-fade-duration, 180ms) var(--dtb-loading-ease, var(--dtb-ease-exit)) both;
+}
+
 .dtb-schematic-loader {
   display: inline-flex;
   flex-direction: column;
@@ -62,35 +69,6 @@
   letter-spacing: 0.015em;
   color: var(--dtb-muted, #64748b);
   opacity: 0.78;
-}
-
-/* Catalog loading is a separate state and retains its existing compact
-   content placeholder rather than inheriting the detail-view spinner. */
-.dtb-schematics-catalog[aria-busy='true'] .dtb-schematics-status {
-  position: relative;
-  flex-direction: column;
-  align-items: flex-start;
-  width: min(100%, 18rem);
-  gap: var(--dtb-space-2);
-  animation: dtb-schematics-content-enter var(--dtb-document-fade-duration, 180ms) var(--dtb-loading-ease, var(--dtb-ease-exit)) both;
-}
-
-.dtb-schematics-catalog[aria-busy='true'] .dtb-schematics-status::after {
-  content: '';
-  display: block;
-  width: min(100%, 12rem);
-  height: 8px;
-  border-radius: var(--dtb-radius-pill, 999px);
-  background: linear-gradient(
-    90deg,
-    var(--dtb-loading-base, #e8edf5) 0%,
-    var(--dtb-loading-mid, #dce4ef) 38%,
-    var(--dtb-loading-highlight, #f8fafc) 50%,
-    var(--dtb-loading-mid, #dce4ef) 62%,
-    var(--dtb-loading-base, #e8edf5) 100%
-  );
-  background-size: 220% 100%;
-  animation: dtb-loading-pulse 1.6s ease-in-out infinite;
 }
 
 /* Reserve the final diagram geometry while the authoritative image decodes.
@@ -167,8 +145,7 @@
 @media (prefers-reduced-motion: reduce) {
   .dtb-schematic-viewer--loading,
   .dtb-schematic-loader__spinner,
-  .dtb-schematics-catalog[aria-busy='true'] .dtb-schematics-status,
-  .dtb-schematics-catalog[aria-busy='true'] .dtb-schematics-status::after,
+  .dtb-schematics-catalog--loading,
   .schematic-image-wrapper--loading .schematic-image-bounds::before,
   .dtb-schematic-hotspot-layer,
   .mobile-modal-backdrop,
