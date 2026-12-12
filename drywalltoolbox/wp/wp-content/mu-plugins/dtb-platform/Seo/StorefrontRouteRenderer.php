@@ -1053,6 +1053,7 @@ final class DTB_StorefrontRouteRenderer {
 		$links = [
 			'/products'   => 'Browse all products',
 			'/parts'      => 'Find replacement parts',
+			'/repairs'    => 'Explore tool repair services',
 		];
 		foreach ( array_slice( is_array( $product['categories'] ?? null ) ? $product['categories'] : [], 0, 5 ) as $category ) {
 			if ( ! is_array( $category ) || ! is_string( $category['slug'] ?? null ) || ! is_string( $category['name'] ?? null ) ) {

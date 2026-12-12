@@ -240,6 +240,7 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
           <SchematicPageTabs
             pages={pages}
             activePageId={activePage?.page_id}
+            schematicId={detail.id}
             onSelectPage={handleSelectPage}
           />
           <div className="dtb-schematic-workspace">

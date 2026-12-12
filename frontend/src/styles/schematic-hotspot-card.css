@@ -595,38 +595,9 @@
     height: 17px;
   }
 
-  .mobile-part-modal-overlay .schematic-hotspot-card__compatibility {
-    grid-column: 1 / -1;
-    grid-row: 2;
-    display: flex;
-    min-width: 0;
-    min-height: 58px;
-    align-items: center;
-    gap: 10px;
-    margin-top: 15px;
-    padding: 11px 4px;
-    border-top: 1px solid #e3eaf4;
-    border-bottom: 1px solid #e3eaf4;
-    color: #142b50;
-    font-size: clamp(13px, 3.7vw, 16px);
-    font-weight: 650;
-    line-height: 1.35;
-  }
-
-  .mobile-part-modal-overlay .schematic-hotspot-card__compatibility svg {
-    width: 25px;
-    height: 25px;
-    flex: 0 0 25px;
-    fill: none;
-    stroke: var(--color-primary-600, #2255ee);
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-  }
-
   .mobile-part-modal-overlay .schematic-hotspot-card__footer {
     grid-column: 1 / -1;
-    grid-row: 3;
+    grid-row: 2;
     display: flex;
     width: 100%;
     margin: 0;
@@ -681,7 +652,6 @@
     align-self: end;
     padding: 0 16px 13px;
   }
-  .schematic-hotspot-card__compatibility { display: none; }
 }
 
 .schematic-hotspot-card__request-cta { flex: 1 1 auto; }
@@ -716,6 +686,11 @@
   max-height: min(78vh, 720px);
   overflow-y: auto;
   scrollbar-width: thin;
+}
+@supports (height: 100dvh) {
+  .part-modal-detached .schematic-hotspot-card--requesting {
+    max-height: min(calc(100dvh - 32px), 720px);
+  }
 }
 .schematic-part-request__header {
   display: flex;
@@ -856,8 +831,20 @@
 
 @media (max-width: 768px) {
   .mobile-part-modal-overlay:has(.schematic-hotspot-card--requesting) {
+    box-sizing: border-box;
     width: min(calc(100vw - 28px), 560px);
-    max-height: min(88dvh, calc(100dvh - max(16px, env(safe-area-inset-top)) - max(16px, env(safe-area-inset-bottom))));
+    max-width: calc(100vw - max(14px, env(safe-area-inset-left)) - max(14px, env(safe-area-inset-right)));
+    max-height: min(88vh, calc(100vh - max(16px, env(safe-area-inset-top)) - max(16px, env(safe-area-inset-bottom))));
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+  }
+  @supports (height: 100dvh) {
+    .mobile-part-modal-overlay:has(.schematic-hotspot-card--requesting) {
+      max-height: min(88dvh, calc(100dvh - max(16px, env(safe-area-inset-top)) - max(16px, env(safe-area-inset-bottom))));
+    }
   }
   .mobile-part-modal-overlay .schematic-hotspot-card--requesting {
     display: block;
@@ -865,13 +852,21 @@
     max-height: none;
     padding: 0;
     border-radius: 24px;
-    overflow: hidden;
+    overflow: visible;
+    box-sizing: border-box;
   }
-  .mobile-part-modal-overlay .schematic-part-request { gap: 12px; padding: clamp(16px, 4.2vw, 24px); }
+  .mobile-part-modal-overlay .schematic-part-request {
+    box-sizing: border-box;
+    width: 100%;
+    gap: clamp(10px, 2.8vw, 14px);
+    padding: clamp(14px, 4.2vw, 24px);
+  }
   .mobile-part-modal-overlay .schematic-part-request__header { padding-right: 42px; }
-  .mobile-part-modal-overlay .schematic-part-request__item { grid-template-columns: minmax(88px, .82fr) minmax(0, 1.18fr); gap: 12px; }
+  .mobile-part-modal-overlay .schematic-part-request__item { grid-template-columns: minmax(76px, .82fr) minmax(0, 1.18fr); gap: clamp(8px, 2.5vw, 12px); }
+  .mobile-part-modal-overlay .schematic-part-request__image { max-height: min(42vw, 210px); }
   .mobile-part-modal-overlay .schematic-part-request__field { gap: 6px; }
   .mobile-part-modal-overlay .schematic-part-request__field > span { font-size: 14px; }
+  .mobile-part-modal-overlay .schematic-part-request__submit { min-height: 52px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

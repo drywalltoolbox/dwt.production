@@ -101,6 +101,9 @@ ErrorDocument 511 /errors/511.html
   RewriteCond %{HTTP_HOST} ^www\.drywalltoolbox\.com$ [NC]
   RewriteRule ^ https://drywalltoolbox.com%{REQUEST_URI} [R=301,L,NE]
 
+  # Exact replacement for a discontinued GSC URL; verified by matching product identity and SKU 340310.
+  RewriteRule ^products/usg-sheetrock-tools-90-degree-outside-corner-paper-face-bead-roller/?$ /products/sheetrock-tools-90-degree-outside-corner-paper-face-bead-roller [R=301,L,NE]
+
   # Retired WooCommerce product paths remain redirect-only entry points.
   # Keep Google and visitors on the canonical headless storefront URL.
   RewriteRule ^product/([^/]+)/?$ /products/$1 [R=301,L]

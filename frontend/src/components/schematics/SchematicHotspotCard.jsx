@@ -236,10 +236,6 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
   const isAdding = addingToCart === part.part_ref || localAdding;
 
   const priceLabel = canAddToCart ? `$${parsedPrice.toFixed(2)}` : null;
-  const compatibilityLabel = schematicContext?.brand
-    ? `Shown in selected ${schematicContext.brand} schematic`
-    : 'Shown in selected schematic';
-
   const titleNode = effectiveProductUrl ? (
     <Link
       to={effectiveProductUrl}
@@ -372,16 +368,6 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
         )}
         </div>
       </div>
-
-      {!isLoading && isMobile && (
-        <div className="schematic-hotspot-card__compatibility">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <circle cx="12" cy="12" r="9" />
-            <path d="m8 12 2.5 2.5L16.5 9" />
-          </svg>
-          <span>{compatibilityLabel}</span>
-        </div>
-      )}
 
       {!isLoading && (
         <div className="schematic-hotspot-card__footer">

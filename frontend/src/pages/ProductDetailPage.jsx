@@ -38,7 +38,12 @@ import ProductRelatedProducts from '../components/product/ProductRelatedProducts
 import RecentlyViewedProducts from '../components/product/RecentlyViewedProducts.jsx';
 import { hasOfficialRepairModel } from '../data/repairCatalogMap.js';
 import { useState, useEffect, useCallback, useMemo } from 'react';
-import { buildVariantSearch, getVariantParam, resolveInitialVariation } from '../utils/variationUrl.js';
+import {
+  buildVariantSearch,
+  getLegacyVariationAttributes,
+  getVariantParam,
+  resolveInitialVariation,
+} from '../utils/variationUrl.js';
 // Full-page-only calibration intentionally stays out of the Quick View chunk.
 import '../styles/product-detail-page-desktop.css';
 
@@ -113,11 +118,20 @@ export default function ProductDetailPage() {
   const { product, variations, relatedProducts, familyRelatedProducts, categoryRelatedProducts, brandRelatedProducts, relatedProductsByVariation, computed, status, error } = useCatalogProductDetail(slug);
 
   const urlVariantId = useMemo(() => getVariantParam(location.search), [location.search]);
+  const legacyVariationAttributes = useMemo(
+    () => getLegacyVariationAttributes(location.search),
+    [location.search],
+  );
 
   const resolvedInitialVariation = useMemo(
-    () => resolveInitialVariation(urlVariantId, variations),
-    [urlVariantId, variations]
+    () => resolveInitialVariation(urlVariantId, variations, legacyVariationAttributes),
+    [legacyVariationAttributes, urlVariantId, variations]
   );
+
+  useEffect(() => {
+    if (urlVariantId != null || Object.keys(legacyVariationAttributes).length === 0 || !resolvedInitialVariation?.id) return;
+    replaceVariantInAddressBar(location, Number(resolvedInitialVariation.id));
+  }, [legacyVariationAttributes, location, resolvedInitialVariation, urlVariantId]);
 
   useEffect(() => {
     let cancelled = false;
@@ -145,7 +159,11 @@ export default function ProductDetailPage() {
     ? (selectedVariation?.sku || '')
     : (selectedVariation?.sku || product?.sku || '');
   const repairServiceAvailable = product?.product_kind === 'tool'
-    && hasOfficialRepairModel(product?.brand, repairSku);
+    && (repairSku
+      ? hasOfficialRepairModel(product?.brand, repairSku)
+      : product?.is_variable && variations.some((variation) =>
+        hasOfficialRepairModel(product?.brand, variation?.sku)
+      ));
   const selectedVariationRelatedProducts = selectedVariation?.id
     ? relatedProductsByVariation?.[String(selectedVariation.id)]
     : null;

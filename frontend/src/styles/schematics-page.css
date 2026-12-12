@@ -1838,14 +1838,14 @@
   text-align: center;
 }
 .dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__title {
-  color: #172033;
+  color: var(--dtb-schematic-accent, var(--dtb-primary, #2255ee));
   font-size: clamp(.88rem, 2.1vw, 1.2rem);
   font-weight: 800;
   line-height: 1.18;
   letter-spacing: .015em;
   text-transform: uppercase;
   text-wrap: balance;
-  text-shadow: none;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, .92), 0 2px 8px rgba(255, 255, 255, .72);
 }
 .dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__text::after {
   content: '';

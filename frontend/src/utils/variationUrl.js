@@ -1,3 +1,9 @@
+import {
+  findMatchingVariation,
+  getVariationSelectionMap,
+  normalizeAttributeKey,
+} from './variationSelection.js';
+
 /**
  * frontend/src/utils/variationUrl.js
  *
@@ -33,9 +39,31 @@ export function getVariantParam(search) {
 }
 
 /**
+ * Read legacy WooCommerce variation attributes such as `attribute_pa_model`
+ * from a query string. These are retained by the `/product/` permanent
+ * redirect and must resolve to a real child variation before selecting one.
+ *
+ * @param {URLSearchParams|string|null} search
+ * @returns {Object<string,string>}
+ */
+export function getLegacyVariationAttributes(search) {
+  const params = search instanceof URLSearchParams
+    ? search
+    : (typeof search === 'string' ? new URLSearchParams(search) : null);
+  if (!params) return {};
+
+  return Object.fromEntries(
+    [...params.entries()].filter(([key, value]) => (
+      /^attribute_(?:pa_)?/i.test(key) && String(value || '').trim() !== ''
+    ))
+  );
+}
+
+/**
  * Build a URLSearchParams with ?variant=<id> set (or removed when id is null).
  *
- * Preserves all existing query params except 'variant'.
+ * Preserves unrelated query params and removes legacy attribute selectors once
+ * they have been replaced by the stable variation ID.
  *
  * @param {URLSearchParams|string|null} currentSearch  Existing query string.
  * @param {number|null} variationId  New variation ID, or null to clear.
@@ -47,10 +75,12 @@ export function buildVariantSearch(currentSearch, variationId) {
     typeof currentSearch === 'string' ? currentSearch : (currentSearch?.toString() ?? '')
   );
 
+  [...params.keys()].forEach((key) => {
+    if (key === 'variant' || /^attribute_(?:pa_)?/i.test(key)) params.delete(key);
+  });
+
   if (variationId != null && Number.isFinite(variationId) && variationId > 0) {
     params.set('variant', String(variationId));
-  } else {
-    params.delete('variant');
   }
 
   const qs = params.toString();
@@ -62,20 +92,35 @@ export function buildVariantSearch(currentSearch, variationId) {
  *
  * Resolution order (matches the system contract):
  *   1. ?variant=<id> query param — if it belongs to this parent
- *   2. null — parent context remains active until the shopper chooses
+ *   2. A complete legacy attribute query — only when it uniquely resolves to
+ *      a variation from this parent
+ *   3. null — parent context remains active until the shopper chooses
  *
  * @param {number|null}  variantParam   Parsed ?variant= value.
  * @param {Array}        variations     All child variations.
- * @param {Object|null}  computed       Computed state from the detail endpoint.
+ * @param {Object<string,string>} legacyAttributes Legacy WooCommerce query attributes.
  * @returns {Object|null}              The resolved variation object, or null.
  */
-export function resolveInitialVariation(variantParam, variations) {
+export function resolveInitialVariation(variantParam, variations, legacyAttributes = {}) {
   if (!Array.isArray(variations) || variations.length === 0) return null;
 
   if (variantParam != null) {
-    const matched = variations.find((v) => v.id === variantParam);
-    if (matched) return matched;
+    return variations.find((v) => Number(v.id) === Number(variantParam)) || null;
   }
 
-  return null;
+  const legacyEntries = Object.entries(legacyAttributes || {}).filter(([, value]) => (
+    String(value || '').trim() !== ''
+  ));
+  if (legacyEntries.length === 0) return null;
+
+  const expectedKeys = new Set(variations
+    .flatMap((variation) => Object.keys(getVariationSelectionMap(variation)))
+    .map(normalizeAttributeKey)
+    .filter(Boolean));
+  const suppliedKeys = new Set(legacyEntries
+    .map(([key]) => normalizeAttributeKey(key))
+    .filter(Boolean));
+  if (expectedKeys.size === 0 || [...expectedKeys].some((key) => !suppliedKeys.has(key))) return null;
+
+  return findMatchingVariation(variations, Object.fromEntries(legacyEntries));
 }

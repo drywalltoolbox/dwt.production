@@ -386,11 +386,14 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
   // the dedicated Parts catalog. Products is intentionally unconstrained and
   // may contain both tools and parts; Parts alone applies is_parts=1.
   const effectivePartsFilter = isPartsPage ? 1 : null;
-  // Filter choices are a catalog-wide projection, not a second product query.
-  // Keep the facet cache stable while customers search or toggle filters; the
-  // endpoint scans catalog products and search-scoped facet requests bypass its
-  // server cache. Parts remains a separate facet universe.
-  const scopedFacets = effectivePartsFilter === null ? {} : { isParts: effectivePartsFilter };
+  // General filter choices stay catalog-wide. Brand category selectors use a
+  // brand-scoped facet projection so backend taxonomy counts identify which
+  // parent category links actually have products for that brand.
+  const isBrandCategorySelector = isBrandCategorySelectorRoute || isPartsBrandSelectorRoute;
+  const scopedFacets = {
+    ...(effectivePartsFilter === null ? {} : { isParts: effectivePartsFilter }),
+    ...(isBrandCategorySelector && brandSlug ? { brand: brandSlug } : {}),
+  };
   const productQuery = effectivePartsFilter === null ? query : { ...query, isParts: effectivePartsFilter };
 
   const { facets, loading: facetsLoading, error: facetsError } = useCatalogFacets(scopedFacets);
@@ -461,7 +464,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
           .map((key) => categoriesByKey.get(key))
           .filter(Boolean);
         const categoryMatches = childCategories.length ? childCategories : directCategories;
-        if (categoryMatches.length === 0) return null;
+        if (categoryMatches.length === 0 && !isBrandCategorySelector) return null;
 
         const columbiaPreview = brandToSlug(selectedBrandFacet?.slug || selectedBrand) === 'columbia-taping-tools'
           ? COLUMBIA_PARENT_CATEGORY_PREVIEWS[parentKey]
@@ -481,12 +484,14 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
           ...group,
           name: group.label,
           key: group.key || group.slug,
-          count: categoryMatches.reduce((sum, category) => sum + category.count, 0),
+          count: isBrandCategorySelector
+            ? group.count
+            : categoryMatches.reduce((sum, category) => sum + category.count, 0),
           preview: previewUrl ? { url: previewUrl } : undefined,
         };
       })
       .filter(Boolean);
-  }, [brandSlug, facets?.displayCategoriesByBrand, facets?.navigationGroups, selectedBrand, selectedBrandFacet]);
+  }, [brandSlug, facets?.displayCategoriesByBrand, facets?.navigationGroups, isBrandCategorySelector, selectedBrand, selectedBrandFacet]);
 
   const selectedDisplayCategories = useMemo(
     () => query.displayCategory || [],
