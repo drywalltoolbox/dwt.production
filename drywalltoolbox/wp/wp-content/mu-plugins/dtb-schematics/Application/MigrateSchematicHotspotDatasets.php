@@ -334,7 +334,14 @@ function dtb_schematic_hotspot_merge_source_datasets( string $canonical_id, arra
 	foreach ( $sources as $source_index => $source ) {
 		$dataset    = (array) ( $source['dataset'] ?? [] );
 		$page       = isset( $source['page'] ) ? (int) $source['page'] : null;
-		$checksums[] = (string) ( $dataset['checksum'] ?? '' );
+		// Page assignment affects the normalized dataset just as much as source
+		// bytes do. Include it so changing a combined multi-page source from a
+		// page override to its embedded per-occurrence page values triggers a
+		// real migration instead of being incorrectly skipped as unchanged.
+		$checksums[] = hash(
+			'sha256',
+			(string) ( $dataset['checksum'] ?? '' ) . '|page=' . ( null === $page ? 'source' : (string) $page )
+		);
 		$all_legacy = $all_legacy && 'legacy' === ( $dataset['source_schema'] ?? '' );
 		foreach ( (array) ( $dataset['parts_catalog'] ?? [] ) as $part ) {
 			$part_ref = (string) ( $part['part_ref'] ?? '' );
