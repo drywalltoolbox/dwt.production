@@ -288,6 +288,16 @@ jobs:
           curl --fail --silent --show-error --head --max-time 30 https://drywalltoolbox.com/wp-json/ >/dev/null
           curl --fail --silent --show-error --head --max-time 30 https://drywalltoolbox.com/checkout/ >/dev/null
 
+      - name: Purge SiteGround page and object caches
+        id: purge_cache
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          printf -v remote '%q ' wp "--path=$PUBLIC_HTML_ROOT/wp" sg purge
+          ssh -i "$HOME/.ssh/siteground_frontend" -p "$SITEGROUND_PORT" -o BatchMode=yes -o IdentitiesOnly=yes \
+            -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
+            "$SITEGROUND_USER@$SITEGROUND_HOST" "$remote"
+
       - name: Summarize production deployment
         if: always()
         env:
@@ -302,6 +312,7 @@ jobs:
             echo "| Source | \`$SOURCE_SHA\` |"
             echo "| Target | \`/public_html\` |"
             echo "| Publish step | \`${{ steps.publish_release.outcome || 'not_checked' }}\` |"
+            echo "| SiteGround page and object cache purge | \`${{ steps.purge_cache.outcome || 'not_checked' }}\` |"
             echo "| URL | https://drywalltoolbox.com/ |"
           } >> "$GITHUB_STEP_SUMMARY"
 

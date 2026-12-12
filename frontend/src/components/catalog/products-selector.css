@@ -1154,3 +1154,101 @@
     transform: none !important;
   }
 }
+
+.dtb-brand-featured-links {
+  margin: clamp(1.5rem, 3vw, 2.5rem) 0 0;
+  padding-top: clamp(1.25rem, 2.4vw, 2rem);
+  border-top: 1px solid rgba(15, 23, 42, 0.12);
+}
+
+.dtb-brand-featured-links__header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.dtb-brand-featured-links__header h2 {
+  margin: 0;
+  color: var(--dtb-ink, #0f172a);
+  font-size: clamp(1.2rem, 1.8vw, 1.55rem);
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.dtb-brand-featured-links__header p {
+  margin: .35rem 0 0;
+  color: var(--dtb-muted, #526d91);
+  font-size: .95rem;
+  line-height: 1.45;
+}
+
+.dtb-brand-featured-links__parts {
+  flex: 0 0 auto;
+  color: var(--dtb-primary, #0878ff);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.dtb-brand-featured-links__parts:focus-visible,
+.dtb-brand-featured-links__product:focus-visible {
+  outline: 3px solid var(--dtb-primary, #0878ff);
+  outline-offset: 3px;
+}
+
+.dtb-brand-featured-links__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .65rem .85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dtb-brand-featured-links__product {
+  display: flex;
+  min-height: 3.5rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .75rem .9rem;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  border-radius: .65rem;
+  background: #fff;
+  color: var(--dtb-ink, #0f172a);
+  font-weight: 650;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.dtb-brand-featured-links__product:hover {
+  border-color: rgba(8, 120, 255, 0.48);
+  color: var(--dtb-primary, #0878ff);
+}
+
+.dtb-brand-featured-links__sku {
+  flex: 0 0 auto;
+  color: var(--dtb-muted, #526d91);
+  font-size: .8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.dtb-brand-featured-links__status {
+  margin: 0;
+  color: var(--dtb-muted, #526d91);
+}
+
+@media (max-width: 39.99rem) {
+  .dtb-brand-featured-links__header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: .7rem;
+  }
+
+  .dtb-brand-featured-links__list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

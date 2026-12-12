@@ -1,5 +1,6 @@
 import BackButton from '../shared/BackButton.jsx';
 import { useEffect, useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { brandToSlug } from '../../utils/catalogUrlState.js';
 import { resolveCategoryThumbnail } from '../../utils/categoryThumbnailImages.js';
 import { MediaSelectorCard, SelectorGrid } from '../selectors/SelectorCards.jsx';
@@ -284,6 +285,10 @@ export default function ProductsCategorySelector({
   allProductsLabel = 'All Products',
   logoOnlyHeader = false,
   loading = false,
+  featuredProducts = [],
+  featuredProductsLoading = false,
+  featuredProductsError = null,
+  partsHref = '',
   headerTitle,
   headerDescription,
   schematicSelector = false,
@@ -347,6 +352,45 @@ export default function ProductsCategorySelector({
           />
         ))}
       </SelectorGrid>
+
+      {!partsSelector && (partsHref || featuredProducts.length > 0 || featuredProductsLoading || featuredProductsError) && (
+        <section className="dtb-brand-featured-links" aria-labelledby="dtb-brand-featured-links-title" aria-busy={featuredProductsLoading}>
+          <div className="dtb-brand-featured-links__header">
+            <div>
+              <h2 id="dtb-brand-featured-links-title">Shop {brand} tools and parts</h2>
+              <p>Open a product directly or browse replacement parts for this brand.</p>
+            </div>
+            {partsHref && (
+              <Link className="dtb-brand-featured-links__parts" to={partsHref}>
+                Browse {brand} replacement parts
+              </Link>
+            )}
+          </div>
+
+          {featuredProductsLoading && featuredProducts.length === 0 && (
+            <p className="dtb-brand-featured-links__status" role="status">Loading products…</p>
+          )}
+
+          {featuredProductsError && !featuredProductsLoading && featuredProducts.length === 0 && (
+            <p className="dtb-brand-featured-links__status" role="status">
+              Product links could not load right now. Choose a category above or browse replacement parts.
+            </p>
+          )}
+
+          {featuredProducts.length > 0 && (
+            <ul className="dtb-brand-featured-links__list">
+              {featuredProducts.map((product) => (
+                <li key={product.slug}>
+                  <Link className="dtb-brand-featured-links__product" to={`/products/${encodeURIComponent(product.slug)}`}>
+                    <span>{product.name}</span>
+                    {product.sku && <span className="dtb-brand-featured-links__sku">SKU {product.sku}</span>}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      )}
     </div>
   );
 }

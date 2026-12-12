@@ -90,6 +90,13 @@ frontend directory; never use `rsync --delete` against it.
 After deployment the workflow verifies the root document, emitted asset URLs,
 WordPress REST, native checkout, and remote file checksums. Browser-level
 payment acceptance remains a separate WooPayments production-readiness check.
+After those checks pass, it runs `wp --path="$PUBLIC_HTML_ROOT/wp" sg purge`
+over the same production SSH connection. SiteGround documents this
+command as purging the site's Dynamic, File-based, and Object caches. A purge
+failure fails the publish job and appears separately in its deployment
+summary, so the already-published release is visible while cache invalidation
+still requires attention. This relies on SiteGround's Speed Optimizer WP-CLI
+command being available for the production WordPress installation.
 
 GitHub Actions run logs follow the repository or organization Actions
 retention setting; workflow YAML cannot set a separate log-retention period.

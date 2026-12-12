@@ -380,7 +380,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
   const isPartsBrandCategoryRoute = isPartsBrandRoute && Boolean(categorySlug);
   const isAllProductsRoute = location.pathname === '/products' && !query.search.trim();
   const isSelectorRoute = !forceProductGrid && (isBrandSelectorRoute || isBrandCategorySelectorRoute || isPartsBrandSelectorRoute);
-  const productsEnabled = !isSelectorRoute || Boolean(query.search);
+  const productsEnabled = !isSelectorRoute || Boolean(query.search) || isBrandCategorySelectorRoute;
 
   // There are two storefront catalog scopes: the general Products catalog and
   // the dedicated Parts catalog. Products is intentionally unconstrained and
@@ -394,7 +394,9 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     ...(effectivePartsFilter === null ? {} : { isParts: effectivePartsFilter }),
     ...(isBrandCategorySelector && brandSlug ? { brand: brandSlug } : {}),
   };
-  const productQuery = effectivePartsFilter === null ? query : { ...query, isParts: effectivePartsFilter };
+  const productQuery = isBrandCategorySelectorRoute && !query.search
+    ? { ...query, perPage: 4 }
+    : (effectivePartsFilter === null ? query : { ...query, isParts: effectivePartsFilter });
 
   const { facets, loading: facetsLoading, error: facetsError } = useCatalogFacets(scopedFacets);
   const { items, pagination, loading: itemsLoading, error: productsError } = useCatalogProducts(productQuery, { enabled: productsEnabled });
@@ -998,6 +1000,14 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
             brandLogo={isPartsBrandSelectorRoute ? null : (selectedBrandFacet?.logo || getBrandLogo(selectedBrand))}
             categories={brandCategoryCards}
             loading={facetsLoading}
+            featuredProducts={isBrandCategorySelectorRoute
+              ? mappedProducts.filter((product) => !product.is_parts && product.slug).slice(0, 4)
+              : []}
+            featuredProductsLoading={isBrandCategorySelectorRoute && itemsLoading}
+            featuredProductsError={isBrandCategorySelectorRoute ? productsError : null}
+            partsHref={isBrandCategorySelectorRoute
+              ? `/parts/brands/${encodeURIComponent(selectedBrandFacet?.slug || brandSlug)}`
+              : ''}
             onBack={resetToBrandList}
             allProductsLabel={isPartsPage ? 'All Parts' : 'All Products'}
           />

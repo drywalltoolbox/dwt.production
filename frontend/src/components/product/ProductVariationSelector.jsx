@@ -1,6 +1,19 @@
 import { m as Motion, AnimatePresence, useReducedMotion } from 'framer-motion';
-import { normalizeAttributeKey } from '../../utils/variationSelection.js';
+import {
+  normalizeAttributeKey,
+  normalizeAttributeValue,
+} from '../../utils/variationSelection.js';
 import { dtbSpring, dtbTransition, reducedTransition } from '../../motion/dtbMotion.js';
+
+function normalizeSelectorOptionValue(value) {
+  return normalizeAttributeValue(value)
+    .replace(/\b(?:inches|inch|in)\b\.?/g, ' ')
+    .replace(/\b(?:feet|foot|ft)\b\.?/g, ' ')
+    .replace(/["']/g, '')
+    .replace(/\s*([/-])\s*/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
 
 function attributeLabel(attr) {
   return (attr?.name || '').replace(/^pa_/i, '').replace(/[_-]+/g, ' ').trim();
@@ -42,7 +55,8 @@ export default function ProductVariationSelector({
 
             <div className="dtb-variant-rail">
               {options.map((option) => {
-                const selected = `${selectedValue}` === `${option.value}`;
+                const selected = normalizeSelectorOptionValue(selectedValue)
+                  === normalizeSelectorOptionValue(option.value);
                 const soldOut = option.status === 'sold-out';
                 const unavailable = option.status === 'unavailable';
                 const disabled = !variationsLoading && unavailable;
