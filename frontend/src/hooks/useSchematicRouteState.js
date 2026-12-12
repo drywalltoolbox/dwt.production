@@ -90,12 +90,16 @@ export function useSchematicRouteState() {
     if (nextPage) params.set('page', String(nextPage));
     navigate({ pathname: next, search: params.toString() ? `?${params}` : '' });
   }, [navigate]);
-  const setPage = useCallback((nextPage) => {
+  const setPage = useCallback((nextPage, nextVariantSku = '') => {
     const params = new URLSearchParams(searchParams);
     if (nextPage) params.set('page', String(nextPage));
     else params.delete('page');
-    navigate({ pathname: location.pathname, search: params.toString() ? `?${params}` : '' }, { replace: true });
-  }, [location.pathname, navigate, searchParams]);
+    if (nextVariantSku) params.delete('variant');
+    const nextPath = nextVariantSku && routeParts
+      ? buildSchematicDetailPath(schematicId, routeParts.brandId, nextVariantSku)
+      : location.pathname;
+    navigate({ pathname: nextPath, search: params.toString() ? `?${params}` : '' }, { replace: true });
+  }, [location.pathname, navigate, routeParts, schematicId, searchParams]);
   const setVariant = useCallback((nextVariant) => {
     if (!schematicId || !routeParts) return;
     const next = buildSchematicDetailPath(schematicId, routeParts.brandId, nextVariant);

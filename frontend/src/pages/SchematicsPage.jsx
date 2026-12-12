@@ -66,8 +66,8 @@ function SchematicsPageInner() {
     }
   }, [routeState]);
 
-  const handlePageChange = useCallback((pageNumber) => {
-    routeState.setPage(pageNumber);
+  const handlePageChange = useCallback((pageNumber, variantSku = '') => {
+    routeState.setPage(pageNumber, variantSku);
   }, [routeState]);
 
   const handleSelectVariant = useCallback(({ type, id }) => {

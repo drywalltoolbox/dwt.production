@@ -29,6 +29,9 @@ export default function ToolSelector({ brandName, brandLogo, categoryName, tools
         slug: tool.id,
         name: tool.title,
         count: tool.page_count || 0,
+        selectorCardClassName: ['tapetech-80xxtt', 'tapetech-81xxtt'].includes(tool.id)
+          ? 'dtb-selector-card--tape-handle-preview'
+          : '',
       }))}
       onBack={onBack}
       onSelectCategory={(tool) => onSelectTool(tool.id)}

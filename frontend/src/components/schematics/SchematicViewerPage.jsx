@@ -91,14 +91,39 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
   }, [detail, catalogItems, initialVariant, schematicId]);
 
   const pages = useMemo(() => detail?.pages || [], [detail]);
+  // Some family records contain one diagram page per catalog size. In that
+  // case the page tabs already are the variant selector; rendering the shared
+  // variant pills as well creates two independent controls for the same four
+  // diagrams. Match pages to variants by the explicit SKU printed in each
+  // page label so other multi-page schematics keep their existing controls.
+  const pageVariants = useMemo(() => {
+    if (variantNavigation.mode !== 'shared' || pages.length < 2 || pages.length !== variantNavigation.items.length) return [];
+    const matches = pages.map((page) => {
+      const label = String(page.label || '').toLowerCase();
+      return variantNavigation.items.find((item) => item.sku && label.includes(String(item.sku).toLowerCase())) || null;
+    });
+    const ids = matches.filter(Boolean).map((item) => item.id);
+    return matches.every(Boolean) && new Set(ids).size === variantNavigation.items.length ? matches : [];
+  }, [pages, variantNavigation]);
+  const pagesRepresentVariants = pageVariants.length === pages.length && pages.length > 1;
   const activePage = useMemo(() => {
     if (pages.length === 0) return null;
     if (initialPage) {
       const byNumber = pages.find((p) => p.page_number === Number(initialPage));
       if (byNumber) return byNumber;
     }
+    if (pagesRepresentVariants && initialVariant) {
+      const variant = variantNavigation.items.find(
+        (item) => item.id === initialVariant || item.apiKey === initialVariant || slugVariant(item.sku) === initialVariant,
+      );
+      const variantIndex = variant ? pageVariants.findIndex((item) => item?.id === variant.id) : -1;
+      if (variantIndex >= 0) return pages[variantIndex];
+    }
     return pages[0];
-  }, [pages, initialPage]);
+  }, [pages, initialPage, pagesRepresentVariants, initialVariant, pageVariants, variantNavigation.items]);
+  const activePageVariant = pagesRepresentVariants
+    ? pageVariants[pages.findIndex((page) => page.page_id === activePage?.page_id)] || null
+    : null;
 
   // Hotspot occurrences carry the raw legacy label as `part_ref` (e.g.
   // `AH 7-2.5"`) while resolved parts carry an already-slugged `part_ref`
@@ -118,7 +143,10 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
       setFocusedHotspotId(null);
       setSelectedHotspotId(null);
       setPartsOpen(false);
-      onPageChange(page.page_number);
+      const variant = pagesRepresentVariants
+        ? pageVariants[pages.findIndex((item) => item.page_id === page.page_id)]
+        : null;
+      onPageChange(page.page_number, variant?.sku || '');
     }
   }
 
@@ -195,7 +223,7 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
         const brandName = humanizeLabel(detail.brand?.name, brandId);
         const toolSlug = getSchematicToolSlug(detail.id, brandId) || detail.id;
         const toolName = detail.title || humanizeLabel(toolSlug, toolSlug);
-        const activeVariant = variantNavigation.items.find(
+        const activeVariant = activePageVariant || variantNavigation.items.find(
           (item) => String(item.id) === String(variantNavigation.activeId),
         ) || null;
         const viewerTitle = activeVariant
@@ -223,11 +251,13 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
                 categoryName={humanizeLabel(detail.category?.name, detail.category?.id)}
                 onBack={() => onBack(detail.brand?.id, detail.category?.id)}
               />
-              <SchematicVariantPills
-                variants={variantNavigation.items}
-                activeVariantId={variantNavigation.activeId}
-                onSelectVariant={(id) => onSelectVariant({ type: variantNavigation.mode, id })}
-              />
+              {!pagesRepresentVariants && (
+                <SchematicVariantPills
+                  variants={variantNavigation.items}
+                  activeVariantId={variantNavigation.activeId}
+                  onSelectVariant={(id) => onSelectVariant({ type: variantNavigation.mode, id })}
+                />
+              )}
             </div>
           </>
         );

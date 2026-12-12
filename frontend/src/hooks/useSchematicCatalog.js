@@ -18,6 +18,19 @@ import { canonicalizeSchematicBrandId } from '../data/schematicBrands.js';
 // Temporary storefront suppression while Asgard schematic data is incomplete.
 const HIDDEN_SCHEMATIC_BRAND_IDS = new Set(['asgard']);
 
+// User-supplied product photos are the canonical selector previews for these
+// two handle families; keep this presentation override in the storefront.
+const TOOL_PREVIEW_OVERRIDES = new Map([
+  ['tapetech-80xxtt', {
+    url: '/brands/TapeTech/selector-images/tapetech-80xxtt-feature.jpg',
+    source: 'selector_override',
+  }],
+  ['tapetech-81xxtt', {
+    url: '/brands/TapeTech/selector-images/tapetech-81xxtt-feature.jpg',
+    source: 'selector_override',
+  }],
+]);
+
 const CATEGORY_PREVIEW_OVERRIDES = new Map([
   [
     'columbia::compound-tubes',
@@ -72,6 +85,7 @@ export function useSchematicCatalog() {
             ))
             .map((item) => ({
               ...item,
+              preview: TOOL_PREVIEW_OVERRIDES.get(item?.id) || item.preview,
               title: humanizeLabel(item?.title, item?.id),
               brand: item?.brand
                 ? { ...item.brand, name: canonicalBrandLabel(humanizeLabel(item.brand.name, item.brand.id)) }

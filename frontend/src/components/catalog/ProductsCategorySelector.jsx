@@ -267,7 +267,10 @@ function ProductCategoryCard({ brand, brandSlug, category, index, partsSelector 
       to={to}
       badge={getSelectorOptionBadge(category)}
       media={media}
-      className={isAllProducts ? 'dtb-selector-card--all-products' : ''}
+      className={[
+        isAllProducts ? 'dtb-selector-card--all-products' : '',
+        category?.selectorCardClassName || '',
+      ].filter(Boolean).join(' ')}
       showChevron={false}
       onClick={schematicSelector ? () => onSelectCategory?.(category) : undefined}
     />

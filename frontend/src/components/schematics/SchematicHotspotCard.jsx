@@ -20,6 +20,7 @@ import { Link } from 'react-router-dom';
 import { CheckCircle2, Mail, MessageSquareText, Send, ShoppingCart, UserRound, X } from 'lucide-react';
 import { apiClient } from '../../api/client';
 import { useCart } from '../../context/CartContext';
+import { TAPETECH_PART_DESCRIPTIONS } from '../../data/tapetechPartDescriptions';
 import { useHotspotProduct } from '../../hooks/useHotspotProduct';
 import { resolveStorefrontUrl } from '../../utils/documentNavigation';
 
@@ -209,7 +210,6 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
 
   if (!part) return null;
 
-  const displayName = part.title || 'Part';
   const displayCode = part.sku || part.mpn || '';
   const codeLabel = 'SKU';
 
@@ -217,6 +217,13 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
   // identity fields. In that case, prefer the exact-SKU resolver's fresh
   // variation-aware result over the stale projection.
   const wcProduct = fetchedProduct || projectedProduct;
+  const schematicTitle = typeof part.title === 'string' ? part.title.trim() : '';
+  const hasGenericTitle = !schematicTitle
+    || /^TapeTech part(?:\s|$)/i.test(schematicTitle)
+    || /^Part\s*\([^)]*\)$/i.test(schematicTitle);
+  const displayName = hasGenericTitle
+    ? (wcProduct?.name || TAPETECH_PART_DESCRIPTIONS[displayCode] || schematicTitle || 'Part')
+    : schematicTitle;
   const isStaticResolved = part.resolution_state === 'resolved';
   const isStaticAvailable = part.available !== false;
   const staticStockStatus = isStaticResolved && isStaticAvailable ? 'instock' : 'unknown';

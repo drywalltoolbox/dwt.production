@@ -1821,6 +1821,10 @@
   transform: scale(1.015);
   transition: none;
 }
+.dtb-schematics-page--catalog .dtb-selector-card--tape-handle-preview .dtb-selector-card__image {
+  filter: none;
+  transform: none;
+}
 .dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__scrim {
   background: transparent;
 }
