@@ -101,6 +101,35 @@ ErrorDocument 511 /errors/511.html
   RewriteCond %{HTTP_HOST} ^www\.drywalltoolbox\.com$ [NC]
   RewriteRule ^ https://drywalltoolbox.com%{REQUEST_URI} [R=301,L,NE]
 
+  # Exact replacement for a discontinued GSC URL; verified by matching product identity and SKU 340310.
+  RewriteRule ^products/usg-sheetrock-tools-90-degree-outside-corner-paper-face-bead-roller/?$ /products/sheetrock-tools-90-degree-outside-corner-paper-face-bead-roller [R=301,L,NE]
+
+  # Exact retired product URL replacements; each destination is a published product with matching brand and SKU/MPN.
+  # Columbia Tools CFB4
+  RewriteRule ^products/columbia-tools-corner-flusher-box-door/?$ /products/corner-flusher-box-door [R=301,L,NE]
+  # Columbia Tools CFB7
+  RewriteRule ^products/columbia-tools-door-gasket/?$ /products/door-gasket [R=301,L,NE]
+  # Columbia Tools HNS15
+  RewriteRule ^products/columbia-tools-door-gasket-for-hinged-nailspotters/?$ /products/door-gasket-for-hinged-nailspotters [R=301,L,NE]
+  # Columbia Tools AH1
+  RewriteRule ^products/columbia-tools-head-casting-for-ah1-angle-heads/?$ /products/head-casting-for-angle-heads [R=301,L,NE]
+  # Columbia Tools HNS4
+  RewriteRule ^products/columbia-tools-hinged-nailspotter-door/?$ /products/hinged-nailspotter-door [R=301,L,NE]
+  # USG Sheetrock Tools 340317
+  RewriteRule ^products/inside-90-hopper-gate-for-usg-sheetrock-tools-bead-hopper/?$ /products/inside-90-hopper-gate-for-bead-hopper [R=301,L,NE]
+  # USG Sheetrock Tools SRS1
+  RewriteRule ^products/leg-band-with-pad-for-usg-sheetrock-tools-stilts/?$ /products/leg-band-with-pad-for-stilts [R=301,L,NE]
+  # Columbia Tools MH4
+  RewriteRule ^products/mh4-matrix-handle-grip-anodized-black/?$ /products/matrix-handle-grip-anodized-black [R=301,L,NE]
+  # TapeTech 804003F
+  RewriteRule ^products/tapetech-grip-assembly-for-box-handle/?$ /products/grip-assembly-for-box-handle [R=301,L,NE]
+  # USG Sheetrock Tools 340318
+  RewriteRule ^products/outside-90-hopper-gate-for-usg-sheetrock-tools-bead-hopper/?$ /products/outside-90-hopper-gate-for-bead-hopper [R=301,L,NE]
+  # USG Sheetrock Tools 340316
+  RewriteRule ^products/outside-bullnose-hopper-gate-for-usg-sheetrock-tools-bead-hopper/?$ /products/outside-bullnose-hopper-gate-for-bead-hopper [R=301,L,NE]
+  # USG Sheetrock Tools 340311
+  RewriteRule ^products/usg-sheetrock-tools-paper-face-bead-hopper/?$ /products/sheetrock-tools-paper-face-bead-hopper [R=301,L,NE]
+
   # Retired WooCommerce product paths remain redirect-only entry points.
   # Keep Google and visitors on the canonical headless storefront URL.
   RewriteRule ^product/([^/]+)/?$ /products/$1 [R=301,L]
