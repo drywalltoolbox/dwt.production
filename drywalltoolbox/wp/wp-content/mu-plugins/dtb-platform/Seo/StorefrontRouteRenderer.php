@@ -1316,7 +1316,7 @@ final class DTB_StorefrontRouteRenderer {
 			$browse_links = DTB_SitemapUrlRepository::homepage_links();
 			foreach (
 				[
-					'products'   => [ 'Featured products', 'Browse featured products' ],
+					'products'   => [ 'Products', 'Browse products' ],
 					'categories' => [ 'Product categories', 'Browse product categories' ],
 					'brands'     => [ 'Drywall tool brands', 'Browse manufacturers' ],
 				] as $group => [ $heading, $label ]
