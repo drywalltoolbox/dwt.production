@@ -50,7 +50,7 @@ function isNestedInteractiveTarget(target) {
   return target instanceof Element && Boolean(target.closest('button, a, input, select, textarea, [data-dtb-card-action]'));
 }
 
-export default function StorefrontProductTile({ product, cardProduct, onOpenModal, onAddToCart, index = 0, variant = 'grid', hideCommerceControls = false }) {
+export default function StorefrontProductTile({ product, cardProduct, onOpenModal, onAddToCart, onNavigate, index = 0, variant = 'grid', hideCommerceControls = false }) {
   const isVariable = Boolean(
     product?.is_variable
     || product?.type === 'variable'
@@ -189,13 +189,6 @@ export default function StorefrontProductTile({ product, cardProduct, onOpenModa
     onOpenModal?.();
   }, [closeOverlay, isMobile, onOpenModal]);
 
-  const handleImageClick = useCallback((event) => {
-    event?.stopPropagation();
-    closeOverlay();
-    if (isMobile) { onOpenModal?.(); return; }
-    if (productUrl) navigate(productUrl);
-  }, [closeOverlay, isMobile, navigate, onOpenModal, productUrl]);
-
   const warmProductRoute = useCallback(() => {
     if (productUrl) preloadRoute(productUrl);
     if (slug) {
@@ -231,12 +224,6 @@ export default function StorefrontProductTile({ product, cardProduct, onOpenModa
   const handlePointerIntent = useCallback((event) => {
     if (event.pointerType === 'mouse' || event.pointerType === 'pen') warmProductRoute();
   }, [warmProductRoute]);
-  const handleTitleClick = useCallback((event) => {
-    event.stopPropagation();
-    closeOverlay();
-    if (isMobile) { if (productUrl) navigate(productUrl); return; }
-    onOpenModal?.();
-  }, [closeOverlay, isMobile, navigate, onOpenModal, productUrl]);
   const handleAddButtonClick = useCallback((event) => {
     event.stopPropagation();
     closeOverlay();
@@ -253,27 +240,32 @@ export default function StorefrontProductTile({ product, cardProduct, onOpenModa
     return (
       <article className="dtb-search-result" aria-label={name}>
         <div className="dtb-search-result__visual">
-          <button type="button" className="dtb-search-result__image" onClick={handleImageClick} onFocus={warmProductRoute} onPointerEnter={handlePointerIntent} aria-label={`Quick view ${name}`}>
-            <ProductCardImage product={displayProduct} src={image} srcSet={imageSrcset} sizes="(max-width: 767px) 84px, 108px" alt="" className="dtb-search-result__img" padding="0" fit="contain" preferThumbnail eager={false} />
-          </button>
+          {productUrl ? <Link to={productUrl} className="dtb-search-result__image" onClick={onNavigate} onFocus={warmProductRoute} onPointerEnter={handlePointerIntent} aria-label={`View ${name}`}>
+            <ProductCardImage product={displayProduct} src={image} srcSet={imageSrcset} sizes="(max-width: 767px) 84px, 108px" alt={name} className="dtb-search-result__img" padding="0" fit="contain" preferThumbnail eager={false} />
+          </Link> : <span className="dtb-search-result__image">
+            <ProductCardImage product={displayProduct} src={image} srcSet={imageSrcset} sizes="(max-width: 767px) 84px, 108px" alt={name} className="dtb-search-result__img" padding="0" fit="contain" preferThumbnail eager={false} />
+          </span>}
         </div>
         <div className="dtb-search-result__details">
-          <button type="button" className="dtb-search-result__name" onClick={handleTitleClick} onFocus={warmProductRoute} onPointerEnter={handlePointerIntent}>{name}</button>
+          {productUrl ? <Link to={productUrl} className="dtb-search-result__name" onClick={onNavigate} onFocus={warmProductRoute} onPointerEnter={handlePointerIntent}>{name}</Link> : <span className="dtb-search-result__name">{name}</span>}
           {sku ? <span className="dtb-search-result__sku">SKU: {sku}</span> : null}
           <div className="dtb-search-result__bottom">
             <span className="dtb-search-result__prices">
               <strong className="dtb-search-result__price">{priceStr}</strong>
               {comparePriceStr ? <span className="dtb-search-result__compare">{comparePriceStr}</span> : null}
             </span>
-            {isVariable ? (
-              <button type="button" className="dtb-search-result__action dtb-search-result__options" onClick={handleQuickView} onFocus={warmProductRoute} aria-label={`View options for ${name}`}>
-                View Options
-              </button>
-            ) : outOfStock ? (
-              <button type="button" className="dtb-search-result__action" onClick={handleTitleClick} aria-label={`View ${name}`}>View</button>
-            ) : (
-              <AddToCartButton onClick={handleAddButtonClick} className="dtb-search-result__action" size="card" label="Add" productId={displayProduct.id} aria-label={`Add ${name} to cart`} data-dtb-card-action="add" />
-            )}
+            <div className="dtb-search-result__actions">
+              {isVariable ? (
+                <button type="button" className="dtb-search-result__action dtb-search-result__options" onClick={handleQuickView} onFocus={warmProductRoute} aria-label={`View options for ${name}`}>
+                  View Options
+                </button>
+              ) : (
+                <button type="button" className="dtb-search-result__action dtb-search-result__quick-view" onClick={handleQuickView} onFocus={warmProductRoute} aria-label={`Quick view ${name}`} title="Quick View">
+                  <Eye size={15} aria-hidden="true" />
+                </button>
+              )}
+              {!isVariable && !outOfStock ? <AddToCartButton onClick={handleAddButtonClick} className="dtb-search-result__action" size="card" label="Add" productId={displayProduct.id} aria-label={`Add ${name} to cart`} data-dtb-card-action="add" /> : null}
+            </div>
           </div>
         </div>
       </article>

@@ -112,6 +112,7 @@ export default function StorefrontSearchOverlay({
             cardProduct={product?.cardProduct || null}
             variant="search"
             index={index}
+            onNavigate={closeSearch}
             onOpenModal={() => openQuickView(product)}
             onAddToCart={(quantity) => handleAddToCart(product, quantity)}
           />

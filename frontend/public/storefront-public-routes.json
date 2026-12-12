@@ -178,6 +178,7 @@
         { "heading": "Troubleshoot without forcing the tool", "text": "If tape will not advance, pause and check the roll, tape path, cutter area, and dried compound. If delivery is uneven, confirm the tool is filled and primed, the compound is workable, and the path is clear. If tape lifts or wrinkles, recheck tracking and coverage on a test surface. Stop when a jam or adjustment is unclear and follow the model guide." }
       ],
       "links": [
+        { "label": "Shop automatic tapers", "href": "/category/automatic-tapers" },
         { "label": "Browse automatic taper schematics", "href": "/parts?schematic_category=automatic-tapers" },
         { "label": "Request repair service", "href": "/repairs/start" },
         { "label": "Browse more guides", "href": "/help/guides" }
@@ -195,6 +196,7 @@
         { "heading": "Pause when details do not match", "text": "If the tool label is worn, the diagram is unclear, or the part number differs, do not guess. Contact parts support with the tool model, schematic reference, and a clear photo of the old part or label so the same evidence can be checked." }
       ],
       "links": [
+        { "label": "Browse replacement parts", "href": "/category/replacement-parts" },
         { "label": "Search replacement parts", "href": "/parts" },
         { "label": "Contact parts support", "href": "/contact" },
         { "label": "Browse more guides", "href": "/help/guides" }

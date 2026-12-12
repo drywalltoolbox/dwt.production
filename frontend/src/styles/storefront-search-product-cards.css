@@ -46,6 +46,9 @@
   border: 0;
   border-radius: 9px;
   overflow: hidden;
+}
+
+a.dtb-search-result__image {
   cursor: pointer;
 }
 
@@ -79,11 +82,20 @@
   font-size: clamp(0.79rem, 3.3vw, 0.91rem);
   font-weight: 750;
   line-height: 1.22;
+  text-decoration: none;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
   overflow: hidden;
   overflow-wrap: anywhere;
+}
+
+a.dtb-search-result__name {
   cursor: pointer;
+}
+
+.dtb-search-result__name:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .dtb-search-result__sku {
@@ -102,6 +114,13 @@
   gap: 7px;
   margin-top: auto;
   min-width: 0;
+}
+
+.dtb-search-result__actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 0 0 auto;
 }
 
 .dtb-search-result__prices {
@@ -157,6 +176,11 @@
 }
 
 .dtb-search-result__action:disabled { opacity: 0.55; cursor: not-allowed; }
+
+.dtb-search-result__quick-view {
+  min-width: 40px;
+  padding-inline: 6px;
+}
 
 .dtb-search-result__image:focus-visible,
 .dtb-search-result__name:focus-visible {
