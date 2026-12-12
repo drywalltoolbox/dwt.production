@@ -1817,8 +1817,8 @@
   object-fit: contain;
   object-position: center;
   background: #fff;
-  filter: none;
-  transform: none;
+  filter: blur(1.25px);
+  transform: scale(1.015);
   transition: none;
 }
 .dtb-schematics-page--catalog .dtb-selector-card--media .dtb-selector-card__scrim {
