@@ -1,0 +1,227 @@
+[
+  {
+    "occurrence_id": "P01-C001",
+    "source_label": "809025",
+    "output_label": "809025",
+    "target_description": "loose pin at left lever",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C002",
+    "source_label": "804234",
+    "output_label": "804234",
+    "target_description": "left perforated connector",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C003",
+    "source_label": "800134G",
+    "output_label": "800134G",
+    "target_description": "yellow outer tube",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C004",
+    "source_label": "702031F",
+    "output_label": "702031F",
+    "target_description": "spherical collar",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C005",
+    "source_label": "059037",
+    "output_label": "059037",
+    "target_description": "upper small screw by connector joint",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C006",
+    "source_label": "800027",
+    "output_label": "800027",
+    "target_description": "rod protruding from gray housing",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C007",
+    "source_label": "808015F",
+    "output_label": "808015F",
+    "target_description": "main gray housing",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C008",
+    "source_label": "809012",
+    "output_label": "809012",
+    "target_description": "upper loose threaded fastener",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C009",
+    "source_label": "809017",
+    "output_label": "809017",
+    "target_description": "upper washer beside yellow bracket",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C010",
+    "source_label": "800008",
+    "output_label": "800008",
+    "target_description": "yellow bracket",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C011",
+    "source_label": "059143",
+    "output_label": "059143",
+    "target_description": "black pin at yellow bracket",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C012",
+    "source_label": "800021F",
+    "output_label": "800021F",
+    "target_description": "long upper rod",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C013",
+    "source_label": "059012",
+    "output_label": "059012",
+    "target_description": "horizontal screw at upper plate",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C014",
+    "source_label": "801009",
+    "output_label": "801009",
+    "target_description": "vertical pin on housing lug",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C015",
+    "source_label": "059260",
+    "output_label": "059260",
+    "target_description": "washer above spring screw",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C016",
+    "source_label": "809004",
+    "output_label": "809004",
+    "target_description": "spring screw below yellow bracket",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C017",
+    "source_label": "800018F",
+    "output_label": "800018F",
+    "target_description": "large gray mounting plate",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C018",
+    "source_label": "800016",
+    "output_label": "800016",
+    "target_description": "right toothed sector",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C019",
+    "source_label": "809017",
+    "output_label": "809017",
+    "target_description": "right upper washer",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C020",
+    "source_label": "809012",
+    "output_label": "809012",
+    "target_description": "right lower threaded fastener",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C021",
+    "source_label": "809024",
+    "output_label": "809024",
+    "target_description": "short screw under housing",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C022",
+    "source_label": "609012",
+    "output_label": "609012",
+    "target_description": "right hex nut at connector joint",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C023",
+    "source_label": "809011",
+    "output_label": "809011",
+    "target_description": "threaded knob below collar",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C024",
+    "source_label": "809024",
+    "output_label": "809024",
+    "target_description": "small screw by left lever",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  },
+  {
+    "occurrence_id": "P01-C025",
+    "source_label": "804003F",
+    "output_label": "804003F",
+    "target_description": "left gray lever assembly",
+    "verification_status": "review",
+    "source_page": 1,
+    "quantity_text": null
+  }
+]

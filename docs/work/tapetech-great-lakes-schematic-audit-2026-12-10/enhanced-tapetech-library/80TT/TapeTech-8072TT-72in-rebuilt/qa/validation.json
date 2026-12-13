@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "status": "review_draft",
+  "approved_image": {
+    "filename": "diagram/8072TT.webp",
+    "sha256": "1fd5eac6d2b8d43d6ebdc0f130e6f3b8a56ddad5fbf9bbb0706c0e9e5860efcf",
+    "width_px": 1774,
+    "height_px": 887
+  },
+  "counts": {
+    "source_occurrences": 25,
+    "ledger_occurrences": 25,
+    "output_labels": 25,
+    "hotspots": 25,
+    "verified_mappings": 0,
+    "unresolved_mappings": 25
+  },
+  "checks": {
+    "exact_text": {
+      "status": "passed",
+      "evidence": "25 printed labels visually transcribed and compared with source, including corrected 800008."
+    },
+    "occurrence_reconciliation": {
+      "status": "passed",
+      "evidence": "25 size-specific occurrences; 25 JSON and CSV records; repeated identifiers retained."
+    },
+    "mechanical_geometry": {
+      "status": "not_checked",
+      "evidence": "Generative artwork has not passed source contour verification."
+    },
+    "leader_targets": {
+      "status": "not_checked",
+      "evidence": "Manually digitized from each current image; independent review outstanding."
+    },
+    "diagram_content_preserved": {
+      "status": "failed",
+      "evidence": "Source assembly-selection note omitted from artwork; retained in README."
+    },
+    "page_context_removed": {
+      "status": "passed",
+      "evidence": "No outer page furniture visible."
+    },
+    "coordinate_bounds": {
+      "status": "passed",
+      "evidence": "All rects and vertices in bounds; normalized vertex round trip <0.001 pixel."
+    },
+    "image_hash_binding": {
+      "status": "passed",
+      "evidence": "SHA-256 of exact packaged upload bytes."
+    },
+    "hit_region_collisions": {
+      "status": "passed",
+      "evidence": "Pairwise rectangle intersection: zero overlaps."
+    },
+    "product_references": {
+      "status": "not_applicable",
+      "evidence": "No catalog evidence; links unassigned."
+    }
+  },
+  "issues": [
+    {
+      "severity": "review",
+      "occurrence_id": null,
+      "description": "Independent endpoint and mechanical geometry verification outstanding.",
+      "required_evidence_or_action": "Review overlay at zoom against artwork and manufacturer source."
+    },
+    {
+      "severity": "review",
+      "occurrence_id": null,
+      "description": "Source assembly-selection note omitted from supplied artwork.",
+      "required_evidence_or_action": "Retain model-specific selection and source note in metadata."
+    }
+  ],
+  "notes": [
+    "Viewer browser interaction not tested.",
+    "Source: TapeTech 80XXTT, rev E, updated 9/2011, page 1 of 2."
+  ]
+}

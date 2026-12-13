@@ -1,0 +1,1952 @@
+{
+  "schema_version": "1.0",
+  "drawing": {
+    "model_or_tool": "8054TT",
+    "manufacturer": "TapeTech",
+    "drawing_id": "80XXTT",
+    "drawing_title": "FINISHER HANDLE BOMS",
+    "revision": "E",
+    "source_page": 1,
+    "removed_context": [
+      "page frame",
+      "title block",
+      "branding",
+      "revision/date/page markers",
+      "other size options"
+    ]
+  },
+  "source": {
+    "filename": "image(20261213-000257).webp",
+    "sha256": "1272fbbaa7ed2c888f52ea9ad25e5671d9ce72858ab049f14b9758a5eeb970a9",
+    "width_px": 2048,
+    "height_px": 1582
+  },
+  "approved_image": {
+    "filename": "diagram/8054TT.webp",
+    "mime_type": "image/webp",
+    "sha256": "3ddb9c679ca8ca078c90b703debfb897e575ba3b00a3d009784b155d64c2d927",
+    "width_px": 1774,
+    "height_px": 887,
+    "bytes": 243794
+  },
+  "coordinate_system": {
+    "origin": "top-left",
+    "normalized_range": "0-1",
+    "image_binding": "approved_image.sha256"
+  },
+  "approval": {
+    "user_approved_image": true,
+    "approved_at": null,
+    "technical_status": "review_draft"
+  },
+  "hotspots": [
+    {
+      "id": "8054TT-P01-C001",
+      "occurrence_id": "P01-C001",
+      "callout_type": "part",
+      "mpn": "809025",
+      "printed_label": "809025",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 8,
+        "y": 529,
+        "width": 84,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.00450958,
+        "y": 0.59639233,
+        "width": 0.04735062,
+        "height": 0.02254791
+      },
+      "hit_regions_px": [
+        {
+          "x": 6,
+          "y": 527,
+          "width": 88,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.00338219,
+          "y": 0.59413754,
+          "width": 0.04960541,
+          "height": 0.0270575
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 96.5,
+          "y": 541.03
+        },
+        {
+          "x": 111.9,
+          "y": 541.03
+        },
+        {
+          "x": 127.3,
+          "y": 649.85
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.05439684,
+          "y": 0.6099549
+        },
+        {
+          "x": 0.06307779,
+          "y": 0.6099549
+        },
+        {
+          "x": 0.07175874,
+          "y": 0.73263811
+        }
+      ],
+      "target_anchor_px": {
+        "x": 127.3,
+        "y": 649.85
+      },
+      "target_anchor": {
+        "x": 0.07175874,
+        "y": 0.73263811
+      },
+      "target_description": "loose pin at left lever",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C002",
+      "occurrence_id": "P01-C002",
+      "callout_type": "part",
+      "mpn": "804254",
+      "printed_label": "804254",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 227,
+        "y": 500,
+        "width": 92,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.12795941,
+        "y": 0.56369786,
+        "width": 0.0518602,
+        "height": 0.02254791
+      },
+      "hit_regions_px": [
+        {
+          "x": 225,
+          "y": 498,
+          "width": 96,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.12683202,
+          "y": 0.56144307,
+          "width": 0.05411499,
+          "height": 0.0270575
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 323.39,
+          "y": 511.26
+        },
+        {
+          "x": 335.7,
+          "y": 511.26
+        },
+        {
+          "x": 340.84,
+          "y": 648.82
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.18229425,
+          "y": 0.57639233
+        },
+        {
+          "x": 0.18923337,
+          "y": 0.57639233
+        },
+        {
+          "x": 0.19213078,
+          "y": 0.73147689
+        }
+      ],
+      "target_anchor_px": {
+        "x": 340.84,
+        "y": 648.82
+      },
+      "target_anchor": {
+        "x": 0.19213078,
+        "y": 0.73147689
+      },
+      "target_description": "left perforated connector",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C003",
+      "occurrence_id": "P01-C003",
+      "callout_type": "part",
+      "mpn": "800154G",
+      "printed_label": "800154G",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 384,
+        "y": 471,
+        "width": 110,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.21645998,
+        "y": 0.53100338,
+        "width": 0.06200676,
+        "height": 0.02142052
+      },
+      "hit_regions_px": [
+        {
+          "x": 382,
+          "y": 469,
+          "width": 114,
+          "height": 23
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.21533258,
+          "y": 0.52874859,
+          "width": 0.06426156,
+          "height": 0.0259301
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 499.96,
+          "y": 482.51
+        },
+        {
+          "x": 514.34,
+          "y": 482.51
+        },
+        {
+          "x": 518.44,
+          "y": 500.99
+        },
+        {
+          "x": 509.2,
+          "y": 570.8
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.28182638,
+          "y": 0.54397971
+        },
+        {
+          "x": 0.28993236,
+          "y": 0.54397971
+        },
+        {
+          "x": 0.29224352,
+          "y": 0.56481398
+        },
+        {
+          "x": 0.28703495,
+          "y": 0.64351747
+        }
+      ],
+      "target_anchor_px": {
+        "x": 509.2,
+        "y": 570.8
+      },
+      "target_anchor": {
+        "x": 0.28703495,
+        "y": 0.64351747
+      },
+      "target_description": "yellow outer tube",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C004",
+      "occurrence_id": "P01-C004",
+      "callout_type": "part",
+      "mpn": "702031F",
+      "printed_label": "702031F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 513,
+        "y": 372,
+        "width": 96,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.289177,
+        "y": 0.41939121,
+        "width": 0.05411499,
+        "height": 0.02254791
+      },
+      "hit_regions_px": [
+        {
+          "x": 511,
+          "y": 370,
+          "width": 100,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.28804961,
+          "y": 0.41713641,
+          "width": 0.05636979,
+          "height": 0.0270575
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 614.95,
+          "y": 382.93
+        },
+        {
+          "x": 630.34,
+          "y": 382.93
+        },
+        {
+          "x": 657.04,
+          "y": 485.59
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.346646,
+          "y": 0.43171364
+        },
+        {
+          "x": 0.35532131,
+          "y": 0.43171364
+        },
+        {
+          "x": 0.37037204,
+          "y": 0.54745209
+        }
+      ],
+      "target_anchor_px": {
+        "x": 657.04,
+        "y": 485.59
+      },
+      "target_anchor": {
+        "x": 0.37037204,
+        "y": 0.54745209
+      },
+      "target_description": "spherical collar",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C005",
+      "occurrence_id": "P01-C005",
+      "callout_type": "part",
+      "mpn": "059037",
+      "printed_label": "059037",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 644,
+        "y": 323,
+        "width": 81,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.36302142,
+        "y": 0.36414882,
+        "width": 0.04565953,
+        "height": 0.02254791
+      },
+      "hit_regions_px": [
+        {
+          "x": 642,
+          "y": 321,
+          "width": 85,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.36189402,
+          "y": 0.36189402,
+          "width": 0.04791432,
+          "height": 0.0270575
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 729.93,
+          "y": 334.68
+        },
+        {
+          "x": 744.3,
+          "y": 334.68
+        },
+        {
+          "x": 790.5,
+          "y": 435.29
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.41145998,
+          "y": 0.3773168
+        },
+        {
+          "x": 0.41956032,
+          "y": 0.3773168
+        },
+        {
+          "x": 0.44560316,
+          "y": 0.49074408
+        }
+      ],
+      "target_anchor_px": {
+        "x": 790.5,
+        "y": 435.29
+      },
+      "target_anchor": {
+        "x": 0.44560316,
+        "y": 0.49074408
+      },
+      "target_description": "upper small screw by connector joint",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C006",
+      "occurrence_id": "P01-C006",
+      "callout_type": "part",
+      "mpn": "800027",
+      "printed_label": "800027",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 768,
+        "y": 307,
+        "width": 83,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.43291995,
+        "y": 0.34611048,
+        "width": 0.04678692,
+        "height": 0.02142052
+      },
+      "hit_regions_px": [
+        {
+          "x": 766,
+          "y": 305,
+          "width": 87,
+          "height": 23
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.43179256,
+          "y": 0.34385569,
+          "width": 0.04904171,
+          "height": 0.0259301
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 856.2,
+          "y": 318.25
+        },
+        {
+          "x": 871.6,
+          "y": 318.25
+        },
+        {
+          "x": 924.98,
+          "y": 433.23
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.48263811,
+          "y": 0.35879369
+        },
+        {
+          "x": 0.49131905,
+          "y": 0.35879369
+        },
+        {
+          "x": 0.52140924,
+          "y": 0.48842165
+        }
+      ],
+      "target_anchor_px": {
+        "x": 924.98,
+        "y": 433.23
+      },
+      "target_anchor": {
+        "x": 0.52140924,
+        "y": 0.48842165
+      },
+      "target_description": "rod protruding from gray housing",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C007",
+      "occurrence_id": "P01-C007",
+      "callout_type": "part",
+      "mpn": "808015F",
+      "printed_label": "808015F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 925,
+        "y": 235,
+        "width": 98,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.52142052,
+        "y": 0.26493799,
+        "width": 0.05524239,
+        "height": 0.02254791
+      },
+      "hit_regions_px": [
+        {
+          "x": 923,
+          "y": 233,
+          "width": 102,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.52029312,
+          "y": 0.2626832,
+          "width": 0.05749718,
+          "height": 0.0270575
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1029.7,
+          "y": 245.36
+        },
+        {
+          "x": 1047.15,
+          "y": 245.36
+        },
+        {
+          "x": 1095.4,
+          "y": 339.81
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.58043968,
+          "y": 0.27661781
+        },
+        {
+          "x": 0.59027621,
+          "y": 0.27661781
+        },
+        {
+          "x": 0.61747463,
+          "y": 0.38310034
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1095.4,
+        "y": 339.81
+      },
+      "target_anchor": {
+        "x": 0.61747463,
+        "y": 0.38310034
+      },
+      "target_description": "main gray housing",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C008",
+      "occurrence_id": "P01-C008",
+      "callout_type": "part",
+      "mpn": "809012",
+      "printed_label": "809012",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 982,
+        "y": 127,
+        "width": 82,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.5535513,
+        "y": 0.14317926,
+        "width": 0.04622322,
+        "height": 0.02142052
+      },
+      "hit_regions_px": [
+        {
+          "x": 980,
+          "y": 125,
+          "width": 86,
+          "height": 23
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5524239,
+          "y": 0.14092446,
+          "width": 0.04847802,
+          "height": 0.0259301
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1069.74,
+          "y": 137.57
+        },
+        {
+          "x": 1089.24,
+          "y": 137.57
+        },
+        {
+          "x": 1131.34,
+          "y": 182.74
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.60301015,
+          "y": 0.15509583
+        },
+        {
+          "x": 0.61400225,
+          "y": 0.15509583
+        },
+        {
+          "x": 0.63773393,
+          "y": 0.20602029
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1131.34,
+        "y": 182.74
+      },
+      "target_anchor": {
+        "x": 0.63773393,
+        "y": 0.20602029
+      },
+      "target_description": "upper loose threaded fastener",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C009",
+      "occurrence_id": "P01-C009",
+      "callout_type": "part",
+      "mpn": "809017",
+      "printed_label": "809017",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1117,
+        "y": 100,
+        "width": 81,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.62965051,
+        "y": 0.11273957,
+        "width": 0.04565953,
+        "height": 0.02254791
+      },
+      "hit_regions_px": [
+        {
+          "x": 1115,
+          "y": 98,
+          "width": 85,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.62852311,
+          "y": 0.11048478,
+          "width": 0.04791432,
+          "height": 0.0270575
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1203.2,
+          "y": 110.88
+        },
+        {
+          "x": 1211.41,
+          "y": 110.88
+        },
+        {
+          "x": 1186.77,
+          "y": 209.43
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.67824126,
+          "y": 0.12500564
+        },
+        {
+          "x": 0.68286922,
+          "y": 0.12500564
+        },
+        {
+          "x": 0.66897971,
+          "y": 0.23611048
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1186.77,
+        "y": 209.43
+      },
+      "target_anchor": {
+        "x": 0.66897971,
+        "y": 0.23611048
+      },
+      "target_description": "upper washer beside yellow bracket",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C010",
+      "occurrence_id": "P01-C010",
+      "callout_type": "part",
+      "mpn": "800008",
+      "printed_label": "800008",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1231,
+        "y": 148,
+        "width": 85,
+        "height": 22
+      },
+      "label_bounds": {
+        "x": 0.69391206,
+        "y": 0.16685457,
+        "width": 0.04791432,
+        "height": 0.02480271
+      },
+      "hit_regions_px": [
+        {
+          "x": 1229,
+          "y": 146,
+          "width": 89,
+          "height": 26
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.69278467,
+          "y": 0.16459977,
+          "width": 0.05016911,
+          "height": 0.02931229
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1228.86,
+          "y": 158.1
+        },
+        {
+          "x": 1222.7,
+          "y": 158.1
+        },
+        {
+          "x": 1219.62,
+          "y": 210.46
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.69270575,
+          "y": 0.17824126
+        },
+        {
+          "x": 0.68923337,
+          "y": 0.17824126
+        },
+        {
+          "x": 0.68749718,
+          "y": 0.2372717
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1219.62,
+        "y": 210.46
+      },
+      "target_anchor": {
+        "x": 0.68749718,
+        "y": 0.2372717
+      },
+      "target_description": "yellow bracket",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C011",
+      "occurrence_id": "P01-C011",
+      "callout_type": "part",
+      "mpn": "059143",
+      "printed_label": "059143",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1071,
+        "y": 227,
+        "width": 79,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.60372041,
+        "y": 0.25591883,
+        "width": 0.04453213,
+        "height": 0.02142052
+      },
+      "hit_regions_px": [
+        {
+          "x": 1069,
+          "y": 225,
+          "width": 83,
+          "height": 23
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.60259301,
+          "y": 0.25366404,
+          "width": 0.04678692,
+          "height": 0.0259301
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1155.97,
+          "y": 236.12
+        },
+        {
+          "x": 1165.21,
+          "y": 236.12
+        },
+        {
+          "x": 1198.07,
+          "y": 275.13
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.65161781,
+          "y": 0.26620068
+        },
+        {
+          "x": 0.65682638,
+          "y": 0.26620068
+        },
+        {
+          "x": 0.67534949,
+          "y": 0.31018038
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1198.07,
+        "y": 275.13
+      },
+      "target_anchor": {
+        "x": 0.67534949,
+        "y": 0.31018038
+      },
+      "target_description": "black pin at yellow bracket",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C012",
+      "occurrence_id": "P01-C012",
+      "callout_type": "part",
+      "mpn": "800021F",
+      "printed_label": "800021F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1323,
+        "y": 21,
+        "width": 99,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.74577227,
+        "y": 0.02367531,
+        "width": 0.05580609,
+        "height": 0.02254791
+      },
+      "hit_regions_px": [
+        {
+          "x": 1321,
+          "y": 19,
+          "width": 103,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.74464487,
+          "y": 0.02142052,
+          "width": 0.05806088,
+          "height": 0.0270575
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1318.18,
+          "y": 32.85
+        },
+        {
+          "x": 1302.78,
+          "y": 32.85
+        },
+        {
+          "x": 1278.14,
+          "y": 93.42
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.74305524,
+          "y": 0.03703495
+        },
+        {
+          "x": 0.7343743,
+          "y": 0.03703495
+        },
+        {
+          "x": 0.72048478,
+          "y": 0.10532131
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1278.14,
+        "y": 93.42
+      },
+      "target_anchor": {
+        "x": 0.72048478,
+        "y": 0.10532131
+      },
+      "target_description": "long upper rod",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C013",
+      "occurrence_id": "P01-C013",
+      "callout_type": "part",
+      "mpn": "059012",
+      "printed_label": "059012",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1400,
+        "y": 90,
+        "width": 84,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.789177,
+        "y": 0.10146561,
+        "width": 0.04735062,
+        "height": 0.02254791
+      },
+      "hit_regions_px": [
+        {
+          "x": 1398,
+          "y": 88,
+          "width": 88,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.78804961,
+          "y": 0.09921082,
+          "width": 0.04960541,
+          "height": 0.0270575
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1394.15,
+          "y": 99.58
+        },
+        {
+          "x": 1370.54,
+          "y": 99.58
+        },
+        {
+          "x": 1307.91,
+          "y": 237.15
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.78587937,
+          "y": 0.11226607
+        },
+        {
+          "x": 0.77257046,
+          "y": 0.11226607
+        },
+        {
+          "x": 0.73726607,
+          "y": 0.26736189
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1307.91,
+        "y": 237.15
+      },
+      "target_anchor": {
+        "x": 0.73726607,
+        "y": 0.26736189
+      },
+      "target_description": "horizontal screw at upper plate",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C014",
+      "occurrence_id": "P01-C014",
+      "callout_type": "part",
+      "mpn": "801009",
+      "printed_label": "801009",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1110,
+        "y": 468,
+        "width": 80,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.62570462,
+        "y": 0.5276212,
+        "width": 0.04509583,
+        "height": 0.02254791
+      },
+      "hit_regions_px": [
+        {
+          "x": 1108,
+          "y": 466,
+          "width": 84,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.62457723,
+          "y": 0.5253664,
+          "width": 0.04735062,
+          "height": 0.0270575
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1194.99,
+          "y": 476.35
+        },
+        {
+          "x": 1205.25,
+          "y": 476.35
+        },
+        {
+          "x": 1216.55,
+          "y": 419.89
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.6736133,
+          "y": 0.53703495
+        },
+        {
+          "x": 0.67939684,
+          "y": 0.53703495
+        },
+        {
+          "x": 0.68576663,
+          "y": 0.47338219
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1216.55,
+        "y": 419.89
+      },
+      "target_anchor": {
+        "x": 0.68576663,
+        "y": 0.47338219
+      },
+      "target_description": "vertical pin on housing lug",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C015",
+      "occurrence_id": "P01-C015",
+      "callout_type": "part",
+      "mpn": "059260",
+      "printed_label": "059260",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1237,
+        "y": 445,
+        "width": 79,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.69729425,
+        "y": 0.50169109,
+        "width": 0.04453213,
+        "height": 0.02254791
+      },
+      "hit_regions_px": [
+        {
+          "x": 1235,
+          "y": 443,
+          "width": 83,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.69616685,
+          "y": 0.4994363,
+          "width": 0.04678692,
+          "height": 0.0270575
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1319.21,
+          "y": 452.74
+        },
+        {
+          "x": 1325.37,
+          "y": 452.74
+        },
+        {
+          "x": 1302.78,
+          "y": 321.33
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.74363585,
+          "y": 0.51041714
+        },
+        {
+          "x": 0.74710823,
+          "y": 0.51041714
+        },
+        {
+          "x": 0.7343743,
+          "y": 0.36226607
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1302.78,
+        "y": 321.33
+      },
+      "target_anchor": {
+        "x": 0.7343743,
+        "y": 0.36226607
+      },
+      "target_description": "washer above spring screw",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C016",
+      "occurrence_id": "P01-C016",
+      "callout_type": "part",
+      "mpn": "809004",
+      "printed_label": "809004",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1256,
+        "y": 504,
+        "width": 81,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.70800451,
+        "y": 0.56820744,
+        "width": 0.04565953,
+        "height": 0.02142052
+      },
+      "hit_regions_px": [
+        {
+          "x": 1254,
+          "y": 502,
+          "width": 85,
+          "height": 23
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.70687711,
+          "y": 0.56595265,
+          "width": 0.04791432,
+          "height": 0.0259301
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1342.82,
+          "y": 513.31
+        },
+        {
+          "x": 1360.27,
+          "y": 513.31
+        },
+        {
+          "x": 1330.5,
+          "y": 357.26
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.75694476,
+          "y": 0.57870349
+        },
+        {
+          "x": 0.76678129,
+          "y": 0.57870349
+        },
+        {
+          "x": 0.75,
+          "y": 0.40277339
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1330.5,
+        "y": 357.26
+      },
+      "target_anchor": {
+        "x": 0.75,
+        "y": 0.40277339
+      },
+      "target_description": "spring screw below yellow bracket",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C017",
+      "occurrence_id": "P01-C017",
+      "callout_type": "part",
+      "mpn": "800018F",
+      "printed_label": "800018F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1294,
+        "y": 560,
+        "width": 102,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.72942503,
+        "y": 0.6313416,
+        "width": 0.05749718,
+        "height": 0.02254791
+      },
+      "hit_regions_px": [
+        {
+          "x": 1292,
+          "y": 558,
+          "width": 106,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.72829763,
+          "y": 0.62908681,
+          "width": 0.05975197,
+          "height": 0.0270575
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1401.34,
+          "y": 569.77
+        },
+        {
+          "x": 1413.66,
+          "y": 569.77
+        },
+        {
+          "x": 1462.93,
+          "y": 437.34
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.78993236,
+          "y": 0.64235626
+        },
+        {
+          "x": 0.79687711,
+          "y": 0.64235626
+        },
+        {
+          "x": 0.82465051,
+          "y": 0.49305524
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1462.93,
+        "y": 437.34
+      },
+      "target_anchor": {
+        "x": 0.82465051,
+        "y": 0.49305524
+      },
+      "target_description": "large gray mounting plate",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C018",
+      "occurrence_id": "P01-C018",
+      "callout_type": "part",
+      "mpn": "800016",
+      "printed_label": "800016",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1438,
+        "y": 563,
+        "width": 81,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.81059752,
+        "y": 0.63472379,
+        "width": 0.04565953,
+        "height": 0.02142052
+      },
+      "hit_regions_px": [
+        {
+          "x": 1436,
+          "y": 561,
+          "width": 85,
+          "height": 23
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.80947012,
+          "y": 0.632469,
+          "width": 0.04791432,
+          "height": 0.0259301
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1522.48,
+          "y": 571.83
+        },
+        {
+          "x": 1532.74,
+          "y": 571.83
+        },
+        {
+          "x": 1571.76,
+          "y": 472.25
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.85821871,
+          "y": 0.64467869
+        },
+        {
+          "x": 0.86400225,
+          "y": 0.64467869
+        },
+        {
+          "x": 0.88599775,
+          "y": 0.53241263
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1571.76,
+        "y": 472.25
+      },
+      "target_anchor": {
+        "x": 0.88599775,
+        "y": 0.53241263
+      },
+      "target_description": "right toothed sector",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C019",
+      "occurrence_id": "P01-C019",
+      "callout_type": "part",
+      "mpn": "809017",
+      "printed_label": "809017",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1680,
+        "y": 351,
+        "width": 85,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.9470124,
+        "y": 0.3957159,
+        "width": 0.04791432,
+        "height": 0.02254791
+      },
+      "hit_regions_px": [
+        {
+          "x": 1678,
+          "y": 349,
+          "width": 89,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.94588501,
+          "y": 0.3934611,
+          "width": 0.05016911,
+          "height": 0.0270575
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1675.44,
+          "y": 361.37
+        },
+        {
+          "x": 1656.97,
+          "y": 361.37
+        },
+        {
+          "x": 1627.19,
+          "y": 442.47
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.94444194,
+          "y": 0.40740699
+        },
+        {
+          "x": 0.93403044,
+          "y": 0.40740699
+        },
+        {
+          "x": 0.91724352,
+          "y": 0.49883878
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1627.19,
+        "y": 442.47
+      },
+      "target_anchor": {
+        "x": 0.91724352,
+        "y": 0.49883878
+      },
+      "target_description": "right upper washer",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C020",
+      "occurrence_id": "P01-C020",
+      "callout_type": "part",
+      "mpn": "809012",
+      "printed_label": "809012",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1551,
+        "y": 580,
+        "width": 84,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.87429538,
+        "y": 0.65388952,
+        "width": 0.04735062,
+        "height": 0.02254791
+      },
+      "hit_regions_px": [
+        {
+          "x": 1549,
+          "y": 578,
+          "width": 88,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.87316798,
+          "y": 0.65163472,
+          "width": 0.04960541,
+          "height": 0.0270575
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1639.51,
+          "y": 589.28
+        },
+        {
+          "x": 1652.86,
+          "y": 589.28
+        },
+        {
+          "x": 1673.39,
+          "y": 529.74
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.92418828,
+          "y": 0.66435175
+        },
+        {
+          "x": 0.93171364,
+          "y": 0.66435175
+        },
+        {
+          "x": 0.94328636,
+          "y": 0.59722661
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1673.39,
+        "y": 529.74
+      },
+      "target_anchor": {
+        "x": 0.94328636,
+        "y": 0.59722661
+      },
+      "target_description": "right lower threaded fastener",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C021",
+      "occurrence_id": "P01-C021",
+      "callout_type": "part",
+      "mpn": "809024",
+      "printed_label": "809024",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1044,
+        "y": 538,
+        "width": 81,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.58850056,
+        "y": 0.6065389,
+        "width": 0.04565953,
+        "height": 0.02142052
+      },
+      "hit_regions_px": [
+        {
+          "x": 1042,
+          "y": 536,
+          "width": 85,
+          "height": 23
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.58737317,
+          "y": 0.6042841,
+          "width": 0.04791432,
+          "height": 0.0259301
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1039.97,
+          "y": 547.19
+        },
+        {
+          "x": 1023.54,
+          "y": 547.19
+        },
+        {
+          "x": 978.37,
+          "y": 516.39
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.58622886,
+          "y": 0.61689966
+        },
+        {
+          "x": 0.57696731,
+          "y": 0.61689966
+        },
+        {
+          "x": 0.55150507,
+          "y": 0.58217587
+        }
+      ],
+      "target_anchor_px": {
+        "x": 978.37,
+        "y": 516.39
+      },
+      "target_anchor": {
+        "x": 0.55150507,
+        "y": 0.58217587
+      },
+      "target_description": "short screw under housing",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C022",
+      "occurrence_id": "P01-C022",
+      "callout_type": "part",
+      "mpn": "609012",
+      "printed_label": "609012",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 928,
+        "y": 566,
+        "width": 81,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.52311161,
+        "y": 0.63810598,
+        "width": 0.04565953,
+        "height": 0.02254791
+      },
+      "hit_regions_px": [
+        {
+          "x": 926,
+          "y": 564,
+          "width": 85,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.52198422,
+          "y": 0.63585118,
+          "width": 0.04791432,
+          "height": 0.0270575
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 923.96,
+          "y": 575.93
+        },
+        {
+          "x": 904.45,
+          "y": 575.93
+        },
+        {
+          "x": 869.55,
+          "y": 506.12
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.52083427,
+          "y": 0.64930101
+        },
+        {
+          "x": 0.50983653,
+          "y": 0.64930101
+        },
+        {
+          "x": 0.49016347,
+          "y": 0.57059752
+        }
+      ],
+      "target_anchor_px": {
+        "x": 869.55,
+        "y": 506.12
+      },
+      "target_anchor": {
+        "x": 0.49016347,
+        "y": 0.57059752
+      },
+      "target_description": "right hex nut at connector joint",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C023",
+      "occurrence_id": "P01-C023",
+      "callout_type": "part",
+      "mpn": "809011",
+      "printed_label": "809011",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 842,
+        "y": 678,
+        "width": 82,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.4746336,
+        "y": 0.7643743,
+        "width": 0.04622322,
+        "height": 0.02254791
+      },
+      "hit_regions_px": [
+        {
+          "x": 840,
+          "y": 676,
+          "width": 86,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.4735062,
+          "y": 0.7621195,
+          "width": 0.04847802,
+          "height": 0.0270575
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 835.67,
+          "y": 688.86
+        },
+        {
+          "x": 816.16,
+          "y": 688.86
+        },
+        {
+          "x": 778.18,
+          "y": 653.96
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.47106539,
+          "y": 0.77661781
+        },
+        {
+          "x": 0.46006764,
+          "y": 0.77661781
+        },
+        {
+          "x": 0.4386584,
+          "y": 0.7372717
+        }
+      ],
+      "target_anchor_px": {
+        "x": 778.18,
+        "y": 653.96
+      },
+      "target_anchor": {
+        "x": 0.4386584,
+        "y": 0.7372717
+      },
+      "target_description": "threaded knob below collar",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C024",
+      "occurrence_id": "P01-C024",
+      "callout_type": "part",
+      "mpn": "809024",
+      "printed_label": "809024",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 375,
+        "y": 772,
+        "width": 83,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.2113867,
+        "y": 0.87034949,
+        "width": 0.04678692,
+        "height": 0.02254791
+      },
+      "hit_regions_px": [
+        {
+          "x": 373,
+          "y": 770,
+          "width": 87,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.2102593,
+          "y": 0.8680947,
+          "width": 0.04904171,
+          "height": 0.0270575
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 370.61,
+          "y": 781.26
+        },
+        {
+          "x": 350.08,
+          "y": 781.26
+        },
+        {
+          "x": 309.01,
+          "y": 748.41
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.20891206,
+          "y": 0.88078918
+        },
+        {
+          "x": 0.19733935,
+          "y": 0.88078918
+        },
+        {
+          "x": 0.17418828,
+          "y": 0.84375423
+        }
+      ],
+      "target_anchor_px": {
+        "x": 309.01,
+        "y": 748.41
+      },
+      "target_anchor": {
+        "x": 0.17418828,
+        "y": 0.84375423
+      },
+      "target_description": "small screw by left lever",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "8054TT-P01-C025",
+      "occurrence_id": "P01-C025",
+      "callout_type": "part",
+      "mpn": "804003F",
+      "printed_label": "804003F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 314,
+        "y": 843,
+        "width": 99,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.17700113,
+        "y": 0.95039459,
+        "width": 0.05580609,
+        "height": 0.02367531
+      },
+      "hit_regions_px": [
+        {
+          "x": 312,
+          "y": 841,
+          "width": 103,
+          "height": 25
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.17587373,
+          "y": 0.9481398,
+          "width": 0.05806088,
+          "height": 0.02818489
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 307.99,
+          "y": 854.15
+        },
+        {
+          "x": 287.45,
+          "y": 854.15
+        },
+        {
+          "x": 263.84,
+          "y": 818.22
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.1736133,
+          "y": 0.96296505
+        },
+        {
+          "x": 0.16203495,
+          "y": 0.96296505
+        },
+        {
+          "x": 0.14872604,
+          "y": 0.92245772
+        }
+      ],
+      "target_anchor_px": {
+        "x": 263.84,
+        "y": 818.22
+      },
+      "target_anchor": {
+        "x": 0.14872604,
+        "y": 0.92245772
+      },
+      "target_description": "left gray lever assembly",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    }
+  ]
+}

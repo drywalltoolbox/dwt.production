@@ -101,7 +101,10 @@ platinum_pt-crh50,platinum,pt-crh50,1,platinum_pt-crh50_sch-page-001.webp,4dd4a4
 platinum_pt-fb,platinum,pt-fb,1,platinum_pt-fb_sch-page-001.webp,dd7726b45556d5134708ca0995818592f1dceac9c3057c72dd51cf81fb130dc2,2147050
 platinum_pt-ocr,platinum,pt-ocr,1,platinum_pt-ocr_sch-page-001.webp,23aabe1ac346a3a3fb08001edd2498a10932a180b2b6cb1986e08f77a28c58ff,962552
 tapetech_17tt,tapetech,17tt,1,tapetech_17tt_sch-page-001.webp,0f8b1b5951a87542cdb3e4f9ec1ff098ee776e48d57ecee68e196dd0c0fcb8cc,1682864
-tapetech_8034tt,tapetech,8034tt,1,tapetech_8034tt_sch-page-001.webp,c1d83ca35001a86b3969b09e4419eeb406951986155372e176696ba84caa3c20,214842
+tapetech-80xxtt,tapetech,8034TT,1,tapetech-80xxtt--page-1.webp,a32380a48e66912d8c42114350c6f3411b2fde28d2262e5ebf490adf47b9f3a2,244476
+tapetech-80xxtt,tapetech,8042TT,2,tapetech-80xxtt--page-2.webp,32f78f36735114bfa89bf864954dfffc16cc412c89a25195d6f848a5032b9545,254862
+tapetech-80xxtt,tapetech,8054TT,3,tapetech-80xxtt--page-3.webp,3ddb9c679ca8ca078c90b703debfb897e575ba3b00a3d009784b155d64c2d927,243794
+tapetech-80xxtt,tapetech,8072TT,4,tapetech-80xxtt--page-4.webp,e0bf9b4b38d9f477a78b0b8f8fac4b6b2074be980023944a2660d48dd0b69228,252450
 tapetech_85t,tapetech,85t,1,tapetech_85t_sch-page-001.webp,01bb557f30aa21524b88aa83ba303a8f8ea225e38a565aa9e30d2fbc950f1e0e,208234
 tapetech_88tte,tapetech,88tte,1,tapetech-88tte--page-1.webp,6ebedd261308af9bbb5a71951338435e35c69673bda2f16f77c9b2306d9c2835,904876
 tapetech_90t,tapetech,90t,1,tapetech-90t--page-1.webp,ec59d604973a21e5d50017ba85bff8e13faddc551221e6d64ba6d528dcc55c18,480780

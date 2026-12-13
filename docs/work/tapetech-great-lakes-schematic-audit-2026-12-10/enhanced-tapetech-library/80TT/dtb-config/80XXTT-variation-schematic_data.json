@@ -1,0 +1,1834 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-80xxtt",
+    "title": "TapeTech 80XXTT Finishing Box Handle Assemblies",
+    "description": "Four size-specific 80XXTT assembly diagrams. Hotspots use the supplied package label hit boxes; product and fitment links are not asserted.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "tapetech-80xxtt--page-1.webp",
+          "natural_width": 1774,
+          "natural_height": 887
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      },
+      {
+        "page": 2,
+        "image": {
+          "src": "tapetech-80xxtt--page-2.webp",
+          "natural_width": 1774,
+          "natural_height": 887
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      },
+      {
+        "page": 3,
+        "image": {
+          "src": "tapetech-80xxtt--page-3.webp",
+          "natural_width": 1774,
+          "natural_height": 887
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      },
+      {
+        "page": 4,
+        "image": {
+          "src": "tapetech-80xxtt--page-4.webp",
+          "natural_width": 1774,
+          "natural_height": 887
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "part-809025",
+      "display_id": "809025",
+      "name": "TapeTech part 809025",
+      "sku": "",
+      "source_sku": "809025",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-804234",
+      "display_id": "804234",
+      "name": "TapeTech part 804234",
+      "sku": "",
+      "source_sku": "804234",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-800134G",
+      "display_id": "800134G",
+      "name": "TapeTech part 800134G",
+      "sku": "",
+      "source_sku": "800134G",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-702031F",
+      "display_id": "702031F",
+      "name": "TapeTech part 702031F",
+      "sku": "",
+      "source_sku": "702031F",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-059037",
+      "display_id": "059037",
+      "name": "TapeTech part 059037",
+      "sku": "",
+      "source_sku": "059037",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-800027",
+      "display_id": "800027",
+      "name": "TapeTech part 800027",
+      "sku": "",
+      "source_sku": "800027",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-808015F",
+      "display_id": "808015F",
+      "name": "TapeTech part 808015F",
+      "sku": "",
+      "source_sku": "808015F",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-809012",
+      "display_id": "809012",
+      "name": "TapeTech part 809012",
+      "sku": "",
+      "source_sku": "809012",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-809017",
+      "display_id": "809017",
+      "name": "TapeTech part 809017",
+      "sku": "",
+      "source_sku": "809017",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-800008",
+      "display_id": "800008",
+      "name": "TapeTech part 800008",
+      "sku": "",
+      "source_sku": "800008",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-059143",
+      "display_id": "059143",
+      "name": "TapeTech part 059143",
+      "sku": "",
+      "source_sku": "059143",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-800021F",
+      "display_id": "800021F",
+      "name": "TapeTech part 800021F",
+      "sku": "",
+      "source_sku": "800021F",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-059012",
+      "display_id": "059012",
+      "name": "TapeTech part 059012",
+      "sku": "",
+      "source_sku": "059012",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-801009",
+      "display_id": "801009",
+      "name": "TapeTech part 801009",
+      "sku": "",
+      "source_sku": "801009",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-059260",
+      "display_id": "059260",
+      "name": "TapeTech part 059260",
+      "sku": "",
+      "source_sku": "059260",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-809004",
+      "display_id": "809004",
+      "name": "TapeTech part 809004",
+      "sku": "",
+      "source_sku": "809004",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-800018F",
+      "display_id": "800018F",
+      "name": "TapeTech part 800018F",
+      "sku": "",
+      "source_sku": "800018F",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-800016",
+      "display_id": "800016",
+      "name": "TapeTech part 800016",
+      "sku": "",
+      "source_sku": "800016",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-809024",
+      "display_id": "809024",
+      "name": "TapeTech part 809024",
+      "sku": "",
+      "source_sku": "809024",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-609012",
+      "display_id": "609012",
+      "name": "TapeTech part 609012",
+      "sku": "",
+      "source_sku": "609012",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-809011",
+      "display_id": "809011",
+      "name": "TapeTech part 809011",
+      "sku": "",
+      "source_sku": "809011",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-804003F",
+      "display_id": "804003F",
+      "name": "TapeTech part 804003F",
+      "sku": "",
+      "source_sku": "804003F",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-804242",
+      "display_id": "804242",
+      "name": "TapeTech part 804242",
+      "sku": "",
+      "source_sku": "804242",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-800142G",
+      "display_id": "800142G",
+      "name": "TapeTech part 800142G",
+      "sku": "",
+      "source_sku": "800142G",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-804254",
+      "display_id": "804254",
+      "name": "TapeTech part 804254",
+      "sku": "",
+      "source_sku": "804254",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-800154G",
+      "display_id": "800154G",
+      "name": "TapeTech part 800154G",
+      "sku": "",
+      "source_sku": "800154G",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-804272",
+      "display_id": "804272",
+      "name": "TapeTech part 804272",
+      "sku": "",
+      "source_sku": "804272",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    },
+    {
+      "part_id": "part-800172G",
+      "display_id": "800172G",
+      "name": "TapeTech part 800172G",
+      "sku": "",
+      "source_sku": "800172G",
+      "quantity": 0,
+      "notes": "Name and identifier are transcribed from the supplied TapeTech 80XXTT schematic package. Exact WooCommerce product and fitment match have not been verified."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "8034TT-P01-C001",
+      "part_ref": "part-809025",
+      "page": 1,
+      "label": "809025",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 0.39458899999999986,
+        "y_pct": 59.413754,
+        "width_pct": 4.847802,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C002",
+      "part_ref": "part-804234",
+      "page": 1,
+      "label": "804234",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 12.626832,
+        "y_pct": 56.369786,
+        "width_pct": 4.904171,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C003",
+      "part_ref": "part-800134G",
+      "page": 1,
+      "label": "800134G",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 20.067644,
+        "y_pct": 53.325817,
+        "width_pct": 5.9751970000000005,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C004",
+      "part_ref": "part-702031F",
+      "page": 1,
+      "label": "702031F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 27.395715999999997,
+        "y_pct": 41.713640999999996,
+        "width_pct": 5.411499,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C005",
+      "part_ref": "part-059037",
+      "page": 1,
+      "label": "059037",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 34.72378799999999,
+        "y_pct": 36.41488199999999,
+        "width_pct": 4.960541,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C006",
+      "part_ref": "part-800027",
+      "page": 1,
+      "label": "800027",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 41.657272,
+        "y_pct": 34.27282999999999,
+        "width_pct": 4.904171,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C007",
+      "part_ref": "part-808015F",
+      "page": 1,
+      "label": "808015F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 50.67643699999999,
+        "y_pct": 26.381059999999998,
+        "width_pct": 5.580609,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C008",
+      "part_ref": "part-809012",
+      "page": 1,
+      "label": "809012",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 53.43855699999999,
+        "y_pct": 13.979707000000001,
+        "width_pct": 4.847802,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C009",
+      "part_ref": "part-809017",
+      "page": 1,
+      "label": "809017",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 60.935738,
+        "y_pct": 11.048478,
+        "width_pct": 4.791432,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C010",
+      "part_ref": "part-800008",
+      "page": 1,
+      "label": "800008",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 67.023675,
+        "y_pct": 16.459977000000002,
+        "width_pct": 5.24239,
+        "height_pct": 2.931229
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C011",
+      "part_ref": "part-059143",
+      "page": 1,
+      "label": "059143",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 58.624577,
+        "y_pct": 25.253663999999997,
+        "width_pct": 4.735062,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C012",
+      "part_ref": "part-800021F",
+      "page": 1,
+      "label": "800021F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 72.378805,
+        "y_pct": 2.1420519999999996,
+        "width_pct": 5.9751970000000005,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C013",
+      "part_ref": "part-059012",
+      "page": 1,
+      "label": "059012",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 77.00112700000001,
+        "y_pct": 9.808343,
+        "width_pct": 4.904171,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C014",
+      "part_ref": "part-801009",
+      "page": 1,
+      "label": "801009",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 60.822999,
+        "y_pct": 52.53664,
+        "width_pct": 4.735062,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C015",
+      "part_ref": "part-059260",
+      "page": 1,
+      "label": "059260",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 67.86922200000001,
+        "y_pct": 49.94362999999999,
+        "width_pct": 4.791432,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C016",
+      "part_ref": "part-809004",
+      "page": 1,
+      "label": "809004",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 69.33483700000002,
+        "y_pct": 56.257046,
+        "width_pct": 4.791432,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C017",
+      "part_ref": "part-800018F",
+      "page": 1,
+      "label": "800018F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 71.30777900000001,
+        "y_pct": 62.68320200000001,
+        "width_pct": 5.636979,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C018",
+      "part_ref": "part-800016",
+      "page": 1,
+      "label": "800016",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 79.086809,
+        "y_pct": 63.13416,
+        "width_pct": 4.847802,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C019",
+      "part_ref": "part-809017",
+      "page": 1,
+      "label": "809017",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 93.17925600000001,
+        "y_pct": 39.233371,
+        "width_pct": 4.904171,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C020",
+      "part_ref": "part-809012",
+      "page": 1,
+      "label": "809012",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 85.963923,
+        "y_pct": 65.276212,
+        "width_pct": 4.847802,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C021",
+      "part_ref": "part-809024",
+      "page": 1,
+      "label": "809024",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 57.102593000000006,
+        "y_pct": 60.315671,
+        "width_pct": 4.791432,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C022",
+      "part_ref": "part-609012",
+      "page": 1,
+      "label": "609012",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 50.845546999999996,
+        "y_pct": 63.585117999999994,
+        "width_pct": 4.847802,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C023",
+      "part_ref": "part-809011",
+      "page": 1,
+      "label": "809011",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 45.997745,
+        "y_pct": 76.21195,
+        "width_pct": 4.847802,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C024",
+      "part_ref": "part-809024",
+      "page": 1,
+      "label": "809024",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 20.913191,
+        "y_pct": 86.69673100000001,
+        "width_pct": 4.960541,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8034TT-P01-C025",
+      "part_ref": "part-804003F",
+      "page": 1,
+      "label": "804003F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 17.474634000000002,
+        "y_pct": 94.70124,
+        "width_pct": 5.862458,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C001",
+      "part_ref": "part-809025",
+      "page": 2,
+      "label": "809025",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 0.3945890000000003,
+        "y_pct": 59.413754,
+        "width_pct": 4.960541,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C002",
+      "part_ref": "part-804242",
+      "page": 2,
+      "label": "804242",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 12.457723,
+        "y_pct": 55.91882799999999,
+        "width_pct": 5.467869,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C003",
+      "part_ref": "part-800142G",
+      "page": 2,
+      "label": "800142G",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 21.251409000000002,
+        "y_pct": 52.53664,
+        "width_pct": 6.538895,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C004",
+      "part_ref": "part-702031F",
+      "page": 2,
+      "label": "702031F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 28.692221,
+        "y_pct": 41.488162,
+        "width_pct": 5.806088,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C005",
+      "part_ref": "part-059037",
+      "page": 2,
+      "label": "059037",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 35.738444,
+        "y_pct": 35.851184,
+        "width_pct": 5.073281000000001,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C006",
+      "part_ref": "part-800027",
+      "page": 2,
+      "label": "800027",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 42.728298,
+        "y_pct": 34.16009,
+        "width_pct": 5.073281000000001,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C007",
+      "part_ref": "part-808015F",
+      "page": 2,
+      "label": "808015F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 51.127396,
+        "y_pct": 25.930101,
+        "width_pct": 6.257045999999999,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C008",
+      "part_ref": "part-809012",
+      "page": 2,
+      "label": "809012",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 54.453213000000005,
+        "y_pct": 13.866966999999999,
+        "width_pct": 5.129651,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C009",
+      "part_ref": "part-809017",
+      "page": 2,
+      "label": "809017",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 61.950395,
+        "y_pct": 11.048478,
+        "width_pct": 4.960541,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C010",
+      "part_ref": "part-800008",
+      "page": 2,
+      "label": "800008",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 68.32018,
+        "y_pct": 16.459977000000002,
+        "width_pct": 5.636979,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C011",
+      "part_ref": "part-059143",
+      "page": 2,
+      "label": "059143",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 59.639233000000004,
+        "y_pct": 25.140923999999995,
+        "width_pct": 4.960541,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C012",
+      "part_ref": "part-800021F",
+      "page": 2,
+      "label": "800021F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 73.844419,
+        "y_pct": 1.9165730000000003,
+        "width_pct": 6.426156,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C013",
+      "part_ref": "part-059012",
+      "page": 2,
+      "label": "059012",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 78.241263,
+        "y_pct": 9.808342999999999,
+        "width_pct": 5.411499,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C014",
+      "part_ref": "part-801009",
+      "page": 2,
+      "label": "801009",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 62.344983,
+        "y_pct": 52.53664,
+        "width_pct": 4.847802,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C015",
+      "part_ref": "part-059260",
+      "page": 2,
+      "label": "059260",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 69.39120600000001,
+        "y_pct": 49.830890999999994,
+        "width_pct": 4.960541,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C016",
+      "part_ref": "part-809004",
+      "page": 2,
+      "label": "809004",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 70.574972,
+        "y_pct": 56.482524999999995,
+        "width_pct": 5.016911,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C017",
+      "part_ref": "part-800018F",
+      "page": 2,
+      "label": "800018F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 72.82976300000001,
+        "y_pct": 62.795941,
+        "width_pct": 6.031567,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C018",
+      "part_ref": "part-800016",
+      "page": 2,
+      "label": "800016",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 80.890643,
+        "y_pct": 63.134159999999994,
+        "width_pct": 4.960541,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C019",
+      "part_ref": "part-809017",
+      "page": 2,
+      "label": "809017",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 94.41939099999999,
+        "y_pct": 39.120631,
+        "width_pct": 5.24239,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C020",
+      "part_ref": "part-809012",
+      "page": 2,
+      "label": "809012",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 87.31679799999999,
+        "y_pct": 65.05073300000001,
+        "width_pct": 5.016911,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C021",
+      "part_ref": "part-809024",
+      "page": 2,
+      "label": "809024",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 58.737317,
+        "y_pct": 60.315671,
+        "width_pct": 5.073281000000001,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C022",
+      "part_ref": "part-609012",
+      "page": 2,
+      "label": "609012",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 52.254791000000004,
+        "y_pct": 63.472379000000004,
+        "width_pct": 5.129651,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C023",
+      "part_ref": "part-809011",
+      "page": 2,
+      "label": "809011",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 47.29425,
+        "y_pct": 76.21195,
+        "width_pct": 5.073281000000001,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C024",
+      "part_ref": "part-809024",
+      "page": 2,
+      "label": "809024",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 21.0823,
+        "y_pct": 86.58399100000001,
+        "width_pct": 5.016911,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8042TT-P01-C025",
+      "part_ref": "part-804003F",
+      "page": 2,
+      "label": "804003F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 17.474634000000002,
+        "y_pct": 94.363021,
+        "width_pct": 6.087937,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C001",
+      "part_ref": "part-809025",
+      "page": 3,
+      "label": "809025",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 0.33821900000000005,
+        "y_pct": 59.413754,
+        "width_pct": 4.960541,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C002",
+      "part_ref": "part-804254",
+      "page": 3,
+      "label": "804254",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 12.683201999999998,
+        "y_pct": 56.144307000000005,
+        "width_pct": 5.411499,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C003",
+      "part_ref": "part-800154G",
+      "page": 3,
+      "label": "800154G",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 21.533258,
+        "y_pct": 52.874858999999994,
+        "width_pct": 6.426156,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C004",
+      "part_ref": "part-702031F",
+      "page": 3,
+      "label": "702031F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 28.804961,
+        "y_pct": 41.713641,
+        "width_pct": 5.636979,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C005",
+      "part_ref": "part-059037",
+      "page": 3,
+      "label": "059037",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 36.189401999999994,
+        "y_pct": 36.189402,
+        "width_pct": 4.791432,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C006",
+      "part_ref": "part-800027",
+      "page": 3,
+      "label": "800027",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 43.179255999999995,
+        "y_pct": 34.385569,
+        "width_pct": 4.904171,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C007",
+      "part_ref": "part-808015F",
+      "page": 3,
+      "label": "808015F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 52.029312000000004,
+        "y_pct": 26.26832,
+        "width_pct": 5.7497180000000006,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C008",
+      "part_ref": "part-809012",
+      "page": 3,
+      "label": "809012",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 55.24238999999999,
+        "y_pct": 14.092446,
+        "width_pct": 4.847802,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C009",
+      "part_ref": "part-809017",
+      "page": 3,
+      "label": "809017",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 62.85231100000001,
+        "y_pct": 11.048478,
+        "width_pct": 4.791432,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C010",
+      "part_ref": "part-800008",
+      "page": 3,
+      "label": "800008",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 69.27846699999999,
+        "y_pct": 16.459977000000002,
+        "width_pct": 5.016911,
+        "height_pct": 2.931229
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C011",
+      "part_ref": "part-059143",
+      "page": 3,
+      "label": "059143",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 60.259301,
+        "y_pct": 25.366403999999996,
+        "width_pct": 4.678692,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C012",
+      "part_ref": "part-800021F",
+      "page": 3,
+      "label": "800021F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 74.464487,
+        "y_pct": 2.1420519999999996,
+        "width_pct": 5.806088,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C013",
+      "part_ref": "part-059012",
+      "page": 3,
+      "label": "059012",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 78.80496099999999,
+        "y_pct": 9.921082000000002,
+        "width_pct": 4.960541,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C014",
+      "part_ref": "part-801009",
+      "page": 3,
+      "label": "801009",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 62.457723,
+        "y_pct": 52.53664,
+        "width_pct": 4.735062,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C015",
+      "part_ref": "part-059260",
+      "page": 3,
+      "label": "059260",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 69.61668499999999,
+        "y_pct": 49.943630000000006,
+        "width_pct": 4.678692,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C016",
+      "part_ref": "part-809004",
+      "page": 3,
+      "label": "809004",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 70.68771100000001,
+        "y_pct": 56.595265,
+        "width_pct": 4.791432,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C017",
+      "part_ref": "part-800018F",
+      "page": 3,
+      "label": "800018F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 72.829763,
+        "y_pct": 62.908681,
+        "width_pct": 5.9751970000000005,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C018",
+      "part_ref": "part-800016",
+      "page": 3,
+      "label": "800016",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 80.947012,
+        "y_pct": 63.24689999999999,
+        "width_pct": 4.791432,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C019",
+      "part_ref": "part-809017",
+      "page": 3,
+      "label": "809017",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 94.58850100000001,
+        "y_pct": 39.34611,
+        "width_pct": 5.016911,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C020",
+      "part_ref": "part-809012",
+      "page": 3,
+      "label": "809012",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 87.31679799999999,
+        "y_pct": 65.163472,
+        "width_pct": 4.960541,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C021",
+      "part_ref": "part-809024",
+      "page": 3,
+      "label": "809024",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 58.737317000000004,
+        "y_pct": 60.42841,
+        "width_pct": 4.791432,
+        "height_pct": 2.59301
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C022",
+      "part_ref": "part-609012",
+      "page": 3,
+      "label": "609012",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 52.198422,
+        "y_pct": 63.585117999999994,
+        "width_pct": 4.791432,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C023",
+      "part_ref": "part-809011",
+      "page": 3,
+      "label": "809011",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 47.35062,
+        "y_pct": 76.21195,
+        "width_pct": 4.847802,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C024",
+      "part_ref": "part-809024",
+      "page": 3,
+      "label": "809024",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 21.025930000000002,
+        "y_pct": 86.80947,
+        "width_pct": 4.904171,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8054TT-P01-C025",
+      "part_ref": "part-804003F",
+      "page": 3,
+      "label": "804003F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 17.587373,
+        "y_pct": 94.81397999999999,
+        "width_pct": 5.806088,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C001",
+      "part_ref": "part-809025",
+      "page": 4,
+      "label": "809025",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 0.33821900000000005,
+        "y_pct": 59.301015,
+        "width_pct": 4.960541,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C002",
+      "part_ref": "part-804272",
+      "page": 4,
+      "label": "804272",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 12.063134,
+        "y_pct": 55.918828,
+        "width_pct": 5.580609,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C003",
+      "part_ref": "part-800172G",
+      "page": 4,
+      "label": "800172G",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 19.898534,
+        "y_pct": 52.874858999999994,
+        "width_pct": 6.595265,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C004",
+      "part_ref": "part-702031F",
+      "page": 4,
+      "label": "702031F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 27.170237000000004,
+        "y_pct": 41.600902,
+        "width_pct": 5.7497180000000006,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C005",
+      "part_ref": "part-059037",
+      "page": 4,
+      "label": "059037",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 34.949267,
+        "y_pct": 36.189402,
+        "width_pct": 4.904171,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C006",
+      "part_ref": "part-800027",
+      "page": 4,
+      "label": "800027",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 41.882751,
+        "y_pct": 34.16009,
+        "width_pct": 5.016911,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C007",
+      "part_ref": "part-808015F",
+      "page": 4,
+      "label": "808015F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 50.789177,
+        "y_pct": 26.155581,
+        "width_pct": 6.087937,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C008",
+      "part_ref": "part-809012",
+      "page": 4,
+      "label": "809012",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 53.833145,
+        "y_pct": 13.866966999999999,
+        "width_pct": 5.016911,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C009",
+      "part_ref": "part-809017",
+      "page": 4,
+      "label": "809017",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 61.781285,
+        "y_pct": 10.710259,
+        "width_pct": 4.960541,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C010",
+      "part_ref": "part-800008",
+      "page": 4,
+      "label": "800008",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 68.263811,
+        "y_pct": 16.347238,
+        "width_pct": 5.693348,
+        "height_pct": 3.043968
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C011",
+      "part_ref": "part-059143",
+      "page": 4,
+      "label": "059143",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 59.52649399999999,
+        "y_pct": 25.140924,
+        "width_pct": 4.847802,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C012",
+      "part_ref": "part-800021F",
+      "page": 4,
+      "label": "800021F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 73.900789,
+        "y_pct": 1.5783540000000003,
+        "width_pct": 6.2006760000000005,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C013",
+      "part_ref": "part-059012",
+      "page": 4,
+      "label": "059012",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 78.241263,
+        "y_pct": 9.695603,
+        "width_pct": 5.411499,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C014",
+      "part_ref": "part-801009",
+      "page": 4,
+      "label": "801009",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 61.95039500000001,
+        "y_pct": 52.53664,
+        "width_pct": 4.904171,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C015",
+      "part_ref": "part-059260",
+      "page": 4,
+      "label": "059260",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 69.33483700000001,
+        "y_pct": 49.943630000000006,
+        "width_pct": 5.016911,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C016",
+      "part_ref": "part-809004",
+      "page": 4,
+      "label": "809004",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 70.349493,
+        "y_pct": 56.482524999999995,
+        "width_pct": 5.016911,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C017",
+      "part_ref": "part-800018F",
+      "page": 4,
+      "label": "800018F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 72.604284,
+        "y_pct": 62.908681,
+        "width_pct": 5.918828,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C018",
+      "part_ref": "part-800016",
+      "page": 4,
+      "label": "800016",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 80.60879399999999,
+        "y_pct": 63.2469,
+        "width_pct": 5.016911,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C019",
+      "part_ref": "part-809017",
+      "page": 4,
+      "label": "809017",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 94.41939099999999,
+        "y_pct": 39.120631,
+        "width_pct": 5.24239,
+        "height_pct": 2.931229
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C020",
+      "part_ref": "part-809012",
+      "page": 4,
+      "label": "809012",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 87.31679799999999,
+        "y_pct": 65.163472,
+        "width_pct": 4.960541,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C021",
+      "part_ref": "part-809024",
+      "page": 4,
+      "label": "809024",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 58.229989,
+        "y_pct": 60.090191999999995,
+        "width_pct": 5.073281000000001,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C022",
+      "part_ref": "part-609012",
+      "page": 4,
+      "label": "609012",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 51.521983999999996,
+        "y_pct": 63.359639,
+        "width_pct": 4.904171,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C023",
+      "part_ref": "part-809011",
+      "page": 4,
+      "label": "809011",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 47.23788,
+        "y_pct": 76.21194999999999,
+        "width_pct": 4.960541,
+        "height_pct": 2.818489
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C024",
+      "part_ref": "part-809024",
+      "page": 4,
+      "label": "809024",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 20.96956,
+        "y_pct": 86.696731,
+        "width_pct": 5.129651,
+        "height_pct": 2.70575
+      }
+    },
+    {
+      "hotspot_id": "8072TT-P01-C025",
+      "part_ref": "part-804003F",
+      "page": 4,
+      "label": "804003F",
+      "shape": {
+        "type": "rect"
+      },
+      "normalized": {
+        "x_pct": 17.531003000000002,
+        "y_pct": 94.475761,
+        "width_pct": 5.918828,
+        "height_pct": 2.59301
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "validation": {
+    "require_unique_hotspot_id": true,
+    "require_part_ref_exists": true,
+    "clamp_hotspots_to_page_bounds": false,
+    "normalized_is_derived_from_px": true
+  }
+}
