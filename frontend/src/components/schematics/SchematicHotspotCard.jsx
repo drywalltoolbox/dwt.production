@@ -17,7 +17,7 @@
  */
 import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { CheckCircle2, Mail, MessageSquareText, Send, ShoppingCart, UserRound, X } from 'lucide-react';
+import { CheckCircle2, Mail, MessageSquareText, Minus, Plus, Send, ShoppingCart, UserRound, X } from 'lucide-react';
 import { apiClient } from '../../api/client';
 import { useCart } from '../../context/CartContext';
 import { TAPETECH_PART_DESCRIPTIONS } from '../../data/tapetechPartDescriptions';
@@ -196,6 +196,7 @@ function PartRequestForm({ part, schematicContext, displayName, displayCode, ima
 export default function SchematicHotspotCard({ part, schematicContext, isMobile = false, onClose, onAddToCart, addingToCart }) {
   const { addToCart } = useCart();
   const [localAdding, setLocalAdding] = useState(false);
+  const [quantity, setQuantity] = useState(1);
   const [requestOpen, setRequestOpen] = useState(false);
 
   const projectedProduct = part?.product && typeof part.product === 'object'
@@ -259,7 +260,7 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
     if (!canAddToCart || isAdding) return;
 
     if (onAddToCart) {
-      onAddToCart();
+      onAddToCart(quantity);
       return;
     }
 
@@ -282,7 +283,7 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
           { key: '_dtb_schematic_part_ref', value: part.part_ref || '' },
           { key: '_dtb_schematic_variant', value: schematicContext?.variant || '' },
         ].filter((entry) => entry.value),
-      }, 1);
+      }, quantity);
       onClose?.();
     } finally {
       setLocalAdding(false);
@@ -384,6 +385,28 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
             </span>
           ) : null}
           {canAddToCart ? (
+            <>
+            {isMobile && (
+              <div className="schematic-hotspot-card__quantity" role="group" aria-label="Quantity">
+                <button
+                  type="button"
+                  aria-label="Decrease quantity"
+                  onClick={(event) => { event.stopPropagation(); setQuantity((current) => Math.max(1, current - 1)); }}
+                  disabled={quantity <= 1 || isAdding}
+                >
+                  <Minus size={16} aria-hidden="true" />
+                </button>
+                <span aria-live="polite">{quantity}</span>
+                <button
+                  type="button"
+                  aria-label="Increase quantity"
+                  onClick={(event) => { event.stopPropagation(); setQuantity((current) => current + 1); }}
+                  disabled={isAdding}
+                >
+                  <Plus size={16} aria-hidden="true" />
+                </button>
+              </div>
+            )}
             <button
               type="button"
               className="schematic-hotspot-card__cta"
@@ -394,6 +417,7 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
               {isMobile && !isAdding ? <ShoppingCart className="schematic-hotspot-card__cta-icon" size={21} aria-hidden="true" /> : null}
               {isAdding ? 'Adding…' : isMobile ? 'Add to cart' : 'Add'}
             </button>
+            </>
           ) : (
             <>
               <button

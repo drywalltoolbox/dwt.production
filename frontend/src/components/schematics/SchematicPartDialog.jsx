@@ -169,7 +169,7 @@ export default function SchematicPartDialog({ part, schematicContext, anchorRect
           onPointerUp={stopDialogPointerPropagation}
           style={{ zIndex: 1002, pointerEvents: 'auto' }}
         >
-          <SchematicHotspotCard part={part} schematicContext={schematicContext} isMobile={isMobile} onClose={onClose} />
+          <SchematicHotspotCard key={part.part_ref || part.sku || part.mpn} part={part} schematicContext={schematicContext} isMobile={isMobile} onClose={onClose} />
         </div>
       </>
     );
@@ -191,7 +191,7 @@ export default function SchematicPartDialog({ part, schematicContext, anchorRect
         pointerEvents: 'auto',
       }}
     >
-      <SchematicHotspotCard part={part} schematicContext={schematicContext} isMobile={isMobile} onClose={onClose} />
+      <SchematicHotspotCard key={part.part_ref || part.sku || part.mpn} part={part} schematicContext={schematicContext} isMobile={isMobile} onClose={onClose} />
     </div>
   );
 }

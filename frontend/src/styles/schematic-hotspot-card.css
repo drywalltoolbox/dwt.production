@@ -249,6 +249,7 @@
 
 @media (max-width: 768px) {
   .mobile-part-modal-overlay .schematic-hotspot-card {
+    position: relative;
     min-height: 0;
     height: clamp(116px, 31vw, 128px);
     max-height: 128px;
@@ -504,7 +505,7 @@
     flex: none;
     border: 0;
     border-radius: 16px;
-    background: #f0f4fa;
+    background: #fff;
   }
 
   .mobile-part-modal-overlay .schematic-hotspot-card__image img,
@@ -537,13 +538,14 @@
     flex-direction: column;
     justify-content: center;
     gap: 7px;
+    position: static;
     padding: 30px 4px 8px clamp(12px, 3vw, 18px);
     overflow: visible;
   }
 
   .mobile-part-modal-overlay .schematic-hotspot-card__title {
     margin: 0;
-    padding: 0 0 0 1px;
+    padding: 0 42px 0 1px;
     font-size: clamp(12px, calc(var(--hotspot-title-font-size, 16px) * 1.08), 19px);
     line-height: 1.14;
     letter-spacing: -.025em;
@@ -578,12 +580,13 @@
   }
 
   .mobile-part-modal-overlay .schematic-hotspot-card__close {
-    top: 7px;
-    right: 7px;
-    width: 36px;
-    height: 36px;
-    min-width: 36px;
-    min-height: 36px;
+    top: 8px;
+    right: 8px;
+    z-index: 1;
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    min-height: 32px;
     border: 0;
     border-radius: 50%;
     background: #f0f4fa;
@@ -602,12 +605,56 @@
     width: 100%;
     margin: 0;
     padding: 15px 0 0;
+    gap: 10px;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__quantity {
+    display: inline-flex;
+    flex: 0 0 auto;
+    min-height: 52px;
+    align-items: center;
+    gap: 4px;
+    padding: 4px;
+    border: 1px solid #d9e1ed;
+    border-radius: 14px;
+    background: #fff;
+    color: #172b4d;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__quantity button {
+    display: inline-grid;
+    width: 34px;
+    height: 42px;
+    flex: 0 0 auto;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    border-radius: 10px;
+    background: #f2f5fa;
+    color: inherit;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__quantity button:disabled {
+    color: #9aa7ba;
+    cursor: default;
+  }
+
+  .mobile-part-modal-overlay .schematic-hotspot-card__quantity span {
+    min-width: 24px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 750;
+    font-variant-numeric: tabular-nums;
   }
 
   .mobile-part-modal-overlay .schematic-hotspot-card__cta {
     display: inline-flex;
-    width: 100%;
+    width: auto;
+    min-width: 0;
     min-height: 56px;
+    flex: 1 1 auto;
     align-items: center;
     justify-content: center;
     gap: 11px;

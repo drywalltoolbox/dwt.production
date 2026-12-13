@@ -23,7 +23,9 @@ import HotspotLayer from './HotspotLayer';
 import SchematicPartDialog from './SchematicPartDialog';
 
 const MIN_SCALE = 1;
-const ABSOLUTE_MAX_SCALE = 4;
+// Keep zoom responsive and predictable while allowing close inspection on
+// mobile and desktop. Source resolution still determines visible detail.
+const MAX_SCALE = 8;
 
 // Legacy pan clamp used the rendered image/container box (schematicImageRef /
 // schematicContainerRef offsetWidth/offsetHeight) — here that's the
@@ -76,22 +78,10 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
   const [isMobile, setIsMobile] = useState(
     typeof window !== 'undefined' ? window.innerWidth <= 768 : false,
   );
-  const [devicePixelRatio, setDevicePixelRatio] = useState(
-    typeof window !== 'undefined' ? (window.devicePixelRatio || 1) : 1,
-  );
   const renderWidth = intrinsicSize?.width || page?.width;
   const renderHeight = intrinsicSize?.height || page?.height;
 
-  // Avoid enlarging a raster beyond its decoded source pixels on the current
-  // display density. The viewer can zoom further when a diagram is fitted small
-  // and stops at the native-detail ceiling before magnifying interpolation blur.
-  const maxScale = fitSize && intrinsicSize?.width && intrinsicSize?.height
-    ? Math.max(MIN_SCALE, Math.min(
-      ABSOLUTE_MAX_SCALE,
-      intrinsicSize.width / (fitSize.width * devicePixelRatio),
-      intrinsicSize.height / (fitSize.height * devicePixelRatio),
-    ))
-    : MIN_SCALE;
+  const maxScale = MAX_SCALE;
   const clampScale = useCallback(
     (value) => Math.min(maxScaleRef.current, Math.max(MIN_SCALE, value)),
     [],
@@ -103,7 +93,6 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
   useEffect(() => {
     const handleResize = () => {
       setIsMobile(window.innerWidth <= 768);
-      setDevicePixelRatio(window.devicePixelRatio || 1);
     };
     window.addEventListener('resize', handleResize);
     return () => window.removeEventListener('resize', handleResize);
@@ -157,11 +146,6 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
     setImageLoaded(false);
     setIntrinsicSize(null);
   }
-  if (scale > maxScale) {
-    setScale(maxScale);
-    setOffset({ x: 0, y: 0 });
-  }
-
   // Browser-cached images can complete before the React `onLoad` handler is
   // attached, so the load event never fires and the hotspot layer would stay
   // hidden forever. Back-check `img.complete` after each page switch so the
