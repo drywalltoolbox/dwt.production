@@ -137,6 +137,24 @@ if ( ! defined( 'DTB_TAPETECH_PART_NAME_MAP' ) ) {
     }
   },
   "tapetech-quickbox-qsx": {
+    "QB8001": {
+      "name": "Shell",
+      "source": "manufacturer_quickbox_cross_size_legend",
+      "document": "QB06-QSX_SCH.pdf; QB08-QSX_SCH.pdf",
+      "page": 2
+    },
+    "QB8002": {
+      "name": "Pressure Plate",
+      "source": "manufacturer_quickbox_cross_size_legend",
+      "document": "QB06-QSX_SCH.pdf; QB08-QSX_SCH.pdf",
+      "page": 2
+    },
+    "QB8004": {
+      "name": "Blade Holder",
+      "source": "manufacturer_quickbox_cross_size_legend",
+      "document": "QB06-QSX_SCH.pdf; QB08-QSX_SCH.pdf",
+      "page": 2
+    },
     "149029 TYP": {
       "name": "Washer, Nas620C 1/4 L, Sst",
       "source": "manufacturer_parts_legend_exact_mpn_with_typical_note",
@@ -1090,17 +1108,18 @@ MAP,
  * @param array<string,mixed> $part         Stored schematic part projection.
  */
 function dtb_schematic_tapetech_is_non_part_artifact( string $canonical_id, array $part ): bool {
-	if ( 'tapetech-xhtt' !== sanitize_key( $canonical_id ) ) {
-		return false;
-	}
-
+	$canonical_id = sanitize_key( $canonical_id );
 	$identifiers = [
 		strtoupper( trim( (string) ( $part['mpn'] ?? '' ) ) ),
 		strtoupper( trim( (string) ( $part['sku'] ?? '' ) ) ),
 		strtoupper( trim( (string) ( $part['part_ref'] ?? '' ) ) ),
 	];
 
-	return in_array( '05-2016', $identifiers, true ) || in_array( 'PART-052016', $identifiers, true );
+	if ( 'tapetech-xhtt' === $canonical_id ) {
+		return in_array( '05-2016', $identifiers, true ) || in_array( 'PART-052016', $identifiers, true );
+	}
+
+	return 'tapetech-quickbox-qsx' === $canonical_id && in_array( 'DETAILS', $identifiers, true );
 }
 
 /**

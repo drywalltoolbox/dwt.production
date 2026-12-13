@@ -111,14 +111,6 @@
       "notes": ""
     },
     {
-      "part_id": "Details",
-      "display_id": "Details",
-      "name": "Details",
-      "sku": "Details",
-      "quantity": 1,
-      "notes": ""
-    },
-    {
       "part_id": "QB8004",
       "display_id": "QB8004",
       "name": "QB8004",
@@ -500,32 +492,6 @@
         "y_pct": 79.8,
         "width_pct": 5.6,
         "height_pct": 1.5
-      }
-    },
-    {
-      "hotspot_id": "p1-details-01",
-      "part_ref": "Details",
-      "page": 1,
-      "shape": {
-        "type": "rect",
-        "x_px": 3851,
-        "y_px": 3233,
-        "width_px": 254,
-        "height_px": 105
-      },
-      "rotation_deg": 0,
-      "anchor": "center",
-      "z_index": 111,
-      "interaction": {
-        "tap_target_min_px": 40,
-        "hit_slop_px": 6,
-        "enabled": true
-      },
-      "normalized": {
-        "x_pct": 89.3,
-        "y_pct": 82.8,
-        "width_pct": 5.9,
-        "height_pct": 2.7
       }
     },
     {
