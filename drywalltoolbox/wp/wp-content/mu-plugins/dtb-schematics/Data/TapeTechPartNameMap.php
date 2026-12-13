@@ -1,7 +1,7 @@
 <?php
 /**
  * Exact TapeTech replacement-part names sourced from manufacturer schematic legends.
- * Used only as a presentation fallback for unresolved identifier-only titles.
+ * Exact manufacturer names for TapeTech schematic part identifiers.
  *
  * @package drywall-toolbox
  */
@@ -133,6 +133,714 @@ if ( ! defined( 'DTB_TAPETECH_PART_NAME_MAP' ) ) {
       "name": "Nut, Hex 10-32",
       "source": "manufacturer_parts_legend_cross_model_exact_mpn",
       "document": "17TT_SCH.pdf",
+      "page": 2
+    }
+  },
+  "tapetech-fhtt": {
+    "880060": {
+      "name": "Rubber Grip Handle, closed end",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "FHTT/parts-legend-pages/tapetech_fhtt_source-page-002.webp",
+      "page": 2
+    },
+    "883027": {
+      "name": "Fixed Length Support Handle, Fiberglass",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "FHTT/parts-legend-pages/tapetech_fhtt_source-page-002.webp",
+      "page": 2
+    }
+  },
+  "tapetech-xhtt": {
+    "059037": {
+      "name": "Screw 4‐40 X 1/4 Bind Hd. S.S",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp",
+      "page": 2
+    },
+    "059619": {
+      "name": "Screw, 6‐32 x 3/8 Flat Head, SST",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp",
+      "page": 2
+    },
+    "499023": {
+      "name": "4‐40 X 3/16 Flat Head Screw 18‐8",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp",
+      "page": 2
+    },
+    "880053": {
+      "name": "Lock Block",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp",
+      "page": 2
+    },
+    "880061": {
+      "name": "Stop, Overtravel Limit",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp",
+      "page": 2
+    },
+    "882013": {
+      "name": "Locking Pin",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp",
+      "page": 2
+    },
+    "882039": {
+      "name": "Spring Housing",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp",
+      "page": 2
+    },
+    "883001G": {
+      "name": "Exterior Tube, Gold",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp",
+      "page": 2
+    },
+    "883002": {
+      "name": "Profile Extrusion",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp",
+      "page": 2
+    },
+    "883003": {
+      "name": "Handle Bracket",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp",
+      "page": 2
+    },
+    "883005": {
+      "name": "Plug",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp",
+      "page": 2
+    },
+    "883011": {
+      "name": "Handle Bracket Lever",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp",
+      "page": 2
+    },
+    "883014": {
+      "name": "Lifter",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp",
+      "page": 2
+    },
+    "883020": {
+      "name": "Extrusion Insert",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp",
+      "page": 2
+    },
+    "889017": {
+      "name": "Conical Spring",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp",
+      "page": 2
+    },
+    "889057": {
+      "name": "5/32 X 7/8 Spring Pin. 18‐8 S.S.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp",
+      "page": 2
+    }
+  },
+  "tapetech-76tt": {
+    "209030": {
+      "name": "Wing Nut: 10-24",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "700002F": {
+      "name": "Piston Rod S.S.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "700004F": {
+      "name": "Gland",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "700005": {
+      "name": "6226-14 U-Cup",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "700008": {
+      "name": "Retainer, Large",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "700010F": {
+      "name": "Valve Disk",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "700015F": {
+      "name": "Link",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "700029": {
+      "name": "Bushing Liner",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "700036": {
+      "name": "Stud 5/16-24 1-7/16",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "700037": {
+      "name": "Nut, Special",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "700045": {
+      "name": "Retainer, Small",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "706020F": {
+      "name": "Foot Bracket (No Logo)",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "709006": {
+      "name": "Capscrew Socket Hd.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "709007": {
+      "name": "Hex Jam Nut 18-8",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "709012": {
+      "name": "Washer, Special",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "709023": {
+      "name": "Capscrew, Hex Hd. 18-8",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "709024": {
+      "name": "Lockwasher, Med",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "709027": {
+      "name": "Locknut Thin Pat. 18-8",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "709046": {
+      "name": "Lock Clip",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "709052": {
+      "name": "Stopnut 1/4-20 Elastic Thin Pat",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "709055": {
+      "name": "Screw, Rnd Hd S.S.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "709056": {
+      "name": "Hex Nut 10-24 S.S.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "720009": {
+      "name": "Wiper",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "722001": {
+      "name": "Pump Head Assembly, Universal",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "722003G": {
+      "name": "Pump Cylinder, Universal, Gold",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "722011": {
+      "name": "Foot Valve, Universal",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "724061F": {
+      "name": "Draw Latch Assembly",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "724065": {
+      "name": "Pin, Quick Release",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "726018": {
+      "name": "Pump Handle Assembly",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "729051": {
+      "name": "Hex Head Cap Screw, 18-8 SST.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "729063": {
+      "name": "Screw, 8-32 X 3/16 Bind. Hd. S.S.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "729071": {
+      "name": "Flange O-Ring, -322",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    },
+    "729072": {
+      "name": "Head O-Ring, -228",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "76TT/parts-legend-pages/tapetech_76tt_source-page-002.webp",
+      "page": 2
+    }
+  },
+  "tapetech-48tt": {
+    "059037": {
+      "name": "Screw 4-40 X 1/4 Bind Hd. S.S",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "059084": {
+      "name": "Setscrew",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "059091": {
+      "name": "Screw 6-32 X 1/2 Slotted Fil. Hd., S.S.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "359005": {
+      "name": "Screw: 6-32 X 1/4 Bind Hd.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "402002F": {
+      "name": "4800 Spring Retainer",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "402006": {
+      "name": "Insert Socket",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "402012": {
+      "name": "Ball Retainer",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "409010": {
+      "name": "Spring",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "409011": {
+      "name": "Skid",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "450009F": {
+      "name": "Blade, Carbide, 3\" C.F.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "480002F": {
+      "name": "4040 Wear Pad",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "480005": {
+      "name": "Outside Tension Spring",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "480008F": {
+      "name": "Adjust Arm, Left",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "480015F": {
+      "name": "Easyroll Frame, Left",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "480016F": {
+      "name": "Easyroll Frame, Right",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "480017F": {
+      "name": "Center Clip",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "480021": {
+      "name": "Inside Tension Spring",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "480026": {
+      "name": "Wheel, Grooved",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "480027": {
+      "name": "Bushing",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "484014F": {
+      "name": "Center Clip Ass'Y",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "486001F": {
+      "name": "3\" Cf Head Easyroll, No Logo",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "489013": {
+      "name": "6-32 X 1/8 Setscrew",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "489022": {
+      "name": "Screw, 4-40 X 31/64",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "489023": {
+      "name": "Flat Washer, #6 S.S.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "489028": {
+      "name": "O\"Ring 568-108",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    },
+    "489029": {
+      "name": "Screw, 6-32 X 5/8 Soc. Hd. S.S.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "48TT/parts-legend-pages/tapetech_48tt_source-page-002.webp",
+      "page": 2
+    }
+  },
+  "tapetech-42tt": {
+    "059037": {
+      "name": "Screw 4-40 X 1/4 Bind Hd. S.S",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "059084": {
+      "name": "Setscrew",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "059091": {
+      "name": "Screw 6-32 X 1/2 Slotted Fil. Hd., S.S.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "359005": {
+      "name": "Screw: 6-32 X 1/4 Bind Hd.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "402002F": {
+      "name": "Spring Retainer",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "402006": {
+      "name": "Insert Socket",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "402012": {
+      "name": "Ball Retainer",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "402019": {
+      "name": "Frame Stop",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "409010": {
+      "name": "Spring",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "409011": {
+      "name": "Skid",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "420009": {
+      "name": "Blade, Carbide, 2.5\" C.F.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "420015": {
+      "name": "EasyRoll Frame, 2.5\", Left",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "420016": {
+      "name": "EasyRoll Frame, 2.5\", Right",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "426001": {
+      "name": "EasyRoll Head, 2.5\", Universal",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "480002F": {
+      "name": "Wear Pad",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "480017F": {
+      "name": "Center Clip",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "480021": {
+      "name": "Inside Tension Spring",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "480230": {
+      "name": "Head Frame Stop",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "484014F": {
+      "name": "Center Clip Ass'Y",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "489013": {
+      "name": "6-32 X 1/8 Setscrew",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    },
+    "489022": {
+      "name": "Screw, 4-40 X 31/64",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "42TT/parts-legend-pages/tapetech_42tt_source-page-002.webp",
+      "page": 2
+    }
+  },
+  "tapetech-40tt": {
+    "059057": {
+      "name": "Screw 4-40 x 3/16 Bind Hd. S.S",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "059084": {
+      "name": "Setscrew",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "059091": {
+      "name": "Screw 6-32 X 1/2 Slotted Fil. Hd., S.S.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "359005": {
+      "name": "Screw: 6-32 X 1/4 Bind Hd.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "400005": {
+      "name": "Blade Tension Spring S.S.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "400009F": {
+      "name": "Blade, Carbide, 2\"",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "400015": {
+      "name": "2\" CF Frame, Left, SST",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "400016": {
+      "name": "2\" CF Frame, Right, SST",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "400023F": {
+      "name": "2\" Cf Retainer",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "402002F": {
+      "name": "4800 Spring Retainer",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "402006": {
+      "name": "Insert Socket",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "402017F": {
+      "name": "Center Clip, Short",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "402019": {
+      "name": "Frame Stop",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "404014F": {
+      "name": "Center Clip Assembly",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "406001": {
+      "name": "2\" Cf Head, Universal W/Serial #",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "409011": {
+      "name": "Skid",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "409013": {
+      "name": "Setscrw 4-40 X 1/8 Soc Hd Cup Pt S.S.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
+      "page": 2
+    },
+    "409021": {
+      "name": "Spring, Retainer",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "40TT/parts-legend-pages/tapetech_40tt_source-page-002.webp",
       "page": 2
     }
   },
@@ -726,7 +1434,7 @@ if ( ! defined( 'DTB_TAPETECH_PART_NAME_MAP' ) ) {
       "page": 9
     },
     "059429": {
-      "name": "O Ring,  5/16 ID x 9/16 OD x .139 Wide",
+      "name": "O Ring, 5/16 ID x 9/16 OD x .139 Wide",
       "source": "manufacturer_parts_legend_exact_mpn",
       "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-010.webp",
       "page": 10
@@ -1639,118 +2347,118 @@ if ( ! defined( 'DTB_TAPETECH_PART_NAME_MAP' ) ) {
     }
   },
   "tapetech-45tt": {
-    "059091": {
-      "name": "Screw 6-32 X 1/2 Slotted Fil. Hd., S.S.",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
-      "page": 2
-    },
-    "402002F": {
-      "name": "4800Spring Retainer",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
-      "page": 2
-    },
-    "409010": {
-      "name": "Spring",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
-      "page": 2
-    },
-    "402012": {
-      "name": "Ball Retainer",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
-      "page": 2
-    },
-    "402017F": {
-      "name": "Center Clip, Short",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
+    "059057": {
+      "name": "Screw 4-40 x 3/16 Bind Hd. S.S",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
       "page": 2
     },
     "059084": {
       "name": "Setscrew",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
       "page": 2
     },
-    "456001": {
-      "name": "3\" Cf Head, W/ Serial#, No Logo",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
-      "page": 2
-    },
-    "450005": {
-      "name": "Blade Tension Spring S.S.",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
-      "page": 2
-    },
-    "450021": {
-      "name": "Blade Tension Spring S.S.",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
-      "page": 2
-    },
-    "450017": {
-      "name": "3\" CF Frame, Left, SST",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
-      "page": 2
-    },
-    "409013": {
-      "name": "Setscrw 4-40 X 1/8   Soc Hd Cup Pt S.S.",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
-      "page": 2
-    },
-    "402019": {
-      "name": "Frame Stop",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
-      "page": 2
-    },
-    "059057": {
-      "name": "Screw 4-40 x 3/16 Bind Hd. S.S",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
-      "page": 2
-    },
-    "404014F": {
-      "name": "Center Clip Assembly",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
-      "page": 2
-    },
-    "450009F": {
-      "name": "Blade, Carbide, 3\" C.F.",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
-      "page": 2
-    },
-    "409011": {
-      "name": "Skid",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
-      "page": 2
-    },
-    "402006": {
-      "name": "Insert Socket",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
+    "059091": {
+      "name": "Screw 6-32 X 1/2 Slotted Fil. Hd., S.S.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
       "page": 2
     },
     "359005": {
       "name": "Screw: 6-32 X 1/4 Bind Hd.",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
+      "page": 2
+    },
+    "402002F": {
+      "name": "4800 Spring Retainer",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
+      "page": 2
+    },
+    "402006": {
+      "name": "Insert Socket",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
+      "page": 2
+    },
+    "402012": {
+      "name": "Ball Retainer",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
+      "page": 2
+    },
+    "402017F": {
+      "name": "Center Clip, Short",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
+      "page": 2
+    },
+    "402019": {
+      "name": "Frame Stop",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
+      "page": 2
+    },
+    "404014F": {
+      "name": "Center Clip Assembly",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
+      "page": 2
+    },
+    "409010": {
+      "name": "Spring",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
+      "page": 2
+    },
+    "409011": {
+      "name": "Skid",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
+      "page": 2
+    },
+    "409013": {
+      "name": "Setscrw 4-40 X 1/8 Soc Hd Cup Pt S.S.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
+      "page": 2
+    },
+    "450005": {
+      "name": "Blade Tension Spring S.S.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
+      "page": 2
+    },
+    "450009F": {
+      "name": "Blade, Carbide, 3\" C.F.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
+      "page": 2
+    },
+    "450017": {
+      "name": "3\" CF Frame, Left, SST",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
       "page": 2
     },
     "450018": {
       "name": "3\" CF Frame, Right, SST",
-      "source": "manufacturer_parts_legend",
-      "document": "45TT__45TT Corner Finisher.pdf",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
+      "page": 2
+    },
+    "450021": {
+      "name": "Blade Tension Spring S.S.",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
+      "page": 2
+    },
+    "456001": {
+      "name": "3\" Cf Head, W/ Serial#, No Logo",
+      "source": "manufacturer_parts_legend_exact_mpn",
+      "document": "45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp",
       "page": 2
     }
   }
@@ -1801,7 +2509,7 @@ function dtb_schematic_tapetech_is_non_part_artifact( string $canonical_id, arra
 }
 
 /**
- * Resolve a generic TapeTech part title from an exact manufacturer part number.
+ * Resolve an exact TapeTech manufacturer name from a stable part identifier.
  *
  * @param string              $canonical_id Published schematic identity.
  * @param array<string,mixed> $part         Stored schematic part projection.
@@ -1819,22 +2527,36 @@ function dtb_schematic_tapetech_part_title_is_generic( string $title, array $par
 }
 
 function dtb_schematic_tapetech_official_part_name( string $canonical_id, array $part ): string {
-	$title = trim( (string) ( $part['title'] ?? '' ) );
-	$mpn   = strtoupper( trim( (string) ( $part['mpn'] ?? '' ) ) );
+	$title       = trim( (string) ( $part['title'] ?? '' ) );
+	$identifiers = array_values(
+		array_unique(
+			array_filter(
+				[
+					strtoupper( trim( (string) ( $part['mpn'] ?? '' ) ) ),
+					strtoupper( trim( (string) ( $part['sku'] ?? '' ) ) ),
+					strtoupper( trim( (string) ( $part['part_ref'] ?? '' ) ) ),
+				],
+				static fn( string $identifier ): bool => '' !== $identifier
+			)
+		)
+	);
 
-	if ( '' === $mpn || 0 !== strpos( sanitize_key( $canonical_id ), 'tapetech-' ) ) {
+	if ( [] === $identifiers || 0 !== strpos( sanitize_key( $canonical_id ), 'tapetech-' ) ) {
 		return $title;
 	}
 
-	if ( ! dtb_schematic_tapetech_part_title_is_generic( $title, $part ) ) {
-		return $title;
+	$canonical_map = DTB_TAPETECH_PART_NAME_MAP[ sanitize_key( $canonical_id ) ] ?? [];
+	foreach ( $identifiers as $identifier ) {
+		$entry = is_array( $canonical_map ) ? ( $canonical_map[ $identifier ] ?? null ) : null;
+		if ( is_array( $entry ) && '' !== trim( (string) ( $entry['name'] ?? '' ) ) ) {
+			return trim( (string) $entry['name'] );
+		}
 	}
 
-	$entry = DTB_TAPETECH_PART_NAME_MAP[ sanitize_key( $canonical_id ) ][ $mpn ] ?? null;
-	if ( ! is_array( $entry ) || '' === trim( (string) ( $entry['name'] ?? '' ) ) ) {
+	foreach ( $identifiers as $identifier ) {
 		$cross_model_names = [];
 		foreach ( DTB_TAPETECH_PART_NAME_MAP as $model_map ) {
-			$cross_model_entry = is_array( $model_map ) ? ( $model_map[ $mpn ] ?? null ) : null;
+			$cross_model_entry = is_array( $model_map ) ? ( $model_map[ $identifier ] ?? null ) : null;
 			if ( is_array( $cross_model_entry ) && '' !== trim( (string) ( $cross_model_entry['name'] ?? '' ) ) ) {
 				$cross_model_names[] = trim( (string) $cross_model_entry['name'] );
 			}
@@ -1845,8 +2567,6 @@ function dtb_schematic_tapetech_official_part_name( string $canonical_id, array 
 		}
 	}
 
-	return is_array( $entry ) && '' !== trim( (string) ( $entry['name'] ?? '' ) )
-		? trim( (string) $entry['name'] )
-		: $title;
+	return $title;
 }
 
