@@ -34,5 +34,6 @@ All abilities require an authenticated user with `manage_options`. Mutations are
 | `dtb-wordpress-operations/schematic-hotspots-preview` | Preview hotspot data migration for selected existing records. |
 | `dtb-wordpress-operations/schematic-hotspots-apply` | Apply selected hotspot migration after exact ID confirmation. |
 | `dtb-wordpress-operations/schematic-publish` | Publish selected records after exact ID confirmation. |
+| `dtb-wordpress-operations/schematic-retire` | Retire selected records after exact ID confirmation while preserving their records and source provenance. |
 
 The standard DTB Schematics Workspace remains the authority for source reconciliation and its preview/commit workflow. After image upload, use that workspace to review reconciliation before changing domain records.

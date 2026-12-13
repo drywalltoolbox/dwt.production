@@ -1,0 +1,2264 @@
+{
+  "title": "TapeTech 07TT Taper Head consolidated parts reference",
+  "compiled_at": "2026-12-13",
+  "scope": "Listing facts and 07TT manufacturer legend name matches; no hotspot coordinates.",
+  "sources": {
+    "listing": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-head-parts",
+    "manufacturer_source_pdf": "../source/07TT__07TT_SCH_v11.pdf",
+    "manufacturer_source_sha256": "95f76200cb394f1ce7ecba71ad370ee917c382310ffe189db17c8518b7b0e65b",
+    "official_name_map": "../../../../../../drywalltoolbox/wp/wp-content/mu-plugins/dtb-schematics/Data/TapeTechPartNameMap.php"
+  },
+  "counts": {
+    "manufacturer_legend_parts": 109,
+    "listing_skus": 140,
+    "exact_mpn_sku_matches": 41,
+    "manufacturer_parts_without_exact_listing_sku": 68,
+    "listing_skus_without_exact_legend_match": 99,
+    "consolidated_rows": 208,
+    "diagram_pages": 4
+  },
+  "part_data": [
+    {
+      "sku": "050043F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Anvil",
+      "price_usd": "19.32",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/050043f-anvil"
+    },
+    {
+      "sku": "050081F",
+      "official_manufacturer_part_name": "Spring",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Creaser Spring",
+      "price_usd": "2.88",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/050081f-creaser-spring"
+    },
+    {
+      "sku": "050083F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cable Drum",
+      "price_usd": "53.25",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/050083f-cable-drum"
+    },
+    {
+      "sku": "050115F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Drive Dog Spring",
+      "price_usd": "3.20",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/050115f-drive-dog-spring"
+    },
+    {
+      "sku": "050133",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cutter Blade",
+      "price_usd": "3.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/050133-cutter-blade"
+    },
+    {
+      "sku": "050133-12",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cutter Blades (12 Pack)",
+      "price_usd": "37.98",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/050133-12-cutter-blades-12-pack"
+    },
+    {
+      "sku": "050133-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cutter Blades (6 Pack)",
+      "price_usd": "19.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/050133-6-cutter-blades-6-pack"
+    },
+    {
+      "sku": "050134",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Chain Roller",
+      "price_usd": "2.20",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/050134-chain-roller"
+    },
+    {
+      "sku": "050134-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Chain Roller (6 Pack)",
+      "price_usd": "11.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/050134-6-chain-roller-6-pack"
+    },
+    {
+      "sku": "050140",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® 3-48 Special Tie Rod",
+      "price_usd": "15.24",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/050140-3-48-special-tie-rod"
+    },
+    {
+      "sku": "050154",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Bearing Bracket",
+      "price_usd": "3.35",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/050154-bearing-bracket"
+    },
+    {
+      "sku": "050500",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Brake Roller",
+      "price_usd": "22.75",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/050500-brake-roller"
+    },
+    {
+      "sku": "050577",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Brake Torsion Spring",
+      "price_usd": "3.25",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/050577-brake-torsion-spring"
+    },
+    {
+      "sku": "052150",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Brake Adjuster",
+      "price_usd": "9.69",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/052150-brake-adjuster"
+    },
+    {
+      "sku": "052576",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Brake Spring Mount",
+      "price_usd": "18.40",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/052576-brake-spring-mount"
+    },
+    {
+      "sku": "054048F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Baffle Plate Assembly",
+      "price_usd": "22.85",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/054048f-baffle-plate-assembly"
+    },
+    {
+      "sku": "054209",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Taper Cable",
+      "price_usd": "10.03",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/054209-taper-cable"
+    },
+    {
+      "sku": "054209-12",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Taper Cables (12 pack)",
+      "price_usd": "91.18",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/054209-12-taper-cables-12-pack"
+    },
+    {
+      "sku": "054209-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Taper Cables (6 pack)",
+      "price_usd": "47.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/054209-6-taper-cables-6-pack"
+    },
+    {
+      "sku": "055057",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Brake Roller (Old Style)",
+      "price_usd": "14.30",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/055057-brake-roller-old-style"
+    },
+    {
+      "sku": "056055F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cover Plate Assembly",
+      "price_usd": "154.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/056055f-cover-plate-assembly"
+    },
+    {
+      "sku": "058126F",
+      "official_manufacturer_part_name": "Drive Chain - S.S.",
+      "official_legend_source": "07TT parts legend, PDF page 8",
+      "listing_title": "TapeTech® Drive Chain SST",
+      "price_usd": "79.40",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/058126f-drive-chain-sst"
+    },
+    {
+      "sku": "059010",
+      "official_manufacturer_part_name": "Spring",
+      "official_legend_source": "07TT parts legend, PDF page ",
+      "listing_title": "TapeTech® Brake Roller Spring (Old Style)",
+      "price_usd": "2.76",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059010-brake-roller-spring-old-style"
+    },
+    {
+      "sku": "059010-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Brake Roller Spring (Old Style) (6 Pack)",
+      "price_usd": "10.60",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059010-6-brake-roller-spring-old-style-6-pack"
+    },
+    {
+      "sku": "059015-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® 6-32 x 1/4\" Fillister Head Screw (6 Pack)",
+      "price_usd": "7.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059015-6-6-32-x-14-fillister-head-screw-6-pack"
+    },
+    {
+      "sku": "059024",
+      "official_manufacturer_part_name": "Chain Keeper",
+      "official_legend_source": "07TT parts legend, PDF page 8",
+      "listing_title": "TapeTech® Chain Keeper Washer",
+      "price_usd": "6.49",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059024-chain-keeper-washer"
+    },
+    {
+      "sku": "059025",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® 5/64\" x 1/2\" Cotter Pin",
+      "price_usd": "1.77",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059025-564-x-12-cotter-pin"
+    },
+    {
+      "sku": "059025-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® 5/64\" x 1/2\" Cotter Pin (6 Pack)",
+      "price_usd": "7.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059025-6-564-x-12-cotter-pin-6-pack"
+    },
+    {
+      "sku": "059057",
+      "official_manufacturer_part_name": "Screw 4-40 x 3/16 Bind Hd. S.S",
+      "official_legend_source": "07TT parts legend, PDF page 8",
+      "listing_title": "TapeTech® 4-40 x 3/16\" Bind Head Screw",
+      "price_usd": "1.88",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059057-4-40-x-316-bind-head-screw"
+    },
+    {
+      "sku": "059057-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® 4-40 x 3/16\" Bind Head Screw (6 Pack)",
+      "price_usd": "7.64",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059057-6-4-40-x-316-bind-head-screw-6-pack"
+    },
+    {
+      "sku": "059060",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® 3-48 Nylock Stopnut",
+      "price_usd": "1.44",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059060-3-48-nylock-stopnut"
+    },
+    {
+      "sku": "059082",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cable Drum Washer",
+      "price_usd": "3.62",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059082-cable-drum-washer"
+    },
+    {
+      "sku": "059082-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cable Drum Washer (6 Pack)",
+      "price_usd": "24.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059082-6-cable-drum-washer-6-pack"
+    },
+    {
+      "sku": "059102",
+      "official_manufacturer_part_name": "Screw 4-40 X .225/.235 Fl.Hd.SST.",
+      "official_legend_source": "07TT parts legend, PDF page 9",
+      "listing_title": "TapeTech® 4-40 x 1/4\" Flat Head Screw",
+      "price_usd": "1.77",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059102-4-40-x-14-flat-head-screw"
+    },
+    {
+      "sku": "059102-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® 4-40 x 1/4\" Flat Head Screw (6 Pack)",
+      "price_usd": "7.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059102-6-4-40-x-14-flat-head-screw-6-pack"
+    },
+    {
+      "sku": "059119",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® 1/16 x 3/8 Spring Pin",
+      "price_usd": "1.44",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059119-116-x-38-spring-pin"
+    },
+    {
+      "sku": "059161",
+      "official_manufacturer_part_name": "Screw 4-40 X 3/8 Fil. Hd. S.S",
+      "official_legend_source": "07TT parts legend, PDF page 9",
+      "listing_title": "TapeTech® 4-40 x 3/8\" Fillister Screw",
+      "price_usd": "1.77",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059161-4-40-x-38-fillister-screw"
+    },
+    {
+      "sku": "059161-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® 4-40 x 3/8\" Fillister Screw (6 Pack)",
+      "price_usd": "10.62",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059161-6-4-40-x-38-fillister-screw-6-pack"
+    },
+    {
+      "sku": "059225",
+      "official_manufacturer_part_name": "Nut 10-32 Elastic",
+      "official_legend_source": "07TT parts legend, PDF page 9",
+      "listing_title": "TapeTech® 10-32 Thin Lock Nut",
+      "price_usd": "1.77",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059225-10-32-thin-lock-nut"
+    },
+    {
+      "sku": "059225-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® 10-32 Thin Lock Nut (6 Pack)",
+      "price_usd": "10.62",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059225-6-10-32-thin-lock-nut-6-pack"
+    },
+    {
+      "sku": "059328",
+      "official_manufacturer_part_name": "O-Ring, 1-3/4 ID x 1-7/8 OD x 1/16 wide",
+      "official_legend_source": "07TT parts legend, PDF page 9",
+      "listing_title": "TapeTech® O-Ring for Taper Lid (07TT)",
+      "price_usd": "8.99",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059328-o-ring-for-taper-lid-07tt"
+    },
+    {
+      "sku": "059328-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® O-Ring for Taper Lid (07TT) (6 Pack)",
+      "price_usd": "39.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/059328-6-o-ring-for-taper-lid-07tt-6-pack"
+    },
+    {
+      "sku": "348-JAM",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "3-48 Thin Nut",
+      "price_usd": "1.44",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/050140-3-48-thin-nut"
+    },
+    {
+      "sku": "499023",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® 4-40 x 3/16\" Flat Head Screw",
+      "price_usd": "1.51",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/499023-4-40-x-316-flat-head-screw"
+    },
+    {
+      "sku": "501A",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Taper Repair Kit (Old Style)",
+      "price_usd": "56.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/501a-taper-repair-kit-old-style"
+    },
+    {
+      "sku": "502A",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Taper Rebuild Kit (Old Style)",
+      "price_usd": "56.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/502a-taper-rebuild-kit-old-style"
+    },
+    {
+      "sku": "EZCOVER07",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® EasyClean Cover Plate Kit",
+      "price_usd": "176.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/ezcover07-easyclean-cover-plate-kit"
+    },
+    {
+      "sku": "PK-AT01",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Taper Repair Kit (New Style)",
+      "price_usd": "56.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/pk-at01-taper-repair-kit-new-style"
+    },
+    {
+      "sku": "PK-AT02",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Taper Rebuild Kit (New Style)",
+      "price_usd": "56.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/pk-at02-taper-rebuild-kit-new-style"
+    },
+    {
+      "sku": "TT-36",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "O-Ring for Taper Lid (07TT)",
+      "price_usd": "5.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "0",
+      "product_url": "https://greatlakestapingtools.com/part/tt-36-o-ring-for-taper-lid-07tt"
+    },
+    {
+      "sku": "050003",
+      "official_manufacturer_part_name": "Wiper, Control Valve",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Control Valve Wiper",
+      "price_usd": "5.10",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050003-control-valve-wiper"
+    },
+    {
+      "sku": "050003-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Control Valve Wiper (6 Pack)",
+      "price_usd": "29.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050003-6-control-valve-wiper-6-pack"
+    },
+    {
+      "sku": "050004",
+      "official_manufacturer_part_name": "Wiper, Retainer",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Control Valve Wiper Retainer",
+      "price_usd": "11.93",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050004-control-valve-wiper-retainer"
+    },
+    {
+      "sku": "050017",
+      "official_manufacturer_part_name": "Collar Bushing",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Disengaging Cam Collar Bushing",
+      "price_usd": "4.42",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050017-disengaging-cam-collar-bushing"
+    },
+    {
+      "sku": "050019",
+      "official_manufacturer_part_name": "Disengaging Cam",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Disengaging Cam",
+      "price_usd": "21.05",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050019-disengaging-cam"
+    },
+    {
+      "sku": "050023F",
+      "official_manufacturer_part_name": "Spacer Bar",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Creaser Spacer Bar",
+      "price_usd": "8.09",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050023f-creaser-spacer-bar"
+    },
+    {
+      "sku": "050031",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Gooser Bushing",
+      "price_usd": "7.48",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050031-gooser-bushing"
+    },
+    {
+      "sku": "050034",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Disengaging Rod",
+      "price_usd": "12.07",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050034-disengaging-rod"
+    },
+    {
+      "sku": "050041F",
+      "official_manufacturer_part_name": "Disengaging Rod Bearing",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Disengaging Rod Bearing",
+      "price_usd": "37.53",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050041f-disengaging-rod-bearing"
+    },
+    {
+      "sku": "050046",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Chain Roller Support (Right)",
+      "price_usd": "35.77",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050046-chain-roller-support-right"
+    },
+    {
+      "sku": "050058",
+      "official_manufacturer_part_name": "Control Valve",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Control Valve",
+      "price_usd": "10.36",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050058-control-valve"
+    },
+    {
+      "sku": "050063",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cut-Off Cover",
+      "price_usd": "28.80",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050063-cut-off-cover"
+    },
+    {
+      "sku": "050068",
+      "official_manufacturer_part_name": "Gooser & Cutter Chain Stop",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Gooser / Cutter Link Stop Bushing",
+      "price_usd": "4.42",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050068-gooser-cutter-link-stop-bushing"
+    },
+    {
+      "sku": "050070F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Creaser Wheel Bushing",
+      "price_usd": "9.15",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050070f-creaser-wheel-bushing"
+    },
+    {
+      "sku": "050071F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cut-Off Cover Support (Front)",
+      "price_usd": "7.29",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050071f-cut-off-cover-support-front"
+    },
+    {
+      "sku": "050072F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cut-Off Cover Support (Rear)",
+      "price_usd": "7.29",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050072f-cut-off-cover-support-rear"
+    },
+    {
+      "sku": "050073",
+      "official_manufacturer_part_name": "Creaser Wheel",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Creaser Wheel",
+      "price_usd": "3.79",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050073-creaser-wheel"
+    },
+    {
+      "sku": "050079",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Creaser Crank",
+      "price_usd": "14.79",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050079-creaser-crank"
+    },
+    {
+      "sku": "050081F-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Creaser Spring (6 Pack)",
+      "price_usd": "16.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050081f-6-creaser-spring-6-pack"
+    },
+    {
+      "sku": "050094F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Drive Wheel Spool",
+      "price_usd": "60.51",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050094f-drive-wheel-spool"
+    },
+    {
+      "sku": "050109F",
+      "official_manufacturer_part_name": "Hub",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Drive Wheel Hub",
+      "price_usd": "27.28",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050109f-drive-wheel-hub"
+    },
+    {
+      "sku": "050113F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cutter Block Tube",
+      "price_usd": "12.69",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050113f-cutter-block-tube"
+    },
+    {
+      "sku": "050115F-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Drive Dog Spring (6 Pack)",
+      "price_usd": "19.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050115f-6-drive-dog-spring-6-pack"
+    },
+    {
+      "sku": "050123",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Gooser Cam",
+      "price_usd": "15.60",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050123-gooser-cam"
+    },
+    {
+      "sku": "050128F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Chain Roller Bushing",
+      "price_usd": "11.22",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050128f-chain-roller-bushing"
+    },
+    {
+      "sku": "050132",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cut-off Spring",
+      "price_usd": "14.40",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050132-cut-off-spring"
+    },
+    {
+      "sku": "050137F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cutter Block Clamp",
+      "price_usd": "18.72",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050137f-cutter-block-clamp"
+    },
+    {
+      "sku": "050141",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Chain Roller Support (Left)",
+      "price_usd": "22.02",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050141-chain-roller-support-left"
+    },
+    {
+      "sku": "050144F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cutter Link Tube",
+      "price_usd": "12.48",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050144f-cutter-link-tube"
+    },
+    {
+      "sku": "050145",
+      "official_manufacturer_part_name": "Creaser Chain",
+      "official_legend_source": "07TT parts legend, PDF page 6",
+      "listing_title": "TapeTech® Creaser Chain",
+      "price_usd": "20.38",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050145-creaser-chain"
+    },
+    {
+      "sku": "050150F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Drive Shaft Hub",
+      "price_usd": "22.21",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/050150f-drive-shaft-hub"
+    },
+    {
+      "sku": "051135",
+      "official_manufacturer_part_name": "Cutter Block, Taper",
+      "official_legend_source": "07TT parts legend, PDF page ",
+      "listing_title": "TapeTech® Cutter Block",
+      "price_usd": "22.91",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/051135-cutter-block"
+    },
+    {
+      "sku": "052011",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Drip Guard",
+      "price_usd": "8.91",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/052011-drip-guard"
+    },
+    {
+      "sku": "052121F",
+      "official_manufacturer_part_name": "Shaft",
+      "official_legend_source": "07TT parts legend, PDF page 7",
+      "listing_title": "TapeTech® Drive Dog Shaft",
+      "price_usd": "38.43",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/052121f-drive-dog-shaft"
+    },
+    {
+      "sku": "052125",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Drive Sprocket",
+      "price_usd": "14.07",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/052125-drive-sprocket"
+    },
+    {
+      "sku": "054028",
+      "official_manufacturer_part_name": "Gooser Assembly",
+      "official_legend_source": "07TT parts legend, PDF page 7",
+      "listing_title": "TapeTech® Gooser Assembly",
+      "price_usd": "16.75",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/054028-gooser-assembly"
+    },
+    {
+      "sku": "054064F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Filler Valve Assembly",
+      "price_usd": "74.93",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/054064f-filler-valve-assembly"
+    },
+    {
+      "sku": "054095F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Creaser Arm (Long Crank Side)",
+      "price_usd": "24.29",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/054095f-creaser-arm-long-crank-side"
+    },
+    {
+      "sku": "054096F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Creaser Arm (Short Sprocket Side)",
+      "price_usd": "13.87",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/054096f-creaser-arm-short-sprocket-side"
+    },
+    {
+      "sku": "054110",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Drive Shaft - Star Gear Assembly",
+      "price_usd": "46.23",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/054110-drive-shaft-star-gear-assembly"
+    },
+    {
+      "sku": "054111",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Gooser Guide",
+      "price_usd": "15.15",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/054111-gooser-guide"
+    },
+    {
+      "sku": "054116F",
+      "official_manufacturer_part_name": "Drive Dog Assy",
+      "official_legend_source": "07TT parts legend, PDF page 7",
+      "listing_title": "TapeTech® Drive Dog Assembly",
+      "price_usd": "23.25",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/054116f-drive-dog-assembly"
+    },
+    {
+      "sku": "054118F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Drive Dog Holder Assembly",
+      "price_usd": "31.20",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/054118f-drive-dog-holder-assembly"
+    },
+    {
+      "sku": "056055D",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cover Plate",
+      "price_usd": "29.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/056055d-cover-plate"
+    },
+    {
+      "sku": "056142",
+      "official_manufacturer_part_name": "Cutter Chain, SST.",
+      "official_legend_source": "07TT parts legend, PDF page ",
+      "listing_title": "TapeTech® Cutter Chain (Stainless Steel)",
+      "price_usd": "50.88",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/056142-cutter-chain-stainless-steel"
+    },
+    {
+      "sku": "059120",
+      "official_manufacturer_part_name": "Axle, Drive Dog",
+      "official_legend_source": "07TT parts legend, PDF page 9",
+      "listing_title": "TapeTech® Drive Dog Axle",
+      "price_usd": "1.99",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/059120-drive-dog-axle"
+    },
+    {
+      "sku": "059129",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cutter Block Pin",
+      "price_usd": "2.50",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/059129-cutter-block-pin"
+    },
+    {
+      "sku": "340",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Cutter Chain Assembly (Stainless Steel)",
+      "price_usd": "129.63",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/340-cutter-chain-assembly-stainless-steel"
+    },
+    {
+      "sku": "TT-200",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Gooser Assembly (Complete)",
+      "price_usd": "151.29",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/tt-200-gooser-assembly-complete"
+    },
+    {
+      "sku": "TT-215",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Drive Dog Assembly (Complete)",
+      "price_usd": "144.29",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "1",
+      "product_url": "https://greatlakestapingtools.com/part/tt-215-drive-dog-assembly-complete"
+    },
+    {
+      "sku": "050027",
+      "official_manufacturer_part_name": "Lock, Needle Holder",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Needle Holder Lock",
+      "price_usd": "7.42",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050027-needle-holder-lock"
+    },
+    {
+      "sku": "050030",
+      "official_manufacturer_part_name": "Magnet",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Magnet Assembly",
+      "price_usd": "30.63",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050030-magnet-assembly"
+    },
+    {
+      "sku": "050039D",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® O-ring Housing",
+      "price_usd": "30.08",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050039d-o-ring-housing"
+    },
+    {
+      "sku": "050050F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Needle Holder",
+      "price_usd": "23.10",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050050f-needle-holder"
+    },
+    {
+      "sku": "050053",
+      "official_manufacturer_part_name": "Cam Gooser Release",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Gooser Release Cam",
+      "price_usd": "14.02",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050053-gooser-release-cam"
+    },
+    {
+      "sku": "050064",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Valve",
+      "price_usd": "14.03",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050064-valve"
+    },
+    {
+      "sku": "050068-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Gooser Stop/ Cutter Link Stop Busing (6 Pack)",
+      "price_usd": "21.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050068-6-gooser-stop-cutter-link-stop-busing-6-pack"
+    },
+    {
+      "sku": "050080F",
+      "official_manufacturer_part_name": "Screw Block",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Screw Block",
+      "price_usd": "5.10",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050080f-screw-block"
+    },
+    {
+      "sku": "050086",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Taper Head Bushing (Creaser Side)",
+      "price_usd": "10.18",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050086-taper-head-bushing-creaser-side"
+    },
+    {
+      "sku": "050090F",
+      "official_manufacturer_part_name": "Spacer Bar",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Spacer Bar",
+      "price_usd": "24.76",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050090f-spacer-bar"
+    },
+    {
+      "sku": "050093F",
+      "official_manufacturer_part_name": "Taper Wheel",
+      "official_legend_source": "07TT parts legend, PDF page 5",
+      "listing_title": "TapeTech® Taper Wheel",
+      "price_usd": "19.42",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050093f-taper-wheel"
+    },
+    {
+      "sku": "050093F-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Taper Wheel (6 Pack)",
+      "price_usd": "109.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050093f-6-taper-wheel-6-pack"
+    },
+    {
+      "sku": "050099",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Taper Head Bushing (Sprocket side)",
+      "price_usd": "13.16",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050099-taper-head-bushing-sprocket-side"
+    },
+    {
+      "sku": "050110",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Main Drive Shaft",
+      "price_usd": "22.05",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050110-main-drive-shaft"
+    },
+    {
+      "sku": "050152",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Spacer Rod",
+      "price_usd": "12.40",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050152-spacer-rod"
+    },
+    {
+      "sku": "050163",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Main Chain Guard",
+      "price_usd": "12.83",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050163-main-chain-guard"
+    },
+    {
+      "sku": "050203-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Plunger Cup (6 Pack)",
+      "price_usd": "192.00",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/050203-6-plunger-cup-6-pack"
+    },
+    {
+      "sku": "051001",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Outlet Valve Handle",
+      "price_usd": "33.79",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/051001-outlet-valve-handle"
+    },
+    {
+      "sku": "051089",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Side Plate (Creaser Side)",
+      "price_usd": "98.27",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/051089-side-plate-creaser-side"
+    },
+    {
+      "sku": "051105",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Side Plate (Chain Side)",
+      "price_usd": "73.87",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/051105-side-plate-chain-side"
+    },
+    {
+      "sku": "052055",
+      "official_manufacturer_part_name": "Taper Head Enclosure",
+      "official_legend_source": "07TT parts legend, PDF page 7",
+      "listing_title": "TapeTech® Taper Head Enclosure",
+      "price_usd": "67.82",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/052055-taper-head-enclosure"
+    },
+    {
+      "sku": "052148",
+      "official_manufacturer_part_name": "Bushing, Plastic",
+      "official_legend_source": "07TT parts legend, PDF page 7",
+      "listing_title": "TapeTech® Nyliner Bearing",
+      "price_usd": "3.37",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/052148-nyliner-bearing"
+    },
+    {
+      "sku": "052148-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Nyliner Bearing (6 Pack)",
+      "price_usd": "19.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/052148-6-nyliner-bearing-6-pack"
+    },
+    {
+      "sku": "052149",
+      "official_manufacturer_part_name": "Sprocket Bushing",
+      "official_legend_source": "07TT parts legend, PDF page 9",
+      "listing_title": "TapeTech® Tenite Bearing",
+      "price_usd": "2.88",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/052149-tenite-bearing"
+    },
+    {
+      "sku": "052149-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Tenite Bearing (6 Pack)",
+      "price_usd": "19.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/052149-6-tenite-bearing-6-pack"
+    },
+    {
+      "sku": "052152",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Side Plate Spacer",
+      "price_usd": "41.40",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/052152-side-plate-spacer"
+    },
+    {
+      "sku": "054032F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Push Rod Assembly",
+      "price_usd": "51.44",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/054032f-push-rod-assembly"
+    },
+    {
+      "sku": "054075",
+      "official_manufacturer_part_name": "Tape Runner Assy, Right",
+      "official_legend_source": "07TT parts legend, PDF page 7",
+      "listing_title": "TapeTech® Tape Runner Assembly - (Right)",
+      "price_usd": "33.50",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/054075-tape-runner-assembly-right"
+    },
+    {
+      "sku": "054101",
+      "official_manufacturer_part_name": "Tape Guide Assy.",
+      "official_legend_source": "07TT parts legend, PDF page 7",
+      "listing_title": "TapeTech® Tape Guide Assembly",
+      "price_usd": "53.76",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/054101-tape-guide-assembly"
+    },
+    {
+      "sku": "054104",
+      "official_manufacturer_part_name": "Tape Runner Assy, Left",
+      "official_legend_source": "07TT parts legend, PDF page 7",
+      "listing_title": "TapeTech® Tape Runner Assembly - (Left)",
+      "price_usd": "31.50",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/054104-tape-runner-assembly-left"
+    },
+    {
+      "sku": "054114F",
+      "official_manufacturer_part_name": "Sprocket Assembly",
+      "official_legend_source": "07TT parts legend, PDF page 7",
+      "listing_title": "TapeTech® Sprocket Assembly",
+      "price_usd": "82.43",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/054114f-sprocket-assembly"
+    },
+    {
+      "sku": "056022",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Gooser Needle Spring",
+      "price_usd": "6.49",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/056022-gooser-needle-spring"
+    },
+    {
+      "sku": "056100F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Taper Head",
+      "price_usd": "127.36",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/056100f-taper-head"
+    },
+    {
+      "sku": "059044",
+      "official_manufacturer_part_name": "Insert",
+      "official_legend_source": "07TT parts legend, PDF page 8",
+      "listing_title": "TapeTech® Insert",
+      "price_usd": "17.90",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/059044-insert"
+    },
+    {
+      "sku": "059049",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Gooser Needle",
+      "price_usd": "1.55",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/059049-gooser-needle"
+    },
+    {
+      "sku": "059049-6",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Gooser Needle (6 Pack)",
+      "price_usd": "8.99",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/059049-6-gooser-needle-6-pack"
+    },
+    {
+      "sku": "059061F",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Valve Spring",
+      "price_usd": "5.26",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/059061f-valve-spring"
+    },
+    {
+      "sku": "059067",
+      "official_manufacturer_part_name": "Key Ring, .875 Diameter",
+      "official_legend_source": "07TT parts legend, PDF page 8",
+      "listing_title": "TapeTech® Key Ring .875 Diameter",
+      "price_usd": "1.99",
+      "exact_sku_match_to_07tt_legend": "True",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/059067-key-ring-875-diameter"
+    },
+    {
+      "sku": "059098",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Side Plate Shim",
+      "price_usd": "5.20",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/059098-side-plate-shim"
+    },
+    {
+      "sku": "219095",
+      "official_manufacturer_part_name": "",
+      "official_legend_source": "",
+      "listing_title": "TapeTech® Washer",
+      "price_usd": "1.44",
+      "exact_sku_match_to_07tt_legend": "False",
+      "listing_page": "2",
+      "product_url": "https://greatlakestapingtools.com/part/219095-washer"
+    }
+  ],
+  "diagram_images": [
+    {
+      "page": 1,
+      "role": "official source schematic diagram page",
+      "file": "diagram-images/tapetech-07tt-source-page-001.webp"
+    },
+    {
+      "page": 2,
+      "role": "official source schematic diagram page",
+      "file": "diagram-images/tapetech-07tt-source-page-002.webp"
+    },
+    {
+      "page": 3,
+      "role": "official source schematic diagram page",
+      "file": "diagram-images/tapetech-07tt-source-page-003.webp"
+    },
+    {
+      "page": 4,
+      "role": "official source schematic diagram page",
+      "file": "diagram-images/tapetech-07tt-source-page-004.webp"
+    }
+  ],
+  "manufacturer_legend_parts": [
+    {
+      "mpn": "050003",
+      "name": "Wiper, Control Valve",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050003",
+        "price_usd": 5.1,
+        "product_url": "https://greatlakestapingtools.com/part/050003-control-valve-wiper"
+      }
+    },
+    {
+      "mpn": "050004",
+      "name": "Wiper, Retainer",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050004",
+        "price_usd": 11.93,
+        "product_url": "https://greatlakestapingtools.com/part/050004-control-valve-wiper-retainer"
+      }
+    },
+    {
+      "mpn": "050017",
+      "name": "Collar Bushing",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050017",
+        "price_usd": 4.42,
+        "product_url": "https://greatlakestapingtools.com/part/050017-disengaging-cam-collar-bushing"
+      }
+    },
+    {
+      "mpn": "050019",
+      "name": "Disengaging Cam",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050019",
+        "price_usd": 21.05,
+        "product_url": "https://greatlakestapingtools.com/part/050019-disengaging-cam"
+      }
+    },
+    {
+      "mpn": "050023F",
+      "name": "Spacer Bar",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050023F",
+        "price_usd": 8.09,
+        "product_url": "https://greatlakestapingtools.com/part/050023f-creaser-spacer-bar"
+      }
+    },
+    {
+      "mpn": "050027",
+      "name": "Lock, Needle Holder",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050027",
+        "price_usd": 7.42,
+        "product_url": "https://greatlakestapingtools.com/part/050027-needle-holder-lock"
+      }
+    },
+    {
+      "mpn": "050030",
+      "name": "Magnet",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050030",
+        "price_usd": 30.63,
+        "product_url": "https://greatlakestapingtools.com/part/050030-magnet-assembly"
+      }
+    },
+    {
+      "mpn": "050034F",
+      "name": "Disengaging Rod",
+      "source_page": 5,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "050041F",
+      "name": "Disengaging Rod Bearing",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050041F",
+        "price_usd": 37.53,
+        "product_url": "https://greatlakestapingtools.com/part/050041f-disengaging-rod-bearing"
+      }
+    },
+    {
+      "mpn": "050053",
+      "name": "Cam Gooser Release",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050053",
+        "price_usd": 14.02,
+        "product_url": "https://greatlakestapingtools.com/part/050053-gooser-release-cam"
+      }
+    },
+    {
+      "mpn": "050058",
+      "name": "Control Valve",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050058",
+        "price_usd": 10.36,
+        "product_url": "https://greatlakestapingtools.com/part/050058-control-valve"
+      }
+    },
+    {
+      "mpn": "050068",
+      "name": "Gooser & Cutter Chain Stop",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050068",
+        "price_usd": 4.42,
+        "product_url": "https://greatlakestapingtools.com/part/050068-gooser-cutter-link-stop-bushing"
+      }
+    },
+    {
+      "mpn": "050073",
+      "name": "Creaser Wheel",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050073",
+        "price_usd": 3.79,
+        "product_url": "https://greatlakestapingtools.com/part/050073-creaser-wheel"
+      }
+    },
+    {
+      "mpn": "050080F",
+      "name": "Screw Block",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050080F",
+        "price_usd": 5.1,
+        "product_url": "https://greatlakestapingtools.com/part/050080f-screw-block"
+      }
+    },
+    {
+      "mpn": "050081F",
+      "name": "Spring",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050081F",
+        "price_usd": 2.88,
+        "product_url": "https://greatlakestapingtools.com/part/050081f-creaser-spring"
+      }
+    },
+    {
+      "mpn": "050090F",
+      "name": "Spacer Bar",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050090F",
+        "price_usd": 24.76,
+        "product_url": "https://greatlakestapingtools.com/part/050090f-spacer-bar"
+      }
+    },
+    {
+      "mpn": "050093F",
+      "name": "Taper Wheel",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050093F",
+        "price_usd": 19.42,
+        "product_url": "https://greatlakestapingtools.com/part/050093f-taper-wheel"
+      }
+    },
+    {
+      "mpn": "050109F",
+      "name": "Hub",
+      "source_page": 5,
+      "exact_listing_match": {
+        "sku": "050109F",
+        "price_usd": 27.28,
+        "product_url": "https://greatlakestapingtools.com/part/050109f-drive-wheel-hub"
+      }
+    },
+    {
+      "mpn": "050132F",
+      "name": "Spring, Cut Off",
+      "source_page": 6,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "050145",
+      "name": "Creaser Chain",
+      "source_page": 6,
+      "exact_listing_match": {
+        "sku": "050145",
+        "price_usd": 20.38,
+        "product_url": "https://greatlakestapingtools.com/part/050145-creaser-chain"
+      }
+    },
+    {
+      "mpn": "050200",
+      "name": "Plastic Piston",
+      "source_page": 6,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "050203",
+      "name": "Plunger Cup",
+      "source_page": 6,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "050204",
+      "name": "Cup Washer",
+      "source_page": 6,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "050205",
+      "name": "Cup Bolt, 1/4-20 X 7/8 Hex Head",
+      "source_page": 6,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "050212F",
+      "name": "Nut",
+      "source_page": 6,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "050229",
+      "name": "Band",
+      "source_page": 6,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "050244",
+      "name": "Spool",
+      "source_page": 6,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "050249",
+      "name": "Creaser Connector",
+      "source_page": 6,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "050405B",
+      "name": "Keeper Axle, Black",
+      "source_page": 6,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "050412",
+      "name": "Wheel Keeper Wireform",
+      "source_page": 6,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "050413",
+      "name": "Control Tube Wheel",
+      "source_page": 6,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "050418",
+      "name": "Roller Axle",
+      "source_page": 6,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "050599",
+      "name": "Main Shaft Washer",
+      "source_page": 6,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "051135",
+      "name": "Cutter Block, Taper",
+      "source_page": null,
+      "exact_listing_match": {
+        "sku": "051135",
+        "price_usd": 22.91,
+        "product_url": "https://greatlakestapingtools.com/part/051135-cutter-block"
+      }
+    },
+    {
+      "mpn": "051243",
+      "name": "Stub Shaft",
+      "source_page": 6,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "052036",
+      "name": "Base Bracket",
+      "source_page": 6,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "052051",
+      "name": "Key",
+      "source_page": 7,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "052055",
+      "name": "Taper Head Enclosure",
+      "source_page": 7,
+      "exact_listing_match": {
+        "sku": "052055",
+        "price_usd": 67.82,
+        "product_url": "https://greatlakestapingtools.com/part/052055-taper-head-enclosure"
+      }
+    },
+    {
+      "mpn": "052121F",
+      "name": "Shaft",
+      "source_page": 7,
+      "exact_listing_match": {
+        "sku": "052121F",
+        "price_usd": 38.43,
+        "product_url": "https://greatlakestapingtools.com/part/052121f-drive-dog-shaft"
+      }
+    },
+    {
+      "mpn": "052148",
+      "name": "Bushing, Plastic",
+      "source_page": 7,
+      "exact_listing_match": {
+        "sku": "052148",
+        "price_usd": 3.37,
+        "product_url": "https://greatlakestapingtools.com/part/052148-nyliner-bearing"
+      }
+    },
+    {
+      "mpn": "052149",
+      "name": "Sprocket Bushing",
+      "source_page": 9,
+      "exact_listing_match": {
+        "sku": "052149",
+        "price_usd": 2.88,
+        "product_url": "https://greatlakestapingtools.com/part/052149-tenite-bearing"
+      }
+    },
+    {
+      "mpn": "052214",
+      "name": "Wheel Enclosure",
+      "source_page": 7,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "052221",
+      "name": "Control Arm Boss",
+      "source_page": 7,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "052226",
+      "name": "Control Arm Guide, Molded",
+      "source_page": 7,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "052400B",
+      "name": "Spool Mount",
+      "source_page": 7,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "052401B",
+      "name": "Plunger Stop, Small",
+      "source_page": 7,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "052403",
+      "name": "Plunger Stop Locking Strap",
+      "source_page": 7,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "052404B",
+      "name": "Keeper Yoke",
+      "source_page": 7,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "052407B",
+      "name": "Keeper Tube Cradle",
+      "source_page": 7,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "052409",
+      "name": "Keeper Wireform",
+      "source_page": 7,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "052415A",
+      "name": "Control Tube, Anodized",
+      "source_page": 7,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "054028",
+      "name": "Gooser Assembly",
+      "source_page": 7,
+      "exact_listing_match": {
+        "sku": "054028",
+        "price_usd": 16.75,
+        "product_url": "https://greatlakestapingtools.com/part/054028-gooser-assembly"
+      }
+    },
+    {
+      "mpn": "054075",
+      "name": "Tape Runner Assy, Right",
+      "source_page": 7,
+      "exact_listing_match": {
+        "sku": "054075",
+        "price_usd": 33.5,
+        "product_url": "https://greatlakestapingtools.com/part/054075-tape-runner-assembly-right"
+      }
+    },
+    {
+      "mpn": "054101",
+      "name": "Tape Guide Assy.",
+      "source_page": 7,
+      "exact_listing_match": {
+        "sku": "054101",
+        "price_usd": 53.76,
+        "product_url": "https://greatlakestapingtools.com/part/054101-tape-guide-assembly"
+      }
+    },
+    {
+      "mpn": "054104",
+      "name": "Tape Runner Assy, Left",
+      "source_page": 7,
+      "exact_listing_match": {
+        "sku": "054104",
+        "price_usd": 31.5,
+        "product_url": "https://greatlakestapingtools.com/part/054104-tape-runner-assembly-left"
+      }
+    },
+    {
+      "mpn": "054111F",
+      "name": "Gooser Guide",
+      "source_page": 7,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "054114F",
+      "name": "Sprocket Assembly",
+      "source_page": 7,
+      "exact_listing_match": {
+        "sku": "054114F",
+        "price_usd": 82.43,
+        "product_url": "https://greatlakestapingtools.com/part/054114f-sprocket-assembly"
+      }
+    },
+    {
+      "mpn": "054116F",
+      "name": "Drive Dog Assy",
+      "source_page": 7,
+      "exact_listing_match": {
+        "sku": "054116F",
+        "price_usd": 23.25,
+        "product_url": "https://greatlakestapingtools.com/part/054116f-drive-dog-assembly"
+      }
+    },
+    {
+      "mpn": "054219",
+      "name": "Control Arm Assy.",
+      "source_page": 8,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "056142",
+      "name": "Cutter Chain, SST.",
+      "source_page": null,
+      "exact_listing_match": {
+        "sku": "056142",
+        "price_usd": 50.88,
+        "product_url": "https://greatlakestapingtools.com/part/056142-cutter-chain-stainless-steel"
+      }
+    },
+    {
+      "mpn": "056248G",
+      "name": "Gold Taper Tube",
+      "source_page": 8,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "058126F",
+      "name": "Drive Chain - S.S.",
+      "source_page": 8,
+      "exact_listing_match": {
+        "sku": "058126F",
+        "price_usd": 79.4,
+        "product_url": "https://greatlakestapingtools.com/part/058126f-drive-chain-sst"
+      }
+    },
+    {
+      "mpn": "059005",
+      "name": "Nut 4-40 Hex S.S.",
+      "source_page": 8,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059010",
+      "name": "Spring",
+      "source_page": null,
+      "exact_listing_match": {
+        "sku": "059010",
+        "price_usd": 2.76,
+        "product_url": "https://greatlakestapingtools.com/part/059010-brake-roller-spring-old-style"
+      }
+    },
+    {
+      "mpn": "059012",
+      "name": "Screw 6-32 X 3/8 Fil. Hd. S.S.",
+      "source_page": 8,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059013",
+      "name": "Screw 6-32 X 5/16 Rd. Hd. S.S.",
+      "source_page": 8,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059014",
+      "name": "Screw 4-40 X 3/16 Truss Hd. S.S",
+      "source_page": null,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059015",
+      "name": "Screw 6-32 X 1/4 Fil. Hd. S.S.",
+      "source_page": 8,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059016",
+      "name": "Lockwasher, #6 Medium Spring",
+      "source_page": 8,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059018",
+      "name": "Stopnut 6-32 Thin Pat.",
+      "source_page": 8,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059020",
+      "name": "Screw 6-32 X 3/8 Bind Hd.",
+      "source_page": 8,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059024",
+      "name": "Chain Keeper",
+      "source_page": 8,
+      "exact_listing_match": {
+        "sku": "059024",
+        "price_usd": 6.49,
+        "product_url": "https://greatlakestapingtools.com/part/059024-chain-keeper-washer"
+      }
+    },
+    {
+      "mpn": "059037",
+      "name": "Screw 4-40 X 1/4 Bind Hd. S.S",
+      "source_page": 8,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059038",
+      "name": "Lockwasher 4 Med. Spring",
+      "source_page": 8,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059040",
+      "name": "O Ring, 568-006 Buna",
+      "source_page": 8,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059044",
+      "name": "Insert",
+      "source_page": 8,
+      "exact_listing_match": {
+        "sku": "059044",
+        "price_usd": 17.9,
+        "product_url": "https://greatlakestapingtools.com/part/059044-insert"
+      }
+    },
+    {
+      "mpn": "059047",
+      "name": "Screw 2-56 X 1/8 Bind Hd. S.S",
+      "source_page": 8,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059056",
+      "name": "Machine Screw, 2-56 X 3/16 Fillister Hea",
+      "source_page": 8,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059057",
+      "name": "Screw 4-40 x 3/16 Bind Hd. S.S",
+      "source_page": 8,
+      "exact_listing_match": {
+        "sku": "059057",
+        "price_usd": 1.88,
+        "product_url": "https://greatlakestapingtools.com/part/059057-4-40-x-316-bind-head-screw"
+      }
+    },
+    {
+      "mpn": "059067",
+      "name": "Key Ring, .875 Diameter",
+      "source_page": 8,
+      "exact_listing_match": {
+        "sku": "059067",
+        "price_usd": 1.99,
+        "product_url": "https://greatlakestapingtools.com/part/059067-key-ring-875-diameter"
+      }
+    },
+    {
+      "mpn": "059074",
+      "name": "Stopnut, 8-32 Hex, Elas., S.S.",
+      "source_page": 8,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059084",
+      "name": "Setscrew",
+      "source_page": 9,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059085",
+      "name": "Screw 8-32 X 1/4 Fil. Hd. S.S",
+      "source_page": 9,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059092",
+      "name": "Screw 8-32 X 1-1/2, Slotted Rd. Hd., S.S",
+      "source_page": 9,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059102",
+      "name": "Screw 4-40 X .225/.235 Fl.Hd.SST.",
+      "source_page": 9,
+      "exact_listing_match": {
+        "sku": "059102",
+        "price_usd": 1.77,
+        "product_url": "https://greatlakestapingtools.com/part/059102-4-40-x-14-flat-head-screw"
+      }
+    },
+    {
+      "mpn": "059120",
+      "name": "Axle, Drive Dog",
+      "source_page": 9,
+      "exact_listing_match": {
+        "sku": "059120",
+        "price_usd": 1.99,
+        "product_url": "https://greatlakestapingtools.com/part/059120-drive-dog-axle"
+      }
+    },
+    {
+      "mpn": "059127",
+      "name": "Screw 8-32 X 5/8 Truss Hd. S.S",
+      "source_page": 9,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059143",
+      "name": "Cotter Pin 1/16 X 1/2 SST.",
+      "source_page": 9,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059156",
+      "name": "Screw 4-40 X 5/16 Bind. Hd. S.S",
+      "source_page": 9,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059161",
+      "name": "Screw 4-40 X 3/8 Fil. Hd. S.S",
+      "source_page": 9,
+      "exact_listing_match": {
+        "sku": "059161",
+        "price_usd": 1.77,
+        "product_url": "https://greatlakestapingtools.com/part/059161-4-40-x-38-fillister-screw"
+      }
+    },
+    {
+      "mpn": "059164",
+      "name": "#6 Ext. Washer",
+      "source_page": 9,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059201",
+      "name": "1/4-20 Hex Nut, Slotted",
+      "source_page": 9,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059225",
+      "name": "Nut 10-32 Elastic",
+      "source_page": 9,
+      "exact_listing_match": {
+        "sku": "059225",
+        "price_usd": 1.77,
+        "product_url": "https://greatlakestapingtools.com/part/059225-10-32-thin-lock-nut"
+      }
+    },
+    {
+      "mpn": "059230",
+      "name": "Screw 5-40 X 7/16 Bind",
+      "source_page": 9,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059238",
+      "name": "1/4-20 X 1/2 Screw Fl Hd Socket Cap",
+      "source_page": 9,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059264",
+      "name": "4-40 X 7/16 Binding Head Screw",
+      "source_page": 9,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059328",
+      "name": "O-Ring, 1-3/4 ID x 1-7/8 OD x 1/16 wide",
+      "source_page": 9,
+      "exact_listing_match": {
+        "sku": "059328",
+        "price_usd": 8.99,
+        "product_url": "https://greatlakestapingtools.com/part/059328-o-ring-for-taper-lid-07tt"
+      }
+    },
+    {
+      "mpn": "059329",
+      "name": "Screw, 10-32 x 1, Phillips FH Undercut",
+      "source_page": 9,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059330",
+      "name": "Jam Nut, 10-32 x 1/8",
+      "source_page": 9,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059331",
+      "name": "10-32 x 5/16 Hex Soc Set TY A Cup Pt",
+      "source_page": 9,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059332",
+      "name": "O-Ring, 1mm x 11mm",
+      "source_page": 9,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059426",
+      "name": "6-32 X 5/8 Soc. Hd. Cap Screw",
+      "source_page": 9,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "059429",
+      "name": "O Ring, 5/16 ID x 9/16 OD x .139 Wide",
+      "source_page": 10,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "209042",
+      "name": "#10 Brass Washer",
+      "source_page": 10,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "209058",
+      "name": "6-32 Brass Nut",
+      "source_page": 10,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "709034",
+      "name": "O'Ring 568-210 Buna",
+      "source_page": 10,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "709043",
+      "name": "#63 \"S\" Hook 18-8 S.S.",
+      "source_page": 10,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "809006",
+      "name": "Washer:#14 Brass",
+      "source_page": 10,
+      "exact_listing_match": null
+    },
+    {
+      "mpn": "889009",
+      "name": "5/32 X 1\" Spring Pin. 18-8 S.S.",
+      "source_page": 10,
+      "exact_listing_match": null
+    }
+  ]
+}

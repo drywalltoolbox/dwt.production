@@ -67,6 +67,7 @@ dtb_module_require( 'dtb-schematics/Application/RunSchematicOperation.php' );
 
 // REST.
 dtb_module_require( 'dtb-schematics/Rest/SchematicPublicApiController.php' );
+dtb_module_require( 'dtb-schematics/Rest/SchematicLifecycleController.php' );
 
 // Admin control center. Rendering stays transport-only; every mutation
 // delegates to the application services loaded above.

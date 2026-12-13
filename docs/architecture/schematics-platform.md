@@ -28,7 +28,7 @@ SiteGround wp-content/uploads/2026/schematics/
   -> React SchematicsPage
 ```
 
-The live public API is limited to the collection and detail routes above. The private CPT is not public REST storage, and the frontend does not decide availability or publication.
+The public API exposes only the collection and detail routes above. The private CPT is not public REST storage, and the frontend does not decide availability or publication. An authenticated operator-only `POST /dtb/v1/schematics/retire` transport delegates exact, explicitly confirmed TapeTech canonical IDs to the existing `dtb_schematic_run_operation()` lifecycle service; it requires the same selected IDs in `canonical_ids` and `confirm_canonical_ids` and accepts only currently published records. It creates no alternate persistence or lifecycle authority.
 
 The detail response resolves exact schematic product relationships in one bounded server request. Each resolved part carries a compact read-only WooCommerce projection keyed by its stored product or variation ID: product identity, effective images, price, stock state, purchasability, and canonical destination. `dtb-catalog-platform` owns construction of that commerce projection; `dtb-schematics` owns attaching it to the stored relationship. React consumes it directly and uses SKU lookup only as backward compatibility for an older response. This prevents per-hotspot request waterfalls and keeps variation image inheritance aligned with the product-detail read model.
 

@@ -108,6 +108,7 @@ final class DTB_WordPress_Operations_Bridge {
 		self::ability( 'schematic-hotspots-preview', 'Preview TapeTech Hotspot Migration', 'Previews the existing DTB hotspot migration service for selected TapeTech schematic records; no writes.', self::ids_schema(), 'hotspots_preview', true );
 		self::ability( 'schematic-hotspots-apply', 'Apply TapeTech Hotspot Migration', 'Applies the existing DTB hotspot migration service only after exact ID confirmation; unresolved part links remain reportable.', self::confirm_ids_schema(), 'hotspots_apply', false, true );
 		self::ability( 'schematic-publish', 'Publish TapeTech Schematics', 'Publishes selected existing TapeTech records through the DTB lifecycle service after exact ID confirmation.', self::confirm_ids_schema(), 'publish', false, true );
+		self::ability( 'schematic-retire', 'Retire TapeTech Schematics', 'Retires selected existing TapeTech records through the DTB lifecycle service after exact ID confirmation. Records and source provenance are preserved while public catalog projections exclude them.', self::confirm_ids_schema(), 'retire', false, true );
 		self::ability( 'schematic-records', 'Read TapeTech Schematic Records', 'Returns a bounded public-safe summary of TapeTech schematic records from the DTB repository.', [
 			'type' => 'object', 'properties' => [ 'page' => [ 'type' => 'integer', 'minimum' => 1, 'maximum' => 100 ], 'per_page' => [ 'type' => 'integer', 'minimum' => 1, 'maximum' => 100 ] ], 'additionalProperties' => false,
 		], 'records', true );
@@ -213,6 +214,7 @@ final class DTB_WordPress_Operations_Bridge {
 	public static function hotspots_preview( $input ) { return self::run_selected( $input, 'migrate_hotspots', true, false ); }
 	public static function hotspots_apply( $input ) { return self::run_selected( $input, 'migrate_hotspots', false, true ); }
 	public static function publish( $input ) { return self::run_selected( $input, 'publish', false, true ); }
+	public static function retire( $input ) { return self::run_selected( $input, 'retire', false, true ); }
 
 	private static function run_selected( $input, string $kind, bool $dry_run, bool $confirm ) {
 		$canonical_ids = self::normalize_ids( $input, $confirm );
