@@ -554,6 +554,84 @@ if ( ! defined( 'DTB_TAPETECH_PART_NAME_MAP' ) ) {
       "source": "canonical_exact_tapetech_schematic_part_source",
       "document": "",
       "page": null
+    },
+    "210024F": {
+      "name": "7\" Wiper",
+      "source": "manufacturer_parts_legend",
+      "document": "https://tapetech.com/wp-content/uploads/2022/07/EHC07_SCH.pdf",
+      "page": 2
+    },
+    "240123G": {
+      "name": "7\" Side Plate, Right, High Cap, Gold",
+      "source": "manufacturer_parts_legend",
+      "document": "https://tapetech.com/wp-content/uploads/2022/07/EHC07_SCH.pdf",
+      "page": 2
+    },
+    "210031G": {
+      "name": "7\" Bottom Plate",
+      "source": "manufacturer_parts_legend",
+      "document": "https://tapetech.com/wp-content/uploads/2022/07/EHC07_SCH.pdf",
+      "page": 2
+    },
+    "210096": {
+      "name": "Seal, 7\"",
+      "source": "manufacturer_parts_legend",
+      "document": "https://tapetech.com/wp-content/uploads/2022/07/EHC07_SCH.pdf",
+      "page": 2
+    },
+    "240050G": {
+      "name": "7\" Power Assist Pivot Retainer, Anodized",
+      "source": "manufacturer_parts_legend",
+      "document": "https://tapetech.com/wp-content/uploads/2022/07/EHC07_SCH.pdf",
+      "page": 2
+    },
+    "215045G": {
+      "name": "Axle, 7\" Maxx, EasyRoll Wheels",
+      "source": "manufacturer_parts_legend",
+      "document": "https://tapetech.com/wp-content/uploads/2022/07/EHC07_SCH.pdf",
+      "page": 2
+    },
+    "210097": {
+      "name": "Seal Plate, 7\"",
+      "source": "manufacturer_parts_legend",
+      "document": "https://tapetech.com/wp-content/uploads/2022/07/EHC07_SCH.pdf",
+      "page": 2
+    },
+    "240009G": {
+      "name": "7\" Pivot Axle",
+      "source": "manufacturer_parts_legend",
+      "document": "https://tapetech.com/wp-content/uploads/2022/07/EHC07_SCH.pdf",
+      "page": 2
+    },
+    "210027G": {
+      "name": "7\" Pressure Plate, Universal",
+      "source": "manufacturer_parts_legend",
+      "document": "https://tapetech.com/wp-content/uploads/2022/07/EHC07_SCH.pdf",
+      "page": 2
+    },
+    "200001": {
+      "name": "Blade, S.S. 7\"",
+      "source": "manufacturer_parts_legend",
+      "document": "https://tapetech.com/wp-content/uploads/2022/07/EHC07_SCH.pdf",
+      "page": 2
+    },
+    "210071": {
+      "name": "Spacer Rod",
+      "source": "manufacturer_parts_legend",
+      "document": "https://tapetech.com/wp-content/uploads/2022/07/EHC07_SCH.pdf",
+      "page": 2
+    },
+    "240125G": {
+      "name": "7\" Side Plate, Left, High Cap, Gold",
+      "source": "manufacturer_parts_legend",
+      "document": "https://tapetech.com/wp-content/uploads/2022/07/EHC07_SCH.pdf",
+      "page": 2
+    },
+    "204002": {
+      "name": "Blade Holder Assy.",
+      "source": "manufacturer_parts_legend",
+      "document": "https://tapetech.com/wp-content/uploads/2022/07/EHC07_SCH.pdf",
+      "page": 2
     }
   },
   "tapetech-88tte": {
@@ -897,3 +975,4 @@ function dtb_schematic_tapetech_official_part_name( string $canonical_id, array 
 		? trim( (string) $entry['name'] )
 		: $title;
 }
+
