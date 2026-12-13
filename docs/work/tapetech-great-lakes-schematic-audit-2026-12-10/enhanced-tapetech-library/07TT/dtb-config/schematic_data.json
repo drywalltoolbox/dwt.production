@@ -1137,7 +1137,7 @@
     {
       "part_id": "050244",
       "display_id": "050244",
-      "name": "Spool",
+      "name": "Tape Spool",
       "sku": "050244",
       "quantity": 1,
       "notes": "Quantity retained from exact current DTB record."
@@ -1145,7 +1145,7 @@
     {
       "part_id": "052404B",
       "display_id": "052404B",
-      "name": "Keeper Yoke",
+      "name": "Keeper Yolk",
       "sku": "052404B",
       "quantity": 1,
       "notes": "Quantity retained from exact current DTB record."
@@ -1153,7 +1153,7 @@
     {
       "part_id": "050405B",
       "display_id": "050405B",
-      "name": "Keeper Axle, Black",
+      "name": "Keeper Axle",
       "sku": "050405B",
       "quantity": 1,
       "notes": "Quantity retained from exact current DTB record."
@@ -1217,7 +1217,7 @@
     {
       "part_id": "059201",
       "display_id": "059201",
-      "name": "1/4-20 Hex Nut, Slotted",
+      "name": "Castle Nut",
       "sku": "059201",
       "quantity": 1,
       "notes": "Quantity retained from exact current DTB record."
@@ -1233,7 +1233,7 @@
     {
       "part_id": "052400B",
       "display_id": "052400B",
-      "name": "Spool Mount",
+      "name": "Taper Spool Mount",
       "sku": "052400B",
       "quantity": 1,
       "notes": "Quantity retained from exact current DTB record."
@@ -1241,7 +1241,7 @@
     {
       "part_id": "052415A",
       "display_id": "052415A",
-      "name": "Control Tube, Anodized",
+      "name": "Control Tube",
       "sku": "052415A",
       "quantity": 1,
       "notes": "Quantity retained from exact current DTB record."
@@ -1265,7 +1265,7 @@
     {
       "part_id": "059238",
       "display_id": "059238",
-      "name": "1/4-20 X 1/2 Screw Fl Hd Socket Cap",
+      "name": "1/4 x 1/2\" Flat Head Socket Screw",
       "sku": "059238",
       "quantity": 2,
       "notes": "Quantity retained from exact current DTB record."
@@ -1297,7 +1297,7 @@
     {
       "part_id": "050205",
       "display_id": "050205",
-      "name": "Cup Bolt, 1/4-20 X 7/8 Hex Head",
+      "name": "Slotted Cup Bolt",
       "sku": "050205",
       "quantity": 1,
       "notes": "Quantity retained from exact current DTB record."
@@ -1313,7 +1313,7 @@
     {
       "part_id": "052401B",
       "display_id": "052401B",
-      "name": "Plunger Stop, Small",
+      "name": "Plunger Stop",
       "sku": "052401B",
       "quantity": 1,
       "notes": "Quantity retained from exact current DTB record."
@@ -1345,7 +1345,7 @@
     {
       "part_id": "052226",
       "display_id": "052226",
-      "name": "Control Arm Guide, Molded",
+      "name": "Control Arm Guide",
       "sku": "052226",
       "quantity": 1,
       "notes": "Quantity retained from exact current DTB record."
@@ -1353,7 +1353,7 @@
     {
       "part_id": "050212F",
       "display_id": "050212F",
-      "name": "Nut",
+      "name": "Band Nut",
       "sku": "050212F",
       "quantity": 1,
       "notes": "Quantity retained from exact current DTB record."
@@ -1361,7 +1361,7 @@
     {
       "part_id": "059230",
       "display_id": "059230",
-      "name": "Screw 5-40 X 7/16 Bind",
+      "name": "5-40 x 7/16\" Bind Head Screw",
       "sku": "059230",
       "quantity": 2,
       "notes": "Quantity retained from exact current DTB record."
@@ -1369,7 +1369,7 @@
     {
       "part_id": "050229",
       "display_id": "050229",
-      "name": "Band",
+      "name": "Band (For Extension Arm Guide)",
       "sku": "050229",
       "quantity": 1,
       "notes": "Quantity retained from exact current DTB record."
@@ -1385,7 +1385,7 @@
     {
       "part_id": "054219",
       "display_id": "054219",
-      "name": "Control Arm Assy.",
+      "name": "Control Arm Assembly",
       "sku": "054219",
       "quantity": 1,
       "notes": "Quantity retained from exact current DTB record."
@@ -1393,7 +1393,7 @@
     {
       "part_id": "059330",
       "display_id": "059330",
-      "name": "Jam Nut, 10-32 x 1/8",
+      "name": "10-32 Jam Nut",
       "sku": "059330",
       "quantity": 2,
       "notes": "Quantity retained from exact current DTB record."
@@ -1449,7 +1449,7 @@
     {
       "part_id": "050413",
       "display_id": "050413",
-      "name": "Control Tube Wheel",
+      "name": "Control Tube Roller",
       "sku": "050413",
       "quantity": 8,
       "notes": "Quantity retained from exact current DTB record."

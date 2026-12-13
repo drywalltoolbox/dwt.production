@@ -1127,661 +1127,703 @@ if ( ! defined( 'DTB_TAPETECH_PART_NAME_MAP' ) ) {
     }
   },
   "tapetech-07tt": {
-    "050003": {
-      "name": "Wiper, Control Valve",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050004": {
-      "name": "Wiper, Retainer",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050017": {
-      "name": "Collar Bushing",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050019": {
-      "name": "Disengaging Cam",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050023F": {
-      "name": "Spacer Bar",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050027": {
-      "name": "Lock, Needle Holder",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050030": {
-      "name": "Magnet",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050034F": {
-      "name": "Disengaging Rod",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050041F": {
-      "name": "Disengaging Rod Bearing",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050053": {
-      "name": "Cam Gooser Release",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050058": {
-      "name": "Control Valve",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050068": {
-      "name": "Gooser & Cutter Chain Stop",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050073": {
-      "name": "Creaser Wheel",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050080F": {
-      "name": "Screw Block",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050081F": {
-      "name": "Spring",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050090F": {
-      "name": "Spacer Bar",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050093F": {
-      "name": "Taper Wheel",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050109F": {
-      "name": "Hub",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
-      "page": 5
-    },
-    "050132F": {
-      "name": "Spring, Cut Off",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "050145": {
-      "name": "Creaser Chain",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "050200": {
-      "name": "Plastic Piston",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "050203": {
-      "name": "Plunger Cup",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "050204": {
-      "name": "Cup Washer",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "050205": {
-      "name": "Cup Bolt, 1/4-20 X 7/8 Hex Head",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "050212F": {
-      "name": "Nut",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "050229": {
-      "name": "Band",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "050244": {
-      "name": "Spool",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "050249": {
-      "name": "Creaser Connector",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "050405B": {
-      "name": "Keeper Axle, Black",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "050412": {
-      "name": "Wheel Keeper Wireform",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "050413": {
-      "name": "Control Tube Wheel",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "050418": {
-      "name": "Roller Axle",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "050599": {
-      "name": "Main Shaft Washer",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "051135": {
-      "name": "Cutter Block, Taper",
-      "source": "manufacturer_official_product_exact_sku",
-      "document": "https://tapetech.com/product/cutter-block-taper/",
-      "page": null
-    },
-    "051243": {
-      "name": "Stub Shaft",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "052036": {
-      "name": "Base Bracket",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
-      "page": 6
-    },
-    "052051": {
-      "name": "Key",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "052055": {
-      "name": "Taper Head Enclosure",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "052121F": {
-      "name": "Shaft",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "052148": {
-      "name": "Bushing, Plastic",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "052149": {
-      "name": "Sprocket Bushing",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "052214": {
-      "name": "Wheel Enclosure",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "052221": {
-      "name": "Control Arm Boss",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "052226": {
-      "name": "Control Arm Guide, Molded",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "052400B": {
-      "name": "Spool Mount",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "052401B": {
-      "name": "Plunger Stop, Small",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "052403": {
-      "name": "Plunger Stop Locking Strap",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "052404B": {
-      "name": "Keeper Yoke",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "052407B": {
-      "name": "Keeper Tube Cradle",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "052409": {
-      "name": "Keeper Wireform",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "052415A": {
-      "name": "Control Tube, Anodized",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "054028": {
-      "name": "Gooser Assembly",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "054075": {
-      "name": "Tape Runner Assy, Right",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "054101": {
-      "name": "Tape Guide Assy.",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "054104": {
-      "name": "Tape Runner Assy, Left",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "054111F": {
-      "name": "Gooser Guide",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "054114F": {
-      "name": "Sprocket Assembly",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "054116F": {
-      "name": "Drive Dog Assy",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
-      "page": 7
-    },
-    "054219": {
-      "name": "Control Arm Assy.",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "056142": {
-      "name": "Cutter Chain, SST.",
-      "source": "manufacturer_official_product_exact_sku",
-      "document": "https://tapetech.com/product/cutter-chain-sst/",
-      "page": null
-    },
-    "056248G": {
-      "name": "Gold Taper Tube",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "058126F": {
-      "name": "Drive Chain - S.S.",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059005": {
-      "name": "Nut 4-40 Hex S.S.",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059010": {
-      "name": "Spring",
-      "source": "existing_manufacturer_parts_matrix_description",
-      "document": "docs/reference/data/brands/tapetech/Copy-of-TT-Where-Parts-Are-Used.csv",
-      "page": null
-    },
-    "059012": {
-      "name": "Screw 6-32 X 3/8 Fil. Hd. S.S.",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059013": {
-      "name": "Screw 6-32 X 5/16 Rd. Hd. S.S.",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059014": {
-      "name": "Screw 4-40 X 3/16 Truss Hd. S.S",
-      "source": "manufacturer_official_product_exact_sku",
-      "document": "https://tapetech.com/product/screw-4-40-x-3-16-truss-hd-s-s/",
-      "page": null
-    },
-    "059015": {
-      "name": "Screw 6-32 X 1/4 Fil. Hd. S.S.",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059016": {
-      "name": "Lockwasher, #6 Medium Spring",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059018": {
-      "name": "Stopnut 6-32 Thin Pat.",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059020": {
-      "name": "Screw 6-32 X 3/8 Bind Hd.",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059024": {
-      "name": "Chain Keeper",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059037": {
-      "name": "Screw 4-40 X 1/4 Bind Hd. S.S",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059038": {
-      "name": "Lockwasher 4 Med. Spring",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059040": {
-      "name": "O Ring, 568-006 Buna",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059044": {
-      "name": "Insert",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059047": {
-      "name": "Screw 2-56 X 1/8 Bind Hd. S.S",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059056": {
-      "name": "Machine Screw, 2-56 X 3/16 Fillister Hea",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059057": {
-      "name": "Screw 4-40 x 3/16 Bind Hd. S.S",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059067": {
-      "name": "Key Ring, .875 Diameter",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059074": {
-      "name": "Stopnut, 8-32 Hex, Elas., S.S.",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
-      "page": 8
-    },
-    "059084": {
-      "name": "Setscrew",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059085": {
-      "name": "Screw 8-32 X 1/4 Fil. Hd. S.S",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059092": {
-      "name": "Screw 8-32 X 1-1/2, Slotted Rd. Hd., S.S",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059102": {
-      "name": "Screw 4-40 X .225/.235 Fl.Hd.SST.",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059120": {
-      "name": "Axle, Drive Dog",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059127": {
-      "name": "Screw 8-32 X 5/8 Truss Hd. S.S",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059143": {
-      "name": "Cotter Pin 1/16 X 1/2 SST.",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059156": {
-      "name": "Screw 4-40 X 5/16 Bind. Hd. S.S",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059161": {
-      "name": "Screw 4-40 X 3/8 Fil. Hd. S.S",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059164": {
-      "name": "#6 Ext. Washer",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059201": {
-      "name": "1/4-20 Hex Nut, Slotted",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059225": {
-      "name": "Nut 10-32 Elastic",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059230": {
-      "name": "Screw 5-40 X 7/16 Bind",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059238": {
-      "name": "1/4-20 X 1/2 Screw Fl Hd Socket Cap",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059264": {
-      "name": "4-40 X 7/16 Binding Head Screw",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059328": {
-      "name": "O-Ring, 1-3/4 ID x 1-7/8 OD x 1/16 wide",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059329": {
-      "name": "Screw, 10-32 x 1, Phillips FH Undercut",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059330": {
-      "name": "Jam Nut, 10-32 x 1/8",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059331": {
-      "name": "10-32 x 5/16 Hex Soc Set TY A Cup Pt",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059332": {
-      "name": "O-Ring, 1mm x 11mm",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059426": {
-      "name": "6-32 X 5/8 Soc. Hd. Cap Screw",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
-      "page": 9
-    },
-    "059429": {
-      "name": "O Ring, 5/16 ID x 9/16 OD x .139 Wide",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-010.webp",
-      "page": 10
-    },
-    "209042": {
-      "name": "#10 Brass Washer",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-010.webp",
-      "page": 10
-    },
-    "209058": {
-      "name": "6-32 Brass Nut",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-010.webp",
-      "page": 10
-    },
-    "709034": {
-      "name": "O'Ring 568-210 Buna",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-010.webp",
-      "page": 10
-    },
-    "709043": {
-      "name": "#63 \"S\" Hook 18-8 S.S.",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-010.webp",
-      "page": 10
-    },
-    "809006": {
-      "name": "Washer:#14 Brass",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-010.webp",
-      "page": 10
-    },
-    "889009": {
-      "name": "5/32 X 1\" Spring Pin. 18-8 S.S.",
-      "source": "manufacturer_parts_legend_exact_mpn",
-      "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-010.webp",
-      "page": 10
-    }
+  "050003": {
+    "name": "Wiper, Control Valve",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
   },
+  "050004": {
+    "name": "Wiper, Retainer",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050017": {
+    "name": "Collar Bushing",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050019": {
+    "name": "Disengaging Cam",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050023F": {
+    "name": "Spacer Bar",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050027": {
+    "name": "Lock, Needle Holder",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050030": {
+    "name": "Magnet",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050034F": {
+    "name": "Disengaging Rod",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050041F": {
+    "name": "Disengaging Rod Bearing",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050053": {
+    "name": "Cam Gooser Release",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050058": {
+    "name": "Control Valve",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050410B": {
+    "name": "Control Tube Flange, Black",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
+    "page": 6
+  },
+  "050068": {
+    "name": "Gooser & Cutter Chain Stop",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050073": {
+    "name": "Creaser Wheel",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050080F": {
+    "name": "Screw Block",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050081F": {
+    "name": "Spring",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050090F": {
+    "name": "Spacer Bar",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050093F": {
+    "name": "Taper Wheel",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050109F": {
+    "name": "Hub",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-005.webp",
+    "page": 5
+  },
+  "050132F": {
+    "name": "Spring, Cut Off",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
+    "page": 6
+  },
+  "050145": {
+    "name": "Creaser Chain",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
+    "page": 6
+  },
+  "050200": {
+    "name": "Plastic Piston",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "050203": {
+    "name": "Plunger Cup",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "050204": {
+    "name": "Cup Washer",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "050205": {
+    "name": "Slotted Cup Bolt",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "050212F": {
+    "name": "Band Nut",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "050229": {
+    "name": "Band (For Extension Arm Guide)",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "050244": {
+    "name": "Tape Spool",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "050249": {
+    "name": "Creaser Connector",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "050405B": {
+    "name": "Keeper Axle",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "050412": {
+    "name": "Wheel Keeper Wireform",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "050413": {
+    "name": "Control Tube Roller",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "050418": {
+    "name": "Roller Axle",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "050422": {
+    "name": "Rubber Pad, Typ. (Repair Only)",
+    "source": "great_lakes_tapetech_taper_body_callout_label",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "050599": {
+    "name": "Main Shaft Washer",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
+    "page": 6
+  },
+  "051135": {
+    "name": "Cutter Block, Taper",
+    "source": "manufacturer_official_product_exact_sku",
+    "document": "https://tapetech.com/product/cutter-block-taper/",
+    "page": null
+  },
+  "051243": {
+    "name": "Stub Shaft",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "051262": {
+    "name": "Bushing (Not Shown, Repair Only)",
+    "source": "great_lakes_tapetech_taper_body_callout_label",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "052036": {
+    "name": "Base Bracket",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-006.webp",
+    "page": 6
+  },
+  "052051": {
+    "name": "Key",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
+    "page": 7
+  },
+  "052055": {
+    "name": "Taper Head Enclosure",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
+    "page": 7
+  },
+  "052121F": {
+    "name": "Shaft",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
+    "page": 7
+  },
+  "052148": {
+    "name": "Bushing, Plastic",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
+    "page": 7
+  },
+  "052149": {
+    "name": "Sprocket Bushing",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "052214": {
+    "name": "Wheel Enclosure",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "052221": {
+    "name": "Control Arm Boss",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "052226": {
+    "name": "Control Arm Guide",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "052400B": {
+    "name": "Taper Spool Mount",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "052401B": {
+    "name": "Plunger Stop",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "052403": {
+    "name": "Plunger Stop Locking Strap",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "052404B": {
+    "name": "Keeper Yolk",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "052407B": {
+    "name": "Keeper Tube Cradle",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "052408": {
+    "name": "Spool Post",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
+    "page": 7
+  },
+  "052409": {
+    "name": "Keeper Wireform",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "052415A": {
+    "name": "Control Tube",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "054028": {
+    "name": "Gooser Assembly",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
+    "page": 7
+  },
+  "054075": {
+    "name": "Tape Runner Assy, Right",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
+    "page": 7
+  },
+  "054101": {
+    "name": "Tape Guide Assy.",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
+    "page": 7
+  },
+  "054104": {
+    "name": "Tape Runner Assy, Left",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
+    "page": 7
+  },
+  "054111F": {
+    "name": "Gooser Guide",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
+    "page": 7
+  },
+  "054114F": {
+    "name": "Sprocket Assembly",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
+    "page": 7
+  },
+  "054116F": {
+    "name": "Drive Dog Assy",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-007.webp",
+    "page": 7
+  },
+  "054219": {
+    "name": "Control Arm Assembly",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "056142": {
+    "name": "Cutter Chain, SST.",
+    "source": "manufacturer_official_product_exact_sku",
+    "document": "https://tapetech.com/product/cutter-chain-sst/",
+    "page": null
+  },
+  "056100F": {
+    "name": "Taper Head, No Logo",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "056248G": {
+    "name": "Gold Taper Tube",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "058126F": {
+    "name": "Drive Chain - S.S.",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059005": {
+    "name": "Nut 4-40 Hex S.S.",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059010": {
+    "name": "Spring",
+    "source": "existing_manufacturer_parts_matrix_description",
+    "document": "docs/reference/data/brands/tapetech/Copy-of-TT-Where-Parts-Are-Used.csv",
+    "page": null
+  },
+  "059012": {
+    "name": "Screw 6-32 X 3/8 Fil. Hd. S.S.",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059013": {
+    "name": "Screw 6-32 X 5/16 Rd. Hd. S.S.",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059014": {
+    "name": "Screw 4-40 X 3/16 Truss Hd. S.S",
+    "source": "manufacturer_official_product_exact_sku",
+    "document": "https://tapetech.com/product/screw-4-40-x-3-16-truss-hd-s-s/",
+    "page": null
+  },
+  "059015": {
+    "name": "Screw 6-32 X 1/4 Fil. Hd. S.S.",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059016": {
+    "name": "Lockwasher, #6 Medium Spring",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059018": {
+    "name": "Stopnut 6-32 Thin Pat.",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059020": {
+    "name": "Screw 6-32 X 3/8 Bind Hd.",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059024": {
+    "name": "Chain Keeper",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059037": {
+    "name": "Screw 4-40 X 1/4 Bind Hd. S.S",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059038": {
+    "name": "Lockwasher 4 Med. Spring",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059040": {
+    "name": "O Ring, 568-006 Buna",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059044": {
+    "name": "Insert",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059047": {
+    "name": "Screw 2-56 X 1/8 Bind Hd. S.S",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059056": {
+    "name": "Machine Screw, 2-56 X 3/16 Fillister Hea",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059057": {
+    "name": "Screw 4-40 x 3/16 Bind Hd. S.S",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059067": {
+    "name": "Key Ring, .875 Diameter",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059074": {
+    "name": "Stopnut, 8-32 Hex, Elas., S.S.",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-008.webp",
+    "page": 8
+  },
+  "059084": {
+    "name": "Setscrew",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059085": {
+    "name": "Screw 8-32 X 1/4 Fil. Hd. S.S",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059092": {
+    "name": "Screw 8-32 X 1-1/2, Slotted Rd. Hd., S.S",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059102": {
+    "name": "Screw 4-40 X .225/.235 Fl.Hd.SST.",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059120": {
+    "name": "Axle, Drive Dog",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059127": {
+    "name": "Screw 8-32 X 5/8 Truss Hd. S.S",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059143": {
+    "name": "Cotter Pin 1/16 X 1/2 SST.",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059156": {
+    "name": "Screw 4-40 X 5/16 Bind. Hd. S.S",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059161": {
+    "name": "Screw 4-40 X 3/8 Fil. Hd. S.S",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059164": {
+    "name": "#6 Ext. Washer",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059201": {
+    "name": "Castle Nut",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "059206": {
+    "name": "Nut 1/4-20 Heavy Hex. S.S 303",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059225": {
+    "name": "Nut 10-32 Elastic",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059230": {
+    "name": "5-40 x 7/16\" Bind Head Screw",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "059238": {
+    "name": "1/4 x 1/2\" Flat Head Socket Screw",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "059264": {
+    "name": "4-40 X 7/16 Binding Head Screw",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059328": {
+    "name": "O-Ring, 1-3/4 ID x 1-7/8 OD x 1/16 wide",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059329": {
+    "name": "Screw, 10-32 x 1, Phillips FH Undercut",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059330": {
+    "name": "10-32 Jam Nut",
+    "source": "great_lakes_tapetech_taper_body_exact_sku",
+    "document": "https://greatlakestapingtools.com/parts/tapetech-parts/tapetech-taper-body-parts",
+    "page": null
+  },
+  "059331": {
+    "name": "10-32 x 5/16 Hex Soc Set TY A Cup Pt",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059332": {
+    "name": "O-Ring, 1mm x 11mm",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059426": {
+    "name": "6-32 X 5/8 Soc. Hd. Cap Screw",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-009.webp",
+    "page": 9
+  },
+  "059429": {
+    "name": "O Ring, 5/16 ID x 9/16 OD x .139 Wide",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-010.webp",
+    "page": 10
+  },
+  "509010": {
+    "name": "Screw: 4-40 X 5/16 Fl. Hd. S.S.",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-010.webp",
+    "page": 10
+  },
+  "209042": {
+    "name": "#10 Brass Washer",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-010.webp",
+    "page": 10
+  },
+  "209058": {
+    "name": "6-32 Brass Nut",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-010.webp",
+    "page": 10
+  },
+  "709034": {
+    "name": "O'Ring 568-210 Buna",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-010.webp",
+    "page": 10
+  },
+  "709043": {
+    "name": "#63 \"S\" Hook 18-8 S.S.",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-010.webp",
+    "page": 10
+  },
+  "809006": {
+    "name": "Washer:#14 Brass",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-010.webp",
+    "page": 10
+  },
+  "889009": {
+    "name": "5/32 X 1\" Spring Pin. 18-8 S.S.",
+    "source": "manufacturer_parts_legend_exact_mpn",
+    "document": "07TT/parts-legend-pages/tapetech_07tt_source-page-010.webp",
+    "page": 10
+  }
+},
   "tapetech-quickbox-qsx": {
     "QB8001": {
       "name": "Shell",
