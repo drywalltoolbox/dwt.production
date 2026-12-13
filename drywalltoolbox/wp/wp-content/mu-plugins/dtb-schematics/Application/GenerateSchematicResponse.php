@@ -306,9 +306,11 @@ function dtb_schematic_generate_detail_response( DTB_Schematic_Record_Entity $re
 			}
 		}
 
+		$part_title = dtb_schematic_tapetech_official_part_name( $record->canonical_id, $part );
+
 		$parts[] = [
 			'part_ref'          => sanitize_text_field( (string) ( $part['part_ref'] ?? '' ) ),
-			'title'             => sanitize_text_field( (string) ( $part['title'] ?? '' ) ),
+			'title'             => sanitize_text_field( $part_title ),
 			'brand'             => sanitize_text_field( (string) ( $part['brand'] ?? '' ) ),
 			'mpn'               => sanitize_text_field( (string) ( $part['mpn'] ?? '' ) ),
 			'sku'               => sanitize_text_field( (string) ( $part['sku'] ?? '' ) ),
