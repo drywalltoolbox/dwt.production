@@ -8,7 +8,7 @@
   "parts": [
     {
       "id": "209016",
-      "name": "Screw 4-40 X 7/32 Bind Hd.",
+      "name": "209016",
       "quantity": 8,
       "sku": "209016"
     },
@@ -32,7 +32,7 @@
     },
     {
       "id": "209012",
-      "name": "Screw 4-40 X 1/4 Fillister Head 18-8 S.S",
+      "name": "209012",
       "quantity": 2,
       "sku": "209012"
     },
@@ -50,55 +50,55 @@
     },
     {
       "id": "059038",
-      "name": "Lockwasher 4 Med. Spring",
+      "name": "059038",
       "quantity": 6,
       "sku": "059038"
     },
     {
       "id": "059161",
-      "name": "Screw 4-40 X 3/8 Fil. Hd. S.S",
+      "name": "059161",
       "quantity": 6,
       "sku": "059161"
     },
     {
       "id": "202022",
-      "name": "Repair Clip",
+      "name": "202022",
       "quantity": 2,
       "sku": "202022"
     },
     {
       "id": "209006",
-      "name": "Skid Cover",
+      "name": "209006",
       "quantity": 2,
       "sku": "209006"
     },
     {
       "id": "059015",
-      "name": "Screw 6-32 X 1/4 Fil. Hd. S.S.",
+      "name": "059015",
       "quantity": 4,
       "sku": "059015"
     },
     {
       "id": "059102",
-      "name": "Screw 4-40 X .225/.235 Fl.Hd.SST.",
+      "name": "059102",
       "quantity": 2,
       "sku": "059102"
     },
     {
       "id": "059020",
-      "name": "Screw 6-32 X 3/8 Bind Hd.",
+      "name": "059020",
       "quantity": 6,
       "sku": "059020"
     },
     {
       "id": "059016",
-      "name": "Lockwasher, #6 Medium Spring",
+      "name": "059016",
       "quantity": 2,
       "sku": "059016"
     },
     {
       "id": "202020",
-      "name": "Spring Anchor",
+      "name": "202020",
       "quantity": 4,
       "sku": "202020"
     },
@@ -122,31 +122,31 @@
     },
     {
       "id": "059029",
-      "name": "Screw 6-32 X 5/8 Fl. Hd. S.S",
+      "name": "059029",
       "quantity": 3,
       "sku": "059029"
     },
     {
       "id": "209042",
-      "name": "#10 Brass Washer",
+      "name": "209042",
       "quantity": 3,
       "sku": "209042"
     },
     {
       "id": "209047",
-      "name": "Bearing Nyliner",
+      "name": "209047",
       "quantity": 1,
       "sku": "209047"
     },
     {
       "id": "202036",
-      "name": "Shoulder Screw",
+      "name": "202036",
       "quantity": 1,
       "sku": "202036"
     },
     {
       "id": "809006",
-      "name": "Washer:#14 Brass",
+      "name": "809006",
       "quantity": 1,
       "sku": "809006"
     },
@@ -158,7 +158,7 @@
     },
     {
       "id": "213051",
-      "name": "Box Wheel, Side Guide",
+      "name": "213051",
       "quantity": 2,
       "sku": "213051"
     },
@@ -176,13 +176,13 @@
     },
     {
       "id": "210073",
-      "name": "Shoulder Screw",
+      "name": "210073",
       "quantity": 2,
       "sku": "210073"
     },
     {
       "id": "209042",
-      "name": "#10 Brass Washer",
+      "name": "209042",
       "quantity": 3,
       "sku": "209042"
     },
@@ -218,7 +218,7 @@
     },
     {
       "id": "209148",
-      "name": "Bearing Nyliner",
+      "name": "209148",
       "quantity": 2,
       "sku": "209148"
     },
@@ -230,43 +230,43 @@
     },
     {
       "id": "202044F",
-      "name": "Spring",
+      "name": "202044F",
       "quantity": 2,
       "sku": "202044F"
     },
     {
       "id": "339073",
-      "name": "10-24 X 1 1/4 Sl. Fillister Hd.Screw",
+      "name": "339073",
       "quantity": 2,
       "sku": "339073"
     },
     {
       "id": "202020",
-      "name": "Spring Anchor",
+      "name": "202020",
       "quantity": 4,
       "sku": "202020"
     },
     {
       "id": "209030",
-      "name": "Wing Nut: 10-24",
+      "name": "209030",
       "quantity": 2,
       "sku": "209030"
     },
     {
       "id": "202028",
-      "name": "Threaded Washer",
+      "name": "202028",
       "quantity": 2,
       "sku": "202028"
     },
     {
       "id": "209017",
-      "name": "10-24 Locknut 18-18 S.S.",
+      "name": "209017",
       "quantity": 2,
       "sku": "209017"
     },
     {
       "id": "209048",
-      "name": "Unknown Part",
+      "name": "209048",
       "quantity": 1,
       "sku": ""
     },
@@ -302,13 +302,13 @@
     },
     {
       "id": "209058",
-      "name": "6-32 Brass Nut",
+      "name": "209058",
       "quantity": 3,
       "sku": "209058"
     },
     {
       "id": "206003",
-      "name": "Dial Assy.",
+      "name": "206003",
       "quantity": 1,
       "sku": "206003"
     },
@@ -350,7 +350,7 @@
     },
     {
       "id": "210059",
-      "name": "Shoulder Screw",
+      "name": "210059",
       "quantity": 2,
       "sku": "210059"
     },
@@ -362,19 +362,19 @@
     },
     {
       "id": "059038",
-      "name": "Lockwasher 4 Med. Spring",
+      "name": "059038",
       "quantity": 6,
       "sku": "059038"
     },
     {
       "id": "202022",
-      "name": "Repair Clip",
+      "name": "202022",
       "quantity": 2,
       "sku": "202022"
     },
     {
       "id": "059161",
-      "name": "Screw 4-40 X 3/8 Fil. Hd. S.S",
+      "name": "059161",
       "quantity": 6,
       "sku": "059161"
     },
@@ -386,7 +386,7 @@
     },
     {
       "id": "059015",
-      "name": "Screw 6-32 X 1/4 Fil. Hd. S.S.",
+      "name": "059015",
       "quantity": 4,
       "sku": "059015"
     },
@@ -398,19 +398,19 @@
     },
     {
       "id": "059020",
-      "name": "Screw 6-32 X 3/8 Bind Hd.",
+      "name": "059020",
       "quantity": 6,
       "sku": "059020"
     },
     {
       "id": "059016",
-      "name": "Lockwasher, #6 Medium Spring",
+      "name": "059016",
       "quantity": 2,
       "sku": "059016"
     },
     {
       "id": "202020",
-      "name": "Spring Anchor",
+      "name": "202020",
       "quantity": 4,
       "sku": "202020"
     }

@@ -5015,7 +5015,7 @@
   "parts_catalog": [
     {
       "display_id": "800021F",
-      "name": "800021F",
+      "name": "Pin",
       "part_id": "800021F",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5023,7 +5023,7 @@
     },
     {
       "display_id": "809017",
-      "name": "809017",
+      "name": "#8 Reg. Spring Helical Lockwasher, Sst.",
       "part_id": "809017",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5031,7 +5031,7 @@
     },
     {
       "display_id": "809012",
-      "name": "809012",
+      "name": "8-32 X 3/8 Hex Socket Capscrew 18-8 S.S.",
       "part_id": "809012",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5039,7 +5039,7 @@
     },
     {
       "display_id": "059012",
-      "name": "059012",
+      "name": "Screw 6-32 X 3/8 Fil. Hd. S.S.",
       "part_id": "059012",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5047,7 +5047,7 @@
     },
     {
       "display_id": "800008",
-      "name": "800008",
+      "name": "Pivot Arm",
       "part_id": "800008",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5055,7 +5055,7 @@
     },
     {
       "display_id": "059143",
-      "name": "059143",
+      "name": "Cotter Pin 1/16 X 1/2 SST.",
       "part_id": "059143",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5063,7 +5063,7 @@
     },
     {
       "display_id": "808015F",
-      "name": "808015F",
+      "name": "Hinge Assy",
       "part_id": "808015F",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5071,7 +5071,7 @@
     },
     {
       "display_id": "059217",
-      "name": "059217",
+      "name": "Screw 4-40 X 3/8 Bind. Hd. S.S",
       "part_id": "059217",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5079,7 +5079,7 @@
     },
     {
       "display_id": "810027",
-      "name": "810027",
+      "name": "Short Connector",
       "part_id": "810027",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5087,7 +5087,7 @@
     },
     {
       "display_id": "059260",
-      "name": "059260",
+      "name": "Nut 8-32 Hex. H.D. S.S",
       "part_id": "059260",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5095,7 +5095,7 @@
     },
     {
       "display_id": "801009",
-      "name": "801009",
+      "name": "TapeTech Coupling Pin 801009",
       "part_id": "801009",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5103,7 +5103,7 @@
     },
     {
       "display_id": "809004",
-      "name": "809004",
+      "name": "8-32 x 3/4 Hex Soc Set Screw",
       "part_id": "809004",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5111,7 +5111,7 @@
     },
     {
       "display_id": "800018F",
-      "name": "800018F",
+      "name": "Connector Plate, Notched",
       "part_id": "800018F",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5119,7 +5119,7 @@
     },
     {
       "display_id": "800016",
-      "name": "800016",
+      "name": "Quadrant",
       "part_id": "800016",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5127,7 +5127,7 @@
     },
     {
       "display_id": "809024",
-      "name": "809024",
+      "name": "Stscrew 1/4-28X1/4",
       "part_id": "809024",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5135,7 +5135,7 @@
     },
     {
       "display_id": "810029",
-      "name": "810029",
+      "name": "Connector Coupling",
       "part_id": "810029",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5143,7 +5143,7 @@
     },
     {
       "display_id": "810028",
-      "name": "810028",
+      "name": "Swivel Axle",
       "part_id": "810028",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5151,7 +5151,7 @@
     },
     {
       "display_id": "609012",
-      "name": "609012",
+      "name": "Stopnut 4-40 S.S",
       "part_id": "609012",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5159,7 +5159,7 @@
     },
     {
       "display_id": "818134G",
-      "name": "818134G",
+      "name": "34\" Curved Handle Tube, Gold",
       "part_id": "818134G",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5167,7 +5167,7 @@
     },
     {
       "display_id": "702031F",
-      "name": "702031F",
+      "name": "Handle Ball",
       "part_id": "702031F",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5175,7 +5175,7 @@
     },
     {
       "display_id": "814234",
-      "name": "814234",
+      "name": "34\" Connector Assy",
       "part_id": "814234",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5183,7 +5183,7 @@
     },
     {
       "display_id": "809025",
-      "name": "809025",
+      "name": "Slotted Spring Pin 1/8 X 3/4 Sst.",
       "part_id": "809025",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5191,7 +5191,7 @@
     },
     {
       "display_id": "809011",
-      "name": "809011",
+      "name": "Thumbscrew 5/16 - 18 X 3/4 Dog Point",
       "part_id": "809011",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5199,7 +5199,7 @@
     },
     {
       "display_id": "804003F",
-      "name": "804003F",
+      "name": "Grip Assembly",
       "part_id": "804003F",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5207,7 +5207,7 @@
     },
     {
       "display_id": "818142G",
-      "name": "818142G",
+      "name": "42\" Curved Handle Tube, Gold",
       "part_id": "818142G",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5215,7 +5215,7 @@
     },
     {
       "display_id": "814242",
-      "name": "814242",
+      "name": "42\" Connector Assy",
       "part_id": "814242",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5223,7 +5223,7 @@
     },
     {
       "display_id": "818154G",
-      "name": "818154G",
+      "name": "54\" Curved Handle Tube, Gold",
       "part_id": "818154G",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5231,7 +5231,7 @@
     },
     {
       "display_id": "814254",
-      "name": "814254",
+      "name": "54\" Connector Assy",
       "part_id": "814254",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5239,7 +5239,7 @@
     },
     {
       "display_id": "818172G",
-      "name": "818172G",
+      "name": "72\" Curved Handle Tube, Gold",
       "part_id": "818172G",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
@@ -5247,7 +5247,7 @@
     },
     {
       "display_id": "814272",
-      "name": "814272",
+      "name": "72\" Connector Assy",
       "part_id": "814272",
       "notes": "Exact part linkage is unresolved unless matched to a verified catalog SKU.",
       "quantity": null,
