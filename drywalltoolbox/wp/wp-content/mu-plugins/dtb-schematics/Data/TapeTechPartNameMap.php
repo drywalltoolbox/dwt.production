@@ -14,6 +14,128 @@ if ( ! defined( 'DTB_TAPETECH_PART_NAME_MAP' ) ) {
 		json_decode(
 <<<'MAP'
 {
+  "tapetech-17tt": {
+    "059025": {
+      "name": "Cotter Pin. 5/64 X 1/2 S.S",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "059143": {
+      "name": "Cotter Pin 1/16 X 1/2 SST.",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "150003F": {
+      "name": "Coupling",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "150004F": {
+      "name": "Pin, Swivel Coupling",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "150009": {
+      "name": "Swivel Axle",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "151042": {
+      "name": "Handle Grip",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "154007": {
+      "name": "Swivel Ass'Y",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "164348": {
+      "name": "Corner Roller Handle Assembly, Sold",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "170002": {
+      "name": "Block",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "170003": {
+      "name": "Axle",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "171005": {
+      "name": "Universal Roller",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "176001": {
+      "name": "Bracket, No Logo, Serialized",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "179004": {
+      "name": "6-32 X 3/16 Hex Soc Setscrew Cup Pt 18-8",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "179006": {
+      "name": "#10 Medium Lockwasher 18-8 S.S.",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "179007": {
+      "name": "#10 Flat Washer, 18-8 S.S.",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "179008": {
+      "name": "5/16 Flat Washer",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "179009": {
+      "name": "5L10-Fk Type 6 Nyliner",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "179010": {
+      "name": ".312 Ext. Retainer \"E\" Ring, 18-8 S.S.",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "359005": {
+      "name": "Screw: 6-32 X 1/4 Bind Hd.",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    },
+    "359046": {
+      "name": "Nut, Hex 10-32",
+      "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+      "document": "17TT_SCH.pdf",
+      "page": 2
+    }
+  },
   "tapetech-90t": {
     "709034": {
       "name": "O'Ring 568-210 Buna",
@@ -996,6 +1118,20 @@ function dtb_schematic_tapetech_official_part_name( string $canonical_id, array 
 	}
 
 	$entry = DTB_TAPETECH_PART_NAME_MAP[ sanitize_key( $canonical_id ) ][ $mpn ] ?? null;
+	if ( ! is_array( $entry ) || '' === trim( (string) ( $entry['name'] ?? '' ) ) ) {
+		$cross_model_names = [];
+		foreach ( DTB_TAPETECH_PART_NAME_MAP as $model_map ) {
+			$cross_model_entry = is_array( $model_map ) ? ( $model_map[ $mpn ] ?? null ) : null;
+			if ( is_array( $cross_model_entry ) && '' !== trim( (string) ( $cross_model_entry['name'] ?? '' ) ) ) {
+				$cross_model_names[] = trim( (string) $cross_model_entry['name'] );
+			}
+		}
+		$cross_model_names = array_values( array_unique( $cross_model_names ) );
+		if ( 1 === count( $cross_model_names ) ) {
+			return $cross_model_names[0];
+		}
+	}
+
 	return is_array( $entry ) && '' !== trim( (string) ( $entry['name'] ?? '' ) )
 		? trim( (string) $entry['name'] )
 		: $title;
