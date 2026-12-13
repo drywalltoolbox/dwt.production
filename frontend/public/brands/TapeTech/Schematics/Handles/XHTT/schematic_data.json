@@ -149,14 +149,6 @@
       "sku": "499023",
       "quantity": 1,
       "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
-    },
-    {
-      "part_id": "part-052016",
-      "display_id": "05-2016",
-      "name": "TapeTech part 05-2016",
-      "sku": "05-2016",
-      "quantity": 0,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
     }
   ],
   "hotspots": [
@@ -446,24 +438,6 @@
         "y_pct": 15.302503951872238,
         "width_pct": 3.259815889246324,
         "height_pct": 2.071212999748461
-      }
-    },
-    {
-      "hotspot_id": "callout-XHTT-p1-0017",
-      "part_ref": "part-052016",
-      "page": 1,
-      "shape": {
-        "type": "rect",
-        "x_px": 435.2875073750814,
-        "y_px": 3144.9834187825522,
-        "width_px": 122.30005264282228,
-        "height_px": 45.49992879231771
-      },
-      "normalized": {
-        "x_pct": 8.535049164217282,
-        "y_pct": 95.30252784189553,
-        "width_pct": 2.398040247898476,
-        "height_pct": 1.3787857209793246
       }
     }
   ],

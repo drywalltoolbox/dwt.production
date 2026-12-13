@@ -948,10 +948,30 @@ MAP,
 }
 
 /**
+ * Identify a known non-part document artifact in a schematic's part catalog.
+ *
+ * @param string              $canonical_id Published schematic identity.
+ * @param array<string,mixed> $part         Stored schematic part projection.
+ */
+function dtb_schematic_tapetech_is_non_part_artifact( string $canonical_id, array $part ): bool {
+	if ( 'tapetech-xhtt' !== sanitize_key( $canonical_id ) ) {
+		return false;
+	}
+
+	$identifiers = [
+		strtoupper( trim( (string) ( $part['mpn'] ?? '' ) ) ),
+		strtoupper( trim( (string) ( $part['sku'] ?? '' ) ) ),
+		strtoupper( trim( (string) ( $part['part_ref'] ?? '' ) ) ),
+	];
+
+	return in_array( '05-2016', $identifiers, true ) || in_array( 'PART-052016', $identifiers, true );
+}
+
+/**
  * Resolve a generic TapeTech part title from an exact manufacturer part number.
  *
- * @param string               $canonical_id Published schematic identity.
- * @param array<string,mixed>  $part          Stored schematic part projection.
+ * @param string              $canonical_id Published schematic identity.
+ * @param array<string,mixed> $part         Stored schematic part projection.
  */
 function dtb_schematic_tapetech_part_title_is_generic( string $title, array $part ): bool {
 	$title    = trim( $title );

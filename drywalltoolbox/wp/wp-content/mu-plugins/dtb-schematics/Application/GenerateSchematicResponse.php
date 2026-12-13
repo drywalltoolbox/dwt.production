@@ -193,6 +193,17 @@ function dtb_schematic_generate_catalog_entry( DTB_Schematic_Record_Entity $reco
 function dtb_schematic_generate_detail_response( DTB_Schematic_Record_Entity $record ): array {
 	$display = dtb_schematic_resolve_display_metadata( $record );
 	$hotspot_dataset = null;
+	$non_part_refs = [];
+	foreach ( $record->parts as $part ) {
+		if ( ! is_array( $part ) || ! dtb_schematic_tapetech_is_non_part_artifact( $record->canonical_id, $part ) ) {
+			continue;
+		}
+
+		$part_ref = sanitize_text_field( (string) ( $part['part_ref'] ?? '' ) );
+		if ( '' !== $part_ref ) {
+			$non_part_refs[ $part_ref ] = true;
+		}
+	}
 
 	if ( function_exists( 'dtb_schematic_hotspot_dataset_repo_get' ) ) {
 		try {
@@ -217,9 +228,13 @@ function dtb_schematic_generate_detail_response( DTB_Schematic_Record_Entity $re
 					if ( ! is_array( $occurrence ) || ! dtb_schematic_hotspot_occurrence_has_valid_coordinates( $occurrence ) ) {
 						continue;
 					}
+					$occurrence_part_ref = sanitize_text_field( (string) ( $occurrence['part_ref'] ?? '' ) );
+					if ( isset( $non_part_refs[ $occurrence_part_ref ] ) ) {
+						continue;
+					}
 					$occurrences[] = [
 						'hotspot_id'  => sanitize_text_field( (string) ( $occurrence['hotspot_id'] ?? '' ) ),
-						'part_ref'    => sanitize_text_field( (string) ( $occurrence['part_ref'] ?? '' ) ),
+						'part_ref'    => $occurrence_part_ref,
 						'shape_type'  => sanitize_key( (string) ( $occurrence['shape_type'] ?? '' ) ),
 						'coordinates' => (array) ( $occurrence['coordinates'] ?? [] ),
 						'label'       => sanitize_text_field( (string) ( $occurrence['label'] ?? '' ) ),
@@ -236,7 +251,16 @@ function dtb_schematic_generate_detail_response( DTB_Schematic_Record_Entity $re
 		foreach ( $occurrences as $occurrence ) {
 			$page_part_refs[] = $occurrence['part_ref'];
 		}
-		$page_part_refs = array_values( array_unique( array_filter( array_map( 'sanitize_text_field', $page_part_refs ) ) ) );
+		$page_part_refs = array_values(
+			array_unique(
+				array_filter(
+					array_map( 'sanitize_text_field', $page_part_refs ),
+					static function ( string $part_ref ) use ( $non_part_refs ): bool {
+						return ! isset( $non_part_refs[ $part_ref ] );
+					}
+				)
+			)
+		);
 		$page_hotspot = is_array( $page['hotspot_dataset'] ?? null ) ? $page['hotspot_dataset'] : [];
 		$serialized = [
 			'page_id'         => sanitize_text_field( (string) ( $page['page_id'] ?? '' ) ),
@@ -280,7 +304,7 @@ function dtb_schematic_generate_detail_response( DTB_Schematic_Record_Entity $re
 
 	$parts = [];
 	foreach ( $record->parts as $part ) {
-		if ( ! is_array( $part ) ) {
+		if ( ! is_array( $part ) || dtb_schematic_tapetech_is_non_part_artifact( $record->canonical_id, $part ) ) {
 			continue;
 		}
 		$product_url = '';
