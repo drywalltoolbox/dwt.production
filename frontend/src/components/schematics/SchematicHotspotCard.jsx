@@ -44,6 +44,13 @@ function getTitleFitStyle(name = '') {
   };
 }
 
+function isIdentifierOnlyPartName(name, identifiers = []) {
+  const value = String(name || '').trim();
+  if (!value) return true;
+  if (identifiers.some((identifier) => identifier && value.toLowerCase() === String(identifier).trim().toLowerCase())) return true;
+  return /^(?:tapetech\s+)?part(?:\s*\([^)]*\)|\s+\S.*)?$/i.test(value);
+}
+
 function HotspotCardSkeleton({ displayCode, codeLabel }) {
   return (
     <div className="schematic-hotspot-card__skeleton" aria-hidden="true">
@@ -219,12 +226,13 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
   // variation-aware result over the stale projection.
   const wcProduct = fetchedProduct || projectedProduct;
   const schematicTitle = typeof part.title === 'string' ? part.title.trim() : '';
-  const hasGenericTitle = !schematicTitle
-    || /^TapeTech part(?:\s|$)/i.test(schematicTitle)
-    || /^Part\s*\([^)]*\)$/i.test(schematicTitle);
-  const displayName = hasGenericTitle
-    ? (wcProduct?.name || TAPETECH_PART_DESCRIPTIONS[displayCode] || schematicTitle || 'Part')
-    : schematicTitle;
+  const productTitle = typeof wcProduct?.name === 'string' ? wcProduct.name.trim() : '';
+  const nameIdentifiers = [displayCode, part.part_ref, part.mpn];
+  const displayName = !isIdentifierOnlyPartName(productTitle, nameIdentifiers)
+    ? productTitle
+    : !isIdentifierOnlyPartName(schematicTitle, nameIdentifiers)
+      ? schematicTitle
+      : TAPETECH_PART_DESCRIPTIONS[displayCode] || schematicTitle || 'Part';
   const isStaticResolved = part.resolution_state === 'resolved';
   const isStaticAvailable = part.available !== false;
   const staticStockStatus = isStaticResolved && isStaticAvailable ? 'instock' : 'unknown';

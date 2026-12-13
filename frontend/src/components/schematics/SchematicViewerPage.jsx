@@ -240,11 +240,17 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
         const activeVariant = activePageVariant || variantNavigation.items.find(
           (item) => String(item.id) === String(variantNavigation.activeId),
         ) || null;
+        // A selected variation already identifies the exact model (for
+        // example 8034TT), so avoid repeating its generic family placeholder
+        // in the customer-facing title.
+        const variantToolName = activeVariant?.sku
+          ? toolName.replace(/\s*\((?:80|81)XXTT\)/gi, '').trim()
+          : toolName;
         const viewerTitle = activeVariant
-          ? [`${activeVariant.variant_label} ${toolName}`.trim(), activeVariant.sku].filter(Boolean).join(' - ')
+          ? [`${activeVariant.variant_label} ${variantToolName}`.trim(), activeVariant.sku].filter(Boolean).join(' - ')
           : `${toolName} Schematic`;
-        const title = `${brandName} ${toolName}${activeVariant ? ` ${activeVariant.variant_label} (${activeVariant.sku})` : ''} Parts Diagram & Schematic`;
-        const description = `View the ${brandName} ${toolName} parts diagram, identify numbered callouts, and open verified replacement parts.`;
+        const title = `${brandName} ${variantToolName}${activeVariant ? ` ${activeVariant.variant_label} (${activeVariant.sku})` : ''} Parts Diagram & Schematic`;
+        const description = `View the ${brandName} ${variantToolName} parts diagram, identify numbered callouts, and open verified replacement parts.`;
         const canonical = `/parts/schematics/${encodeURIComponent(brandId)}/${encodeURIComponent(toolSlug)}`;
         return (
           <>
