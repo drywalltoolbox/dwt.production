@@ -127,6 +127,19 @@ function dtb_schematic_resolve_preview( DTB_Schematic_Record_Entity $record ): a
 		}
 	}
 
+	$display_map          = DTB_SCHEMATIC_BRAND_DISPLAY_MAP[ sanitize_key( $record->canonical_id ) ] ?? [];
+	$curated_attachment_id = (int) ( $display_map['preview_attachment_id'] ?? 0 );
+	if ( $curated_attachment_id > 0 ) {
+		$described = dtb_schematic_attachment_repo_describe( $curated_attachment_id );
+		if ( $described && $described['exists'] ) {
+			$thumbnail_url = dtb_wp_media_get_attachment_image_url( $curated_attachment_id, 'medium' );
+			$url           = '' !== $thumbnail_url ? $thumbnail_url : $described['url'];
+			if ( '' !== $url ) {
+				return [ 'url' => $url, 'source' => 'curated' ];
+			}
+		}
+	}
+
 	if ( ! empty( $record->linked_products ) ) {
 		foreach ( $record->linked_products as $product_id ) {
 			$image_url = get_the_post_thumbnail_url( $product_id, 'medium' );

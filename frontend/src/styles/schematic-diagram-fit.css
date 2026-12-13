@@ -30,5 +30,8 @@
 }
 
 .dtb-schematic-diagram__image {
-  object-fit: contain;
+  /* The bounds use the decoded image's actual ratio. Fill keeps the raster
+     pixel-for-pixel on that plane so normalized hotspot positions cannot land
+     in an object-fit letterbox. */
+  object-fit: fill;
 }

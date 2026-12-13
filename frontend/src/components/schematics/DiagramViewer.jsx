@@ -23,11 +23,7 @@ import HotspotLayer from './HotspotLayer';
 import SchematicPartDialog from './SchematicPartDialog';
 
 const MIN_SCALE = 1;
-const MAX_SCALE = 4;
-
-function clampScale(scale) {
-  return Math.min(MAX_SCALE, Math.max(MIN_SCALE, scale));
-}
+const ABSOLUTE_MAX_SCALE = 4;
 
 // Legacy pan clamp used the rendered image/container box (schematicImageRef /
 // schematicContainerRef offsetWidth/offsetHeight) — here that's the
@@ -57,6 +53,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
   const wheelTarget = useRef(null);
   const applyScaleRef = useRef(null);
   const cameraRef = useRef({ scale: 1, offset: { x: 0, y: 0 } });
+  const maxScaleRef = useRef(MIN_SCALE);
 
   const imageBoundsRef = useRef(null);
   const focusWashRef = useRef(null);
@@ -64,6 +61,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
   const [scale, setScale] = useState(1);
   const [offset, setOffset] = useState({ x: 0, y: 0 });
   const [imageLoaded, setImageLoaded] = useState(false);
+  const [intrinsicSize, setIntrinsicSize] = useState(null);
   const [isGesturing, setIsGesturing] = useState(false);
   const [isWheelZooming, setIsWheelZooming] = useState(false);
   // Measured box of `.schematic-image-bounds` — the aspect-ratio-sized,
@@ -78,9 +76,35 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
   const [isMobile, setIsMobile] = useState(
     typeof window !== 'undefined' ? window.innerWidth <= 768 : false,
   );
+  const [devicePixelRatio, setDevicePixelRatio] = useState(
+    typeof window !== 'undefined' ? (window.devicePixelRatio || 1) : 1,
+  );
+  const renderWidth = intrinsicSize?.width || page?.width;
+  const renderHeight = intrinsicSize?.height || page?.height;
+
+  // Avoid enlarging a raster beyond its decoded source pixels on the current
+  // display density. The viewer can zoom further when a diagram is fitted small
+  // and stops at the native-detail ceiling before magnifying interpolation blur.
+  const maxScale = fitSize && intrinsicSize?.width && intrinsicSize?.height
+    ? Math.max(MIN_SCALE, Math.min(
+      ABSOLUTE_MAX_SCALE,
+      intrinsicSize.width / (fitSize.width * devicePixelRatio),
+      intrinsicSize.height / (fitSize.height * devicePixelRatio),
+    ))
+    : MIN_SCALE;
+  const clampScale = useCallback(
+    (value) => Math.min(maxScaleRef.current, Math.max(MIN_SCALE, value)),
+    [],
+  );
+  useLayoutEffect(() => {
+    maxScaleRef.current = maxScale;
+  }, [maxScale]);
 
   useEffect(() => {
-    const handleResize = () => setIsMobile(window.innerWidth <= 768);
+    const handleResize = () => {
+      setIsMobile(window.innerWidth <= 768);
+      setDevicePixelRatio(window.devicePixelRatio || 1);
+    };
     window.addEventListener('resize', handleResize);
     return () => window.removeEventListener('resize', handleResize);
   }, []);
@@ -124,12 +148,18 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
   // Reset zoom/pan/load state when the active page changes. Adjusted
   // synchronously during render (not in an effect) so the reset is visible
   // on the same paint as the page switch.
-  const [prevPageId, setPrevPageId] = useState(page?.page_id);
-  if (prevPageId !== page?.page_id) {
-    setPrevPageId(page?.page_id);
+  const imageKey = `${page?.page_id || ''}:${page?.source_checksum || page?.url || ''}`;
+  const [prevImageKey, setPrevImageKey] = useState(imageKey);
+  if (prevImageKey !== imageKey) {
+    setPrevImageKey(imageKey);
     setScale(1);
     setOffset({ x: 0, y: 0 });
     setImageLoaded(false);
+    setIntrinsicSize(null);
+  }
+  if (scale > maxScale) {
+    setScale(maxScale);
+    setOffset({ x: 0, y: 0 });
   }
 
   // Browser-cached images can complete before the React `onLoad` handler is
@@ -138,9 +168,13 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
   // hotspot overlay still mounts for already-cached diagrams.
   useEffect(() => {
     if (imgRef.current?.complete && imgRef.current?.naturalWidth > 0) {
+      setIntrinsicSize({
+        width: imgRef.current.naturalWidth,
+        height: imgRef.current.naturalHeight,
+      });
       setImageLoaded(true);
     }
-  }, [page?.page_id]);
+  }, [imageKey]);
 
   // `.schematic-image-bounds` is sized purely by CSS `aspect-ratio` (no
   // ResizeObserver-driven px stage). We still need its rendered box for the
@@ -184,7 +218,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
   // constraints must not distort their aspect ratio.
   useEffect(() => {
     const viewport = containerRef.current;
-    if (!viewport || !page?.width || !page?.height) return undefined;
+    if (!viewport || !renderWidth || !renderHeight) return undefined;
     const fit = () => {
       // Desktop fits the complete exploded view with a narrow safety margin;
       // the page owns a readable minimum canvas height and scrolls to the footer.
@@ -195,8 +229,8 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
       const width = Math.max(0, viewport.clientWidth - horizontalInset);
       const height = Math.max(0, viewport.clientHeight - verticalInset);
       if (!width || !height) return;
-      const ratio = Math.min(width / page.width, height / page.height);
-      const next = { width: page.width * ratio, height: page.height * ratio };
+      const ratio = Math.min(width / renderWidth, height / renderHeight);
+      const next = { width: renderWidth * ratio, height: renderHeight * ratio };
       setFitSize((current) => current && Math.abs(current.width - next.width) < 0.5
         && Math.abs(current.height - next.height) < 0.5 ? current : next);
     };
@@ -208,7 +242,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
     const observer = new ResizeObserver(fit);
     observer.observe(viewport);
     return () => observer.disconnect();
-  }, [page?.page_id, page?.width, page?.height]);
+  }, [imageKey, page?.width, page?.height, renderWidth, renderHeight]);
 
   const applyScale = useCallback((nextScale, nextOffset) => {
     const container = containerRef.current;
@@ -217,7 +251,8 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
     setScale(clampedScale);
     const clampedOffset = clampOffset(nextOffset ?? offset, clampedScale, size, boundsSize);
     setOffset((current) => current.x === clampedOffset.x && current.y === clampedOffset.y ? current : clampedOffset);
-  }, [offset, boundsSize]);
+  }, [offset, boundsSize, clampScale]);
+
   useLayoutEffect(() => {
     cameraRef.current = { scale, offset };
     applyScaleRef.current = applyScale;
@@ -234,7 +269,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
       x: point.x - ((point.x - baseOffset.x) * ratio),
       y: point.y - ((point.y - baseOffset.y) * ratio),
     });
-  }, [applyScale, offset, scale]);
+  }, [applyScale, offset, scale, clampScale]);
 
   // A navigator selection targets a stable occurrence on the active page.
   // Use the existing center-origin transform and pan limits: no second camera.
@@ -271,7 +306,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
   // Intentionally only run for explicit selection/page/media readiness, not
   // scale/offset changes caused by this effect or a manual pan.
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [focusedHotspotId, focusRequest, imageLoaded, page?.page_id, boundsSize]);
+  }, [focusedHotspotId, focusRequest, imageLoaded, page?.page_id, boundsSize, clampScale]);
 
   const handleWheel = useCallback((event) => {
     const rect = containerRef.current?.getBoundingClientRect();
@@ -325,7 +360,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
       wheelFrame.current = requestAnimationFrame(tick);
     };
     wheelFrame.current = requestAnimationFrame(tick);
-  }, [boundsSize, reduceMotion]);
+  }, [boundsSize, reduceMotion, clampScale]);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -432,7 +467,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
       if (Math.hypot(dx, dy) > 8) suppressHotspotUntil.current = Date.now() + 250;
       applyScale(scale, { x: gesture.current.startOffset.x + dx, y: gesture.current.startOffset.y + dy });
     }
-  }, [scale, applyScale]);
+  }, [scale, applyScale, clampScale]);
 
   const handlePointerUp = useCallback((event) => {
     const endedGesture = gesture.current;
@@ -537,13 +572,18 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
             className="schematic-image-bounds"
             style={{
               position: 'relative',
-              aspectRatio: page.width && page.height ? `${page.width} / ${page.height}` : undefined,
-              ...(fitSize && page.width && page.height ? { width: `${fitSize.width}px`, height: `${fitSize.height}px`, flex: '0 0 auto' } : {}),
+              aspectRatio: renderWidth && renderHeight ? `${renderWidth} / ${renderHeight}` : undefined,
+              ...(fitSize && renderWidth && renderHeight ? { width: `${fitSize.width}px`, height: `${fitSize.height}px`, flex: '0 0 auto' } : {}),
             }}
           >
             <DiagramImage
+              key={imageKey}
               page={page}
-              onLoad={() => {
+              onLoad={(event) => {
+                setIntrinsicSize({
+                  width: event.currentTarget.naturalWidth,
+                  height: event.currentTarget.naturalHeight,
+                });
                 setImageLoaded(true);
                 measureBounds();
               }}
@@ -577,7 +617,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
       <ZoomControls
         scale={scale}
         minScale={MIN_SCALE}
-        maxScale={MAX_SCALE}
+        maxScale={maxScale}
         onZoomIn={zoomIn}
         onZoomOut={zoomOut}
         onReset={resetZoom}
