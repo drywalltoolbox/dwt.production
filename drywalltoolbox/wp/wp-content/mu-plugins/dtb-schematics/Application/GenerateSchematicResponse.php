@@ -306,7 +306,18 @@ function dtb_schematic_generate_detail_response( DTB_Schematic_Record_Entity $re
 			}
 		}
 
-		$part_title = dtb_schematic_tapetech_official_part_name( $record->canonical_id, $part );
+		$part_title       = dtb_schematic_tapetech_official_part_name( $record->canonical_id, $part );
+		$product_projection = $product_projections[ $product_id ] ?? null;
+		if ( is_array( $product_projection ) && dtb_schematic_tapetech_part_title_is_generic( $part_title, $part ) ) {
+			$product_sku = trim( (string) ( $product_projection['sku'] ?? '' ) );
+			$part_mpn    = trim( (string) ( $part['mpn'] ?? '' ) );
+			$part_sku    = trim( (string) ( $part['sku'] ?? '' ) );
+			$product_name = trim( (string) ( $product_projection['name'] ?? '' ) );
+
+			if ( '' !== $product_sku && ( ( '' !== $part_mpn && 0 === strcasecmp( $product_sku, $part_mpn ) ) || ( '' !== $part_sku && 0 === strcasecmp( $product_sku, $part_sku ) ) ) && '' !== $product_name && ! dtb_schematic_tapetech_part_title_is_generic( $product_name, $part ) ) {
+				$part_title = $product_name;
+			}
+		}
 
 		$parts[] = [
 			'part_ref'          => sanitize_text_field( (string) ( $part['part_ref'] ?? '' ) ),

@@ -953,6 +953,16 @@ MAP,
  * @param string               $canonical_id Published schematic identity.
  * @param array<string,mixed>  $part          Stored schematic part projection.
  */
+function dtb_schematic_tapetech_part_title_is_generic( string $title, array $part ): bool {
+	$title    = trim( $title );
+	$mpn      = trim( (string) ( $part['mpn'] ?? '' ) );
+	$sku      = trim( (string) ( $part['sku'] ?? '' ) );
+	$part_ref = trim( (string) ( $part['part_ref'] ?? '' ) );
+
+	return ( '' !== $title && ( 0 === strcasecmp( $title, $mpn ) || ( '' !== $sku && 0 === strcasecmp( $title, $sku ) ) || ( '' !== $part_ref && 0 === strcasecmp( $title, $part_ref ) ) ) )
+		|| (bool) preg_match( '/^(?:TapeTech\s+part\s+|Part\s*\()[^)]*\)?$/i', $title );
+}
+
 function dtb_schematic_tapetech_official_part_name( string $canonical_id, array $part ): string {
 	$title = trim( (string) ( $part['title'] ?? '' ) );
 	$mpn   = strtoupper( trim( (string) ( $part['mpn'] ?? '' ) ) );
@@ -961,12 +971,7 @@ function dtb_schematic_tapetech_official_part_name( string $canonical_id, array 
 		return $title;
 	}
 
-	$sku      = trim( (string) ( $part['sku'] ?? '' ) );
-	$part_ref = trim( (string) ( $part['part_ref'] ?? '' ) );
-	$is_generic = ( '' !== $title && ( 0 === strcasecmp( $title, $mpn ) || ( '' !== $sku && 0 === strcasecmp( $title, $sku ) ) || ( '' !== $part_ref && 0 === strcasecmp( $title, $part_ref ) ) ) )
-		|| (bool) preg_match( '/^(?:TapeTech\s+part\s+|Part\s*\()[^)]*\)?$/i', $title );
-
-	if ( ! $is_generic ) {
+	if ( ! dtb_schematic_tapetech_part_title_is_generic( $title, $part ) ) {
 		return $title;
 	}
 
