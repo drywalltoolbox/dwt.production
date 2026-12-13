@@ -136,6 +136,20 @@ if ( ! defined( 'DTB_TAPETECH_PART_NAME_MAP' ) ) {
       "page": 2
     }
   },
+  "tapetech-quickbox-qsx": {
+    "149029 TYP": {
+      "name": "Washer, Nas620C 1/4 L, Sst",
+      "source": "manufacturer_parts_legend_exact_mpn_with_typical_note",
+      "document": "QB06-QSX_SCH.pdf",
+      "page": 2
+    },
+    "210059 INSTALL W LOCTITE 425": {
+      "name": "Shoulder Screw",
+      "source": "manufacturer_parts_legend_exact_mpn_with_installation_note",
+      "document": "QB06-QSX_SCH.pdf",
+      "page": 2
+    }
+  },
   "tapetech-90t": {
     "709034": {
       "name": "O'Ring 568-210 Buna",
