@@ -1811,9 +1811,11 @@ function dtb_schematic_tapetech_part_title_is_generic( string $title, array $par
 	$mpn      = trim( (string) ( $part['mpn'] ?? '' ) );
 	$sku      = trim( (string) ( $part['sku'] ?? '' ) );
 	$part_ref = trim( (string) ( $part['part_ref'] ?? '' ) );
+	$identity_title = (string) preg_replace( '/\s+[x×]\s*\d+\s*$/iu', '', $title );
+	$identity_title = trim( (string) preg_replace( '/^part[-_\s]+/i', '', $identity_title ) );
 
-	return ( '' !== $title && ( 0 === strcasecmp( $title, $mpn ) || ( '' !== $sku && 0 === strcasecmp( $title, $sku ) ) || ( '' !== $part_ref && 0 === strcasecmp( $title, $part_ref ) ) ) )
-		|| (bool) preg_match( '/^(?:TapeTech\s+part\s+|Part\s*\()[^)]*\)?$/i', $title );
+	return ( '' !== $identity_title && ( 0 === strcasecmp( $identity_title, $mpn ) || ( '' !== $sku && 0 === strcasecmp( $identity_title, $sku ) ) || ( '' !== $part_ref && 0 === strcasecmp( $identity_title, $part_ref ) ) ) )
+		|| (bool) preg_match( '/^(?:TapeTech\s+part\s+.+|Unknown\s+Part|Part\s*\([^)]*\))$/i', $identity_title );
 }
 
 function dtb_schematic_tapetech_official_part_name( string $canonical_id, array $part ): string {
