@@ -1119,7 +1119,23 @@ function dtb_schematic_tapetech_is_non_part_artifact( string $canonical_id, arra
 		return in_array( '05-2016', $identifiers, true ) || in_array( 'PART-052016', $identifiers, true );
 	}
 
-	return 'tapetech-quickbox-qsx' === $canonical_id && in_array( 'DETAILS', $identifiers, true );
+	if ( 'tapetech-quickbox-qsx' === $canonical_id ) {
+		return in_array( 'DETAILS', $identifiers, true );
+	}
+
+	// Manufacturer drawings append quantities as "Xn" to part callouts;
+	// these OCR-split quantity labels are not standalone replacement parts.
+	if ( 'tapetech-maxxbox-ehc' !== $canonical_id ) {
+		return false;
+	}
+
+	foreach ( $identifiers as $identifier ) {
+		if ( (bool) preg_match( '/^X[0-9]+$/', $identifier ) ) {
+			return true;
+		}
+	}
+
+	return false;
 }
 
 /**
