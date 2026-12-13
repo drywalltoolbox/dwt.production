@@ -47,6 +47,17 @@ function dtb_schematic_attachment_repo_describe( int $attachment_id ): ?array {
 
 	$width  = isset( $meta['width'] ) ? (int) $meta['width'] : 0;
 	$height = isset( $meta['height'] ) ? (int) $meta['height'] : 0;
+	// Attachments can have their original file replaced in place, leaving the
+	// dimensions in WordPress metadata behind. The attached file is the source
+	// of truth for the full schematic image dimensions used by the viewer.
+	$file = get_attached_file( $attachment_id, true );
+	if ( is_string( $file ) && '' !== $file && is_readable( $file ) ) {
+		$image_size = wp_getimagesize( $file );
+		if ( is_array( $image_size ) && ! empty( $image_size[0] ) && ! empty( $image_size[1] ) ) {
+			$width  = (int) $image_size[0];
+			$height = (int) $image_size[1];
+		}
+	}
 
 	$sources = [];
 	if ( ! empty( $meta['sizes'] ) && is_array( $meta['sizes'] ) ) {

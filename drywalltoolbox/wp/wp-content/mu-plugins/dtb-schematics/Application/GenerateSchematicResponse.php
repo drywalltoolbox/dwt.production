@@ -286,7 +286,13 @@ function dtb_schematic_generate_detail_response( DTB_Schematic_Record_Entity $re
 		if ( $attachment_id > 0 ) {
 			try {
 				$described = dtb_schematic_attachment_repo_describe( $attachment_id );
-				$serialized['url'] = ( $described && ! empty( $described['exists'] ) ) ? (string) ( $described['url'] ?? '' ) : '';
+				if ( $described && ! empty( $described['exists'] ) ) {
+					$serialized['url']    = (string) ( $described['url'] ?? '' );
+					$serialized['width']  = max( 0, (int) ( $described['width'] ?? 0 ) );
+					$serialized['height'] = max( 0, (int) ( $described['height'] ?? 0 ) );
+				} else {
+					$serialized['url'] = '';
+				}
 			} catch ( Throwable $error ) {
 				dtb_schematic_log_public_projection_failure( $record->canonical_id, 'page_media', $error );
 			}
