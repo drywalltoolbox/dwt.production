@@ -319,18 +319,7 @@
     overflow-x: auto;
     flex-wrap: nowrap;
   }
-  .dtb-schematics-page__content--viewer .dtb-schematic-page-tabs--centered {
-    justify-content: center;
-    width: 100%;
-    box-sizing: border-box;
-    overflow: visible;
-    flex-wrap: wrap;
-  }
   .dtb-parts-nav { height: min(83dvh, 700px); }
-}
-
-.dtb-schematics-page__content--viewer .dtb-schematic-page-tabs--centered {
-  justify-content: center;
 }
 
 @media (prefers-reduced-motion: reduce) {

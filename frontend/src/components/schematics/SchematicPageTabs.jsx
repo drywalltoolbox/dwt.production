@@ -47,8 +47,9 @@ export default function SchematicPageTabs({ pages, activePageId, onSelectPage, s
 
   return (
     <div
-      className={`dtb-schematic-page-tabs${pages.length <= 4 ? ' dtb-schematic-page-tabs--centered' : ''}`}
+      className="dtb-schematic-page-tabs"
       role="tablist"
+      aria-orientation="horizontal"
       aria-label="Schematic page selector"
     >
       {pages.map((page, index) => {

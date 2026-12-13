@@ -400,35 +400,27 @@
 
 .dtb-schematic-page-tabs {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
   gap: clamp(6px, 1.5vw, 10px);
   padding: clamp(6px, 1.5vw, 10px);
   background: rgba(15, 23, 42, 0.05);
   border-radius: clamp(10px, 2vw, 16px);
 }
 
-/* Mobile: a long page list wraps to many rows and eats vertical space —
-   ported from mobile-schematic.css's horizontally-scrollable single-row
-   pager pattern. */
-@media (max-width: 48rem) {
-  .dtb-schematic-page-tabs {
-    flex-wrap: nowrap;
-    justify-content: flex-start;
-    overflow-x: auto;
-    overflow-y: hidden;
-    scroll-snap-type: x proximity;
-    -webkit-overflow-scrolling: touch;
-    overscroll-behavior-x: contain;
-  }
-
-  .dtb-schematic-page-tab {
-    flex: 0 0 auto;
-    scroll-snap-align: start;
-  }
-}
-
 .dtb-schematic-page-tab {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  word-break: keep-all;
+  scroll-snap-align: start;
   min-height: clamp(32px, 8vw, 40px);
   min-width: clamp(32px, 8vw, 40px);
   padding: 0 clamp(var(--dtb-space-2), 2vw, var(--dtb-space-3));
