@@ -15,6 +15,7 @@ defined( 'ABSPATH' ) || exit;
 final class DTB_Schematic_Lifecycle_Status {
 
 	const DRAFT      = 'draft';
+	/** Legacy persisted value; normalized to draft and never emitted. */
 	const INCOMPLETE = 'incomplete';
 	const READY      = 'ready';
 	const PUBLISHED  = 'published';
@@ -23,6 +24,12 @@ final class DTB_Schematic_Lifecycle_Status {
 	private string $value;
 
 	public function __construct( string $value ) {
+		// `incomplete` was an automatic readiness bucket, not an operator
+		// decision. Treat legacy rows as drafts so they remain available for an
+		// explicit publish decision without exposing `incomplete` as a workflow.
+		if ( self::INCOMPLETE === $value ) {
+			$value = self::DRAFT;
+		}
 		if ( ! in_array( $value, self::all(), true ) ) {
 			$value = self::DRAFT;
 		}
@@ -48,7 +55,6 @@ final class DTB_Schematic_Lifecycle_Status {
 	public static function all(): array {
 		return [
 			self::DRAFT,
-			self::INCOMPLETE,
 			self::READY,
 			self::PUBLISHED,
 			self::RETIRED,
@@ -58,7 +64,6 @@ final class DTB_Schematic_Lifecycle_Status {
 	public static function labels(): array {
 		return [
 			self::DRAFT      => __( 'Draft', 'drywall-toolbox' ),
-			self::INCOMPLETE => __( 'Incomplete', 'drywall-toolbox' ),
 			self::READY      => __( 'Ready to Publish', 'drywall-toolbox' ),
 			self::PUBLISHED  => __( 'Published', 'drywall-toolbox' ),
 			self::RETIRED    => __( 'Retired', 'drywall-toolbox' ),
@@ -66,18 +71,17 @@ final class DTB_Schematic_Lifecycle_Status {
 	}
 
 	/**
-	 * Allowed lifecycle transitions. Kept explicit and small — no implicit
-	 * jumps (e.g. draft cannot go straight to published without passing
-	 * through the eligibility check applied at the "ready"/"published" edge).
+	 * Allowed lifecycle transitions. Publish is an explicit, exact-record
+	 * approval operation; synchronization and data readiness do not publish.
 	 *
 	 * @return array<string,string[]>
 	 */
 	public static function allowed_transitions(): array {
 		return [
-			self::DRAFT      => [ self::INCOMPLETE, self::READY, self::RETIRED ],
-			self::INCOMPLETE => [ self::DRAFT, self::READY, self::RETIRED ],
-			self::READY      => [ self::DRAFT, self::INCOMPLETE, self::PUBLISHED, self::RETIRED ],
-			self::PUBLISHED  => [ self::READY, self::INCOMPLETE, self::RETIRED ],
+			// Direct publication is the explicit record-level approval action.
+			self::DRAFT      => [ self::READY, self::PUBLISHED, self::RETIRED ],
+			self::READY      => [ self::DRAFT, self::PUBLISHED, self::RETIRED ],
+			self::PUBLISHED  => [ self::READY, self::RETIRED ],
 			self::RETIRED    => [ self::DRAFT ],
 		];
 	}

@@ -1,6 +1,6 @@
 <?php
 /**
- * Runtime readiness evaluation for public schematic projections.
+ * Runtime completeness diagnostics for schematic records.
  *
  * @package drywall-toolbox
  */
@@ -8,7 +8,9 @@
 defined( 'ABSPATH' ) || exit;
 
 /**
- * Return runtime requirements that remain unmet for a schematic record.
+ * Return runtime findings that remain unmet for a schematic record. These
+ * findings inform operator visibility; they never change lifecycle or block
+ * an explicitly approved publication.
  *
  * Publication readiness is intentionally limited to the data required to
  * render a truthful schematic projection. Exact WooCommerce part/product
@@ -42,43 +44,11 @@ function dtb_schematic_runtime_publication_requirements( DTB_Schematic_Record_En
 		if ( ! $dataset || '' === trim( (string) ( $dataset['checksum'] ?? '' ) ) ) {
 			$unmet[] = 'normalized_hotspot_dataset_required';
 		} elseif ( empty( $dataset['hotspots'] ) ) {
-			// A checksum-only or parts-only projection cannot render an interactive
-			// schematic. Keep mapped records out of public routes until at least one
-			// valid source occurrence has been normalized and persisted.
+			// Report the missing interactive dataset. Publication is still an
+			// explicit operator decision and is not blocked by this finding.
 			$unmet[] = 'normalized_hotspot_occurrences_required';
 		}
 	}
 
 	return array_values( array_unique( $unmet ) );
-}
-
-/** Move an unhealthy non-retired record to incomplete, including published records. */
-function dtb_schematic_mark_incomplete( int $schematic_id, array $unmet = [] ) {
-	$record = dtb_schematic_record_repo_get( $schematic_id );
-	if ( ! $record ) {
-		return new WP_Error( 'dtb_schematic_not_found', __( 'Schematic record not found.', 'drywall-toolbox' ) );
-	}
-	if ( $record->lifecycle->is_retired() || DTB_Schematic_Lifecycle_Status::INCOMPLETE === $record->lifecycle->value() ) {
-		return $record;
-	}
-	if ( ! DTB_Schematic_Lifecycle_Status::can_transition( $record->lifecycle->value(), DTB_Schematic_Lifecycle_Status::INCOMPLETE ) ) {
-		return new WP_Error( 'dtb_schematic_invalid_transition', __( 'This schematic cannot move to incomplete from its current lifecycle state.', 'drywall-toolbox' ) );
-	}
-
-	$updated = dtb_schematic_update( $schematic_id, [ 'lifecycle' => DTB_Schematic_Lifecycle_Status::INCOMPLETE ] );
-	if ( ! is_wp_error( $updated ) && ! empty( $unmet ) && function_exists( 'dtb_schematic_activity_log' ) ) {
-		dtb_schematic_activity_log(
-			[
-				'operation_type' => 'readiness_failed',
-				'dry_run'        => false,
-				'result'         => 'partial',
-				'examined'       => 1,
-				'changed'        => 1,
-				'unresolved'     => count( $unmet ),
-				'summary'        => sprintf( 'Schematic %s moved to incomplete after readiness evaluation.', $record->canonical_id ),
-				'detail'         => [ 'schematic_id' => $record->canonical_id, 'requirements' => array_slice( $unmet, 0, 50 ) ],
-			]
-		);
-	}
-	return $updated;
 }

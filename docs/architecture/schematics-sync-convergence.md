@@ -13,7 +13,7 @@ The supported wp-admin workflow is:
 3. Preview hotspot JSON synchronization.
 4. Apply hotspot JSON synchronization.
 5. Resolve any deterministic product-link gaps through the existing resolver/optimizer workflow.
-6. Review Catalog readiness and the public `/dtb/v1/schematics` projection.
+6. Publish only the exact schematic IDs the operator has approved; completeness and part-resolution findings remain diagnostics.
 
 All commits go through `Application/RunSchematicOperation.php` and the process-wide schematic commit lease.
 
@@ -25,20 +25,19 @@ For every touched canonical schematic it:
 
 - refreshes the linked-product projection from the authoritative part relationships;
 - re-evaluates canonical source-page requirements when the source package is available;
-- re-evaluates runtime publication requirements;
-- moves unhealthy non-retired records to `incomplete`;
-- moves healthy records through `ready` to `published` when necessary; and
+- re-evaluates completeness findings for operator diagnostics without changing lifecycle;
+- never publishes a draft as a side effect of reconciliation or hotspot synchronization; and
 - refreshes an already-published public projection when the committing operation changed projection inputs.
 
-This closes the previous ordering gap where hotspot migration could resolve part/product relationships after reconciliation had already refreshed `linked_products`, leaving an otherwise valid schematic unpublished or publicly stale until a later manual operation.
+Only the exact-ID publish operation is an approval decision. Completeness findings and unresolved product links do not block that explicit decision. Published membership is controlled by lifecycle, and synchronization never publishes an unapproved record.
 
 The source manifest is parsed and identity-resolved once per request during convergence. All-record hotspot synchronization therefore does not repeatedly rescan the complete source package for each schematic.
 
-A readiness-blocked convergence is surfaced as a partial/failed operator run so wp-admin cannot report a green success state when a touched record still cannot reach a usable storefront projection.
+Completeness findings are surfaced as diagnostics and do not fail convergence or suppress an explicitly published record.
 
 ## Failure behavior
 
-Convergence never fabricates identifiers, fuzzy-matches products, retires records, or bypasses lifecycle checks. Retired records remain retired. Missing or invalid runtime requirements fail closed. An unavailable operational source package by itself does not unpublish an otherwise healthy existing record; runtime availability is evaluated from the authoritative record and required relationships.
+Convergence never fabricates identifiers, fuzzy-matches products, retires records, or publishes a draft. Retired records remain retired. Legacy `incomplete` lifecycle values are read as drafts and are not an available workflow state. An unavailable operational source package does not unpublish an already-published record.
 
 ## Idempotency
 

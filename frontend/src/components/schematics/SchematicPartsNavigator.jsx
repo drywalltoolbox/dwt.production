@@ -128,17 +128,16 @@ export default function SchematicPartsNavigator({ parts, occurrences, activePage
                 <button
                   type="button"
                   className={`dtb-parts-nav__item${selected ? ' dtb-parts-nav__item--selected' : ''}`}
-                  aria-label={`View ${part.title || 'part'} ${part.part_ref || ''}${refs.length > 1 ? ` (${refs.length} locations; select again for next)` : ''}`}
+                  aria-label={`View ${part.title || 'part'} ${part.mpn || part.sku || part.part_ref || ''}`}
                   aria-current={selected ? 'true' : undefined}
                   onClick={() => onSelect(part.part_ref, targetHotspotId)}
                 >
-                  <span className="dtb-parts-nav__reference" aria-hidden="true">{calloutLabel || '—'}</span>
+                  <span className="dtb-parts-nav__reference" aria-hidden="true">{String(calloutLabel || part.mpn || part.sku || '—').replace(/^part-/i, '')}</span>
                   <span className="dtb-parts-nav__media">
                     {typeof image === 'string' && image ? <img src={image} alt="" loading="lazy" /> : <span className="dtb-parts-nav__media-fallback" aria-hidden="true">PART</span>}
                   </span>
                   <span className="dtb-parts-nav__item-body">
-                    <strong>{part.title || `Part ${part.part_ref || ''}`}</strong>
-                    <small>{refs.length ? `${refs.length} ${refs.length === 1 ? 'location' : 'locations'}` : 'Reference only'}{part.product?.id ? ' · Linked' : ''}</small>
+                    <strong>{part.product?.name || part.title || `Part ${part.mpn || part.sku || part.part_ref || ''}`}</strong>
                   </span>
                   <ChevronRight size={17} aria-hidden="true" />
                 </button>

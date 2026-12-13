@@ -97,18 +97,6 @@ function dtb_schematic_converge_projection( string $canonical_id, bool $projecti
 	$requirements = array_values( array_unique( array_filter( array_map( 'strval', $requirements ) ) ) );
 	$result['requirements'] = $requirements;
 
-	if ( $requirements ) {
-		$before     = $record->lifecycle->value();
-		$incomplete = dtb_schematic_mark_incomplete( $record->id, $requirements );
-		if ( is_wp_error( $incomplete ) ) {
-			$result['error'] = $incomplete->get_error_message();
-			return $result;
-		}
-		$result['changed'] = $result['changed'] || $before !== $incomplete->lifecycle->value();
-		$result['status']  = 'blocked';
-		return $result;
-	}
-
 	$record = dtb_schematic_record_repo_find_by_canonical_id( $canonical_id ) ?: $record;
 	if ( $record->lifecycle->is_published() ) {
 		if ( $projection_dirty ) {
@@ -123,23 +111,9 @@ function dtb_schematic_converge_projection( string $canonical_id, bool $projecti
 		return $result;
 	}
 
-	if ( DTB_Schematic_Lifecycle_Status::READY !== $record->lifecycle->value() ) {
-		$record = dtb_schematic_mark_ready( $record->id );
-		if ( is_wp_error( $record ) ) {
-			$result['error'] = $record->get_error_message();
-			return $result;
-		}
-		$result['changed'] = true;
-	}
-
-	$published = dtb_schematic_publish( $record->id );
-	if ( is_wp_error( $published ) ) {
-		$result['error'] = $published->get_error_message();
-		return $result;
-	}
-
-	$result['changed'] = true;
-	$result['status']  = 'published';
+	// Synchronization never implies approval. Only the explicit, exact-ID
+	// publish operation may expose a draft record to the storefront.
+	$result['status'] = 'not_published';
 	return $result;
 }
 

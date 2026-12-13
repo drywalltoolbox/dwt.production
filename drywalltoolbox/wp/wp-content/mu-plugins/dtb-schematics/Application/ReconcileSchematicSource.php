@@ -617,17 +617,6 @@ function dtb_schematic_reconcile_finalize_record_pipeline( string $canonical_id,
 		$result['requirements'][] = 'hotspot_source_file_missing';
 	}
 	$result['requirements'] = array_values( array_unique( $result['requirements'] ) );
-	if ( ! empty( $result['requirements'] ) ) {
-		$incomplete = dtb_schematic_mark_incomplete( $record->id, $result['requirements'] );
-		if ( is_wp_error( $incomplete ) ) {
-			$result['error'] = $incomplete->get_error_message();
-			return $result;
-		}
-		$result['changed'] = $result['changed'] || $incomplete->lifecycle->value() !== $record->lifecycle->value();
-		$result['status']  = 'blocked';
-		return $result;
-	}
-
 	if ( $record->lifecycle->is_published() ) {
 		if ( $result['changed'] ) {
 			$projection = dtb_schematic_update_published_projection( $record->id );
@@ -640,21 +629,9 @@ function dtb_schematic_reconcile_finalize_record_pipeline( string $canonical_id,
 		return $result;
 	}
 
-	if ( DTB_Schematic_Lifecycle_Status::READY !== $record->lifecycle->value() ) {
-		$record = dtb_schematic_mark_ready( $record->id );
-		if ( is_wp_error( $record ) ) {
-			$result['error'] = $record->get_error_message();
-			return $result;
-		}
-		$result['changed'] = true;
-	}
-	$published = dtb_schematic_publish( $record->id );
-	if ( is_wp_error( $published ) ) {
-		$result['error'] = $published->get_error_message();
-		return $result;
-	}
-	$result['changed'] = true;
-	$result['status']  = 'published';
+	// Reconciliation is not a publication approval. Keep the record in its
+	// current non-public lifecycle until an operator publishes its exact ID.
+	$result['status'] = 'not_published';
 	return $result;
 }
 

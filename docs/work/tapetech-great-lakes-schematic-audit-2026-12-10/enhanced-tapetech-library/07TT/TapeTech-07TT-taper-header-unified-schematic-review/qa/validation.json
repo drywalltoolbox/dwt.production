@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "status": "review_draft",
+  "approved_image": {
+    "filename": "diagram/07TT.png",
+    "sha256": "ad160bf713f1835c12484e2a1faf0c043f28ba58beb171d983bb97a6663338f3",
+    "width_px": 1448,
+    "height_px": 1086
+  },
+  "counts": {
+    "source_occurrences": 0,
+    "ledger_occurrences": 125,
+    "output_labels": 125,
+    "hotspots": 125,
+    "verified_mappings": 0,
+    "unresolved_mappings": 125
+  },
+  "checks": {
+    "exact_text": {
+      "status": "failed",
+      "evidence": "Differences observed between enhanced artwork versions; official text unavailable."
+    },
+    "occurrence_reconciliation": {
+      "status": "not_checked",
+      "evidence": "125 manually catalogued output occurrences; manufacturer source count unknown."
+    },
+    "mechanical_geometry": {
+      "status": "not_checked",
+      "evidence": "No official geometry or independent comparison."
+    },
+    "leader_targets": {
+      "status": "not_checked",
+      "evidence": "Manual visual paths; independent verification outstanding."
+    },
+    "diagram_content_preserved": {
+      "status": "not_checked",
+      "evidence": "Regenerated artwork differs from prior artwork."
+    },
+    "page_context_removed": {
+      "status": "passed",
+      "evidence": "No title block or border visible in supplied image."
+    },
+    "coordinate_bounds": {
+      "status": "passed",
+      "evidence": "All coordinates in bounds and normalized vertices round-trip."
+    },
+    "image_hash_binding": {
+      "status": "passed",
+      "evidence": "SHA256 of exact PNG recorded."
+    },
+    "hit_region_collisions": {
+      "status": "failed",
+      "evidence": "2 intersecting rectangle pairs."
+    },
+    "product_references": {
+      "status": "not_applicable",
+      "evidence": "No catalog associations asserted."
+    }
+  },
+  "issues": [
+    {
+      "severity": "blocker",
+      "occurrence_id": null,
+      "description": "Original manufacturer pages 1–3 are not supplied; earlier unified artwork is not manufacturer authority. Geometry was regenerated, not locked.",
+      "required_evidence_or_action": "Compare against official manufacturer drawings before release."
+    },
+    {
+      "severity": "review",
+      "occurrence_id": null,
+      "description": "All leader paths and label bounds are manual visual measurements on the latest image; independent zoom-level verification is outstanding.",
+      "required_evidence_or_action": "Review overlay and correct uncertain tips and label bounds."
+    },
+    {
+      "severity": "blocker",
+      "occurrence_id": "P01-C071",
+      "description": "Latest artwork reads 509910; earlier unified artwork appears to read 509010. Neither is authenticated manufacturer evidence.",
+      "required_evidence_or_action": "Resolve using official drawing."
+    },
+    {
+      "severity": "blocker",
+      "occurrence_id": "P01-C076",
+      "description": "Latest artwork reads 050127; earlier unified artwork appears to read 050123. Neither is authenticated manufacturer evidence.",
+      "required_evidence_or_action": "Resolve using official drawing."
+    },
+    {
+      "severity": "blocker",
+      "occurrence_id": "P01-C087",
+      "description": "Latest artwork reads 059035; earlier unified artwork appears to read 059038. Neither is authenticated manufacturer evidence.",
+      "required_evidence_or_action": "Resolve using official drawing."
+    },
+    {
+      "severity": "blocker",
+      "occurrence_id": "P01-C100",
+      "description": "Latest artwork reads 059536; earlier unified artwork appears to read 059636. Neither is authenticated manufacturer evidence.",
+      "required_evidence_or_action": "Resolve using official drawing."
+    },
+    {
+      "severity": "blocker",
+      "occurrence_id": "P01-C048",
+      "description": "Latest artwork reads 059255; earlier unified artwork appears to read 059265. Neither is authenticated manufacturer evidence.",
+      "required_evidence_or_action": "Resolve using official drawing."
+    },
+    {
+      "severity": "blocker",
+      "occurrence_id": "P01-C078",
+      "description": "Latest artwork reads 059149; earlier unified artwork appears to read 059148. Neither is authenticated manufacturer evidence.",
+      "required_evidence_or_action": "Resolve using official drawing."
+    },
+    {
+      "severity": "review",
+      "occurrence_id": "07TT-P01-C016",
+      "description": "Label hit region overlaps 07TT-P01-C017",
+      "required_evidence_or_action": "Review overlay; use accessible list to distinguish."
+    },
+    {
+      "severity": "review",
+      "occurrence_id": "07TT-P01-C025",
+      "description": "Label hit region overlaps 07TT-P01-C026",
+      "required_evidence_or_action": "Review overlay; use accessible list to distinguish."
+    }
+  ],
+  "notes": [
+    "source_occurrences=0 is a sentinel for unavailable manufacturer source count, not a claim that the OEM drawing is empty.",
+    "Browser interaction tests not executed."
+  ]
+}

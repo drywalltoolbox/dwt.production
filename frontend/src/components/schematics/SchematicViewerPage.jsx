@@ -90,7 +90,21 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
     };
   }, [detail, catalogItems, initialVariant, schematicId]);
 
-  const pages = useMemo(() => detail?.pages || [], [detail]);
+  // Some published records contain a second legacy page row for each real
+  // page. Those rows point to the same image and hotspot dataset, so keep the
+  // first authoritative page only. This preserves genuinely different pages
+  // while preventing dead duplicate tabs and incorrect page counts.
+  const pages = useMemo(() => {
+    const seen = new Set();
+    return (detail?.pages || []).filter((page) => {
+      const imageKey = page.source_checksum || page.url || '';
+      const key = `${page.page_number || ''}::${imageKey}::${page.hotspot_dataset?.checksum || ''}`;
+      if (!imageKey) return true;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  }, [detail]);
   // Some family records contain one diagram page per catalog size. In that
   // case the page tabs already are the variant selector; rendering the shared
   // variant pills as well creates two independent controls for the same four

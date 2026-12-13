@@ -184,10 +184,6 @@ function dtb_schematics_public_api_collection( WP_REST_Request $request ) {
 			if ( ! $record->lifecycle->is_published() ) {
 				continue;
 			}
-			if ( ! empty( dtb_schematic_runtime_publication_requirements( $record ) ) ) {
-				continue;
-			}
-
 			$entry = dtb_schematic_generate_catalog_entry( $record );
 			if ( '' !== ( $entry['preview']['url'] ?? '' ) ) {
 				$entry['preview']['url'] = dtb_schematics_public_api_versioned_url(
@@ -225,7 +221,7 @@ function dtb_schematics_public_api_detail( WP_REST_Request $request ) {
 	$schematic_id = sanitize_key( (string) $request->get_param( 'schematic_id' ) );
 	$record       = dtb_schematic_record_repo_find_by_canonical_id( $schematic_id );
 
-	if ( ! $record instanceof DTB_Schematic_Record_Entity || 'asgard' === sanitize_key( (string) $record->brand_id ) || ! $record->lifecycle->is_published() || ! empty( dtb_schematic_runtime_publication_requirements( $record ) ) ) {
+	if ( ! $record instanceof DTB_Schematic_Record_Entity || 'asgard' === sanitize_key( (string) $record->brand_id ) || ! $record->lifecycle->is_published() ) {
 		return new WP_Error(
 			'dtb_schematic_not_found',
 			__( 'Schematic not found.', 'drywall-toolbox' ),

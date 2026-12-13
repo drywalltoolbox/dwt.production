@@ -692,6 +692,50 @@
     max-height: min(calc(100dvh - 32px), 720px);
   }
 }
+
+/* The request form is substantially taller than the compact hotspot card.
+   On desktop, detach that expanded state from the hotspot anchor and center
+   it in the available viewport so it cannot be clipped by the diagram panel. */
+@media (min-width: 769px) {
+  .part-modal-detached:has(.schematic-hotspot-card--requesting) {
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    width: min(560px, calc(100vw - 32px));
+    max-width: calc(100vw - 32px);
+    max-height: min(88vh, calc(100vh - 32px));
+    box-sizing: border-box;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    transform: translate(-50%, -50%) !important;
+  }
+
+  .part-modal-detached:has(.schematic-hotspot-card--requesting) .schematic-hotspot-card--requesting {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-height: 0;
+    max-height: none;
+    overflow: visible;
+    box-sizing: border-box;
+    border-radius: 20px;
+  }
+
+  .part-modal-detached:has(.schematic-hotspot-card--requesting) .schematic-part-request {
+    box-sizing: border-box;
+  }
+}
+
+@supports (height: 100dvh) {
+  @media (min-width: 769px) {
+    .part-modal-detached:has(.schematic-hotspot-card--requesting) {
+      max-height: min(88dvh, calc(100dvh - 32px));
+    }
+  }
+}
+
 .schematic-part-request__header {
   display: flex;
   align-items: flex-start;

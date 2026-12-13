@@ -218,13 +218,8 @@ function dtb_schematic_associate_hotspot_dataset( int $schematic_id, array $data
 }
 
 /**
- * Move a record to `ready` once it meets every publication requirement.
- * dtb_schematic_publish() only permits the ready -> published transition
- * (see DTB_Schematic_Lifecycle_Status::allowed_transitions()); nothing
- * elsewhere in this codebase performs the draft/incomplete -> ready step, so
- * without this a record could satisfy every requirement and still be
- * permanently unpublishable. Idempotent: already-ready/published records are
- * returned unchanged.
+ * Set the optional ready label. Publication completeness is diagnostic;
+ * explicit publication of the exact record ID is the approval decision.
  *
  * @return DTB_Schematic_Record_Entity|WP_Error
  */
@@ -242,22 +237,13 @@ function dtb_schematic_mark_ready( int $schematic_id ) {
 		return new WP_Error( 'dtb_schematic_invalid_transition', __( 'This schematic cannot move to ready from its current lifecycle state.', 'drywall-toolbox' ) );
 	}
 
-	$unmet = dtb_schematic_runtime_publication_requirements( $record );
-	if ( ! empty( $unmet ) ) {
-		return new WP_Error(
-			'dtb_schematic_not_publication_eligible',
-			__( 'This schematic does not meet the requirements to become ready.', 'drywall-toolbox' ),
-			[ 'unmet_requirements' => $unmet ]
-		);
-	}
-
 	return dtb_schematic_update( $schematic_id, [ 'lifecycle' => DTB_Schematic_Lifecycle_Status::READY ] );
 }
 
 /**
- * Publish a schematic. Fails with a WP_Error listing unmet requirements if
- * the record is not publication-eligible, or if the current lifecycle state
- * does not permit the transition.
+ * Publish a schematic after an explicit, authorized record-scoped operation.
+ * Completeness and product-resolution findings remain diagnostic; they do not
+ * override the operator's publication decision.
  *
  * @return DTB_Schematic_Record_Entity|WP_Error
  */
@@ -269,15 +255,6 @@ function dtb_schematic_publish( int $schematic_id ) {
 
 	if ( ! DTB_Schematic_Lifecycle_Status::can_transition( $record->lifecycle->value(), DTB_Schematic_Lifecycle_Status::PUBLISHED ) ) {
 		return new WP_Error( 'dtb_schematic_invalid_transition', __( 'This schematic cannot be published from its current lifecycle state.', 'drywall-toolbox' ) );
-	}
-
-	$unmet = dtb_schematic_runtime_publication_requirements( $record );
-	if ( ! empty( $unmet ) ) {
-		return new WP_Error(
-			'dtb_schematic_not_publication_eligible',
-			__( 'This schematic does not meet the requirements for publication.', 'drywall-toolbox' ),
-			[ 'unmet_requirements' => $unmet ]
-		);
 	}
 
 	return dtb_schematic_update(
@@ -304,15 +281,6 @@ function dtb_schematic_update_published_projection( int $schematic_id ) {
 
 	if ( ! $record->lifecycle->is_published() ) {
 		return new WP_Error( 'dtb_schematic_not_published', __( 'This schematic is not currently published.', 'drywall-toolbox' ) );
-	}
-
-	$unmet = dtb_schematic_runtime_publication_requirements( $record );
-	if ( ! empty( $unmet ) ) {
-		return new WP_Error(
-			'dtb_schematic_not_publication_eligible',
-			__( 'This schematic no longer meets the requirements for publication.', 'drywall-toolbox' ),
-			[ 'unmet_requirements' => $unmet ]
-		);
 	}
 
 	return dtb_schematic_update( $schematic_id, [ 'publication_version' => $record->publication_version + 1 ] );

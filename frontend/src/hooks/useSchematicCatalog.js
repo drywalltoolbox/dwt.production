@@ -22,11 +22,11 @@ const HIDDEN_SCHEMATIC_BRAND_IDS = new Set(['asgard']);
 // two handle families; keep this presentation override in the storefront.
 const TOOL_PREVIEW_OVERRIDES = new Map([
   ['tapetech-80xxtt', {
-    url: 'https://drywalltoolbox.com/wp/wp-content/uploads/2026/12/tapetech-80xxtt-feature.webp',
+    url: 'https://drywalltoolbox.com/wp/wp-content/uploads/2026/12/tapetech-80xxtt-feature-v2.webp',
     source: 'selector_override',
   }],
   ['tapetech-81xxtt', {
-    url: 'https://drywalltoolbox.com/wp/wp-content/uploads/2026/12/tapetech-81xxtt-feature.webp',
+    url: 'https://drywalltoolbox.com/wp/wp-content/uploads/2026/12/tapetech-81xxtt-feature-v2.webp',
     source: 'selector_override',
   }],
 ]);
@@ -50,6 +50,13 @@ const CATEGORY_PREVIEW_OVERRIDES = new Map([
     'tape-tech::pumps',
     {
       url: 'https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_76tt_01.webp?v=v79',
+      source: 'category_override',
+    },
+  ],
+  [
+    'tape-tech::corner-tools',
+    {
+      url: 'https://drywalltoolbox.com/wp/wp-content/uploads/2026/media/tapetech_15tte_01.webp',
       source: 'category_override',
     },
   ],
