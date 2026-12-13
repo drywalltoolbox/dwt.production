@@ -7,7 +7,7 @@
  */
 import { useRef } from 'react';
 
-export default function SchematicPageTabs({ pages, activePageId, onSelectPage, schematicId }) {
+export default function SchematicPageTabs({ pages, activePageId, onSelectPage }) {
   const tabRefs = useRef(new Map());
 
   if (!pages || pages.length <= 1) return null;
@@ -54,13 +54,7 @@ export default function SchematicPageTabs({ pages, activePageId, onSelectPage, s
     >
       {pages.map((page, index) => {
         const selected = page.page_id === activePageId;
-        const pageNumber = Number(page.page_number);
-        const isTapeTech07TT = schematicId === 'tapetech-07tt';
-        const label = isTapeTech07TT && pageNumber >= 1 && pageNumber <= 3
-          ? 'Taper Head'
-          : isTapeTech07TT && pageNumber === 4
-            ? 'Taper Body'
-            : page.label || `Page ${page.page_number}`;
+        const label = page.label || `Page ${page.page_number}`;
         return (
           <button
             key={page.page_id}
