@@ -1,0 +1,33 @@
+{
+  "status": "review_draft",
+  "approved_image": {
+    "filename": "07TT-head.webp",
+    "sha256": "7f15e35421ad3835026a3646509ae8049eebec1208e796976cc9f4d89e3bcbef",
+    "mime_type": "image/webp",
+    "width_px": 1218,
+    "height_px": 1292
+  },
+  "hotspot_count": 142,
+  "rotated_callouts": 26,
+  "polygon_count": 143,
+  "cross_callout_polygon_collisions": [
+    [
+      109,
+      110,
+      0.04
+    ],
+    [
+      111,
+      132,
+      0.28
+    ]
+  ],
+  "coordinate_bounds": "passed",
+  "unique_ids": true,
+  "notes": [
+    "Manually positioned polygons using visible text, not OCR or previous rectangular coordinates. Close-up inspection of diagonal clusters performed.",
+    "Previous labels and IDs retained; independent manufacturer verification and full transcription audit pending. C054 contains two printed identifiers in a legacy grouped record. C030 has ambiguous leading glyph.",
+    "Leader paths and anchors intentionally unset; not used for hit testing.",
+    "New polygon schema is not the legacy rectangle-only schema; importer compatibility and live storefront not verified."
+  ]
+}

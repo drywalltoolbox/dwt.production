@@ -42,10 +42,41 @@ function toPercent(value) {
 // documented semantics — see SchematicHotspotDatasetReader.php's
 // "canonical center-anchored geometry"). `transform: translate(-50%, -50%)`
 // in the element itself re-centers the box on that point, matching legacy.
-function toStyle(coordinates) {
+function toStyle(coordinates, shapeType) {
   const x = toPercent(coordinates?.x_pct);
   const y = toPercent(coordinates?.y_pct);
   if (x === null || y === null) return null;
+
+  const points = shapeType === 'polygon' && Array.isArray(coordinates?.points_pct)
+    ? coordinates.points_pct
+      .map((point) => {
+        if (!Array.isArray(point) || point.length < 2) return null;
+        const pointX = toPercent(point[0]);
+        const pointY = toPercent(point[1]);
+        return pointX === null || pointY === null ? null : [pointX, pointY];
+      })
+      .filter(Boolean)
+    : [];
+
+  if (points.length >= 3) {
+    const xs = points.map(([pointX]) => pointX);
+    const ys = points.map(([, pointY]) => pointY);
+    const minX = Math.min(...xs);
+    const maxX = Math.max(...xs);
+    const minY = Math.min(...ys);
+    const maxY = Math.max(...ys);
+    const width = maxX - minX;
+    const height = maxY - minY;
+    if (width <= 0 || height <= 0) return null;
+
+    return {
+      left: `${(minX + maxX) / 2}%`,
+      top: `${(minY + maxY) / 2}%`,
+      width: `${width}%`,
+      height: `${height}%`,
+      clipPath: `polygon(${points.map(([pointX, pointY]) => `${((pointX - minX) / width) * 100}% ${((pointY - minY) / height) * 100}%`).join(', ')})`,
+    };
+  }
 
   const width = toPercent(coordinates?.width_pct);
   const height = toPercent(coordinates?.height_pct);
@@ -74,7 +105,7 @@ export default function HotspotLayer({ hotspotDataset, parts, onSelectPart, acti
   const occurrences = useMemo(() => {
     if (!Array.isArray(hotspotDataset?.occurrences)) return [];
     return hotspotDataset.occurrences
-      .map((occurrence) => ({ occurrence, style: toStyle(occurrence.coordinates) }))
+      .map((occurrence) => ({ occurrence, style: toStyle(occurrence.coordinates, occurrence.shape_type) }))
       .filter((entry) => entry.style !== null);
   }, [hotspotDataset]);
 
@@ -115,6 +146,7 @@ export default function HotspotLayer({ hotspotDataset, parts, onSelectPart, acti
               zIndex: 100,
               pointerEvents: 'auto',
               ...(style.width !== undefined ? { width: style.width, height: style.height } : {}),
+              ...(style.clipPath ? { clipPath: style.clipPath } : {}),
             }}
             onClick={activate}
             onKeyDown={(event) => {

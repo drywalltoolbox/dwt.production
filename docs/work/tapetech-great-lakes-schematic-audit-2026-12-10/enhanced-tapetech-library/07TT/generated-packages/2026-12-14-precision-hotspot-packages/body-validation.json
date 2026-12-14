@@ -1,0 +1,27 @@
+{
+  "status": "review_draft",
+  "image": {
+    "filename": "07TT-body.webp",
+    "mime_type": "image/webp",
+    "sha256": "03c8c02be8e3aa32c82c7c1f7ba0dcb28609a49130011428716cc3c23c822b35",
+    "width_px": 1448,
+    "height_px": 1086
+  },
+  "counts": {
+    "callouts": 54,
+    "hit_regions": 71,
+    "cross_callout_collisions": 0,
+    "out_of_bounds": 0
+  },
+  "checks": {
+    "image_bytes_preserved": "passed",
+    "image_sha256": "passed",
+    "unique_ids": "passed",
+    "normalized_roundtrip": "passed",
+    "visual_overlay_review": "passed (visual inspection of generated preview; not independent manufacturer verification)",
+    "browser_runtime": "not tested",
+    "live_storefront": "not modified",
+    "manufacturer_fidelity": "not checked",
+    "leader_paths": "prior draft retained; not independently verified"
+  }
+}

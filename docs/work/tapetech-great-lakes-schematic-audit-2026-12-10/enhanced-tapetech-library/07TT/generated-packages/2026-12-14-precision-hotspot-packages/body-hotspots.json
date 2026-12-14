@@ -1,0 +1,4269 @@
+{
+  "schema_version": "1.0",
+  "drawing": {
+    "model_or_tool": "07TT taper body",
+    "manufacturer": "TapeTech",
+    "source_page": 1,
+    "revision": null
+  },
+  "source": {
+    "filename": "image(20261214-080523).webp",
+    "sha256": "03c8c02be8e3aa32c82c7c1f7ba0dcb28609a49130011428716cc3c23c822b35",
+    "width_px": 1448,
+    "height_px": 1086
+  },
+  "approved_image": {
+    "filename": "07TT-body.webp",
+    "mime_type": "image/webp",
+    "sha256": "03c8c02be8e3aa32c82c7c1f7ba0dcb28609a49130011428716cc3c23c822b35",
+    "width_px": 1448,
+    "height_px": 1086
+  },
+  "coordinate_system": {
+    "origin": "top-left",
+    "normalized_range": "0-1",
+    "image_binding": "approved_image.sha256"
+  },
+  "approval": {
+    "user_approved_image": true,
+    "technical_status": "review_draft"
+  },
+  "hotspots": [
+    {
+      "id": "P01-C001",
+      "occurrence_id": "P01-C001",
+      "callout_type": "part",
+      "mpn": "052409",
+      "printed_label": "052409",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 485,
+        "y": 97,
+        "width": 71,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.3349447513812155,
+        "y": 0.08931860036832412,
+        "width": 0.04903314917127072,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 485,
+          "y": 97,
+          "width": 71,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.3349447513812155,
+          "y": 0.08931860036832412,
+          "width": 0.04903314917127072,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 561.51136364,
+          "y": 106.95454545
+        },
+        {
+          "x": 576.9375,
+          "y": 106.95454545
+        },
+        {
+          "x": 605.73295455,
+          "y": 135.75
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.38778409,
+          "y": 0.09848485
+        },
+        {
+          "x": 0.3984375,
+          "y": 0.09848485
+        },
+        {
+          "x": 0.41832386,
+          "y": 0.125
+        }
+      ],
+      "target_anchor_px": {
+        "x": 605.73295455,
+        "y": 135.75
+      },
+      "target_anchor": {
+        "x": 0.41832386,
+        "y": 0.125
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C002",
+      "occurrence_id": "P01-C002",
+      "callout_type": "part",
+      "mpn": "052407B",
+      "printed_label": "052407B",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 702,
+        "y": 174,
+        "width": 87,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.48480662983425415,
+        "y": 0.16022099447513813,
+        "width": 0.060082872928176795,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 702,
+          "y": 174,
+          "width": 87,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.48480662983425415,
+          "y": 0.16022099447513813,
+          "width": 0.060082872928176795,
+          "height": 0.019337016574585635
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 696.23295455,
+          "y": 187.17045455
+        },
+        {
+          "x": 683.89204545,
+          "y": 187.17045455
+        },
+        {
+          "x": 646.86931818,
+          "y": 228.30681818
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.48082386,
+          "y": 0.17234848
+        },
+        {
+          "x": 0.47230114,
+          "y": 0.17234848
+        },
+        {
+          "x": 0.44673295,
+          "y": 0.21022727
+        }
+      ],
+      "target_anchor_px": {
+        "x": 646.86931818,
+        "y": 228.30681818
+      },
+      "target_anchor": {
+        "x": 0.44673295,
+        "y": 0.21022727
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C003",
+      "occurrence_id": "P01-C003",
+      "callout_type": "part",
+      "mpn": "209058",
+      "printed_label": "209058",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 702,
+        "y": 224,
+        "width": 72,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.48480662983425415,
+        "y": 0.20626151012891344,
+        "width": 0.049723756906077346,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 702,
+          "y": 224,
+          "width": 72,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.48480662983425415,
+          "y": 0.20626151012891344,
+          "width": 0.049723756906077346,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 695.20454545,
+          "y": 236.53409091
+        },
+        {
+          "x": 686.97727273,
+          "y": 236.53409091
+        },
+        {
+          "x": 643.78409091,
+          "y": 266.35795455
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.48011364,
+          "y": 0.21780303
+        },
+        {
+          "x": 0.47443182,
+          "y": 0.21780303
+        },
+        {
+          "x": 0.44460227,
+          "y": 0.24526515
+        }
+      ],
+      "target_anchor_px": {
+        "x": 643.78409091,
+        "y": 266.35795455
+      },
+      "target_anchor": {
+        "x": 0.44460227,
+        "y": 0.24526515
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C004",
+      "occurrence_id": "P01-C004",
+      "callout_type": "part",
+      "mpn": "050244",
+      "printed_label": "050244",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 702,
+        "y": 259,
+        "width": 72,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.48480662983425415,
+        "y": 0.23848987108655617,
+        "width": 0.049723756906077346,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 702,
+          "y": 259,
+          "width": 72,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.48480662983425415,
+          "y": 0.23848987108655617,
+          "width": 0.049723756906077346,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 695.20454545,
+          "y": 271.5
+        },
+        {
+          "x": 680.80681818,
+          "y": 271.5
+        },
+        {
+          "x": 636.58522727,
+          "y": 290.01136364
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.48011364,
+          "y": 0.25
+        },
+        {
+          "x": 0.47017045,
+          "y": 0.25
+        },
+        {
+          "x": 0.43963068,
+          "y": 0.26704545
+        }
+      ],
+      "target_anchor_px": {
+        "x": 636.58522727,
+        "y": 290.01136364
+      },
+      "target_anchor": {
+        "x": 0.43963068,
+        "y": 0.26704545
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C005",
+      "occurrence_id": "P01-C005",
+      "callout_type": "part",
+      "mpn": "052404B",
+      "printed_label": "052404B",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 308,
+        "y": 310,
+        "width": 87,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.212707182320442,
+        "y": 0.285451197053407,
+        "width": 0.060082872928176795,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 308,
+          "y": 310,
+          "width": 87,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.212707182320442,
+          "y": 0.285451197053407,
+          "width": 0.060082872928176795,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 400.05113636,
+          "y": 324.97727273
+        },
+        {
+          "x": 421.64772727,
+          "y": 324.97727273
+        },
+        {
+          "x": 444.27272727,
+          "y": 313.66477273
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.27627841,
+          "y": 0.29924242
+        },
+        {
+          "x": 0.29119318,
+          "y": 0.29924242
+        },
+        {
+          "x": 0.30681818,
+          "y": 0.28882576
+        }
+      ],
+      "target_anchor_px": {
+        "x": 444.27272727,
+        "y": 313.66477273
+      },
+      "target_anchor": {
+        "x": 0.30681818,
+        "y": 0.28882576
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C006",
+      "occurrence_id": "P01-C006",
+      "callout_type": "part",
+      "mpn": "050403B",
+      "printed_label": "050403B",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 371,
+        "y": 356,
+        "width": 86,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.2562154696132597,
+        "y": 0.3278084714548803,
+        "width": 0.05939226519337017,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 371,
+          "y": 356,
+          "width": 86,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.2562154696132597,
+          "y": 0.3278084714548803,
+          "width": 0.05939226519337017,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 460.72727273,
+          "y": 368.17045455
+        },
+        {
+          "x": 478.21022727,
+          "y": 368.17045455
+        },
+        {
+          "x": 509.0625,
+          "y": 342.46022727
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.31818182,
+          "y": 0.33901515
+        },
+        {
+          "x": 0.33025568,
+          "y": 0.33901515
+        },
+        {
+          "x": 0.3515625,
+          "y": 0.31534091
+        }
+      ],
+      "target_anchor_px": {
+        "x": 509.0625,
+        "y": 342.46022727
+      },
+      "target_anchor": {
+        "x": 0.3515625,
+        "y": 0.31534091
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C007",
+      "occurrence_id": "P01-C007",
+      "callout_type": "part",
+      "mpn": "709034",
+      "printed_label": "709034",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 635,
+        "y": 345,
+        "width": 73,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.43853591160220995,
+        "y": 0.31767955801104975,
+        "width": 0.05041436464088398,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 635,
+          "y": 345,
+          "width": 73,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.43853591160220995,
+          "y": 0.31767955801104975,
+          "width": 0.05041436464088398,
+          "height": 0.019337016574585635
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 630.41477273,
+          "y": 355.82954545
+        },
+        {
+          "x": 612.93181818,
+          "y": 355.82954545
+        },
+        {
+          "x": 582.07954545,
+          "y": 386.68181818
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.43536932,
+          "y": 0.32765152
+        },
+        {
+          "x": 0.42329545,
+          "y": 0.32765152
+        },
+        {
+          "x": 0.40198864,
+          "y": 0.35606061
+        }
+      ],
+      "target_anchor_px": {
+        "x": 582.07954545,
+        "y": 386.68181818
+      },
+      "target_anchor": {
+        "x": 0.40198864,
+        "y": 0.35606061
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C008",
+      "occurrence_id": "P01-C008",
+      "callout_type": "part",
+      "mpn": "052408",
+      "printed_label": "052408",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 465,
+        "y": 413,
+        "width": 71,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.32113259668508287,
+        "y": 0.38029465930018413,
+        "width": 0.04903314917127072,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 465,
+          "y": 413,
+          "width": 71,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.32113259668508287,
+          "y": 0.38029465930018413,
+          "width": 0.04903314917127072,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 540.94318182,
+          "y": 425.76136364
+        },
+        {
+          "x": 565.625,
+          "y": 441.1875
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.37357955,
+          "y": 0.39204545
+        },
+        {
+          "x": 0.390625,
+          "y": 0.40625
+        }
+      ],
+      "target_anchor_px": {
+        "x": 565.625,
+        "y": 441.1875
+      },
+      "target_anchor": {
+        "x": 0.390625,
+        "y": 0.40625
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C009",
+      "occurrence_id": "P01-C009",
+      "callout_type": "assembly_note",
+      "mpn": "051262",
+      "printed_label": "051262 BUSHING\n(NOT SHOWN)\n(REPAIR ONLY)",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 321,
+        "y": 478,
+        "width": 148,
+        "height": 60
+      },
+      "label_bounds": {
+        "x": 0.22168508287292818,
+        "y": 0.44014732965009207,
+        "width": 0.10220994475138122,
+        "height": 0.055248618784530384
+      },
+      "hit_regions_px": [
+        {
+          "x": 321,
+          "y": 478,
+          "width": 148,
+          "height": 19
+        },
+        {
+          "x": 321,
+          "y": 498,
+          "width": 124,
+          "height": 21
+        },
+        {
+          "x": 321,
+          "y": 517,
+          "width": 129,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.22168508287292818,
+          "y": 0.44014732965009207,
+          "width": 0.10220994475138122,
+          "height": 0.017495395948434623
+        },
+        {
+          "x": 0.22168508287292818,
+          "y": 0.4585635359116022,
+          "width": 0.0856353591160221,
+          "height": 0.019337016574585635
+        },
+        {
+          "x": 0.22168508287292818,
+          "y": 0.47605893186003684,
+          "width": 0.08908839779005524,
+          "height": 0.019337016574585635
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 315.72159091,
+          "y": 490.55113636
+        },
+        {
+          "x": 306.46590909,
+          "y": 490.55113636
+        },
+        {
+          "x": 281.78409091,
+          "y": 609.84659091
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.21803977,
+          "y": 0.45170455
+        },
+        {
+          "x": 0.21164773,
+          "y": 0.45170455
+        },
+        {
+          "x": 0.19460227,
+          "y": 0.56155303
+        }
+      ],
+      "target_anchor_px": {
+        "x": 281.78409091,
+        "y": 609.84659091
+      },
+      "target_anchor": {
+        "x": 0.19460227,
+        "y": 0.56155303
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C010",
+      "occurrence_id": "P01-C010",
+      "callout_type": "assembly_note",
+      "mpn": "509010",
+      "printed_label": "509010 \u00d7 4\nLOCTITE 609 (PERMANENT)\nAND TORQUE SECURLY",
+      "quantity_text": "\u00d7 4",
+      "label_bounds_px": {
+        "x": 615,
+        "y": 451,
+        "width": 181,
+        "height": 59
+      },
+      "label_bounds": {
+        "x": 0.42472375690607733,
+        "y": 0.4152854511970534,
+        "width": 0.125,
+        "height": 0.05432780847145488
+      },
+      "hit_regions_px": [
+        {
+          "x": 615,
+          "y": 451,
+          "width": 103,
+          "height": 19
+        },
+        {
+          "x": 616,
+          "y": 476,
+          "width": 180,
+          "height": 16
+        },
+        {
+          "x": 615,
+          "y": 492,
+          "width": 160,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.42472375690607733,
+          "y": 0.4152854511970534,
+          "width": 0.07113259668508287,
+          "height": 0.017495395948434623
+        },
+        {
+          "x": 0.425414364640884,
+          "y": 0.43830570902394106,
+          "width": 0.12430939226519337,
+          "height": 0.014732965009208104
+        },
+        {
+          "x": 0.42472375690607733,
+          "y": 0.4530386740331492,
+          "width": 0.11049723756906077,
+          "height": 0.016574585635359115
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 794.96022727,
+          "y": 489.52272727
+        },
+        {
+          "x": 804.21590909,
+          "y": 493.63636364
+        },
+        {
+          "x": 813.47159091,
+          "y": 501.86363636
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.54900568,
+          "y": 0.45075758
+        },
+        {
+          "x": 0.55539773,
+          "y": 0.45454545
+        },
+        {
+          "x": 0.56178977,
+          "y": 0.46212121
+        }
+      ],
+      "target_anchor_px": {
+        "x": 813.47159091,
+        "y": 501.86363636
+      },
+      "target_anchor": {
+        "x": 0.56178977,
+        "y": 0.46212121
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C011",
+      "occurrence_id": "P01-C011",
+      "callout_type": "part",
+      "mpn": "809006",
+      "printed_label": "809006",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 141,
+        "y": 546,
+        "width": 74,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.09737569060773481,
+        "y": 0.5027624309392266,
+        "width": 0.05110497237569061,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 141,
+          "y": 546,
+          "width": 74,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.09737569060773481,
+          "y": 0.5027624309392266,
+          "width": 0.05110497237569061,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 220.07954545,
+          "y": 560.48295455
+        },
+        {
+          "x": 232.42045455,
+          "y": 560.48295455
+        },
+        {
+          "x": 261.21590909,
+          "y": 594.42045455
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.15198864,
+          "y": 0.51609848
+        },
+        {
+          "x": 0.16051136,
+          "y": 0.51609848
+        },
+        {
+          "x": 0.18039773,
+          "y": 0.54734848
+        }
+      ],
+      "target_anchor_px": {
+        "x": 261.21590909,
+        "y": 594.42045455
+      },
+      "target_anchor": {
+        "x": 0.18039773,
+        "y": 0.54734848
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C012",
+      "occurrence_id": "P01-C012",
+      "callout_type": "part",
+      "mpn": "709043",
+      "printed_label": "709043",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 372,
+        "y": 577,
+        "width": 73,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.2569060773480663,
+        "y": 0.5313075506445673,
+        "width": 0.05041436464088398,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 372,
+          "y": 577,
+          "width": 73,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.2569060773480663,
+          "y": 0.5313075506445673,
+          "width": 0.05041436464088398,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 367.14204545,
+          "y": 589.27840909
+        },
+        {
+          "x": 352.74431818,
+          "y": 589.27840909
+        },
+        {
+          "x": 336.28977273,
+          "y": 607.78977273
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.25355114,
+          "y": 0.54261364
+        },
+        {
+          "x": 0.24360795,
+          "y": 0.54261364
+        },
+        {
+          "x": 0.23224432,
+          "y": 0.55965909
+        }
+      ],
+      "target_anchor_px": {
+        "x": 336.28977273,
+        "y": 607.78977273
+      },
+      "target_anchor": {
+        "x": 0.23224432,
+        "y": 0.55965909
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C013",
+      "occurrence_id": "P01-C013",
+      "callout_type": "part",
+      "mpn": "889009",
+      "printed_label": "889009\n\u00d7 2",
+      "quantity_text": "\u00d7 2",
+      "label_bounds_px": {
+        "x": 376,
+        "y": 631,
+        "width": 72,
+        "height": 40
+      },
+      "label_bounds": {
+        "x": 0.2596685082872928,
+        "y": 0.5810313075506446,
+        "width": 0.049723756906077346,
+        "height": 0.03683241252302026
+      },
+      "hit_regions_px": [
+        {
+          "x": 376,
+          "y": 631,
+          "width": 72,
+          "height": 23
+        },
+        {
+          "x": 394,
+          "y": 654,
+          "width": 31,
+          "height": 17
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.2596685082872928,
+          "y": 0.5810313075506446,
+          "width": 0.049723756906077346,
+          "height": 0.02117863720073665
+        },
+        {
+          "x": 0.27209944751381215,
+          "y": 0.6022099447513812,
+          "width": 0.021408839779005526,
+          "height": 0.01565377532228361
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 452.5,
+          "y": 645.84090909
+        },
+        {
+          "x": 458.67045455,
+          "y": 645.84090909
+        },
+        {
+          "x": 507.00568182,
+          "y": 700.34659091
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.3125,
+          "y": 0.59469697
+        },
+        {
+          "x": 0.31676136,
+          "y": 0.59469697
+        },
+        {
+          "x": 0.35014205,
+          "y": 0.64488636
+        }
+      ],
+      "target_anchor_px": {
+        "x": 507.00568182,
+        "y": 700.34659091
+      },
+      "target_anchor": {
+        "x": 0.35014205,
+        "y": 0.64488636
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C014",
+      "occurrence_id": "P01-C014",
+      "callout_type": "part",
+      "mpn": "052400B",
+      "printed_label": "052400B",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 362,
+        "y": 690,
+        "width": 87,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.25,
+        "y": 0.6353591160220995,
+        "width": 0.060082872928176795,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 362,
+          "y": 690,
+          "width": 87,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.25,
+          "y": 0.6353591160220995,
+          "width": 0.060082872928176795,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 452.5,
+          "y": 702.40340909
+        },
+        {
+          "x": 462.78409091,
+          "y": 702.40340909
+        },
+        {
+          "x": 480.26704545,
+          "y": 726.05681818
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.3125,
+          "y": 0.6467803
+        },
+        {
+          "x": 0.31960227,
+          "y": 0.6467803
+        },
+        {
+          "x": 0.33167614,
+          "y": 0.66856061
+        }
+      ],
+      "target_anchor_px": {
+        "x": 480.26704545,
+        "y": 726.05681818
+      },
+      "target_anchor": {
+        "x": 0.33167614,
+        "y": 0.66856061
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C015",
+      "occurrence_id": "P01-C015",
+      "callout_type": "part",
+      "mpn": "051243",
+      "printed_label": "051243",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 169,
+        "y": 659,
+        "width": 71,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.11671270718232044,
+        "y": 0.6068139963167587,
+        "width": 0.04903314917127072,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 169,
+          "y": 659,
+          "width": 71,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.11671270718232044,
+          "y": 0.6068139963167587,
+          "width": 0.04903314917127072,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 245.78977273,
+          "y": 672.57954545
+        },
+        {
+          "x": 267.38636364,
+          "y": 672.57954545
+        },
+        {
+          "x": 363.02840909,
+          "y": 776.44886364
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.16974432,
+          "y": 0.61931818
+        },
+        {
+          "x": 0.18465909,
+          "y": 0.61931818
+        },
+        {
+          "x": 0.25071023,
+          "y": 0.71496212
+        }
+      ],
+      "target_anchor_px": {
+        "x": 363.02840909,
+        "y": 776.44886364
+      },
+      "target_anchor": {
+        "x": 0.25071023,
+        "y": 0.71496212
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C016",
+      "occurrence_id": "P01-C016",
+      "callout_type": "part",
+      "mpn": "059143",
+      "printed_label": "059143",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 163,
+        "y": 690,
+        "width": 72,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.11256906077348067,
+        "y": 0.6353591160220995,
+        "width": 0.049723756906077346,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 163,
+          "y": 690,
+          "width": 72,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.11256906077348067,
+          "y": 0.6353591160220995,
+          "width": 0.049723756906077346,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 241.67613636,
+          "y": 702.40340909
+        },
+        {
+          "x": 264.30113636,
+          "y": 702.40340909
+        },
+        {
+          "x": 350.6875,
+          "y": 787.76136364
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.16690341,
+          "y": 0.6467803
+        },
+        {
+          "x": 0.18252841,
+          "y": 0.6467803
+        },
+        {
+          "x": 0.2421875,
+          "y": 0.72537879
+        }
+      ],
+      "target_anchor_px": {
+        "x": 350.6875,
+        "y": 787.76136364
+      },
+      "target_anchor": {
+        "x": 0.2421875,
+        "y": 0.72537879
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C017",
+      "occurrence_id": "P01-C017",
+      "callout_type": "part",
+      "mpn": "059206",
+      "printed_label": "059206",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 161,
+        "y": 722,
+        "width": 73,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.1111878453038674,
+        "y": 0.6648250460405156,
+        "width": 0.05041436464088398,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 161,
+          "y": 722,
+          "width": 73,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.1111878453038674,
+          "y": 0.6648250460405156,
+          "width": 0.05041436464088398,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 239.61931818,
+          "y": 734.28409091
+        },
+        {
+          "x": 258.13068182,
+          "y": 734.28409091
+        },
+        {
+          "x": 317.77840909,
+          "y": 835.06818182
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.16548295,
+          "y": 0.67613636
+        },
+        {
+          "x": 0.17826705,
+          "y": 0.67613636
+        },
+        {
+          "x": 0.21946023,
+          "y": 0.76893939
+        }
+      ],
+      "target_anchor_px": {
+        "x": 317.77840909,
+        "y": 835.06818182
+      },
+      "target_anchor": {
+        "x": 0.21946023,
+        "y": 0.76893939
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C018",
+      "occurrence_id": "P01-C018",
+      "callout_type": "part",
+      "mpn": "059201",
+      "printed_label": "059201",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 159,
+        "y": 754,
+        "width": 72,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.10980662983425414,
+        "y": 0.6942909760589319,
+        "width": 0.049723756906077346,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 159,
+          "y": 754,
+          "width": 72,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.10980662983425414,
+          "y": 0.6942909760589319,
+          "width": 0.049723756906077346,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 237.5625,
+          "y": 766.16477273
+        },
+        {
+          "x": 256.07386364,
+          "y": 766.16477273
+        },
+        {
+          "x": 346.57386364,
+          "y": 834.03977273
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.1640625,
+          "y": 0.70549242
+        },
+        {
+          "x": 0.17684659,
+          "y": 0.70549242
+        },
+        {
+          "x": 0.23934659,
+          "y": 0.76799242
+        }
+      ],
+      "target_anchor_px": {
+        "x": 346.57386364,
+        "y": 834.03977273
+      },
+      "target_anchor": {
+        "x": 0.23934659,
+        "y": 0.76799242
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C019",
+      "occurrence_id": "P01-C019",
+      "callout_type": "part",
+      "mpn": "050204",
+      "printed_label": "050204",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 154,
+        "y": 785,
+        "width": 77,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.106353591160221,
+        "y": 0.7228360957642725,
+        "width": 0.0531767955801105,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 154,
+          "y": 785,
+          "width": 77,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.106353591160221,
+          "y": 0.7228360957642725,
+          "width": 0.0531767955801105,
+          "height": 0.019337016574585635
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 236.53409091,
+          "y": 797.01704545
+        },
+        {
+          "x": 252.98863636,
+          "y": 797.01704545
+        },
+        {
+          "x": 291.03977273,
+          "y": 845.35227273
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.16335227,
+          "y": 0.73390152
+        },
+        {
+          "x": 0.17471591,
+          "y": 0.73390152
+        },
+        {
+          "x": 0.20099432,
+          "y": 0.77840909
+        }
+      ],
+      "target_anchor_px": {
+        "x": 291.03977273,
+        "y": 845.35227273
+      },
+      "target_anchor": {
+        "x": 0.20099432,
+        "y": 0.77840909
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C020",
+      "occurrence_id": "P01-C020",
+      "callout_type": "part",
+      "mpn": "050205",
+      "printed_label": "050205\n\u00d7 2",
+      "quantity_text": "\u00d7 2",
+      "label_bounds_px": {
+        "x": 56,
+        "y": 859,
+        "width": 76,
+        "height": 42
+      },
+      "label_bounds": {
+        "x": 0.03867403314917127,
+        "y": 0.7909760589318601,
+        "width": 0.052486187845303865,
+        "height": 0.03867403314917127
+      },
+      "hit_regions_px": [
+        {
+          "x": 56,
+          "y": 859,
+          "width": 76,
+          "height": 20
+        },
+        {
+          "x": 83,
+          "y": 883,
+          "width": 31,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.03867403314917127,
+          "y": 0.7909760589318601,
+          "width": 0.052486187845303865,
+          "height": 0.01841620626151013
+        },
+        {
+          "x": 0.057320441988950276,
+          "y": 0.8130755064456722,
+          "width": 0.021408839779005526,
+          "height": 0.016574585635359115
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 137.80681818,
+          "y": 873.11931818
+        },
+        {
+          "x": 163.51704545,
+          "y": 873.11931818
+        },
+        {
+          "x": 190.25568182,
+          "y": 899.85795455
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.09517045,
+          "y": 0.80397727
+        },
+        {
+          "x": 0.11292614,
+          "y": 0.80397727
+        },
+        {
+          "x": 0.13139205,
+          "y": 0.82859848
+        }
+      ],
+      "target_anchor_px": {
+        "x": 190.25568182,
+        "y": 899.85795455
+      },
+      "target_anchor": {
+        "x": 0.13139205,
+        "y": 0.82859848
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C021",
+      "occurrence_id": "P01-C021",
+      "callout_type": "part",
+      "mpn": "050203",
+      "printed_label": "050203",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 279,
+        "y": 1002,
+        "width": 77,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.19267955801104972,
+        "y": 0.9226519337016574,
+        "width": 0.0531767955801105,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 279,
+          "y": 1002,
+          "width": 77,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.19267955801104972,
+          "y": 0.9226519337016574,
+          "width": 0.0531767955801105,
+          "height": 0.019337016574585635
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 275.61363636,
+          "y": 997.55681818
+        },
+        {
+          "x": 262.24431818,
+          "y": 924.53977273
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.19034091,
+          "y": 0.91856061
+        },
+        {
+          "x": 0.18110795,
+          "y": 0.85132576
+        }
+      ],
+      "target_anchor_px": {
+        "x": 262.24431818,
+        "y": 924.53977273
+      },
+      "target_anchor": {
+        "x": 0.18110795,
+        "y": 0.85132576
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C022",
+      "occurrence_id": "P01-C022",
+      "callout_type": "part",
+      "mpn": "052401B",
+      "printed_label": "052401B",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 32,
+        "y": 1034,
+        "width": 92,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.022099447513812154,
+        "y": 0.9521178637200737,
+        "width": 0.06353591160220995,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 32,
+          "y": 1034,
+          "width": 92,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.022099447513812154,
+          "y": 0.9521178637200737,
+          "width": 0.06353591160220995,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 85.35795455,
+          "y": 1029.4375
+        },
+        {
+          "x": 102.84090909,
+          "y": 1004.75568182
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.05894886,
+          "y": 0.94791667
+        },
+        {
+          "x": 0.07102273,
+          "y": 0.92518939
+        }
+      ],
+      "target_anchor_px": {
+        "x": 102.84090909,
+        "y": 1004.75568182
+      },
+      "target_anchor": {
+        "x": 0.07102273,
+        "y": 0.92518939
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C023",
+      "occurrence_id": "P01-C023",
+      "callout_type": "assembly_note",
+      "mpn": "050422",
+      "printed_label": "050422 Rubber\nPad, 1/8\"\n(Repair Only)",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 436,
+        "y": 971,
+        "width": 150,
+        "height": 65
+      },
+      "label_bounds": {
+        "x": 0.3011049723756906,
+        "y": 0.8941068139963168,
+        "width": 0.10359116022099447,
+        "height": 0.05985267034990792
+      },
+      "hit_regions_px": [
+        {
+          "x": 436,
+          "y": 971,
+          "width": 150,
+          "height": 20
+        },
+        {
+          "x": 437,
+          "y": 992,
+          "width": 93,
+          "height": 21
+        },
+        {
+          "x": 436,
+          "y": 1012,
+          "width": 131,
+          "height": 24
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.3011049723756906,
+          "y": 0.8941068139963168,
+          "width": 0.10359116022099447,
+          "height": 0.01841620626151013
+        },
+        {
+          "x": 0.30179558011049723,
+          "y": 0.9134438305709024,
+          "width": 0.06422651933701658,
+          "height": 0.019337016574585635
+        },
+        {
+          "x": 0.3011049723756906,
+          "y": 0.9318600368324125,
+          "width": 0.09046961325966851,
+          "height": 0.022099447513812154
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 429.875,
+          "y": 986.24431818
+        },
+        {
+          "x": 407.25,
+          "y": 986.24431818
+        },
+        {
+          "x": 384.625,
+          "y": 922.48295455
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.296875,
+          "y": 0.90814394
+        },
+        {
+          "x": 0.28125,
+          "y": 0.90814394
+        },
+        {
+          "x": 0.265625,
+          "y": 0.84943182
+        }
+      ],
+      "target_anchor_px": {
+        "x": 384.625,
+        "y": 922.48295455
+      },
+      "target_anchor": {
+        "x": 0.265625,
+        "y": 0.84943182
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C024",
+      "occurrence_id": "P01-C024",
+      "callout_type": "part",
+      "mpn": "052403",
+      "printed_label": "052403",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 502,
+        "y": 914,
+        "width": 75,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.34668508287292815,
+        "y": 0.8416206261510129,
+        "width": 0.05179558011049724,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 502,
+          "y": 914,
+          "width": 75,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.34668508287292815,
+          "y": 0.8416206261510129,
+          "width": 0.05179558011049724,
+          "height": 0.019337016574585635
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 496.72159091,
+          "y": 926.59659091
+        },
+        {
+          "x": 467.92613636,
+          "y": 926.59659091
+        },
+        {
+          "x": 394.90909091,
+          "y": 869.00568182
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.34303977,
+          "y": 0.8532197
+        },
+        {
+          "x": 0.32315341,
+          "y": 0.8532197
+        },
+        {
+          "x": 0.27272727,
+          "y": 0.80018939
+        }
+      ],
+      "target_anchor_px": {
+        "x": 394.90909091,
+        "y": 869.00568182
+      },
+      "target_anchor": {
+        "x": 0.27272727,
+        "y": 0.80018939
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C025",
+      "occurrence_id": "P01-C025",
+      "callout_type": "part",
+      "mpn": "059238",
+      "printed_label": "059238\n\u00d7 2",
+      "quantity_text": "\u00d7 2",
+      "label_bounds_px": {
+        "x": 530,
+        "y": 860,
+        "width": 75,
+        "height": 41
+      },
+      "label_bounds": {
+        "x": 0.3660220994475138,
+        "y": 0.7918968692449355,
+        "width": 0.05179558011049724,
+        "height": 0.037753222836095765
+      },
+      "hit_regions_px": [
+        {
+          "x": 530,
+          "y": 860,
+          "width": 75,
+          "height": 21
+        },
+        {
+          "x": 549,
+          "y": 882,
+          "width": 30,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.3660220994475138,
+          "y": 0.7918968692449355,
+          "width": 0.05179558011049724,
+          "height": 0.019337016574585635
+        },
+        {
+          "x": 0.3791436464088398,
+          "y": 0.8121546961325967,
+          "width": 0.020718232044198894,
+          "height": 0.017495395948434623
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 524.48863636,
+          "y": 876.20454545
+        },
+        {
+          "x": 495.69318182,
+          "y": 876.20454545
+        },
+        {
+          "x": 453.52840909,
+          "y": 846.38068182
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.36221591,
+          "y": 0.80681818
+        },
+        {
+          "x": 0.34232955,
+          "y": 0.80681818
+        },
+        {
+          "x": 0.31321023,
+          "y": 0.77935606
+        }
+      ],
+      "target_anchor_px": {
+        "x": 453.52840909,
+        "y": 846.38068182
+      },
+      "target_anchor": {
+        "x": 0.31321023,
+        "y": 0.77935606
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C026",
+      "occurrence_id": "P01-C026",
+      "callout_type": "part",
+      "mpn": "054028",
+      "printed_label": "054028\n\u00d7 8",
+      "quantity_text": "\u00d7 8",
+      "label_bounds_px": {
+        "x": 635,
+        "y": 779,
+        "width": 77,
+        "height": 45
+      },
+      "label_bounds": {
+        "x": 0.43853591160220995,
+        "y": 0.7173112338858195,
+        "width": 0.0531767955801105,
+        "height": 0.04143646408839779
+      },
+      "hit_regions_px": [
+        {
+          "x": 635,
+          "y": 779,
+          "width": 77,
+          "height": 21
+        },
+        {
+          "x": 652,
+          "y": 804,
+          "width": 32,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.43853591160220995,
+          "y": 0.7173112338858195,
+          "width": 0.0531767955801105,
+          "height": 0.019337016574585635
+        },
+        {
+          "x": 0.45027624309392267,
+          "y": 0.7403314917127072,
+          "width": 0.022099447513812154,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 629.38636364,
+          "y": 791.875
+        },
+        {
+          "x": 611.90340909,
+          "y": 791.875
+        },
+        {
+          "x": 544.02840909,
+          "y": 831.98295455
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.43465909,
+          "y": 0.72916667
+        },
+        {
+          "x": 0.42258523,
+          "y": 0.72916667
+        },
+        {
+          "x": 0.37571023,
+          "y": 0.76609848
+        }
+      ],
+      "target_anchor_px": {
+        "x": 544.02840909,
+        "y": 831.98295455
+      },
+      "target_anchor": {
+        "x": 0.37571023,
+        "y": 0.76609848
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C027",
+      "occurrence_id": "P01-C027",
+      "callout_type": "part",
+      "mpn": "059233",
+      "printed_label": "059233\n\u00d7 2",
+      "quantity_text": "\u00d7 2",
+      "label_bounds_px": {
+        "x": 697,
+        "y": 724,
+        "width": 75,
+        "height": 43
+      },
+      "label_bounds": {
+        "x": 0.481353591160221,
+        "y": 0.6666666666666666,
+        "width": 0.05179558011049724,
+        "height": 0.03959484346224678
+      },
+      "hit_regions_px": [
+        {
+          "x": 697,
+          "y": 724,
+          "width": 75,
+          "height": 21
+        },
+        {
+          "x": 718,
+          "y": 747,
+          "width": 33,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.481353591160221,
+          "y": 0.6666666666666666,
+          "width": 0.05179558011049724,
+          "height": 0.019337016574585635
+        },
+        {
+          "x": 0.4958563535911602,
+          "y": 0.6878453038674033,
+          "width": 0.022790055248618785,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 692.11931818,
+          "y": 741.48295455
+        },
+        {
+          "x": 657.15340909,
+          "y": 741.48295455
+        },
+        {
+          "x": 611.90340909,
+          "y": 721.94318182
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.47798295,
+          "y": 0.68276515
+        },
+        {
+          "x": 0.45383523,
+          "y": 0.68276515
+        },
+        {
+          "x": 0.42258523,
+          "y": 0.66477273
+        }
+      ],
+      "target_anchor_px": {
+        "x": 611.90340909,
+        "y": 721.94318182
+      },
+      "target_anchor": {
+        "x": 0.42258523,
+        "y": 0.66477273
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C028",
+      "occurrence_id": "P01-C028",
+      "callout_type": "part",
+      "mpn": "051252",
+      "printed_label": "051252",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 744,
+        "y": 390,
+        "width": 71,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.5138121546961326,
+        "y": 0.35911602209944754,
+        "width": 0.04903314917127072,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 744,
+          "y": 390,
+          "width": 71,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5138121546961326,
+          "y": 0.35911602209944754,
+          "width": 0.04903314917127072,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 791.875,
+          "y": 412.39204545
+        },
+        {
+          "x": 829.92613636,
+          "y": 482.32386364
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.546875,
+          "y": 0.37973485
+        },
+        {
+          "x": 0.57315341,
+          "y": 0.44412879
+        }
+      ],
+      "target_anchor_px": {
+        "x": 829.92613636,
+        "y": 482.32386364
+      },
+      "target_anchor": {
+        "x": 0.57315341,
+        "y": 0.44412879
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C029",
+      "occurrence_id": "P01-C029",
+      "callout_type": "part",
+      "mpn": "051415",
+      "printed_label": "051415",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 810,
+        "y": 331,
+        "width": 71,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.5593922651933702,
+        "y": 0.30478821362799263,
+        "width": 0.04903314917127072,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 810,
+          "y": 331,
+          "width": 71,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5593922651933702,
+          "y": 0.30478821362799263,
+          "width": 0.04903314917127072,
+          "height": 0.019337016574585635
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 864.89204545,
+          "y": 355.82954545
+        },
+        {
+          "x": 903.97159091,
+          "y": 475.125
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.59730114,
+          "y": 0.32765152
+        },
+        {
+          "x": 0.62428977,
+          "y": 0.4375
+        }
+      ],
+      "target_anchor_px": {
+        "x": 903.97159091,
+        "y": 475.125
+      },
+      "target_anchor": {
+        "x": 0.62428977,
+        "y": 0.4375
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C030",
+      "occurrence_id": "P01-C030",
+      "callout_type": "part",
+      "mpn": "050249",
+      "printed_label": "050249",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 906,
+        "y": 411,
+        "width": 71,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.6256906077348067,
+        "y": 0.3784530386740331,
+        "width": 0.04903314917127072,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 906,
+          "y": 411,
+          "width": 71,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.6256906077348067,
+          "y": 0.3784530386740331,
+          "width": 0.04903314917127072,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 981.10227273,
+          "y": 422.67613636
+        },
+        {
+          "x": 1002.69886364,
+          "y": 437.07386364
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.67755682,
+          "y": 0.38920455
+        },
+        {
+          "x": 0.69247159,
+          "y": 0.40246212
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1002.69886364,
+        "y": 437.07386364
+      },
+      "target_anchor": {
+        "x": 0.69247159,
+        "y": 0.40246212
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C031",
+      "occurrence_id": "P01-C031",
+      "callout_type": "part",
+      "mpn": "059331",
+      "printed_label": "059331\n\u00d7 2",
+      "quantity_text": "\u00d7 2",
+      "label_bounds_px": {
+        "x": 926,
+        "y": 366,
+        "width": 68,
+        "height": 39
+      },
+      "label_bounds": {
+        "x": 0.6395027624309392,
+        "y": 0.3370165745856354,
+        "width": 0.04696132596685083,
+        "height": 0.03591160220994475
+      },
+      "hit_regions_px": [
+        {
+          "x": 926,
+          "y": 366,
+          "width": 68,
+          "height": 19
+        },
+        {
+          "x": 943,
+          "y": 387,
+          "width": 29,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.6395027624309392,
+          "y": 0.3370165745856354,
+          "width": 0.04696132596685083,
+          "height": 0.017495395948434623
+        },
+        {
+          "x": 0.6512430939226519,
+          "y": 0.356353591160221,
+          "width": 0.020027624309392266,
+          "height": 0.016574585635359115
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1000.64204545,
+          "y": 378.45454545
+        },
+        {
+          "x": 1036.63636364,
+          "y": 413.42045455
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.69105114,
+          "y": 0.34848485
+        },
+        {
+          "x": 0.71590909,
+          "y": 0.38068182
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1036.63636364,
+        "y": 413.42045455
+      },
+      "target_anchor": {
+        "x": 0.71590909,
+        "y": 0.38068182
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C032",
+      "occurrence_id": "P01-C032",
+      "callout_type": "part",
+      "mpn": "059229",
+      "printed_label": "059229",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 968,
+        "y": 330,
+        "width": 70,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.6685082872928176,
+        "y": 0.30386740331491713,
+        "width": 0.04834254143646409,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 968,
+          "y": 330,
+          "width": 70,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.6685082872928176,
+          "y": 0.30386740331491713,
+          "width": 0.04834254143646409,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1045.89204545,
+          "y": 343.48863636
+        },
+        {
+          "x": 1067.48863636,
+          "y": 372.28409091
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.72230114,
+          "y": 0.31628788
+        },
+        {
+          "x": 0.73721591,
+          "y": 0.34280303
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1067.48863636,
+        "y": 372.28409091
+      },
+      "target_anchor": {
+        "x": 0.73721591,
+        "y": 0.34280303
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C033",
+      "occurrence_id": "P01-C033",
+      "callout_type": "part",
+      "mpn": "059230",
+      "printed_label": "059230",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 984,
+        "y": 301,
+        "width": 70,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.6795580110497238,
+        "y": 0.27716390423572745,
+        "width": 0.04834254143646409,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 984,
+          "y": 301,
+          "width": 70,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.6795580110497238,
+          "y": 0.27716390423572745,
+          "width": 0.04834254143646409,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1061.31818182,
+          "y": 313.66477273
+        },
+        {
+          "x": 1069.54545455,
+          "y": 313.66477273
+        },
+        {
+          "x": 1098.34090909,
+          "y": 355.82954545
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.73295455,
+          "y": 0.28882576
+        },
+        {
+          "x": 0.73863636,
+          "y": 0.28882576
+        },
+        {
+          "x": 0.75852273,
+          "y": 0.32765152
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1098.34090909,
+        "y": 355.82954545
+      },
+      "target_anchor": {
+        "x": 0.75852273,
+        "y": 0.32765152
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C034",
+      "occurrence_id": "P01-C034",
+      "callout_type": "part",
+      "mpn": "059226",
+      "printed_label": "059226",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 995,
+        "y": 272,
+        "width": 69,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.6871546961325967,
+        "y": 0.2504604051565378,
+        "width": 0.04765193370165746,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 995,
+          "y": 272,
+          "width": 69,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.6871546961325967,
+          "y": 0.2504604051565378,
+          "width": 0.04765193370165746,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1071.60227273,
+          "y": 283.84090909
+        },
+        {
+          "x": 1083.94318182,
+          "y": 283.84090909
+        },
+        {
+          "x": 1113.76704545,
+          "y": 355.82954545
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.74005682,
+          "y": 0.26136364
+        },
+        {
+          "x": 0.74857955,
+          "y": 0.26136364
+        },
+        {
+          "x": 0.76917614,
+          "y": 0.32765152
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1113.76704545,
+        "y": 355.82954545
+      },
+      "target_anchor": {
+        "x": 0.76917614,
+        "y": 0.32765152
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C035",
+      "occurrence_id": "P01-C035",
+      "callout_type": "part",
+      "mpn": "059226",
+      "printed_label": "059226",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1012,
+        "y": 243,
+        "width": 70,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.6988950276243094,
+        "y": 0.22375690607734808,
+        "width": 0.04834254143646409,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 1012,
+          "y": 243,
+          "width": 70,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.6988950276243094,
+          "y": 0.22375690607734808,
+          "width": 0.04834254143646409,
+          "height": 0.017495395948434623
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1090.11363636,
+          "y": 256.07386364
+        },
+        {
+          "x": 1097.3125,
+          "y": 256.07386364
+        },
+        {
+          "x": 1167.24431818,
+          "y": 358.91477273
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.75284091,
+          "y": 0.23579545
+        },
+        {
+          "x": 0.7578125,
+          "y": 0.23579545
+        },
+        {
+          "x": 0.80610795,
+          "y": 0.33049242
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1167.24431818,
+        "y": 358.91477273
+      },
+      "target_anchor": {
+        "x": 0.80610795,
+        "y": 0.33049242
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C036",
+      "occurrence_id": "P01-C036",
+      "callout_type": "part",
+      "mpn": "059225",
+      "printed_label": "059225",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1044,
+        "y": 205,
+        "width": 70,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.7209944751381215,
+        "y": 0.1887661141804788,
+        "width": 0.04834254143646409,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 1044,
+          "y": 205,
+          "width": 70,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7209944751381215,
+          "y": 0.1887661141804788,
+          "width": 0.04834254143646409,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1100.39772727,
+          "y": 228.30681818
+        },
+        {
+          "x": 1120.96590909,
+          "y": 280.75568182
+        },
+        {
+          "x": 1161.07386364,
+          "y": 329.09090909
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.75994318,
+          "y": 0.21022727
+        },
+        {
+          "x": 0.77414773,
+          "y": 0.25852273
+        },
+        {
+          "x": 0.80184659,
+          "y": 0.3030303
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1161.07386364,
+        "y": 329.09090909
+      },
+      "target_anchor": {
+        "x": 0.80184659,
+        "y": 0.3030303
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C037",
+      "occurrence_id": "P01-C037",
+      "callout_type": "part",
+      "mpn": "059143",
+      "printed_label": "059143",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1086,
+        "y": 173,
+        "width": 72,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.75,
+        "y": 0.15930018416206262,
+        "width": 0.049723756906077346,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 1086,
+          "y": 173,
+          "width": 72,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.75,
+          "y": 0.15930018416206262,
+          "width": 0.049723756906077346,
+          "height": 0.019337016574585635
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1163.13068182,
+          "y": 187.17045455
+        },
+        {
+          "x": 1176.5,
+          "y": 187.17045455
+        },
+        {
+          "x": 1217.63636364,
+          "y": 262.24431818
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.80326705,
+          "y": 0.17234848
+        },
+        {
+          "x": 0.8125,
+          "y": 0.17234848
+        },
+        {
+          "x": 0.84090909,
+          "y": 0.24147727
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1217.63636364,
+        "y": 262.24431818
+      },
+      "target_anchor": {
+        "x": 0.84090909,
+        "y": 0.24147727
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C038",
+      "occurrence_id": "P01-C038",
+      "callout_type": "part",
+      "mpn": "051251",
+      "printed_label": "051251",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1107,
+        "y": 136,
+        "width": 67,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.7645027624309392,
+        "y": 0.1252302025782689,
+        "width": 0.0462707182320442,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 1107,
+          "y": 136,
+          "width": 67,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7645027624309392,
+          "y": 0.1252302025782689,
+          "width": 0.0462707182320442,
+          "height": 0.017495395948434623
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1181.64204545,
+          "y": 150.14772727
+        },
+        {
+          "x": 1195.01136364,
+          "y": 150.14772727
+        },
+        {
+          "x": 1222.77840909,
+          "y": 241.67613636
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.81605114,
+          "y": 0.13825758
+        },
+        {
+          "x": 0.82528409,
+          "y": 0.13825758
+        },
+        {
+          "x": 0.84446023,
+          "y": 0.22253788
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1222.77840909,
+        "y": 241.67613636
+      },
+      "target_anchor": {
+        "x": 0.84446023,
+        "y": 0.22253788
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C039",
+      "occurrence_id": "P01-C039",
+      "callout_type": "part",
+      "mpn": "059015",
+      "printed_label": "059015",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1284,
+        "y": 106,
+        "width": 71,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.8867403314917127,
+        "y": 0.09760589318600368,
+        "width": 0.04903314917127072,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 1284,
+          "y": 106,
+          "width": 71,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.8867403314917127,
+          "y": 0.09760589318600368,
+          "width": 0.04903314917127072,
+          "height": 0.019337016574585635
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1278.3125,
+          "y": 118.26704545
+        },
+        {
+          "x": 1258.77272727,
+          "y": 118.26704545
+        },
+        {
+          "x": 1232.03409091,
+          "y": 212.88068182
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.8828125,
+          "y": 0.10890152
+        },
+        {
+          "x": 0.86931818,
+          "y": 0.10890152
+        },
+        {
+          "x": 0.85085227,
+          "y": 0.19602273
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1232.03409091,
+        "y": 212.88068182
+      },
+      "target_anchor": {
+        "x": 0.85085227,
+        "y": 0.19602273
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C040",
+      "occurrence_id": "P01-C040",
+      "callout_type": "part",
+      "mpn": "059164",
+      "printed_label": "059164",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1286,
+        "y": 143,
+        "width": 72,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.888121546961326,
+        "y": 0.13167587476979742,
+        "width": 0.049723756906077346,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 1286,
+          "y": 143,
+          "width": 72,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.888121546961326,
+          "y": 0.13167587476979742,
+          "width": 0.049723756906077346,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1280.36931818,
+          "y": 156.31818182
+        },
+        {
+          "x": 1269.05681818,
+          "y": 156.31818182
+        },
+        {
+          "x": 1241.28977273,
+          "y": 242.70454545
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.88423295,
+          "y": 0.14393939
+        },
+        {
+          "x": 0.87642045,
+          "y": 0.14393939
+        },
+        {
+          "x": 0.85724432,
+          "y": 0.22348485
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1241.28977273,
+        "y": 242.70454545
+      },
+      "target_anchor": {
+        "x": 0.85724432,
+        "y": 0.22348485
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C041",
+      "occurrence_id": "P01-C041",
+      "callout_type": "part",
+      "mpn": "050145",
+      "printed_label": "050145",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1296,
+        "y": 173,
+        "width": 73,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.8950276243093923,
+        "y": 0.15930018416206262,
+        "width": 0.05041436464088398,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 1296,
+          "y": 173,
+          "width": 73,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.8950276243093923,
+          "y": 0.15930018416206262,
+          "width": 0.05041436464088398,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1290.65340909,
+          "y": 185.11363636
+        },
+        {
+          "x": 1280.36931818,
+          "y": 185.11363636
+        },
+        {
+          "x": 1270.08522727,
+          "y": 271.5
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.89133523,
+          "y": 0.17045455
+        },
+        {
+          "x": 0.88423295,
+          "y": 0.17045455
+        },
+        {
+          "x": 0.87713068,
+          "y": 0.25
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1270.08522727,
+        "y": 271.5
+      },
+      "target_anchor": {
+        "x": 0.87713068,
+        "y": 0.25
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C042",
+      "occurrence_id": "P01-C042",
+      "callout_type": "part",
+      "mpn": "056100F",
+      "printed_label": "056100F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1365,
+        "y": 300,
+        "width": 78,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.9426795580110497,
+        "y": 0.27624309392265195,
+        "width": 0.05386740331491713,
+        "height": 0.017495395948434623
+      },
+      "hit_regions_px": [
+        {
+          "x": 1365,
+          "y": 300,
+          "width": 78,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.9426795580110497,
+          "y": 0.27624309392265195,
+          "width": 0.05386740331491713,
+          "height": 0.017495395948434623
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1382.18181818,
+          "y": 295.15340909
+        },
+        {
+          "x": 1361.61363636,
+          "y": 273.55681818
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.95454545,
+          "y": 0.2717803
+        },
+        {
+          "x": 0.94034091,
+          "y": 0.25189394
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1361.61363636,
+        "y": 273.55681818
+      },
+      "target_anchor": {
+        "x": 0.94034091,
+        "y": 0.25189394
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C043",
+      "occurrence_id": "P01-C043",
+      "callout_type": "part",
+      "mpn": "054219",
+      "printed_label": "054219",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1359,
+        "y": 362,
+        "width": 72,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.93853591160221,
+        "y": 0.3333333333333333,
+        "width": 0.049723756906077346,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 1359,
+          "y": 362,
+          "width": 72,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.93853591160221,
+          "y": 0.3333333333333333,
+          "width": 0.049723756906077346,
+          "height": 0.019337016574585635
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1354.41477273,
+          "y": 375.36931818
+        },
+        {
+          "x": 1336.93181818,
+          "y": 375.36931818
+        },
+        {
+          "x": 1302.99431818,
+          "y": 349.65909091
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.93536932,
+          "y": 0.34564394
+        },
+        {
+          "x": 0.92329545,
+          "y": 0.34564394
+        },
+        {
+          "x": 0.89985795,
+          "y": 0.3219697
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1302.99431818,
+        "y": 349.65909091
+      },
+      "target_anchor": {
+        "x": 0.89985795,
+        "y": 0.3219697
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C044",
+      "occurrence_id": "P01-C044",
+      "callout_type": "part",
+      "mpn": "051248",
+      "printed_label": "051248",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1329,
+        "y": 395,
+        "width": 71,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.9178176795580111,
+        "y": 0.36372007366482506,
+        "width": 0.04903314917127072,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 1329,
+          "y": 395,
+          "width": 71,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.9178176795580111,
+          "y": 0.36372007366482506,
+          "width": 0.04903314917127072,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1323.5625,
+          "y": 407.25
+        },
+        {
+          "x": 1307.10795455,
+          "y": 407.25
+        },
+        {
+          "x": 1245.40340909,
+          "y": 344.51704545
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.9140625,
+          "y": 0.375
+        },
+        {
+          "x": 0.90269886,
+          "y": 0.375
+        },
+        {
+          "x": 0.86008523,
+          "y": 0.31723485
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1245.40340909,
+        "y": 344.51704545
+      },
+      "target_anchor": {
+        "x": 0.86008523,
+        "y": 0.31723485
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C045",
+      "occurrence_id": "P01-C045",
+      "callout_type": "part",
+      "mpn": "051250",
+      "printed_label": "051250",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1310,
+        "y": 427,
+        "width": 73,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.9046961325966851,
+        "y": 0.39318600368324125,
+        "width": 0.05041436464088398,
+        "height": 0.019337016574585635
+      },
+      "hit_regions_px": [
+        {
+          "x": 1310,
+          "y": 427,
+          "width": 73,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.9046961325966851,
+          "y": 0.39318600368324125,
+          "width": 0.05041436464088398,
+          "height": 0.019337016574585635
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1304.02272727,
+          "y": 441.1875
+        },
+        {
+          "x": 1285.51136364,
+          "y": 441.1875
+        },
+        {
+          "x": 1241.28977273,
+          "y": 380.51136364
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.90056818,
+          "y": 0.40625
+        },
+        {
+          "x": 0.88778409,
+          "y": 0.40625
+        },
+        {
+          "x": 0.85724432,
+          "y": 0.35037879
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1241.28977273,
+        "y": 380.51136364
+      },
+      "target_anchor": {
+        "x": 0.85724432,
+        "y": 0.35037879
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C046",
+      "occurrence_id": "P01-C046",
+      "callout_type": "part",
+      "mpn": "059330",
+      "printed_label": "059330\n\u00d7 2",
+      "quantity_text": "\u00d7 2",
+      "label_bounds_px": {
+        "x": 1241,
+        "y": 454,
+        "width": 72,
+        "height": 39
+      },
+      "label_bounds": {
+        "x": 0.8570441988950276,
+        "y": 0.4180478821362799,
+        "width": 0.049723756906077346,
+        "height": 0.03591160220994475
+      },
+      "hit_regions_px": [
+        {
+          "x": 1241,
+          "y": 454,
+          "width": 72,
+          "height": 22
+        },
+        {
+          "x": 1261,
+          "y": 477,
+          "width": 30,
+          "height": 16
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.8570441988950276,
+          "y": 0.4180478821362799,
+          "width": 0.049723756906077346,
+          "height": 0.020257826887661142
+        },
+        {
+          "x": 0.8708563535911602,
+          "y": 0.43922651933701656,
+          "width": 0.020718232044198894,
+          "height": 0.014732965009208104
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1233.0625,
+          "y": 467.92613636
+        },
+        {
+          "x": 1180.61363636,
+          "y": 467.92613636
+        },
+        {
+          "x": 1151.81818182,
+          "y": 445.30113636
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.8515625,
+          "y": 0.43087121
+        },
+        {
+          "x": 0.81534091,
+          "y": 0.43087121
+        },
+        {
+          "x": 0.79545455,
+          "y": 0.41003788
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1151.81818182,
+        "y": 445.30113636
+      },
+      "target_anchor": {
+        "x": 0.79545455,
+        "y": 0.41003788
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C047",
+      "occurrence_id": "P01-C047",
+      "callout_type": "part",
+      "mpn": "052221",
+      "printed_label": "052221\n\u00d7 2",
+      "quantity_text": "\u00d7 2",
+      "label_bounds_px": {
+        "x": 1212,
+        "y": 502,
+        "width": 73,
+        "height": 41
+      },
+      "label_bounds": {
+        "x": 0.8370165745856354,
+        "y": 0.4622467771639042,
+        "width": 0.05041436464088398,
+        "height": 0.037753222836095765
+      },
+      "hit_regions_px": [
+        {
+          "x": 1212,
+          "y": 502,
+          "width": 73,
+          "height": 21
+        },
+        {
+          "x": 1232,
+          "y": 526,
+          "width": 31,
+          "height": 17
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.8370165745856354,
+          "y": 0.4622467771639042,
+          "width": 0.05041436464088398,
+          "height": 0.019337016574585635
+        },
+        {
+          "x": 0.850828729281768,
+          "y": 0.4843462246777164,
+          "width": 0.021408839779005526,
+          "height": 0.01565377532228361
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1205.29545455,
+          "y": 515.23295455
+        },
+        {
+          "x": 1143.59090909,
+          "y": 515.23295455
+        },
+        {
+          "x": 1100.39772727,
+          "y": 482.32386364
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.83238636,
+          "y": 0.47443182
+        },
+        {
+          "x": 0.78977273,
+          "y": 0.47443182
+        },
+        {
+          "x": 0.75994318,
+          "y": 0.44412879
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1100.39772727,
+        "y": 482.32386364
+      },
+      "target_anchor": {
+        "x": 0.75994318,
+        "y": 0.44412879
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C048",
+      "occurrence_id": "P01-C048",
+      "callout_type": "part",
+      "mpn": "059057",
+      "printed_label": "059057",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 1160,
+        "y": 554,
+        "width": 73,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.8011049723756906,
+        "y": 0.5101289134438306,
+        "width": 0.05041436464088398,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 1160,
+          "y": 554,
+          "width": 73,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.8011049723756906,
+          "y": 0.5101289134438306,
+          "width": 0.05041436464088398,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1152.84659091,
+          "y": 565.625
+        },
+        {
+          "x": 1092.17045455,
+          "y": 565.625
+        },
+        {
+          "x": 1053.09090909,
+          "y": 550.19886364
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.79616477,
+          "y": 0.52083333
+        },
+        {
+          "x": 0.75426136,
+          "y": 0.52083333
+        },
+        {
+          "x": 0.72727273,
+          "y": 0.50662879
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1053.09090909,
+        "y": 550.19886364
+      },
+      "target_anchor": {
+        "x": 0.72727273,
+        "y": 0.50662879
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C049",
+      "occurrence_id": "P01-C049",
+      "callout_type": "part",
+      "mpn": "052214",
+      "printed_label": "052214\n\u00d7 4",
+      "quantity_text": "\u00d7 4",
+      "label_bounds_px": {
+        "x": 1134,
+        "y": 613,
+        "width": 76,
+        "height": 42
+      },
+      "label_bounds": {
+        "x": 0.7831491712707183,
+        "y": 0.5644567219152854,
+        "width": 0.052486187845303865,
+        "height": 0.03867403314917127
+      },
+      "hit_regions_px": [
+        {
+          "x": 1134,
+          "y": 613,
+          "width": 76,
+          "height": 20
+        },
+        {
+          "x": 1159,
+          "y": 637,
+          "width": 32,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7831491712707183,
+          "y": 0.5644567219152854,
+          "width": 0.052486187845303865,
+          "height": 0.01841620626151013
+        },
+        {
+          "x": 0.800414364640884,
+          "y": 0.5865561694290976,
+          "width": 0.022099447513812154,
+          "height": 0.016574585635359115
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 1128.16477273,
+          "y": 627.32954545
+        },
+        {
+          "x": 1093.19886364,
+          "y": 627.32954545
+        },
+        {
+          "x": 1043.83522727,
+          "y": 560.48295455
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.77911932,
+          "y": 0.57765152
+        },
+        {
+          "x": 0.75497159,
+          "y": 0.57765152
+        },
+        {
+          "x": 0.72088068,
+          "y": 0.51609848
+        }
+      ],
+      "target_anchor_px": {
+        "x": 1043.83522727,
+        "y": 560.48295455
+      },
+      "target_anchor": {
+        "x": 0.72088068,
+        "y": 0.51609848
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C050",
+      "occurrence_id": "P01-C050",
+      "callout_type": "part",
+      "mpn": "059436",
+      "printed_label": "059436 \u00d7 2",
+      "quantity_text": "\u00d7 2",
+      "label_bounds_px": {
+        "x": 981,
+        "y": 651,
+        "width": 108,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.6774861878453039,
+        "y": 0.5994475138121547,
+        "width": 0.07458563535911603,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 981,
+          "y": 651,
+          "width": 108,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.6774861878453039,
+          "y": 0.5994475138121547,
+          "width": 0.07458563535911603,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 974.93181818,
+          "y": 662.29545455
+        },
+        {
+          "x": 961.5625,
+          "y": 662.29545455
+        },
+        {
+          "x": 934.82386364,
+          "y": 631.44318182
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.67329545,
+          "y": 0.60984848
+        },
+        {
+          "x": 0.6640625,
+          "y": 0.60984848
+        },
+        {
+          "x": 0.64559659,
+          "y": 0.58143939
+        }
+      ],
+      "target_anchor_px": {
+        "x": 934.82386364,
+        "y": 631.44318182
+      },
+      "target_anchor": {
+        "x": 0.64559659,
+        "y": 0.58143939
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C051",
+      "occurrence_id": "P01-C051",
+      "callout_type": "part",
+      "mpn": "050412",
+      "printed_label": "050412 \u00d7 4",
+      "quantity_text": "\u00d7 4",
+      "label_bounds_px": {
+        "x": 969,
+        "y": 686,
+        "width": 110,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.6691988950276243,
+        "y": 0.6316758747697975,
+        "width": 0.07596685082872928,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 969,
+          "y": 686,
+          "width": 110,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.6691988950276243,
+          "y": 0.6316758747697975,
+          "width": 0.07596685082872928,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 964.64772727,
+          "y": 698.28977273
+        },
+        {
+          "x": 950.25,
+          "y": 698.28977273
+        },
+        {
+          "x": 916.3125,
+          "y": 644.8125
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.66619318,
+          "y": 0.64299242
+        },
+        {
+          "x": 0.65625,
+          "y": 0.64299242
+        },
+        {
+          "x": 0.6328125,
+          "y": 0.59375
+        }
+      ],
+      "target_anchor_px": {
+        "x": 916.3125,
+        "y": 644.8125
+      },
+      "target_anchor": {
+        "x": 0.6328125,
+        "y": 0.59375
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C052",
+      "occurrence_id": "P01-C052",
+      "callout_type": "part",
+      "mpn": "050410B",
+      "printed_label": "050410B \u00d7 2",
+      "quantity_text": "\u00d7 2",
+      "label_bounds_px": {
+        "x": 959,
+        "y": 718,
+        "width": 127,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.662292817679558,
+        "y": 0.6611418047882136,
+        "width": 0.08770718232044199,
+        "height": 0.01841620626151013
+      },
+      "hit_regions_px": [
+        {
+          "x": 959,
+          "y": 718,
+          "width": 127,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.662292817679558,
+          "y": 0.6611418047882136,
+          "width": 0.08770718232044199,
+          "height": 0.01841620626151013
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 954.36363636,
+          "y": 730.17045455
+        },
+        {
+          "x": 931.73863636,
+          "y": 730.17045455
+        },
+        {
+          "x": 887.51704545,
+          "y": 643.78409091
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.65909091,
+          "y": 0.67234848
+        },
+        {
+          "x": 0.64346591,
+          "y": 0.67234848
+        },
+        {
+          "x": 0.61292614,
+          "y": 0.59280303
+        }
+      ],
+      "target_anchor_px": {
+        "x": 887.51704545,
+        "y": 643.78409091
+      },
+      "target_anchor": {
+        "x": 0.61292614,
+        "y": 0.59280303
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C053",
+      "occurrence_id": "P01-C053",
+      "callout_type": "part",
+      "mpn": "050413",
+      "printed_label": "050413\n\u00d7 8",
+      "quantity_text": "\u00d7 8",
+      "label_bounds_px": {
+        "x": 946,
+        "y": 751,
+        "width": 74,
+        "height": 44
+      },
+      "label_bounds": {
+        "x": 0.6533149171270718,
+        "y": 0.6915285451197053,
+        "width": 0.05110497237569061,
+        "height": 0.040515653775322284
+      },
+      "hit_regions_px": [
+        {
+          "x": 946,
+          "y": 751,
+          "width": 74,
+          "height": 20
+        },
+        {
+          "x": 962,
+          "y": 776,
+          "width": 33,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.6533149171270718,
+          "y": 0.6915285451197053,
+          "width": 0.05110497237569061,
+          "height": 0.01841620626151013
+        },
+        {
+          "x": 0.664364640883978,
+          "y": 0.714548802946593,
+          "width": 0.022790055248618785,
+          "height": 0.017495395948434623
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 938.9375,
+          "y": 763.07954545
+        },
+        {
+          "x": 907.05681818,
+          "y": 763.07954545
+        },
+        {
+          "x": 863.86363636,
+          "y": 652.01136364
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.6484375,
+          "y": 0.70265152
+        },
+        {
+          "x": 0.62642045,
+          "y": 0.70265152
+        },
+        {
+          "x": 0.59659091,
+          "y": 0.60037879
+        }
+      ],
+      "target_anchor_px": {
+        "x": 863.86363636,
+        "y": 652.01136364
+      },
+      "target_anchor": {
+        "x": 0.59659091,
+        "y": 0.60037879
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "P01-C054",
+      "occurrence_id": "P01-C054",
+      "callout_type": "part",
+      "mpn": "050418",
+      "printed_label": "050418\n\u00d7 8",
+      "quantity_text": "\u00d7 8",
+      "label_bounds_px": {
+        "x": 925,
+        "y": 805,
+        "width": 77,
+        "height": 46
+      },
+      "label_bounds": {
+        "x": 0.6388121546961326,
+        "y": 0.7412523020257827,
+        "width": 0.0531767955801105,
+        "height": 0.0423572744014733
+      },
+      "hit_regions_px": [
+        {
+          "x": 925,
+          "y": 805,
+          "width": 77,
+          "height": 21
+        },
+        {
+          "x": 943,
+          "y": 830,
+          "width": 34,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.6388121546961326,
+          "y": 0.7412523020257827,
+          "width": 0.0531767955801105,
+          "height": 0.019337016574585635
+        },
+        {
+          "x": 0.6512430939226519,
+          "y": 0.7642725598526704,
+          "width": 0.023480662983425413,
+          "height": 0.019337016574585635
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 918.36931818,
+          "y": 814.5
+        },
+        {
+          "x": 886.48863636,
+          "y": 814.5
+        },
+        {
+          "x": 850.49431818,
+          "y": 665.38068182
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.63423295,
+          "y": 0.75
+        },
+        {
+          "x": 0.61221591,
+          "y": 0.75
+        },
+        {
+          "x": 0.58735795,
+          "y": 0.61268939
+        }
+      ],
+      "target_anchor_px": {
+        "x": 850.49431818,
+        "y": 665.38068182
+      },
+      "target_anchor": {
+        "x": 0.58735795,
+        "y": 0.61268939
+      },
+      "target_description": "Prior draft leader endpoint; not independently verified; excluded from hit testing.",
+      "text_status": "review",
+      "mapping_status": "review",
+      "product_reference": null
+    }
+  ]
+}

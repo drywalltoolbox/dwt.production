@@ -36,6 +36,7 @@
       "hotspot_id": "p1-fa323-01",
       "part_ref": "FA323",
       "page": 1,
+      "label": "FA 323",
       "shape": {
         "type": "rect",
         "x_px": 122,

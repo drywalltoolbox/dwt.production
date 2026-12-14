@@ -212,6 +212,10 @@
           "type": "integer",
           "minimum": 1
         },
+        "label": {
+          "type": "string",
+          "maxLength": 500
+        },
         "shape": {
           "oneOf": [
             {
