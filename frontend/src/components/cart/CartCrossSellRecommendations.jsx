@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, useId } from 'react';
 import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
 import { useCart } from '../../context/CartContext.jsx';
 import { getVisibleCartRecommendations, getVisibleCrossSells, storePrice } from '../../utils/cartCrossSells.js';
 import useCartCompatibleParts from '../../hooks/useCartCompatibleParts.js';
@@ -41,7 +42,7 @@ function formatPrice(value, currency) {
   }
 }
 
-export default function CartCrossSellRecommendations({ cart, cartItems = [], compact = false, isOpen = false }) {
+export default function CartCrossSellRecommendations({ cart, cartItems = [], compact = false, isOpen = false, onNavigate }) {
   const { addToCart, isMutating } = useCart();
   const titleId = useId();
   const [feedback, setFeedback] = useState(null);
@@ -55,7 +56,8 @@ export default function CartCrossSellRecommendations({ cart, cartItems = [], com
     wasOpen.current = isOpen;
   }, [compact, isError, isOpen, retry]);
 
-  if (!recommendations.length && !isLoading && !isError) return null;
+  const showEmptyState = compact && !recommendations.length && !isLoading && !isError;
+  if (!recommendations.length && !isLoading && !isError && !compact) return null;
 
   const currency = cart?.totals?.currency_code || 'USD';
   const minorUnit = cart?.totals?.currency_minor_unit;
@@ -67,7 +69,12 @@ export default function CartCrossSellRecommendations({ cart, cartItems = [], com
       aria-busy={isLoading}
     >
       <div className="dtb-cart-cross-sells__heading">
-        <h2 id={titleId}>Recommended for your cart</h2>
+        <h2 id={titleId}>{compact ? 'Recommended with your cart' : 'Recommended for your cart'}</h2>
+        {compact ? (
+          <Link className="dtb-cart-cross-sells__see-all" to="/products" onClick={onNavigate}>
+            See all <ArrowRight size={15} aria-hidden="true" />
+          </Link>
+        ) : null}
       </div>
       {feedback ? (
         <p className={`dtb-cart-cross-sells__feedback is-${feedback.state}`} role={feedback.state === 'error' ? 'alert' : 'status'} aria-live={feedback.state === 'error' ? 'assertive' : 'polite'}>
@@ -78,6 +85,11 @@ export default function CartCrossSellRecommendations({ cart, cartItems = [], com
         <div className="dtb-cart-cross-sells__load-error" role="status">
           <span>Recommendations couldn’t load.</span>
           <button className="dtb-cart-cross-sells__retry" type="button" onClick={retry}>Try again</button>
+        </div>
+      ) : null}
+      {showEmptyState ? (
+        <div className="dtb-cart-cross-sells__empty">
+          <p>No recommended products are available right now.</p>
         </div>
       ) : null}
       {recommendations.length || isLoading ? <ul className="dtb-cart-cross-sells__list">
@@ -117,7 +129,7 @@ export default function CartCrossSellRecommendations({ cart, cartItems = [], com
 
           return (
             <li className="dtb-cart-cross-sells__item" key={`${recommendationType}-${id}-${index}`}>
-              <Link className="dtb-cart-cross-sells__product" to={path}>
+              <Link className="dtb-cart-cross-sells__product" to={path} onClick={onNavigate}>
                 {image?.src ? (
                   <img
                     src={image.thumbnail || image.src}
@@ -138,7 +150,7 @@ export default function CartCrossSellRecommendations({ cart, cartItems = [], com
                 <AddToCartButton
                   className="dtb-cart-cross-sells__add"
                   size="compact"
-                  label="Add"
+                  label={compact ? '+' : 'Add'}
                   pendingLabel="Adding…"
                   state={itemFeedback?.state === 'adding' ? 'adding' : itemFeedback?.state === 'added' ? 'added' : 'idle'}
                   productId={id}
@@ -159,7 +171,7 @@ export default function CartCrossSellRecommendations({ cart, cartItems = [], com
                   }}
                 />
               ) : (
-                <Link className="dtb-cart-cross-sells__view" to={path}>
+                <Link className="dtb-cart-cross-sells__view" to={path} onClick={onNavigate}>
                   {product.has_options ? 'View options' : 'View'}
                 </Link>
               )}

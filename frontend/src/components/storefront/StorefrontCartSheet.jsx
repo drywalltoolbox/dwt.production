@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ShoppingCart, X, Package, Minus, Plus, ArrowRight, Trash2, ChevronDown } from 'lucide-react';
+import { ShoppingCart, X, Package, Minus, Plus, ArrowRight, Trash2, ChevronDown, Truck } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import CartCrossSellRecommendations from '../cart/CartCrossSellRecommendations.jsx';
 
@@ -339,6 +339,7 @@ export default function StorefrontCartSheet({
         {cartItems.length > 0 && (
           <div className="scs-shipping-progress">
             <p className="scs-shipping-progress__message" aria-live="polite">
+              <Truck size={19} strokeWidth={2} aria-hidden="true" />
               {shippingRemaining > 0
                 ? <><strong>${shippingRemaining.toFixed(2)}</strong> away from free shipping</>
                 : <strong>You've reached the $50 free-shipping threshold</strong>}
@@ -458,7 +459,15 @@ export default function StorefrontCartSheet({
               </ul>
             )}
           </div>
-          {cartItems.length > 0 ? <CartCrossSellRecommendations cart={cart} cartItems={cartItems} compact isOpen={isOpen} /> : null}
+          {cartItems.length > 0 ? (
+            <CartCrossSellRecommendations
+              cart={cart}
+              cartItems={cartItems}
+              compact
+              isOpen={isOpen}
+              onNavigate={handleNavAndClose}
+            />
+          ) : null}
         </div>
 
         {cartItems.length > 0 && (
@@ -499,6 +508,7 @@ export default function StorefrontCartSheet({
               className="scs-total-toggle"
               aria-expanded={summaryOpen}
               aria-controls="scs-summary-sheet"
+              aria-label={summaryOpen ? 'Hide order totals' : 'Show order totals'}
               onClick={() => setSummaryOpen((open) => !open)}
             >
               <span className="scs-total-toggle__content">
