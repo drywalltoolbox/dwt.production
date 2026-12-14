@@ -458,16 +458,16 @@ export default function StorefrontCartSheet({
                 })}
               </ul>
             )}
+            {cartItems.length > 0 ? (
+              <CartCrossSellRecommendations
+                cart={cart}
+                cartItems={cartItems}
+                compact
+                isOpen={isOpen}
+                onNavigate={handleNavAndClose}
+              />
+            ) : null}
           </div>
-          {cartItems.length > 0 ? (
-            <CartCrossSellRecommendations
-              cart={cart}
-              cartItems={cartItems}
-              compact
-              isOpen={isOpen}
-              onNavigate={handleNavAndClose}
-            />
-          ) : null}
         </div>
 
         {cartItems.length > 0 && (
