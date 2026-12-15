@@ -2,15 +2,15 @@
   "schema_version": "2.0",
   "diagram": {
     "id": "tapetech-xhtt",
-    "title": "TapeTech XHTT Great Lakes source schematic",
-    "description": "Source-derived DTB v2 review draft. Hotspot rectangles use selectable MPN text bounding boxes from the manufacturer PDF and link only to the exact printed part identity. Leader targets, catalog products, and fitment remain subject to review.",
+    "title": "Support Handle Extension (XHTT)",
+    "description": "Generated TapeTech schematic package; hotspot geometry bound to the supplied WebP.",
     "pages": [
       {
         "page": 1,
         "image": {
-          "src": "tapetech_xhtt_sch-page-001.webp",
-          "natural_width": 5100,
-          "natural_height": 3300
+          "src": "tapetech-xhtt--page-1.webp",
+          "natural_width": 1586,
+          "natural_height": 992
         },
         "coordinate_space": {
           "origin": "top-left",
@@ -23,421 +23,1149 @@
   },
   "parts_catalog": [
     {
-      "part_id": "part-883005",
-      "display_id": "883005",
-      "name": "Plug",
-      "sku": "883005",
-      "quantity": 1,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
-    },
-    {
-      "part_id": "part-883001G",
-      "display_id": "883001G",
-      "name": "Exterior Tube, Gold",
-      "sku": "883001G",
-      "quantity": 1,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
-    },
-    {
-      "part_id": "part-882039",
-      "display_id": "882039",
-      "name": "Spring Housing",
-      "sku": "882039",
-      "quantity": 1,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
-    },
-    {
-      "part_id": "part-880061",
-      "display_id": "880061",
-      "name": "Stop, Overtravel Limit",
-      "sku": "880061",
-      "quantity": 1,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
-    },
-    {
-      "part_id": "part-883002",
-      "display_id": "883002",
-      "name": "Profile Extrusion",
-      "sku": "883002",
-      "quantity": 1,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
-    },
-    {
       "part_id": "part-059619",
       "display_id": "059619",
-      "name": "Screw, 6‐32 x 3/8 Flat Head, SST",
+      "name": "Screw, 6\u201032 x 3/8 Flat Head, SST",
       "sku": "059619",
-      "quantity": 4,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
+      "quantity": 0,
+      "notes": "Source package: XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp"
     },
     {
       "part_id": "part-883020",
       "display_id": "883020",
       "name": "Extrusion Insert",
       "sku": "883020",
-      "quantity": 1,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified. Exact official catalog match: published TapeTech parts SKU 883020; part MPN 883020."
-    },
-    {
-      "part_id": "part-059037",
-      "display_id": "059037",
-      "name": "Screw 4‐40 X 1/4 Bind Hd. S.S",
-      "sku": "059037",
-      "quantity": 2,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
-    },
-    {
-      "part_id": "part-880053",
-      "display_id": "880053",
-      "name": "Lock Block",
-      "sku": "880053",
-      "quantity": 1,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified. Exact official catalog match: published TapeTech parts SKU 880053; part MPN 880053."
-    },
-    {
-      "part_id": "part-889057",
-      "display_id": "889057",
-      "name": "5/32 X 7/8 Spring Pin. 18‐8 S.S.",
-      "sku": "889057",
-      "quantity": 1,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
-    },
-    {
-      "part_id": "part-883003",
-      "display_id": "883003",
-      "name": "Handle Bracket",
-      "sku": "883003",
-      "quantity": 1,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
-    },
-    {
-      "part_id": "part-882013",
-      "display_id": "882013",
-      "name": "Locking Pin",
-      "sku": "882013",
-      "quantity": 1,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified. Exact official catalog match: published TapeTech parts SKU 882013; part MPN 882013."
-    },
-    {
-      "part_id": "part-883014",
-      "display_id": "883014",
-      "name": "Lifter",
-      "sku": "883014",
-      "quantity": 1,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
+      "quantity": 0,
+      "notes": "Source package: XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp"
     },
     {
       "part_id": "part-883011",
       "display_id": "883011",
       "name": "Handle Bracket Lever",
       "sku": "883011",
-      "quantity": 1,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
+      "quantity": 0,
+      "notes": "Source package: XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-883014",
+      "display_id": "883014",
+      "name": "Lifter",
+      "sku": "883014",
+      "quantity": 0,
+      "notes": "Source package: XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-499023",
+      "display_id": "499023",
+      "name": "4\u201040 X 3/16 Flat Head Screw 18\u20108",
+      "sku": "499023",
+      "quantity": 0,
+      "notes": "Source package: XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-882013",
+      "display_id": "882013",
+      "name": "Locking Pin",
+      "sku": "882013",
+      "quantity": 0,
+      "notes": "Source package: XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp"
     },
     {
       "part_id": "part-889017",
       "display_id": "889017",
       "name": "Conical Spring",
       "sku": "889017",
-      "quantity": 1,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified. Exact official catalog match: published TapeTech parts SKU 889017; part MPN 889017."
+      "quantity": 0,
+      "notes": "Source package: XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp"
     },
     {
-      "part_id": "part-499023",
-      "display_id": "499023",
-      "name": "4‐40 X 3/16 Flat Head Screw 18‐8",
-      "sku": "499023",
-      "quantity": 1,
-      "notes": "Great Lakes source PDF page 2; printed MPN and listed quantity extracted from linked parts legend. Exact catalog SKU/product match remains to be verified."
+      "part_id": "part-883003",
+      "display_id": "883003",
+      "name": "Handle Bracket",
+      "sku": "883003",
+      "quantity": 0,
+      "notes": "Source package: XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-059037",
+      "display_id": "059037",
+      "name": "Screw 4\u201040 X 1/4 Bind Hd. S.S",
+      "sku": "059037",
+      "quantity": 0,
+      "notes": "Source package: XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-880053",
+      "display_id": "880053",
+      "name": "Lock Block",
+      "sku": "880053",
+      "quantity": 0,
+      "notes": "Source package: XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-889057",
+      "display_id": "889057",
+      "name": "5/32 X 7/8 Spring Pin. 18\u20108 S.S.",
+      "sku": "889057",
+      "quantity": 0,
+      "notes": "Source package: XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-883002",
+      "display_id": "883002",
+      "name": "Profile Extrusion",
+      "sku": "883002",
+      "quantity": 0,
+      "notes": "Source package: XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-880061",
+      "display_id": "880061",
+      "name": "Stop, Overtravel Limit",
+      "sku": "880061",
+      "quantity": 0,
+      "notes": "Source package: XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-059616",
+      "display_id": "059616",
+      "name": "TapeTech part number 059616",
+      "sku": "059616",
+      "quantity": 0,
+      "notes": "Source package: "
+    },
+    {
+      "part_id": "part-882039",
+      "display_id": "882039",
+      "name": "Spring Housing",
+      "sku": "882039",
+      "quantity": 0,
+      "notes": "Source package: XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-883001G",
+      "display_id": "883001G",
+      "name": "Exterior Tube, Gold",
+      "sku": "883001G",
+      "quantity": 0,
+      "notes": "Source package: XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-883005",
+      "display_id": "883005",
+      "name": "Plug",
+      "sku": "883005",
+      "quantity": 0,
+      "notes": "Source package: XHTT/parts-legend-pages/tapetech_xhtt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-8800060",
+      "display_id": "8800060",
+      "name": "TapeTech part number 8800060",
+      "sku": "8800060",
+      "quantity": 0,
+      "notes": "Source package: "
     }
   ],
   "hotspots": [
     {
-      "hotspot_id": "callout-XHTT-p1-0001",
-      "part_ref": "part-883005",
-      "page": 1,
-      "shape": {
-        "type": "rect",
-        "x_px": 1369.451649983724,
-        "y_px": 2324.7825622558594,
-        "width_px": 166.24984741210938,
-        "height_px": 68.34996541341147
-      },
-      "normalized": {
-        "x_pct": 26.851993136935764,
-        "y_pct": 70.44795643199573,
-        "width_pct": 3.2598009296492036,
-        "height_pct": 2.071211073133681
-      }
-    },
-    {
-      "hotspot_id": "callout-XHTT-p1-0002",
-      "part_ref": "part-883001G",
-      "page": 1,
-      "shape": {
-        "type": "rect",
-        "x_px": 3132.3015848795576,
-        "y_px": 1908.9324951171877,
-        "width_px": 209.86175537109378,
-        "height_px": 68.34996541341147
-      },
-      "normalized": {
-        "x_pct": 61.417678134893286,
-        "y_pct": 57.84643924597539,
-        "width_pct": 4.114936379825368,
-        "height_pct": 2.071211073133681
-      }
-    },
-    {
-      "hotspot_id": "callout-XHTT-p1-0003",
-      "part_ref": "part-882039",
-      "page": 1,
-      "shape": {
-        "type": "rect",
-        "x_px": 480.0516764322917,
-        "y_px": 1908.632532755534,
-        "width_px": 166.2499745686849,
-        "height_px": 68.34996541341147
-      },
-      "normalized": {
-        "x_pct": 9.412777969260622,
-        "y_pct": 57.837349477440426,
-        "width_pct": 3.25980342291539,
-        "height_pct": 2.071211073133681
-      }
-    },
-    {
-      "hotspot_id": "callout-XHTT-p1-0004",
-      "part_ref": "part-880061",
-      "page": 1,
-      "shape": {
-        "type": "rect",
-        "x_px": 1408.7516784667969,
-        "y_px": 1296.9825744628906,
-        "width_px": 166.24984741210938,
-        "height_px": 68.34996541341147
-      },
-      "normalized": {
-        "x_pct": 27.622581930721505,
-        "y_pct": 39.302502256451234,
-        "width_pct": 3.2598009296492036,
-        "height_pct": 2.071211073133681
-      }
-    },
-    {
-      "hotspot_id": "callout-XHTT-p1-0005",
-      "part_ref": "part-883002",
-      "page": 1,
-      "shape": {
-        "type": "rect",
-        "x_px": 1671.001688639323,
-        "y_px": 942.2824859619142,
-        "width_px": 166.24984741210938,
-        "height_px": 68.35002899169922
-      },
-      "normalized": {
-        "x_pct": 32.7647389929279,
-        "y_pct": 28.55401472611861,
-        "width_pct": 3.2598009296492036,
-        "height_pct": 2.071212999748461
-      }
-    },
-    {
-      "hotspot_id": "callout-XHTT-p1-0006",
+      "hotspot_id": "xh-tt-p01-c001-r1",
       "part_ref": "part-059619",
       "page": 1,
       "shape": {
         "type": "rect",
-        "x_px": 2766.9016520182295,
-        "y_px": 257.63257344563806,
-        "width_px": 166.2506103515625,
-        "height_px": 68.34999720255534
+        "x_px": 800,
+        "y_px": 23,
+        "width_px": 82,
+        "height_px": 22
       },
       "normalized": {
-        "x_pct": 54.2529735689849,
-        "y_pct": 7.80704768017085,
-        "width_pct": 3.259815889246324,
-        "height_pct": 2.071212036441071
+        "x_pct": 50.441361916771754,
+        "y_pct": 2.318548387096774,
+        "width_pct": 5.170239596469105,
+        "height_pct": 2.217741935483871
+      },
+      "label": "059619\nX 2 W\nLOCTITE 263\n(RED)",
+      "source_occurrence_id": "P01-C001",
+      "printed_label": "059619\nX 2 W\nLOCTITE 263\n(RED)",
+      "quantity_text": "X 2 W",
+      "leader_polyline": [
+        {
+          "x": 0.55296343,
+          "y": 0.099798387
+        },
+        {
+          "x": 0.564312736,
+          "y": 0.099798387
+        },
+        {
+          "x": 0.624211854,
+          "y": 0.141129032
+        }
+      ],
+      "target_anchor": {
+        "x": 0.633039092,
+        "y": 0.143145161
       }
     },
     {
-      "hotspot_id": "callout-XHTT-p1-0007",
+      "hotspot_id": "xh-tt-p01-c001-r2",
+      "part_ref": "part-059619",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 799,
+        "y_px": 45,
+        "width_px": 65,
+        "height_px": 21
+      },
+      "normalized": {
+        "x_pct": 50.37831021437579,
+        "y_pct": 4.536290322580645,
+        "width_pct": 4.098360655737705,
+        "height_pct": 2.1169354838709675
+      },
+      "label": "059619\nX 2 W\nLOCTITE 263\n(RED)",
+      "source_occurrence_id": "P01-C001",
+      "printed_label": "059619\nX 2 W\nLOCTITE 263\n(RED)",
+      "quantity_text": "X 2 W",
+      "leader_polyline": [
+        {
+          "x": 0.55296343,
+          "y": 0.099798387
+        },
+        {
+          "x": 0.564312736,
+          "y": 0.099798387
+        },
+        {
+          "x": 0.624211854,
+          "y": 0.141129032
+        }
+      ],
+      "target_anchor": {
+        "x": 0.633039092,
+        "y": 0.143145161
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c001-r3",
+      "part_ref": "part-059619",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 801,
+        "y_px": 67,
+        "width_px": 135,
+        "height_px": 22
+      },
+      "normalized": {
+        "x_pct": 50.504413619167714,
+        "y_pct": 6.754032258064516,
+        "width_pct": 8.511979823455233,
+        "height_pct": 2.217741935483871
+      },
+      "label": "059619\nX 2 W\nLOCTITE 263\n(RED)",
+      "source_occurrence_id": "P01-C001",
+      "printed_label": "059619\nX 2 W\nLOCTITE 263\n(RED)",
+      "quantity_text": "X 2 W",
+      "leader_polyline": [
+        {
+          "x": 0.55296343,
+          "y": 0.099798387
+        },
+        {
+          "x": 0.564312736,
+          "y": 0.099798387
+        },
+        {
+          "x": 0.624211854,
+          "y": 0.141129032
+        }
+      ],
+      "target_anchor": {
+        "x": 0.633039092,
+        "y": 0.143145161
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c001-r4",
+      "part_ref": "part-059619",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 800,
+        "y_px": 91,
+        "width_px": 62,
+        "height_px": 25
+      },
+      "normalized": {
+        "x_pct": 50.441361916771754,
+        "y_pct": 9.173387096774194,
+        "width_pct": 3.909205548549811,
+        "height_pct": 2.5201612903225805
+      },
+      "label": "059619\nX 2 W\nLOCTITE 263\n(RED)",
+      "source_occurrence_id": "P01-C001",
+      "printed_label": "059619\nX 2 W\nLOCTITE 263\n(RED)",
+      "quantity_text": "X 2 W",
+      "leader_polyline": [
+        {
+          "x": 0.55296343,
+          "y": 0.099798387
+        },
+        {
+          "x": 0.564312736,
+          "y": 0.099798387
+        },
+        {
+          "x": 0.624211854,
+          "y": 0.141129032
+        }
+      ],
+      "target_anchor": {
+        "x": 0.633039092,
+        "y": 0.143145161
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c002",
       "part_ref": "part-883020",
       "page": 1,
       "shape": {
         "type": "rect",
-        "x_px": 3177.4017333984375,
-        "y_px": 307.63257344563806,
-        "width_px": 166.2506103515625,
-        "height_px": 68.34999720255534
+        "x_px": 981,
+        "y_px": 45,
+        "width_px": 83,
+        "height_px": 23
       },
       "normalized": {
-        "x_pct": 62.301994772518384,
-        "y_pct": 9.322199195322366,
-        "width_pct": 3.259815889246324,
-        "height_pct": 2.071212036441071
+        "x_pct": 61.85372005044136,
+        "y_pct": 4.536290322580645,
+        "width_pct": 5.233291298865069,
+        "height_pct": 2.318548387096774
+      },
+      "label": "883020",
+      "source_occurrence_id": "P01-C002",
+      "printed_label": "883020",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.672761665,
+          "y": 0.057459677
+        },
+        {
+          "x": 0.680958386,
+          "y": 0.057459677
+        },
+        {
+          "x": 0.696090794,
+          "y": 0.129032258
+        }
+      ],
+      "target_anchor": {
+        "x": 0.697351828,
+        "y": 0.130040323
       }
     },
     {
-      "hotspot_id": "callout-XHTT-p1-0008",
-      "part_ref": "part-059037",
-      "page": 1,
-      "shape": {
-        "type": "rect",
-        "x_px": 3259.6516927083335,
-        "y_px": 938.1326039632162,
-        "width_px": 166.2506103515625,
-        "height_px": 68.35002899169922
-      },
-      "normalized": {
-        "x_pct": 63.91473907271242,
-        "y_pct": 28.428260726158065,
-        "width_pct": 3.259815889246324,
-        "height_pct": 2.071212999748461
-      }
-    },
-    {
-      "hotspot_id": "callout-XHTT-p1-0009",
-      "part_ref": "part-880053",
-      "page": 1,
-      "shape": {
-        "type": "rect",
-        "x_px": 3792.4016316731772,
-        "y_px": 1378.9325714111328,
-        "width_px": 166.2506103515625,
-        "height_px": 68.34996541341147
-      },
-      "normalized": {
-        "x_pct": 74.36081630731721,
-        "y_pct": 41.785835497307055,
-        "width_pct": 3.259815889246324,
-        "height_pct": 2.071211073133681
-      }
-    },
-    {
-      "hotspot_id": "callout-XHTT-p1-0010",
-      "part_ref": "part-889057",
-      "page": 1,
-      "shape": {
-        "type": "rect",
-        "x_px": 4465.151468912761,
-        "y_px": 1458.2825978597007,
-        "width_px": 166.2506103515625,
-        "height_px": 68.34996541341147
-      },
-      "normalized": {
-        "x_pct": 87.55198958652473,
-        "y_pct": 44.19038175332427,
-        "width_pct": 3.259815889246324,
-        "height_pct": 2.071211073133681
-      }
-    },
-    {
-      "hotspot_id": "callout-XHTT-p1-0011",
-      "part_ref": "part-883003",
-      "page": 1,
-      "shape": {
-        "type": "rect",
-        "x_px": 4548.751322428386,
-        "y_px": 1086.232630411784,
-        "width_px": 166.2506103515625,
-        "height_px": 68.34996541341147
-      },
-      "normalized": {
-        "x_pct": 89.19120240055658,
-        "y_pct": 32.9161403155086,
-        "width_pct": 3.259815889246324,
-        "height_pct": 2.071211073133681
-      }
-    },
-    {
-      "hotspot_id": "callout-XHTT-p1-0012",
-      "part_ref": "part-882013",
-      "page": 1,
-      "shape": {
-        "type": "rect",
-        "x_px": 4401.601155598959,
-        "y_px": 407.63257344563806,
-        "width_px": 166.2506103515625,
-        "height_px": 68.34999720255534
-      },
-      "normalized": {
-        "x_pct": 86.30590501174429,
-        "y_pct": 12.352502225625397,
-        "width_pct": 3.259815889246324,
-        "height_pct": 2.071212036441071
-      }
-    },
-    {
-      "hotspot_id": "callout-XHTT-p1-0013",
-      "part_ref": "part-883014",
-      "page": 1,
-      "shape": {
-        "type": "rect",
-        "x_px": 4301.801045735678,
-        "y_px": 269.53264872233075,
-        "width_px": 166.2506103515625,
-        "height_px": 68.34999720255534
-      },
-      "normalized": {
-        "x_pct": 84.34904011246427,
-        "y_pct": 8.167656021888812,
-        "width_pct": 3.259815889246324,
-        "height_pct": 2.071212036441071
-      }
-    },
-    {
-      "hotspot_id": "callout-XHTT-p1-0014",
+      "hotspot_id": "xh-tt-p01-c003",
       "part_ref": "part-883011",
       "page": 1,
       "shape": {
         "type": "rect",
-        "x_px": 3792.35102335612,
-        "y_px": 307.63257344563806,
-        "width_px": 166.2506103515625,
-        "height_px": 68.34999720255534
+        "x_px": 1214,
+        "y_px": 45,
+        "width_px": 78,
+        "height_px": 23
       },
       "normalized": {
-        "x_pct": 74.35982398737491,
-        "y_pct": 9.322199195322366,
-        "width_pct": 3.259815889246324,
-        "height_pct": 2.071212036441071
+        "x_pct": 76.54476670870113,
+        "y_pct": 4.536290322580645,
+        "width_pct": 4.918032786885246,
+        "height_pct": 2.318548387096774
+      },
+      "label": "883011",
+      "source_occurrence_id": "P01-C003",
+      "printed_label": "883011",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.819672131,
+          "y": 0.057459677
+        },
+        {
+          "x": 0.826607818,
+          "y": 0.057459677
+        },
+        {
+          "x": 0.831021438,
+          "y": 0.190524194
+        }
+      ],
+      "target_anchor": {
+        "x": 0.831021438,
+        "y": 0.190524194
       }
     },
     {
-      "hotspot_id": "callout-XHTT-p1-0015",
-      "part_ref": "part-889017",
+      "hotspot_id": "xh-tt-p01-c004",
+      "part_ref": "part-883014",
       "page": 1,
       "shape": {
         "type": "rect",
-        "x_px": 3663.5009765625005,
-        "y_px": 895.632553100586,
-        "width_px": 166.2506103515625,
-        "height_px": 68.35002899169922
+        "x_px": 1419,
+        "y_px": 31,
+        "width_px": 83,
+        "height_px": 23
       },
       "normalized": {
-        "x_pct": 71.83335248161765,
-        "y_pct": 27.140380396987457,
-        "width_pct": 3.259815889246324,
-        "height_pct": 2.071212999748461
+        "x_pct": 89.4703656998739,
+        "y_pct": 3.125,
+        "width_pct": 5.233291298865069,
+        "height_pct": 2.318548387096774
+      },
+      "label": "883014",
+      "source_occurrence_id": "P01-C004",
+      "printed_label": "883014",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.893442623,
+          "y": 0.043346774
+        },
+        {
+          "x": 0.882723834,
+          "y": 0.043346774
+        },
+        {
+          "x": 0.845523329,
+          "y": 0.201612903
+        }
+      ],
+      "target_anchor": {
+        "x": 0.845523329,
+        "y": 0.201612903
       }
     },
     {
-      "hotspot_id": "callout-XHTT-p1-0016",
+      "hotspot_id": "xh-tt-p01-c005",
       "part_ref": "part-499023",
       "page": 1,
       "shape": {
         "type": "rect",
-        "x_px": 3626.951090494792,
-        "y_px": 504.9826304117839,
-        "width_px": 166.2506103515625,
-        "height_px": 68.35002899169922
+        "x_px": 1166,
+        "y_px": 123,
+        "width_px": 84,
+        "height_px": 23
       },
       "normalized": {
-        "x_pct": 71.11668804891748,
-        "y_pct": 15.302503951872238,
-        "width_pct": 3.259815889246324,
-        "height_pct": 2.071212999748461
+        "x_pct": 73.51828499369483,
+        "y_pct": 12.399193548387096,
+        "width_pct": 5.296343001261034,
+        "height_pct": 2.318548387096774
+      },
+      "label": "499023",
+      "source_occurrence_id": "P01-C005",
+      "printed_label": "499023",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.788776797,
+          "y": 0.13608871
+        },
+        {
+          "x": 0.796973518,
+          "y": 0.13608871
+        },
+        {
+          "x": 0.814627995,
+          "y": 0.185483871
+        }
+      ],
+      "target_anchor": {
+        "x": 0.814627995,
+        "y": 0.185483871
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c006",
+      "part_ref": "part-882013",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1456,
+        "y_px": 88,
+        "width_px": 82,
+        "height_px": 23
+      },
+      "normalized": {
+        "x_pct": 91.80327868852459,
+        "y_pct": 8.870967741935484,
+        "width_pct": 5.170239596469105,
+        "height_pct": 2.318548387096774
+      },
+      "label": "882013",
+      "source_occurrence_id": "P01-C006",
+      "printed_label": "882013",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.916771753,
+          "y": 0.100806452
+        },
+        {
+          "x": 0.905422446,
+          "y": 0.100806452
+        },
+        {
+          "x": 0.863177806,
+          "y": 0.213709677
+        }
+      ],
+      "target_anchor": {
+        "x": 0.860655738,
+        "y": 0.221774194
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c007",
+      "part_ref": "part-889017",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1155,
+        "y_px": 274,
+        "width_px": 86,
+        "height_px": 23
+      },
+      "normalized": {
+        "x_pct": 72.82471626733921,
+        "y_pct": 27.620967741935484,
+        "width_pct": 5.422446406052964,
+        "height_pct": 2.318548387096774
+      },
+      "label": "889017",
+      "source_occurrence_id": "P01-C007",
+      "printed_label": "889017",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.781210593,
+          "y": 0.288306452
+        },
+        {
+          "x": 0.792559899,
+          "y": 0.288306452
+        },
+        {
+          "x": 0.819672131,
+          "y": 0.269153226
+        }
+      ],
+      "target_anchor": {
+        "x": 0.827238335,
+        "y": 0.271169355
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c008",
+      "part_ref": "part-883003",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1492,
+        "y_px": 349,
+        "width_px": 82,
+        "height_px": 22
+      },
+      "normalized": {
+        "x_pct": 94.07313997477932,
+        "y_pct": 35.181451612903224,
+        "width_pct": 5.170239596469105,
+        "height_pct": 2.217741935483871
+      },
+      "label": "883003",
+      "source_occurrence_id": "P01-C008",
+      "printed_label": "883003",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.940100883,
+          "y": 0.36391129
+        },
+        {
+          "x": 0.931273644,
+          "y": 0.36391129
+        },
+        {
+          "x": 0.915510719,
+          "y": 0.310483871
+        }
+      ],
+      "target_anchor": {
+        "x": 0.915510719,
+        "y": 0.310483871
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c009-r1",
+      "part_ref": "part-059037",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1011,
+        "y_px": 290,
+        "width_px": 82,
+        "height_px": 22
+      },
+      "normalized": {
+        "x_pct": 63.745271122320304,
+        "y_pct": 29.233870967741936,
+        "width_pct": 5.170239596469105,
+        "height_pct": 2.217741935483871
+      },
+      "label": "059037\nX 2 W\nLOCTITE 425",
+      "source_occurrence_id": "P01-C009",
+      "printed_label": "059037\nX 2 W\nLOCTITE 425",
+      "quantity_text": "X 2 W",
+      "leader_polyline": [
+        {
+          "x": 0.721941992,
+          "y": 0.348790323
+        },
+        {
+          "x": 0.736443884,
+          "y": 0.348790323
+        },
+        {
+          "x": 0.744010088,
+          "y": 0.349798387
+        }
+      ],
+      "target_anchor": {
+        "x": 0.744010088,
+        "y": 0.349798387
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c009-r2",
+      "part_ref": "part-059037",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1010,
+        "y_px": 312,
+        "width_px": 65,
+        "height_px": 20
+      },
+      "normalized": {
+        "x_pct": 63.68221941992434,
+        "y_pct": 31.451612903225808,
+        "width_pct": 4.098360655737705,
+        "height_pct": 2.0161290322580645
+      },
+      "label": "059037\nX 2 W\nLOCTITE 425",
+      "source_occurrence_id": "P01-C009",
+      "printed_label": "059037\nX 2 W\nLOCTITE 425",
+      "quantity_text": "X 2 W",
+      "leader_polyline": [
+        {
+          "x": 0.721941992,
+          "y": 0.348790323
+        },
+        {
+          "x": 0.736443884,
+          "y": 0.348790323
+        },
+        {
+          "x": 0.744010088,
+          "y": 0.349798387
+        }
+      ],
+      "target_anchor": {
+        "x": 0.744010088,
+        "y": 0.349798387
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c009-r3",
+      "part_ref": "part-059037",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1012,
+        "y_px": 335,
+        "width_px": 130,
+        "height_px": 22
+      },
+      "normalized": {
+        "x_pct": 63.80832282471627,
+        "y_pct": 33.770161290322584,
+        "width_pct": 8.19672131147541,
+        "height_pct": 2.217741935483871
+      },
+      "label": "059037\nX 2 W\nLOCTITE 425",
+      "source_occurrence_id": "P01-C009",
+      "printed_label": "059037\nX 2 W\nLOCTITE 425",
+      "quantity_text": "X 2 W",
+      "leader_polyline": [
+        {
+          "x": 0.721941992,
+          "y": 0.348790323
+        },
+        {
+          "x": 0.736443884,
+          "y": 0.348790323
+        },
+        {
+          "x": 0.744010088,
+          "y": 0.349798387
+        }
+      ],
+      "target_anchor": {
+        "x": 0.744010088,
+        "y": 0.349798387
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c010",
+      "part_ref": "part-880053",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1204,
+        "y_px": 461,
+        "width_px": 87,
+        "height_px": 23
+      },
+      "normalized": {
+        "x_pct": 75.91424968474149,
+        "y_pct": 46.471774193548384,
+        "width_pct": 5.485498108448928,
+        "height_pct": 2.318548387096774
+      },
+      "label": "880053",
+      "source_occurrence_id": "P01-C010",
+      "printed_label": "880053",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.814627995,
+          "y": 0.476814516
+        },
+        {
+          "x": 0.820933165,
+          "y": 0.476814516
+        },
+        {
+          "x": 0.832282472,
+          "y": 0.352822581
+        }
+      ],
+      "target_anchor": {
+        "x": 0.832282472,
+        "y": 0.347782258
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c011",
+      "part_ref": "part-889057",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1460,
+        "y_px": 472,
+        "width_px": 87,
+        "height_px": 23
+      },
+      "normalized": {
+        "x_pct": 92.05548549810845,
+        "y_pct": 47.58064516129032,
+        "width_pct": 5.485498108448928,
+        "height_pct": 2.318548387096774
+      },
+      "label": "889057",
+      "source_occurrence_id": "P01-C011",
+      "printed_label": "889057",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.919293821,
+          "y": 0.48891129
+        },
+        {
+          "x": 0.910466583,
+          "y": 0.48891129
+        },
+        {
+          "x": 0.882723834,
+          "y": 0.369959677
+        }
+      ],
+      "target_anchor": {
+        "x": 0.882093317,
+        "y": 0.356854839
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c012",
+      "part_ref": "part-883002",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 423,
+        "y_px": 290,
+        "width_px": 83,
+        "height_px": 23
+      },
+      "normalized": {
+        "x_pct": 26.670870113493063,
+        "y_pct": 29.233870967741936,
+        "width_pct": 5.233291298865069,
+        "height_pct": 2.318548387096774
+      },
+      "label": "883002",
+      "source_occurrence_id": "P01-C012",
+      "printed_label": "883002",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.321563682,
+          "y": 0.305443548
+        },
+        {
+          "x": 0.329129887,
+          "y": 0.305443548
+        },
+        {
+          "x": 0.407313997,
+          "y": 0.412298387
+        }
+      ],
+      "target_anchor": {
+        "x": 0.407313997,
+        "y": 0.412298387
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c013",
+      "part_ref": "part-880061",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 336,
+        "y_px": 432,
+        "width_px": 84,
+        "height_px": 24
+      },
+      "normalized": {
+        "x_pct": 21.185372005044137,
+        "y_pct": 43.54838709677419,
+        "width_pct": 5.296343001261034,
+        "height_pct": 2.4193548387096775
+      },
+      "label": "880061",
+      "source_occurrence_id": "P01-C013",
+      "printed_label": "880061",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.209962169,
+          "y": 0.44858871
+        },
+        {
+          "x": 0.198612863,
+          "y": 0.44858871
+        },
+        {
+          "x": 0.156368222,
+          "y": 0.637096774
+        }
+      ],
+      "target_anchor": {
+        "x": 0.156368222,
+        "y": 0.643145161
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c014-r1",
+      "part_ref": "part-059616",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 61,
+        "y_px": 432,
+        "width_px": 86,
+        "height_px": 24
+      },
+      "normalized": {
+        "x_pct": 3.8461538461538463,
+        "y_pct": 43.54838709677419,
+        "width_pct": 5.422446406052964,
+        "height_pct": 2.4193548387096775
+      },
+      "label": "059616\nX 2 W\nLOCTITE 425",
+      "source_occurrence_id": "P01-C014",
+      "printed_label": "059616\nX 2 W\nLOCTITE 425",
+      "quantity_text": "X 2 W",
+      "leader_polyline": [
+        {
+          "x": 0.123581337,
+          "y": 0.498991935
+        },
+        {
+          "x": 0.131147541,
+          "y": 0.498991935
+        },
+        {
+          "x": 0.140605296,
+          "y": 0.642137097
+        }
+      ],
+      "target_anchor": {
+        "x": 0.139344262,
+        "y": 0.646169355
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c014-r2",
+      "part_ref": "part-059616",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 61,
+        "y_px": 458,
+        "width_px": 65,
+        "height_px": 21
+      },
+      "normalized": {
+        "x_pct": 3.8461538461538463,
+        "y_pct": 46.16935483870968,
+        "width_pct": 4.098360655737705,
+        "height_pct": 2.1169354838709675
+      },
+      "label": "059616\nX 2 W\nLOCTITE 425",
+      "source_occurrence_id": "P01-C014",
+      "printed_label": "059616\nX 2 W\nLOCTITE 425",
+      "quantity_text": "X 2 W",
+      "leader_polyline": [
+        {
+          "x": 0.123581337,
+          "y": 0.498991935
+        },
+        {
+          "x": 0.131147541,
+          "y": 0.498991935
+        },
+        {
+          "x": 0.140605296,
+          "y": 0.642137097
+        }
+      ],
+      "target_anchor": {
+        "x": 0.139344262,
+        "y": 0.646169355
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c014-r3",
+      "part_ref": "part-059616",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 62,
+        "y_px": 482,
+        "width_px": 131,
+        "height_px": 23
+      },
+      "normalized": {
+        "x_pct": 3.909205548549811,
+        "y_pct": 48.58870967741935,
+        "width_pct": 8.259773013871374,
+        "height_pct": 2.318548387096774
+      },
+      "label": "059616\nX 2 W\nLOCTITE 425",
+      "source_occurrence_id": "P01-C014",
+      "printed_label": "059616\nX 2 W\nLOCTITE 425",
+      "quantity_text": "X 2 W",
+      "leader_polyline": [
+        {
+          "x": 0.123581337,
+          "y": 0.498991935
+        },
+        {
+          "x": 0.131147541,
+          "y": 0.498991935
+        },
+        {
+          "x": 0.140605296,
+          "y": 0.642137097
+        }
+      ],
+      "target_anchor": {
+        "x": 0.139344262,
+        "y": 0.646169355
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c015",
+      "part_ref": "part-882039",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 26,
+        "y_px": 658,
+        "width_px": 86,
+        "height_px": 24
+      },
+      "normalized": {
+        "x_pct": 1.639344262295082,
+        "y_pct": 66.33064516129032,
+        "width_pct": 5.422446406052964,
+        "height_pct": 2.4193548387096775
+      },
+      "label": "882039",
+      "source_occurrence_id": "P01-C015",
+      "printed_label": "882039",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.071878941,
+          "y": 0.67641129
+        },
+        {
+          "x": 0.078184111,
+          "y": 0.67641129
+        },
+        {
+          "x": 0.097730139,
+          "y": 0.71875
+        }
+      ],
+      "target_anchor": {
+        "x": 0.097730139,
+        "y": 0.71875
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c016",
+      "part_ref": "part-883001G",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 974,
+        "y_px": 664,
+        "width_px": 105,
+        "height_px": 23
+      },
+      "normalized": {
+        "x_pct": 61.412358133669606,
+        "y_pct": 66.93548387096774,
+        "width_pct": 6.620428751576292,
+        "height_pct": 2.318548387096774
+      },
+      "label": "883001G",
+      "source_occurrence_id": "P01-C016",
+      "printed_label": "883001G",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.612862547,
+          "y": 0.681451613
+        },
+        {
+          "x": 0.603404792,
+          "y": 0.681451613
+        },
+        {
+          "x": 0.574401009,
+          "y": 0.631048387
+        }
+      ],
+      "target_anchor": {
+        "x": 0.574401009,
+        "y": 0.631048387
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c017",
+      "part_ref": "part-883005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 327,
+        "y_px": 803,
+        "width_px": 88,
+        "height_px": 23
+      },
+      "normalized": {
+        "x_pct": 20.617906683480452,
+        "y_pct": 80.9475806451613,
+        "width_pct": 5.548549810844893,
+        "height_pct": 2.318548387096774
+      },
+      "label": "883005",
+      "source_occurrence_id": "P01-C017",
+      "printed_label": "883005",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.262925599,
+          "y": 0.821572581
+        },
+        {
+          "x": 0.272383354,
+          "y": 0.821572581
+        },
+        {
+          "x": 0.295712484,
+          "y": 0.860887097
+        }
+      ],
+      "target_anchor": {
+        "x": 0.300126103,
+        "y": 0.864919355
+      }
+    },
+    {
+      "hotspot_id": "xh-tt-p01-c018",
+      "part_ref": "part-8800060",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 205,
+        "y_px": 846,
+        "width_px": 103,
+        "height_px": 23
+      },
+      "normalized": {
+        "x_pct": 12.925598991172762,
+        "y_pct": 85.28225806451613,
+        "width_pct": 6.494325346784363,
+        "height_pct": 2.318548387096774
+      },
+      "label": "8800060",
+      "source_occurrence_id": "P01-C018",
+      "printed_label": "8800060",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.195460277,
+          "y": 0.866935484
+        },
+        {
+          "x": 0.202395965,
+          "y": 0.866935484
+        },
+        {
+          "x": 0.229508197,
+          "y": 0.916330645
+        }
+      ],
+      "target_anchor": {
+        "x": 0.229508197,
+        "y": 0.916330645
       }
     }
   ],
@@ -447,10 +1175,8 @@
     "hotspot_style": "outline",
     "tap_target_min_px": 24
   },
-  "validation": {
-    "require_unique_hotspot_id": true,
-    "require_part_ref_exists": true,
-    "clamp_hotspots_to_page_bounds": false,
-    "normalized_is_derived_from_px": true
+  "source_package": {
+    "image_sha256": "4bd705f7afb4f8fd22e074d7bf7c659940078384e69dbccadb04a071bf1f8982",
+    "source_occurrences": 18
   }
 }

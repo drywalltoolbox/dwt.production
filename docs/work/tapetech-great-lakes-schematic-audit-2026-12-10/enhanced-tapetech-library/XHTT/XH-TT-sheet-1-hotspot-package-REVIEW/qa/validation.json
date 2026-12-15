@@ -1,0 +1,52 @@
+{
+  "status": "review_draft",
+  "image_sha256": "4bd705f7afb4f8fd22e074d7bf7c659940078384e69dbccadb04a071bf1f8982",
+  "dimensions": [
+    1586,
+    992
+  ],
+  "source_count": 18,
+  "output_count": 18,
+  "hotspot_count": 18,
+  "csv_count": 18,
+  "hit_region_count": 25,
+  "duplicate_ids": 0,
+  "overlaps": [],
+  "text_match": "18/18 visually transcribed",
+  "coordinate_bounds": "pass",
+  "image_hash_match": true,
+  "mapping": "Manually measured visible leaders and anchors; all require independent verification; source geometry discrepancies block release.",
+  "issues": [
+    {
+      "mpn": "883011",
+      "description": "Arrow ends in gap near latch rail; source points at rail end."
+    },
+    {
+      "mpn": "499023",
+      "description": "Source points to separate small fastener on latch plate; approved rendering points to rail itself."
+    },
+    {
+      "mpn": "059037",
+      "description": "Leader terminates at dark dot beside screw rather than screw head."
+    },
+    {
+      "mpn": "880053",
+      "description": "Source rectangular insert shape differs from rendered cylindrical-looking insert."
+    },
+    {
+      "mpn": "889017",
+      "description": "Source circular component rendered with changed profile."
+    },
+    {
+      "mpn": "883014",
+      "description": "Small latch block geometry differs from source."
+    },
+    {
+      "mpn": "883003",
+      "description": "Housing geometry differs from original."
+    }
+  ],
+  "catalog_linked": 0,
+  "viewer_runtime_test": "not run",
+  "background": "Original approved WebP retained unchanged; white canvas not pixel-normalized."
+}

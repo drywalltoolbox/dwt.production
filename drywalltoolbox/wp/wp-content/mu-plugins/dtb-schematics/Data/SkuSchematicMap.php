@@ -859,7 +859,6 @@ const DTB_SCHEMATIC_HOTSPOT_SOURCE_MAP = [
 	],
 	'tapetech-88tte' => [
 		[ 'reference' => 'brands/TapeTech/Schematics/Handles/88TTE/schematic_data.json', 'page' => 1 ],
-		[ 'reference' => 'brands/TapeTech/Schematics/Handles/88TTE/schematic_data2.json', 'page' => 2 ],
 	],
 	'tapetech-90t' => [
 		[ 'reference' => 'brands/TapeTech/Schematics/Pumps/90T/schematic_data.json', 'page' => 1 ],

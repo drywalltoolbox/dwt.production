@@ -1,0 +1,970 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "tapetech-45tt",
+    "title": "Corner Finisher (45TT)",
+    "description": "Generated TapeTech schematic package; hotspot geometry bound to the supplied WebP.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "tapetech-45tt--page-1.webp",
+          "natural_width": 1448,
+          "natural_height": 1086
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "part-059091",
+      "display_id": "059091",
+      "name": "Screw 6-32 X 1/2 Slotted Fil. Hd., S.S.",
+      "sku": "059091",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-402002F",
+      "display_id": "402002F",
+      "name": "4800 Spring Retainer",
+      "sku": "402002F",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-409010",
+      "display_id": "409010",
+      "name": "Spring",
+      "sku": "409010",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-402012",
+      "display_id": "402012",
+      "name": "Ball Retainer",
+      "sku": "402012",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-402017F",
+      "display_id": "402017F",
+      "name": "Center Clip, Short",
+      "sku": "402017F",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-059084",
+      "display_id": "059084",
+      "name": "Setscrew",
+      "sku": "059084",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-456001",
+      "display_id": "456001",
+      "name": "3\" Cf Head, W/ Serial#, No Logo",
+      "sku": "456001",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-450005",
+      "display_id": "450005",
+      "name": "Blade Tension Spring S.S.",
+      "sku": "450005",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-450021",
+      "display_id": "450021",
+      "name": "Blade Tension Spring S.S.",
+      "sku": "450021",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-450017",
+      "display_id": "450017",
+      "name": "3\" CF Frame, Left, SST",
+      "sku": "450017",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-409013",
+      "display_id": "409013",
+      "name": "Setscrw 4-40 X 1/8 Soc Hd Cup Pt S.S.",
+      "sku": "409013",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-402019",
+      "display_id": "402019",
+      "name": "Frame Stop",
+      "sku": "402019",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-059057",
+      "display_id": "059057",
+      "name": "Screw 4-40 x 3/16 Bind Hd. S.S",
+      "sku": "059057",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-404014F",
+      "display_id": "404014F",
+      "name": "Center Clip Assembly",
+      "sku": "404014F",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-450009F",
+      "display_id": "450009F",
+      "name": "Blade, Carbide, 3\" C.F.",
+      "sku": "450009F",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-409011",
+      "display_id": "409011",
+      "name": "Skid",
+      "sku": "409011",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-402006",
+      "display_id": "402006",
+      "name": "Insert Socket",
+      "sku": "402006",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-359005",
+      "display_id": "359005",
+      "name": "Screw: 6-32 X 1/4 Bind Hd.",
+      "sku": "359005",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    },
+    {
+      "part_id": "part-450018",
+      "display_id": "450018",
+      "name": "3\" CF Frame, Right, SST",
+      "sku": "450018",
+      "quantity": 0,
+      "notes": "Source package: 45TT/parts-legend-pages/tapetech_45tt_source-page-002.webp"
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "45TT-p1-01",
+      "part_ref": "part-059091",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 357,
+        "y_px": 21,
+        "width_px": 107,
+        "height_px": 23
+      },
+      "normalized": {
+        "x_pct": 24.654696132596683,
+        "y_pct": 1.9337016574585635,
+        "width_pct": 7.389502762430939,
+        "height_pct": 2.117863720073665
+      },
+      "label": "059091",
+      "source_occurrence_id": "45TT-p1-01",
+      "printed_label": "059091",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.3266574585635359,
+          "y": 0.03038674033149171
+        },
+        {
+          "x": 0.35359116022099446,
+          "y": 0.058011049723756904
+        }
+      ],
+      "target_anchor": {
+        "x": 0.35359116022099446,
+        "y": 0.058011049723756904
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-02",
+      "part_ref": "part-402002F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 626,
+        "y_px": 51,
+        "width_px": 106,
+        "height_px": 19
+      },
+      "normalized": {
+        "x_pct": 43.232044198895025,
+        "y_pct": 4.696132596685083,
+        "width_pct": 7.320441988950276,
+        "height_pct": 1.7495395948434622
+      },
+      "label": "402002F",
+      "source_occurrence_id": "45TT-p1-02",
+      "printed_label": "402002F",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.42748618784530384,
+          "y": 0.0570902394106814
+        },
+        {
+          "x": 0.4233425414364641,
+          "y": 0.0570902394106814
+        },
+        {
+          "x": 0.38328729281767954,
+          "y": 0.09668508287292818
+        }
+      ],
+      "target_anchor": {
+        "x": 0.38328729281767954,
+        "y": 0.09668508287292818
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-03",
+      "part_ref": "part-409010",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 638,
+        "y_px": 129,
+        "width_px": 91,
+        "height_px": 19
+      },
+      "normalized": {
+        "x_pct": 44.06077348066298,
+        "y_pct": 11.878453038674033,
+        "width_pct": 6.2845303867403315,
+        "height_pct": 1.7495395948434622
+      },
+      "label": "409010",
+      "source_occurrence_id": "45TT-p1-03",
+      "printed_label": "409010",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.43577348066298344,
+          "y": 0.1279926335174954
+        },
+        {
+          "x": 0.43162983425414364,
+          "y": 0.1279926335174954
+        },
+        {
+          "x": 0.38812154696132595,
+          "y": 0.1694290976058932
+        }
+      ],
+      "target_anchor": {
+        "x": 0.38812154696132595,
+        "y": 0.1694290976058932
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-04",
+      "part_ref": "part-402012",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 626,
+        "y_px": 296,
+        "width_px": 90,
+        "height_px": 19
+      },
+      "normalized": {
+        "x_pct": 43.232044198895025,
+        "y_pct": 27.25598526703499,
+        "width_pct": 6.2154696132596685,
+        "height_pct": 1.7495395948434622
+      },
+      "label": "402012",
+      "source_occurrence_id": "45TT-p1-04",
+      "printed_label": "402012",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.42748618784530384,
+          "y": 0.281767955801105
+        },
+        {
+          "x": 0.4233425414364641,
+          "y": 0.281767955801105
+        },
+        {
+          "x": 0.380524861878453,
+          "y": 0.3268876611418048
+        }
+      ],
+      "target_anchor": {
+        "x": 0.380524861878453,
+        "y": 0.3268876611418048
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-05",
+      "part_ref": "part-402017F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 245,
+        "y_px": 315,
+        "width_px": 105,
+        "height_px": 19
+      },
+      "normalized": {
+        "x_pct": 16.91988950276243,
+        "y_pct": 29.005524861878452,
+        "width_pct": 7.251381215469613,
+        "height_pct": 1.7495395948434622
+      },
+      "label": "402017F",
+      "source_occurrence_id": "45TT-p1-05",
+      "printed_label": "402017F",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.2451657458563536,
+          "y": 0.2992633517495396
+        },
+        {
+          "x": 0.2955801104972376,
+          "y": 0.36279926335174956
+        }
+      ],
+      "target_anchor": {
+        "x": 0.2955801104972376,
+        "y": 0.36279926335174956
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-06",
+      "part_ref": "part-059084",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 231,
+        "y_px": 439,
+        "width_px": 90,
+        "height_px": 19
+      },
+      "normalized": {
+        "x_pct": 15.953038674033149,
+        "y_pct": 40.423572744014734,
+        "width_pct": 6.2154696132596685,
+        "height_pct": 1.7495395948434622
+      },
+      "label": "059084",
+      "source_occurrence_id": "45TT-p1-06",
+      "printed_label": "059084",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.22375690607734808,
+          "y": 0.4125230202578269
+        },
+        {
+          "x": 0.2527624309392265,
+          "y": 0.4677716390423573
+        }
+      ],
+      "target_anchor": {
+        "x": 0.2527624309392265,
+        "y": 0.4677716390423573
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-07",
+      "part_ref": "part-456001",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 706,
+        "y_px": 439,
+        "width_px": 88,
+        "height_px": 18
+      },
+      "normalized": {
+        "x_pct": 48.75690607734806,
+        "y_pct": 40.423572744014734,
+        "width_pct": 6.077348066298343,
+        "height_pct": 1.6574585635359116
+      },
+      "label": "456001",
+      "source_occurrence_id": "45TT-p1-07",
+      "printed_label": "456001",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.48273480662983426,
+          "y": 0.4134438305709024
+        },
+        {
+          "x": 0.47928176795580113,
+          "y": 0.4134438305709024
+        },
+        {
+          "x": 0.4233425414364641,
+          "y": 0.47605893186003684
+        }
+      ],
+      "target_anchor": {
+        "x": 0.4233425414364641,
+        "y": 0.47605893186003684
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-08",
+      "part_ref": "part-450005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 853,
+        "y_px": 431,
+        "width_px": 88,
+        "height_px": 19
+      },
+      "normalized": {
+        "x_pct": 58.908839779005525,
+        "y_pct": 39.68692449355433,
+        "width_pct": 6.077348066298343,
+        "height_pct": 1.7495395948434622
+      },
+      "label": "450005",
+      "source_occurrence_id": "45TT-p1-08",
+      "printed_label": "450005",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.5849447513812155,
+          "y": 0.40699815837937386
+        },
+        {
+          "x": 0.5808011049723757,
+          "y": 0.40699815837937386
+        },
+        {
+          "x": 0.5089779005524862,
+          "y": 0.5322283609576427
+        }
+      ],
+      "target_anchor": {
+        "x": 0.5089779005524862,
+        "y": 0.5322283609576427
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-09",
+      "part_ref": "part-450021",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1035,
+        "y_px": 448,
+        "width_px": 88,
+        "height_px": 19
+      },
+      "normalized": {
+        "x_pct": 71.47790055248619,
+        "y_pct": 41.25230202578269,
+        "width_pct": 6.077348066298343,
+        "height_pct": 1.7495395948434622
+      },
+      "label": "450021",
+      "source_occurrence_id": "45TT-p1-09",
+      "printed_label": "450021",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.7113259668508287,
+          "y": 0.42265193370165743
+        },
+        {
+          "x": 0.7071823204419889,
+          "y": 0.42265193370165743
+        },
+        {
+          "x": 0.6229281767955801,
+          "y": 0.5736648250460405
+        }
+      ],
+      "target_anchor": {
+        "x": 0.6229281767955801,
+        "y": 0.5736648250460405
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-10",
+      "part_ref": "part-450017",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1136,
+        "y_px": 495,
+        "width_px": 90,
+        "height_px": 20
+      },
+      "normalized": {
+        "x_pct": 78.45303867403315,
+        "y_pct": 45.58011049723757,
+        "width_pct": 6.2154696132596685,
+        "height_pct": 1.8416206261510129
+      },
+      "label": "450017",
+      "source_occurrence_id": "45TT-p1-10",
+      "printed_label": "450017",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.7803867403314917,
+          "y": 0.46500920810313073
+        },
+        {
+          "x": 0.7762430939226519,
+          "y": 0.46500920810313073
+        },
+        {
+          "x": 0.7361878453038674,
+          "y": 0.4972375690607735
+        }
+      ],
+      "target_anchor": {
+        "x": 0.7361878453038674,
+        "y": 0.4972375690607735
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-11",
+      "part_ref": "part-409013",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1153,
+        "y_px": 574,
+        "width_px": 90,
+        "height_px": 19
+      },
+      "normalized": {
+        "x_pct": 79.62707182320442,
+        "y_pct": 52.85451197053407,
+        "width_pct": 6.2154696132596685,
+        "height_pct": 1.7495395948434622
+      },
+      "label": "409013",
+      "source_occurrence_id": "45TT-p1-11",
+      "printed_label": "409013",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.7935082872928176,
+          "y": 0.5359116022099447
+        },
+        {
+          "x": 0.7879834254143646,
+          "y": 0.5359116022099447
+        },
+        {
+          "x": 0.7776243093922652,
+          "y": 0.5515653775322283
+        }
+      ],
+      "target_anchor": {
+        "x": 0.7776243093922652,
+        "y": 0.5515653775322283
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-12",
+      "part_ref": "part-402019",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1153,
+        "y_px": 640,
+        "width_px": 91,
+        "height_px": 20
+      },
+      "normalized": {
+        "x_pct": 79.62707182320442,
+        "y_pct": 58.93186003683241,
+        "width_pct": 6.2845303867403315,
+        "height_pct": 1.8416206261510129
+      },
+      "label": "402019",
+      "source_occurrence_id": "45TT-p1-12",
+      "printed_label": "402019",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.7921270718232044,
+          "y": 0.5985267034990792
+        },
+        {
+          "x": 0.7866022099447514,
+          "y": 0.5985267034990792
+        },
+        {
+          "x": 0.7458563535911602,
+          "y": 0.6325966850828729
+        }
+      ],
+      "target_anchor": {
+        "x": 0.7458563535911602,
+        "y": 0.6325966850828729
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-13",
+      "part_ref": "part-059057",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 1096,
+        "y_px": 829,
+        "width_px": 90,
+        "height_px": 19
+      },
+      "normalized": {
+        "x_pct": 75.69060773480663,
+        "y_pct": 76.33517495395948,
+        "width_pct": 6.2154696132596685,
+        "height_pct": 1.7495395948434622
+      },
+      "label": "059057",
+      "source_occurrence_id": "45TT-p1-13",
+      "printed_label": "059057",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.7534530386740331,
+          "y": 0.7734806629834254
+        },
+        {
+          "x": 0.744475138121547,
+          "y": 0.7311233885819521
+        }
+      ],
+      "target_anchor": {
+        "x": 0.744475138121547,
+        "y": 0.7311233885819521
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-14",
+      "part_ref": "part-404014F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 222,
+        "y_px": 702,
+        "width_px": 105,
+        "height_px": 19
+      },
+      "normalized": {
+        "x_pct": 15.331491712707182,
+        "y_pct": 64.64088397790056,
+        "width_pct": 7.251381215469613,
+        "height_pct": 1.7495395948434622
+      },
+      "label": "404014F",
+      "source_occurrence_id": "45TT-p1-14",
+      "printed_label": "404014F",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.2292817679558011,
+          "y": 0.6565377532228361
+        },
+        {
+          "x": 0.2575966850828729,
+          "y": 0.7246777163904236
+        }
+      ],
+      "target_anchor": {
+        "x": 0.2575966850828729,
+        "y": 0.7246777163904236
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-15",
+      "part_ref": "part-450009F",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 262,
+        "y_px": 856,
+        "width_px": 105,
+        "height_px": 19
+      },
+      "normalized": {
+        "x_pct": 18.093922651933703,
+        "y_pct": 78.82136279926335,
+        "width_pct": 7.251381215469613,
+        "height_pct": 1.7495395948434622
+      },
+      "label": "450009F",
+      "source_occurrence_id": "45TT-p1-15",
+      "printed_label": "450009F",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.2562154696132597,
+          "y": 0.7974217311233885
+        },
+        {
+          "x": 0.26795580110497236,
+          "y": 0.7955801104972375
+        },
+        {
+          "x": 0.32527624309392267,
+          "y": 0.6887661141804788
+        }
+      ],
+      "target_anchor": {
+        "x": 0.32527624309392267,
+        "y": 0.6887661141804788
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-16",
+      "part_ref": "part-409011",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 264,
+        "y_px": 943,
+        "width_px": 95,
+        "height_px": 20
+      },
+      "normalized": {
+        "x_pct": 18.23204419889503,
+        "y_pct": 86.83241252302025,
+        "width_pct": 6.560773480662983,
+        "height_pct": 1.8416206261510129
+      },
+      "label": "409011",
+      "source_occurrence_id": "45TT-p1-16",
+      "printed_label": "409011",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.2513812154696133,
+          "y": 0.8775322283609577
+        },
+        {
+          "x": 0.255524861878453,
+          "y": 0.8775322283609577
+        },
+        {
+          "x": 0.31146408839779005,
+          "y": 0.8093922651933702
+        }
+      ],
+      "target_anchor": {
+        "x": 0.31146408839779005,
+        "y": 0.8093922651933702
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-17",
+      "part_ref": "part-409013",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 606,
+        "y_px": 771,
+        "width_px": 90,
+        "height_px": 25
+      },
+      "normalized": {
+        "x_pct": 41.850828729281766,
+        "y_pct": 70.99447513812154,
+        "width_pct": 6.2154696132596685,
+        "height_pct": 2.3020257826887662
+      },
+      "label": "409013",
+      "source_occurrence_id": "45TT-p1-17",
+      "printed_label": "409013",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.449585635359116,
+          "y": 0.7292817679558011
+        },
+        {
+          "x": 0.4330110497237569,
+          "y": 0.7569060773480663
+        },
+        {
+          "x": 0.4026243093922652,
+          "y": 0.7311233885819521
+        }
+      ],
+      "target_anchor": {
+        "x": 0.4026243093922652,
+        "y": 0.7311233885819521
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-18",
+      "part_ref": "part-402006",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 714,
+        "y_px": 850,
+        "width_px": 90,
+        "height_px": 25
+      },
+      "normalized": {
+        "x_pct": 49.30939226519337,
+        "y_pct": 78.26887661141805,
+        "width_pct": 6.2154696132596685,
+        "height_pct": 2.3020257826887662
+      },
+      "label": "402006",
+      "source_occurrence_id": "45TT-p1-18",
+      "printed_label": "402006",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.5062154696132597,
+          "y": 0.7863720073664825
+        },
+        {
+          "x": 0.4951657458563536,
+          "y": 0.7679558011049724
+        },
+        {
+          "x": 0.5082872928176796,
+          "y": 0.7025782688766115
+        }
+      ],
+      "target_anchor": {
+        "x": 0.5082872928176796,
+        "y": 0.7025782688766115
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-19",
+      "part_ref": "part-359005",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 813,
+        "y_px": 830,
+        "width_px": 95,
+        "height_px": 19
+      },
+      "normalized": {
+        "x_pct": 56.146408839779006,
+        "y_pct": 76.42725598526704,
+        "width_pct": 6.560773480662983,
+        "height_pct": 1.7495395948434622
+      },
+      "label": "359005",
+      "source_occurrence_id": "45TT-p1-19",
+      "printed_label": "359005",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.56146408839779,
+          "y": 0.7716390423572744
+        },
+        {
+          "x": 0.5566298342541437,
+          "y": 0.7716390423572744
+        },
+        {
+          "x": 0.5497237569060773,
+          "y": 0.7053406998158379
+        }
+      ],
+      "target_anchor": {
+        "x": 0.5497237569060773,
+        "y": 0.7053406998158379
+      }
+    },
+    {
+      "hotspot_id": "45TT-p1-20",
+      "part_ref": "part-450018",
+      "page": 1,
+      "shape": {
+        "type": "rect",
+        "x_px": 638,
+        "y_px": 1015,
+        "width_px": 90,
+        "height_px": 19
+      },
+      "normalized": {
+        "x_pct": 44.06077348066298,
+        "y_pct": 93.4622467771639,
+        "width_pct": 6.2154696132596685,
+        "height_pct": 1.7495395948434622
+      },
+      "label": "450018",
+      "source_occurrence_id": "45TT-p1-20",
+      "printed_label": "450018",
+      "quantity_text": null,
+      "leader_polyline": [
+        {
+          "x": 0.43577348066298344,
+          "y": 0.9447513812154696
+        },
+        {
+          "x": 0.430939226519337,
+          "y": 0.9447513812154696
+        },
+        {
+          "x": 0.39571823204419887,
+          "y": 0.9152854511970534
+        }
+      ],
+      "target_anchor": {
+        "x": 0.39571823204419887,
+        "y": 0.9152854511970534
+      }
+    }
+  ],
+  "ui_defaults": {
+    "shape_render": "rect",
+    "show_labels": false,
+    "hotspot_style": "outline",
+    "tap_target_min_px": 24
+  },
+  "source_package": {
+    "image_sha256": "e80fc7a9b0a8e5e9d5681f54f5bb3164123c4fc82839b9ecc8031489eeb3c453",
+    "source_occurrences": 20
+  }
+}

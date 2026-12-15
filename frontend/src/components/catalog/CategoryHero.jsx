@@ -61,6 +61,7 @@ export function CategoryHeroSkeleton() {
 /** Renders a taxonomy category hero and brand-scoped merchandising context. */
 export default function CategoryHero({
   category,
+  pending = false,
   breadcrumbs = [],
   brand = '',
   brandLogo = '',
@@ -95,7 +96,7 @@ export default function CategoryHero({
         brandLogo={brandLogo}
         brandLabel={brandLabel || brand}
       />
-      <CategoryMerchandising category={category} brand={brand} />
+      <CategoryMerchandising category={category} brand={brand} pending={pending} />
     </>
   );
 }

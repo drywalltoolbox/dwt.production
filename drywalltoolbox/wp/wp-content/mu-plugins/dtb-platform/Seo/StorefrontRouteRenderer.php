@@ -343,7 +343,21 @@ final class DTB_StorefrontRouteRenderer {
 			$title = $route['title'];
 		}
 		$noindex   = self::has_noncanonical_catalog_query( $path ) || in_array( $path, [ '/returns', '/repairs/start' ], true );
-		$content   = self::render_content( $route, $path );
+		$catalog_page = null;
+		if ( '/products' === $path && ! $noindex ) {
+			$pagination = self::products_pagination_policy( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- public pagination.
+			$page = $pagination['page'];
+			$noindex = $pagination['noindex'];
+			$catalog_page = self::products_catalog_page( $page );
+			if ( $page > $catalog_page['max_pages'] ) {
+				self::not_found();
+			}
+			if ( $page > 1 ) {
+				$canonical = add_query_arg( 'page', $page, home_url( '/products' ) );
+				$title = 'Products - Page ' . $page . ' | Drywall Toolbox';
+			}
+		}
+		$content = self::render_content( $route, $path, $catalog_page );
 		$html      = self::replace_seo_tag( $shell, 'title', $title, 'text' );
 		$html      = self::replace_seo_tag( $html, 'description', $route['description'], 'content' );
 		$html      = self::replace_seo_tag( $html, 'robots', $noindex ? 'noindex, follow' : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1', 'content' );
@@ -1326,7 +1340,7 @@ final class DTB_StorefrontRouteRenderer {
 		};
 	}
 
-	private static function render_content( array $route, string $path ): string {
+	private static function render_content( array $route, string $path, ?array $catalog_page = null ): string {
 		$html  = '<main class="dtb-home-static-fallback dtb-route-static-content">';
 		$html .= '<h1>' . esc_html( $route['heading'] ) . '</h1>';
 		$html .= '<p>' . esc_html( $route['intro'] ) . '</p>';
@@ -1340,7 +1354,28 @@ final class DTB_StorefrontRouteRenderer {
 			}
 			$html .= '</ul></nav>';
 		}
-		if ( '/products' === $path && class_exists( 'DTB_SitemapUrlRepository' ) ) {
+		if ( null !== $catalog_page ) {
+			$html .= '<section aria-label="Products"><h2>Browse products</h2><ul>';
+			foreach ( $catalog_page['products'] as $product ) {
+				$slug = trim( (string) $product->get_slug() );
+				$name = trim( (string) $product->get_name() );
+				if ( '' !== $slug && '' !== $name ) {
+					$html .= '<li><a href="' . esc_url( home_url( '/products/' . rawurlencode( $slug ) ) ) . '">' . esc_html( $name ) . '</a></li>';
+				}
+			}
+			$html .= '</ul></section>';
+			if ( $catalog_page['max_pages'] > 1 ) {
+				$html .= '<nav aria-label="Product list pages"><ul>';
+				if ( $catalog_page['page'] > 1 ) {
+					$html .= '<li><a rel="prev" href="' . esc_url( self::catalog_page_url( '/products', $catalog_page['page'] - 1 ) ) . '">Previous product page</a></li>';
+				}
+				if ( $catalog_page['page'] < min( 100, $catalog_page['max_pages'] ) ) {
+					$html .= '<li><a rel="next" href="' . esc_url( self::catalog_page_url( '/products', $catalog_page['page'] + 1 ) ) . '">Next product page</a></li>';
+				}
+				$html .= '</ul></nav>';
+			}
+		}
+		if ( '/products' === $path && class_exists( 'DTB_SitemapUrlRepository' ) && ( null === $catalog_page || 1 === $catalog_page['page'] ) ) {
 			$browse_links = DTB_SitemapUrlRepository::homepage_links();
 			foreach (
 				[
@@ -1349,6 +1384,9 @@ final class DTB_StorefrontRouteRenderer {
 					'brands'     => [ 'Drywall tool brands', 'Browse manufacturers' ],
 				] as $group => [ $heading, $label ]
 			) {
+				if ( 'products' === $group && null !== $catalog_page ) {
+					continue;
+				}
 				$items = $browse_links[ $group ] ?? [];
 				if ( empty( $items ) ) {
 					continue;
@@ -1432,6 +1470,48 @@ final class DTB_StorefrontRouteRenderer {
 			}
 		}
 		return $html . '</main>';
+	}
+
+	/** Normalize public catalog pagination without indexing duplicate or invalid URLs. */
+	private static function products_pagination_policy( array $query ): array {
+		$raw_page = $query['page'] ?? null;
+		$valid = null === $raw_page || ( is_string( $raw_page ) && ctype_digit( $raw_page ) && (int) $raw_page >= 1 && (int) $raw_page <= 100 );
+		$page = $valid && null !== $raw_page ? (int) $raw_page : 1;
+		return [ 'page' => $page, 'noindex' => ! $valid || ( null !== $raw_page && 1 === $page ) ];
+	}
+
+	/** Read the same bounded, unfiltered catalog pages used by the storefront. */
+	private static function products_catalog_page( int $page ): array {
+		if ( ! class_exists( 'DTB_CatalogProductRepository' ) || ! function_exists( 'wc_get_products' ) ) {
+			self::unavailable( 'catalog_page_dependencies_missing' );
+		}
+		try {
+			$result = DTB_CatalogProductRepository::find_ids( [
+				'page' => $page, 'per_page' => 25, 'sort' => 'popular', 'include_total' => true,
+			] );
+			$ids = array_values( array_filter( array_map( 'absint', (array) ( $result['ids'] ?? [] ) ) ) );
+			$items = $ids ? wc_get_products( [
+				'include' => $ids, 'limit' => count( $ids ), 'status' => 'publish', 'return' => 'objects',
+			] ) : [];
+		} catch ( Throwable $error ) {
+			self::unavailable( 'catalog_page_query_failed' );
+		}
+		if ( ! is_array( $items ) || ! isset( $result['totalPages'] ) ) {
+			self::unavailable( 'catalog_page_query_invalid' );
+		}
+		$by_id = [];
+		foreach ( $items as $item ) {
+			if ( $item instanceof WC_Product ) {
+				$by_id[ $item->get_id() ] = $item;
+			}
+		}
+		$products = [];
+		foreach ( $ids as $id ) {
+			if ( isset( $by_id[ $id ] ) ) {
+				$products[] = $by_id[ $id ];
+			}
+		}
+		return [ 'page' => $page, 'max_pages' => max( 1, absint( $result['totalPages'] ) ), 'products' => $products ];
 	}
 
 	/** @return array<string,mixed> */

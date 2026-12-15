@@ -22,7 +22,7 @@ function categorySlug(category = {}) {
     .replace(/_/g, '-');
 }
 
-function IntentCard({ intent, target, brand }) {
+function IntentCard({ intent, target, brand, pending }) {
   const hasRoutableTarget = Boolean(target?.slug);
   const content = (
     <>
@@ -45,6 +45,8 @@ function IntentCard({ intent, target, brand }) {
     );
   }
 
+  if (pending) return <article className="dtb-category-intent-card" aria-hidden="true">{content}</article>;
+
   return (
     <Link className="dtb-category-intent-card" to={buildCategoryPageUrl(target.slug, brand)}>
       {content}
@@ -52,7 +54,7 @@ function IntentCard({ intent, target, brand }) {
   );
 }
 
-export default function CategoryMerchandising({ category, brand = '' }) {
+export default function CategoryMerchandising({ category, brand = '', pending = false }) {
   if (TOOL_SET_HELP_CATEGORY_SLUGS.has(categorySlug(category))) {
     return <ToolSetHelpLink />;
   }
@@ -85,6 +87,7 @@ export default function CategoryMerchandising({ category, brand = '' }) {
                 intent={intent}
                 target={resolveIntentTarget(intent, children)}
                 brand={brand}
+                pending={pending}
               />
             ))}
           </div>

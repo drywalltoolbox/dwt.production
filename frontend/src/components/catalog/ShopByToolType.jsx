@@ -9,7 +9,7 @@ import '../../styles/category-hero.css';
 import '../../styles/tool-type-merchandising.css';
 import '../../styles/selector-cards.css';
 
-export function ToolTypeTile({ category, showSelectorChevron = false, brand = '', imageLoading = 'lazy' }) {
+export function ToolTypeTile({ category, showSelectorChevron = false, brand = '', imageLoading = 'lazy', pending = false }) {
   const [imageFailed, setImageFailed] = useState(false);
   const image = resolveCategoryThumbnail(category);
   const responsiveImage = resolveCategoryThumbnailSet(category);
@@ -26,9 +26,10 @@ export function ToolTypeTile({ category, showSelectorChevron = false, brand = ''
     );
   }
 
+  const Tile = pending ? 'span' : Link;
   return (
-    <Link
-      to={buildCategoryPageUrl(category.slug, brand)}
+    <Tile
+      {...(pending ? { 'aria-hidden': true } : { to: buildCategoryPageUrl(category.slug, brand) })}
       className={`dtb-tool-type-tile${hasImage ? '' : ' dtb-tool-type-tile--no-image'}${showSelectorChevron ? ' dtb-tool-type-tile--selector' : ''}`}
     >
       <span className="dtb-tool-type-tile__media">
@@ -50,7 +51,7 @@ export function ToolTypeTile({ category, showSelectorChevron = false, brand = ''
       <span className="dtb-tool-type-tile__label">{category.name}</span>
       {description && !showSelectorChevron && <span className="dtb-tool-type-tile__description">{description}</span>}
       {showSelectorChevron && <ChevronRight size={15} strokeWidth={2} className="dtb-tool-type-tile__chevron" aria-hidden="true" />}
-    </Link>
+    </Tile>
   );
 }
 
@@ -69,7 +70,7 @@ export function ToolTypeTile({ category, showSelectorChevron = false, brand = ''
  * layout stability and fitment; the image element must not assert a legacy
  * 348x128 intrinsic ratio.
  */
-export default function ShopByToolType({ categories = [], parentLabel = '', brand = '', viewAllHref = '', homeVariant = false }) {
+export default function ShopByToolType({ categories = [], parentLabel = '', brand = '', viewAllHref = '', homeVariant = false, pending = false }) {
   const items = Array.isArray(categories) ? categories : [];
   if (items.length === 0) return null;
 
@@ -80,6 +81,7 @@ export default function ShopByToolType({ categories = [], parentLabel = '', bran
           key={category.slug}
           category={category}
           showSelectorChevron
+          pending={pending}
           brand={brand}
           imageLoading={homeVariant && index === 0 ? 'eager' : 'lazy'}
         />

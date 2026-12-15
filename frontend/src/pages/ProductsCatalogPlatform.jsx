@@ -43,6 +43,23 @@ import {
 } from '../utils/catalogFacets.js';
 import { fetchCatalogProducts } from '../services/catalogPlatformCache.js';
 import { normalizeCatalogDisplayName } from '../utils/catalogDtoAdapters.js';
+import catalogTaxonomy from '../../../products/catalog/source/taxonomy.json';
+
+// The checked-in taxonomy supplies initial presentation geometry while the
+// public category endpoint resolves. Runtime metadata remains authoritative.
+const taxonomyByKey = new Map(catalogTaxonomy.taxa.map((term) => [term.key, term]));
+const categoryPresentationBySlug = new Map(catalogTaxonomy.taxa.map((term) => {
+  const parent = taxonomyByKey.get(term.parent_key);
+  return [term.slug, {
+    slug: term.slug,
+    label: term.label,
+    parent: parent ? { slug: parent.slug, label: parent.label } : null,
+    children: catalogTaxonomy.taxa
+      .filter((child) => child.parent_key === term.key)
+      .sort((a, b) => a.sort - b.sort)
+      .map((child) => ({ slug: child.slug, label: child.label })),
+  }];
+}));
 
 // Canonical display category labels for the customer-facing filter UI.
 // Mirrors CategoryNormalizer::DISPLAY_CATEGORY_LABELS on the backend.
@@ -414,6 +431,9 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
 
   const { category: categoryMeta, loading: categoryMetaLoading, error: categoryMetaError } = useCatalogCategory(isCategoryPageRoute ? categoryPathSlug : null);
   const { navigation: storefrontNavigation } = useStorefrontNavigation();
+  const displayCategory = isCategoryPageRoute && !categoryMetaError
+    ? (categoryMeta?.slug === categoryPathSlug ? categoryMeta : categoryPresentationBySlug.get(categoryPathSlug))
+    : null;
   const navigationBrands = effectivePartsFilter === 1
     ? storefrontNavigation?.parts?.brands
     : storefrontNavigation?.brands;
@@ -566,21 +586,21 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
       : 'Shop professional drywall tools and accessories from leading drywall brands.';
 
   const categoryBreadcrumbs = useMemo(() => {
-    if (!isCategoryPageRoute || !categoryMeta) return [];
+    if (!isCategoryPageRoute || !displayCategory) return [];
     const brandFilter = selectedBrandFacet?.slug || selectedBrand;
     const crumbs = [{ label: 'Home', path: '/' }];
-    if (categoryMeta.parent?.slug) {
-      crumbs.push({ label: categoryMeta.parent.label, path: buildCategoryPageUrl(categoryMeta.parent.slug, brandFilter) });
+    if (displayCategory.parent?.slug) {
+      crumbs.push({ label: displayCategory.parent.label, path: buildCategoryPageUrl(displayCategory.parent.slug, brandFilter) });
     }
-    crumbs.push({ label: categoryMeta.label, path: buildCategoryPageUrl(categoryPathSlug, brandFilter) });
+    crumbs.push({ label: displayCategory.label, path: buildCategoryPageUrl(categoryPathSlug, brandFilter) });
     return crumbs;
-  }, [categoryMeta, categoryPathSlug, isCategoryPageRoute, selectedBrand, selectedBrandFacet]);
+  }, [displayCategory, categoryPathSlug, isCategoryPageRoute, selectedBrand, selectedBrandFacet]);
 
   const categoryToolTypes = useMemo(
     () => {
       const navGroup = normalizeCatalogNavigationGroups(storefrontNavigation?.shop)
         .find((group) => group.slug === categoryPathSlug);
-      const children = navGroup?.children || categoryMeta?.children || [];
+      const children = navGroup?.children || displayCategory?.children || [];
       return children
         .map((child) => ({
           ...child,
@@ -588,7 +608,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
         }))
         .filter((child) => child.name && child.slug);
     },
-    [categoryMeta?.children, categoryPathSlug, storefrontNavigation?.shop],
+    [displayCategory?.children, categoryPathSlug, storefrontNavigation?.shop],
   );
 
   const allProductsToolTypes = useMemo(
@@ -671,6 +691,12 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
       return !['page', 'dtb_storefront', 'gclid', 'fbclid'].includes(normalized)
         && !normalized.startsWith('utm_');
     });
+  const catalogPageParam = seoParams.get('page');
+  const invalidProductsPage = isAllProductsRoute && catalogPageParam !== null
+    && (!/^\d+$/.test(catalogPageParam) || Number(catalogPageParam) <= 1 || Number(catalogPageParam) > 100);
+  const canonicalCatalogPage = (isCategoryPageRoute || isAllProductsRoute)
+    && seoPage > 1 && seoPage <= 100 && /^\d+$/.test(catalogPageParam || '')
+    && !catalogFiltered && !taxonomyPagination;
   const setQuery = useCallback((patch, options = {}) => {
     const next = { ...query, ...patch };
     if (options.resetPage !== false) next.page = patch.page ?? 1;
@@ -904,13 +930,14 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
           These endpoints also provide route-specific server-rendered fallbacks, so
           transient API state must not flip a public URL to noindex. Search-result
           URLs and confirmed missing taxonomy/brand routes remain excluded. */}
-        <SEOHead title={isCategoryPageRoute && seoPage > 1 && !catalogFiltered && !taxonomyPagination ? `${pageSeoTitle} - Page ${seoPage}` : pageSeoTitle} description={pageSeoDescription} canonical={isCategoryPageRoute && seoPage > 1 && !catalogFiltered && !taxonomyPagination ? `${canonicalUrl}?page=${seoPage}` : canonicalUrl} schema={seoPage > 1 ? undefined : pageSeoSchema} noindex={(isPartsBrandRoute && !isPartsBrandSelectorRoute) || Boolean(searchQuery) || catalogFiltered || taxonomyPagination || brandSeoNotFound || categorySeoNotFound} />
+        <SEOHead title={canonicalCatalogPage ? `${pageSeoTitle} - Page ${seoPage}` : pageSeoTitle} description={pageSeoDescription} canonical={canonicalCatalogPage ? `${canonicalUrl}?page=${seoPage}` : canonicalUrl} schema={seoPage > 1 ? undefined : pageSeoSchema} noindex={(isPartsBrandRoute && !isPartsBrandSelectorRoute) || Boolean(searchQuery) || catalogFiltered || taxonomyPagination || invalidProductsPage || brandSeoNotFound || categorySeoNotFound} />
       <div className={`dtb-container dtb-container--fluid py-4 pt-6${isCategoryPageRoute ? ' dtb-catalog-category-layout' : ''}${showBrandLanding ? ' dtb-catalog-brand-layout' : ''}${!isCategoryPageRoute && isCategoryProductRoute ? ' dtb-catalog-category-product-layout' : ''}`}>
         {isCategoryPageRoute && (
-          categoryMeta ? (
+          displayCategory ? (
             <>
               <CategoryHero
-                category={categoryMeta}
+                category={displayCategory}
+                pending={categoryMeta?.slug !== categoryPathSlug}
                 breadcrumbs={categoryBreadcrumbs}
                 brand={selectedBrandFacet?.slug || selectedBrand}
                 brandLogo={selectedBrandLogo}
@@ -920,8 +947,8 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
                 onAddToCart={handleAddToCart}
                 onOpenProduct={openModal}
               />
-              {Array.isArray(categoryMeta.children) && categoryMeta.children.length > 0 && (
-                <ShopByToolType categories={categoryToolTypes} parentLabel={categoryMeta.label} brand={selectedBrandFacet?.slug || selectedBrand} />
+              {Array.isArray(displayCategory.children) && displayCategory.children.length > 0 && (
+                <ShopByToolType categories={categoryToolTypes} pending={categoryMeta?.slug !== categoryPathSlug} parentLabel={displayCategory.label} brand={selectedBrandFacet?.slug || selectedBrand} />
               )}
             </>
           ) : categoryMetaError ? (
