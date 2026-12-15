@@ -15,6 +15,6 @@ export const PLACEHOLDER_IMAGE = PHOTO_COMING_SOON_IMAGE;
 
 export function isCatalogPlaceholderImage(source) {
   const normalized = String(source || '').trim().toLowerCase().split(/[?#]/, 1)[0];
-  return normalized.includes('photo-coming-soon-placeholder.webp')
+  return normalized.includes('photo-coming-soon-placeholder')
     || normalized.includes('no-image-placeholder');
 }

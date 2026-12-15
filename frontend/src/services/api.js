@@ -329,15 +329,21 @@ export function normalizeProduct(wcProduct) {
   const images = rawImages
     .map((img) => (typeof img === 'string' ? img : (img?.src ?? '')))
     .filter((src) => Boolean(src) && !isCatalogPlaceholderImage(src));
-  const image_srcset = typeof primaryRawImage === 'string'
-    ? (wcProduct.image_srcset || '')
-    : (primaryRawImage?.srcset || wcProduct.image_srcset || '');
-  const image_sizes = typeof primaryRawImage === 'string'
-    ? (wcProduct.image_sizes || '')
-    : (primaryRawImage?.sizes || wcProduct.image_sizes || '');
-  const image_thumbnail = typeof primaryRawImage === 'string'
-    ? (wcProduct.image_thumbnail || '')
-    : (primaryRawImage?.thumbnail || wcProduct.image_thumbnail || '');
+  const image_srcset = !primaryRawImage
+    ? ''
+    : typeof primaryRawImage === 'string'
+      ? (wcProduct.image_srcset || '')
+      : (primaryRawImage?.srcset || wcProduct.image_srcset || '');
+  const image_sizes = !primaryRawImage
+    ? ''
+    : typeof primaryRawImage === 'string'
+      ? (wcProduct.image_sizes || '')
+      : (primaryRawImage?.sizes || wcProduct.image_sizes || '');
+  const image_thumbnail = !primaryRawImage
+    ? ''
+    : typeof primaryRawImage === 'string'
+      ? (wcProduct.image_thumbnail || '')
+      : (primaryRawImage?.thumbnail || wcProduct.image_thumbnail || '');
 
   // Images: prefer array of src strings; keep single `image` for legacy compat.
   // Handle both WooCommerce image objects ({ src, id, ... }) and plain string URLs
