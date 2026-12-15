@@ -234,7 +234,7 @@ function ProductCategoryCard({ brand, brandSlug, category, index, partsSelector 
   const hasSlideshow = isAllProducts && allProductsImages.length > 0;
   const slideshowKey = `${brandToSlug(brand)}:${allProductsImages.join('|')}`;
   const brandPath = brandSlug || brandToSlug(brand);
-  const to = schematicSelector ? undefined : isAllProducts
+  const to = schematicSelector ? category.schematicPath : isAllProducts
     ? (partsSelector ? `/parts/brands/${encodeURIComponent(brandPath)}?all=1` : `/products/brands/${brandPath}/categories/all-products`)
     : (partsSelector
       ? `/parts/brands/${encodeURIComponent(brandPath)}/categories/${encodeURIComponent(category.slug || category.key)}`
@@ -272,7 +272,7 @@ function ProductCategoryCard({ brand, brandSlug, category, index, partsSelector 
         category?.selectorCardClassName || '',
       ].filter(Boolean).join(' ')}
       showChevron={false}
-      onClick={schematicSelector ? () => onSelectCategory?.(category) : undefined}
+      onClick={schematicSelector && !to ? () => onSelectCategory?.(category) : undefined}
     />
   );
 }

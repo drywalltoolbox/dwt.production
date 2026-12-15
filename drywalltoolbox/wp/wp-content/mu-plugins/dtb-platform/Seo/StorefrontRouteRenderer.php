@@ -663,17 +663,15 @@ final class DTB_StorefrontRouteRenderer {
 			self::unavailable( 'taxonomy_missing' );
 		}
 		$brand_taxonomy = class_exists( 'DTB_SitemapUrlRepository' ) ? DTB_SitemapUrlRepository::brand_taxonomy() : '';
-		// Brand URLs use the canonical brand slug (e.g. columbia-taping-tools),
-		// while the WooCommerce brand term uses the label-derived slug
-		// (e.g. columbia-tools). Resolve the URL slug to the term slug first,
-		// so direct visits load instead of 404ing.
-		if ( '' !== $brand_taxonomy && $brand_taxonomy === $taxonomy && class_exists( 'DTB_BrandNormalizer' ) ) {
+		// Prefer the actual term slug used by sitemap and navigation links.
+		// Canonical brand aliases can still resolve to the label-derived term.
+		$term = get_term_by( 'slug', $slug, $taxonomy );
+		if ( false === $term && '' !== $brand_taxonomy && $brand_taxonomy === $taxonomy && class_exists( 'DTB_BrandNormalizer' ) ) {
 			$label = DTB_BrandNormalizer::label_from_slug( $slug );
 			if ( '' !== $label ) {
-				$slug = sanitize_title( $label );
+				$term = get_term_by( 'slug', sanitize_title( $label ), $taxonomy );
 			}
 		}
-		$term = get_term_by( 'slug', $slug, $taxonomy );
 		if ( is_wp_error( $term ) ) {
 			self::unavailable( 'term_lookup_error' );
 		}
@@ -689,8 +687,8 @@ final class DTB_StorefrontRouteRenderer {
 
 		$is_product_cat    = 'product_cat' === $taxonomy;
 		$is_product_brand  = '' !== $brand_taxonomy && $brand_taxonomy === $taxonomy;
-		$page              = isset( $_GET['page'] ) ? absint( wp_unslash( $_GET['page'] ) ) : 1; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- public, read-only catalog pagination.
-		$page              = max( 1, min( 100, $page ) );
+		$pagination        = self::taxonomy_pagination_policy( $_GET, $parts, $is_product_cat, self::has_noncanonical_catalog_query( $path ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- public catalog pagination.
+		$page              = $pagination['page'];
 		$products          = [];
 		$max_pages         = 1;
 		if ( $is_product_cat || $is_product_brand ) {
@@ -777,7 +775,7 @@ final class DTB_StorefrontRouteRenderer {
 			if ( $max_pages > 1 ) {
 				$content .= '<nav aria-label="Product list pages"><ul>';
 				if ( $page > 1 ) {
-					$previous_url = add_query_arg( [ 'page' => $page - 1 ], home_url( $path ) );
+					$previous_url = $page > 2 ? add_query_arg( [ 'page' => $page - 1 ], home_url( $path ) ) : home_url( $path );
 					$content .= '<li><a rel="prev" href="' . esc_url( $previous_url ) . '">Previous product page</a></li>';
 				}
 				if ( $page < $max_pages ) {
@@ -788,8 +786,13 @@ final class DTB_StorefrontRouteRenderer {
 			}
 		}
 		$content .= '</main>';
-		$noindex = $parts || isset( $_GET['page'] ) || isset( $_GET['per_page'] ) || self::has_noncanonical_catalog_query( $path ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- public, read-only catalog filters and pagination.
-		$schema = $noindex ? null : self::build_taxonomy_schema( $taxonomy, $term, $path, $products, $description, $is_product_cat, $is_product_brand, $parts );
+		$noindex = $pagination['noindex'];
+		$paginated = $page > 1 && ! $noindex;
+		if ( $paginated ) {
+			$canonical = add_query_arg( 'page', $page, $canonical );
+			$title = $term->name . ' - Page ' . $page . ' | Drywall Toolbox';
+		}
+		$schema = $noindex || $paginated ? null : self::build_taxonomy_schema( $taxonomy, $term, $path, $products, $description, $is_product_cat, $is_product_brand, $parts );
 		self::render_route_document( $title, $description, $canonical, $content, $method, $noindex, '', $schema );
 	}
 
@@ -1350,6 +1353,20 @@ final class DTB_StorefrontRouteRenderer {
 				}
 				$html .= '</ul></nav>';
 			}
+			// Expose the same canonical schematic routes used by the sitemap.
+			// Bound each read to the repository's page size.
+			$schematics = DTB_SitemapUrlRepository::schematic_urls( 1 );
+			if ( $schematics ) {
+				$html .= '<nav aria-label="Tool schematics"><h2>Browse tool schematics</h2><ul>';
+				foreach ( $schematics as $schematic ) {
+					$url   = (string) ( $schematic['loc'] ?? '' );
+					$label = (string) ( $schematic['label'] ?? '' );
+					if ( '' !== $url && '' !== $label ) {
+						$html .= '<li><a href="' . esc_url( $url ) . '">' . esc_html( $label ) . '</a></li>';
+					}
+				}
+				$html .= '</ul></nav>';
+			}
 		}
 		if ( '/products/brands' === $path && class_exists( 'DTB_SitemapUrlRepository' ) ) {
 			$brand_links = DTB_SitemapUrlRepository::brand_links();
@@ -1488,8 +1505,17 @@ final class DTB_StorefrontRouteRenderer {
 		return is_string( $result ) ? $result : null;
 	}
 
+	/** @return array{page:int,noindex:bool} */
+	private static function taxonomy_pagination_policy( array $query, bool $parts, bool $category, bool $filtered ): array {
+		$raw_page   = $query['page'] ?? '';
+		$valid_page = is_string( $raw_page ) && '' !== $raw_page && ctype_digit( $raw_page ) && (int) $raw_page <= 100;
+		$page       = $valid_page ? max( 1, (int) $raw_page ) : 1;
+		$noindex    = $parts || isset( $query['per_page'] ) || $filtered || ( isset( $query['page'] ) && ( ! $valid_page || $page <= 1 || ! $category ) );
+		return [ 'page' => $page, 'noindex' => $noindex ];
+	}
+
 	private static function has_noncanonical_catalog_query( string $path ): bool {
-		if ( ! in_array( $path, [ '/products', '/products/brands', '/parts' ], true ) && ! preg_match( '~^(?:/category/[a-z0-9-]+|/parts/brands/[a-z0-9-]+)$~D', $path ) ) {
+		if ( ! in_array( $path, [ '/products', '/products/brands', '/parts' ], true ) && ! preg_match( '~^(?:/category/[a-z0-9-]+|/parts/brands/[a-z0-9-]+|/products/brands/[a-z0-9-]+)$~D', $path ) ) {
 			return false;
 		}
 		foreach ( array_keys( $_GET ) as $key ) {

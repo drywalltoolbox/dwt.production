@@ -1,0 +1,599 @@
+66.249.70.104 drywalltoolbox.com - [15/Dec/2026:08:33:53 +0000] "GET /products/level5-entry-to-automatic-finishing-set?attribute_configuration=With+Automatic+Taper HTTP/1.1" 200 3374 "-" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 1.130 1.647 1.646 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-k53m
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:33:53 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797323632.8650600910186767578125 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.447 0.447 0.447 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-qqwm
+
+66.249.70.104 drywalltoolbox.com - [15/Dec/2026:08:33:51 +0000] "GET /product/level5-entry-to-automatic-finishing-set/?attribute_configuration=With+Automatic+Taper HTTP/1.1" 301 368 "-" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.067 0.067 0.067 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-k53m
+
+66.249.70.103 drywalltoolbox.com - [15/Dec/2026:08:32:44 +0000] "GET /products/tapetech-easyclean-automatic-taper?attribute_pa_model=carbon-fiber HTTP/1.1" 200 3324 "-" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 1.191 1.784 1.785 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-7l94
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:32:44 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797323564.2091300487518310546875 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.527 0.527 0.528 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-qqwm
+
+66.249.70.103 drywalltoolbox.com - [15/Dec/2026:08:32:42 +0000] "GET /products/tapetech-easyclean-automatic-taper/?attribute_pa_model=carbon-fiber HTTP/1.1" 301 350 "-" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.068 0.068 0.068 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-7l94
+
+66.249.70.101 drywalltoolbox.com - [15/Dec/2026:08:31:39 +0000] "GET /products/columbia-predator-one-handle?attribute_model=4%27+Fixed HTTP/1.1" 200 3257 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 1.319 2.267 2.267 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-58h0
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:31:39 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797323498.9704530239105224609375 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.875 0.875 0.876 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-pw2b
+
+66.249.70.102 drywalltoolbox.com - [15/Dec/2026:08:31:37 +0000] "GET /products/columbia-predator-one-handle/?attribute_model=4%27+Fixed HTTP/1.1" 301 339 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.067 0.067 0.067 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-58h0
+
+66.249.70.104 drywalltoolbox.com - [15/Dec/2026:08:26:49 +0000] "GET /products/columbia-one-handle?attribute_model=Stubby HTTP/1.1" 200 3286 "-" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.798 1.362 1.363 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-1v0v
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:26:49 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797323208.7925279140472412109375 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.492 0.492 0.492 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-ttcl
+
+66.249.70.103 drywalltoolbox.com - [15/Dec/2026:08:26:47 +0000] "GET /products/columbia-one-handle/?attribute_model=Stubby HTTP/1.1" 301 326 "-" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-58h0
+
+66.249.70.105 drywalltoolbox.com - [15/Dec/2026:08:26:42 +0000] "GET /products/6-32-x-3-8-hex-bolt HTTP/1.1" 200 2879 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 1.072 1.673 1.673 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-7l94
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:26:41 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797323201.4093830585479736328125 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.530 0.530 0.531 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-qqwm
+
+66.249.70.104 drywalltoolbox.com - [15/Dec/2026:08:26:41 +0000] "GET /products/6-32-x-3-8-hex-bolt HTTP/1.1" 200 2879 "-" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.977 0.987 0.987 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-1v0v
+
+66.249.70.104 drywalltoolbox.com - [15/Dec/2026:08:26:40 +0000] "GET /products/6-32-x-3-8-hex-bolt/ HTTP/1.1" 301 303 "-" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.003 0.003 0.004 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-1v0v
+
+66.249.70.104 drywalltoolbox.com - [15/Dec/2026:08:26:40 +0000] "GET /products/6-32-x-3-8-hex-bolt/ HTTP/1.1" 301 303 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.003 0.003 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-1v0v
+
+66.249.70.103 drywalltoolbox.com - [15/Dec/2026:08:26:17 +0000] "GET /products/platinum-nail-spotter?attribute_size=2%22 HTTP/1.1" 200 3249 "-" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 1.247 1.261 1.260 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-58h0
+
+66.249.70.105 drywalltoolbox.com - [15/Dec/2026:08:26:16 +0000] "GET /products/platinum-nail-spotter/?attribute_size=2%22 HTTP/1.1" 301 325 "-" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.075 0.075 0.074 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-7l94
+
+66.249.70.103 drywalltoolbox.com - [15/Dec/2026:08:25:34 +0000] "GET /products/surpro-s1x-magnesium-drywall-stilts?attribute_height-range=21%22-31%22 HTTP/1.1" 200 3430 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.837 1.334 1.333 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-58h0
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:25:34 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797323133.5895750522613525390625 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.468 0.468 0.469 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-pw2b
+
+134.138.52.25 drywalltoolbox.com - [15/Dec/2026:08:25:33 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp/wpmcp_be5d2bc12adde0ef53f30dff8a20486c1c6f3920a7fad0d8b4ec120b0db2f60a HTTP/1.1" 200 206 "-" "openai-mcp/1.0.0 (Codex)" | TLSv1.3 | 1.689 1.689 1.689 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east1-k53m
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:25:33 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797323132.6221740245819091796875 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.484 0.484 0.483 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-pw2b
+
+66.249.70.104 drywalltoolbox.com - [15/Dec/2026:08:25:32 +0000] "GET /product/surpro-s1x-magnesium-drywall-stilts/?attribute_height-range=21%22-31%22 HTTP/1.1" 301 354 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.002 0.002 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-1v0v
+
+66.249.70.105 drywalltoolbox.com - [15/Dec/2026:08:24:45 +0000] "GET /products/inner-roller HTTP/1.1" 200 2737 "-" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 1.100 1.675 1.675 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-7l94
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:24:45 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797323085.2808818817138671875000 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.504 0.504 0.505 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-qqwm
+
+66.249.70.103 drywalltoolbox.com - [15/Dec/2026:08:24:43 +0000] "GET /products/inner-roller/ HTTP/1.1" 301 296 "-" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.070 0.070 0.070 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-58h0
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:54 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1868 "-" "undici" | TLSv1.3 | 0.775 0.775 0.775 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:54 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 104 "-" "undici" | TLSv1.3 | 0.680 0.680 0.679 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:53 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 153534 "-" "undici" | TLSv1.3 | 1.020 1.027 1.027 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:52 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1065 "-" "undici" | TLSv1.3 | 0.724 0.724 0.724 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:52 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.685 0.685 0.685 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:51 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 202 0 "-" "undici" | TLSv1.3 | 0.798 0.798 0.798 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:50 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 967 "-" "undici" | TLSv1.3 | 1.013 1.013 1.013 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:49 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "node" | TLSv1.3 | 0.754 0.754 0.755 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:48 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp/.well-known/openid-configuration HTTP/1.1" 200 1070 "-" "node" | TLSv1.3 | 0.727 0.727 0.727 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:47 +0000] "GET /.well-known/openid-configuration/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:47 +0000] "GET /.well-known/oauth-authorization-server HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.004 0.004 0.004 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:47 +0000] "GET /.well-known/oauth-authorization-server/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.002 0.002 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:47 +0000] "GET /.well-known/oauth-protected-resource HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.002 0.002 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:47 +0000] "GET /.well-known/oauth-protected-resource/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.004 0.004 0.004 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:46 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 1.252 1.252 1.252 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:23:46 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797323026.2794580459594726562500 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.440 0.440 0.441 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-ttcl
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:41 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 499 0 "-" "undici" | TLSv1.3 | - 0.802 0.803 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:41 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1065 "-" "undici" | TLSv1.3 | 0.784 0.784 0.784 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:41 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.704 0.704 0.704 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:40 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 202 0 "-" "undici" | TLSv1.3 | 0.705 0.705 0.705 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:40 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 967 "-" "undici" | TLSv1.3 | 0.767 0.767 0.768 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:39 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "node" | TLSv1.3 | 0.727 0.727 0.727 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:38 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp/.well-known/openid-configuration HTTP/1.1" 200 1070 "-" "node" | TLSv1.3 | 0.744 0.744 0.744 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:37 +0000] "GET /.well-known/openid-configuration/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.002 0.002 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:37 +0000] "GET /.well-known/oauth-authorization-server HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.005 0.005 0.006 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:36 +0000] "GET /.well-known/oauth-authorization-server/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.004 0.004 0.004 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:36 +0000] "GET /.well-known/oauth-protected-resource HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.005 0.005 0.005 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:36 +0000] "GET /.well-known/oauth-protected-resource/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.004 0.004 0.004 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:23:36 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 1.668 1.668 1.668 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-279j
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:23:36 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797323015.7293770313262939453125 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.504 0.504 0.504 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-qqwm
+
+134.138.52.18 drywalltoolbox.com - [15/Dec/2026:08:23:36 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp/wpmcp_be5d2bc12adde0ef53f30dff8a20486c1c6f3920a7fad0d8b4ec120b0db2f60a HTTP/1.1" 200 369 "-" "openai-mcp/1.0.0 (Codex)" | TLSv1.3 | 1.620 1.620 1.620 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east1-1v0v
+
+114.119.150.68 drywalltoolbox.com - [15/Dec/2026:08:22:19 +0000] "GET /products/4-40-hex-nut HTTP/1.1" 200 2783 "https://drywalltoolbox.com/products/brands/columbia-tools?page=6" "Mozilla/5.0 (Linux; Android 7.0;) AppleWebKit/537.36 (HTML, like Gecko) Mobile Safari/537.36 (compatible; PetalBot;+https://webmaster.petalsearch.com/site/petalbot)" | TLSv1.3 | 1.134 1.994 1.994 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq asia-southeast1-vgwm
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:22:19 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797322938.2444009780883789062500 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.794 0.794 0.794 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-qqwm
+
+114.119.147.58 drywalltoolbox.com - [15/Dec/2026:08:20:55 +0000] "GET /products/columbia-one-handle HTTP/1.1" 200 3286 "https://drywalltoolbox.com/category/handles?page=1" "Mozilla/5.0 (Linux; Android 7.0;) AppleWebKit/537.36 (HTML, like Gecko) Mobile Safari/537.36 (compatible; PetalBot;+https://webmaster.petalsearch.com/site/petalbot)" | TLSv1.3 | 1.287 1.840 1.840 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq asia-southeast1-gdb8
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:20:55 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797322854.5786609649658203125000 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.484 0.484 0.484 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-qqwm
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:48 +0000] "GET /category/replacement-parts?page=2 HTTP/1.1" 200 3782 "-" "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36 DTB-Audit/3.1" | TLSv1.3 | - - 0.000 HIT 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+114.119.147.58 drywalltoolbox.com - [15/Dec/2026:08:19:30 +0000] "GET /wp/wp-content/uploads/2026/media/columbia_tools_ct54_01.webp HTTP/1.1" 200 458624 "https://drywalltoolbox.com/products/return-spring-3" "Mozilla/5.0 (Linux; Android 7.0;) AppleWebKit/537.36 (HTML, like Gecko) Mobile Safari/537.36 (compatible; PetalBot;+https://webmaster.petalsearch.com/site/petalbot)" | TLSv1.3 | - - 0.642 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq asia-southeast1-vgwm
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:30 +0000] "GET /category/replacement-parts?page=2 HTTP/1.1" 200 3782 "-" "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36 DTB-Audit/3.1" | TLSv1.3 | 0.508 0.512 0.512 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:27 +0000] "GET /category/flat-boxes?page=2 HTTP/1.1" 404 0 "-" "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36 DTB-Audit/3.1" | TLSv1.3 | 0.432 0.432 0.431 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:25 +0000] "GET /category/automatic-tapers?page=2 HTTP/1.1" 404 0 "-" "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36 DTB-Audit/3.1" | TLSv1.3 | 0.447 0.447 0.448 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:17 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1868 "-" "undici" | TLSv1.3 | 0.799 0.799 0.798 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:17 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 104 "-" "undici" | TLSv1.3 | 0.699 0.699 0.700 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:16 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 153534 "-" "undici" | TLSv1.3 | 1.082 1.090 1.090 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:14 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.822 0.822 0.821 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:14 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1065 "-" "undici" | TLSv1.3 | 0.782 0.782 0.782 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:13 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 202 0 "-" "undici" | TLSv1.3 | 0.719 0.719 0.719 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:13 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 967 "-" "undici" | TLSv1.3 | 1.006 1.006 1.006 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:11 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "node" | TLSv1.3 | 0.748 0.748 0.748 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:10 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp/.well-known/openid-configuration HTTP/1.1" 200 1070 "-" "node" | TLSv1.3 | 0.806 0.806 0.806 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:09 +0000] "GET /.well-known/openid-configuration/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.002 0.002 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:09 +0000] "GET /.well-known/oauth-authorization-server HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:09 +0000] "GET /.well-known/oauth-authorization-server/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:09 +0000] "GET /.well-known/oauth-protected-resource HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.005 0.005 0.006 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:09 +0000] "GET /.well-known/oauth-protected-resource/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.005 0.005 0.005 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:08 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.744 0.744 0.744 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:04 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 499 0 "-" "undici" | TLSv1.3 | - 0.831 0.830 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:04 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.869 0.869 0.868 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:04 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1065 "-" "undici" | TLSv1.3 | 0.844 0.844 0.844 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:03 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 202 0 "-" "undici" | TLSv1.3 | 0.833 0.833 0.834 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+134.138.52.21 drywalltoolbox.com - [15/Dec/2026:08:19:02 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp/wpmcp_be5d2bc12adde0ef53f30dff8a20486c1c6f3920a7fad0d8b4ec120b0db2f60a HTTP/1.1" 200 1186 "-" "openai-mcp/1.0.0 (Codex)" | TLSv1.3 | 1.427 1.427 1.427 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east1-7l94
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:02 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 967 "-" "undici" | TLSv1.3 | 0.832 0.832 0.831 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:01 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "node" | TLSv1.3 | 0.684 0.684 0.684 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:19:00 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp/.well-known/openid-configuration HTTP/1.1" 200 1070 "-" "node" | TLSv1.3 | 0.746 0.746 0.746 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:18:59 +0000] "GET /.well-known/openid-configuration/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:18:59 +0000] "GET /.well-known/oauth-authorization-server HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:18:59 +0000] "GET /.well-known/oauth-authorization-server/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.005 0.005 0.006 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:18:58 +0000] "GET /.well-known/oauth-protected-resource HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:18:58 +0000] "GET /.well-known/oauth-protected-resource/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.005 0.005 0.005 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:18:58 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 1.649 1.649 1.648 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:18:58 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797322737.8960740566253662109375 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.475 0.475 0.474 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-ttcl
+
+114.119.133.191 drywalltoolbox.com - [15/Dec/2026:08:18:08 +0000] "GET /products/columbia-predator-matrix-handle HTTP/1.1" 200 3302 "https://drywalltoolbox.com/category/handles?page=1" "Mozilla/5.0 (Linux; Android 8.0.0; SM-G955U Build/R16NW) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Mobile Safari/537.36" | TLSv1.3 | 1.538 2.116 2.117 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq asia-southeast1-vgwm
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:18:08 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797322687.6233758926391601562500 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.503 0.503 0.503 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-pw2b
+
+134.138.52.19 drywalltoolbox.com - [15/Dec/2026:08:17:10 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp/wpmcp_be5d2bc12adde0ef53f30dff8a20486c1c6f3920a7fad0d8b4ec120b0db2f60a HTTP/1.1" 200 1332 "-" "openai-mcp/1.0.0 (Codex)" | TLSv1.3 | 1.268 1.273 1.272 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east1-58h0
+
+134.138.52.27 drywalltoolbox.com - [15/Dec/2026:08:17:09 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp/wpmcp_be5d2bc12adde0ef53f30dff8a20486c1c6f3920a7fad0d8b4ec120b0db2f60a HTTP/1.1" 200 361 "-" "openai-mcp/1.0.0 (Codex)" | TLSv1.3 | 1.147 1.147 1.147 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east1-7l94
+
+134.138.52.26 drywalltoolbox.com - [15/Dec/2026:08:17:09 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp/wpmcp_be5d2bc12adde0ef53f30dff8a20486c1c6f3920a7fad0d8b4ec120b0db2f60a HTTP/1.1" 200 373 "-" "openai-mcp/1.0.0 (Codex)" | TLSv1.3 | 1.127 1.127 1.126 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east1-1v0v
+
+66.249.70.101 drywalltoolbox.com - [15/Dec/2026:08:16:49 +0000] "GET /products/surpro-s1x-aluminum-drywall-stilts?attribute_height-range=26%22-40%22 HTTP/1.1" 200 3268 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.747 0.757 0.757 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-k53m
+
+66.249.70.102 drywalltoolbox.com - [15/Dec/2026:08:16:49 +0000] "GET /products/surpro-s1x-aluminum-drywall-stilts/?attribute_height-range=26%22-40%22 HTTP/1.1" 301 353 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.003 0.003 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-7l94
+
+114.119.154.77 drywalltoolbox.com - [15/Dec/2026:08:16:44 +0000] "GET /products/ratchet-gear HTTP/1.1" 200 2811 "https://drywalltoolbox.com/products/brands/columbia-tools?page=5" "Mozilla/5.0 (Linux; Android 7.0;) AppleWebKit/537.36 (HTML, like Gecko) Mobile Safari/537.36 (compatible; PetalBot;+https://webmaster.petalsearch.com/site/petalbot)" | TLSv1.3 | 1.020 1.552 1.552 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq asia-southeast1-vgwm
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:16:44 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797322603.5609700679779052734375 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.463 0.463 0.463 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-qqwm
+
+66.249.70.103 drywalltoolbox.com - [15/Dec/2026:08:16:25 +0000] "GET /products/columbia-standard-flusher?attribute_size=3%22+Widetrack HTTP/1.1" 200 3415 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.717 0.725 0.725 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-58h0
+
+66.249.70.101 drywalltoolbox.com - [15/Dec/2026:08:16:24 +0000] "GET /product/columbia-standard-flusher/?attribute_size=3%22+Widetrack HTTP/1.1" 301 339 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.002 0.002 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-k53m
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:24 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1868 "-" "undici" | TLSv1.3 | 0.768 0.768 0.768 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:24 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 104 "-" "undici" | TLSv1.3 | 0.741 0.741 0.742 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:23 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 153534 "-" "undici" | TLSv1.3 | 1.040 1.105 1.105 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:22 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1065 "-" "undici" | TLSv1.3 | 0.806 0.806 0.806 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:22 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.771 0.771 0.770 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:21 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 202 0 "-" "undici" | TLSv1.3 | 0.800 0.800 0.800 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:20 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 967 "-" "undici" | TLSv1.3 | 1.121 1.121 1.120 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:18 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "node" | TLSv1.3 | 0.723 0.723 0.723 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:17 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp/.well-known/openid-configuration HTTP/1.1" 200 1070 "-" "node" | TLSv1.3 | 0.718 0.718 0.718 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:17 +0000] "GET /.well-known/openid-configuration/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:16 +0000] "GET /.well-known/oauth-authorization-server HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.004 0.004 0.004 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:16 +0000] "GET /.well-known/oauth-authorization-server/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.002 0.002 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:16 +0000] "GET /.well-known/oauth-protected-resource HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.002 0.002 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:16 +0000] "GET /.well-known/oauth-protected-resource/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.004 0.004 0.005 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:16 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.742 0.742 0.741 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:11 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 499 0 "-" "undici" | TLSv1.3 | - 0.925 0.925 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:11 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.966 0.966 0.966 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:11 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1065 "-" "undici" | TLSv1.3 | 0.929 0.929 0.929 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:10 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 202 0 "-" "undici" | TLSv1.3 | 0.845 0.845 0.844 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:09 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 967 "-" "undici" | TLSv1.3 | 0.801 0.801 0.802 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:08 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "node" | TLSv1.3 | 0.790 0.790 0.790 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:07 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp/.well-known/openid-configuration HTTP/1.1" 200 1070 "-" "node" | TLSv1.3 | 0.777 0.777 0.777 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:06 +0000] "GET /.well-known/openid-configuration/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.004 0.004 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:06 +0000] "GET /.well-known/oauth-authorization-server HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.004 0.004 0.005 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:06 +0000] "GET /.well-known/oauth-authorization-server/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.004 0.004 0.004 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:06 +0000] "GET /.well-known/oauth-protected-resource HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.004 0.004 0.004 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:06 +0000] "GET /.well-known/oauth-protected-resource/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.005 0.005 0.006 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:16:05 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 2.031 2.031 2.030 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-279j
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:16:05 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797322565.1300120353698730468750 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.786 0.786 0.787 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-ttcl
+
+114.119.133.191 drywalltoolbox.com - [15/Dec/2026:08:15:24 +0000] "GET /products/tapetech-combo-corner-flusher HTTP/1.1" 200 3274 "https://drywalltoolbox.com/category/automatic-taping-tools?brand=platinum-drywall-tools" "Mozilla/5.0 (Linux; Android 7.0;) AppleWebKit/537.36 (HTML, like Gecko) Mobile Safari/537.36 (compatible; PetalBot;+https://webmaster.petalsearch.com/site/petalbot)" | TLSv1.3 | 1.043 1.049 1.049 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq asia-southeast1-vgwm
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:15:11 +0000] "GET /parts HTTP/1.1" 200 2627 "-" "Mozilla/5.0 (Windows NT 10.0; Microsoft Windows 10.0.26300; en-US) PowerShell/7.6.11" | TLSv1.3 | 0.946 0.946 0.947 EXPIRED 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:15:10 +0000] "GET /schematics HTTP/1.1" 301 0 "-" "Mozilla/5.0 (Windows NT 10.0; Microsoft Windows 10.0.26300; en-US) PowerShell/7.6.11" | TLSv1.3 | 1.082 1.082 1.082 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:15:10 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797322510.0518889427185058593750 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.485 0.485 0.485 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-pw2b
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:15:10 +0000] "GET /help HTTP/1.1" 200 2632 "-" "Mozilla/5.0 (Windows NT 10.0; Microsoft Windows 10.0.26300; en-US) PowerShell/7.6.11" | TLSv1.3 | 0.530 0.530 0.530 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+114.119.147.58 drywalltoolbox.com - [15/Dec/2026:08:13:55 +0000] "GET /wp/wp-content/uploads/2026/media/columbia_tools_fa232_01.webp HTTP/1.1" 200 777034 "https://drywalltoolbox.com/products/6-32-hex-nut" "Mozilla/5.0 (Linux; Android 7.0;) AppleWebKit/537.36 (HTML, like Gecko) Mobile Safari/537.36 (compatible; PetalBot;+https://webmaster.petalsearch.com/site/petalbot)" | TLSv1.3 | - - 0.764 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq asia-southeast1-vgwm
+
+66.249.70.101 drywalltoolbox.com - [15/Dec/2026:08:12:55 +0000] "GET /products/road-case HTTP/1.1" 200 2955 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 1.075 1.565 1.566 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-58h0
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:12:55 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797322375.4024860858917236328125 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.426 0.426 0.425 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-qqwm
+
+66.249.70.101 drywalltoolbox.com - [15/Dec/2026:08:12:54 +0000] "GET /products/road-case/ HTTP/1.1" 301 293 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.002 0.002 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-58h0
+
+66.249.70.101 drywalltoolbox.com - [15/Dec/2026:08:12:40 +0000] "GET /wp-json/dtb/v1/catalog/facets HTTP/1.1" 200 4089 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.582 0.585 0.585 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east1-58h0
+
+66.249.70.101 drywalltoolbox.com - [15/Dec/2026:08:12:40 +0000] "GET /wp-json/dtb/v1/catalog/products?projection=card&category=automatic-tapers&per_page=25 HTTP/1.1" 200 1830 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.590 0.593 0.594 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east1-k53m
+
+66.249.70.101 drywalltoolbox.com - [15/Dec/2026:08:12:40 +0000] "GET /wp-json/dtb/v1/catalog/category?slug=automatic-tapers HTTP/1.1" 200 270 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.535 0.535 0.535 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east1-7l94
+
+66.249.70.101 drywalltoolbox.com - [15/Dec/2026:08:12:39 +0000] "GET /wp-json/dtb/v1/catalog/navigation HTTP/1.1" 200 2527 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.528 0.531 0.531 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east1-k53m
+
+66.249.70.102 drywalltoolbox.com - [15/Dec/2026:08:12:39 +0000] "GET /wp-json/dtb/v1/design/config?breakpoint=mobile HTTP/1.1" 200 2034 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.537 0.540 0.540 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east1-58h0
+
+52.167.144.172 drywalltoolbox.com - [15/Dec/2026:08:12:36 +0000] "GET /products/guard-ring HTTP/1.1" 200 2790 "-" "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36" | TLSv1.3 | 0.765 0.768 0.769 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:30 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1868 "-" "undici" | TLSv1.3 | 0.742 0.742 0.742 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:30 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 104 "-" "undici" | TLSv1.3 | 0.671 0.671 0.672 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:29 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 153534 "-" "undici" | TLSv1.3 | 0.985 1.061 1.060 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:28 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 1.016 1.016 1.016 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:28 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1065 "-" "undici" | TLSv1.3 | 1.035 1.035 1.035 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:27 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 202 0 "-" "undici" | TLSv1.3 | 0.710 0.710 0.710 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:26 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 967 "-" "undici" | TLSv1.3 | 0.732 0.732 0.732 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:25 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "node" | TLSv1.3 | 0.726 0.726 0.725 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:24 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp/.well-known/openid-configuration HTTP/1.1" 200 1070 "-" "node" | TLSv1.3 | 0.722 0.722 0.722 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:23 +0000] "GET /.well-known/openid-configuration/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:23 +0000] "GET /.well-known/oauth-authorization-server HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:23 +0000] "GET /.well-known/oauth-authorization-server/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:23 +0000] "GET /.well-known/oauth-protected-resource HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:23 +0000] "GET /.well-known/oauth-protected-resource/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:22 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.764 0.764 0.765 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:18 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 499 0 "-" "undici" | TLSv1.3 | - 0.527 0.528 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:18 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.730 0.730 0.729 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:18 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1065 "-" "undici" | TLSv1.3 | 0.717 0.717 0.717 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:17 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 202 0 "-" "undici" | TLSv1.3 | 0.668 0.668 0.668 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:16 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 967 "-" "undici" | TLSv1.3 | 0.720 0.720 0.721 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:15 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "node" | TLSv1.3 | 0.717 0.717 0.718 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:14 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp/.well-known/openid-configuration HTTP/1.1" 200 1070 "-" "node" | TLSv1.3 | 0.682 0.682 0.682 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+66.249.70.108 drywalltoolbox.com - [15/Dec/2026:08:12:14 +0000] "GET /category/automatic-tapers HTTP/1.1" 200 2953 "-" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | - - 0.000 HIT 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-1v0v
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:14 +0000] "GET /.well-known/openid-configuration/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:13 +0000] "GET /.well-known/oauth-authorization-server HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:13 +0000] "GET /.well-known/oauth-authorization-server/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.002 0.002 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:13 +0000] "GET /.well-known/oauth-protected-resource HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.002 0.002 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:13 +0000] "GET /.well-known/oauth-protected-resource/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:12:12 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 1.048 1.048 1.047 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+66.249.70.107 drywalltoolbox.com - [15/Dec/2026:08:11:56 +0000] "GET /wp-json/dtb/v1/catalog/facets HTTP/1.1" 200 4089 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | 8.902 8.913 8.914 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east1-58h0
+
+66.249.70.107 drywalltoolbox.com - [15/Dec/2026:08:11:56 +0000] "GET /wp/wp-content/uploads/2026/media/level5_4_760_01.webp HTTP/1.1" 200 6766 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | - - 0.000 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east1-58h0
+
+66.249.70.106 drywalltoolbox.com - [15/Dec/2026:08:11:55 +0000] "GET /wp-json/dtb/v1/catalog/facets HTTP/1.1" 200 4089 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | 7.900 7.911 7.911 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east1-7l94
+
+66.249.70.107 drywalltoolbox.com - [15/Dec/2026:08:11:48 +0000] "GET /wp-json/dtb/v1/catalog/products?projection=card&category=automatic-tapers&per_page=25 HTTP/1.1" 200 1830 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | 0.623 0.627 0.628 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east1-7l94
+
+66.249.70.107 drywalltoolbox.com - [15/Dec/2026:08:11:48 +0000] "GET /wp-json/dtb/v1/catalog/category?slug=automatic-tapers HTTP/1.1" 200 270 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | 0.572 0.572 0.572 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east1-58h0
+
+66.249.70.107 drywalltoolbox.com - [15/Dec/2026:08:11:48 +0000] "GET /wp-json/dtb/v1/catalog/products?projection=card&category=automatic-tapers&per_page=25 HTTP/1.1" 200 1830 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | 0.668 0.672 0.672 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east1-1v0v
+
+66.249.70.107 drywalltoolbox.com - [15/Dec/2026:08:11:48 +0000] "GET /wp-json/dtb/v1/catalog/category?slug=automatic-tapers HTTP/1.1" 200 270 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | 0.649 0.649 0.649 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east1-7l94
+
+66.249.70.107 drywalltoolbox.com - [15/Dec/2026:08:11:47 +0000] "GET /wp-json/dtb/v1/catalog/navigation HTTP/1.1" 200 2527 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | 0.621 0.625 0.626 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east1-58h0
+
+66.249.70.107 drywalltoolbox.com - [15/Dec/2026:08:11:47 +0000] "GET /wp-json/dtb/v1/design/config?breakpoint=desktop HTTP/1.1" 200 2038 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | 0.577 0.580 0.580 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east1-7l94
+
+66.249.70.106 drywalltoolbox.com - [15/Dec/2026:08:11:47 +0000] "GET /wp-json/dtb/v1/catalog/navigation HTTP/1.1" 200 2527 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | 0.594 1.055 1.055 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east1-7l94
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:11:47 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797322306.8118050098419189453125 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.437 0.437 0.436 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-pw2b
+
+66.249.70.106 drywalltoolbox.com - [15/Dec/2026:08:11:46 +0000] "GET /wp-json/dtb/v1/design/config?breakpoint=mobile HTTP/1.1" 200 2034 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | 0.619 0.622 0.622 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east1-7l94
+
+66.249.70.106 drywalltoolbox.com - [15/Dec/2026:08:11:46 +0000] "GET /category/automatic-tapers HTTP/1.1" 200 2953 "-" "Mozilla/5.0 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | 0.853 1.383 1.383 EXPIRED 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-1v0v
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:11:46 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797322305.9683940410614013671875 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.463 0.463 0.463 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-ttcl
+
+66.249.70.107 drywalltoolbox.com - [15/Dec/2026:08:11:46 +0000] "GET /assets/images/dtb-header-background-mobile.9c04f51f.webp HTTP/1.1" 200 49628 "https://drywalltoolbox.com/assets/css/main.fa3ad69e.css" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | - - 0.000 HIT 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-58h0
+
+66.249.70.106 drywalltoolbox.com - [15/Dec/2026:08:11:46 +0000] "GET /assets/images/dtb-footer-background-mobile.5991e126.webp HTTP/1.1" 200 53766 "https://drywalltoolbox.com/assets/css/main.fa3ad69e.css" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | - - 0.000 HIT 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-58h0
+
+66.249.70.106 drywalltoolbox.com - [15/Dec/2026:08:11:46 +0000] "GET /assets/js/common.83416bf0.chunk.js HTTP/1.1" 200 104762 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | 0.005 0.007 0.053 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-58h0
+
+66.249.70.106 drywalltoolbox.com - [15/Dec/2026:08:11:46 +0000] "GET /assets/css/common.6be17c35.chunk.css HTTP/1.1" 200 79736 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | 0.002 0.004 0.053 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-7l94
+
+66.249.70.107 drywalltoolbox.com - [15/Dec/2026:08:11:45 +0000] "GET /assets/js/32.2f02143c.chunk.js HTTP/1.1" 200 215 "https://drywalltoolbox.com/category/automatic-tapers" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | 0.003 0.003 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-58h0
+
+66.249.70.107 drywalltoolbox.com - [15/Dec/2026:08:11:45 +0000] "GET /robots.txt HTTP/1.1" 200 391 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | - - 0.000 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east1-7l94
+
+66.249.70.107 drywalltoolbox.com - [15/Dec/2026:08:11:45 +0000] "GET /category/automatic-tapers HTTP/1.1" 200 2953 "-" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Google-InspectionTool/1.0)" | TLSv1.3 | - - 0.000 UPDATING 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-58h0
+
+66.249.70.107 drywalltoolbox.com - [15/Dec/2026:08:11:32 +0000] "GET /products/sheetrock-tools-90-degree-outside-corner-paper-face-bead-roller HTTP/1.1" 200 2942 "-" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.731 0.741 0.741 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-7l94
+
+66.249.70.107 drywalltoolbox.com - [15/Dec/2026:08:11:31 +0000] "GET /products/sheetrock-tools-90-degree-outside-corner-paper-face-bead-roller/ HTTP/1.1" 301 347 "-" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east1-7l94
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:28 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1868 "-" "undici" | TLSv1.3 | 0.865 0.865 0.865 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:28 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 104 "-" "undici" | TLSv1.3 | 0.711 0.711 0.710 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:27 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 153534 "-" "undici" | TLSv1.3 | 1.042 1.105 1.105 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:25 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1065 "-" "undici" | TLSv1.3 | 0.789 0.789 0.790 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:25 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.718 0.718 0.718 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:24 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 202 0 "-" "undici" | TLSv1.3 | 0.733 0.733 0.733 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:23 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 967 "-" "undici" | TLSv1.3 | 1.352 1.352 1.352 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:22 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "node" | TLSv1.3 | 0.747 0.747 0.747 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:21 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp/.well-known/openid-configuration HTTP/1.1" 200 1070 "-" "node" | TLSv1.3 | 0.743 0.743 0.743 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:20 +0000] "GET /.well-known/openid-configuration/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.002 0.002 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:20 +0000] "GET /.well-known/oauth-authorization-server HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:20 +0000] "GET /.well-known/oauth-authorization-server/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:19 +0000] "GET /.well-known/oauth-protected-resource HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:19 +0000] "GET /.well-known/oauth-protected-resource/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.004 0.004 0.004 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:19 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.782 0.782 0.782 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:14 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 499 0 "-" "undici" | TLSv1.3 | - 0.746 0.746 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:14 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.813 0.813 0.813 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:14 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1065 "-" "undici" | TLSv1.3 | 0.769 0.769 0.769 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:13 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 202 0 "-" "undici" | TLSv1.3 | 0.792 0.792 0.793 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:12 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 967 "-" "undici" | TLSv1.3 | 0.801 0.801 0.801 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:11 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "node" | TLSv1.3 | 0.801 0.801 0.801 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:10 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp/.well-known/openid-configuration HTTP/1.1" 200 1070 "-" "node" | TLSv1.3 | 0.843 0.843 0.843 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:09 +0000] "GET /.well-known/openid-configuration/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.002 0.002 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:09 +0000] "GET /.well-known/oauth-authorization-server HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.004 0.004 0.004 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:09 +0000] "GET /.well-known/oauth-authorization-server/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.005 0.005 0.005 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:08 +0000] "GET /.well-known/oauth-protected-resource HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.004 0.004 0.005 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:08 +0000] "GET /.well-known/oauth-protected-resource/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.005 0.005 0.006 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:11:08 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 1.908 1.908 1.909 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:11:08 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797322267.8405339717864990234375 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.559 0.559 0.559 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-qqwm
+
+114.119.147.58 drywalltoolbox.com - [15/Dec/2026:08:11:08 +0000] "GET /wp/wp-content/uploads/2026/media/columbia_tools_pmhs_01.webp HTTP/1.1" 200 85706 "https://drywalltoolbox.com/products/columbia-predator-matrix-handle" "Mozilla/5.0 (Linux; Android 7.0;) AppleWebKit/537.36 (HTML, like Gecko) Mobile Safari/537.36 (compatible; PetalBot;+https://webmaster.petalsearch.com/site/petalbot)" | TLSv1.3 | - - 0.385 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq asia-southeast1-vgwm
+
+40.77.167.77 drywalltoolbox.com - [15/Dec/2026:08:10:11 +0000] "GET /category/corner-bead-tools?brand=tapetech HTTP/1.1" 200 2822 "-" "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36" | TLSv1.3 | 0.462 0.466 0.466 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:10:07 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1868 "-" "undici" | TLSv1.3 | 0.747 0.747 0.748 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:10:07 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 104 "-" "undici" | TLSv1.3 | 0.734 0.734 0.735 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:10:06 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 153534 "-" "undici" | TLSv1.3 | 1.060 1.127 1.128 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:10:05 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1065 "-" "undici" | TLSv1.3 | 0.744 0.744 0.743 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:10:05 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.767 0.767 0.766 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:10:04 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 202 0 "-" "undici" | TLSv1.3 | 1.113 1.113 1.113 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:10:03 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 967 "-" "undici" | TLSv1.3 | 0.802 0.802 0.802 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:10:02 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "node" | TLSv1.3 | 0.964 0.964 0.964 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:10:01 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp/.well-known/openid-configuration HTTP/1.1" 200 1070 "-" "node" | TLSv1.3 | 0.738 0.738 0.739 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:10:00 +0000] "GET /.well-known/openid-configuration/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:10:00 +0000] "GET /.well-known/oauth-authorization-server HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:59 +0000] "GET /.well-known/oauth-authorization-server/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:59 +0000] "GET /.well-known/oauth-protected-resource HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:59 +0000] "GET /.well-known/oauth-protected-resource/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-279j
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:59 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.720 0.720 0.720 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:58 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1788 "-" "undici" | TLSv1.3 | 0.767 0.767 0.767 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:58 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 104 "-" "undici" | TLSv1.3 | 0.704 0.704 0.704 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:57 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 149922 "-" "undici" | TLSv1.3 | 1.079 1.087 1.086 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:56 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.781 0.781 0.781 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:56 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 202 0 "-" "undici" | TLSv1.3 | 0.733 0.733 0.733 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:55 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1065 "-" "undici" | TLSv1.3 | 0.791 0.791 0.791 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:55 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 968 "-" "undici" | TLSv1.3 | 0.742 0.742 0.743 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:55 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.769 0.769 0.769 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:54 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 499 0 "-" "undici" | TLSv1.3 | - 0.663 0.664 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:54 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.798 0.798 0.798 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:54 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1065 "-" "undici" | TLSv1.3 | 0.741 0.741 0.741 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:54 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 202 0 "-" "undici" | TLSv1.3 | 0.755 0.755 0.755 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:53 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 202 0 "-" "undici" | TLSv1.3 | 0.727 0.727 0.727 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:52 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 967 "-" "undici" | TLSv1.3 | 0.793 0.793 0.792 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:52 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 967 "-" "undici" | TLSv1.3 | 0.797 0.797 0.796 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:52 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "node" | TLSv1.3 | 0.713 0.713 0.714 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:51 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "node" | TLSv1.3 | 0.764 0.764 0.763 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:51 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp/.well-known/openid-configuration HTTP/1.1" 200 1070 "-" "node" | TLSv1.3 | 0.747 0.747 0.747 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:50 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp/.well-known/openid-configuration HTTP/1.1" 200 1070 "-" "node" | TLSv1.3 | 0.804 0.804 0.805 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:50 +0000] "GET /.well-known/openid-configuration/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.002 0.002 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:50 +0000] "GET /.well-known/oauth-authorization-server HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:49 +0000] "GET /.well-known/oauth-authorization-server/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.002 0.002 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:49 +0000] "GET /.well-known/oauth-protected-resource HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:49 +0000] "GET /.well-known/openid-configuration/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.002 0.002 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:49 +0000] "GET /.well-known/oauth-protected-resource/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.004 0.004 0.005 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:49 +0000] "GET /.well-known/oauth-authorization-server HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:49 +0000] "GET /.well-known/oauth-authorization-server/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.003 0.003 0.002 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:49 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 1.766 1.766 1.766 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:09:49 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797322188.7301878929138183593750 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.532 0.532 0.533 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-pw2b
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:49 +0000] "GET /.well-known/oauth-protected-resource HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.004 0.004 0.004 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:49 +0000] "GET /.well-known/oauth-protected-resource/wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 1012 "-" "node" | TLSv1.3 | 0.004 0.004 0.003 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:48 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 1.159 1.159 1.160 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:13 +0000] "GET /products/tapetech-basic-box-set HTTP/1.1" 200 3216 "-" "Mozilla/5.0 (Windows NT 10.0; Microsoft Windows 10.0.26300; en-US) PowerShell/7.6.11" | TLSv1.3 | 1.062 1.581 1.581 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+34.174.19.156 drywalltoolbox.com - [15/Dec/2026:08:09:13 +0000] "POST /wp/wp-cron.php?doing_wp_cron=1797322153.1952579021453857421875 HTTP/1.1" 200 0 "-" "WordPress/7.2; https://drywalltoolbox.com" | TLSv1.3 | 0.450 0.450 0.450 - 0 NC:040000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-south1-ttcl
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:09:11 +0000] "GET /products/tapetech-basic-box-set/ HTTP/1.1" 301 306 "-" "Mozilla/5.0 (Windows NT 10.0; Microsoft Windows 10.0.26300; en-US) PowerShell/7.6.11" | TLSv1.3 | 0.070 0.070 0.069 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:- cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:08:09 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1868 "-" "undici" | TLSv1.3 | 0.728 0.728 0.728 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:08:08 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 104 "-" "undici" | TLSv1.3 | 0.693 0.693 0.693 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:08:08 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 404 104 "-" "undici" | TLSv1.3 | 0.788 0.788 0.789 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:08:08 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1868 "-" "undici" | TLSv1.3 | 0.724 0.724 0.724 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:08:07 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 153534 "-" "undici" | TLSv1.3 | 1.070 1.077 1.077 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:08:07 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 153534 "-" "undici" | TLSv1.3 | 1.055 1.116 1.115 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:08:06 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1065 "-" "undici" | TLSv1.3 | 0.742 0.742 0.743 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:08:06 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.704 0.704 0.704 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:08:05 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "undici" | TLSv1.3 | 0.772 0.772 0.772 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:08:05 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 1065 "-" "undici" | TLSv1.3 | 0.765 0.765 0.766 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:08:05 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 202 0 "-" "undici" | TLSv1.3 | 0.723 0.723 0.722 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:08:04 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 202 0 "-" "undici" | TLSv1.3 | 1.023 1.023 1.023 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:08:04 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 967 "-" "undici" | TLSv1.3 | 1.034 1.034 1.034 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-t9g1
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:08:03 +0000] "POST /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 200 967 "-" "undici" | TLSv1.3 | 0.817 0.817 0.817 - 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:-DT cdnreq us-east4-5q6n
+
+73.65.18.121 drywalltoolbox.com - [15/Dec/2026:08:08:03 +0000] "GET /wp-json/easy-mcp-ai/v1/mcp HTTP/1.1" 405 163 "-" "node" | TLSv1.3 | 0.731 0.731 0.731 MISS 0 NC:000000 JA4:t13i311000_8c1ae1bbf969_f8e01a47a889 UP:SKIP_CACHE_INVALID_EXPIRES cdnreq us-east4-t9g1

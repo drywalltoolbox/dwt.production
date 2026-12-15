@@ -1,0 +1,42 @@
+{
+  "url": "https://drywalltoolbox.com/category/replacement-parts?page=2",
+  "status": 200,
+  "robots": [
+    "noindex, follow"
+  ],
+  "canonical": [
+    "https://drywalltoolbox.com/category/replacement-parts"
+  ],
+  "product_links": [
+    "https://drywalltoolbox.com/products/1-4-in-x-6-32-stainless-steel-flat-head-screw",
+    "https://drywalltoolbox.com/products/10-32-x-1-2-bind-head-screw",
+    "https://drywalltoolbox.com/products/10-shim",
+    "https://drywalltoolbox.com/products/10-tie-rod",
+    "https://drywalltoolbox.com/products/10-wiper",
+    "https://drywalltoolbox.com/products/12-in-flat-box-wiper",
+    "https://drywalltoolbox.com/products/12-seal",
+    "https://drywalltoolbox.com/products/12-shim",
+    "https://drywalltoolbox.com/products/12-tie-rod",
+    "https://drywalltoolbox.com/products/12-viton-wiper",
+    "https://drywalltoolbox.com/products/15-chain-keeper",
+    "https://drywalltoolbox.com/products/3-4-in-x-5-16-18-dog-point-thumbscrew",
+    "https://drywalltoolbox.com/products/3-easy-roll-head-casting",
+    "https://drywalltoolbox.com/products/3-wiper-for-ez-clean-nailspotter",
+    "https://drywalltoolbox.com/products/34-connector-assembly",
+    "https://drywalltoolbox.com/products/4-medium-spring-lockwasher",
+    "https://drywalltoolbox.com/products/4-nylon-flat-washer",
+    "https://drywalltoolbox.com/products/platinum-compound-pump-handle-with-ball-knob",
+    "https://drywalltoolbox.com/products/platinum-compound-pump-intake-screen",
+    "https://drywalltoolbox.com/products/platinum-compound-pump-large-nut",
+    "https://drywalltoolbox.com/products/platinum-compound-pump-nylon-insert-lock-nut",
+    "https://drywalltoolbox.com/products/platinum-compound-pump-quick-release-cylinder-clamp",
+    "https://drywalltoolbox.com/products/platinum-compound-pump-screen-wing-nut",
+    "https://drywalltoolbox.com/products/platinum-compound-pump-u-cup-seal",
+    "https://drywalltoolbox.com/products/platinum-compound-pump-valve-disc"
+  ],
+  "not_in_baseline_graph": 25,
+  "google_states": {
+    "Discovered - currently not indexed": 17,
+    "URL is unknown to Google": 8
+  }
+}

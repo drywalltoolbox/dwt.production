@@ -391,7 +391,7 @@ final class DTB_SitemapUrlRepository {
 		}
 
 		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
-		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|enabled|route-identity-v3' );
+		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|enabled|route-identity-v4' );
 		$cached     = get_transient( $cache_key );
 		if ( is_array( $cached ) ) {
 			return $cached;
@@ -422,7 +422,11 @@ final class DTB_SitemapUrlRepository {
 				continue;
 			}
 			$seen[ $path ] = true;
-			$urls[] = [ 'loc' => home_url( $path ) ];
+			$label = sanitize_text_field( (string) ( $item['title'] ?? '' ) );
+			$urls[] = [
+				'loc'   => home_url( $path ),
+				'label' => '' !== $label ? $label : $route_parts['tool'],
+			];
 		}
 
 		set_transient( $cache_key, $urls, HOUR_IN_SECONDS );

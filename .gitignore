@@ -22,6 +22,7 @@ coverage/
 /stdout
 .amazonq
 .venv
+/.venv-gsc/
 
 # ─── Environment Configuration Files ──────────────────────────────────────────
 # Server credentials and private environment settings are never committed.

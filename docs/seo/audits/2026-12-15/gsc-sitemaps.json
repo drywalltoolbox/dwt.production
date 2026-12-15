@@ -1,0 +1,20 @@
+{
+  "sitemap": [
+    {
+      "path": "https://drywalltoolbox.com/sitemap.xml",
+      "lastSubmitted": "2026-12-13T19:39:53.500Z",
+      "isPending": false,
+      "isSitemapsIndex": true,
+      "lastDownloaded": "2026-12-13T19:39:53.965Z",
+      "warnings": "0",
+      "errors": "0",
+      "contents": [
+        {
+          "type": "web",
+          "submitted": "778",
+          "indexed": "0"
+        }
+      ]
+    }
+  ]
+}

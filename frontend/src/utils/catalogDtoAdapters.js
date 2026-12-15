@@ -464,6 +464,7 @@ export function toLegacyProductCardDTO(dto = {}, computed = null) {
     sku: dto?.sku || '',
     part_number: dto?.sku || '',
     brand: dto?.brand?.label || dto?.brand || '',
+    brand_taxonomy_slug: dto?.brand?.taxonomy_slug || '',
     category: categoryKey,
     display_category: displayCategoryKey,
     display_category_label: dto?.displayCategory?.label || displayCategoryKey,

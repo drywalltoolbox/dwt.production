@@ -1,5 +1,25 @@
 import './pagination.css';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
+
+function PageControl({ href, disabled, onChange, children, ...props }) {
+  if (href && !disabled) {
+    return (
+      <Link
+        to={href}
+        {...props}
+        onClick={(event) => {
+          if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          onChange();
+        }}
+      >
+        {children}
+      </Link>
+    );
+  }
+  return <button {...props} type="button" disabled={disabled} onClick={onChange}>{children}</button>;
+}
 
 /**
  * Stable, accessible catalog pagination.
@@ -12,6 +32,7 @@ export default function Pagination({
   currentPage,
   totalPages,
   onPageChange,
+  getPageHref,
   className = '',
 }) {
   const hasMultiplePages = totalPages > 1;
@@ -49,16 +70,16 @@ export default function Pagination({
       <div className="pgn-11__stage">
         {hasMultiplePages && (
           <nav className="pgn-11__nav" aria-label="Product pagination">
-            <button
+            <PageControl
               className="pgn-11__edge pgn-11__edge--previous"
-              type="button"
+              href={currentPage > 1 ? getPageHref?.(currentPage - 1) : undefined}
               disabled={currentPage === 1}
-              onClick={() => changePage(currentPage - 1)}
+              onChange={() => changePage(currentPage - 1)}
               aria-label="Previous page"
             >
               <ChevronLeft size={16} strokeWidth={2} aria-hidden="true" />
               <span>Previous</span>
-            </button>
+            </PageControl>
 
             <ol className="pgn-11__list">
               {tokens.map((token, index) => (
@@ -66,30 +87,30 @@ export default function Pagination({
                   <li key={`gap-${index}`} aria-hidden="true" className="pgn-11__gap">…</li>
                 ) : (
                   <li key={token}>
-                    <button
+                    <PageControl
                       className="pgn-11__num"
-                      type="button"
+                      href={token !== currentPage ? getPageHref?.(token) : undefined}
                       aria-current={token === currentPage ? 'page' : undefined}
                       aria-label={`Page ${token}`}
-                      onClick={() => changePage(token)}
+                      onChange={() => changePage(token)}
                     >
                       {token}
-                    </button>
+                    </PageControl>
                   </li>
                 )
               ))}
             </ol>
 
-            <button
+            <PageControl
               className="pgn-11__edge pgn-11__edge--next"
-              type="button"
+              href={currentPage < totalPages ? getPageHref?.(currentPage + 1) : undefined}
               disabled={currentPage === totalPages}
-              onClick={() => changePage(currentPage + 1)}
+              onChange={() => changePage(currentPage + 1)}
               aria-label="Next page"
             >
               <span>Next</span>
               <ChevronRight size={16} strokeWidth={2} aria-hidden="true" />
-            </button>
+            </PageControl>
           </nav>
         )}
       </div>

@@ -1,0 +1,5 @@
+﻿severity,code,kind,url,mode,observed,expected,suspected_owner,timestamp
+high,http_access_failure,observed,https://drywalltoolbox.com/products,html,502,Accessible public page,hosting/routing,2026-12-15T07:12:49.411999+00:00
+high,expected_non_200,observed,https://drywalltoolbox.com/products,html,502,HTTP 200,routing,2026-12-15T07:12:49.411999+00:00
+high,http_access_failure,observed,https://drywalltoolbox.com/help,html,502,Accessible public page,hosting/routing,2026-12-15T07:12:50.129073+00:00
+high,expected_non_200,observed,https://drywalltoolbox.com/help,html,502,HTTP 200,routing,2026-12-15T07:12:50.129073+00:00

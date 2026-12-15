@@ -1,0 +1,397 @@
+{
+  "range_creation_time": "2026-12-14T15:55:57.000000",
+  "range_sha256": "80c2f3d9a7eecde9863d1790a67f034b3ffa9f9fb6a4c970212b8dcc86c07d3e",
+  "counts": {
+    "lines": 141074,
+    "googlebot_ua": 4289,
+    "range_verified_googlebot_ua": 4254,
+    "verified_get_with_query": 2108,
+    "unverified_googlebot_ua": 35,
+    "unparsed": 1
+  },
+  "verified_requests_by_day": {
+    "07/Dec/2026": 1,
+    "08/Dec/2026": 1,
+    "09/Dec/2026": 329,
+    "10/Dec/2026": 530,
+    "11/Dec/2026": 623,
+    "12/Dec/2026": 648,
+    "13/Dec/2026": 871,
+    "14/Dec/2026": 997,
+    "15/Dec/2026": 254
+  },
+  "verified_requests_by_day_status": [
+    {
+      "day": "07/Dec/2026",
+      "status": "200",
+      "requests": 1
+    },
+    {
+      "day": "08/Dec/2026",
+      "status": "200",
+      "requests": 1
+    },
+    {
+      "day": "09/Dec/2026",
+      "status": "200",
+      "requests": 145
+    },
+    {
+      "day": "09/Dec/2026",
+      "status": "301",
+      "requests": 157
+    },
+    {
+      "day": "09/Dec/2026",
+      "status": "404",
+      "requests": 27
+    },
+    {
+      "day": "10/Dec/2026",
+      "status": "200",
+      "requests": 276
+    },
+    {
+      "day": "10/Dec/2026",
+      "status": "301",
+      "requests": 222
+    },
+    {
+      "day": "10/Dec/2026",
+      "status": "404",
+      "requests": 32
+    },
+    {
+      "day": "11/Dec/2026",
+      "status": "200",
+      "requests": 329
+    },
+    {
+      "day": "11/Dec/2026",
+      "status": "301",
+      "requests": 273
+    },
+    {
+      "day": "11/Dec/2026",
+      "status": "404",
+      "requests": 21
+    },
+    {
+      "day": "12/Dec/2026",
+      "status": "200",
+      "requests": 278
+    },
+    {
+      "day": "12/Dec/2026",
+      "status": "301",
+      "requests": 308
+    },
+    {
+      "day": "12/Dec/2026",
+      "status": "404",
+      "requests": 7
+    },
+    {
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 55
+    },
+    {
+      "day": "13/Dec/2026",
+      "status": "200",
+      "requests": 440
+    },
+    {
+      "day": "13/Dec/2026",
+      "status": "301",
+      "requests": 425
+    },
+    {
+      "day": "13/Dec/2026",
+      "status": "404",
+      "requests": 6
+    },
+    {
+      "day": "14/Dec/2026",
+      "status": "200",
+      "requests": 512
+    },
+    {
+      "day": "14/Dec/2026",
+      "status": "301",
+      "requests": 480
+    },
+    {
+      "day": "14/Dec/2026",
+      "status": "404",
+      "requests": 5
+    },
+    {
+      "day": "15/Dec/2026",
+      "status": "200",
+      "requests": 178
+    },
+    {
+      "day": "15/Dec/2026",
+      "status": "301",
+      "requests": 76
+    }
+  ],
+  "server_error_same_second_php_signatures": [
+    {
+      "signatures": [
+        {
+          "type": "Parse error",
+          "source": "dtb-marketing/bootstrap.php"
+        }
+      ],
+      "requests": 55
+    }
+  ],
+  "verified_redirect_shapes": [
+    {
+      "root": "other",
+      "trailing_slash": false,
+      "query": false,
+      "requests": 2
+    },
+    {
+      "root": "product",
+      "trailing_slash": true,
+      "query": false,
+      "requests": 289
+    },
+    {
+      "root": "product",
+      "trailing_slash": true,
+      "query": true,
+      "requests": 482
+    },
+    {
+      "root": "products",
+      "trailing_slash": false,
+      "query": false,
+      "requests": 6
+    },
+    {
+      "root": "products",
+      "trailing_slash": false,
+      "query": true,
+      "requests": 15
+    },
+    {
+      "root": "products",
+      "trailing_slash": true,
+      "query": false,
+      "requests": 606
+    },
+    {
+      "root": "products",
+      "trailing_slash": true,
+      "query": true,
+      "requests": 540
+    },
+    {
+      "root": "wp",
+      "trailing_slash": false,
+      "query": false,
+      "requests": 1
+    }
+  ],
+  "sitemap_server_errors": [
+    {
+      "url": "https://drywalltoolbox.com/products/12-spacer-rod",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/30-in-usg-sheetrock-tools-mud-mixer",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/54-in-usg-sheetrock-tools-heavy-duty-t-square",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 2
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/axle-wheel-screw",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/box-wheel-hub",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/cap-seal",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/dog-base-bracket",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/door-spring-nut",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/door-stop",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/grip-no-ends",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/hex-head-cup-bolt-1-4-20x3-4",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/leg-band-with-pad-for-stilts",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 2
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/level5-drywall-banjo",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/platinum-2-inch-3-inch-nail-spotter-domed-hex-cap-nut",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/platinum-extendable-flat-box-handle-40-64",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/pump-handle",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/tapetech-basic-box-set",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/toe-kicker",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/washer-3-8-od-3-16-idsst",
+      "day": "12/Dec/2026",
+      "status": "500",
+      "requests": 1
+    }
+  ],
+  "verified_get_by_family_status": [
+    {
+      "family": "categories",
+      "status": "200",
+      "requests": 2
+    },
+    {
+      "family": "other",
+      "status": "200",
+      "requests": 395
+    },
+    {
+      "family": "other",
+      "status": "301",
+      "requests": 774
+    },
+    {
+      "family": "other",
+      "status": "404",
+      "requests": 3
+    },
+    {
+      "family": "products",
+      "status": "200",
+      "requests": 1763
+    },
+    {
+      "family": "products",
+      "status": "301",
+      "requests": 1167
+    },
+    {
+      "family": "products",
+      "status": "404",
+      "requests": 95
+    },
+    {
+      "family": "products",
+      "status": "500",
+      "requests": 55
+    }
+  ],
+  "inspection_urls_seen": 236,
+  "inspection_requests_by_state_status": [
+    {
+      "coverage_state": "Crawled - currently not indexed",
+      "status": "200",
+      "requests": 9
+    },
+    {
+      "coverage_state": "Discovered - currently not indexed",
+      "status": "200",
+      "requests": 484
+    },
+    {
+      "coverage_state": "Discovered - currently not indexed",
+      "status": "500",
+      "requests": 12
+    },
+    {
+      "coverage_state": "Submitted and indexed",
+      "status": "200",
+      "requests": 14
+    },
+    {
+      "coverage_state": "URL is unknown to Google",
+      "status": "200",
+      "requests": 320
+    },
+    {
+      "coverage_state": "URL is unknown to Google",
+      "status": "500",
+      "requests": 9
+    }
+  ],
+  "limitations": [
+    "IP range match uses the supplied current Google list, not a historical list.",
+    "Assumes logged IP is the client IP and input files do not overlap.",
+    "Range and user-agent match does not distinguish all Google common crawler products."
+  ]
+}

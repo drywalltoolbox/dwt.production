@@ -71,6 +71,7 @@ export default function SchematicsCatalog({ catalog, routeState }) {
         />
       ) : (
         <ToolSelector
+          brandId={brandId}
           brandName={currentBrand?.name || brandId}
           brandLogo={resolveSchematicBrandLogo(currentBrand || { id: brandId, name: brandId })}
           categoryName={currentCategory?.name}

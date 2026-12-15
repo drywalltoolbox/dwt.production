@@ -277,6 +277,15 @@ final class DTB_CatalogProductNormalizer {
 
 		if ( '' !== $label ) {
 			$normalized = DTB_BrandNormalizer::normalize( $label );
+			// Taxonomy URLs use the term slug, which may differ from the brand key.
+			$brands = $wc['brands'] ?? [];
+			if ( empty( $brands ) && $parent_wc ) {
+				$brands = $parent_wc['brands'] ?? [];
+			}
+			$taxonomy_slug = is_array( $brands ) ? (string) ( $brands[0]['slug'] ?? '' ) : '';
+			if ( '' !== $taxonomy_slug && sanitize_title( $taxonomy_slug ) === $taxonomy_slug ) {
+				$normalized['taxonomy_slug'] = $taxonomy_slug;
+			}
 			// Prefer existing key over derived one.
 			if ( '' !== $key ) {
 				$normalized['key']  = $key;

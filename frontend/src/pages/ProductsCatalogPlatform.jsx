@@ -647,8 +647,12 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
   const categorySeoNotFound = isCategoryPageRoute && categoryMetaError?.status === 404;
   // Match the server's indexing policy when navigating without a document load.
   const seoParams = new URLSearchParams(location.search);
+  const seoPage = Number(seoParams.get('page') || 1);
   const taxonomyPagination = (isCategoryPageRoute || isBrandCategorySelectorRoute || isPartsBrandRoute)
-    && (seoParams.has('page') || seoParams.has('per_page'));
+    && (seoParams.has('per_page') || (seoParams.has('page') && (
+      !isCategoryPageRoute || !/^\d+$/.test(seoParams.get('page') || '')
+      || Number(seoParams.get('page')) <= 1 || Number(seoParams.get('page')) > 100
+    )));
   const catalogFiltered = (isAllProductsRoute || isBrandSelectorRoute || (isPartsPage && location.pathname === '/parts') || isPartsBrandRoute || isBrandCategorySelectorRoute || isCategoryPageRoute)
     && Array.from(seoParams.keys()).some((key) => {
       const normalized = key.toLowerCase().replace(/[^a-z0-9_-]/g, '');
@@ -857,6 +861,9 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
         <Pagination
           currentPage={page}
           totalPages={totalPages}
+          getPageHref={isCategoryPageRoute && !catalogFiltered && !searchQuery
+            ? (next) => `${location.pathname}${next > 1 ? `?page=${next}` : ''}`
+            : undefined}
           onPageChange={(next) => {
             setQuery({ page: next }, { resetPage: false });
             if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -885,7 +892,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
           These endpoints also provide route-specific server-rendered fallbacks, so
           transient API state must not flip a public URL to noindex. Search-result
           URLs and confirmed missing taxonomy/brand routes remain excluded. */}
-      <SEOHead title={pageSeoTitle} description={pageSeoDescription} canonical={canonicalUrl} schema={pageSeoSchema} noindex={Boolean(searchQuery) || catalogFiltered || taxonomyPagination || brandSeoNotFound || categorySeoNotFound} />
+      <SEOHead title={isCategoryPageRoute && seoPage > 1 && !catalogFiltered && !taxonomyPagination ? `${pageSeoTitle} - Page ${seoPage}` : pageSeoTitle} description={pageSeoDescription} canonical={isCategoryPageRoute && seoPage > 1 && !catalogFiltered && !taxonomyPagination ? `${canonicalUrl}?page=${seoPage}` : canonicalUrl} schema={seoPage > 1 ? undefined : pageSeoSchema} noindex={Boolean(searchQuery) || catalogFiltered || taxonomyPagination || brandSeoNotFound || categorySeoNotFound} />
       <div className={`dtb-container dtb-container--fluid py-4 pt-6${isCategoryPageRoute ? ' dtb-catalog-category-layout' : ''}${showBrandLanding ? ' dtb-catalog-brand-layout' : ''}${!isCategoryPageRoute && isCategoryProductRoute ? ' dtb-catalog-category-product-layout' : ''}`}>
         {isCategoryPageRoute && (
           categoryMeta ? (

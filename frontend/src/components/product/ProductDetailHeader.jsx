@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom';
 import { shouldShowCompareAtPrice } from '../../utils/productPricing.js';
-import { brandToSlug } from '../../utils/catalogUrlState.js';
 import ProductRating from './ProductRating.jsx';
 import '../../styles/product-detail-overview.css';
 import '../../styles/product-detail-brand.css';
@@ -38,7 +37,8 @@ export default function ProductDetailHeader({
   ratingCount = 0,
 }) {
   const productUrl = productUrlOverride || getProductUrl(product);
-  const brandSlug = brandLabel ? brandToSlug(brandLabel) : '';
+  const brandSlug = product?.brand_taxonomy_slug || '';
+  const BrandLogo = brandSlug ? Link : 'div';
   const title = effectiveName || product.sku || product.part_number;
   // ProductDetail owns variation resolution and passes the effective selected
   // variation's price explicitly. Do not re-read price fields from `product`
@@ -58,7 +58,7 @@ export default function ProductDetailHeader({
   return (
     <header className="dtb-pdp-header">
       {brandLogoSrc ? (
-        <Link to={`/products/brands/${brandSlug}`} className="dtb-pdp-header__brand-logo-wrap" aria-label={`Shop ${brandLabel} products`} onClick={onBrandClick}>
+        <BrandLogo {...(brandSlug ? { to: `/products/brands/${encodeURIComponent(brandSlug)}`, 'aria-label': `Shop ${brandLabel} products`, onClick: onBrandClick } : {})} className="dtb-pdp-header__brand-logo-wrap">
           <img
             src={brandLogoSrc}
             alt={`${brandLabel || 'Product brand'} logo`}
@@ -66,7 +66,7 @@ export default function ProductDetailHeader({
             loading="eager"
             decoding="async"
           />
-        </Link>
+        </BrandLogo>
       ) : brandLabel ? (
         <div className="dtb-pdp-header__brand-eyebrow">{brandLabel}</div>
       ) : null}

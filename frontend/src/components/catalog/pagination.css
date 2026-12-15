@@ -60,6 +60,7 @@
 
 .pgn-11__num,
 .pgn-11__edge {
+  text-decoration: none;
   display: inline-flex;
   align-items: center;
   justify-content: center;
