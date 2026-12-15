@@ -1,0 +1,187 @@
+{
+  "source_page": "https://tapetech.com/support/proservice/",
+  "retrieved_at_utc": "2026-12-15T15:29:35+00:00",
+  "landing_page_file": "proservice-landing-page.md",
+  "landing_page_sha256": "0b1bbddc7cf76ee349a9636e75a9fd8d5ae07cd19668a0777c15685475e62177",
+  "landing_page_text_characters": 13232,
+  "landing_page_source_html_sha256": "592e8ab153a3edbc598f815d42d16bf6b6e5c383d0fe618788dde4467a677b76",
+  "repair_pdf_count": 12,
+  "repair_pdfs": [
+    {
+      "label": "See complete package details (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/2021-Taper-Tune-Up.pdf",
+      "pdf_file": "2021-Taper-Tune-Up.pdf",
+      "text_file": "2021-Taper-Tune-Up.txt",
+      "bytes": 178072,
+      "pages": 1,
+      "sha256": "d192160253996715b768f93942de5b3c9b022d1fc1967b49d37c3ab00c070a72",
+      "extracted_characters": 1902,
+      "empty_extraction_pages": []
+    },
+    {
+      "label": "See complete package details (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/2021-Taper-Overhaul.pdf",
+      "pdf_file": "2021-Taper-Overhaul.pdf",
+      "text_file": "2021-Taper-Overhaul.txt",
+      "bytes": 202534,
+      "pages": 2,
+      "sha256": "edb8ab84852cd624d55b37c5574ff5c2c1beeb86e7d36ef51d703a94fdf04d57",
+      "extracted_characters": 4931,
+      "empty_extraction_pages": []
+    },
+    {
+      "label": "See complete package details (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/2021-Finishing-Box-Tune-Up.pdf",
+      "pdf_file": "2021-Finishing-Box-Tune-Up.pdf",
+      "text_file": "2021-Finishing-Box-Tune-Up.txt",
+      "bytes": 180874,
+      "pages": 1,
+      "sha256": "351df613578ea2b3b807054c8c66c216d9ed5f6802102954856d7bdcbd40e6c8",
+      "extracted_characters": 2213,
+      "empty_extraction_pages": []
+    },
+    {
+      "label": "See complete package details (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/2021-Corner-Finisher-Tune-Up.pdf",
+      "pdf_file": "2021-Corner-Finisher-Tune-Up.pdf",
+      "text_file": "2021-Corner-Finisher-Tune-Up.txt",
+      "bytes": 191138,
+      "pages": 1,
+      "sha256": "a87e143ea4b53892352c22d08b2166e3e2af6e9e0c7a5887a096681102ce46d2",
+      "extracted_characters": 2787,
+      "empty_extraction_pages": []
+    },
+    {
+      "label": "See complete package details (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/2021-Corner-Finisher-Tune-Up-plus-Blade-Replacement.pdf",
+      "pdf_file": "2021-Corner-Finisher-Tune-Up-plus-Blade-Replacement.pdf",
+      "text_file": "2021-Corner-Finisher-Tune-Up-plus-Blade-Replacement.txt",
+      "bytes": 190976,
+      "pages": 1,
+      "sha256": "a1c0ee4d715ca74ebc2f95de1ad6c2bb56c4f716ba893129dfc228458494af56",
+      "extracted_characters": 2804,
+      "empty_extraction_pages": []
+    },
+    {
+      "label": "See complete package details (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/2021-MudRunner-Tune-Up.pdf",
+      "pdf_file": "2021-MudRunner-Tune-Up.pdf",
+      "text_file": "2021-MudRunner-Tune-Up.txt",
+      "bytes": 175929,
+      "pages": 1,
+      "sha256": "8fe5f6ca096c365017e4a3bd77167e943dc25ddba6bff6b1f0a42cecb21e771c",
+      "extracted_characters": 1648,
+      "empty_extraction_pages": []
+    },
+    {
+      "label": "See complete package details (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/2021-Pump-Tune-Up.pdf",
+      "pdf_file": "2021-Pump-Tune-Up.pdf",
+      "text_file": "2021-Pump-Tune-Up.txt",
+      "bytes": 179893,
+      "pages": 1,
+      "sha256": "09debaed4fced41aa6773f6f622cd319af923c5fc4094399be0e132ffa70ea0d",
+      "extracted_characters": 1965,
+      "empty_extraction_pages": []
+    },
+    {
+      "label": "See complete package details (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/2021-Corner-Roller-Tune-Up.pdf",
+      "pdf_file": "2021-Corner-Roller-Tune-Up.pdf",
+      "text_file": "2021-Corner-Roller-Tune-Up.txt",
+      "bytes": 175028,
+      "pages": 1,
+      "sha256": "88c08f5bfd2db893edcc5d211d4fb54443567963a6318d29d3109aa42b974941",
+      "extracted_characters": 1749,
+      "empty_extraction_pages": []
+    },
+    {
+      "label": "See complete package details (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/2021-Corner-Applicator-Tune-Up.pdf",
+      "pdf_file": "2021-Corner-Applicator-Tune-Up.pdf",
+      "text_file": "2021-Corner-Applicator-Tune-Up.txt",
+      "bytes": 177227,
+      "pages": 1,
+      "sha256": "2651890bc540a945fc2fb4bb6b8f030e82f8b8834febc449e63029f660607968",
+      "extracted_characters": 1673,
+      "empty_extraction_pages": []
+    },
+    {
+      "label": "See complete package details (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/2021-Nail-Spotter-Tune-Up.pdf",
+      "pdf_file": "2021-Nail-Spotter-Tune-Up.pdf",
+      "text_file": "2021-Nail-Spotter-Tune-Up.txt",
+      "bytes": 178952,
+      "pages": 1,
+      "sha256": "a4f9183ab017ba1de1a39856aafd251ee6e139d8cbfa7ed3d3dab4e1073465c2",
+      "extracted_characters": 1942,
+      "empty_extraction_pages": []
+    },
+    {
+      "label": "See complete package details (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/2021-Finishing-Box-Handle-Tune-Up.pdf",
+      "pdf_file": "2021-Finishing-Box-Handle-Tune-Up.pdf",
+      "text_file": "2021-Finishing-Box-Handle-Tune-Up.txt",
+      "bytes": 178259,
+      "pages": 1,
+      "sha256": "25cc6800218507d7b98d4d97fad8be9caf4187560db5ff728397626f71340c5d",
+      "extracted_characters": 1784,
+      "empty_extraction_pages": []
+    },
+    {
+      "label": "See complete package details (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/2021-Extension-Handle-Tune-Up.pdf",
+      "pdf_file": "2021-Extension-Handle-Tune-Up.pdf",
+      "text_file": "2021-Extension-Handle-Tune-Up.txt",
+      "bytes": 177691,
+      "pages": 1,
+      "sha256": "23cc36cdd28c8df436c9a35e10318848887e7f373d507bcd720f4a7fac5ffef3",
+      "extracted_characters": 1826,
+      "empty_extraction_pages": []
+    }
+  ],
+  "workflow_links": [
+    {
+      "label": "Learn More",
+      "url": "https://tapetech.com/cookies-policy/"
+    },
+    {
+      "label": "Agree & Dismiss",
+      "url": "https://tapetech.com/support/proservice/"
+    },
+    {
+      "label": "Register for ProService Start here if you are NOT already enrolled in the ProService Repair Program",
+      "url": "https://tapetech.com/my-tapetech/my-proservice/"
+    },
+    {
+      "label": "Register for ProService",
+      "url": "https://tapetech.pairsite.com/my-tapetech/my-proservice/"
+    },
+    {
+      "label": "Begin a ProService Repair Start here if you are already enrolled in the ProService Repair Program",
+      "url": "https://tapetech.com/my-tapetech/my-proservice/proservice-repair-form/"
+    },
+    {
+      "label": "Track a ProService Repair Start here to find the current status of an existing ProService Repair",
+      "url": "https://tapetech.zendesk.com/access/unauthenticated?return_to=https%3A%2F%2Ftapetech.zendesk.com%2Fhc&theme=hc"
+    },
+    {
+      "label": "Learn More",
+      "url": "https://tapetech.com/support/proservice/#1651094512886-95255052-3322"
+    },
+    {
+      "label": "Learn More",
+      "url": "https://tapetech.com/support/proservice/#1651096521922-6d9db1ce-3fad"
+    },
+    {
+      "label": "Learn More",
+      "url": "https://tapetech.com/support/proservice/#1651100742586-8c6b72ff-03f6"
+    }
+  ],
+  "notes": [
+    "PDF scope is every unique first-party or TapeTech service-host PDF hyperlink found in the captured landing-page content.",
+    "Workflow links are recorded as references; forms, enrollment, tracking portals, and submissions are not accessed or submitted.",
+    "The Markdown page capture preserves headings, paragraph text, lists, and links, not visual layout or image-only text.",
+    "PDF text files are convenience extractions; consult source PDFs for tables, diagrams, and formatting."
+  ]
+}

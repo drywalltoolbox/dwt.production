@@ -1,5 +1,10 @@
 /* Brands landing hero deliberately mirrors the Parts hero geometry and
    responsive behavior; only the content and media asset differ. */
+.dtb-unified-parts-brand-selector .dtb-parts-all-action { display: flex; justify-content: flex-end; margin: 0 0 1rem; }
+.dtb-unified-parts-brand-selector .dtb-parts-all-action__link { display: inline-flex; align-items: center; gap: .75rem; min-height: 44px; padding: .65rem 1rem; border: 1px solid #cbd5e1; border-radius: 8px; color: #0f172a; background: #fff; font-weight: 750; text-decoration: none; }
+.dtb-unified-parts-brand-selector .dtb-parts-all-action__link:hover { border-color: var(--dtb-primary, #2255ee); color: var(--dtb-primary, #2255ee); }
+.dtb-unified-parts-brand-selector .dtb-parts-all-action__link:focus-visible { outline: 2px solid #1747c8; outline-offset: 3px; }
+
 .products-brand-selector {
   max-width: none;
   margin: 0;

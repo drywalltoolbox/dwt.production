@@ -76,18 +76,16 @@ export default function BrandSelector({ brands = [], status = 'success' }) {
           {statusMessage}
         </p>
       )}
+      <div className="dtb-parts-all-action">
+        <Link className="dtb-parts-all-action__link" to="/parts?all=1" aria-label="Shop all replacement parts">
+          <span>Shop all replacement parts</span><span aria-hidden="true">→</span>
+        </Link>
+      </div>
       <SelectorGrid
         variant="brands"
         className="products-brand-grid dtb-unified-parts-brand-grid"
         ariaBusy={status === 'loading'}
       >
-        <Link
-          className="dtb-selector-card dtb-selector-card--brand dtb-selector-card--all-products"
-          to="/parts?all=1"
-          aria-label="Shop all replacement parts"
-        >
-          <span className="dtb-selector-card__title">All Parts</span>
-        </Link>
         {unifiedBrands.map((brand) => <UnifiedBrandCard key={brand.id} brand={brand} />)}
       </SelectorGrid>
     </div>

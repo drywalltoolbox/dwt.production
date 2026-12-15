@@ -8,6 +8,7 @@
 import { useMemo, useState } from 'react';
 import SEOHead from '../shared/SEOHead';
 import { buildBreadcrumbSchema } from '../../utils/schema';
+import { buildSchematicSeoTitle } from '../../utils/schematicSeoTitle.js';
 import { AlertTriangle } from 'lucide-react';
 import { useSchematicDetail } from '../../hooks/useSchematicDetail';
 import { humanizeLabel, normalizePartRef } from '../../utils/string.js';
@@ -249,7 +250,9 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
         const viewerTitle = activeVariant
           ? [`${activeVariant.variant_label} ${variantToolName}`.trim(), activeVariant.sku].filter(Boolean).join(' - ')
           : `${toolName} Schematic`;
-        const title = `${brandName} ${variantToolName}${activeVariant ? ` ${activeVariant.variant_label} (${activeVariant.sku})` : ''} Parts Diagram & Schematic`;
+        const title = buildSchematicSeoTitle(brandName, toolName, initialVariant && activeVariant
+          ? { sku: activeVariant.sku, label: activeVariant.variant_label }
+          : null);
         const description = `View the ${brandName} ${variantToolName} parts diagram, identify numbered callouts, and open verified replacement parts.`;
         const canonical = `/parts/schematics/${encodeURIComponent(brandId)}/${encodeURIComponent(toolSlug)}`;
         return (

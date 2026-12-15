@@ -520,12 +520,7 @@ final class DTB_StorefrontRouteRenderer {
 		}
 		$canonical_path = '/parts/schematics/' . rawurlencode( $brand_id ) . '/' . rawurlencode( $tool_slug );
 		$canonical      = home_url( $canonical_path );
-		$title          = $brand_name . ' ' . $tool_name . ' Parts Diagram & Schematic | Drywall Toolbox';
-		if ( is_array( $selected_variant ) ) {
-			$label = trim( (string) ( $selected_variant['label'] ?? '' ) );
-			$sku   = trim( (string) ( $selected_variant['sku'] ?? '' ) );
-			$title = $brand_name . ' ' . $tool_name . ( '' !== $label ? ' ' . $label : '' ) . ( '' !== $sku ? ' (' . $sku . ')' : '' ) . ' Parts Diagram & Schematic | Drywall Toolbox';
-		}
+		$title          = self::schematic_seo_title( $brand_name, $tool_name, $selected_variant ) . ' | Drywall Toolbox';
 		$description = self::truncate(
 			'View the ' . $brand_name . ' ' . $tool_name . ' parts schematic, review numbered callouts, and open verified replacement parts in the Drywall Toolbox catalog.',
 			160
@@ -659,6 +654,24 @@ final class DTB_StorefrontRouteRenderer {
 		$content .= '</section><p><a href="' . esc_url( home_url( '/parts' ) ) . '">Back to Replacement Parts</a></p></main>';
 
 		self::render_route_document( $title, $description, $canonical, $content, $method, false, $first_image );
+	}
+
+	private static function schematic_seo_title( string $brand, string $tool, ?array $variant ): string {
+		$sku   = trim( (string) ( $variant['sku'] ?? '' ) );
+		$label = trim( (string) ( $variant['label'] ?? '' ) );
+		$tool  = trim( $tool );
+		if ( '' !== $brand && 0 === strncasecmp( $tool, $brand . ' ', strlen( $brand ) + 1 ) ) {
+			$tool = trim( substr( $tool, strlen( $brand ) ) );
+		}
+		if ( '' !== $sku ) {
+			$tool = (string) preg_replace( '/\s*\([a-z0-9-]*x{2,}[a-z0-9-]*\)/i', '', $tool );
+			$tool = (string) preg_replace( '/(?<![a-z0-9])\(?'. preg_quote( $sku, '/' ) . '\)?(?![a-z0-9])/i', '', $tool );
+		}
+		$tool = (string) preg_replace( '/\b(Box Handle) Assemblies(?=\s*(?:\(|$))/i', '$1', trim( $tool ) );
+		$tool = (string) preg_replace( '/\s+Parts (?:Schematic )?Diagram(?:\s*&\s*Schematic)?$/i', '', $tool );
+		$identity = '' !== $sku ? $sku : $label;
+		$parts = array_filter( [ trim( $brand ), $identity, trim( $tool ), 'Parts Diagram' ], static fn( $part ) => '' !== $part );
+		return implode( ' ', $parts );
 	}
 
 	private static function not_found(): void {
