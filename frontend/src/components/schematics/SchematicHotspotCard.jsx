@@ -20,6 +20,7 @@ import { Link } from 'react-router-dom';
 import { CheckCircle2, Mail, MessageSquareText, Minus, Plus, Send, ShoppingCart, UserRound, X } from 'lucide-react';
 import { apiClient } from '../../api/client';
 import { useCart } from '../../context/CartContext';
+import { PLACEHOLDER_IMAGE } from '../../constants/images';
 import { TAPETECH_PART_DESCRIPTIONS } from '../../data/tapetechPartDescriptions';
 import { useHotspotProduct } from '../../hooks/useHotspotProduct';
 import { resolveStorefrontUrl } from '../../utils/documentNavigation';
@@ -243,6 +244,7 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
     : hasLiveProduct ? (wcProduct.stock_status || liveStockStatus || 'unknown') : staticStockStatus;
 
   const primaryImage = wcProduct?.images?.[0] || '';
+  const displayImage = primaryImage || PLACEHOLDER_IMAGE;
   const parsedPrice = parseFloat(wcProduct?.price);
   const canAddToCart = hasLiveProduct
     && Number.isFinite(parsedPrice)
@@ -315,15 +317,15 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
           schematicContext={schematicContext}
           displayName={displayName}
           displayCode={displayCode}
-          image={primaryImage}
+          image={displayImage}
           onClose={onClose}
         />
       ) : (
         <>
       <div className="schematic-hotspot-card__product-row">
         <div className="schematic-hotspot-card__image">
-          {primaryImage ? (
-            <img src={primaryImage} alt={displayName} className="hotspot-modal-image" />
+          {displayImage ? (
+            <img src={displayImage} alt={primaryImage ? displayName : 'Photo coming soon'} className="hotspot-modal-image" />
           ) : isLoading ? (
             <div className="hotspot-modal-image-skeleton" aria-hidden="true" />
           ) : null}

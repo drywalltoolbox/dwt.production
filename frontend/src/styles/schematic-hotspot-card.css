@@ -825,9 +825,9 @@
   min-width: 0;
   align-items: center;
   gap: 12px;
-  padding: 10px;
-  border-radius: 18px;
-  background: #f0f4fa;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
 }
 .schematic-part-request__image {
   display: grid;
