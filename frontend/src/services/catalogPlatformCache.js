@@ -374,6 +374,7 @@ export function buildCatalogProductParams(query = {}) {
   // Collection consumers render cards. Detail content is fetched from the
   // dedicated detail route, keeping list/search payloads bounded by contract.
   const params = { projection: 'card' };
+  if (query.brandTerm) params.brand_term = query.brandTerm;
   if (query.brands && query.brands.length > 0) {
     params.brand = brandToSlug(query.brands[0]);
   }

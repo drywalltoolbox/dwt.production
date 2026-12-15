@@ -978,7 +978,7 @@ final class DTB_StorefrontRouteRenderer {
 		if ( ! function_exists( 'wc_get_products' ) ) {
 			self::unavailable( 'woocommerce_product_query_unavailable' );
 		}
-		if ( $parts ) {
+		if ( $parts || ! $category ) {
 			if ( ! class_exists( 'DTB_CatalogProductRepository' ) || ! class_exists( 'DTB_BrandNormalizer' ) ) {
 				self::unavailable( 'parts_catalog_dependencies_missing' );
 			}
@@ -987,14 +987,12 @@ final class DTB_StorefrontRouteRenderer {
 			if ( '' === $brand_slug ) {
 				self::unavailable( 'parts_brand_normalization_failed' );
 			}
-			$result = DTB_CatalogProductRepository::find_ids( [
-				'brand'      => $brand_slug,
-				'is_parts'   => 1,
-				'page'       => $page,
-				'per_page'   => 25,
-				'sort'       => 'popular',
-				'include_total' => true,
-			] );
+			$result = DTB_CatalogProductRepository::find_ids( array_merge(
+				$parts ? [ 'brand' => $brand_slug, 'is_parts' => 1 ] : [ 'brand_term' => $term->slug ],
+				[
+					'page' => $page, 'per_page' => 25, 'sort' => 'popular', 'include_total' => true,
+				]
+			) );
 			$ids = array_values( array_filter( array_map( 'absint', (array) ( $result['ids'] ?? [] ) ) ) );
 			if ( empty( $ids ) ) {
 				return [ 'products' => [], 'max_pages' => max( 1, absint( $result['totalPages'] ?? 1 ) ) ];

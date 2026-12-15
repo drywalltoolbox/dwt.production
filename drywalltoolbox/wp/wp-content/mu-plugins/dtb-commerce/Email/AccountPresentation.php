@@ -85,28 +85,30 @@ function dtb_email_new_account_terms( array $terms ): string {
 	return '<p style="margin:0 20px 22px;color:#52627e;text-align:center;font:400 11px/17px ' . esc_attr( $font ) . ';font-style:italic;">' . esc_html( $term_text ) . '</p>';
 }
 
-/** Render one responsive table-based account/security notice. */
-function dtb_email_account_notice( string $eyebrow, string $title, string $description, string $greeting, string $username, string $action_url, string $action_label, string $footnote = '' ): string {
-	$font = function_exists( 'dtb_email_font_stack' ) ? \dtb_email_font_stack() : "'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
-	$url  = esc_url( $action_url );
-	$cta  = '';
-	if ( '' !== $url && '' !== trim( $action_label ) ) {
-		$cta = '<table role="presentation" border="0" cellpadding="0" cellspacing="0" style="margin:24px 0 0;border-collapse:separate;"><tr><td bgcolor="#2255EE" style="border-radius:8px;background-color:#2255EE;">'
-			. '<a href="' . $url . '" style="display:inline-block;padding:15px 25px;color:#ffffff!important;font-size:15px;font-weight:700;line-height:21px;text-decoration:none;font-family:' . esc_attr( $font ) . ';">'
-			. esc_html( $action_label ) . '</a></td></tr></table>';
-	}
+/** Render the reset-password message inside the shared new-account email shell. */
+function dtb_email_password_reset_content( string $display_name, string $action_url ): string {
+	$font    = function_exists( 'dtb_email_font_stack' ) ? \dtb_email_font_stack() : "'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
+	$palette = function_exists( 'dtb_email_palette' ) ? \dtb_email_palette( 'light' ) : [];
+	$blue    = esc_attr( $palette['accent'] ?? '#2255ee' );
+	$url     = esc_url( $action_url );
+	$name    = '' !== trim( $display_name ) ? $display_name : __( 'there', 'drywall-toolbox' );
 
-	return '<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#ffffff" style="width:100%;border-collapse:collapse;background-color:#ffffff;">'
-		. '<tr><td align="center" style="padding:34px 24px 0;"><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="width:100%;max-width:592px;border-collapse:collapse;">'
-		. '<tr><td style="padding:0;color:#2255EE;font:700 11px/17px ' . esc_attr( $font ) . ';letter-spacing:1.55px;text-transform:uppercase;">' . esc_html( $eyebrow ) . '</td></tr>'
-		. '<tr><td style="padding:13px 0 0;color:#10213a;font:750 31px/38px ' . esc_attr( $font ) . ';letter-spacing:-.75px;">' . esc_html( $title ) . '</td></tr>'
-		. '<tr><td style="padding:12px 0 0;color:#34445e;font:400 16px/25px ' . esc_attr( $font ) . ';">' . esc_html( $description ) . '</td></tr>'
-		. '<tr><td style="padding:26px 0 0;"><table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#f5f8ff" style="border-collapse:separate;background-color:#f5f8ff;border:1px solid #dbe6f7;border-radius:12px;"><tr><td style="padding:23px 25px;color:#34445e;font:400 15px/24px ' . esc_attr( $font ) . ';">'
-		. '<p style="margin:0 0 13px;">' . esc_html( $greeting ) . '</p>'
-		. '<p style="margin:0;color:#65738f;font-size:13px;line-height:21px;">' . esc_html__( 'Account username:', 'drywall-toolbox' ) . ' <strong style="color:#071b45;">' . esc_html( $username ) . '</strong></p>'
-		. $cta
-		. '</td></tr></table></td></tr>'
-		. ( '' !== $footnote ? '<tr><td style="padding:22px 0 0;color:#65738f;font:400 13px/21px ' . esc_attr( $font ) . ';">' . esc_html( $footnote ) . '</td></tr>' : '' )
-		. '<tr><td style="height:31px;font-size:1px;line-height:1px;">&nbsp;</td></tr>'
-		. '</table></td></tr></table>';
+	$button = '' !== $url
+		? '<table role="presentation" border="0" cellpadding="0" cellspacing="0" style="margin:23px 0 0;border-collapse:separate;"><tr><td align="center" bgcolor="#2255EE" style="background-color:#2255EE;border:1px solid #1748c8;"><a href="' . $url . '" style="display:inline-block;padding:16px 28px;color:#ffffff!important;font-family:' . esc_attr( $font ) . ';font-size:15px;font-weight:700;line-height:21px;text-decoration:none;">' . esc_html__( 'Set a new password', 'drywall-toolbox' ) . '</a></td></tr></table>'
+		: '';
+
+	return '<table class="dtb-password-reset-content" role="presentation" border="0" cellpadding="0" cellspacing="0" width="92%" align="center" bgcolor="#ffffff" style="width:92%;max-width:600px;margin:0 auto 12px;border-collapse:collapse;background-color:#ffffff;font-family:' . esc_attr( $font ) . ';">'
+		. '<tr><td class="dtb-password-reset-copy" align="left" style="padding:33px 20px 0;">'
+		. '<p style="margin:0 0 12px;color:' . $blue . ';font-family:' . esc_attr( $font ) . ';font-size:10px;font-weight:700;line-height:15px;letter-spacing:1.8px;text-transform:uppercase;">' . esc_html__( 'Account security', 'drywall-toolbox' ) . '</p>'
+		. '<h1 style="margin:0;color:#071827;font-family:' . esc_attr( $font ) . ';font-size:32px;font-weight:750;line-height:38px;letter-spacing:-.8px;">' . esc_html__( 'Reset your password', 'drywall-toolbox' ) . '</h1>'
+		. '<p style="margin:12px 0 0;color:#34445e;font-family:' . esc_attr( $font ) . ';font-size:15px;font-weight:400;line-height:24px;">' . esc_html( sprintf( __( 'Hi %s, we received a request to reset the password for your Drywall Toolbox account.', 'drywall-toolbox' ), $name ) ) . '</p>'
+		. '<p style="margin:8px 0 0;color:#34445e;font-family:' . esc_attr( $font ) . ';font-size:15px;font-weight:400;line-height:24px;">' . esc_html__( 'Use the secure link below to choose a new password.', 'drywall-toolbox' ) . '</p>'
+		. $button
+		. '</td></tr>'
+		. '<tr><td class="dtb-password-reset-security" align="left" bgcolor="#f2f5f8" style="padding:17px 19px 18px;border-left:3px solid ' . $blue . ';background-color:#f2f5f8;color:#45566c;font-family:' . esc_attr( $font ) . ';font-size:12px;line-height:19px;">'
+		. '<strong style="color:#10213a;font-weight:700;">' . esc_html__( 'For your security', 'drywall-toolbox' ) . '</strong><br>'
+		. esc_html__( 'This link can be used once and expires in 24 hours. If you did not request a reset, you can ignore this email; your password will remain unchanged.', 'drywall-toolbox' )
+		. '</td></tr>'
+		. '<tr><td style="height:28px;font-size:1px;line-height:1px;">&nbsp;</td></tr>'
+		. '</table>';
 }

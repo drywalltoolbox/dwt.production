@@ -141,7 +141,7 @@ DTB has authoritative data for; no step ever claims "delivered."
 | `customer_invoice` | — (hero only) | Payment action only when `needs_payment()`; otherwise order reference | Pay for this order |
 | `customer_note` | — (hero only, no stepper) | Store note quoted, order details for reference | View order details |
 | `customer_new_account` | — (hero only, no stepper/support card) | Account ready, set/confirm password | Set your password / Go to my account |
-| `customer_reset_password` | — (hero only, no stepper/support card) | Reset request, single reset link | Reset your password |
+| `customer_reset_password` | — (hero only, no stepper/support card) | Account-security eyebrow, reset request, one clear password CTA, and a concise single-use/expiry notice | Reset your password |
 | `customer_fulfillment_created` | Progress: Payment received (done) → Prepared (done) → On the way (active) | Part/all of order shipped, tracking details — the one progress tracker whose "on the way" step is backed by real Veeqo fulfillment data, not inference | Track shipment |
 | `customer_fulfillment_updated` | Progress: Payment received (done) → Prepared (done) → Shipment updated (active) | Optional merchant note and authoritative current tracking | Track shipment |
 
@@ -151,6 +151,11 @@ email (all rows below the three admin rows) also renders a single
 `dtb_email_support_card()` near the end of the body, except the two
 account/security emails (`customer_new_account`, `customer_reset_password`),
 which stay intentionally minimal per the copywriting-voice guidance above.
+The password-reset body uses the same WooCommerce header/footer shell as the
+new-account email, a white content rail, the primary-blue account-security
+eyebrow and CTA, and a restrained cool-neutral security note. It avoids
+remote decorative images inside the body so reset instructions and the action
+remain clear when email clients block images.
 
 ## Redesign v2 (2026-08-01)
 

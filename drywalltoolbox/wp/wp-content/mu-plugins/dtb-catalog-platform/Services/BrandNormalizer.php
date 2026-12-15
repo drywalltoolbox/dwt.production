@@ -12,6 +12,33 @@ defined( 'ABSPATH' ) || exit;
 
 final class DTB_BrandNormalizer {
 
+	/** Resolve the public brand taxonomy in the same order as the sitemap. */
+	public static function taxonomy(): string {
+		foreach ( [ 'product_brand', 'pwb-brand', 'pa_brand' ] as $taxonomy ) {
+			if ( taxonomy_exists( $taxonomy ) ) {
+				return $taxonomy;
+			}
+		}
+		return '';
+	}
+
+	/** Resolve a public brand route without changing its protected identity. */
+	public static function resolve_term( string $slug ): ?WP_Term {
+		$taxonomy = self::taxonomy();
+		if ( '' === $taxonomy || '' === $slug ) {
+			return null;
+		}
+		$term = get_term_by( 'slug', $slug, $taxonomy );
+		if ( ! $term ) {
+			$label = self::label_from_slug( $slug );
+			if ( '' !== $label ) {
+				$term = get_term_by( 'slug', sanitize_title( $label ), $taxonomy );
+			}
+		}
+		return $term instanceof WP_Term ? $term : null;
+	}
+
+
 	/**
 	 * Canonical brand label → slug key.
 	 * Slug is used in URLs (e.g. /products?brand=tapetech).

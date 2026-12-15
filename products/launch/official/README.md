@@ -9,6 +9,20 @@
 - Veeqo remains authoritative for inventory, allocation, fulfillment, shipping, and tracking. The official catalog's `Stock` field is an opening stock import value only; after initial setup, use Veeqo as the live quantity authority.
 - Pricing follows WooCommerce/runtime pricing ownership; enrichment does not create another price authority.
 - Derived research, comparison, and run-report files are not canonical product truth.
+
+### SKU and MPN identity
+
+For every simple product and sellable variation, the official SKU is the
+manufacturer part number. The schema, DTB and Google MPN columns must match
+that SKU exactly. Preserve punctuation, case and leading zeros.
+
+Variable parent SKUs are DTB's universal family identifiers. Keep their
+MPN and manufacturer SKU columns blank and use the child variation's SKU
+and MPN for the sellable item. The catalog validator enforces this distinction.
+
+The separate manufacturer SKU column contains historical values. Review
+disagreements with the official SKU before changing that field or any
+external references.
 - Product specification row shape, source exclusions, importer filtering, and PDP projection are defined in [Product Specifications: Source, Import, and PDP Projection](../../../docs/architecture/product-specifications.md).
 
 ## Veeqo launch product import

@@ -81,6 +81,13 @@ the outer shell gutters, card border, radius, and shadow while retaining the
 metadata follows its selected light or dark palette. Defaults preserve the
 existing transactional-email layout; the coming-soon launch email uses the
 dark palette, flush body mode, and full-bleed frame.
+Both native WooCommerce reset emails and the DTB auth REST reset email render
+through the allowlisted `customer-reset-password.php` template, using the same
+`woocommerce_email_header` / `woocommerce_email_footer` shell as the customer
+new-account template. The DTB auth route supplies its SPA reset URL as a
+template argument; the native WooCommerce route continues to build its native
+lost-password URL. If WooCommerce's HTML template renderer is unavailable, the
+auth route retains its plain-text reset message and link.
 Email typography uses the self-hosted Geist Variable font from the storefront's
 Fontsource package, with Apple system, Segoe UI, Roboto, Helvetica, and Arial
 fallbacks. The same-origin WOFF2 asset is

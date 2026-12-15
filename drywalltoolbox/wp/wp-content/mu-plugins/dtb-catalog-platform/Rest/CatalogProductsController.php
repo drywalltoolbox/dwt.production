@@ -66,6 +66,7 @@ final class DTB_CatalogProductsController {
 
 		$filters = [
 			'brand'            => (string) ( $request->get_param( 'brand' ) ?? '' ),
+			'brand_term'       => (string) ( $request->get_param( 'brand_term' ) ?? '' ),
 			'category'         => (string) ( $request->get_param( 'category' ) ?? '' ),
 			'display_category' => (string) ( $request->get_param( 'display_category' ) ?? '' ),
 			'tool_family'      => (string) ( $request->get_param( 'tool_family' ) ?? '' ),
@@ -247,6 +248,7 @@ final class DTB_CatalogProductsController {
 	private static function route_args(): array {
 		return [
 			'brand'            => [ 'type' => 'string', 'sanitize_callback' => 'sanitize_text_field' ],
+			'brand_term'       => [ 'type' => 'string', 'sanitize_callback' => 'sanitize_title' ],
 			'category'         => [ 'type' => 'string', 'sanitize_callback' => 'sanitize_text_field' ],
 			'display_category' => [ 'type' => 'string', 'sanitize_callback' => 'sanitize_text_field' ],
 			'tool_family'      => [ 'type' => 'string', 'sanitize_callback' => 'sanitize_text_field' ],

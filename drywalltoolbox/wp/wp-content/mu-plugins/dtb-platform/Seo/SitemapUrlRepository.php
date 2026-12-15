@@ -433,12 +433,7 @@ final class DTB_SitemapUrlRepository {
 	}
 
 	public static function brand_taxonomy(): string {
-		foreach ( [ 'product_brand', 'pwb-brand', 'pa_brand' ] as $taxonomy ) {
-			if ( taxonomy_exists( $taxonomy ) ) {
-				return $taxonomy;
-			}
-		}
-		return '';
+		return class_exists( 'DTB_BrandNormalizer' ) ? DTB_BrandNormalizer::taxonomy() : '';
 	}
 
 	/** @return array<int,array{loc:string,label:string}> */

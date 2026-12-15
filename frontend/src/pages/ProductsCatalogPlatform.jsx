@@ -396,7 +396,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     ...(isBrandCategorySelector && brandSlug ? { brand: brandSlug } : {}),
   };
   const productQuery = isBrandCategorySelectorRoute && !query.search
-    ? { ...query, perPage: 4 }
+    ? { ...query, brands: [], brandTerm: brandSlug, perPage: 25, sort: 'popular' }
     : (effectivePartsFilter === null ? query : { ...query, isParts: effectivePartsFilter });
 
   const { facets, loading: facetsLoading, error: facetsError } = useCatalogFacets(scopedFacets);
@@ -1000,6 +1000,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
             loading={facetsLoading}
           />
         ) : showCategoryLanding ? (
+          <>
           <ProductsCategorySelector
             logoOnlyHeader={!isPartsBrandSelectorRoute}
             partsSelector={isPartsBrandSelectorRoute}
@@ -1008,17 +1009,30 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
             brandLogo={isPartsBrandSelectorRoute ? null : (selectedBrandFacet?.logo || getBrandLogo(selectedBrand))}
             categories={brandCategoryCards}
             loading={facetsLoading}
-            featuredProducts={isBrandCategorySelectorRoute
-              ? mappedProducts.filter((product) => !product.is_parts && product.slug).slice(0, 4)
-              : []}
-            featuredProductsLoading={isBrandCategorySelectorRoute && itemsLoading}
-            featuredProductsError={isBrandCategorySelectorRoute ? productsError : null}
+            featuredProducts={[]}
+            featuredProductsLoading={false}
+            featuredProductsError={null}
             partsHref={isBrandCategorySelectorRoute
               ? `/parts/brands/${encodeURIComponent(selectedBrandFacet?.slug || brandSlug)}`
               : ''}
             onBack={resetToBrandList}
             allProductsLabel={isPartsPage ? 'All Parts' : 'All Products'}
           />
+          {isBrandCategorySelectorRoute && (
+            <section aria-labelledby="dtb-brand-products-heading" className="mt-8">
+              <h2 id="dtb-brand-products-heading" className="text-2xl font-bold mb-5">
+                Products from {brandSeoName}
+              </h2>
+              {productsError && !itemsLoading && mappedProducts.length === 0 ? (
+                <CatalogError title="Unable to load products" message="Please try again." onRetry={() => window.location.reload()} />
+              ) : (
+                <LoadingCardTransition loading={itemsLoading} skeleton={<ProductSkeletonGrid count={25} variant={displayMode} />} label="Loading brand products">
+                  {productGridContent}
+                </LoadingCardTransition>
+              )}
+            </section>
+          )}
+          </>
         ) : (
           <>
             <div className="dtb-listing-search">

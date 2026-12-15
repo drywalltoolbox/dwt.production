@@ -127,10 +127,22 @@ final class DTB_CatalogProductRepository {
 			$args['post__in'] = ! empty( $include_ids ) ? $include_ids : [ 0 ];
 		}
 
-		$args = array_merge( $args, self::sort_args( $sort ) );
-		// Keep replacement parts after primary tools across every catalog page,
-		// while preserving the selected sort within each group.
-		$args['dtb_parts_first'] = true;
+		$brand_term_slug = (string) ( $filters['brand_term'] ?? '' );
+		if ( '' !== $brand_term_slug ) {
+			$term = DTB_BrandNormalizer::resolve_term( $brand_term_slug );
+			if ( ! $term ) {
+				return [
+					'ids' => [], 'page' => $page, 'perPage' => $per_page,
+					'total' => $include_total ? 0 : null, 'totalPages' => $include_total ? 1 : null,
+				];
+			}
+			// Public brand pages use the same stable order in HTML and the API.
+			$args['orderby'] = [ 'menu_order' => 'ASC', 'ID' => 'ASC' ];
+		} else {
+			$args = array_merge( $args, self::sort_args( $sort ) );
+			// Keep replacement parts after primary tools in general catalog listings.
+			$args['dtb_parts_first'] = true;
+		}
 
 		$meta_query = [ 'relation' => 'AND' ];
 
@@ -358,6 +370,16 @@ final class DTB_CatalogProductRepository {
 
 		if ( count( $meta_query ) > 1 ) {
 			$args['meta_query'] = $meta_query;
+		}
+
+		if ( '' !== $brand_term_slug ) {
+			$args['tax_query'] = isset( $args['tax_query'] ) ? $args['tax_query'] : [];
+			$args['tax_query'][] = [
+				'taxonomy' => $term->taxonomy,
+				'field' => 'term_id',
+				'terms' => [ (int) $term->term_id ],
+				'include_children' => false,
+			];
 		}
 
 		// Keep WooCommerce catalog visibility authoritative for all customer

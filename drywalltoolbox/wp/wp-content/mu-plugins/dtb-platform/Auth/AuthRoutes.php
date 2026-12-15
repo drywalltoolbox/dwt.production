@@ -1002,22 +1002,30 @@ function dtb_auth_forgot_password( WP_REST_Request $request ): WP_REST_Response 
 	$message .= "If you did not request this, you can safely ignore this email.\r\n\r\n";
 	$message .= '— ' . $site_name;
 
-	// Build branded HTML email if template renderer is available
+	// Render through the same allowlisted WooCommerce template and shared
+	// header/footer shell used by the customer new-account email.
 	$html_message = '';
-	if ( function_exists( 'dtb_render_branded_email' ) ) {
-		$html_message = dtb_render_branded_email(
-				[
-					'title'       => 'Password Reset Request',
-					'preheader'   => 'Reset your password for ' . esc_attr( $site_name ),
-					'greeting'    => sprintf( 'Hi %s,', esc_html( $display_name ) ),
-				'intro'       => 'We received a request to reset the password for your account. Click the button below to set a new password.',
-				'body_html'   => '<p style="margin:0;font-size:14px;color:#64748b;">This link expires in 24 hours. If you did not request this, you can safely ignore this email and your password will remain unchanged.</p>',
-				'cta_url'     => $reset_url,
-					'cta_label'   => 'Reset Your Password',
-					'signoff'     => 'The ' . $site_name . ' Team',
-					'footer_note' => 'This password reset link can only be used once and expires in 24 hours for your security.',
-				]
-			);
+	if ( function_exists( 'wc_get_template_html' ) && function_exists( 'WC' ) && WC() ) {
+		$mailer = WC()->mailer();
+		$emails = $mailer && method_exists( $mailer, 'get_emails' ) ? $mailer->get_emails() : [];
+		$email  = $emails['WC_Email_Customer_Reset_Password'] ?? null;
+		$heading = is_object( $email ) && method_exists( $email, 'get_heading' )
+			? $email->get_heading()
+			: __( 'Reset your password', 'drywall-toolbox' );
+
+		$html_message = wc_get_template_html(
+			'emails/customer-reset-password.php',
+			[
+				'email_heading'       => $heading,
+				'email'               => $email,
+				'reset_key'           => $reset_key,
+				'user_id'             => (int) $user->ID,
+				'user_login'          => (string) $user->user_login,
+				'user_display_name'   => (string) $display_name,
+				'dtb_reset_url'       => (string) $reset_url,
+				'additional_content'  => '',
+			]
+		);
 	}
 
 	if ( function_exists( 'dtb_send_email' ) ) {
@@ -1026,7 +1034,7 @@ function dtb_auth_forgot_password( WP_REST_Request $request ): WP_REST_Response 
 				'to'           => (string) $user->user_email,
 				'subject'      => $subject,
 				'message'      => '' !== $html_message ? $html_message : $message,
-				'content_type' => '' !== $html_message ? 'text/html' : 'text/plain',
+			'content_type' => '' !== $html_message ? 'text/html' : 'text/plain',
 				'is_html'      => '' !== $html_message,
 				'alt_body'     => '' !== $html_message ? $message : '',
 				'context'      => [
