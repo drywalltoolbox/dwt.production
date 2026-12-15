@@ -8,7 +8,7 @@
 
 import { apiClient } from '../api/client.js';
 import { CATEGORY_MAP } from '../utils/parseProductCsv.js';
-import { PLACEHOLDER_IMAGE } from '../constants/images.js';
+import { isCatalogPlaceholderImage, PLACEHOLDER_IMAGE } from '../constants/images.js';
 import {
   buildSpecificationsFromApiProduct,
   buildSpecsMetaFromRows,
@@ -322,7 +322,13 @@ export function normalizeProduct(wcProduct) {
   if (!wcProduct) return null;
 
   const rawImages = Array.isArray(wcProduct.images) ? wcProduct.images : [];
-  const primaryRawImage = rawImages[0] ?? null;
+  const primaryRawImage = rawImages.find((img) => {
+    const src = typeof img === 'string' ? img : (img?.src ?? '');
+    return Boolean(src) && !isCatalogPlaceholderImage(src);
+  }) ?? null;
+  const images = rawImages
+    .map((img) => (typeof img === 'string' ? img : (img?.src ?? '')))
+    .filter((src) => Boolean(src) && !isCatalogPlaceholderImage(src));
   const image_srcset = typeof primaryRawImage === 'string'
     ? (wcProduct.image_srcset || '')
     : (primaryRawImage?.srcset || wcProduct.image_srcset || '');
@@ -336,9 +342,6 @@ export function normalizeProduct(wcProduct) {
   // Images: prefer array of src strings; keep single `image` for legacy compat.
   // Handle both WooCommerce image objects ({ src, id, ... }) and plain string URLs
   // so that this function is idempotent even if called on an already-normalised product.
-  const images = rawImages
-    .map((img) => (typeof img === 'string' ? img : (img?.src ?? '')))
-    .filter(Boolean);
   if (images.length === 0) images.push(PLACEHOLDER_IMAGE);
   const image = images[0];
 

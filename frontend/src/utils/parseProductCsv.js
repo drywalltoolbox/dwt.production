@@ -470,7 +470,7 @@ function extractSpecsFromHtml(html) {
  * @returns {Object}    Normalized product
  */
 
-import { PLACEHOLDER_IMAGE } from '../constants/images.js';
+import { isCatalogPlaceholderImage, PLACEHOLDER_IMAGE } from '../constants/images.js';
 import {
   buildSpecificationsFromCsvRow,
   buildSpecsMetaFromRows,
@@ -504,7 +504,7 @@ function normalizeRow(row, idx, attrIndexes = []) {
     .split('|')
     .map(u => u.trim())
     // Strip known third-party placeholder SVGs (e.g. BigCommerce ProductDefault.svg)
-    .filter(u => u && !u.includes('ProductDefault.svg'))
+    .filter(u => u && !u.includes('ProductDefault.svg') && !isCatalogPlaceholderImage(u))
     .map(u => u || NO_IMAGE);
   if (images.length === 0) images.push(NO_IMAGE);
 

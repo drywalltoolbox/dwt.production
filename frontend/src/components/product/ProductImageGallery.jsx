@@ -2,7 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 import { createPortal } from 'react-dom';
 import { AnimatePresence, m as Motion, useReducedMotion } from 'framer-motion';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
-import { PLACEHOLDER_IMAGE } from '../../constants/images.js';
+import { isCatalogPlaceholderImage, PLACEHOLDER_IMAGE } from '../../constants/images.js';
 import '../../styles/product-image-gallery.css';
 import { dtbEase, dtbTransition } from '../../motion/dtbMotion.js';
 
@@ -50,7 +50,7 @@ function normalizeImageMeta(rawImage, product = {}, index = 0) {
 
   if (typeof rawImage === 'string') {
     const src = rawImage.trim();
-    if (!src || imageIdentity(src) === imageIdentity(PLACEHOLDER_IMAGE)) return null;
+    if (!src || isCatalogPlaceholderImage(src) || imageIdentity(src) === imageIdentity(PLACEHOLDER_IMAGE)) return null;
     return {
       src,
       srcSet: index === 0 ? (product?.image_srcset || '') : '',
@@ -60,7 +60,7 @@ function normalizeImageMeta(rawImage, product = {}, index = 0) {
   }
 
   const src = String(rawImage.src || rawImage.url || rawImage.full || rawImage.large || '').trim();
-  if (!src || imageIdentity(src) === imageIdentity(PLACEHOLDER_IMAGE)) return null;
+  if (!src || isCatalogPlaceholderImage(src) || imageIdentity(src) === imageIdentity(PLACEHOLDER_IMAGE)) return null;
 
   return {
     src,
