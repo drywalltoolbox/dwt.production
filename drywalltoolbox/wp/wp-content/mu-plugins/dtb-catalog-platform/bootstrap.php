@@ -21,6 +21,7 @@ if (
 ) {
 	$_dtb_request_path = (string) wp_parse_url( (string) ( $_SERVER['REQUEST_URI'] ?? '/' ), PHP_URL_PATH );
 	if ( preg_match( '~^/(?:staging/)?products/(?!brands(?:/|$))[a-zA-Z0-9_-]+(?:/variations/[0-9]+)?/?$~D', $_dtb_request_path ) ) {
+		require_once __DIR__ . '/Domain/CatalogSpecificationPolicy.php';
 		require_once __DIR__ . '/Application/RegisterStorefrontProductRoute.php';
 	} elseif (
 		preg_match( '~^/(?:staging/)?parts(?:/|$)~D', $_dtb_request_path )
