@@ -26,4 +26,21 @@ foreach ( $cases as $index => $case ) {
 		throw new RuntimeException( 'Pagination policy case failed: ' . $index );
 	}
 }
+$parts_brand_cases = [
+	[ [], false, false ],
+	[ [ 'page' => '2' ], false, true ],
+	[ [ 'page' => '1' ], false, true ],
+	[ [ 'per_page' => '25' ], false, true ],
+	[ [ 'search' => 'spring' ], true, true ],
+];
+foreach ( $parts_brand_cases as $case ) {
+	[ $query, $filtered, $noindex ] = $case;
+	$result = $policy->invoke( null, $query, true, false, $filtered, true );
+	if ( $result['noindex'] !== $noindex ) {
+		throw new RuntimeException( 'Parts brand indexing policy failed.' );
+	}
+}
+if ( ! $policy->invoke( null, [], true, false, false )['noindex'] ) {
+	throw new RuntimeException( 'Parts category exclusion failed.' );
+}
 echo count( $cases ) . " pagination cases passed.\n";

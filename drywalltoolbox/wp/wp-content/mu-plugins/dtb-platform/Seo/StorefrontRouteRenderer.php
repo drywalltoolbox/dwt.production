@@ -717,7 +717,8 @@ final class DTB_StorefrontRouteRenderer {
 
 		$is_product_cat    = 'product_cat' === $taxonomy;
 		$is_product_brand  = '' !== $brand_taxonomy && $brand_taxonomy === $taxonomy;
-		$pagination        = self::taxonomy_pagination_policy( $_GET, $parts, $is_product_cat, self::has_noncanonical_catalog_query( $path ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- public catalog pagination.
+		$indexable_parts_brand = $parts && $is_product_brand && 1 === preg_match( '~^/parts/brands/[a-z0-9-]+$~D', $path );
+		$pagination        = self::taxonomy_pagination_policy( $_GET, $parts, $is_product_cat, self::has_noncanonical_catalog_query( $path ), $indexable_parts_brand ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- public catalog pagination.
 		$page              = $pagination['page'];
 		$products          = [];
 		$max_pages         = 1;
@@ -1517,11 +1518,11 @@ final class DTB_StorefrontRouteRenderer {
 	}
 
 	/** @return array{page:int,noindex:bool} */
-	private static function taxonomy_pagination_policy( array $query, bool $parts, bool $category, bool $filtered ): array {
+	private static function taxonomy_pagination_policy( array $query, bool $parts, bool $category, bool $filtered, bool $indexable_parts_brand = false ): array {
 		$raw_page   = $query['page'] ?? '';
 		$valid_page = is_string( $raw_page ) && '' !== $raw_page && ctype_digit( $raw_page ) && (int) $raw_page <= 100;
 		$page       = $valid_page ? max( 1, (int) $raw_page ) : 1;
-		$noindex    = $parts || isset( $query['per_page'] ) || $filtered || ( isset( $query['page'] ) && ( ! $valid_page || $page <= 1 || ! $category ) );
+		$noindex    = ( $parts && ! $indexable_parts_brand ) || isset( $query['per_page'] ) || $filtered || ( isset( $query['page'] ) && ( ! $valid_page || $page <= 1 || ! $category ) );
 		return [ 'page' => $page, 'noindex' => $noindex ];
 	}
 

@@ -904,7 +904,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
           These endpoints also provide route-specific server-rendered fallbacks, so
           transient API state must not flip a public URL to noindex. Search-result
           URLs and confirmed missing taxonomy/brand routes remain excluded. */}
-        <SEOHead title={isCategoryPageRoute && seoPage > 1 && !catalogFiltered && !taxonomyPagination ? `${pageSeoTitle} - Page ${seoPage}` : pageSeoTitle} description={pageSeoDescription} canonical={isCategoryPageRoute && seoPage > 1 && !catalogFiltered && !taxonomyPagination ? `${canonicalUrl}?page=${seoPage}` : canonicalUrl} schema={seoPage > 1 ? undefined : pageSeoSchema} noindex={isPartsBrandRoute || Boolean(searchQuery) || catalogFiltered || taxonomyPagination || brandSeoNotFound || categorySeoNotFound} />
+        <SEOHead title={isCategoryPageRoute && seoPage > 1 && !catalogFiltered && !taxonomyPagination ? `${pageSeoTitle} - Page ${seoPage}` : pageSeoTitle} description={pageSeoDescription} canonical={isCategoryPageRoute && seoPage > 1 && !catalogFiltered && !taxonomyPagination ? `${canonicalUrl}?page=${seoPage}` : canonicalUrl} schema={seoPage > 1 ? undefined : pageSeoSchema} noindex={(isPartsBrandRoute && !isPartsBrandSelectorRoute) || Boolean(searchQuery) || catalogFiltered || taxonomyPagination || brandSeoNotFound || categorySeoNotFound} />
       <div className={`dtb-container dtb-container--fluid py-4 pt-6${isCategoryPageRoute ? ' dtb-catalog-category-layout' : ''}${showBrandLanding ? ' dtb-catalog-brand-layout' : ''}${!isCategoryPageRoute && isCategoryProductRoute ? ' dtb-catalog-category-product-layout' : ''}`}>
         {isCategoryPageRoute && (
           categoryMeta ? (
