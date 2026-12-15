@@ -32,14 +32,43 @@ Clean sitemap URLs appeared in 200 responses even where URL Inspection reported 
 
 No production settings or Search Console configuration were changed. Existing sitemap submission and ownership are working. There is no supported setting that forces Google to index these URLs.
 
-1. Deploy the reviewed local changes through the normal release process when authorized. Check raw and hydrated HTML, 200/404 bounds, canonical tags and robots directives on representative category, brand, schematic and product routes.
+1. The deployment and representative live checks are recorded below. Continue checking 200/404 bounds and canonical and robots behavior across the inventory.
 2. Check Search Console’s live URL test on representative URLs after deployment. Request indexing for a small set of important repaired pages where appropriate. Keep the existing sitemap submitted and resubmit if its URL changes.
 3. Review Page Indexing and Performance weekly. Track counts by URL family, crawl errors, impressions and clicks. Reinspect a bounded sample of previously unknown and discovered URLs after Google recrawls.
 4. Obtain the full Page Indexing and Manual Actions reports and hosting/PHP error logs. Investigate remaining exclusions using their actual evidence.
 
 ## Validation
 
-PHP syntax checks and 11 pagination policy cases passed. Six frontend identity and schematic route tests passed, as did targeted ESLint. An isolated staging-mode webpack build passed with an entrypoint-size warning. The Python fixture suite passed 13 tests with its optional browser test skipped in this run. A separate earlier browser run passed with Edge. Local changes have not been deployed or validated against live PHP and React together.
+PHP syntax checks and 11 pagination policy cases passed. Six frontend identity and schematic route tests passed, as did targeted ESLint. An isolated staging-mode webpack build passed with an entrypoint-size warning. The Python fixture suite passed 13 tests with its optional browser test skipped in this run. A separate earlier browser run passed with Edge. Subsequent live verification is recorded below.
+
+## Production deployment verification
+
+Commit `756fff74834f0460d4a61adb5c798808568c5cc6` was published by the
+[production frontend workflow](https://github.com/drywalltoolbox/dwt.production/actions/runs/49501516695).
+The workflow completed its artifact verification, publish, and deployed-hash
+checks. The three changed WordPress files were subsequently uploaded through
+MCP DTB with expected live SHA-256 guards. Each file was read back byte-for-byte.
+
+| MU-plugin file | Deployed SHA-256 | MCP backup |
+|---|---|---|
+| `dtb-catalog-platform/Services/CatalogProductNormalizer.php` | `0d35268b312908416d798342c724bd7d68c8b18e6102e922c41aad5f988d3c3f` | `20261215-085544-1uH2v74C` |
+| `dtb-platform/Seo/SitemapUrlRepository.php` | `a320e4ce5cc85c0dec4c44959d118918d31dbd20399d378400250f287d23d6dd` | `20261215-085557-E2HDfaUY` |
+| `dtb-platform/Seo/StorefrontRouteRenderer.php` | `4089aa7ea9a2afa774a94a25f3bb8ef929fa2af719914acf8cf4c3f6f75c534b` | `20261215-085609-ZuaNUMXX` |
+
+The normalizer preserves the pre-existing live MPN fallback. Public GETs
+returned 200 for `/parts`, the replacement-parts second page, both sampled
+brand pages, and `/sitemap.xml`. The raw Parts page contained 58 schematic
+links. The category second page had an indexable robots tag and its own
+canonical. Edge browser checks found correct hydrated Columbia and Platinum
+brand links and the second-page canonical, with no page errors in those
+samples. The available MCP debug log was stale, so it cannot establish the
+absence of new PHP errors. Google recrawl and indexing improvements remain
+unverified.
+
+The historical bootstrap already matched live source and passed local lint.
+The new syntax workflow is a local CI safeguard and is not part of commit
+`756fff7`. Raw logs, audit reports, and local scripts are repository artifacts
+and were not uploaded to the public webroot.
 
 ## Reproduce log analysis
 

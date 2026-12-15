@@ -124,6 +124,20 @@ final class DTB_StorefrontRouteRenderer {
 		if ( ! empty( $product['sku'] ) && is_string( $product['sku'] ) ) {
 			$content .= '<p>SKU: ' . esc_html( $product['sku'] ) . '</p>';
 		}
+		if ( class_exists( 'DTB_CatalogSpecificationPolicy' ) && is_array( $product['meta_data'] ?? null ) ) {
+			$specs = DTB_CatalogSpecificationPolicy::public_rows_from_meta( $product['meta_data'] );
+			$rows  = '';
+			foreach ( $specs as $spec ) {
+				$label = self::plain_text( $spec['label'] );
+				$value = self::plain_text( $spec['value'] );
+				if ( '' !== $label && '' !== $value ) {
+					$rows .= '<dt>' . esc_html( $label ) . '</dt><dd>' . esc_html( $value ) . '</dd>';
+				}
+			}
+			if ( '' !== $rows ) {
+				$content .= '<section><h2>Technical specifications</h2><dl>' . $rows . '</dl></section>';
+			}
+		}
 		$content .= self::render_product_relationship_links( $product );
 		$content .= '</main>';
 

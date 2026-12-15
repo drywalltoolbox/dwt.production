@@ -34,6 +34,26 @@ must generate admin, login, plugin, nonce, and POST destinations from
 - the files under `drywalltoolbox/wp/` own the shared WordPress runtime routing
   and dynamic-response cache policy.
 
+## MU-plugin PHP validation
+
+Production reported PHP 8.2.36 during the December 15 indexing investigation.
+The MU-plugin syntax workflow checks the tracked tree with PHP 8.2 on pull
+requests and pushes to main that change the relevant files. It does not deploy
+PHP or enforce branch protection by itself.
+
+Before an operator-managed PHP upload, run the same check with PHP 8.2:
+
+```powershell
+python scripts/deployment/lint-mu-plugins.py --php php --require-version 8.2
+```
+
+Use repeated `--file` arguments to check specific files, including untracked
+files. The check requires the PHP opening tag at byte zero and runs PHP lint
+without executing the files. Review the complete dependency-consistent change
+set before uploading. Read back the deployed file hashes and compare them to
+the exact uploaded bytes. Verify public routes and inspect current error logs
+after deployment. Syntax checks cannot establish WordPress runtime behavior.
+
 The staging build must not assume that WordPress exists below
 `/staging/wp`. Its public API configuration points to the root origin while
 `PUBLIC_URL=/staging` remains authoritative for staging-owned assets and

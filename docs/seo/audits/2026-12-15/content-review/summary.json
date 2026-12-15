@@ -1,0 +1,16 @@
+{
+  "products": 677,
+  "inspected_products": 665,
+  "similarity_at_least_075": 46,
+  "similarity_at_least_090": 44,
+  "high_similarity_coverage": {
+    "URL is unknown to Google": 20,
+    "Discovered - currently not indexed": 24
+  },
+  "limitations": [
+    "Similarity is Jaccard overlap of five-word shingles after removing exact names and SKUs and normalizing numbers.",
+    "High similarity requires human review against manufacturer and catalog evidence.",
+    "Performance includes matching legacy paths and query variants grouped by exact slug, without query values.",
+    "Missing performance rows do not establish zero search demand."
+  ]
+}

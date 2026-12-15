@@ -1,0 +1,33 @@
+name: MU-plugin PHP syntax
+
+on:
+  pull_request:
+    paths:
+      - 'drywalltoolbox/wp/wp-content/mu-plugins/**'
+      - 'scripts/deployment/lint-mu-plugins.py'
+      - '.github/workflows/mu-plugin-php-syntax.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'drywalltoolbox/wp/wp-content/mu-plugins/**'
+      - 'scripts/deployment/lint-mu-plugins.py'
+      - '.github/workflows/mu-plugin-php-syntax.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Set up production PHP version
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          coverage: none
+      - name: Lint tracked MU-plugin files
+        run: python3 scripts/deployment/lint-mu-plugins.py --require-version 8.2
