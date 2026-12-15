@@ -76,3 +76,36 @@ body,table,td,th,p,a,span,div,h1,h2,h3,address{font-family:<?php echo $font; ?>}
  .dtb-confirm-summary-cell{display:block!important;width:100%!important;max-width:100%!important;padding:0!important}
  .dtb-confirm-summary-cell+td{padding-top:18px!important;border-top:1px solid #e3e8f0}
 }
+
+/* Shared family refinement: wider content rails, soft corners, and consistent surfaces. */
+.dtb-email-shell-cell{border-radius:16px!important}
+.dtb-v4-order,.dtb-v4-fulfillment,.dtb-v4-support,.dtb-v4-action,.dtb-v3-card,.dtb-email-card{box-sizing:border-box!important;width:100%!important;max-width:none!important;margin-left:auto!important;margin-right:auto!important;border-radius:14px!important}
+.dtb-v4-order,.dtb-v3-card,.dtb-email-card{border:1px solid #e4eaf2!important;border-collapse:separate!important;overflow:hidden!important}
+.dtb-v4-fulfillment,.dtb-v4-support{border:1px solid #e4eaf2!important;border-radius:14px!important;overflow:hidden!important}
+.dtb-account-identity{box-sizing:border-box!important;width:100%!important;max-width:none!important;margin:0 auto 18px!important;border:1px solid #e1e8f1!important;border-top:3px solid #2255ee!important;border-bottom:1px solid #e1e8f1!important;border-radius:14px!important;background:#f8faff!important;overflow:hidden!important}
+.dtb-account-identity-copy{padding:20px 38px!important}
+.dtb-account-offer{box-sizing:border-box!important;width:100%!important;max-width:none!important;margin:0 auto 18px!important;border:1px solid #e1e8f1!important;border-top:3px solid #2255ee!important;border-radius:14px!important;overflow:hidden!important}
+.dtb-account-offer-copy{background:#f4f7fb!important}
+.dtb-account-benefits{box-sizing:border-box!important;width:100%!important;max-width:none!important;margin-left:auto!important;margin-right:auto!important}
+.dtb-password-reset-gutter{box-sizing:border-box!important;width:100%!important}
+.dtb-email-card a,.dtb-v4-action a{border-radius:9px!important}
+.dtb-password-reset-button td,.dtb-password-reset-button a{border-radius:10px!important}
+.dtb-password-reset-security{border-radius:12px!important;overflow:hidden!important}
+@media only screen and (max-width:600px){
+ .dtb-email-outer-cell{padding:0!important}
+ .dtb-email-shell-cell{border-radius:0!important}
+ .dtb-v4-order,.dtb-v4-fulfillment,.dtb-v4-support,.dtb-v4-action,.dtb-v3-card,.dtb-email-card,.dtb-account-identity,.dtb-account-offer,.dtb-account-benefits{width:100%!important;max-width:none!important}
+ .dtb-account-identity-copy{padding:18px 20px!important}
+ .dtb-account-benefits-number{padding-left:20px!important}
+ .dtb-account-benefits-copy{padding-right:20px!important}
+ .dtb-account-benefits-heading{padding-left:20px!important;padding-right:20px!important}
+ .dtb-account-offer-code{border-radius:0 0 13px 13px!important}
+ .dtb-password-reset-gutter{padding-left:22px!important;padding-right:22px!important}
+}
+@media only screen and (max-width:420px){
+ .dtb-password-reset-gutter{padding-left:18px!important;padding-right:18px!important}
+ .dtb-account-identity-copy{padding:16px 18px!important}
+ .dtb-account-benefits-number{padding-left:16px!important}
+ .dtb-account-benefits-copy{padding-right:16px!important}
+ .dtb-account-benefits-heading{padding-left:16px!important;padding-right:16px!important}
+}

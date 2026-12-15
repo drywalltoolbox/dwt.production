@@ -1,0 +1,39 @@
+--- Page 1 ---
+SYMPTOM PROBLEM SOLUTION
+Box does not stay attached 
+to the Box Handle.
+Box wing nuts are 
+not fastened 
+securely to box 
+handle connector 
+plate
+Tighten box wing nuts to 
+connector plate on box 
+handle.
+Brake set screw is 
+not adjusted 
+properly to brake 
+hinge 
+Loosen lock nut and adjust set 
+screw using a hex wrench. 
+Tighten lock nut after 
+completing the adjustment. 
+Note: over tightening will 
+make the brake drag.
+Grip adjuster not 
+properly set
+Set grip adjuster to preferred 
+setting, per user preferrence.
+Brake will not engage Box 
+when using Box Extender 
+Handle.
+Locking pin not 
+engaged into profile 
+extrusion-handle 
+extension
+Adjust locking pin to ensure 
+that it is locked into profile 
+extrusion-extension handle.
+Troubleshooting Guide: Box Handle
+Extender Box Handle Brake 
+will not hold Box.

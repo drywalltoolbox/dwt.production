@@ -1,0 +1,133 @@
+{
+  "source_page": "https://tapetech.com/learning-center/troubleshooting-guides/",
+  "retrieved_at_utc": "2026-12-15T12:43:55+00:00",
+  "asset_count": 11,
+  "assets": [
+    {
+      "label": "English Version (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/TapeTech_TroubleshootingGuide_AutomaticTaper.pdf",
+      "pdf_file": "TapeTech_TroubleshootingGuide_AutomaticTaper.pdf",
+      "text_file": "TapeTech_TroubleshootingGuide_AutomaticTaper.txt",
+      "bytes": 2097022,
+      "pages": 4,
+      "sha256": "9e464bbc9af5c6c541c1e5558ed8efba2474118a64e527db963a52b6351663dd",
+      "extracted_characters": 5646,
+      "extraction_empty_pages": []
+    },
+    {
+      "label": "English Version (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/TapeTech_TroubleshootingGuide_FlatBoxes.pdf",
+      "pdf_file": "TapeTech_TroubleshootingGuide_FlatBoxes.pdf",
+      "text_file": "TapeTech_TroubleshootingGuide_FlatBoxes.txt",
+      "bytes": 609394,
+      "pages": 2,
+      "sha256": "718e3b31959503977185c8c12e4910ba47e04b3fc565b58e52429884a21e2b65",
+      "extracted_characters": 4397,
+      "extraction_empty_pages": []
+    },
+    {
+      "label": "English Version (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/TapeTech_TroubleshootingGuide_PowerAssistFlatBoxes.pdf",
+      "pdf_file": "TapeTech_TroubleshootingGuide_PowerAssistFlatBoxes.pdf",
+      "text_file": "TapeTech_TroubleshootingGuide_PowerAssistFlatBoxes.txt",
+      "bytes": 733846,
+      "pages": 3,
+      "sha256": "bfca3f29093cfc9a1244178e16edfd7560247010360a9e0057325a3c4b796a3e",
+      "extracted_characters": 5093,
+      "extraction_empty_pages": []
+    },
+    {
+      "label": "English Version (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/TapeTech_TroubleshootingGuide_CornerFinisher.pdf",
+      "pdf_file": "TapeTech_TroubleshootingGuide_CornerFinisher.pdf",
+      "text_file": "TapeTech_TroubleshootingGuide_CornerFinisher.txt",
+      "bytes": 158631,
+      "pages": 1,
+      "sha256": "683f6b959b0acd5bcccc4972114f97e5f49a7fd9ef7c1cd71cf67b9fcef4568b",
+      "extracted_characters": 2433,
+      "extraction_empty_pages": []
+    },
+    {
+      "label": "English Version (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/TapeTech_TroubleshootingGuide_Mudrunner.pdf",
+      "pdf_file": "TapeTech_TroubleshootingGuide_Mudrunner.pdf",
+      "text_file": "TapeTech_TroubleshootingGuide_Mudrunner.txt",
+      "bytes": 473667,
+      "pages": 2,
+      "sha256": "4850edd1ae818f557774798317aea43688167022a417dbd7e287a31ee60dd774",
+      "extracted_characters": 3227,
+      "extraction_empty_pages": []
+    },
+    {
+      "label": "English Version (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/TapeTech_TroubleshootingGuide_MudHeads.pdf",
+      "pdf_file": "TapeTech_TroubleshootingGuide_MudHeads.pdf",
+      "text_file": "TapeTech_TroubleshootingGuide_MudHeads.txt",
+      "bytes": 122377,
+      "pages": 1,
+      "sha256": "f3f3252454a01c1e103672cbee135159ee734622668d0524853b1eef8c47a446",
+      "extracted_characters": 1728,
+      "extraction_empty_pages": []
+    },
+    {
+      "label": "English Version (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/TapeTech_TroubleshootingGuide_LoadingPumps.pdf",
+      "pdf_file": "TapeTech_TroubleshootingGuide_LoadingPumps.pdf",
+      "text_file": "TapeTech_TroubleshootingGuide_LoadingPumps.txt",
+      "bytes": 174586,
+      "pages": 1,
+      "sha256": "f7c7312cc786cc7b2510ecfa9685999d73fd63e786a127a0ec9c8b4ad6952d2f",
+      "extracted_characters": 1476,
+      "extraction_empty_pages": []
+    },
+    {
+      "label": "English Version (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/TapeTech_TroubleshootingGuide_CornerRoller.pdf",
+      "pdf_file": "TapeTech_TroubleshootingGuide_CornerRoller.pdf",
+      "text_file": "TapeTech_TroubleshootingGuide_CornerRoller.txt",
+      "bytes": 118112,
+      "pages": 1,
+      "sha256": "a5a3bea13fb25fe477f2f73186b82174b4a58317a51b77163bbfec8fe7453d22",
+      "extracted_characters": 1664,
+      "extraction_empty_pages": []
+    },
+    {
+      "label": "English Version (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/TapeTech_TroubleshootingGuide_CornerApplicator.pdf",
+      "pdf_file": "TapeTech_TroubleshootingGuide_CornerApplicator.pdf",
+      "text_file": "TapeTech_TroubleshootingGuide_CornerApplicator.txt",
+      "bytes": 148211,
+      "pages": 1,
+      "sha256": "b48457614568370d679e6ce3ae037352b81cb39c36b9ed37031168ae1cc4b86d",
+      "extracted_characters": 2154,
+      "extraction_empty_pages": []
+    },
+    {
+      "label": "English Version (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/TapeTech_TroubleshootingGuide_Nailspotter.pdf",
+      "pdf_file": "TapeTech_TroubleshootingGuide_Nailspotter.pdf",
+      "text_file": "TapeTech_TroubleshootingGuide_Nailspotter.txt",
+      "bytes": 175967,
+      "pages": 1,
+      "sha256": "fafe3b28fc7a057958548d8e7c1aa4ba1d1daa1acbe47ff03d1c5f73dc50ef4e",
+      "extracted_characters": 2462,
+      "extraction_empty_pages": []
+    },
+    {
+      "label": "English Version (PDF)",
+      "source_url": "https://tapetech.com/wp-content/uploads/2024/05/TapeTech_TroubleshootingGuide_FlatBoxHandle.pdf",
+      "pdf_file": "TapeTech_TroubleshootingGuide_FlatBoxHandle.pdf",
+      "text_file": "TapeTech_TroubleshootingGuide_FlatBoxHandle.txt",
+      "bytes": 133428,
+      "pages": 1,
+      "sha256": "261cdd5deba46ed14164e10d8301c614e44c1d21d48887140fd9e51512ca6b0d",
+      "extracted_characters": 830,
+      "extraction_empty_pages": []
+    }
+  ],
+  "notes": [
+    "Scope is every unique first-party PDF hyperlink found on the source page at retrieval time.",
+    "PDF files preserve the downloaded source bytes; text files are convenience extractions.",
+    "Check extraction_empty_pages and consult the corresponding PDF for diagrams or image-only content."
+  ]
+}

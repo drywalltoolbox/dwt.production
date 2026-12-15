@@ -143,14 +143,22 @@ final class DTB_SitemapUrlRepository {
 	public static function product_urls( int $page ): array {
 		$query = self::product_query( max( 1, $page ), self::PAGE_SIZE );
 		$urls  = [];
+		if ( $query->posts ) {
+			update_meta_cache( 'post', array_map( 'absint', $query->posts ) );
+		}
 
 		foreach ( $query->posts as $product_id ) {
 			$post = get_post( (int) $product_id );
 			if ( ! $post instanceof WP_Post || '' === $post->post_name ) {
 				continue;
 			}
+			$location = home_url( '/products/' . rawurlencode( $post->post_name ) );
+			$override = (string) get_post_meta( $post->ID, '_dtb_seo_canonical', true );
+			if ( DTB_ProductRoutePolicy::canonical_url( $post->post_name, $override ) !== $location ) {
+				continue;
+			}
 			$urls[] = [
-				'loc'     => home_url( '/products/' . rawurlencode( $post->post_name ) ),
+				'loc'     => $location,
 				'lastmod' => get_post_modified_time( DATE_W3C, true, $post ),
 			];
 		}
@@ -470,7 +478,7 @@ final class DTB_SitemapUrlRepository {
 
 	private static function product_query( int $page, int $page_size, string $fields = 'ids' ): WP_Query {
 		$tax_query = [];
-		$excluded  = get_term_by( 'name', 'exclude-from-search', 'product_visibility' );
+		$excluded  = get_term_by( 'slug', 'exclude-from-catalog', 'product_visibility' );
 		if ( $excluded instanceof WP_Term ) {
 			$tax_query[] = [
 				'taxonomy' => 'product_visibility',
@@ -489,7 +497,7 @@ final class DTB_SitemapUrlRepository {
 			'orderby'                => 'ID',
 			'order'                  => 'ASC',
 			'ignore_sticky_posts'    => true,
-			'update_post_meta_cache' => false,
+			'update_post_meta_cache' => true,
 			'update_post_term_cache' => false,
 			'meta_query'             => [ // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_query
 				'relation' => 'OR',

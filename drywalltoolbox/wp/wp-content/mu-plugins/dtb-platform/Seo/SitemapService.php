@@ -27,6 +27,10 @@ final class DTB_SitemapService {
 		add_filter( 'robots_txt', [ self::class, 'filter_robots_txt' ], 20, 2 );
 
 		add_action( 'save_post_product', [ self::class, 'invalidate_from_post' ], 10, 3 );
+		add_action( 'added_post_meta', [ self::class, 'invalidate_from_product_meta' ], 10, 3 );
+		add_action( 'updated_post_meta', [ self::class, 'invalidate_from_product_meta' ], 10, 3 );
+		add_action( 'deleted_post_meta', [ self::class, 'invalidate_from_product_meta' ], 10, 3 );
+		add_action( 'set_object_terms', [ self::class, 'invalidate_from_product_visibility' ], 10, 4 );
 		add_action( 'save_post_dtb_guide', [ self::class, 'invalidate_from_guide' ], 10, 3 );
 		add_action( 'save_post_dtb_schematic', [ self::class, 'invalidate_from_schematic_post' ], 10, 3 );
 		add_action( 'added_option', [ self::class, 'invalidate_from_schematic_catalog_option' ] );
@@ -134,6 +138,21 @@ final class DTB_SitemapService {
 		self::invalidate( 'product_saved' );
 	}
 
+	/** Invalidate when SEO fields change independently of a product save. */
+	public static function invalidate_from_product_meta( $meta_id, int $post_id, string $key ): void {
+		unset( $meta_id );
+		if ( in_array( $key, [ '_dtb_seo_canonical', '_dtb_seo_noindex' ], true ) && 'product' === get_post_type( $post_id ) ) {
+			self::invalidate( 'product_seo_changed' );
+		}
+	}
+
+	public static function invalidate_from_product_visibility( int $object_id, $terms, array $tt_ids, string $taxonomy ): void {
+		unset( $terms, $tt_ids );
+		if ( 'product_visibility' === $taxonomy && 'product' === get_post_type( $object_id ) ) {
+			self::invalidate( 'product_visibility_changed' );
+		}
+	}
+
 	public static function invalidate_from_guide( int $post_id, WP_Post $post, bool $update ): void {
 		unset( $post, $update );
 		if ( wp_is_post_revision( $post_id ) || wp_is_post_autosave( $post_id ) ) {
@@ -185,7 +204,7 @@ final class DTB_SitemapService {
 				'parts_brands' => false,
 			] ) )
 			: '';
-		$cache_key  = 'drywall_cache_sitemap_' . md5( $generation . '|' . $type . '|' . $page . '|' . home_url( '/' ) . '|' . $route_version );
+		$cache_key  = 'drywall_cache_sitemap_' . md5( 'product-route-policy-v1|' . $generation . '|' . $type . '|' . $page . '|' . home_url( '/' ) . '|' . $route_version );
 		$cached     = get_transient( $cache_key );
 		if ( is_string( $cached ) && '' !== $cached ) {
 			return $cached;

@@ -1,6 +1,6 @@
 # DTB Email Design System
 
-Last reconciled with tracked source: 2026-08-04.
+Last reconciled with tracked source: 2026-12-15.
 
 This is the design specification for the WooCommerce classic HTML email
 redesign (see `docs/operations/woocommerce-html-email-architecture.md` for
@@ -18,10 +18,10 @@ how that content gets on the wire.
   email surfaces (`dtb_email_palette('light')`, `dtb-platform/Support/Email.php`)
   so the WooCommerce classic pipeline and DTB's support/returns/repair/
   marketing emails read as one brand, not two.
-- **Typography.** Nunito is the only intended display and body typeface.
-  HTML emails request weights 400-800 from Google Fonts and use
-  `Nunito, Arial, sans-serif`; clients that block remote fonts receive Arial
-  without changing hierarchy or layout.
+- **Typography.** Geist is the intended display and body typeface.
+  HTML emails use the locally hosted variable Geist font with
+  `Geist, Arial, sans-serif` fallbacks; clients that block remote or local
+  fonts receive Arial without changing hierarchy or layout.
 - **Tone.** Professional, direct, and specific to drywall tools/parts/repairs
   — no generic ecommerce filler ("Thank you for your purchase!"). Every
   email states what happened, what it means for the customer, and what (if
@@ -39,6 +39,17 @@ the body follows a consistent vertical rhythm: hero (order-number eyebrow +
 heading only) → progress tracker (only where the caller has authoritative
 state to show) → order summary card → addresses card → support card →
 footer.
+
+The shared account-identity, welcome-offer, order, fulfillment, support, and
+action surfaces fill the email shell's content width. Component cell padding
+provides the horizontal breathing room rather than a second narrow table rail.
+Cards use restrained 14px corners, cool-neutral borders, white or pale-blue
+surfaces, and the existing DTB blue accent. The desktop shell remains capped
+at 680px; on mobile it fills the viewport and body gutters contract fluidly.
+The separate `dtb_render_branded_email()` shell already uses rounded shared
+details, note, and action components for support, returns, repair, and
+marketing notifications; this account and WooCommerce refinement does not
+change their content or delivery behavior.
 
 ## Component library
 

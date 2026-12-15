@@ -286,6 +286,7 @@ ErrorDocument 511 /errors/511.html
   RewriteRule ^products/brands/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   # Replacement Parts owns the schematic family routes and SKU deep links.
   RewriteRule ^parts/brands/([^/]+)/$ /parts/brands/$1 [R=301,L,NE]
+  RewriteRule ^parts/brands/([^/]+)/categories/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^parts/brands/([^/]+)$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^parts/schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?/$ /parts/schematics/$1/$2$3 [R=301,L,NE]
   RewriteRule ^parts/schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?$ wp/index.php?dtb_storefront=1 [QSA,L]

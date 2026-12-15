@@ -235,7 +235,7 @@ function ProductCategoryCard({ brand, brandSlug, category, index, partsSelector 
   const slideshowKey = `${brandToSlug(brand)}:${allProductsImages.join('|')}`;
   const brandPath = brandSlug || brandToSlug(brand);
   const to = schematicSelector ? category.schematicPath : isAllProducts
-    ? (partsSelector ? `/parts/brands/${encodeURIComponent(brandPath)}?all=1` : `/products/brands/${encodeURIComponent(brandPath)}#dtb-brand-products`)
+    ? (partsSelector ? `/parts/brands/${encodeURIComponent(brandPath)}#dtb-parts-brand-products` : `/products/brands/${encodeURIComponent(brandPath)}#dtb-brand-products`)
     : (partsSelector
       ? `/parts/brands/${encodeURIComponent(brandPath)}/categories/${encodeURIComponent(category.slug || category.key)}`
       : buildCategoryPageUrl(category.slug, brandPath));

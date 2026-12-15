@@ -67,6 +67,7 @@ require_once $_dtb_platform . '/Cache/CacheAdminPage.php';
 
 // 5b. Public search and discovery.
 require_once $_dtb_platform . '/Seo/SitemapXmlRenderer.php';
+require_once $_dtb_platform . '/Seo/ProductRoutePolicy.php';
 require_once $_dtb_platform . '/Seo/SitemapUrlRepository.php';
 require_once $_dtb_platform . '/Seo/SitemapService.php';
 require_once $_dtb_platform . '/Seo/StorefrontRouteRenderer.php';

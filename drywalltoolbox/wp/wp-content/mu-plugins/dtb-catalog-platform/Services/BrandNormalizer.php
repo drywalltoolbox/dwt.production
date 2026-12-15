@@ -33,6 +33,9 @@ final class DTB_BrandNormalizer {
 			$label = self::label_from_slug( $slug );
 			if ( '' !== $label ) {
 				$term = get_term_by( 'slug', sanitize_title( $label ), $taxonomy );
+				if ( ! $term ) {
+					$term = get_term_by( 'name', $label, $taxonomy );
+				}
 			}
 		}
 		return $term instanceof WP_Term ? $term : null;

@@ -263,7 +263,7 @@ function dtb_email_lifecycle_panel( \WC_Order $order, string $kind, $fulfillment
 		if ( $number ) { $info .= '<p style="margin:6px 0 0;color:#52627e;">'.esc_html__( 'Tracking:', 'drywall-toolbox' ).' '.esc_html( $number ).'</p>'; }
 	}
 	$note = $shipment ? __( 'Carrier updates appear when your shipment starts moving.', 'drywall-toolbox' ) : __( 'Completed is an order status and does not confirm carrier delivery.', 'drywall-toolbox' );
-	return '<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="87%" align="center" style="width:87%;max-width:592px;margin:0 auto 23px;border-collapse:separate;background:#f4f7fa;border:1px solid #e3e8f0;border-radius:9px;">'
+	return '<table class="dtb-v4-fulfillment" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" align="center" style="width:100%;max-width:none;margin:0 auto 23px;border-collapse:separate;background:#f4f7fa;border:1px solid #e3e8f0;border-radius:14px;">'
 		.'<tr><td style="padding:21px 23px;font-family:'.esc_attr($font).';">'
 		.'<p style="margin:0 0 9px;color:#2255ee;font-size:10px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;">'.esc_html($eyebrow).'</p>'
 		.'<p style="margin:0;color:#071b45;font-size:15px;font-weight:700;line-height:22px;">'.esc_html($label).': '.esc_html($status).'</p>'.$info

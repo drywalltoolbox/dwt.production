@@ -381,7 +381,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
   const isPartsBrandCategoryRoute = isPartsBrandRoute && Boolean(categorySlug);
   const isAllProductsRoute = location.pathname === '/products' && !query.search.trim();
   const isSelectorRoute = !forceProductGrid && (isBrandSelectorRoute || isBrandCategorySelectorRoute || isPartsBrandSelectorRoute);
-  const productsEnabled = !isSelectorRoute || Boolean(query.search) || isBrandCategorySelectorRoute;
+  const productsEnabled = !isSelectorRoute || Boolean(query.search) || isBrandCategorySelectorRoute || isPartsBrandSelectorRoute;
 
   // There are two storefront catalog scopes: the general Products catalog and
   // the dedicated Parts catalog. Products is intentionally unconstrained and
@@ -395,7 +395,9 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     ...(effectivePartsFilter === null ? {} : { isParts: effectivePartsFilter }),
     ...(isBrandCategorySelector && brandSlug ? { brand: brandSlug } : {}),
   };
-  const productQuery = isBrandCategorySelectorRoute && !query.search
+  const productQuery = isCategoryPageRoute && selectedBrand
+    ? { ...query, brandTerm: productBrandRouteSlug(selectedBrand) }
+    : isBrandCategorySelectorRoute && !query.search
     ? { ...query, brands: [selectedBrand || brandSlug], brandTerm: brandSlug, perPage: 25, sort: 'popular' }
     : (effectivePartsFilter === null ? query : { ...query, isParts: effectivePartsFilter });
 
@@ -403,10 +405,12 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
   const { items, pagination, loading: itemsLoading, error: productsError } = useCatalogProducts(productQuery, { enabled: productsEnabled });
 
   useEffect(() => {
-    if (isBrandCategorySelectorRoute && location.hash === '#dtb-brand-products' && !itemsLoading) {
-      document.getElementById('dtb-brand-products')?.scrollIntoView({ block: 'start' });
+    if ((isBrandCategorySelectorRoute || isPartsBrandSelectorRoute) && !itemsLoading) {
+      const target = location.hash === '#dtb-brand-products' || location.hash === '#dtb-parts-brand-products'
+        ? location.hash.slice(1) : '';
+      if (target) document.getElementById(target)?.scrollIntoView({ block: 'start' });
     }
-  }, [isBrandCategorySelectorRoute, location.hash, itemsLoading]);
+  }, [isBrandCategorySelectorRoute, isPartsBrandSelectorRoute, location.hash, itemsLoading]);
 
   const { category: categoryMeta, loading: categoryMetaLoading, error: categoryMetaError } = useCatalogCategory(isCategoryPageRoute ? categoryPathSlug : null);
   const { navigation: storefrontNavigation } = useStorefrontNavigation();
@@ -553,7 +557,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     : isBrandCategorySelectorRoute
       ? `/products/brands/${brandSlug}`
       : canonicalCategorySlug
-        ? buildCategoryPageUrl(canonicalCategorySlug, selectedBrand)
+        ? buildCategoryPageUrl(canonicalCategorySlug)
         : (isPartsPage ? '/parts' : '/products');
   const seoDescription = searchQuery
     ? `Products matching “${searchQuery}” in the Drywall Toolbox catalog.`
@@ -900,7 +904,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
           These endpoints also provide route-specific server-rendered fallbacks, so
           transient API state must not flip a public URL to noindex. Search-result
           URLs and confirmed missing taxonomy/brand routes remain excluded. */}
-      <SEOHead title={isCategoryPageRoute && seoPage > 1 && !catalogFiltered && !taxonomyPagination ? `${pageSeoTitle} - Page ${seoPage}` : pageSeoTitle} description={pageSeoDescription} canonical={isCategoryPageRoute && seoPage > 1 && !catalogFiltered && !taxonomyPagination ? `${canonicalUrl}?page=${seoPage}` : canonicalUrl} schema={seoPage > 1 ? undefined : pageSeoSchema} noindex={Boolean(searchQuery) || catalogFiltered || taxonomyPagination || brandSeoNotFound || categorySeoNotFound} />
+        <SEOHead title={isCategoryPageRoute && seoPage > 1 && !catalogFiltered && !taxonomyPagination ? `${pageSeoTitle} - Page ${seoPage}` : pageSeoTitle} description={pageSeoDescription} canonical={isCategoryPageRoute && seoPage > 1 && !catalogFiltered && !taxonomyPagination ? `${canonicalUrl}?page=${seoPage}` : canonicalUrl} schema={seoPage > 1 ? undefined : pageSeoSchema} noindex={isPartsBrandRoute || Boolean(searchQuery) || catalogFiltered || taxonomyPagination || brandSeoNotFound || categorySeoNotFound} />
       <div className={`dtb-container dtb-container--fluid py-4 pt-6${isCategoryPageRoute ? ' dtb-catalog-category-layout' : ''}${showBrandLanding ? ' dtb-catalog-brand-layout' : ''}${!isCategoryPageRoute && isCategoryProductRoute ? ' dtb-catalog-category-product-layout' : ''}`}>
         {isCategoryPageRoute && (
           categoryMeta ? (
@@ -1025,10 +1029,10 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
             onBack={resetToBrandList}
             allProductsLabel={isPartsPage ? 'All Parts' : 'All Products'}
           />
-          {isBrandCategorySelectorRoute && (
-            <section id="dtb-brand-products" aria-labelledby="dtb-brand-products-heading" className="mt-8">
+          {(isBrandCategorySelectorRoute || isPartsBrandSelectorRoute) && (
+            <section id={isPartsBrandSelectorRoute ? 'dtb-parts-brand-products' : 'dtb-brand-products'} aria-labelledby="dtb-brand-products-heading" className="mt-8">
               <h2 id="dtb-brand-products-heading" className="text-2xl font-bold mb-5">
-                Products from {brandSeoName}
+                {isPartsBrandSelectorRoute ? 'Replacement parts from' : 'Products from'} {brandSeoName}
               </h2>
               {productsError && !itemsLoading && mappedProducts.length === 0 ? (
                 <CatalogError title="Unable to load products" message="Please try again." onRetry={() => window.location.reload()} />

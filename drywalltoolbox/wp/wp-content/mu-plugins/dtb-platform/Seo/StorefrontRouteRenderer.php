@@ -84,18 +84,8 @@ final class DTB_StorefrontRouteRenderer {
 			$description = rtrim( substr( $description, 0, 159 ) ) . '…';
 		}
 
-		$canonical_path = '/products/' . rawurlencode( $slug );
 		$custom_canonical = trim( (string) ( $meta['_dtb_seo_canonical'] ?? '' ) );
-		if ( '' !== $custom_canonical ) {
-			$parsed = wp_parse_url( $custom_canonical );
-			if ( is_array( $parsed ) && 'https' === strtolower( (string) ( $parsed['scheme'] ?? '' ) ) && strtolower( (string) ( $parsed['host'] ?? '' ) ) === strtolower( (string) wp_parse_url( home_url( '/' ), PHP_URL_HOST ) ) && empty( $parsed['user'] ) && empty( $parsed['pass'] ) ) {
-				$canonical_path = (string) ( $parsed['path'] ?? '/' );
-				if ( isset( $parsed['query'] ) ) {
-					$canonical_path .= '?' . $parsed['query'];
-				}
-			}
-		}
-		$canonical = home_url( $canonical_path );
+		$canonical = DTB_ProductRoutePolicy::canonical_url( $slug, $custom_canonical );
 		$title     = '' !== $seo_title ? $seo_title : $name . ' | Drywall Toolbox';
 		$noindex   = '1' === (string) ( $meta['_dtb_seo_noindex'] ?? '' );
 		$image     = '';
@@ -272,7 +262,7 @@ final class DTB_StorefrontRouteRenderer {
 
 		$taxonomy_route = self::taxonomy_route( $path );
 		if ( null !== $taxonomy_route ) {
-			self::render_taxonomy( $taxonomy_route['taxonomy'], $taxonomy_route['slug'], $path, $method, (bool) ( $taxonomy_route['parts'] ?? false ) );
+			self::render_taxonomy( $taxonomy_route['taxonomy'], $taxonomy_route['slug'], $path, $method, (bool) ( $taxonomy_route['parts'] ?? false ), (string) ( $taxonomy_route['parts_category'] ?? '' ) );
 		}
 
 		$guide_route = apply_filters( 'dtb_storefront_guide_route', null, $path );
@@ -665,6 +655,10 @@ final class DTB_StorefrontRouteRenderer {
 			$taxonomy = DTB_SitemapUrlRepository::brand_taxonomy();
 			return '' !== $taxonomy ? [ 'taxonomy' => $taxonomy, 'slug' => $matches[1] ] : null;
 		}
+		if ( preg_match( '~^/parts/brands/([^/]+)/categories/([a-z0-9_-]+)$~D', $path, $matches ) && class_exists( 'DTB_SitemapUrlRepository' ) ) {
+			$taxonomy = DTB_SitemapUrlRepository::brand_taxonomy();
+			return '' !== $taxonomy ? [ 'taxonomy' => $taxonomy, 'slug' => $matches[1], 'parts' => true, 'parts_category' => $matches[2] ] : null;
+		}
 		if ( preg_match( '~^/parts/brands/([^/]+)$~uD', $path, $matches ) && class_exists( 'DTB_SitemapUrlRepository' ) ) {
 			$taxonomy = DTB_SitemapUrlRepository::brand_taxonomy();
 			return '' !== $taxonomy ? [ 'taxonomy' => $taxonomy, 'slug' => $matches[1], 'parts' => true ] : null;
@@ -672,7 +666,7 @@ final class DTB_StorefrontRouteRenderer {
 		return null;
 	}
 
-	private static function render_taxonomy( string $taxonomy, string $slug, string $path, string $method, bool $parts = false ): void {
+	private static function render_taxonomy( string $taxonomy, string $slug, string $path, string $method, bool $parts = false, string $parts_category = '' ): void {
 		if ( ! taxonomy_exists( $taxonomy ) ) {
 			self::unavailable( 'taxonomy_missing' );
 		}
@@ -706,7 +700,7 @@ final class DTB_StorefrontRouteRenderer {
 		$products          = [];
 		$max_pages         = 1;
 		if ( $is_product_cat || $is_product_brand ) {
-			$product_page = self::taxonomy_products( $taxonomy, $term, $is_product_cat, $page, $parts );
+			$product_page = self::taxonomy_products( $taxonomy, $term, $is_product_cat, $page, $parts, $parts_category );
 			$products     = $product_page['products'];
 			$max_pages    = $product_page['max_pages'];
 			if ( empty( $products ) && ( $parts || 0 === (int) $term->count ) ) {
@@ -746,7 +740,7 @@ final class DTB_StorefrontRouteRenderer {
 		}
 		$description = self::truncate( $description, 160 );
 		$canonical = home_url( $path );
-		$heading   = $parts ? $term->name . ' Replacement Parts' : ( $is_product_brand ? 'Shop ' . $term->name . ' by category' : $term->name );
+		$heading   = $parts ? $term->name . ' Replacement Parts' . ( '' !== $parts_category ? ' — ' . ucwords( str_replace( [ '-', '_' ], ' ', $parts_category ) ) : '' ) : ( $is_product_brand ? 'Shop ' . $term->name . ' by category' : $term->name );
 		$browse_url = $is_product_brand && ! $parts ? $path . '#dtb-brand-products' : ( $parts ? '/parts' : '/products' );
 		$browse_label = $parts ? 'Browse all replacement parts' : 'Browse all products';
 		$content   = '<main class="dtb-home-static-fallback dtb-route-static-content">';
@@ -767,7 +761,7 @@ final class DTB_StorefrontRouteRenderer {
 		}
 		if ( ( $is_product_cat || $is_product_brand ) && ! empty( $products ) ) {
 			$section_heading = $parts ? 'Replacement parts from ' . $term->name : ( $is_product_cat ? 'Products in ' . $term->name : 'Products from ' . $term->name );
-			$section_id     = $is_product_brand && ! $parts ? ' id="dtb-brand-products"' : '';
+			$section_id     = $parts ? ' id="dtb-parts-brand-products"' : ( $is_product_brand ? ' id="dtb-brand-products"' : '' );
 			$content        .= '<section' . $section_id . ' aria-labelledby="dtb-taxonomy-products-heading"><h2 id="dtb-taxonomy-products-heading">' . esc_html( $section_heading ) . '</h2><ul>';
 			foreach ( $products as $product ) {
 				$product_slug = trim( (string) $product->get_slug() );
@@ -790,11 +784,11 @@ final class DTB_StorefrontRouteRenderer {
 			if ( $max_pages > 1 ) {
 				$content .= '<nav aria-label="Product list pages"><ul>';
 				if ( $page > 1 ) {
-					$previous_url = $page > 2 ? add_query_arg( [ 'page' => $page - 1 ], home_url( $path ) ) : home_url( $path );
+					$previous_url = self::catalog_page_url( $path, $page - 1 );
 					$content .= '<li><a rel="prev" href="' . esc_url( $previous_url ) . '">Previous product page</a></li>';
 				}
 				if ( $page < $max_pages ) {
-					$next_url = add_query_arg( [ 'page' => $page + 1 ], home_url( $path ) );
+					$next_url = self::catalog_page_url( $path, $page + 1 );
 					$content .= '<li><a rel="next" href="' . esc_url( $next_url ) . '">Next product page</a></li>';
 				}
 				$content .= '</ul></nav>';
@@ -837,7 +831,7 @@ final class DTB_StorefrontRouteRenderer {
 		) );
 		usort( $root_groups, static fn( array $left, array $right ): int => (int) ( $left['sort'] ?? PHP_INT_MAX ) <=> (int) ( $right['sort'] ?? PHP_INT_MAX ) );
 
-		$all_products_url = add_query_arg( 'brand', $brand_slug, home_url( '/products' ) );
+		$all_products_url = home_url( '/products/brands/' . rawurlencode( (string) $brand->slug ) . '#dtb-brand-products' );
 		$links = [ '<li><a href="' . esc_url( $all_products_url ) . '">All Products</a></li>' ];
 		$hidden_visibility = get_term_by( 'slug', 'exclude-from-catalog', 'product_visibility' );
 		foreach ( $root_groups as $group ) {
@@ -975,123 +969,104 @@ final class DTB_StorefrontRouteRenderer {
 	 * @param bool    $category Whether WooCommerce's category query should include descendants.
 	 * @return array{products:array<int,WC_Product>,max_pages:int}
 	 */
-	private static function taxonomy_products( string $taxonomy, WP_Term $term, bool $category, int $page, bool $parts = false ): array {
+	private static function taxonomy_products( string $taxonomy, WP_Term $term, bool $category, int $page, bool $parts = false, string $parts_category = '' ): array {
 		if ( ! function_exists( 'wc_get_products' ) ) {
 			self::unavailable( 'woocommerce_product_query_unavailable' );
 		}
-		if ( $parts || ! $category ) {
-			if ( ! class_exists( 'DTB_CatalogProductRepository' ) || ! class_exists( 'DTB_BrandNormalizer' ) ) {
-				self::unavailable( 'parts_catalog_dependencies_missing' );
-			}
-			$brand      = DTB_BrandNormalizer::normalize( (string) $term->name );
-			$brand_slug = sanitize_title( (string) ( $brand['slug'] ?? '' ) );
-			if ( '' === $brand_slug ) {
-				self::unavailable( 'parts_brand_normalization_failed' );
-			}
-			$result = DTB_CatalogProductRepository::find_ids( array_merge(
-				$parts ? [ 'brand' => $brand_slug, 'is_parts' => 1 ] : [ 'brand_term' => $term->slug ],
-				[
-					'page' => $page, 'per_page' => 25, 'sort' => 'popular', 'include_total' => true,
-				]
-			) );
-			$ids = array_values( array_filter( array_map( 'absint', (array) ( $result['ids'] ?? [] ) ) ) );
-			if ( empty( $ids ) ) {
-				return [ 'products' => [], 'max_pages' => max( 1, absint( $result['totalPages'] ?? 1 ) ) ];
-			}
-			try {
-				$queried_products = wc_get_products( [
-					'include'    => $ids,
-					'limit'      => count( $ids ),
-					'status'     => 'publish',
-					'return'     => 'objects',
-				] );
-			} catch ( Throwable $error ) {
-				if ( class_exists( 'DTB_Logger' ) ) {
-					DTB_Logger::warning( 'Parts brand page bulk product hydration failed; using bounded per-product recovery.', [
-						'brand'     => $brand_slug,
-						'exception' => get_class( $error ),
-						'message'   => sanitize_text_field( $error->getMessage() ),
-					] );
-				}
-				$queried_products = null;
-			}
-			if ( is_object( $queried_products ) && isset( $queried_products->products ) && is_array( $queried_products->products ) ) {
-				$queried_products = $queried_products->products;
-			}
-			if ( ! is_array( $queried_products ) ) {
-				if ( class_exists( 'DTB_Logger' ) ) {
-					DTB_Logger::warning( 'Parts brand page bulk product hydration returned an unexpected value; using bounded per-product recovery.', [
-						'brand'         => $brand_slug,
-						'result_type'   => gettype( $queried_products ),
-					] );
-				}
-				$queried_products = [];
-				foreach ( $ids as $id ) {
-					try {
-						$product = wc_get_product( $id );
-					} catch ( Throwable $product_error ) {
-						if ( class_exists( 'DTB_Logger' ) ) {
-							DTB_Logger::warning( 'Parts brand page product hydration failed.', [
-								'brand'      => $brand_slug,
-								'product_id' => $id,
-								'exception'  => get_class( $product_error ),
-								'message'    => sanitize_text_field( $product_error->getMessage() ),
-							] );
-						}
-						continue;
-					}
-					if ( $product instanceof WC_Product && 'publish' === $product->get_status() ) {
-						$queried_products[] = $product;
-					}
-				}
-			}
-			$by_id = [];
-			foreach ( $queried_products as $product ) {
-				if ( $product instanceof WC_Product ) {
-					$by_id[ $product->get_id() ] = $product;
-				}
-			}
-			$products = [];
-			foreach ( $ids as $id ) {
-				if ( isset( $by_id[ $id ] ) ) {
-					$products[] = $by_id[ $id ];
-				}
-			}
-			return [ 'products' => $products, 'max_pages' => max( 1, absint( $result['totalPages'] ?? 1 ) ) ];
+		if ( ! class_exists( 'DTB_CatalogProductRepository' ) || ! class_exists( 'DTB_BrandNormalizer' ) ) {
+			self::unavailable( 'parts_catalog_dependencies_missing' );
 		}
-
-		$args = [
-			'status'     => 'publish',
-			'visibility' => 'visible',
-			'limit'      => 25,
-			'page'       => $page,
-			'paginate'   => true,
-			'orderby'    => 'menu_order',
-			'order'      => 'ASC',
-			'return'     => 'objects',
-		];
-		if ( $category ) {
-			// Products assigned to descendants still make the parent category a valid route.
-			$args['category'] = [ $term->slug ];
-		} else {
-			$args['dtb_taxonomy_filter'] = [
-				'taxonomy' => $taxonomy,
-				'term_id'  => (int) $term->term_id,
-			];
+		$brand      = DTB_BrandNormalizer::normalize( (string) $term->name );
+		$brand_slug = sanitize_title( (string) ( $brand['slug'] ?? '' ) );
+		if ( '' === $brand_slug ) {
+			self::unavailable( 'parts_brand_normalization_failed' );
+		}
+		$filters = $parts ? [ 'brand' => $brand_slug, 'is_parts' => 1 ] : ( $category ? [ 'category' => $term->slug ] : [ 'brand_term' => $term->slug ] );
+		if ( $category || $parts ) {
+			$filters = array_merge( self::catalog_query_filters(), $filters );
+		}
+		if ( $category && isset( $filters['brand'] ) ) {
+			$requested_brand = explode( ',', (string) $filters['brand'] )[0];
+			$brand_term = DTB_BrandNormalizer::resolve_term( sanitize_title( $requested_brand ) );
+			if ( ! $brand_term ) {
+				return [ 'products' => [], 'max_pages' => 1 ];
+			}
+			$filters['brand_term'] = $brand_term->slug;
+			unset( $filters['brand'] );
+		}
+		if ( '' !== $parts_category ) {
+			$filters['display_category'] = $parts_category;
+		}
+		$result = DTB_CatalogProductRepository::find_ids( array_merge(
+			$filters,
+			[
+				'page' => $page, 'per_page' => $filters['per_page'] ?? 25, 'sort' => $filters['sort'] ?? 'popular', 'include_total' => true,
+			]
+		) );
+		$ids = array_values( array_filter( array_map( 'absint', (array) ( $result['ids'] ?? [] ) ) ) );
+		if ( empty( $ids ) ) {
+			return [ 'products' => [], 'max_pages' => max( 1, absint( $result['totalPages'] ?? 1 ) ) ];
 		}
 		try {
-			$products = wc_get_products( $args );
+			$queried_products = wc_get_products( [
+				'include'    => $ids,
+				'limit'      => count( $ids ),
+				'status'     => 'publish',
+				'return'     => 'objects',
+			] );
 		} catch ( Throwable $error ) {
-			self::unavailable();
+			if ( class_exists( 'DTB_Logger' ) ) {
+				DTB_Logger::warning( 'Parts brand page bulk product hydration failed; using bounded per-product recovery.', [
+					'brand'     => $brand_slug,
+					'exception' => get_class( $error ),
+					'message'   => sanitize_text_field( $error->getMessage() ),
+				] );
+			}
+			$queried_products = null;
 		}
-		if ( ! is_object( $products ) || ! isset( $products->products, $products->max_num_pages ) || ! is_array( $products->products ) ) {
-			self::unavailable();
+		if ( is_object( $queried_products ) && isset( $queried_products->products ) && is_array( $queried_products->products ) ) {
+			$queried_products = $queried_products->products;
 		}
-
-		return [
-			'products'  => array_values( array_filter( $products->products, static fn( $product ): bool => $product instanceof WC_Product ) ),
-			'max_pages' => max( 1, (int) $products->max_num_pages ),
-		];
+		if ( ! is_array( $queried_products ) ) {
+			if ( class_exists( 'DTB_Logger' ) ) {
+				DTB_Logger::warning( 'Parts brand page bulk product hydration returned an unexpected value; using bounded per-product recovery.', [
+					'brand'         => $brand_slug,
+					'result_type'   => gettype( $queried_products ),
+				] );
+			}
+			$queried_products = [];
+			foreach ( $ids as $id ) {
+				try {
+					$product = wc_get_product( $id );
+				} catch ( Throwable $product_error ) {
+					if ( class_exists( 'DTB_Logger' ) ) {
+						DTB_Logger::warning( 'Parts brand page product hydration failed.', [
+							'brand'      => $brand_slug,
+							'product_id' => $id,
+							'exception'  => get_class( $product_error ),
+							'message'    => sanitize_text_field( $product_error->getMessage() ),
+						] );
+					}
+					continue;
+				}
+				if ( $product instanceof WC_Product && 'publish' === $product->get_status() ) {
+					$queried_products[] = $product;
+				}
+			}
+		}
+		$by_id = [];
+		foreach ( $queried_products as $product ) {
+			if ( $product instanceof WC_Product ) {
+				$by_id[ $product->get_id() ] = $product;
+			}
+		}
+		$products = [];
+		foreach ( $ids as $id ) {
+			if ( isset( $by_id[ $id ] ) ) {
+				$products[] = $by_id[ $id ];
+			}
+		}
+		return [ 'products' => $products, 'max_pages' => max( 1, absint( $result['totalPages'] ?? 1 ) ) ];
 	}
 
 	/** @param array<string,mixed> $product WooCommerce REST-shaped product. */
@@ -1526,6 +1501,31 @@ final class DTB_StorefrontRouteRenderer {
 		$page       = $valid_page ? max( 1, (int) $raw_page ) : 1;
 		$noindex    = $parts || isset( $query['per_page'] ) || $filtered || ( isset( $query['page'] ) && ( ! $valid_page || $page <= 1 || ! $category ) );
 		return [ 'page' => $page, 'noindex' => $noindex ];
+	}
+
+	/** Only project supported catalog filters into public queries and links. */
+	private static function catalog_query_filters(): array {
+		$filters = [];
+		foreach ( [ 'brand', 'display_category', 'tool_family', 'product_kind', 'builder_slot', 'workflow_scope', 'search', 'sort' ] as $key ) {
+			if ( isset( $_GET[ $key ] ) && is_string( $_GET[ $key ] ) ) {
+				$value = sanitize_text_field( wp_unslash( $_GET[ $key ] ) );
+				if ( '' !== $value ) {
+					$filters[ $key ] = $value;
+				}
+			}
+		}
+		if ( isset( $_GET['per_page'] ) && is_string( $_GET['per_page'] ) && ctype_digit( $_GET['per_page'] ) ) {
+			$filters['per_page'] = min( 100, max( 1, (int) $_GET['per_page'] ) );
+		}
+		return $filters;
+	}
+
+	private static function catalog_page_url( string $path, int $page ): string {
+		$query = self::catalog_query_filters();
+		if ( $page > 1 ) {
+			$query['page'] = $page;
+		}
+		return $query ? add_query_arg( $query, home_url( $path ) ) : home_url( $path );
 	}
 
 	private static function has_noncanonical_catalog_query( string $path ): bool {
