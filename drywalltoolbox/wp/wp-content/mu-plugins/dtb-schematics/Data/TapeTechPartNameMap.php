@@ -2988,6 +2988,56 @@ function dtb_schematic_tapetech_part_title_is_generic( string $title, array $par
 		|| (bool) preg_match( '/^(?:TapeTech\s+part\s+.+|Unknown\s+Part|Part\s*\([^)]*\))$/i', $identity_title );
 }
 
+/**
+ * Expand legend abbreviations for display while preserving the source map.
+ */
+function dtb_schematic_tapetech_normalize_part_name( string $name ): string {
+	$name = trim( $name );
+	$overrides = [
+		"Swivel Ass'Y"                 => 'Swivel Assembly',
+		'Head, Corner Roller - no logo' => 'TapeTech Corner Roller Head',
+	];
+	if ( isset( $overrides[ $name ] ) ) {
+		return $overrides[ $name ];
+	}
+
+	$name = str_replace( [ '‐', '‑', '–' ], '-', $name );
+	$terms = [
+		"/\\bAss['’]?y\\b\\.?/iu"          => 'Assembly',
+		'/\\bAssy\\b\\.?/iu'                 => 'Assembly',
+		'/\\bHex\\s+Soc\\b\\.?/iu'            => 'Hex Socket',
+		'/\\bSoc\\b\\.?/iu'                     => 'Socket',
+		'/\\bHd\\b\\.?/iu'                      => 'Head',
+		'/\\bCapscrew\\b/iu'                    => 'Cap Screw',
+		'/\\bScr\\b\\.?/iu'                     => 'Screw',
+		'/\\bSetscrw\\b|\\bStscrew\\b/iu'         => 'Set Screw',
+		'/\\bSetscrew\\b/iu'                     => 'Set Screw',
+		'/\\bBind\\b\\.?|\\bBinder\\b/iu'           => 'Binding',
+		'/\\bFil\\b\\.?/iu'                     => 'Fillister',
+		'/\\bFl\\b\\.?/iu'                      => 'Flat',
+		'/\\bRnd\\b\\.?/iu'                     => 'Round',
+		'/\\bSST\\b\\.?|\\bS\\.S\\.?/iu'           => 'Stainless Steel',
+		'/\\bTY\\b/iu'                           => 'Type',
+		'/\\bPt\\b\\.?/iu'                      => 'Point',
+		'/\\bNo-Logo\\b/iu'                      => 'No Logo',
+		'/\\bMed\\.?/iu'                         => 'Medium',
+		'/\\bElas\\.?/iu'                        => 'Elastic',
+		'/\\bPat\\.?/iu'                         => 'Pattern',
+		'/\\bExt\\.?/iu'                         => 'External',
+		'/\\bReg\\.?/iu'                         => 'Regular',
+		'/\\bSl\\.(?=\\s)/iu'                  => 'Slotted',
+		'/\\bComp\\.?/iu'                        => 'Compression',
+		'/\\bO\\.D\\.?/iu'                    => 'Outside Diameter',
+		'/\\bS\\.S\\.?/iu'                    => 'Stainless Steel',
+		'/\\bSs\\b/iu'                          => 'Stainless Steel',
+		'/\\bW\\//u'                              => 'With ',
+	];
+	foreach ( $terms as $pattern => $replacement ) {
+		$name = (string) preg_replace( $pattern, $replacement, $name );
+	}
+	return trim( (string) preg_replace( '/\\s+/u', ' ', $name ) );
+}
+
 function dtb_schematic_tapetech_official_part_name( string $canonical_id, array $part ): string {
 	$title       = trim( (string) ( $part['title'] ?? '' ) );
 	$identifiers = array_values(
@@ -3011,7 +3061,7 @@ function dtb_schematic_tapetech_official_part_name( string $canonical_id, array 
 	foreach ( $identifiers as $identifier ) {
 		$entry = is_array( $canonical_map ) ? ( $canonical_map[ $identifier ] ?? null ) : null;
 		if ( is_array( $entry ) && '' !== trim( (string) ( $entry['name'] ?? '' ) ) ) {
-			return trim( (string) $entry['name'] );
+			return dtb_schematic_tapetech_normalize_part_name( (string) $entry['name'] );
 		}
 	}
 
@@ -3025,10 +3075,33 @@ function dtb_schematic_tapetech_official_part_name( string $canonical_id, array 
 		}
 		$cross_model_names = array_values( array_unique( $cross_model_names ) );
 		if ( 1 === count( $cross_model_names ) ) {
-			return $cross_model_names[0];
+			return dtb_schematic_tapetech_normalize_part_name( $cross_model_names[0] );
 		}
 	}
 
-	return $title;
+	// The reference matrix supplies exact MPN names for parts absent from
+	// the model-specific legends. It never changes the part's identity.
+	$matrix = dtb_schematic_tapetech_part_name_matrix();
+	foreach ( $identifiers as $identifier ) {
+		if ( isset( $matrix[ $identifier ] ) && '' !== trim( (string) $matrix[ $identifier ] ) ) {
+			return dtb_schematic_tapetech_normalize_part_name( (string) $matrix[ $identifier ] );
+		}
+	}
+
+	return dtb_schematic_tapetech_normalize_part_name( $title );
+}
+
+/**
+ * Load the exact-MPN reference matrix once per request.
+ *
+ * @return array<string,string>
+ */
+function dtb_schematic_tapetech_part_name_matrix(): array {
+	static $names = null;
+	if ( null === $names ) {
+		$names = require __DIR__ . '/TapeTechPartNameMatrix.php';
+		$names = is_array( $names ) ? $names : [];
+	}
+	return $names;
 }
 

@@ -338,6 +338,10 @@ function dtb_schematic_generate_detail_response( DTB_Schematic_Record_Entity $re
 
 		$part_title       = dtb_schematic_tapetech_official_part_name( $record->canonical_id, $part );
 		$product_projection = $product_projections[ $product_id ] ?? null;
+		// Keep schematic labels consistent without changing the WooCommerce product.
+		if ( is_array( $product_projection ) && 0 === strpos( $record->canonical_id, 'tapetech-' ) && ! dtb_schematic_tapetech_part_title_is_generic( $part_title, $part ) ) {
+			$product_projection['name'] = $part_title;
+		}
 		if ( is_array( $product_projection ) && dtb_schematic_tapetech_part_title_is_generic( $part_title, $part ) ) {
 			$product_sku = trim( (string) ( $product_projection['sku'] ?? '' ) );
 			$part_mpn    = trim( (string) ( $part['mpn'] ?? '' ) );
@@ -358,7 +362,7 @@ function dtb_schematic_generate_detail_response( DTB_Schematic_Record_Entity $re
 			'resolution_method' => sanitize_key( (string) ( $part['resolution_method'] ?? '' ) ),
 			'resolution_state'  => sanitize_key( (string) ( $part['resolution_state'] ?? '' ) ),
 			'product_url'       => esc_url_raw( $product_url ),
-			'product'           => $product_projections[ $product_id ] ?? null,
+			'product'           => $product_projection,
 			'occurrence_count'  => max( 0, (int) ( $part['occurrence_count'] ?? 0 ) ),
 		];
 	}
