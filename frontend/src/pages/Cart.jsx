@@ -309,7 +309,7 @@ export default function Cart() {
                 );
               })}
             </AnimatePresence>
-            <CartCrossSellRecommendations cart={cart} cartItems={cartItems} />
+            <CartCrossSellRecommendations cart={cart} cartItems={cartItems} compact isOpen />
             <div className="dtb-cart-sheet__continue">
               <BackButton to="/products" label="Continue shopping" />
             </div>
