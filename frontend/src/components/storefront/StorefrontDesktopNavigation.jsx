@@ -7,6 +7,9 @@ import {
   ChevronDown,
   ChevronRight,
   Hammer,
+  BookOpen,
+  Calculator,
+  CircleHelp,
   Layers,
   Package,
   PenTool,
@@ -362,12 +365,39 @@ function RepairsPanelRenderer({ item, onNavigate }) {
   );
 }
 
+function ResourcesPanelRenderer({ item, onNavigate }) {
+  const entries = Array.isArray(item.items) ? item.items : [];
+  const icons = [Layers, Calculator, BookOpen, CircleHelp, Wrench, Hammer];
+
+  return (
+    <>
+      <MegaMenuHero item={item} onNavigate={onNavigate} />
+      <div className="dtb-resources-menu__grid">
+        {entries.map((entry, index) => {
+          const Icon = icons[index % icons.length];
+          return (
+            <Link key={`${entry.label}-${entry.to}`} to={entry.to} className="dtb-resources-menu__link" onClick={onNavigate}>
+              <span className="dtb-resources-menu__icon"><Icon size={19} strokeWidth={1.9} aria-hidden="true" /></span>
+              <span className="dtb-resources-menu__copy">
+                <span className="dtb-desktop-nav-row-title">{entry.label}</span>
+                <span className="dtb-desktop-nav-row-desc">{entry.description}</span>
+              </span>
+              <ChevronRight size={17} className="dtb-desktop-nav-row-chevron" aria-hidden="true" />
+            </Link>
+          );
+        })}
+      </div>
+    </>
+  );
+}
+
 const PANEL_RENDERERS = {
   products: ProductsPanelRenderer,
   brands: BrandsPanelRenderer,
   parts: PartsPanelRenderer,
   repairs: RepairsPanelRenderer,
   schematics: SchematicsPanelRenderer,
+  resources: ResourcesPanelRenderer,
 };
 
 function DeliberatePanelRenderer({ item, onNavigate }) {

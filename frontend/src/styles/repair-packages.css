@@ -136,8 +136,10 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1.25rem;
-  margin-bottom: 1.35rem;
+  gap: 2rem;
+  margin-bottom: 1.65rem;
+  padding: 0.35rem 0 1.2rem;
+  border-bottom: 1px solid #dce4ef;
 }
 
 .repair-packages-panel-heading p {
@@ -147,6 +149,15 @@
   font-weight: 950;
   letter-spacing: 0.1em;
   text-transform: uppercase;
+}
+
+.repair-packages-panel-heading__note {
+  display: block;
+  max-width: 54ch;
+  margin-top: 0.45rem;
+  color: #64748b;
+  font-size: 0.86rem;
+  line-height: 1.55;
 }
 
 .repair-packages-panel-heading h2 {
@@ -216,26 +227,26 @@
 .repair-package-card {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(190px, 0.38fr);
+  grid-template-columns: minmax(0, 1.12fr) minmax(250px, 0.72fr);
   grid-template-areas:
-    "badge badge"
-    "header price"
-    "summary note"
-    "features note"
+    "identity price"
+    "summary price"
+    "features details"
+    "symptoms details"
     "meta action";
-  column-gap: clamp(1.5rem, 4vw, 4rem);
-  row-gap: 0.3rem;
+  column-gap: clamp(2rem, 7vw, 7rem);
+  row-gap: 0.8rem;
   min-width: 0;
-  padding: 1.35rem 0 1.7rem;
+  padding: 1.75rem clamp(0rem, 2vw, 1.5rem) 2rem;
   border: 0;
   border-radius: 0;
   background: #fff;
   box-shadow: none;
-  transition: background-color 180ms ease;
+  transition: background-color 180ms ease, padding 180ms ease;
 }
 
 .repair-package-card:hover {
-  background-color: rgba(34, 85, 238, 0.018);
+  background-color: #f8faff;
 }
 
 .repair-package-card--featured {
@@ -248,21 +259,30 @@
   bottom: 0;
   left: 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(100, 116, 139, .2) 7%, rgba(100, 116, 139, .2) 93%, transparent);
+  background: #dce4ef;
   content: '';
   pointer-events: none;
 }
 
+.repair-package-card__identity {
+  grid-area: identity;
+  display: grid;
+  justify-items: start;
+  align-content: end;
+  gap: 0.55rem;
+  min-width: 0;
+}
+
 .repair-package-card__recommended {
   position: relative;
-  grid-area: badge;
+  align-self: start;
   justify-self: start;
-  margin-bottom: 0.35rem;
-  padding: 0.38rem 0.9rem;
-  border-radius: 999px;
-  color: #fff;
-  background: linear-gradient(135deg, #2255ee, #2255ee);
-  box-shadow: 0 8px 20px rgba(34, 85, 238, 0.3);
+  margin: 0;
+  padding: 0.28rem 0.55rem;
+  border-radius: 2px;
+  color: #1747c8;
+  background: #eaf0ff;
+  box-shadow: none;
   font-family: var(--dtb-font-display, "Geist", ui-sans-serif, system-ui, sans-serif);
   font-size: 0.68rem;
   font-weight: 850;
@@ -273,12 +293,12 @@
 }
 
 .repair-package-card__header {
-  grid-area: header;
   display: flex;
   justify-content: space-between;
   gap: 1rem;
   min-width: 0;
   min-height: 0;
+  align-self: end;
 }
 
 .repair-package-card__eyebrow {
@@ -301,7 +321,6 @@
 }
 
 .repair-package-card__price {
-  grid-area: price;
   display: grid;
   align-content: end;
   min-width: 0;
@@ -309,6 +328,14 @@
   margin: 0;
   padding: 0;
   border: 0;
+  padding: 0 0 1rem;
+  border-bottom: 1px dashed #cbd5e1;
+}
+
+.repair-package-card__price-block {
+  grid-area: price;
+  align-self: end;
+  min-width: 0;
 }
 
 .repair-package-card__price-label {
@@ -329,23 +356,21 @@
 }
 
 .repair-package-card__price-note {
-  grid-area: note;
-  align-self: start;
-  margin: 0;
-  color: rgba(15, 23, 42, 0.48);
-  font-size: 0.72rem;
-  font-weight: 800;
-  line-height: 1.38;
+  margin: 0.55rem 0 0;
+  color: #64748b;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.45;
 }
 
 .repair-package-card__summary {
   grid-area: summary;
   min-width: 0;
   min-height: 0;
-  margin: 0.78rem 0 0;
-  color: rgba(15, 23, 42, 0.62);
-  font-size: 0.84rem;
-  line-height: 1.55;
+  margin: -0.25rem 0 0;
+  color: #475569;
+  font-size: 0.94rem;
+  line-height: 1.6;
 }
 
 .repair-package-card__features {
@@ -354,7 +379,7 @@
   align-content: start;
   gap: 0.64rem;
   min-height: 0;
-  margin: 1rem 0 1.2rem;
+  margin: 0.3rem 0 0.5rem;
   padding: 0;
   list-style: none;
 }
@@ -363,7 +388,7 @@
   display: flex;
   align-items: flex-start;
   gap: 0.58rem;
-  color: rgba(15, 23, 42, 0.72);
+  color: #334155;
   font-size: 0.84rem;
   font-weight: 650;
   line-height: 1.36;
@@ -389,6 +414,54 @@
   margin: 0 0 1rem;
 }
 
+.repair-package-card__symptoms {
+  grid-area: symptoms;
+  align-self: start;
+  padding-top: 0.85rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.repair-package-card__detail-label {
+  color: #64748b;
+  font-size: 0.66rem;
+  font-weight: 850;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.repair-package-card__symptoms p {
+  margin: 0.35rem 0 0;
+  color: #475569;
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+
+.repair-package-card__service-details {
+  grid-area: details;
+  display: grid;
+  align-content: start;
+  gap: 0.7rem;
+  padding: 0.25rem 0 0.6rem;
+}
+
+.repair-package-card__service-details span {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid #e2e8f0;
+  color: #475569;
+  font-size: 0.76rem;
+  line-height: 1.4;
+  text-align: right;
+}
+
+.repair-package-card__service-details b {
+  color: #0f172a;
+  font-weight: 750;
+  text-align: left;
+}
+
 .repair-package-card__meta span {
   display: inline-flex;
   align-items: center;
@@ -409,13 +482,13 @@
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  min-height: 50px;
+  min-height: 48px;
   margin-top: auto;
   padding: 0.75rem 1rem;
-  border: 1px solid rgba(34, 85, 238, 0.32);
-  border-radius: 11px;
-  color: var(--primary-600, #2255ee);
-  background: rgba(255, 255, 255, 0.84);
+  border: 1px solid #1747c8;
+  border-radius: 4px;
+  color: #1747c8;
+  background: #fff;
   font-size: 0.84rem;
   font-weight: 900;
   line-height: 1.1;
@@ -440,7 +513,7 @@
   border-color: var(--primary-600, #2255ee);
   color: #fff;
   background: linear-gradient(135deg, #2f6fed 0%, #1454e6 100%);
-  box-shadow: 0 12px 26px rgba(34, 85, 238, 0.25);
+  box-shadow: none;
 }
 
 .repair-package-card__button--primary:hover {
@@ -515,22 +588,40 @@
   .repair-package-card {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
-      "badge"
-      "header"
+      "identity"
       "price"
-      "note"
       "summary"
       "features"
+      "symptoms"
+      "details"
       "meta"
       "action";
-    row-gap: 0.35rem;
-    padding: 1.25rem 0 1.55rem;
+    row-gap: 0.7rem;
+    padding: 1.35rem 0 1.55rem;
   }
+
+  .repair-packages-panel-heading__note { font-size: 0.8rem; }
 
   .repair-package-card__price {
     justify-content: start;
-    margin-top: 0.35rem;
+    margin-top: 0.15rem;
+    padding-bottom: 0;
   }
+
+  .repair-package-card__price-note {
+    margin-top: 0.4rem;
+    font-size: 0.72rem;
+  }
+
+  .repair-package-card__service-details {
+    gap: 0.45rem;
+    padding-top: 0.65rem;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  .repair-package-card__service-details span { font-size: 0.74rem; }
+
+  .repair-package-card__meta { margin-bottom: 0.15rem; }
 
   .repair-package-card__summary,
   .repair-package-card__features {
@@ -552,6 +643,14 @@
   .repair-package-card__button {
     padding-inline: 0.7rem;
     font-size: 0.78rem;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 900px) {
+  .repair-package-card {
+    grid-template-columns: minmax(0, 1fr) minmax(210px, 0.72fr);
+    column-gap: 1.6rem;
+    padding-inline: 0.5rem;
   }
 }
 

@@ -1,0 +1,77 @@
+{
+  "basis": "First-party catalog API ID sets. Expected intersection of category and brand projections, not rendered HTML.",
+  "checks": [
+    {
+      "category": "drywall-stilts",
+      "brand": "dura-stilts",
+      "expected": 1,
+      "actual": 1,
+      "missing": [],
+      "extra": [],
+      "error": null
+    },
+    {
+      "category": "automatic-taping-tools",
+      "brand": "level5",
+      "expected": 25,
+      "actual": 25,
+      "missing": [],
+      "extra": [],
+      "error": null
+    },
+    {
+      "category": "handles",
+      "brand": "level5",
+      "expected": 8,
+      "actual": 8,
+      "missing": [],
+      "extra": [],
+      "error": null
+    },
+    {
+      "category": "automatic-taping-tools",
+      "brand": "platinum-drywall-tools",
+      "expected": 20,
+      "actual": 20,
+      "missing": [],
+      "extra": [],
+      "error": null
+    },
+    {
+      "category": "replacement-parts",
+      "brand": "platinum-drywall-tools",
+      "expected": 18,
+      "actual": 18,
+      "missing": [],
+      "extra": [],
+      "error": null
+    },
+    {
+      "category": "drywall-stilts",
+      "brand": "surpro",
+      "expected": 8,
+      "actual": 8,
+      "missing": [],
+      "extra": [],
+      "error": null
+    },
+    {
+      "category": "replacement-parts",
+      "brand": "columbia-tools",
+      "expected": 313,
+      "actual": 313,
+      "missing": [],
+      "extra": [],
+      "error": null
+    },
+    {
+      "category": "automatic-taping-tools",
+      "brand": "columbia-tools",
+      "expected": 33,
+      "actual": 33,
+      "missing": [],
+      "extra": [],
+      "error": null
+    }
+  ]
+}

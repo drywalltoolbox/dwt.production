@@ -7,7 +7,13 @@ The [Search Visibility Blueprint](../search-visibility-blueprint.md) contains th
 
 The [current-build discrepancy review](2026-12-15-current-build-discrepancies.md) records source-level findings and the limits of the live check. Prioritize these defects when executing the ranked queue.
 
-## Current position
+## Latest verification
+
+The [post-release verification](2026-12-15-post-release-verification.md) records 777 successful URL Inspection API responses for the saved cohort. Google reported 7 submitted and indexed, 432 discovered but not indexed, 337 unknown and 1 crawled but not indexed. The [comparison](2026-12-15/gsc-post-release-summary-20261215.json) includes state transitions. These are stored Google results and do not establish an effect from the latest deployment.
+
+The live catalog projection covered all 665 saved product URLs. Eight filtered category/brand API comparisons matched by product ID. Actual HTML traversal remains unverified because SiteGround challenged public requests. A legacy brand/category routing correction was deployed and read back through MCP DTB. Its edge response still needs confirmation.
+
+## Earlier baseline and release evidence
 
 | Area | Current evidence | What remains |
 | --- | --- | --- |
@@ -44,13 +50,13 @@ Ordered by the [blueprint ranked queue](../search-visibility-blueprint.md#ranked
 
 | Rank | ID | Priority | Work | Status | Evidence and next action |
 | --- | --- | --- | --- | --- | --- |
-| 1 | SEO-05 | P1 | Brand landing and pagination alignment | Local tested | PHP files deployed and read back. Matching frontend published in run #218. Live catalog brand filtering was corrected and sampled. Public HTML and hydrated parity remain unverified behind the SiteGround challenge. |
+| 1 | SEO-05 | P1 | Brand landing and pagination alignment | Local tested | PHP files deployed and read back. Matching frontend published in run #218. Live catalog brand filtering was corrected and sampled. [Columbia live fetch](2026-12-15-live-brand-503-fix.md) passed after the bootstrap fix. Product-link and hydration parity remain unverified. |
 | 2 | SEO-04 | P1 | Product brand destinations | Live sampled | Brand normalizer fallback deployed and read back. Verify actual taxonomy destinations across all brands and direct requests. |
-| 3 | SEO-06 | P1 | Entry-point crawl reachability | Blocked | The prior 669-URL comparison enumerated pages. The latest direct crawl met a SiteGround challenge. Obtain authorized public HTML access and crawl from the homepage without seeding from the sitemap. Record raw and hydrated paths separately. |
+| 3 | SEO-06 | P1 | Entry-point crawl reachability | Investigating | Live catalog projections cover all 665 saved product URLs and project 669 destinations. [Verification](2026-12-15-post-release-verification.md) records the source-derived paths. SiteGround still blocks independent HTML crawling. Verify raw and hydrated paths through authorized access. |
 | 4 | SEO-15 | P1 | Route eligibility and sitemap policy | Local tested | Filter and pagination alignment, canonical policy and visibility changes deployed and read back. Compare actual eligible IDs and live route responses when public access permits. |
 | 5 | SEO-07 | P1 | Legacy product redirects | Local prepared | The historical logs recorded 1,941 redirects and 33 explicit legacy aliases with an extra hop. The [P1 follow-up](2026-12-15-p1-p2-deployment.md) records local Apache rule changes. Verify hosting publication and representative one-hop responses. |
 | 6 | SEO-09 | P1 | Product structured-data parity | Local tested | Local MPN adapter and schema tests passed. Compare initial and hydrated product and variant data against WooCommerce, including image, currency, offer and review eligibility. Production parity remains unverified. |
-| 7 | SEO-16 | P2 | Search Console outcomes | Monitor | Preserve the 777-URL baseline and inspect the same cohort after releases. Track indexing states, impressions, clicks and query mix. No indexing or traffic gain has been established. |
+| 7 | SEO-16 | P2 | Search Console outcomes | Monitor | [All 777 URLs re-inspected](2026-12-15/gsc-post-release-summary-20261215.json). Google reports 7 indexed, 432 discovered, 337 unknown and 1 crawled but not indexed. Stored crawl dates do not establish impact from the latest deployment. Track subsequent recrawls, impressions and clicks. |
 | 8 | SEO-12 | P2 | Schematic-to-part links | Planned | Evaluate verified compatibility relationships and exact SKU or brand plus MPN identity. Add links only where the owning catalog and schematic records establish the relationship. |
 | 9 | SEO-11 | P2 | Product content differentiation | Investigating | The [content review](2026-12-15/content-review/summary.json) flagged 44 of 665 inspected products at similarity 0.90 or higher. Review exact models and manufacturer facts before editing. Similarity does not establish an indexing cause. |
 | 10 | SEO-08 | P2 | Initial product specification content | Live sampled | The [P1 follow-up](2026-12-15-p1-p2-deployment.md) records PHP readbacks and three live product samples with specification rows. Check a broader sample and ensure internal fields stay excluded. |
@@ -131,6 +137,8 @@ Remaining work, rollback reference and evidence links
 ```
 
 ### Change log
+
+- 15 December 2026 - [Columbia live retest](2026-12-15-live-brand-503-fix.md) passed at 7:49 AM, with indexing allowed and one valid breadcrumb. Indexing was requested. Actual indexing remains unconfirmed.
 
 - 15 December 2026 - [Release #218 validation](2026-12-15-release-218-validation.md) found and corrected two missing live catalog dependencies. Targeted brand API checks now pass. Public HTML remains blocked by the hosting challenge.
 

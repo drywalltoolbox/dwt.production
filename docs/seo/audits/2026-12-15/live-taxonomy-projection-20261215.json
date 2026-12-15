@@ -1,0 +1,6455 @@
+{
+  "observed_at": "2026-12-15T14:12:51.668Z",
+  "basis": "Live catalog API projections using PHP taxonomy query parameters, compared with saved sitemap cohort. Not fetched HTML or a browser crawl.",
+  "entryCategories": [
+    "https://drywalltoolbox.com/category/automatic-taping-tools",
+    "https://drywalltoolbox.com/category/goosenecks-box-fillers-adapters",
+    "https://drywalltoolbox.com/category/replacement-parts",
+    "https://drywalltoolbox.com/category/applicator-heads",
+    "https://drywalltoolbox.com/category/automatic-tapers",
+    "https://drywalltoolbox.com/category/compound-tubes",
+    "https://drywalltoolbox.com/category/angle-boxes-corner-applicators",
+    "https://drywalltoolbox.com/category/corner-finishers",
+    "https://drywalltoolbox.com/category/corner-flushers",
+    "https://drywalltoolbox.com/category/corner-bead-tools",
+    "https://drywalltoolbox.com/category/corner-bead-rollers",
+    "https://drywalltoolbox.com/category/corner-rollers",
+    "https://drywalltoolbox.com/category/flat-boxes",
+    "https://drywalltoolbox.com/category/handles",
+    "https://drywalltoolbox.com/category/loading-pumps",
+    "https://drywalltoolbox.com/category/nail-spotters",
+    "https://drywalltoolbox.com/category/taping-finishing-tools",
+    "https://drywalltoolbox.com/category/semi-automatic-tapers-banjos"
+  ],
+  "brands": [
+    "https://drywalltoolbox.com/products/brands/columbia-tools",
+    "https://drywalltoolbox.com/products/brands/dura-stilts",
+    "https://drywalltoolbox.com/products/brands/level5",
+    "https://drywalltoolbox.com/products/brands/platinum-drywall-tools",
+    "https://drywalltoolbox.com/products/brands/surpro",
+    "https://drywalltoolbox.com/products/brands/tapetech",
+    "https://drywalltoolbox.com/products/brands/usg-sheetrock-tools"
+  ],
+  "rows": [
+    {
+      "url": "https://drywalltoolbox.com/category/angle-boxes-corner-applicators",
+      "kind": "category",
+      "slug": "angle-boxes-corner-applicators",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 36834,
+            "slug": "columbia-throttle-corner-flusher-box"
+          },
+          {
+            "id": 37325,
+            "slug": "tapetech-corner-applicator"
+          },
+          {
+            "id": 37029,
+            "slug": "platinum-8-corner-applicator"
+          },
+          {
+            "id": 36934,
+            "slug": "level5-corner-applicator"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/applicator-heads",
+      "kind": "category",
+      "slug": "applicator-heads",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 37014,
+            "slug": "platinum-90-corner-applicator"
+          },
+          {
+            "id": 36813,
+            "slug": "columbia-billet-mud-applicator"
+          },
+          {
+            "id": 36814,
+            "slug": "columbia-uhmw-mud-applicator"
+          },
+          {
+            "id": 37304,
+            "slug": "tapetech-applicator-head"
+          },
+          {
+            "id": 37314,
+            "slug": "tapetech-cove-applicator-head"
+          },
+          {
+            "id": 37021,
+            "slug": "platinum-4-flat-applicator"
+          },
+          {
+            "id": 37020,
+            "slug": "platinum-4-wheel-inside-angle-corner-applicator"
+          },
+          {
+            "id": 36952,
+            "slug": "level5-outside-corner-tool"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/automatic-tapers",
+      "kind": "category",
+      "slug": "automatic-tapers",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 36828,
+            "slug": "columbia-one-predator-taper"
+          },
+          {
+            "id": 36824,
+            "slug": "columbia-automatic-taper"
+          },
+          {
+            "id": 37315,
+            "slug": "tapetech-easyclean-automatic-taper"
+          },
+          {
+            "id": 36939,
+            "slug": "level5-automatic-taper"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/automatic-tool-sets-kits",
+      "kind": "category",
+      "slug": "automatic-tool-sets-kits",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 36985,
+            "slug": "level5-entry-to-automatic-finishing-set"
+          },
+          {
+            "id": 37403,
+            "slug": "tapetech-basic-box-set"
+          },
+          {
+            "id": 37404,
+            "slug": "tapetech-basic-taping-set"
+          },
+          {
+            "id": 37408,
+            "slug": "tapetech-pro-performance-easy-finish-set"
+          },
+          {
+            "id": 37409,
+            "slug": "tapetech-pro-performance-set"
+          },
+          {
+            "id": 37410,
+            "slug": "tapetech-professional-starter-set"
+          },
+          {
+            "id": 37411,
+            "slug": "tapetech-standard-full-set-standard"
+          },
+          {
+            "id": 37412,
+            "slug": "tapetech-standard-full-set-with-2-pumps"
+          },
+          {
+            "id": 37062,
+            "slug": "platinum-drywall-starter-finishing-set"
+          },
+          {
+            "id": 36993,
+            "slug": "level5-the-starter-taping-set"
+          },
+          {
+            "id": 36994,
+            "slug": "level5-the-ultimate-taping-finishing-set"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/bead-hoppers",
+      "kind": "category",
+      "slug": "bead-hoppers",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 37487,
+            "slug": "sheetrock-tools-paper-face-bead-hopper"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/compound-tubes",
+      "kind": "category",
+      "slug": "compound-tubes",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 36839,
+            "slug": "predator-42-cam-lock-compound-tube"
+          },
+          {
+            "id": 36840,
+            "slug": "predator-42-compound-tube"
+          },
+          {
+            "id": 37324,
+            "slug": "tapetech-compound-tube"
+          },
+          {
+            "id": 36833,
+            "slug": "columbia-compound-tube"
+          },
+          {
+            "id": 36825,
+            "slug": "columbia-cam-lock-tube"
+          },
+          {
+            "id": 37024,
+            "slug": "platinum-compound-tube"
+          },
+          {
+            "id": 36940,
+            "slug": "level5-compound-tube"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/corner-bead-rollers",
+      "kind": "category",
+      "slug": "corner-bead-rollers",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 36867,
+            "slug": "corner-cobra"
+          },
+          {
+            "id": 37486,
+            "slug": "sheetrock-tools-90-degree-outside-corner-paper-face-bead-roller"
+          },
+          {
+            "id": 36864,
+            "slug": "columbia-outside-corner-roller"
+          },
+          {
+            "id": 37344,
+            "slug": "tapetech-outside-corner-roller"
+          },
+          {
+            "id": 37041,
+            "slug": "platinum-outside-90-degree-corner-bead-roller"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/corner-bead-tools",
+      "kind": "category",
+      "slug": "corner-bead-tools",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 36867,
+            "slug": "corner-cobra"
+          },
+          {
+            "id": 37486,
+            "slug": "sheetrock-tools-90-degree-outside-corner-paper-face-bead-roller"
+          },
+          {
+            "id": 37487,
+            "slug": "sheetrock-tools-paper-face-bead-hopper"
+          },
+          {
+            "id": 36864,
+            "slug": "columbia-outside-corner-roller"
+          },
+          {
+            "id": 37344,
+            "slug": "tapetech-outside-corner-roller"
+          },
+          {
+            "id": 37041,
+            "slug": "platinum-outside-90-degree-corner-bead-roller"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/corner-finishers",
+      "kind": "category",
+      "slug": "corner-finishers",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 36843,
+            "slug": "columbia-angle-head"
+          },
+          {
+            "id": 37326,
+            "slug": "tapetech-corner-finisher"
+          },
+          {
+            "id": 37025,
+            "slug": "platinum-angle-head-corner-finisher-with-wheels"
+          },
+          {
+            "id": 36935,
+            "slug": "level5-corner-finisher"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/corner-flushers",
+      "kind": "category",
+      "slug": "corner-flushers",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 37334,
+            "slug": "tapetech-combo-corner-flusher"
+          },
+          {
+            "id": 37335,
+            "slug": "tapetech-direct-corner-flusher"
+          },
+          {
+            "id": 36854,
+            "slug": "columbia-standard-flusher"
+          },
+          {
+            "id": 36853,
+            "slug": "columbia-direct-flusher"
+          },
+          {
+            "id": 36844,
+            "slug": "columbia-combo-flusher"
+          },
+          {
+            "id": 37034,
+            "slug": "platinum-stainless-steel-corner-flusher"
+          },
+          {
+            "id": 36944,
+            "slug": "level5-corner-flusher"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/corner-rollers",
+      "kind": "category",
+      "slug": "corner-rollers",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 36867,
+            "slug": "corner-cobra"
+          },
+          {
+            "id": 36868,
+            "slug": "corner-roller"
+          },
+          {
+            "id": 37035,
+            "slug": "platinum-inside-corner-roller"
+          },
+          {
+            "id": 37486,
+            "slug": "sheetrock-tools-90-degree-outside-corner-paper-face-bead-roller"
+          },
+          {
+            "id": 37348,
+            "slug": "tapetech-inside-corner-roller"
+          },
+          {
+            "id": 36864,
+            "slug": "columbia-outside-corner-roller"
+          },
+          {
+            "id": 37344,
+            "slug": "tapetech-outside-corner-roller"
+          },
+          {
+            "id": 37041,
+            "slug": "platinum-outside-90-degree-corner-bead-roller"
+          },
+          {
+            "id": 36951,
+            "slug": "level5-corner-roller"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/drywall-saws",
+      "kind": "category",
+      "slug": "drywall-saws",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 37426,
+            "slug": "6-in-usg-sheetrock-tools-jab-saw"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/automatic-taping-tools",
+      "kind": "category",
+      "slug": "automatic-taping-tools",
+      "totalPages": 5,
+      "pages": [
+        [
+          {
+            "id": 36900,
+            "slug": "closet-monster-handle"
+          },
+          {
+            "id": 36867,
+            "slug": "corner-cobra"
+          },
+          {
+            "id": 36868,
+            "slug": "corner-roller"
+          },
+          {
+            "id": 36955,
+            "slug": "level5-50-fixed-handle"
+          },
+          {
+            "id": 36966,
+            "slug": "level5-corner-roller-handle"
+          },
+          {
+            "id": 36985,
+            "slug": "level5-entry-to-automatic-finishing-set"
+          },
+          {
+            "id": 37044,
+            "slug": "platinum-50-corner-tool-handle"
+          },
+          {
+            "id": 37014,
+            "slug": "platinum-90-corner-applicator"
+          },
+          {
+            "id": 36996,
+            "slug": "platinum-gooseneck"
+          },
+          {
+            "id": 37035,
+            "slug": "platinum-inside-corner-roller"
+          },
+          {
+            "id": 36839,
+            "slug": "predator-42-cam-lock-compound-tube"
+          },
+          {
+            "id": 36840,
+            "slug": "predator-42-compound-tube"
+          },
+          {
+            "id": 36922,
+            "slug": "predator-loading-pump"
+          },
+          {
+            "id": 37486,
+            "slug": "sheetrock-tools-90-degree-outside-corner-paper-face-bead-roller"
+          },
+          {
+            "id": 37092,
+            "slug": "tapetech-90t-filler-adapter"
+          },
+          {
+            "id": 37403,
+            "slug": "tapetech-basic-box-set"
+          },
+          {
+            "id": 37404,
+            "slug": "tapetech-basic-taping-set"
+          },
+          {
+            "id": 37334,
+            "slug": "tapetech-combo-corner-flusher"
+          },
+          {
+            "id": 37324,
+            "slug": "tapetech-compound-tube"
+          },
+          {
+            "id": 37091,
+            "slug": "tapetech-compound-tube-filler-adapter"
+          },
+          {
+            "id": 37335,
+            "slug": "tapetech-direct-corner-flusher"
+          },
+          {
+            "id": 37377,
+            "slug": "tapetech-extension"
+          },
+          {
+            "id": 37096,
+            "slug": "tapetech-gooseneck-riser"
+          },
+          {
+            "id": 37395,
+            "slug": "tapetech-mudrunner-compound-applicator"
+          },
+          {
+            "id": 37408,
+            "slug": "tapetech-pro-performance-easy-finish-set"
+          }
+        ],
+        [
+          {
+            "id": 37409,
+            "slug": "tapetech-pro-performance-set"
+          },
+          {
+            "id": 37410,
+            "slug": "tapetech-professional-starter-set"
+          },
+          {
+            "id": 37392,
+            "slug": "tapetech-xtender-finishing-box-handle"
+          },
+          {
+            "id": 36884,
+            "slug": "columbia-flat-finisher-box"
+          },
+          {
+            "id": 37348,
+            "slug": "tapetech-inside-corner-roller"
+          },
+          {
+            "id": 37411,
+            "slug": "tapetech-standard-full-set-standard"
+          },
+          {
+            "id": 36875,
+            "slug": "columbia-fat-boy-flat-box"
+          },
+          {
+            "id": 37412,
+            "slug": "tapetech-standard-full-set-with-2-pumps"
+          },
+          {
+            "id": 36874,
+            "slug": "columbia-automatic-flat-box"
+          },
+          {
+            "id": 36828,
+            "slug": "columbia-one-predator-taper"
+          },
+          {
+            "id": 36865,
+            "slug": "columbia-automatic-fat-boy-box"
+          },
+          {
+            "id": 36843,
+            "slug": "columbia-angle-head"
+          },
+          {
+            "id": 36854,
+            "slug": "columbia-standard-flusher"
+          },
+          {
+            "id": 36853,
+            "slug": "columbia-direct-flusher"
+          },
+          {
+            "id": 36844,
+            "slug": "columbia-combo-flusher"
+          },
+          {
+            "id": 36923,
+            "slug": "columbia-nail-spotter"
+          },
+          {
+            "id": 36893,
+            "slug": "columbia-180-grip-flat-box-handle"
+          },
+          {
+            "id": 36894,
+            "slug": "columbia-matrix-flat-box-handle"
+          },
+          {
+            "id": 36834,
+            "slug": "columbia-throttle-corner-flusher-box"
+          },
+          {
+            "id": 36914,
+            "slug": "columbia-hot-mud-pump"
+          },
+          {
+            "id": 36365,
+            "slug": "columbia-box-filler"
+          },
+          {
+            "id": 36366,
+            "slug": "columbia-gooseneck"
+          },
+          {
+            "id": 36904,
+            "slug": "columbia-one-handle"
+          },
+          {
+            "id": 36864,
+            "slug": "columbia-outside-corner-roller"
+          },
+          {
+            "id": 36813,
+            "slug": "columbia-billet-mud-applicator"
+          }
+        ],
+        [
+          {
+            "id": 36814,
+            "slug": "columbia-uhmw-mud-applicator"
+          },
+          {
+            "id": 36833,
+            "slug": "columbia-compound-tube"
+          },
+          {
+            "id": 36825,
+            "slug": "columbia-cam-lock-tube"
+          },
+          {
+            "id": 36913,
+            "slug": "columbia-predator-one-handle"
+          },
+          {
+            "id": 36905,
+            "slug": "columbia-predator-matrix-handle"
+          },
+          {
+            "id": 36824,
+            "slug": "columbia-automatic-taper"
+          },
+          {
+            "id": 37315,
+            "slug": "tapetech-easyclean-automatic-taper"
+          },
+          {
+            "id": 37344,
+            "slug": "tapetech-outside-corner-roller"
+          },
+          {
+            "id": 37304,
+            "slug": "tapetech-applicator-head"
+          },
+          {
+            "id": 37314,
+            "slug": "tapetech-cove-applicator-head"
+          },
+          {
+            "id": 37326,
+            "slug": "tapetech-corner-finisher"
+          },
+          {
+            "id": 37393,
+            "slug": "tapetech-easyclean-pump"
+          },
+          {
+            "id": 37093,
+            "slug": "tapetech-gooseneck"
+          },
+          {
+            "id": 37385,
+            "slug": "tapetech-wizard-compact-finishing-box-handle"
+          },
+          {
+            "id": 37374,
+            "slug": "tapetech-flat-box-handle"
+          },
+          {
+            "id": 37365,
+            "slug": "tapetech-easyfinish-box-handle"
+          },
+          {
+            "id": 37364,
+            "slug": "tapetech-brakeless-box-handle"
+          },
+          {
+            "id": 37325,
+            "slug": "tapetech-corner-applicator"
+          },
+          {
+            "id": 37375,
+            "slug": "tapetech-support-handle"
+          },
+          {
+            "id": 37384,
+            "slug": "tapetech-support-handle-adapter"
+          },
+          {
+            "id": 37354,
+            "slug": "tapetech-maxxbox-high-capacity-finishing-box"
+          },
+          {
+            "id": 37345,
+            "slug": "tapetech-easyclean-finishing-box"
+          },
+          {
+            "id": 37394,
+            "slug": "tapetech-nail-spotter"
+          },
+          {
+            "id": 37052,
+            "slug": "platinum-extendable-flat-box-handle-40-64"
+          },
+          {
+            "id": 37355,
+            "slug": "tapetech-power-assist-maxxbox-finishing-box"
+          }
+        ],
+        [
+          {
+            "id": 37045,
+            "slug": "platinum-flat-box-handle"
+          },
+          {
+            "id": 37363,
+            "slug": "tapetech-quickbox-qsx-finishing-box"
+          },
+          {
+            "id": 37036,
+            "slug": "platinum-flat-finishing-box"
+          },
+          {
+            "id": 37021,
+            "slug": "platinum-4-flat-applicator"
+          },
+          {
+            "id": 37029,
+            "slug": "platinum-8-corner-applicator"
+          },
+          {
+            "id": 37025,
+            "slug": "platinum-angle-head-corner-finisher-with-wheels"
+          },
+          {
+            "id": 37041,
+            "slug": "platinum-outside-90-degree-corner-bead-roller"
+          },
+          {
+            "id": 37020,
+            "slug": "platinum-4-wheel-inside-angle-corner-applicator"
+          },
+          {
+            "id": 37051,
+            "slug": "platinum-extendable-angle-head-handle"
+          },
+          {
+            "id": 37057,
+            "slug": "platinum-mini-box-handle"
+          },
+          {
+            "id": 37058,
+            "slug": "platinum-drywall-pump-w-filler"
+          },
+          {
+            "id": 37054,
+            "slug": "platinum-nail-spotter"
+          },
+          {
+            "id": 36921,
+            "slug": "columbia-powerfill-3-5-pro-series-cordless-loading-pump"
+          },
+          {
+            "id": 36371,
+            "slug": "columbia-powerfill-5-gallon-taper-gooseneck-fill-tube"
+          },
+          {
+            "id": 37062,
+            "slug": "platinum-drywall-starter-finishing-set"
+          },
+          {
+            "id": 36995,
+            "slug": "platinum-box-filler-attachment"
+          },
+          {
+            "id": 37024,
+            "slug": "platinum-compound-tube"
+          },
+          {
+            "id": 37034,
+            "slug": "platinum-stainless-steel-corner-flusher"
+          },
+          {
+            "id": 36934,
+            "slug": "level5-corner-applicator"
+          },
+          {
+            "id": 36935,
+            "slug": "level5-corner-finisher"
+          },
+          {
+            "id": 36944,
+            "slug": "level5-corner-flusher"
+          },
+          {
+            "id": 36964,
+            "slug": "level5-corner-applicator-handle-extendable"
+          },
+          {
+            "id": 36965,
+            "slug": "level5-corner-finisher-handle-extendable"
+          },
+          {
+            "id": 36974,
+            "slug": "level5-flat-box-handle-extendable"
+          },
+          {
+            "id": 36975,
+            "slug": "level5-flat-box-handle-fixed-length"
+          }
+        ],
+        [
+          {
+            "id": 36945,
+            "slug": "level5-flat-box-mega"
+          },
+          {
+            "id": 36954,
+            "slug": "level5-flat-box-standard"
+          },
+          {
+            "id": 36984,
+            "slug": "level5-nail-spotter"
+          },
+          {
+            "id": 36938,
+            "slug": "level5-gooseneck"
+          },
+          {
+            "id": 36937,
+            "slug": "level5-box-filler"
+          },
+          {
+            "id": 36940,
+            "slug": "level5-compound-tube"
+          },
+          {
+            "id": 36952,
+            "slug": "level5-outside-corner-tool"
+          },
+          {
+            "id": 36939,
+            "slug": "level5-automatic-taper"
+          },
+          {
+            "id": 36986,
+            "slug": "level5-compound-pump"
+          },
+          {
+            "id": 36989,
+            "slug": "level5-minishot"
+          },
+          {
+            "id": 36983,
+            "slug": "level5-minishot-ext-handle"
+          },
+          {
+            "id": 36951,
+            "slug": "level5-corner-roller"
+          },
+          {
+            "id": 36962,
+            "slug": "level5-31-50-corner-roller-nail-spotter-handle"
+          },
+          {
+            "id": 36993,
+            "slug": "level5-the-starter-taping-set"
+          },
+          {
+            "id": 36994,
+            "slug": "level5-the-ultimate-taping-finishing-set"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/drywall-squares",
+      "kind": "category",
+      "slug": "drywall-squares",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 37424,
+            "slug": "48-in-usg-sheetrock-tools-heavy-duty-t-square"
+          },
+          {
+            "id": 37425,
+            "slug": "54-in-usg-sheetrock-tools-heavy-duty-t-square"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/drywall-stilts",
+      "kind": "category",
+      "slug": "drywall-stilts",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 37063,
+            "slug": "surpro-s1-aluminum-drywall-stilts"
+          },
+          {
+            "id": 37064,
+            "slug": "surpro-s1-magnesium-drywall-stilts"
+          },
+          {
+            "id": 37065,
+            "slug": "surpro-s1x-aluminum-drywall-stilts"
+          },
+          {
+            "id": 37074,
+            "slug": "surpro-s1x-magnesium-drywall-stilts"
+          },
+          {
+            "id": 37075,
+            "slug": "surpro-s2-aluminum-drywall-stilts"
+          },
+          {
+            "id": 37076,
+            "slug": "surpro-s2-magnesium-drywall-stilts"
+          },
+          {
+            "id": 37084,
+            "slug": "surpro-s2x-aluminum-drywall-stilts"
+          },
+          {
+            "id": 37085,
+            "slug": "surpro-s2x-magnesium-drywall-stilts"
+          },
+          {
+            "id": 36924,
+            "slug": "dura-iii-adjustable"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/flat-boxes",
+      "kind": "category",
+      "slug": "flat-boxes",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 36884,
+            "slug": "columbia-flat-finisher-box"
+          },
+          {
+            "id": 36875,
+            "slug": "columbia-fat-boy-flat-box"
+          },
+          {
+            "id": 36874,
+            "slug": "columbia-automatic-flat-box"
+          },
+          {
+            "id": 36865,
+            "slug": "columbia-automatic-fat-boy-box"
+          },
+          {
+            "id": 37354,
+            "slug": "tapetech-maxxbox-high-capacity-finishing-box"
+          },
+          {
+            "id": 37345,
+            "slug": "tapetech-easyclean-finishing-box"
+          },
+          {
+            "id": 37355,
+            "slug": "tapetech-power-assist-maxxbox-finishing-box"
+          },
+          {
+            "id": 37363,
+            "slug": "tapetech-quickbox-qsx-finishing-box"
+          },
+          {
+            "id": 37036,
+            "slug": "platinum-flat-finishing-box"
+          },
+          {
+            "id": 36945,
+            "slug": "level5-flat-box-mega"
+          },
+          {
+            "id": 36954,
+            "slug": "level5-flat-box-standard"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/goosenecks-box-fillers-adapters",
+      "kind": "category",
+      "slug": "goosenecks-box-fillers-adapters",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 36996,
+            "slug": "platinum-gooseneck"
+          },
+          {
+            "id": 37092,
+            "slug": "tapetech-90t-filler-adapter"
+          },
+          {
+            "id": 37091,
+            "slug": "tapetech-compound-tube-filler-adapter"
+          },
+          {
+            "id": 37096,
+            "slug": "tapetech-gooseneck-riser"
+          },
+          {
+            "id": 36365,
+            "slug": "columbia-box-filler"
+          },
+          {
+            "id": 36366,
+            "slug": "columbia-gooseneck"
+          },
+          {
+            "id": 37093,
+            "slug": "tapetech-gooseneck"
+          },
+          {
+            "id": 36371,
+            "slug": "columbia-powerfill-5-gallon-taper-gooseneck-fill-tube"
+          },
+          {
+            "id": 36995,
+            "slug": "platinum-box-filler-attachment"
+          },
+          {
+            "id": 36938,
+            "slug": "level5-gooseneck"
+          },
+          {
+            "id": 36937,
+            "slug": "level5-box-filler"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/hanging-tools",
+      "kind": "category",
+      "slug": "hanging-tools",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 37424,
+            "slug": "48-in-usg-sheetrock-tools-heavy-duty-t-square"
+          },
+          {
+            "id": 37425,
+            "slug": "54-in-usg-sheetrock-tools-heavy-duty-t-square"
+          },
+          {
+            "id": 37426,
+            "slug": "6-in-usg-sheetrock-tools-jab-saw"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/loading-pumps",
+      "kind": "category",
+      "slug": "loading-pumps",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 36922,
+            "slug": "predator-loading-pump"
+          },
+          {
+            "id": 36914,
+            "slug": "columbia-hot-mud-pump"
+          },
+          {
+            "id": 37393,
+            "slug": "tapetech-easyclean-pump"
+          },
+          {
+            "id": 37058,
+            "slug": "platinum-drywall-pump-w-filler"
+          },
+          {
+            "id": 36921,
+            "slug": "columbia-powerfill-3-5-pro-series-cordless-loading-pump"
+          },
+          {
+            "id": 36986,
+            "slug": "level5-compound-pump"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/handles",
+      "kind": "category",
+      "slug": "handles",
+      "totalPages": 2,
+      "pages": [
+        [
+          {
+            "id": 36900,
+            "slug": "closet-monster-handle"
+          },
+          {
+            "id": 36955,
+            "slug": "level5-50-fixed-handle"
+          },
+          {
+            "id": 36966,
+            "slug": "level5-corner-roller-handle"
+          },
+          {
+            "id": 37044,
+            "slug": "platinum-50-corner-tool-handle"
+          },
+          {
+            "id": 37377,
+            "slug": "tapetech-extension"
+          },
+          {
+            "id": 37392,
+            "slug": "tapetech-xtender-finishing-box-handle"
+          },
+          {
+            "id": 36893,
+            "slug": "columbia-180-grip-flat-box-handle"
+          },
+          {
+            "id": 36894,
+            "slug": "columbia-matrix-flat-box-handle"
+          },
+          {
+            "id": 36904,
+            "slug": "columbia-one-handle"
+          },
+          {
+            "id": 36913,
+            "slug": "columbia-predator-one-handle"
+          },
+          {
+            "id": 36905,
+            "slug": "columbia-predator-matrix-handle"
+          },
+          {
+            "id": 37385,
+            "slug": "tapetech-wizard-compact-finishing-box-handle"
+          },
+          {
+            "id": 37374,
+            "slug": "tapetech-flat-box-handle"
+          },
+          {
+            "id": 37365,
+            "slug": "tapetech-easyfinish-box-handle"
+          },
+          {
+            "id": 37364,
+            "slug": "tapetech-brakeless-box-handle"
+          },
+          {
+            "id": 37375,
+            "slug": "tapetech-support-handle"
+          },
+          {
+            "id": 37384,
+            "slug": "tapetech-support-handle-adapter"
+          },
+          {
+            "id": 37052,
+            "slug": "platinum-extendable-flat-box-handle-40-64"
+          },
+          {
+            "id": 37045,
+            "slug": "platinum-flat-box-handle"
+          },
+          {
+            "id": 37051,
+            "slug": "platinum-extendable-angle-head-handle"
+          },
+          {
+            "id": 37057,
+            "slug": "platinum-mini-box-handle"
+          },
+          {
+            "id": 36964,
+            "slug": "level5-corner-applicator-handle-extendable"
+          },
+          {
+            "id": 36965,
+            "slug": "level5-corner-finisher-handle-extendable"
+          },
+          {
+            "id": 36974,
+            "slug": "level5-flat-box-handle-extendable"
+          },
+          {
+            "id": 36975,
+            "slug": "level5-flat-box-handle-fixed-length"
+          }
+        ],
+        [
+          {
+            "id": 36983,
+            "slug": "level5-minishot-ext-handle"
+          },
+          {
+            "id": 36962,
+            "slug": "level5-31-50-corner-roller-nail-spotter-handle"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/mud-mixing-tools",
+      "kind": "category",
+      "slug": "mud-mixing-tools",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 37423,
+            "slug": "30-in-usg-sheetrock-tools-mud-mixer"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/mud-pan-accessories",
+      "kind": "category",
+      "slug": "mud-pan-accessories",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 37430,
+            "slug": "8-in-usg-sheetrock-tools-mud-pan-grip"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/mud-pans",
+      "kind": "category",
+      "slug": "mud-pans",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 37419,
+            "slug": "12-in-usg-sheetrock-tools-classic-stainless-steel-drywall-mud-pan"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/nail-spotters",
+      "kind": "category",
+      "slug": "nail-spotters",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 36923,
+            "slug": "columbia-nail-spotter"
+          },
+          {
+            "id": 37394,
+            "slug": "tapetech-nail-spotter"
+          },
+          {
+            "id": 37054,
+            "slug": "platinum-nail-spotter"
+          },
+          {
+            "id": 36984,
+            "slug": "level5-nail-spotter"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/powered-compound-applicators",
+      "kind": "category",
+      "slug": "powered-compound-applicators",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 37395,
+            "slug": "tapetech-mudrunner-compound-applicator"
+          },
+          {
+            "id": 36989,
+            "slug": "level5-minishot"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/semi-automatic-tapers-banjos",
+      "kind": "category",
+      "slug": "semi-automatic-tapers-banjos",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 37061,
+            "slug": "platinum-semi-automatic-drywall-taper"
+          },
+          {
+            "id": 36927,
+            "slug": "semi-automatic-taper"
+          },
+          {
+            "id": 36990,
+            "slug": "level5-drywall-banjo"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/semi-automatic-tool-sets-kits",
+      "kind": "category",
+      "slug": "semi-automatic-tool-sets-kits",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 37405,
+            "slug": "tapetech-corner-finishing-set"
+          },
+          {
+            "id": 37406,
+            "slug": "tapetech-mudrunner-corner-finishing-set"
+          },
+          {
+            "id": 37407,
+            "slug": "tapetech-paper-faced-bead-pro-set"
+          },
+          {
+            "id": 36928,
+            "slug": "semi-automatic-commando-set"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/taping-finishing-tools",
+      "kind": "category",
+      "slug": "taping-finishing-tools",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 37419,
+            "slug": "12-in-usg-sheetrock-tools-classic-stainless-steel-drywall-mud-pan"
+          },
+          {
+            "id": 37423,
+            "slug": "30-in-usg-sheetrock-tools-mud-mixer"
+          },
+          {
+            "id": 37430,
+            "slug": "8-in-usg-sheetrock-tools-mud-pan-grip"
+          },
+          {
+            "id": 37061,
+            "slug": "platinum-semi-automatic-drywall-taper"
+          },
+          {
+            "id": 36927,
+            "slug": "semi-automatic-taper"
+          },
+          {
+            "id": 37405,
+            "slug": "tapetech-corner-finishing-set"
+          },
+          {
+            "id": 37406,
+            "slug": "tapetech-mudrunner-corner-finishing-set"
+          },
+          {
+            "id": 37407,
+            "slug": "tapetech-paper-faced-bead-pro-set"
+          },
+          {
+            "id": 36928,
+            "slug": "semi-automatic-commando-set"
+          },
+          {
+            "id": 36990,
+            "slug": "level5-drywall-banjo"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/tool-cases",
+      "kind": "category",
+      "slug": "tool-cases",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 36930,
+            "slug": "semi-automatic-tool-case"
+          },
+          {
+            "id": 36929,
+            "slug": "road-case"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/dura-stilts",
+      "kind": "brand_term",
+      "slug": "dura-stilts",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 36924,
+            "slug": "dura-iii-adjustable"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/level5",
+      "kind": "brand_term",
+      "slug": "level5",
+      "totalPages": 2,
+      "pages": [
+        [
+          {
+            "id": 36955,
+            "slug": "level5-50-fixed-handle"
+          },
+          {
+            "id": 36966,
+            "slug": "level5-corner-roller-handle"
+          },
+          {
+            "id": 36985,
+            "slug": "level5-entry-to-automatic-finishing-set"
+          },
+          {
+            "id": 36934,
+            "slug": "level5-corner-applicator"
+          },
+          {
+            "id": 36935,
+            "slug": "level5-corner-finisher"
+          },
+          {
+            "id": 36944,
+            "slug": "level5-corner-flusher"
+          },
+          {
+            "id": 36964,
+            "slug": "level5-corner-applicator-handle-extendable"
+          },
+          {
+            "id": 36965,
+            "slug": "level5-corner-finisher-handle-extendable"
+          },
+          {
+            "id": 36974,
+            "slug": "level5-flat-box-handle-extendable"
+          },
+          {
+            "id": 36975,
+            "slug": "level5-flat-box-handle-fixed-length"
+          },
+          {
+            "id": 36945,
+            "slug": "level5-flat-box-mega"
+          },
+          {
+            "id": 36954,
+            "slug": "level5-flat-box-standard"
+          },
+          {
+            "id": 36984,
+            "slug": "level5-nail-spotter"
+          },
+          {
+            "id": 36938,
+            "slug": "level5-gooseneck"
+          },
+          {
+            "id": 36937,
+            "slug": "level5-box-filler"
+          },
+          {
+            "id": 36940,
+            "slug": "level5-compound-tube"
+          },
+          {
+            "id": 36952,
+            "slug": "level5-outside-corner-tool"
+          },
+          {
+            "id": 36939,
+            "slug": "level5-automatic-taper"
+          },
+          {
+            "id": 36986,
+            "slug": "level5-compound-pump"
+          },
+          {
+            "id": 36989,
+            "slug": "level5-minishot"
+          },
+          {
+            "id": 36983,
+            "slug": "level5-minishot-ext-handle"
+          },
+          {
+            "id": 36990,
+            "slug": "level5-drywall-banjo"
+          },
+          {
+            "id": 36951,
+            "slug": "level5-corner-roller"
+          },
+          {
+            "id": 36962,
+            "slug": "level5-31-50-corner-roller-nail-spotter-handle"
+          },
+          {
+            "id": 36993,
+            "slug": "level5-the-starter-taping-set"
+          }
+        ],
+        [
+          {
+            "id": 36994,
+            "slug": "level5-the-ultimate-taping-finishing-set"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/platinum-drywall-tools",
+      "kind": "brand_term",
+      "slug": "platinum-drywall-tools",
+      "totalPages": 2,
+      "pages": [
+        [
+          {
+            "id": 36996,
+            "slug": "platinum-gooseneck"
+          },
+          {
+            "id": 36997,
+            "slug": "ball-grip"
+          },
+          {
+            "id": 36998,
+            "slug": "flat-box-door-wiper"
+          },
+          {
+            "id": 36999,
+            "slug": "platinum-10-flat-box-door-rubber-wiper-gasket-2nd-generation"
+          },
+          {
+            "id": 37000,
+            "slug": "platinum-2-inch-3-inch-nail-spotter-pivot-spacer-sleeve"
+          },
+          {
+            "id": 37001,
+            "slug": "platinum-2-inch-3-inch-nail-spotter-split-nylon-flange-bushing"
+          },
+          {
+            "id": 37002,
+            "slug": "platinum-2-inch-3-inch-nail-spotter-linkage-arm-assembly"
+          },
+          {
+            "id": 37003,
+            "slug": "platinum-2-inch-3-inch-nail-spotter-domed-hex-cap-nut"
+          },
+          {
+            "id": 37006,
+            "slug": "platinum-compound-pump-discharge-tube"
+          },
+          {
+            "id": 37007,
+            "slug": "platinum-compound-pump-foot-bracket"
+          },
+          {
+            "id": 37008,
+            "slug": "platinum-compound-pump-handle-pin"
+          },
+          {
+            "id": 37009,
+            "slug": "platinum-compound-pump-handle-with-ball-knob"
+          },
+          {
+            "id": 37010,
+            "slug": "platinum-compound-pump-intake-screen"
+          },
+          {
+            "id": 37011,
+            "slug": "platinum-compound-pump-large-nut"
+          },
+          {
+            "id": 37013,
+            "slug": "platinum-compound-pump-quick-release-cylinder-clamp"
+          },
+          {
+            "id": 37014,
+            "slug": "platinum-90-corner-applicator"
+          },
+          {
+            "id": 37015,
+            "slug": "platinum-compound-pump-nylon-insert-lock-nut"
+          },
+          {
+            "id": 37017,
+            "slug": "platinum-compound-pump-screen-wing-nut"
+          },
+          {
+            "id": 37018,
+            "slug": "platinum-compound-pump-u-cup-seal"
+          },
+          {
+            "id": 37019,
+            "slug": "platinum-compound-pump-valve-disc"
+          },
+          {
+            "id": 37035,
+            "slug": "platinum-inside-corner-roller"
+          },
+          {
+            "id": 37044,
+            "slug": "platinum-50-corner-tool-handle"
+          },
+          {
+            "id": 37061,
+            "slug": "platinum-semi-automatic-drywall-taper"
+          },
+          {
+            "id": 37052,
+            "slug": "platinum-extendable-flat-box-handle-40-64"
+          },
+          {
+            "id": 37045,
+            "slug": "platinum-flat-box-handle"
+          }
+        ],
+        [
+          {
+            "id": 37036,
+            "slug": "platinum-flat-finishing-box"
+          },
+          {
+            "id": 37021,
+            "slug": "platinum-4-flat-applicator"
+          },
+          {
+            "id": 37029,
+            "slug": "platinum-8-corner-applicator"
+          },
+          {
+            "id": 37025,
+            "slug": "platinum-angle-head-corner-finisher-with-wheels"
+          },
+          {
+            "id": 37041,
+            "slug": "platinum-outside-90-degree-corner-bead-roller"
+          },
+          {
+            "id": 37020,
+            "slug": "platinum-4-wheel-inside-angle-corner-applicator"
+          },
+          {
+            "id": 37051,
+            "slug": "platinum-extendable-angle-head-handle"
+          },
+          {
+            "id": 37057,
+            "slug": "platinum-mini-box-handle"
+          },
+          {
+            "id": 37058,
+            "slug": "platinum-drywall-pump-w-filler"
+          },
+          {
+            "id": 37054,
+            "slug": "platinum-nail-spotter"
+          },
+          {
+            "id": 37062,
+            "slug": "platinum-drywall-starter-finishing-set"
+          },
+          {
+            "id": 36995,
+            "slug": "platinum-box-filler-attachment"
+          },
+          {
+            "id": 37024,
+            "slug": "platinum-compound-tube"
+          },
+          {
+            "id": 37034,
+            "slug": "platinum-stainless-steel-corner-flusher"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/surpro",
+      "kind": "brand_term",
+      "slug": "surpro",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 37063,
+            "slug": "surpro-s1-aluminum-drywall-stilts"
+          },
+          {
+            "id": 37064,
+            "slug": "surpro-s1-magnesium-drywall-stilts"
+          },
+          {
+            "id": 37065,
+            "slug": "surpro-s1x-aluminum-drywall-stilts"
+          },
+          {
+            "id": 37074,
+            "slug": "surpro-s1x-magnesium-drywall-stilts"
+          },
+          {
+            "id": 37075,
+            "slug": "surpro-s2-aluminum-drywall-stilts"
+          },
+          {
+            "id": 37076,
+            "slug": "surpro-s2-magnesium-drywall-stilts"
+          },
+          {
+            "id": 37084,
+            "slug": "surpro-s2x-aluminum-drywall-stilts"
+          },
+          {
+            "id": 37085,
+            "slug": "surpro-s2x-magnesium-drywall-stilts"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/columbia-tools",
+      "kind": "brand_term",
+      "slug": "columbia-tools",
+      "totalPages": 14,
+      "pages": [
+        [
+          {
+            "id": 36463,
+            "slug": "angle-head-adapter"
+          },
+          {
+            "id": 36487,
+            "slug": "bottom-retainer-corner-clip"
+          },
+          {
+            "id": 36505,
+            "slug": "brass-connector"
+          },
+          {
+            "id": 36615,
+            "slug": "door-spring-2"
+          },
+          {
+            "id": 36625,
+            "slug": "drive-sprocket"
+          },
+          {
+            "id": 36635,
+            "slug": "flat-box-hinged-door-gasket"
+          },
+          {
+            "id": 36675,
+            "slug": "hinge-box-end-plate"
+          },
+          {
+            "id": 36685,
+            "slug": "insert-bushing"
+          },
+          {
+            "id": 36714,
+            "slug": "nylatron-chain-roller"
+          },
+          {
+            "id": 36734,
+            "slug": "piston-backing-washer"
+          },
+          {
+            "id": 36764,
+            "slug": "rubber-gasket-retainer"
+          },
+          {
+            "id": 36773,
+            "slug": "shoe"
+          },
+          {
+            "id": 36794,
+            "slug": "top-blade"
+          },
+          {
+            "id": 36804,
+            "slug": "top-retainer-corner-clip"
+          },
+          {
+            "id": 36805,
+            "slug": "wafer-bushing"
+          },
+          {
+            "id": 36839,
+            "slug": "predator-42-cam-lock-compound-tube"
+          },
+          {
+            "id": 36840,
+            "slug": "predator-42-compound-tube"
+          },
+          {
+            "id": 36867,
+            "slug": "corner-cobra"
+          },
+          {
+            "id": 36868,
+            "slug": "corner-roller"
+          },
+          {
+            "id": 36900,
+            "slug": "closet-monster-handle"
+          },
+          {
+            "id": 36922,
+            "slug": "predator-loading-pump"
+          },
+          {
+            "id": 36927,
+            "slug": "semi-automatic-taper"
+          },
+          {
+            "id": 36424,
+            "slug": "4-40-x-3-8-fillister-slot"
+          },
+          {
+            "id": 36884,
+            "slug": "columbia-flat-finisher-box"
+          },
+          {
+            "id": 36930,
+            "slug": "semi-automatic-tool-case"
+          }
+        ],
+        [
+          {
+            "id": 36445,
+            "slug": "6-32-x-3-8-hex-bolt"
+          },
+          {
+            "id": 36875,
+            "slug": "columbia-fat-boy-flat-box"
+          },
+          {
+            "id": 36929,
+            "slug": "road-case"
+          },
+          {
+            "id": 36432,
+            "slug": "6-32-hex-nut"
+          },
+          {
+            "id": 36828,
+            "slug": "columbia-one-predator-taper"
+          },
+          {
+            "id": 36874,
+            "slug": "columbia-automatic-flat-box"
+          },
+          {
+            "id": 36928,
+            "slug": "semi-automatic-commando-set"
+          },
+          {
+            "id": 36434,
+            "slug": "6-32-nyloc-nut"
+          },
+          {
+            "id": 36865,
+            "slug": "columbia-automatic-fat-boy-box"
+          },
+          {
+            "id": 36442,
+            "slug": "6-32-x-3-16-fillister-slot"
+          },
+          {
+            "id": 36843,
+            "slug": "columbia-angle-head"
+          },
+          {
+            "id": 36437,
+            "slug": "6-32-x-1-4-binder-slot"
+          },
+          {
+            "id": 36854,
+            "slug": "columbia-standard-flusher"
+          },
+          {
+            "id": 36443,
+            "slug": "6-32-x-3-8-binder-slot"
+          },
+          {
+            "id": 36853,
+            "slug": "columbia-direct-flusher"
+          },
+          {
+            "id": 36446,
+            "slug": "6-32-x-5-8-hex-bolt"
+          },
+          {
+            "id": 36844,
+            "slug": "columbia-combo-flusher"
+          },
+          {
+            "id": 36458,
+            "slug": "8-32-x-1-4-half-dog-set-screw"
+          },
+          {
+            "id": 36923,
+            "slug": "columbia-nail-spotter"
+          },
+          {
+            "id": 36373,
+            "slug": "10-flat-washer"
+          },
+          {
+            "id": 36403,
+            "slug": "10-24-nyloc-nut"
+          },
+          {
+            "id": 36893,
+            "slug": "columbia-180-grip-flat-box-handle"
+          },
+          {
+            "id": 36404,
+            "slug": "10-24-wing-nut"
+          },
+          {
+            "id": 36894,
+            "slug": "columbia-matrix-flat-box-handle"
+          },
+          {
+            "id": 36408,
+            "slug": "10-24-x-7-8-hex-bolt"
+          }
+        ],
+        [
+          {
+            "id": 36834,
+            "slug": "columbia-throttle-corner-flusher-box"
+          },
+          {
+            "id": 36372,
+            "slug": "10-belleville-washer"
+          },
+          {
+            "id": 36914,
+            "slug": "columbia-hot-mud-pump"
+          },
+          {
+            "id": 36365,
+            "slug": "columbia-box-filler"
+          },
+          {
+            "id": 36788,
+            "slug": "door-washer"
+          },
+          {
+            "id": 36366,
+            "slug": "columbia-gooseneck"
+          },
+          {
+            "id": 36786,
+            "slug": "aluminum-backing-washer"
+          },
+          {
+            "id": 36465,
+            "slug": "axle"
+          },
+          {
+            "id": 36904,
+            "slug": "columbia-one-handle"
+          },
+          {
+            "id": 36864,
+            "slug": "columbia-outside-corner-roller"
+          },
+          {
+            "id": 36813,
+            "slug": "columbia-billet-mud-applicator"
+          },
+          {
+            "id": 36814,
+            "slug": "columbia-uhmw-mud-applicator"
+          },
+          {
+            "id": 36833,
+            "slug": "columbia-compound-tube"
+          },
+          {
+            "id": 36464,
+            "slug": "axle-bushing"
+          },
+          {
+            "id": 36825,
+            "slug": "columbia-cam-lock-tube"
+          },
+          {
+            "id": 36913,
+            "slug": "columbia-predator-one-handle"
+          },
+          {
+            "id": 36472,
+            "slug": "bar-retainer-clip"
+          },
+          {
+            "id": 36905,
+            "slug": "columbia-predator-matrix-handle"
+          },
+          {
+            "id": 36475,
+            "slug": "flat-finishing-box-blade"
+          },
+          {
+            "id": 36824,
+            "slug": "columbia-automatic-taper"
+          },
+          {
+            "id": 36455,
+            "slug": "adjuster-spring"
+          },
+          {
+            "id": 36620,
+            "slug": "door-spring-nut"
+          },
+          {
+            "id": 36617,
+            "slug": "door-spring"
+          },
+          {
+            "id": 36622,
+            "slug": "new-thumb-release-door-stop"
+          },
+          {
+            "id": 36796,
+            "slug": "thumb-release-clip-screw"
+          }
+        ],
+        [
+          {
+            "id": 36498,
+            "slug": "box-wheel-hub"
+          },
+          {
+            "id": 36769,
+            "slug": "flat-box-wheel-o-ring"
+          },
+          {
+            "id": 36723,
+            "slug": "bushing"
+          },
+          {
+            "id": 36680,
+            "slug": "axle-wheel-screw"
+          },
+          {
+            "id": 36707,
+            "slug": "mud-seal-strip-10"
+          },
+          {
+            "id": 36718,
+            "slug": "nylatron-bushing"
+          },
+          {
+            "id": 36692,
+            "slug": "nylatron-insert-bushing"
+          },
+          {
+            "id": 36787,
+            "slug": "ss-side-plate-left"
+          },
+          {
+            "id": 36780,
+            "slug": "side-plate-hub"
+          },
+          {
+            "id": 36596,
+            "slug": "crimping-arm-bushing-left"
+          },
+          {
+            "id": 36603,
+            "slug": "dog-base-bracket"
+          },
+          {
+            "id": 36795,
+            "slug": "adjustable-brake"
+          },
+          {
+            "id": 36751,
+            "slug": "adjustable-brake-ratchet-rod"
+          },
+          {
+            "id": 36508,
+            "slug": "brake-dog"
+          },
+          {
+            "id": 36728,
+            "slug": "paper-feed-guide"
+          },
+          {
+            "id": 36681,
+            "slug": "hinge-block"
+          },
+          {
+            "id": 36767,
+            "slug": "roller-bushing"
+          },
+          {
+            "id": 36523,
+            "slug": "chain-tension-guide-bracket"
+          },
+          {
+            "id": 36520,
+            "slug": "cap-reinforcing-tab"
+          },
+          {
+            "id": 36760,
+            "slug": "return-spring-tube"
+          },
+          {
+            "id": 36759,
+            "slug": "return-spring-ring"
+          },
+          {
+            "id": 36602,
+            "slug": "pyramid-blade"
+          },
+          {
+            "id": 36703,
+            "slug": "micro-chain"
+          },
+          {
+            "id": 36590,
+            "slug": "connecting-rod"
+          },
+          {
+            "id": 36597,
+            "slug": "creaser-wheel"
+          }
+        ],
+        [
+          {
+            "id": 36598,
+            "slug": "crimping-wheel-bushing"
+          },
+          {
+            "id": 36797,
+            "slug": "toe-kicker"
+          },
+          {
+            "id": 36758,
+            "slug": "return-spring-3"
+          },
+          {
+            "id": 36521,
+            "slug": "carriage-guide-rod"
+          },
+          {
+            "id": 36522,
+            "slug": "carriage-guide-rod-stop"
+          },
+          {
+            "id": 36792,
+            "slug": "tape-advance-carriage"
+          },
+          {
+            "id": 36658,
+            "slug": "guide-rod-bushing"
+          },
+          {
+            "id": 36715,
+            "slug": "needle-holding-shaft"
+          },
+          {
+            "id": 36713,
+            "slug": "needle"
+          },
+          {
+            "id": 36716,
+            "slug": "needle-return-shaft"
+          },
+          {
+            "id": 36717,
+            "slug": "needle-return-spring"
+          },
+          {
+            "id": 36750,
+            "slug": "ratchet-gear"
+          },
+          {
+            "id": 36689,
+            "slug": "hub"
+          },
+          {
+            "id": 36624,
+            "slug": "drive-shaft"
+          },
+          {
+            "id": 36515,
+            "slug": "cable"
+          },
+          {
+            "id": 36516,
+            "slug": "stainless-steel-cable-drum"
+          },
+          {
+            "id": 36722,
+            "slug": "nylatron-washer"
+          },
+          {
+            "id": 36623,
+            "slug": "drive-chain"
+          },
+          {
+            "id": 36688,
+            "slug": "hollow-shaft"
+          },
+          {
+            "id": 36701,
+            "slug": "manual-drive-grip"
+          },
+          {
+            "id": 36528,
+            "slug": "clutch-return-spring"
+          },
+          {
+            "id": 36525,
+            "slug": "clutch-lever"
+          },
+          {
+            "id": 36524,
+            "slug": "clutch-dog"
+          },
+          {
+            "id": 36527,
+            "slug": "clutch-release-shaft"
+          },
+          {
+            "id": 36599,
+            "slug": "toe-kicker-cable"
+          }
+        ],
+        [
+          {
+            "id": 36628,
+            "slug": "engraved-cover-plate-cap"
+          },
+          {
+            "id": 36526,
+            "slug": "clutch-release-rod"
+          },
+          {
+            "id": 36499,
+            "slug": "bracket-brace"
+          },
+          {
+            "id": 36772,
+            "slug": "cap-seal"
+          },
+          {
+            "id": 36755,
+            "slug": "release-rod-sleeve"
+          },
+          {
+            "id": 36762,
+            "slug": "rod-sleeve-housing"
+          },
+          {
+            "id": 36752,
+            "slug": "release-clip"
+          },
+          {
+            "id": 36798,
+            "slug": "toe-kicker-cable-retainer-clip"
+          },
+          {
+            "id": 36708,
+            "slug": "mud-shut-off-gasket"
+          },
+          {
+            "id": 36710,
+            "slug": "mud-supply-valve-body"
+          },
+          {
+            "id": 36709,
+            "slug": "mud-supply-seal"
+          },
+          {
+            "id": 36757,
+            "slug": "return-spring-2"
+          },
+          {
+            "id": 36412,
+            "slug": "2-56-x-3-16-binder-slot"
+          },
+          {
+            "id": 36381,
+            "slug": "1-16-x-1-4-split-pin-ss"
+          },
+          {
+            "id": 36382,
+            "slug": "1-16-x-3-4-cotter-pin"
+          },
+          {
+            "id": 36414,
+            "slug": "4-40-hex-nut"
+          },
+          {
+            "id": 36415,
+            "slug": "4-40-nyloc-nut"
+          },
+          {
+            "id": 36419,
+            "slug": "4-40-x-1-8-binder-slot"
+          },
+          {
+            "id": 36420,
+            "slug": "4-40-x-3-16-binder-slot"
+          },
+          {
+            "id": 36421,
+            "slug": "4-40-x-3-16-truss-slot"
+          },
+          {
+            "id": 36417,
+            "slug": "4-40-x-1-4-binder-slot"
+          },
+          {
+            "id": 36418,
+            "slug": "4-40-x-1-4-flat-slot"
+          },
+          {
+            "id": 36425,
+            "slug": "4-40-x-5-16-binder-slot"
+          },
+          {
+            "id": 36416,
+            "slug": "4-40-x-1-2-fillister-slot"
+          },
+          {
+            "id": 36422,
+            "slug": "4-40-x-3-4-hex-bolt"
+          }
+        ],
+        [
+          {
+            "id": 36402,
+            "slug": "1-8-x-3-8-split-pin"
+          },
+          {
+            "id": 36375,
+            "slug": "6-flat-washer"
+          },
+          {
+            "id": 36376,
+            "slug": "6-lock-washer"
+          },
+          {
+            "id": 36377,
+            "slug": "6-star-washer"
+          },
+          {
+            "id": 36433,
+            "slug": "6-32-nyloc-jam-nut"
+          },
+          {
+            "id": 36444,
+            "slug": "6-32-x-3-8-flat-slot"
+          },
+          {
+            "id": 36436,
+            "slug": "6-32-x-1-2-pan-slot"
+          },
+          {
+            "id": 36435,
+            "slug": "6-32-x-1-2-fillister-slot"
+          },
+          {
+            "id": 36378,
+            "slug": "8-flat-washer"
+          },
+          {
+            "id": 36447,
+            "slug": "8-32-nyloc-nut"
+          },
+          {
+            "id": 36450,
+            "slug": "8-32-x-1-4-fillister-slot"
+          },
+          {
+            "id": 36457,
+            "slug": "8-32-x-5-8-truss-slot"
+          },
+          {
+            "id": 36452,
+            "slug": "8-32-x-3-4-truss-slot"
+          },
+          {
+            "id": 36448,
+            "slug": "8-32-x-1-1-2-pan-slot"
+          },
+          {
+            "id": 36665,
+            "slug": "head-casting-for-angle-heads"
+          },
+          {
+            "id": 36785,
+            "slug": "spring-housing"
+          },
+          {
+            "id": 36756,
+            "slug": "return-spring"
+          },
+          {
+            "id": 36777,
+            "slug": "side-blade"
+          },
+          {
+            "id": 36647,
+            "slug": "frame-retainer-clip"
+          },
+          {
+            "id": 36652,
+            "slug": "ball-holder-release-clip"
+          },
+          {
+            "id": 36645,
+            "slug": "frame-tension-spring"
+          },
+          {
+            "id": 36783,
+            "slug": "socket-wear-adaptor"
+          },
+          {
+            "id": 36438,
+            "slug": "6-32-x-1-4-flat-slot"
+          },
+          {
+            "id": 36440,
+            "slug": "6-32-x-1-8-set-screw-ss"
+          },
+          {
+            "id": 36439,
+            "slug": "6-32-x-1-8-binder-slot"
+          }
+        ],
+        [
+          {
+            "id": 36459,
+            "slug": "8-32-x-3-16-set-screw"
+          },
+          {
+            "id": 36451,
+            "slug": "8-32-x-3-16-pan-slot"
+          },
+          {
+            "id": 36453,
+            "slug": "8-32-x-3-8-pan-slot"
+          },
+          {
+            "id": 36374,
+            "slug": "10-x-3-4-fender-washer"
+          },
+          {
+            "id": 36405,
+            "slug": "10-24-x-1-hex-bolt"
+          },
+          {
+            "id": 36407,
+            "slug": "10-24-x-3-8-socket-head"
+          },
+          {
+            "id": 36388,
+            "slug": "1-4-x-1-2-flat-washer"
+          },
+          {
+            "id": 36634,
+            "slug": "1-4-20-nyloc-jam-nut"
+          },
+          {
+            "id": 36395,
+            "slug": "1-4-20-x-3-8-socket-head"
+          },
+          {
+            "id": 36396,
+            "slug": "1-4-20-x-5-8-socket-head"
+          },
+          {
+            "id": 36394,
+            "slug": "1-4-20-x-2-hex-bolt"
+          },
+          {
+            "id": 36393,
+            "slug": "1-4-20-x-2-1-4-hex-bolt"
+          },
+          {
+            "id": 36426,
+            "slug": "5-16-flat-washer"
+          },
+          {
+            "id": 36428,
+            "slug": "5-16-18-x-3-4-hex-bolt"
+          },
+          {
+            "id": 36429,
+            "slug": "5-16-18-x-1-1-4-hex-bolt"
+          },
+          {
+            "id": 36427,
+            "slug": "5-16-24-jam-nut"
+          },
+          {
+            "id": 36383,
+            "slug": "1-2-x-7-8-flat-washer"
+          },
+          {
+            "id": 36392,
+            "slug": "1-4-20-x-1-4-soc-head-setscrew"
+          },
+          {
+            "id": 36747,
+            "slug": "pump-cylinder"
+          },
+          {
+            "id": 36530,
+            "slug": "collar-o-ring-large"
+          },
+          {
+            "id": 36724,
+            "slug": "o-ring-enclosure"
+          },
+          {
+            "id": 36695,
+            "slug": "pump-latch-keeper"
+          },
+          {
+            "id": 36694,
+            "slug": "latch-clamp-assembly"
+          },
+          {
+            "id": 36671,
+            "slug": "handle-pin"
+          },
+          {
+            "id": 36646,
+            "slug": "foot-valve"
+          }
+        ],
+        [
+          {
+            "id": 36748,
+            "slug": "pump-flapper-valve"
+          },
+          {
+            "id": 36673,
+            "slug": "head-bushing"
+          },
+          {
+            "id": 36667,
+            "slug": "handle-link"
+          },
+          {
+            "id": 36749,
+            "slug": "pump-handle"
+          },
+          {
+            "id": 36696,
+            "slug": "leg"
+          },
+          {
+            "id": 36744,
+            "slug": "piston-shaft"
+          },
+          {
+            "id": 36741,
+            "slug": "piston-cup"
+          },
+          {
+            "id": 36364,
+            "slug": "mud-pump-seal-u-cup"
+          },
+          {
+            "id": 36726,
+            "slug": "o-ring-2"
+          },
+          {
+            "id": 36706,
+            "slug": "mud-pump-screen"
+          },
+          {
+            "id": 36640,
+            "slug": "filler-studs"
+          },
+          {
+            "id": 36639,
+            "slug": "filler-nut"
+          },
+          {
+            "id": 36471,
+            "slug": "backing-washer-locator"
+          },
+          {
+            "id": 36638,
+            "slug": "filler-gasket"
+          },
+          {
+            "id": 36719,
+            "slug": "steel-bushing"
+          },
+          {
+            "id": 36781,
+            "slug": "sleeve"
+          },
+          {
+            "id": 36423,
+            "slug": "4-40-x-3-8-flat-slot"
+          },
+          {
+            "id": 36379,
+            "slug": "8-star-washer-external-tooth-stainless"
+          },
+          {
+            "id": 36605,
+            "slug": "hinged-nailspotter-door"
+          },
+          {
+            "id": 36485,
+            "slug": "hinged-nailspotter-blade"
+          },
+          {
+            "id": 36486,
+            "slug": "blade-holder"
+          },
+          {
+            "id": 36661,
+            "slug": "handle-clamp"
+          },
+          {
+            "id": 36763,
+            "slug": "handle-roll-pin"
+          },
+          {
+            "id": 36765,
+            "slug": "roll-pin-bushing"
+          },
+          {
+            "id": 36668,
+            "slug": "sub-assembled-handle-link"
+          }
+        ],
+        [
+          {
+            "id": 36607,
+            "slug": "door-gasket-for-hinged-nailspotters"
+          },
+          {
+            "id": 36712,
+            "slug": "nail-spotter-handle-tightness-screw"
+          },
+          {
+            "id": 36745,
+            "slug": "pivot"
+          },
+          {
+            "id": 36812,
+            "slug": "wedge"
+          },
+          {
+            "id": 36441,
+            "slug": "6-32-x-3-16-binder-slot"
+          },
+          {
+            "id": 36431,
+            "slug": "5-32-x-7-8-roll-pin"
+          },
+          {
+            "id": 36413,
+            "slug": "3-16-x-1-spring-pin-ss"
+          },
+          {
+            "id": 36456,
+            "slug": "8-32-x-5-16-ss-socket-head"
+          },
+          {
+            "id": 36387,
+            "slug": "1-8-ss-e-clip"
+          },
+          {
+            "id": 36400,
+            "slug": "1-4-ss-e-clip"
+          },
+          {
+            "id": 36411,
+            "slug": "10-32-x-1-4-ss-set-screw"
+          },
+          {
+            "id": 36629,
+            "slug": "extension-housing"
+          },
+          {
+            "id": 36672,
+            "slug": "handle-tube"
+          },
+          {
+            "id": 36630,
+            "slug": "extension-release-trigger"
+          },
+          {
+            "id": 36753,
+            "slug": "release-clip-pin"
+          },
+          {
+            "id": 36754,
+            "slug": "pin-bushing"
+          },
+          {
+            "id": 36761,
+            "slug": "release-trigger-spring"
+          },
+          {
+            "id": 36663,
+            "slug": "grip-no-ends"
+          },
+          {
+            "id": 36669,
+            "slug": "matrix-handle-mounting-plate-anodized-black"
+          },
+          {
+            "id": 36702,
+            "slug": "matrix-handle-head"
+          },
+          {
+            "id": 36699,
+            "slug": "matrix-lower-mounting-bracket"
+          },
+          {
+            "id": 36704,
+            "slug": "matrix-mounting-bracket-stem"
+          },
+          {
+            "id": 36664,
+            "slug": "matrix-handle-grip-anodized-black"
+          },
+          {
+            "id": 36589,
+            "slug": "matrix-connecting-link-pin"
+          },
+          {
+            "id": 36687,
+            "slug": "matrix-hinge-pin"
+          }
+        ],
+        [
+          {
+            "id": 36588,
+            "slug": "matrix-connecting-link-fork"
+          },
+          {
+            "id": 36511,
+            "slug": "matrix-brake-rod-bushing"
+          },
+          {
+            "id": 36501,
+            "slug": "brake-activation-rod"
+          },
+          {
+            "id": 36727,
+            "slug": "octagon"
+          },
+          {
+            "id": 36666,
+            "slug": "matrix-handle-grip-bushing"
+          },
+          {
+            "id": 36736,
+            "slug": "matrix-pinch-brake-spring"
+          },
+          {
+            "id": 36693,
+            "slug": "matrix-large-nyliner-bushing"
+          },
+          {
+            "id": 36730,
+            "slug": "matrix-pinch-brake-activator"
+          },
+          {
+            "id": 36591,
+            "slug": "matrix-connecting-rod-housing"
+          },
+          {
+            "id": 36729,
+            "slug": "matrix-pinch-brake"
+          },
+          {
+            "id": 36732,
+            "slug": "matrix-pinch-brake-housing"
+          },
+          {
+            "id": 36733,
+            "slug": "pinch-brake-sleeve-housing"
+          },
+          {
+            "id": 36782,
+            "slug": "matrix-small-nyliner-bushing"
+          },
+          {
+            "id": 36653,
+            "slug": "matrix-grip-adjuster-housing"
+          },
+          {
+            "id": 36655,
+            "slug": "matrix-grip-adjustment-pin"
+          },
+          {
+            "id": 36654,
+            "slug": "matrix-grip-adjusting-fastener"
+          },
+          {
+            "id": 36731,
+            "slug": "matrix-pinch-brake-stem"
+          },
+          {
+            "id": 36735,
+            "slug": "matrix-pinch-brake-bushing"
+          },
+          {
+            "id": 36774,
+            "slug": "side-plate"
+          },
+          {
+            "id": 36595,
+            "slug": "corner-flusher-box-door"
+          },
+          {
+            "id": 36586,
+            "slug": "cone-ball"
+          },
+          {
+            "id": 36711,
+            "slug": "mud-supply-valve-unit"
+          },
+          {
+            "id": 36606,
+            "slug": "door-gasket"
+          },
+          {
+            "id": 36497,
+            "slug": "box-mount"
+          },
+          {
+            "id": 36430,
+            "slug": "5-16-18-x-3-4-thumb-screw"
+          }
+        ],
+        [
+          {
+            "id": 36621,
+            "slug": "door-stop"
+          },
+          {
+            "id": 36616,
+            "slug": "door-hinge"
+          },
+          {
+            "id": 36684,
+            "slug": "hinge-bushing-plastic-washer"
+          },
+          {
+            "id": 36477,
+            "slug": "bearing-sleeve-2"
+          },
+          {
+            "id": 36454,
+            "slug": "8-32-x-3-8-socket-head"
+          },
+          {
+            "id": 36449,
+            "slug": "8-32-x-1-2-socket-head"
+          },
+          {
+            "id": 36385,
+            "slug": "1-4-20-x-1-2-hex-bolt"
+          },
+          {
+            "id": 36473,
+            "slug": "taper-body"
+          },
+          {
+            "id": 36593,
+            "slug": "connection-strap"
+          },
+          {
+            "id": 36594,
+            "slug": "crimper-lever"
+          },
+          {
+            "id": 36739,
+            "slug": "piston-body"
+          },
+          {
+            "id": 36384,
+            "slug": "1-4-20-castle-nut"
+          },
+          {
+            "id": 36740,
+            "slug": "taper-piston-cup"
+          },
+          {
+            "id": 36592,
+            "slug": "slotted-bolt"
+          },
+          {
+            "id": 36657,
+            "slug": "guard-ring"
+          },
+          {
+            "id": 36789,
+            "slug": "band-adaptor"
+          },
+          {
+            "id": 36784,
+            "slug": "spool-retaining-spring"
+          },
+          {
+            "id": 36793,
+            "slug": "tape-spool"
+          },
+          {
+            "id": 36725,
+            "slug": "o-ring"
+          },
+          {
+            "id": 36660,
+            "slug": "hand-grip-guard-ring"
+          },
+          {
+            "id": 36768,
+            "slug": "rollers"
+          },
+          {
+            "id": 36474,
+            "slug": "bearing"
+          },
+          {
+            "id": 36659,
+            "slug": "hand-grip-body"
+          },
+          {
+            "id": 36632,
+            "slug": "extension-shaft-bracket"
+          },
+          {
+            "id": 36631,
+            "slug": "extension-shaft"
+          }
+        ],
+        [
+          {
+            "id": 36587,
+            "slug": "connecting-link"
+          },
+          {
+            "id": 36401,
+            "slug": "1-8-x-3-8-aluminum-backup-wash"
+          },
+          {
+            "id": 36390,
+            "slug": "1-4-20-hex-nut"
+          },
+          {
+            "id": 36386,
+            "slug": "1-4-20-x-1-2-flathead-socket"
+          },
+          {
+            "id": 36397,
+            "slug": "1-4-20-x-7-8-flat-socket"
+          },
+          {
+            "id": 36705,
+            "slug": "handle-mounting-base-anodized-black"
+          },
+          {
+            "id": 36790,
+            "slug": "strap-connecting-pin-old-style"
+          },
+          {
+            "id": 36746,
+            "slug": "180-grip-head-anodize-black"
+          },
+          {
+            "id": 36476,
+            "slug": "bearing-sleeve"
+          },
+          {
+            "id": 36517,
+            "slug": "cam"
+          },
+          {
+            "id": 36700,
+            "slug": "bh-mounting-bracket-assy"
+          },
+          {
+            "id": 36698,
+            "slug": "lower-brake-lever"
+          },
+          {
+            "id": 36808,
+            "slug": "upper-mounting-bracket"
+          },
+          {
+            "id": 36686,
+            "slug": "hinge-pin"
+          },
+          {
+            "id": 36518,
+            "slug": "cam-follower"
+          },
+          {
+            "id": 36495,
+            "slug": "brake-connecting-strap"
+          },
+          {
+            "id": 36380,
+            "slug": "1-16-x-1-2-cotter-pin"
+          },
+          {
+            "id": 36409,
+            "slug": "10-24-x-7-8-pan-slot"
+          },
+          {
+            "id": 36398,
+            "slug": "1-4-28-x-1-4-set-screw"
+          },
+          {
+            "id": 36636,
+            "slug": "1-4-28-x-1-2-socket-head"
+          },
+          {
+            "id": 36406,
+            "slug": "10-24-x-1-4-set-screw"
+          },
+          {
+            "id": 36633,
+            "slug": "8-32-x-5-16-binder-slot"
+          },
+          {
+            "id": 36637,
+            "slug": "10-32-x-3-8-flat-socket-head"
+          },
+          {
+            "id": 36410,
+            "slug": "10-32-x-1-2-flat-socket-head"
+          },
+          {
+            "id": 36399,
+            "slug": "1-4-28-x-3-8-socket-set-screw"
+          }
+        ],
+        [
+          {
+            "id": 36809,
+            "slug": "upper-mounting-bracket-2"
+          },
+          {
+            "id": 36500,
+            "slug": "brake"
+          },
+          {
+            "id": 36529,
+            "slug": "coiled-hydraulic-line"
+          },
+          {
+            "id": 36803,
+            "slug": "top-cap"
+          },
+          {
+            "id": 36493,
+            "slug": "bottom-cap"
+          },
+          {
+            "id": 36512,
+            "slug": "head-spring"
+          },
+          {
+            "id": 36509,
+            "slug": "brake-cam"
+          },
+          {
+            "id": 36510,
+            "slug": "brake-piston"
+          },
+          {
+            "id": 36656,
+            "slug": "hand-protector"
+          },
+          {
+            "id": 36742,
+            "slug": "piston-housing"
+          },
+          {
+            "id": 36492,
+            "slug": "bleeder-screw"
+          },
+          {
+            "id": 36697,
+            "slug": "line-pincher"
+          },
+          {
+            "id": 36519,
+            "slug": "cap"
+          },
+          {
+            "id": 36743,
+            "slug": "piston-o-ring"
+          },
+          {
+            "id": 36679,
+            "slug": "head-casting"
+          },
+          {
+            "id": 36766,
+            "slug": "roller"
+          },
+          {
+            "id": 36478,
+            "slug": "bearing-sleeve-3"
+          },
+          {
+            "id": 36601,
+            "slug": "cut-washer"
+          },
+          {
+            "id": 36670,
+            "slug": "handle-mounting-swivel"
+          },
+          {
+            "id": 36662,
+            "slug": "handle-connecting-link"
+          },
+          {
+            "id": 36791,
+            "slug": "hinge-pin-2"
+          },
+          {
+            "id": 36389,
+            "slug": "1-4-x-3-4-split-pin"
+          },
+          {
+            "id": 36391,
+            "slug": "1-4-20-x-1-1-2-hex-bolt"
+          },
+          {
+            "id": 36921,
+            "slug": "columbia-powerfill-3-5-pro-series-cordless-loading-pump"
+          },
+          {
+            "id": 36371,
+            "slug": "columbia-powerfill-5-gallon-taper-gooseneck-fill-tube"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/usg-sheetrock-tools",
+      "kind": "brand_term",
+      "slug": "usg-sheetrock-tools",
+      "totalPages": 1,
+      "pages": [
+        [
+          {
+            "id": 37419,
+            "slug": "12-in-usg-sheetrock-tools-classic-stainless-steel-drywall-mud-pan"
+          },
+          {
+            "id": 37423,
+            "slug": "30-in-usg-sheetrock-tools-mud-mixer"
+          },
+          {
+            "id": 37424,
+            "slug": "48-in-usg-sheetrock-tools-heavy-duty-t-square"
+          },
+          {
+            "id": 37425,
+            "slug": "54-in-usg-sheetrock-tools-heavy-duty-t-square"
+          },
+          {
+            "id": 37426,
+            "slug": "6-in-usg-sheetrock-tools-jab-saw"
+          },
+          {
+            "id": 37430,
+            "slug": "8-in-usg-sheetrock-tools-mud-pan-grip"
+          },
+          {
+            "id": 37445,
+            "slug": "leg-band-with-pad-for-stilts"
+          },
+          {
+            "id": 37486,
+            "slug": "sheetrock-tools-90-degree-outside-corner-paper-face-bead-roller"
+          },
+          {
+            "id": 37487,
+            "slug": "sheetrock-tools-paper-face-bead-hopper"
+          },
+          {
+            "id": 37488,
+            "slug": "inside-90-hopper-gate-for-bead-hopper"
+          },
+          {
+            "id": 37489,
+            "slug": "outside-90-hopper-gate-for-bead-hopper"
+          },
+          {
+            "id": 37490,
+            "slug": "outside-bullnose-hopper-gate-for-bead-hopper"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/tapetech",
+      "kind": "brand_term",
+      "slug": "tapetech",
+      "totalPages": 10,
+      "pages": [
+        [
+          {
+            "id": 37091,
+            "slug": "tapetech-compound-tube-filler-adapter"
+          },
+          {
+            "id": 37092,
+            "slug": "tapetech-90t-filler-adapter"
+          },
+          {
+            "id": 37096,
+            "slug": "tapetech-gooseneck-riser"
+          },
+          {
+            "id": 37097,
+            "slug": "4-nylon-flat-washer"
+          },
+          {
+            "id": 37098,
+            "slug": "4-medium-spring-lockwasher"
+          },
+          {
+            "id": 37099,
+            "slug": "15-chain-keeper"
+          },
+          {
+            "id": 37100,
+            "slug": "1-4-in-x-6-32-stainless-steel-flat-head-screw"
+          },
+          {
+            "id": 37101,
+            "slug": "10-shim"
+          },
+          {
+            "id": 37102,
+            "slug": "10-tie-rod"
+          },
+          {
+            "id": 37103,
+            "slug": "10-wiper"
+          },
+          {
+            "id": 37104,
+            "slug": "10-32-x-1-2-bind-head-screw"
+          },
+          {
+            "id": 37105,
+            "slug": "12-in-flat-box-wiper"
+          },
+          {
+            "id": 37106,
+            "slug": "12-seal"
+          },
+          {
+            "id": 37107,
+            "slug": "12-shim"
+          },
+          {
+            "id": 37108,
+            "slug": "12-tie-rod"
+          },
+          {
+            "id": 37109,
+            "slug": "12-viton-wiper"
+          },
+          {
+            "id": 37110,
+            "slug": "3-easy-roll-head-casting"
+          },
+          {
+            "id": 37111,
+            "slug": "3-wiper-for-ez-clean-nailspotter"
+          },
+          {
+            "id": 37112,
+            "slug": "3-4-in-x-5-16-18-dog-point-thumbscrew"
+          },
+          {
+            "id": 37113,
+            "slug": "34-connector-assembly"
+          },
+          {
+            "id": 37114,
+            "slug": "4-40-hex-s-s-nut"
+          },
+          {
+            "id": 37115,
+            "slug": "4-40-x-1-bind-head-screw"
+          },
+          {
+            "id": 37116,
+            "slug": "4-40-x-3-16-fillisterhead-screw"
+          },
+          {
+            "id": 37117,
+            "slug": "4-40-x-3-8-bind-headsst-screw"
+          },
+          {
+            "id": 37118,
+            "slug": "4-40-x-3-8-fillister-head-sst-screw"
+          }
+        ],
+        [
+          {
+            "id": 37119,
+            "slug": "4040-wear-pad"
+          },
+          {
+            "id": 37120,
+            "slug": "4800-spring-retainer"
+          },
+          {
+            "id": 37121,
+            "slug": "5-16-24-x-1-7-16-stud"
+          },
+          {
+            "id": 37122,
+            "slug": "54-in-connector-assembly"
+          },
+          {
+            "id": 37123,
+            "slug": "6-32-brass-nut"
+          },
+          {
+            "id": 37124,
+            "slug": "6-32-x-1-2-fillister-head-sst-screw"
+          },
+          {
+            "id": 37125,
+            "slug": "6-32-x-1-4-pan-head-screw"
+          },
+          {
+            "id": 37126,
+            "slug": "7-10-inch-crown-spring"
+          },
+          {
+            "id": 37127,
+            "slug": "7-in-wiper"
+          },
+          {
+            "id": 37128,
+            "slug": "7-pivot-pressure-plate"
+          },
+          {
+            "id": 37129,
+            "slug": "7-wiper-for-power-assist-ech-ttec-boxes"
+          },
+          {
+            "id": 37130,
+            "slug": "72-connector-assembly"
+          },
+          {
+            "id": 37131,
+            "slug": "8-32-x-1-1-2-round-head-screw-sst"
+          },
+          {
+            "id": 37132,
+            "slug": "acutator-clip-pin"
+          },
+          {
+            "id": 37133,
+            "slug": "anvil"
+          },
+          {
+            "id": 37134,
+            "slug": "automatic-taper-valve"
+          },
+          {
+            "id": 37135,
+            "slug": "axle-creaser-wheel"
+          },
+          {
+            "id": 37136,
+            "slug": "axle-drive-dog"
+          },
+          {
+            "id": 37137,
+            "slug": "ball-coupling"
+          },
+          {
+            "id": 37138,
+            "slug": "ball-coupling-2"
+          },
+          {
+            "id": 37139,
+            "slug": "ball-retainer"
+          },
+          {
+            "id": 37140,
+            "slug": "bearing-2"
+          },
+          {
+            "id": 37141,
+            "slug": "bearing-bracket"
+          },
+          {
+            "id": 37142,
+            "slug": "block"
+          },
+          {
+            "id": 37143,
+            "slug": "box-screw"
+          }
+        ],
+        [
+          {
+            "id": 37144,
+            "slug": "box-wheel-side-guide"
+          },
+          {
+            "id": 37145,
+            "slug": "brake-adjuster"
+          },
+          {
+            "id": 37146,
+            "slug": "brake-spring-mount"
+          },
+          {
+            "id": 37147,
+            "slug": "bushing-head"
+          },
+          {
+            "id": 37148,
+            "slug": "cable-drum"
+          },
+          {
+            "id": 37149,
+            "slug": "cam-2"
+          },
+          {
+            "id": 37150,
+            "slug": "center-clip-short"
+          },
+          {
+            "id": 37151,
+            "slug": "chain-roller-bushing"
+          },
+          {
+            "id": 37153,
+            "slug": "compression-spring"
+          },
+          {
+            "id": 37154,
+            "slug": "conical-spring"
+          },
+          {
+            "id": 37155,
+            "slug": "connecting-rod-2"
+          },
+          {
+            "id": 37156,
+            "slug": "connector-plate-notched"
+          },
+          {
+            "id": 37157,
+            "slug": "coupler"
+          },
+          {
+            "id": 37158,
+            "slug": "coupling-pin-repair-only-box-handles"
+          },
+          {
+            "id": 37159,
+            "slug": "cup-washer"
+          },
+          {
+            "id": 37160,
+            "slug": "cut-off-cover"
+          },
+          {
+            "id": 37161,
+            "slug": "cutter-block-pin"
+          },
+          {
+            "id": 37162,
+            "slug": "cutter-block-tube"
+          },
+          {
+            "id": 37163,
+            "slug": "cutter-chain"
+          },
+          {
+            "id": 37164,
+            "slug": "discharge-tube"
+          },
+          {
+            "id": 37165,
+            "slug": "disengaging-rod"
+          },
+          {
+            "id": 37166,
+            "slug": "disengaging-rod-bearing"
+          },
+          {
+            "id": 37167,
+            "slug": "drive-dog-assembly"
+          },
+          {
+            "id": 37168,
+            "slug": "drive-dog-holder-assembly"
+          },
+          {
+            "id": 37169,
+            "slug": "drive-dog-holder-pin"
+          }
+        ],
+        [
+          {
+            "id": 37170,
+            "slug": "driver-shaft"
+          },
+          {
+            "id": 37171,
+            "slug": "driver-shaft-2"
+          },
+          {
+            "id": 37172,
+            "slug": "external-retaining-ring"
+          },
+          {
+            "id": 37173,
+            "slug": "filler-tube-assembly"
+          },
+          {
+            "id": 37174,
+            "slug": "finishing-box-shoulder-screw"
+          },
+          {
+            "id": 37175,
+            "slug": "flat-box-nyliner-bearing"
+          },
+          {
+            "id": 37176,
+            "slug": "foot-valve-universal"
+          },
+          {
+            "id": 37177,
+            "slug": "gland"
+          },
+          {
+            "id": 37178,
+            "slug": "gooseneck-cleaning-brush"
+          },
+          {
+            "id": 37179,
+            "slug": "gooseneck-spacer"
+          },
+          {
+            "id": 37180,
+            "slug": "gooser-assembly"
+          },
+          {
+            "id": 37181,
+            "slug": "grip-adjuster-spring"
+          },
+          {
+            "id": 37182,
+            "slug": "hex-head-cup-bolt-1-4-20x3-4"
+          },
+          {
+            "id": 37183,
+            "slug": "hex-head-nut-5-16-x-24-6-pack"
+          },
+          {
+            "id": 37184,
+            "slug": "hing-assy-universal-with-serial-number"
+          },
+          {
+            "id": 37185,
+            "slug": "inner-roller"
+          },
+          {
+            "id": 37186,
+            "slug": "insert"
+          },
+          {
+            "id": 37187,
+            "slug": "inside-tension-spring"
+          },
+          {
+            "id": 37188,
+            "slug": "keeper-axle-black"
+          },
+          {
+            "id": 37189,
+            "slug": "keeper-yoke"
+          },
+          {
+            "id": 37190,
+            "slug": "key-ring"
+          },
+          {
+            "id": 37191,
+            "slug": "left-chain-support"
+          },
+          {
+            "id": 37192,
+            "slug": "lock-block"
+          },
+          {
+            "id": 37193,
+            "slug": "lock-clip"
+          },
+          {
+            "id": 37194,
+            "slug": "locking-pin"
+          }
+        ],
+        [
+          {
+            "id": 37195,
+            "slug": "long-creaser-assembly"
+          },
+          {
+            "id": 37196,
+            "slug": "long-nut"
+          },
+          {
+            "id": 37197,
+            "slug": "mudrunner-main-tube"
+          },
+          {
+            "id": 37198,
+            "slug": "new-wiper-one-piece-for-10-flat-box"
+          },
+          {
+            "id": 37199,
+            "slug": "nyliner-type-6"
+          },
+          {
+            "id": 37200,
+            "slug": "nylon-bushing-6"
+          },
+          {
+            "id": 37201,
+            "slug": "nylon-spacer"
+          },
+          {
+            "id": 37202,
+            "slug": "nylon-washer"
+          },
+          {
+            "id": 37203,
+            "slug": "o-ring-568-006-buna"
+          },
+          {
+            "id": 37204,
+            "slug": "o-ring-buna-2-230"
+          },
+          {
+            "id": 37205,
+            "slug": "outside-tension-spring"
+          },
+          {
+            "id": 37206,
+            "slug": "piston-cup-2"
+          },
+          {
+            "id": 37207,
+            "slug": "pivotbearing"
+          },
+          {
+            "id": 37208,
+            "slug": "plunger-stop-locking-strap"
+          },
+          {
+            "id": 37209,
+            "slug": "power-assist-hook"
+          },
+          {
+            "id": 37210,
+            "slug": "push-rod-assembly"
+          },
+          {
+            "id": 37212,
+            "slug": "screw-5-40-x-3-4-rd-head-sst"
+          },
+          {
+            "id": 37213,
+            "slug": "screw-6-32-x-5-16-rd"
+          },
+          {
+            "id": 37214,
+            "slug": "screw-6-32-x-5-8-fl"
+          },
+          {
+            "id": 37215,
+            "slug": "screw-self-tap-8-x5-16"
+          },
+          {
+            "id": 37216,
+            "slug": "seal-block"
+          },
+          {
+            "id": 37217,
+            "slug": "shaft-drive-assembly-includes-sprocket"
+          },
+          {
+            "id": 37218,
+            "slug": "shim-side-plate"
+          },
+          {
+            "id": 37219,
+            "slug": "short-creaser-assembly"
+          },
+          {
+            "id": 37220,
+            "slug": "shoulder-screw"
+          }
+        ],
+        [
+          {
+            "id": 37221,
+            "slug": "shoulder-screw-2"
+          },
+          {
+            "id": 37222,
+            "slug": "side-plate-2"
+          },
+          {
+            "id": 37223,
+            "slug": "side-plate-3"
+          },
+          {
+            "id": 37224,
+            "slug": "side-plate-stainless-steel"
+          },
+          {
+            "id": 37225,
+            "slug": "spacer-bar"
+          },
+          {
+            "id": 37226,
+            "slug": "spacer-rod"
+          },
+          {
+            "id": 37227,
+            "slug": "spring"
+          },
+          {
+            "id": 37228,
+            "slug": "spring-anchor"
+          },
+          {
+            "id": 37229,
+            "slug": "spring-nail-spotter"
+          },
+          {
+            "id": 37231,
+            "slug": "sprocket-driver"
+          },
+          {
+            "id": 37232,
+            "slug": "stainless-steel-cone"
+          },
+          {
+            "id": 37233,
+            "slug": "stopnut-3-48-hex-nyloc-sst"
+          },
+          {
+            "id": 37234,
+            "slug": "tape-runner-assembly"
+          },
+          {
+            "id": 37235,
+            "slug": "tape-runner-assembly-2"
+          },
+          {
+            "id": 37236,
+            "slug": "automatic-taper-locking-roller-assembly-brake"
+          },
+          {
+            "id": 37238,
+            "slug": "taper-cable-repair-tool"
+          },
+          {
+            "id": 37239,
+            "slug": "automatic-taper-replacement-needle-holder-lock"
+          },
+          {
+            "id": 37240,
+            "slug": "10-clamp-assembly"
+          },
+          {
+            "id": 37241,
+            "slug": "10-gold-pressure-plate"
+          },
+          {
+            "id": 37242,
+            "slug": "12-pressure-plate-gold"
+          },
+          {
+            "id": 37243,
+            "slug": "12-spacer-rod"
+          },
+          {
+            "id": 37244,
+            "slug": "2-pressure-plate-assembly-w-new-style-tab"
+          },
+          {
+            "id": 37250,
+            "slug": "6-x-14-tungsten-carbide-claw-rasp"
+          },
+          {
+            "id": 37256,
+            "slug": "box-handle-notched-connector-plate"
+          },
+          {
+            "id": 37257,
+            "slug": "brake-roller"
+          }
+        ],
+        [
+          {
+            "id": 37258,
+            "slug": "control-tube-flange-black"
+          },
+          {
+            "id": 37259,
+            "slug": "control-tube-wheel"
+          },
+          {
+            "id": 37260,
+            "slug": "control-valve"
+          },
+          {
+            "id": 37261,
+            "slug": "creaser-chain"
+          },
+          {
+            "id": 37262,
+            "slug": "creaser-connector"
+          },
+          {
+            "id": 37264,
+            "slug": "disengaging-cam"
+          },
+          {
+            "id": 37265,
+            "slug": "extrusion-insert-for-xh-tt"
+          },
+          {
+            "id": 37266,
+            "slug": "filler-adapter"
+          },
+          {
+            "id": 37267,
+            "slug": "filler-tube-assembly-2"
+          },
+          {
+            "id": 37268,
+            "slug": "flat-box-threaded-washer"
+          },
+          {
+            "id": 37269,
+            "slug": "flat-box-washer"
+          },
+          {
+            "id": 37270,
+            "slug": "flat-box-wheel"
+          },
+          {
+            "id": 37272,
+            "slug": "gooser-guide-bushing"
+          },
+          {
+            "id": 37274,
+            "slug": "grip-assembly-for-box-handle"
+          },
+          {
+            "id": 37275,
+            "slug": "head-o-ring"
+          },
+          {
+            "id": 37276,
+            "slug": "hinge-casting-assembly"
+          },
+          {
+            "id": 37277,
+            "slug": "hub-2"
+          },
+          {
+            "id": 37278,
+            "slug": "jam-clearing-tool"
+          },
+          {
+            "id": 37279,
+            "slug": "keeper-tube-cradle"
+          },
+          {
+            "id": 37280,
+            "slug": "keeper-wireform"
+          },
+          {
+            "id": 37281,
+            "slug": "latch"
+          },
+          {
+            "id": 37282,
+            "slug": "latch-for-corner-box"
+          },
+          {
+            "id": 37283,
+            "slug": "lock-block-for-07tt"
+          },
+          {
+            "id": 37285,
+            "slug": "locking-clip"
+          },
+          {
+            "id": 37286,
+            "slug": "main-chain-guide"
+          }
+        ],
+        [
+          {
+            "id": 37287,
+            "slug": "o-ring-gasket-large"
+          },
+          {
+            "id": 37288,
+            "slug": "pin"
+          },
+          {
+            "id": 37289,
+            "slug": "plastic-piston"
+          },
+          {
+            "id": 37290,
+            "slug": "portable-hot-wire-foam-cutter"
+          },
+          {
+            "id": 37291,
+            "slug": "round-lip-u-cup"
+          },
+          {
+            "id": 37293,
+            "slug": "short-connector"
+          },
+          {
+            "id": 37294,
+            "slug": "skid-for-ns03tt"
+          },
+          {
+            "id": 37295,
+            "slug": "special-washer"
+          },
+          {
+            "id": 37297,
+            "slug": "tape-guide-assembly"
+          },
+          {
+            "id": 37298,
+            "slug": "threaded-gas-spring"
+          },
+          {
+            "id": 37299,
+            "slug": "wheel-keeper-wire-form"
+          },
+          {
+            "id": 37300,
+            "slug": "valve-seal"
+          },
+          {
+            "id": 37301,
+            "slug": "tool-caddy"
+          },
+          {
+            "id": 37302,
+            "slug": "tube-cap"
+          },
+          {
+            "id": 37303,
+            "slug": "tube-only-for-mudrunner"
+          },
+          {
+            "id": 37305,
+            "slug": "tube-protector"
+          },
+          {
+            "id": 37306,
+            "slug": "valve-spring"
+          },
+          {
+            "id": 37307,
+            "slug": "washer-188id-x"
+          },
+          {
+            "id": 37308,
+            "slug": "washer-3-8-od-3-16-idsst"
+          },
+          {
+            "id": 37309,
+            "slug": "wheel-angle-roller-roller"
+          },
+          {
+            "id": 37310,
+            "slug": "wheel-bushing"
+          },
+          {
+            "id": 37311,
+            "slug": "wheel-enclosure"
+          },
+          {
+            "id": 37324,
+            "slug": "tapetech-compound-tube"
+          },
+          {
+            "id": 37334,
+            "slug": "tapetech-combo-corner-flusher"
+          },
+          {
+            "id": 37335,
+            "slug": "tapetech-direct-corner-flusher"
+          }
+        ],
+        [
+          {
+            "id": 37377,
+            "slug": "tapetech-extension"
+          },
+          {
+            "id": 37392,
+            "slug": "tapetech-xtender-finishing-box-handle"
+          },
+          {
+            "id": 37395,
+            "slug": "tapetech-mudrunner-compound-applicator"
+          },
+          {
+            "id": 37403,
+            "slug": "tapetech-basic-box-set"
+          },
+          {
+            "id": 37404,
+            "slug": "tapetech-basic-taping-set"
+          },
+          {
+            "id": 37405,
+            "slug": "tapetech-corner-finishing-set"
+          },
+          {
+            "id": 37406,
+            "slug": "tapetech-mudrunner-corner-finishing-set"
+          },
+          {
+            "id": 37407,
+            "slug": "tapetech-paper-faced-bead-pro-set"
+          },
+          {
+            "id": 37408,
+            "slug": "tapetech-pro-performance-easy-finish-set"
+          },
+          {
+            "id": 37409,
+            "slug": "tapetech-pro-performance-set"
+          },
+          {
+            "id": 37410,
+            "slug": "tapetech-professional-starter-set"
+          },
+          {
+            "id": 37348,
+            "slug": "tapetech-inside-corner-roller"
+          },
+          {
+            "id": 37411,
+            "slug": "tapetech-standard-full-set-standard"
+          },
+          {
+            "id": 37412,
+            "slug": "tapetech-standard-full-set-with-2-pumps"
+          },
+          {
+            "id": 37315,
+            "slug": "tapetech-easyclean-automatic-taper"
+          },
+          {
+            "id": 37344,
+            "slug": "tapetech-outside-corner-roller"
+          },
+          {
+            "id": 37304,
+            "slug": "tapetech-applicator-head"
+          },
+          {
+            "id": 37314,
+            "slug": "tapetech-cove-applicator-head"
+          },
+          {
+            "id": 37326,
+            "slug": "tapetech-corner-finisher"
+          },
+          {
+            "id": 37393,
+            "slug": "tapetech-easyclean-pump"
+          },
+          {
+            "id": 37093,
+            "slug": "tapetech-gooseneck"
+          },
+          {
+            "id": 37385,
+            "slug": "tapetech-wizard-compact-finishing-box-handle"
+          },
+          {
+            "id": 37374,
+            "slug": "tapetech-flat-box-handle"
+          },
+          {
+            "id": 37365,
+            "slug": "tapetech-easyfinish-box-handle"
+          },
+          {
+            "id": 37364,
+            "slug": "tapetech-brakeless-box-handle"
+          }
+        ],
+        [
+          {
+            "id": 37325,
+            "slug": "tapetech-corner-applicator"
+          },
+          {
+            "id": 37375,
+            "slug": "tapetech-support-handle"
+          },
+          {
+            "id": 37384,
+            "slug": "tapetech-support-handle-adapter"
+          },
+          {
+            "id": 37354,
+            "slug": "tapetech-maxxbox-high-capacity-finishing-box"
+          },
+          {
+            "id": 37345,
+            "slug": "tapetech-easyclean-finishing-box"
+          },
+          {
+            "id": 37394,
+            "slug": "tapetech-nail-spotter"
+          },
+          {
+            "id": 37355,
+            "slug": "tapetech-power-assist-maxxbox-finishing-box"
+          },
+          {
+            "id": 37363,
+            "slug": "tapetech-quickbox-qsx-finishing-box"
+          }
+        ]
+      ],
+      "error": null
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/replacement-parts",
+      "kind": "category",
+      "slug": "replacement-parts",
+      "totalPages": 22,
+      "pages": [
+        [
+          {
+            "id": 37116,
+            "slug": "4-40-x-3-16-fillisterhead-screw"
+          },
+          {
+            "id": 36645,
+            "slug": "frame-tension-spring"
+          },
+          {
+            "id": 37099,
+            "slug": "15-chain-keeper"
+          },
+          {
+            "id": 37098,
+            "slug": "4-medium-spring-lockwasher"
+          },
+          {
+            "id": 37097,
+            "slug": "4-nylon-flat-washer"
+          },
+          {
+            "id": 37100,
+            "slug": "1-4-in-x-6-32-stainless-steel-flat-head-screw"
+          },
+          {
+            "id": 37104,
+            "slug": "10-32-x-1-2-bind-head-screw"
+          },
+          {
+            "id": 37240,
+            "slug": "10-clamp-assembly"
+          },
+          {
+            "id": 37241,
+            "slug": "10-gold-pressure-plate"
+          },
+          {
+            "id": 37101,
+            "slug": "10-shim"
+          },
+          {
+            "id": 37102,
+            "slug": "10-tie-rod"
+          },
+          {
+            "id": 37103,
+            "slug": "10-wiper"
+          },
+          {
+            "id": 37105,
+            "slug": "12-in-flat-box-wiper"
+          },
+          {
+            "id": 37242,
+            "slug": "12-pressure-plate-gold"
+          },
+          {
+            "id": 37106,
+            "slug": "12-seal"
+          },
+          {
+            "id": 37107,
+            "slug": "12-shim"
+          },
+          {
+            "id": 37243,
+            "slug": "12-spacer-rod"
+          },
+          {
+            "id": 37108,
+            "slug": "12-tie-rod"
+          },
+          {
+            "id": 37109,
+            "slug": "12-viton-wiper"
+          },
+          {
+            "id": 37244,
+            "slug": "2-pressure-plate-assembly-w-new-style-tab"
+          },
+          {
+            "id": 37110,
+            "slug": "3-easy-roll-head-casting"
+          },
+          {
+            "id": 37111,
+            "slug": "3-wiper-for-ez-clean-nailspotter"
+          },
+          {
+            "id": 37112,
+            "slug": "3-4-in-x-5-16-18-dog-point-thumbscrew"
+          },
+          {
+            "id": 37113,
+            "slug": "34-connector-assembly"
+          },
+          {
+            "id": 37114,
+            "slug": "4-40-hex-s-s-nut"
+          }
+        ],
+        [
+          {
+            "id": 37115,
+            "slug": "4-40-x-1-bind-head-screw"
+          },
+          {
+            "id": 37117,
+            "slug": "4-40-x-3-8-bind-headsst-screw"
+          },
+          {
+            "id": 37118,
+            "slug": "4-40-x-3-8-fillister-head-sst-screw"
+          },
+          {
+            "id": 37119,
+            "slug": "4040-wear-pad"
+          },
+          {
+            "id": 37120,
+            "slug": "4800-spring-retainer"
+          },
+          {
+            "id": 37121,
+            "slug": "5-16-24-x-1-7-16-stud"
+          },
+          {
+            "id": 37122,
+            "slug": "54-in-connector-assembly"
+          },
+          {
+            "id": 37123,
+            "slug": "6-32-brass-nut"
+          },
+          {
+            "id": 37124,
+            "slug": "6-32-x-1-2-fillister-head-sst-screw"
+          },
+          {
+            "id": 37125,
+            "slug": "6-32-x-1-4-pan-head-screw"
+          },
+          {
+            "id": 37250,
+            "slug": "6-x-14-tungsten-carbide-claw-rasp"
+          },
+          {
+            "id": 37126,
+            "slug": "7-10-inch-crown-spring"
+          },
+          {
+            "id": 37127,
+            "slug": "7-in-wiper"
+          },
+          {
+            "id": 37128,
+            "slug": "7-pivot-pressure-plate"
+          },
+          {
+            "id": 37129,
+            "slug": "7-wiper-for-power-assist-ech-ttec-boxes"
+          },
+          {
+            "id": 37130,
+            "slug": "72-connector-assembly"
+          },
+          {
+            "id": 37131,
+            "slug": "8-32-x-1-1-2-round-head-screw-sst"
+          },
+          {
+            "id": 37132,
+            "slug": "acutator-clip-pin"
+          },
+          {
+            "id": 36463,
+            "slug": "angle-head-adapter"
+          },
+          {
+            "id": 37133,
+            "slug": "anvil"
+          },
+          {
+            "id": 37236,
+            "slug": "automatic-taper-locking-roller-assembly-brake"
+          },
+          {
+            "id": 37239,
+            "slug": "automatic-taper-replacement-needle-holder-lock"
+          },
+          {
+            "id": 37134,
+            "slug": "automatic-taper-valve"
+          },
+          {
+            "id": 37135,
+            "slug": "axle-creaser-wheel"
+          },
+          {
+            "id": 37136,
+            "slug": "axle-drive-dog"
+          }
+        ],
+        [
+          {
+            "id": 37137,
+            "slug": "ball-coupling"
+          },
+          {
+            "id": 37138,
+            "slug": "ball-coupling-2"
+          },
+          {
+            "id": 36997,
+            "slug": "ball-grip"
+          },
+          {
+            "id": 37139,
+            "slug": "ball-retainer"
+          },
+          {
+            "id": 37140,
+            "slug": "bearing-2"
+          },
+          {
+            "id": 37141,
+            "slug": "bearing-bracket"
+          },
+          {
+            "id": 37142,
+            "slug": "block"
+          },
+          {
+            "id": 36487,
+            "slug": "bottom-retainer-corner-clip"
+          },
+          {
+            "id": 37256,
+            "slug": "box-handle-notched-connector-plate"
+          },
+          {
+            "id": 37143,
+            "slug": "box-screw"
+          },
+          {
+            "id": 37144,
+            "slug": "box-wheel-side-guide"
+          },
+          {
+            "id": 37145,
+            "slug": "brake-adjuster"
+          },
+          {
+            "id": 37257,
+            "slug": "brake-roller"
+          },
+          {
+            "id": 37146,
+            "slug": "brake-spring-mount"
+          },
+          {
+            "id": 36505,
+            "slug": "brass-connector"
+          },
+          {
+            "id": 37147,
+            "slug": "bushing-head"
+          },
+          {
+            "id": 37148,
+            "slug": "cable-drum"
+          },
+          {
+            "id": 37149,
+            "slug": "cam-2"
+          },
+          {
+            "id": 37150,
+            "slug": "center-clip-short"
+          },
+          {
+            "id": 37151,
+            "slug": "chain-roller-bushing"
+          },
+          {
+            "id": 36773,
+            "slug": "shoe"
+          },
+          {
+            "id": 37153,
+            "slug": "compression-spring"
+          },
+          {
+            "id": 37154,
+            "slug": "conical-spring"
+          },
+          {
+            "id": 37155,
+            "slug": "connecting-rod-2"
+          },
+          {
+            "id": 37156,
+            "slug": "connector-plate-notched"
+          }
+        ],
+        [
+          {
+            "id": 37258,
+            "slug": "control-tube-flange-black"
+          },
+          {
+            "id": 37259,
+            "slug": "control-tube-wheel"
+          },
+          {
+            "id": 37260,
+            "slug": "control-valve"
+          },
+          {
+            "id": 37157,
+            "slug": "coupler"
+          },
+          {
+            "id": 37158,
+            "slug": "coupling-pin-repair-only-box-handles"
+          },
+          {
+            "id": 37261,
+            "slug": "creaser-chain"
+          },
+          {
+            "id": 37262,
+            "slug": "creaser-connector"
+          },
+          {
+            "id": 37159,
+            "slug": "cup-washer"
+          },
+          {
+            "id": 37160,
+            "slug": "cut-off-cover"
+          },
+          {
+            "id": 37161,
+            "slug": "cutter-block-pin"
+          },
+          {
+            "id": 37162,
+            "slug": "cutter-block-tube"
+          },
+          {
+            "id": 37163,
+            "slug": "cutter-chain"
+          },
+          {
+            "id": 37164,
+            "slug": "discharge-tube"
+          },
+          {
+            "id": 37264,
+            "slug": "disengaging-cam"
+          },
+          {
+            "id": 37165,
+            "slug": "disengaging-rod"
+          },
+          {
+            "id": 37166,
+            "slug": "disengaging-rod-bearing"
+          },
+          {
+            "id": 36615,
+            "slug": "door-spring-2"
+          },
+          {
+            "id": 37167,
+            "slug": "drive-dog-assembly"
+          },
+          {
+            "id": 37168,
+            "slug": "drive-dog-holder-assembly"
+          },
+          {
+            "id": 37169,
+            "slug": "drive-dog-holder-pin"
+          },
+          {
+            "id": 36625,
+            "slug": "drive-sprocket"
+          },
+          {
+            "id": 37170,
+            "slug": "driver-shaft"
+          },
+          {
+            "id": 37171,
+            "slug": "driver-shaft-2"
+          },
+          {
+            "id": 37172,
+            "slug": "external-retaining-ring"
+          },
+          {
+            "id": 37265,
+            "slug": "extrusion-insert-for-xh-tt"
+          }
+        ],
+        [
+          {
+            "id": 37266,
+            "slug": "filler-adapter"
+          },
+          {
+            "id": 37173,
+            "slug": "filler-tube-assembly"
+          },
+          {
+            "id": 37267,
+            "slug": "filler-tube-assembly-2"
+          },
+          {
+            "id": 37174,
+            "slug": "finishing-box-shoulder-screw"
+          },
+          {
+            "id": 36998,
+            "slug": "flat-box-door-wiper"
+          },
+          {
+            "id": 36635,
+            "slug": "flat-box-hinged-door-gasket"
+          },
+          {
+            "id": 37175,
+            "slug": "flat-box-nyliner-bearing"
+          },
+          {
+            "id": 37268,
+            "slug": "flat-box-threaded-washer"
+          },
+          {
+            "id": 37269,
+            "slug": "flat-box-washer"
+          },
+          {
+            "id": 37270,
+            "slug": "flat-box-wheel"
+          },
+          {
+            "id": 37176,
+            "slug": "foot-valve-universal"
+          },
+          {
+            "id": 37177,
+            "slug": "gland"
+          },
+          {
+            "id": 37178,
+            "slug": "gooseneck-cleaning-brush"
+          },
+          {
+            "id": 37179,
+            "slug": "gooseneck-spacer"
+          },
+          {
+            "id": 37180,
+            "slug": "gooser-assembly"
+          },
+          {
+            "id": 37272,
+            "slug": "gooser-guide-bushing"
+          },
+          {
+            "id": 37181,
+            "slug": "grip-adjuster-spring"
+          },
+          {
+            "id": 37274,
+            "slug": "grip-assembly-for-box-handle"
+          },
+          {
+            "id": 37275,
+            "slug": "head-o-ring"
+          },
+          {
+            "id": 37182,
+            "slug": "hex-head-cup-bolt-1-4-20x3-4"
+          },
+          {
+            "id": 37183,
+            "slug": "hex-head-nut-5-16-x-24-6-pack"
+          },
+          {
+            "id": 37184,
+            "slug": "hing-assy-universal-with-serial-number"
+          },
+          {
+            "id": 36675,
+            "slug": "hinge-box-end-plate"
+          },
+          {
+            "id": 37276,
+            "slug": "hinge-casting-assembly"
+          },
+          {
+            "id": 37277,
+            "slug": "hub-2"
+          }
+        ],
+        [
+          {
+            "id": 37185,
+            "slug": "inner-roller"
+          },
+          {
+            "id": 37186,
+            "slug": "insert"
+          },
+          {
+            "id": 36685,
+            "slug": "insert-bushing"
+          },
+          {
+            "id": 37488,
+            "slug": "inside-90-hopper-gate-for-bead-hopper"
+          },
+          {
+            "id": 37187,
+            "slug": "inside-tension-spring"
+          },
+          {
+            "id": 37278,
+            "slug": "jam-clearing-tool"
+          },
+          {
+            "id": 37188,
+            "slug": "keeper-axle-black"
+          },
+          {
+            "id": 37279,
+            "slug": "keeper-tube-cradle"
+          },
+          {
+            "id": 37280,
+            "slug": "keeper-wireform"
+          },
+          {
+            "id": 37189,
+            "slug": "keeper-yoke"
+          },
+          {
+            "id": 37190,
+            "slug": "key-ring"
+          },
+          {
+            "id": 37281,
+            "slug": "latch"
+          },
+          {
+            "id": 37282,
+            "slug": "latch-for-corner-box"
+          },
+          {
+            "id": 37191,
+            "slug": "left-chain-support"
+          },
+          {
+            "id": 37445,
+            "slug": "leg-band-with-pad-for-stilts"
+          },
+          {
+            "id": 37192,
+            "slug": "lock-block"
+          },
+          {
+            "id": 37283,
+            "slug": "lock-block-for-07tt"
+          },
+          {
+            "id": 37193,
+            "slug": "lock-clip"
+          },
+          {
+            "id": 37285,
+            "slug": "locking-clip"
+          },
+          {
+            "id": 37194,
+            "slug": "locking-pin"
+          },
+          {
+            "id": 37195,
+            "slug": "long-creaser-assembly"
+          },
+          {
+            "id": 37196,
+            "slug": "long-nut"
+          },
+          {
+            "id": 37286,
+            "slug": "main-chain-guide"
+          },
+          {
+            "id": 37197,
+            "slug": "mudrunner-main-tube"
+          },
+          {
+            "id": 37198,
+            "slug": "new-wiper-one-piece-for-10-flat-box"
+          }
+        ],
+        [
+          {
+            "id": 36714,
+            "slug": "nylatron-chain-roller"
+          },
+          {
+            "id": 37199,
+            "slug": "nyliner-type-6"
+          },
+          {
+            "id": 37200,
+            "slug": "nylon-bushing-6"
+          },
+          {
+            "id": 37201,
+            "slug": "nylon-spacer"
+          },
+          {
+            "id": 37202,
+            "slug": "nylon-washer"
+          },
+          {
+            "id": 37203,
+            "slug": "o-ring-568-006-buna"
+          },
+          {
+            "id": 37287,
+            "slug": "o-ring-gasket-large"
+          },
+          {
+            "id": 37204,
+            "slug": "o-ring-buna-2-230"
+          },
+          {
+            "id": 37489,
+            "slug": "outside-90-hopper-gate-for-bead-hopper"
+          },
+          {
+            "id": 37490,
+            "slug": "outside-bullnose-hopper-gate-for-bead-hopper"
+          },
+          {
+            "id": 37205,
+            "slug": "outside-tension-spring"
+          },
+          {
+            "id": 37288,
+            "slug": "pin"
+          },
+          {
+            "id": 36734,
+            "slug": "piston-backing-washer"
+          },
+          {
+            "id": 37206,
+            "slug": "piston-cup-2"
+          },
+          {
+            "id": 37207,
+            "slug": "pivotbearing"
+          },
+          {
+            "id": 37289,
+            "slug": "plastic-piston"
+          },
+          {
+            "id": 36999,
+            "slug": "platinum-10-flat-box-door-rubber-wiper-gasket-2nd-generation"
+          },
+          {
+            "id": 37003,
+            "slug": "platinum-2-inch-3-inch-nail-spotter-domed-hex-cap-nut"
+          },
+          {
+            "id": 37002,
+            "slug": "platinum-2-inch-3-inch-nail-spotter-linkage-arm-assembly"
+          },
+          {
+            "id": 37000,
+            "slug": "platinum-2-inch-3-inch-nail-spotter-pivot-spacer-sleeve"
+          },
+          {
+            "id": 37001,
+            "slug": "platinum-2-inch-3-inch-nail-spotter-split-nylon-flange-bushing"
+          },
+          {
+            "id": 37006,
+            "slug": "platinum-compound-pump-discharge-tube"
+          },
+          {
+            "id": 37007,
+            "slug": "platinum-compound-pump-foot-bracket"
+          },
+          {
+            "id": 37008,
+            "slug": "platinum-compound-pump-handle-pin"
+          },
+          {
+            "id": 37009,
+            "slug": "platinum-compound-pump-handle-with-ball-knob"
+          }
+        ],
+        [
+          {
+            "id": 37010,
+            "slug": "platinum-compound-pump-intake-screen"
+          },
+          {
+            "id": 37011,
+            "slug": "platinum-compound-pump-large-nut"
+          },
+          {
+            "id": 37015,
+            "slug": "platinum-compound-pump-nylon-insert-lock-nut"
+          },
+          {
+            "id": 37013,
+            "slug": "platinum-compound-pump-quick-release-cylinder-clamp"
+          },
+          {
+            "id": 37017,
+            "slug": "platinum-compound-pump-screen-wing-nut"
+          },
+          {
+            "id": 37018,
+            "slug": "platinum-compound-pump-u-cup-seal"
+          },
+          {
+            "id": 37019,
+            "slug": "platinum-compound-pump-valve-disc"
+          },
+          {
+            "id": 37290,
+            "slug": "portable-hot-wire-foam-cutter"
+          },
+          {
+            "id": 37209,
+            "slug": "power-assist-hook"
+          },
+          {
+            "id": 37210,
+            "slug": "push-rod-assembly"
+          },
+          {
+            "id": 37291,
+            "slug": "round-lip-u-cup"
+          },
+          {
+            "id": 36764,
+            "slug": "rubber-gasket-retainer"
+          },
+          {
+            "id": 37212,
+            "slug": "screw-5-40-x-3-4-rd-head-sst"
+          },
+          {
+            "id": 37213,
+            "slug": "screw-6-32-x-5-16-rd"
+          },
+          {
+            "id": 37214,
+            "slug": "screw-6-32-x-5-8-fl"
+          },
+          {
+            "id": 37215,
+            "slug": "screw-self-tap-8-x5-16"
+          },
+          {
+            "id": 37216,
+            "slug": "seal-block"
+          },
+          {
+            "id": 37217,
+            "slug": "shaft-drive-assembly-includes-sprocket"
+          },
+          {
+            "id": 37218,
+            "slug": "shim-side-plate"
+          },
+          {
+            "id": 37293,
+            "slug": "short-connector"
+          },
+          {
+            "id": 37219,
+            "slug": "short-creaser-assembly"
+          },
+          {
+            "id": 37220,
+            "slug": "shoulder-screw"
+          },
+          {
+            "id": 37221,
+            "slug": "shoulder-screw-2"
+          },
+          {
+            "id": 37222,
+            "slug": "side-plate-2"
+          },
+          {
+            "id": 37223,
+            "slug": "side-plate-3"
+          }
+        ],
+        [
+          {
+            "id": 37224,
+            "slug": "side-plate-stainless-steel"
+          },
+          {
+            "id": 37294,
+            "slug": "skid-for-ns03tt"
+          },
+          {
+            "id": 37225,
+            "slug": "spacer-bar"
+          },
+          {
+            "id": 37226,
+            "slug": "spacer-rod"
+          },
+          {
+            "id": 37295,
+            "slug": "special-washer"
+          },
+          {
+            "id": 37227,
+            "slug": "spring"
+          },
+          {
+            "id": 37228,
+            "slug": "spring-anchor"
+          },
+          {
+            "id": 37229,
+            "slug": "spring-nail-spotter"
+          },
+          {
+            "id": 37231,
+            "slug": "sprocket-driver"
+          },
+          {
+            "id": 37232,
+            "slug": "stainless-steel-cone"
+          },
+          {
+            "id": 37233,
+            "slug": "stopnut-3-48-hex-nyloc-sst"
+          },
+          {
+            "id": 37297,
+            "slug": "tape-guide-assembly"
+          },
+          {
+            "id": 37234,
+            "slug": "tape-runner-assembly"
+          },
+          {
+            "id": 37235,
+            "slug": "tape-runner-assembly-2"
+          },
+          {
+            "id": 37238,
+            "slug": "taper-cable-repair-tool"
+          },
+          {
+            "id": 37208,
+            "slug": "plunger-stop-locking-strap"
+          },
+          {
+            "id": 37298,
+            "slug": "threaded-gas-spring"
+          },
+          {
+            "id": 37301,
+            "slug": "tool-caddy"
+          },
+          {
+            "id": 36794,
+            "slug": "top-blade"
+          },
+          {
+            "id": 36804,
+            "slug": "top-retainer-corner-clip"
+          },
+          {
+            "id": 37302,
+            "slug": "tube-cap"
+          },
+          {
+            "id": 37303,
+            "slug": "tube-only-for-mudrunner"
+          },
+          {
+            "id": 37305,
+            "slug": "tube-protector"
+          },
+          {
+            "id": 37300,
+            "slug": "valve-seal"
+          },
+          {
+            "id": 37306,
+            "slug": "valve-spring"
+          }
+        ],
+        [
+          {
+            "id": 36805,
+            "slug": "wafer-bushing"
+          },
+          {
+            "id": 37307,
+            "slug": "washer-188id-x"
+          },
+          {
+            "id": 37308,
+            "slug": "washer-3-8-od-3-16-idsst"
+          },
+          {
+            "id": 37309,
+            "slug": "wheel-angle-roller-roller"
+          },
+          {
+            "id": 37310,
+            "slug": "wheel-bushing"
+          },
+          {
+            "id": 37311,
+            "slug": "wheel-enclosure"
+          },
+          {
+            "id": 37299,
+            "slug": "wheel-keeper-wire-form"
+          },
+          {
+            "id": 36424,
+            "slug": "4-40-x-3-8-fillister-slot"
+          },
+          {
+            "id": 36445,
+            "slug": "6-32-x-3-8-hex-bolt"
+          },
+          {
+            "id": 36432,
+            "slug": "6-32-hex-nut"
+          },
+          {
+            "id": 36434,
+            "slug": "6-32-nyloc-nut"
+          },
+          {
+            "id": 36442,
+            "slug": "6-32-x-3-16-fillister-slot"
+          },
+          {
+            "id": 36437,
+            "slug": "6-32-x-1-4-binder-slot"
+          },
+          {
+            "id": 36443,
+            "slug": "6-32-x-3-8-binder-slot"
+          },
+          {
+            "id": 36446,
+            "slug": "6-32-x-5-8-hex-bolt"
+          },
+          {
+            "id": 36458,
+            "slug": "8-32-x-1-4-half-dog-set-screw"
+          },
+          {
+            "id": 36373,
+            "slug": "10-flat-washer"
+          },
+          {
+            "id": 36403,
+            "slug": "10-24-nyloc-nut"
+          },
+          {
+            "id": 36404,
+            "slug": "10-24-wing-nut"
+          },
+          {
+            "id": 36408,
+            "slug": "10-24-x-7-8-hex-bolt"
+          },
+          {
+            "id": 36372,
+            "slug": "10-belleville-washer"
+          },
+          {
+            "id": 36788,
+            "slug": "door-washer"
+          },
+          {
+            "id": 36786,
+            "slug": "aluminum-backing-washer"
+          },
+          {
+            "id": 36465,
+            "slug": "axle"
+          },
+          {
+            "id": 36464,
+            "slug": "axle-bushing"
+          }
+        ],
+        [
+          {
+            "id": 36472,
+            "slug": "bar-retainer-clip"
+          },
+          {
+            "id": 36475,
+            "slug": "flat-finishing-box-blade"
+          },
+          {
+            "id": 36455,
+            "slug": "adjuster-spring"
+          },
+          {
+            "id": 36620,
+            "slug": "door-spring-nut"
+          },
+          {
+            "id": 36617,
+            "slug": "door-spring"
+          },
+          {
+            "id": 36622,
+            "slug": "new-thumb-release-door-stop"
+          },
+          {
+            "id": 36796,
+            "slug": "thumb-release-clip-screw"
+          },
+          {
+            "id": 36498,
+            "slug": "box-wheel-hub"
+          },
+          {
+            "id": 36769,
+            "slug": "flat-box-wheel-o-ring"
+          },
+          {
+            "id": 36723,
+            "slug": "bushing"
+          },
+          {
+            "id": 36680,
+            "slug": "axle-wheel-screw"
+          },
+          {
+            "id": 36707,
+            "slug": "mud-seal-strip-10"
+          },
+          {
+            "id": 36718,
+            "slug": "nylatron-bushing"
+          },
+          {
+            "id": 36692,
+            "slug": "nylatron-insert-bushing"
+          },
+          {
+            "id": 36787,
+            "slug": "ss-side-plate-left"
+          },
+          {
+            "id": 36780,
+            "slug": "side-plate-hub"
+          },
+          {
+            "id": 36596,
+            "slug": "crimping-arm-bushing-left"
+          },
+          {
+            "id": 36603,
+            "slug": "dog-base-bracket"
+          },
+          {
+            "id": 36795,
+            "slug": "adjustable-brake"
+          },
+          {
+            "id": 36751,
+            "slug": "adjustable-brake-ratchet-rod"
+          },
+          {
+            "id": 36508,
+            "slug": "brake-dog"
+          },
+          {
+            "id": 36728,
+            "slug": "paper-feed-guide"
+          },
+          {
+            "id": 36681,
+            "slug": "hinge-block"
+          },
+          {
+            "id": 36767,
+            "slug": "roller-bushing"
+          },
+          {
+            "id": 36523,
+            "slug": "chain-tension-guide-bracket"
+          }
+        ],
+        [
+          {
+            "id": 36520,
+            "slug": "cap-reinforcing-tab"
+          },
+          {
+            "id": 36760,
+            "slug": "return-spring-tube"
+          },
+          {
+            "id": 36759,
+            "slug": "return-spring-ring"
+          },
+          {
+            "id": 36602,
+            "slug": "pyramid-blade"
+          },
+          {
+            "id": 36703,
+            "slug": "micro-chain"
+          },
+          {
+            "id": 36590,
+            "slug": "connecting-rod"
+          },
+          {
+            "id": 36597,
+            "slug": "creaser-wheel"
+          },
+          {
+            "id": 36598,
+            "slug": "crimping-wheel-bushing"
+          },
+          {
+            "id": 36797,
+            "slug": "toe-kicker"
+          },
+          {
+            "id": 36758,
+            "slug": "return-spring-3"
+          },
+          {
+            "id": 36521,
+            "slug": "carriage-guide-rod"
+          },
+          {
+            "id": 36522,
+            "slug": "carriage-guide-rod-stop"
+          },
+          {
+            "id": 36792,
+            "slug": "tape-advance-carriage"
+          },
+          {
+            "id": 36658,
+            "slug": "guide-rod-bushing"
+          },
+          {
+            "id": 36715,
+            "slug": "needle-holding-shaft"
+          },
+          {
+            "id": 36713,
+            "slug": "needle"
+          },
+          {
+            "id": 36716,
+            "slug": "needle-return-shaft"
+          },
+          {
+            "id": 36717,
+            "slug": "needle-return-spring"
+          },
+          {
+            "id": 36750,
+            "slug": "ratchet-gear"
+          },
+          {
+            "id": 36689,
+            "slug": "hub"
+          },
+          {
+            "id": 36624,
+            "slug": "drive-shaft"
+          },
+          {
+            "id": 36515,
+            "slug": "cable"
+          },
+          {
+            "id": 36516,
+            "slug": "stainless-steel-cable-drum"
+          },
+          {
+            "id": 36722,
+            "slug": "nylatron-washer"
+          },
+          {
+            "id": 36623,
+            "slug": "drive-chain"
+          }
+        ],
+        [
+          {
+            "id": 36688,
+            "slug": "hollow-shaft"
+          },
+          {
+            "id": 36701,
+            "slug": "manual-drive-grip"
+          },
+          {
+            "id": 36528,
+            "slug": "clutch-return-spring"
+          },
+          {
+            "id": 36525,
+            "slug": "clutch-lever"
+          },
+          {
+            "id": 36524,
+            "slug": "clutch-dog"
+          },
+          {
+            "id": 36527,
+            "slug": "clutch-release-shaft"
+          },
+          {
+            "id": 36599,
+            "slug": "toe-kicker-cable"
+          },
+          {
+            "id": 36628,
+            "slug": "engraved-cover-plate-cap"
+          },
+          {
+            "id": 36526,
+            "slug": "clutch-release-rod"
+          },
+          {
+            "id": 36499,
+            "slug": "bracket-brace"
+          },
+          {
+            "id": 36772,
+            "slug": "cap-seal"
+          },
+          {
+            "id": 36755,
+            "slug": "release-rod-sleeve"
+          },
+          {
+            "id": 36762,
+            "slug": "rod-sleeve-housing"
+          },
+          {
+            "id": 36752,
+            "slug": "release-clip"
+          },
+          {
+            "id": 36798,
+            "slug": "toe-kicker-cable-retainer-clip"
+          },
+          {
+            "id": 36708,
+            "slug": "mud-shut-off-gasket"
+          },
+          {
+            "id": 36710,
+            "slug": "mud-supply-valve-body"
+          },
+          {
+            "id": 36709,
+            "slug": "mud-supply-seal"
+          },
+          {
+            "id": 36757,
+            "slug": "return-spring-2"
+          },
+          {
+            "id": 36412,
+            "slug": "2-56-x-3-16-binder-slot"
+          },
+          {
+            "id": 36381,
+            "slug": "1-16-x-1-4-split-pin-ss"
+          },
+          {
+            "id": 36382,
+            "slug": "1-16-x-3-4-cotter-pin"
+          },
+          {
+            "id": 36414,
+            "slug": "4-40-hex-nut"
+          },
+          {
+            "id": 36415,
+            "slug": "4-40-nyloc-nut"
+          },
+          {
+            "id": 36419,
+            "slug": "4-40-x-1-8-binder-slot"
+          }
+        ],
+        [
+          {
+            "id": 36420,
+            "slug": "4-40-x-3-16-binder-slot"
+          },
+          {
+            "id": 36421,
+            "slug": "4-40-x-3-16-truss-slot"
+          },
+          {
+            "id": 36417,
+            "slug": "4-40-x-1-4-binder-slot"
+          },
+          {
+            "id": 36418,
+            "slug": "4-40-x-1-4-flat-slot"
+          },
+          {
+            "id": 36425,
+            "slug": "4-40-x-5-16-binder-slot"
+          },
+          {
+            "id": 36416,
+            "slug": "4-40-x-1-2-fillister-slot"
+          },
+          {
+            "id": 36422,
+            "slug": "4-40-x-3-4-hex-bolt"
+          },
+          {
+            "id": 36402,
+            "slug": "1-8-x-3-8-split-pin"
+          },
+          {
+            "id": 36375,
+            "slug": "6-flat-washer"
+          },
+          {
+            "id": 36376,
+            "slug": "6-lock-washer"
+          },
+          {
+            "id": 36377,
+            "slug": "6-star-washer"
+          },
+          {
+            "id": 36433,
+            "slug": "6-32-nyloc-jam-nut"
+          },
+          {
+            "id": 36444,
+            "slug": "6-32-x-3-8-flat-slot"
+          },
+          {
+            "id": 36436,
+            "slug": "6-32-x-1-2-pan-slot"
+          },
+          {
+            "id": 36435,
+            "slug": "6-32-x-1-2-fillister-slot"
+          },
+          {
+            "id": 36378,
+            "slug": "8-flat-washer"
+          },
+          {
+            "id": 36447,
+            "slug": "8-32-nyloc-nut"
+          },
+          {
+            "id": 36450,
+            "slug": "8-32-x-1-4-fillister-slot"
+          },
+          {
+            "id": 36457,
+            "slug": "8-32-x-5-8-truss-slot"
+          },
+          {
+            "id": 36452,
+            "slug": "8-32-x-3-4-truss-slot"
+          },
+          {
+            "id": 36448,
+            "slug": "8-32-x-1-1-2-pan-slot"
+          },
+          {
+            "id": 36665,
+            "slug": "head-casting-for-angle-heads"
+          },
+          {
+            "id": 36785,
+            "slug": "spring-housing"
+          },
+          {
+            "id": 36756,
+            "slug": "return-spring"
+          },
+          {
+            "id": 36777,
+            "slug": "side-blade"
+          }
+        ],
+        [
+          {
+            "id": 36647,
+            "slug": "frame-retainer-clip"
+          },
+          {
+            "id": 36652,
+            "slug": "ball-holder-release-clip"
+          },
+          {
+            "id": 36783,
+            "slug": "socket-wear-adaptor"
+          },
+          {
+            "id": 36438,
+            "slug": "6-32-x-1-4-flat-slot"
+          },
+          {
+            "id": 36440,
+            "slug": "6-32-x-1-8-set-screw-ss"
+          },
+          {
+            "id": 36439,
+            "slug": "6-32-x-1-8-binder-slot"
+          },
+          {
+            "id": 36459,
+            "slug": "8-32-x-3-16-set-screw"
+          },
+          {
+            "id": 36451,
+            "slug": "8-32-x-3-16-pan-slot"
+          },
+          {
+            "id": 36453,
+            "slug": "8-32-x-3-8-pan-slot"
+          },
+          {
+            "id": 36374,
+            "slug": "10-x-3-4-fender-washer"
+          },
+          {
+            "id": 36405,
+            "slug": "10-24-x-1-hex-bolt"
+          },
+          {
+            "id": 36407,
+            "slug": "10-24-x-3-8-socket-head"
+          },
+          {
+            "id": 36388,
+            "slug": "1-4-x-1-2-flat-washer"
+          },
+          {
+            "id": 36634,
+            "slug": "1-4-20-nyloc-jam-nut"
+          },
+          {
+            "id": 36395,
+            "slug": "1-4-20-x-3-8-socket-head"
+          },
+          {
+            "id": 36396,
+            "slug": "1-4-20-x-5-8-socket-head"
+          },
+          {
+            "id": 36394,
+            "slug": "1-4-20-x-2-hex-bolt"
+          },
+          {
+            "id": 36393,
+            "slug": "1-4-20-x-2-1-4-hex-bolt"
+          },
+          {
+            "id": 36426,
+            "slug": "5-16-flat-washer"
+          },
+          {
+            "id": 36428,
+            "slug": "5-16-18-x-3-4-hex-bolt"
+          },
+          {
+            "id": 36429,
+            "slug": "5-16-18-x-1-1-4-hex-bolt"
+          },
+          {
+            "id": 36427,
+            "slug": "5-16-24-jam-nut"
+          },
+          {
+            "id": 36383,
+            "slug": "1-2-x-7-8-flat-washer"
+          },
+          {
+            "id": 36392,
+            "slug": "1-4-20-x-1-4-soc-head-setscrew"
+          },
+          {
+            "id": 36747,
+            "slug": "pump-cylinder"
+          }
+        ],
+        [
+          {
+            "id": 36530,
+            "slug": "collar-o-ring-large"
+          },
+          {
+            "id": 36724,
+            "slug": "o-ring-enclosure"
+          },
+          {
+            "id": 36695,
+            "slug": "pump-latch-keeper"
+          },
+          {
+            "id": 36694,
+            "slug": "latch-clamp-assembly"
+          },
+          {
+            "id": 36671,
+            "slug": "handle-pin"
+          },
+          {
+            "id": 36646,
+            "slug": "foot-valve"
+          },
+          {
+            "id": 36748,
+            "slug": "pump-flapper-valve"
+          },
+          {
+            "id": 36673,
+            "slug": "head-bushing"
+          },
+          {
+            "id": 36667,
+            "slug": "handle-link"
+          },
+          {
+            "id": 36749,
+            "slug": "pump-handle"
+          },
+          {
+            "id": 36696,
+            "slug": "leg"
+          },
+          {
+            "id": 36744,
+            "slug": "piston-shaft"
+          },
+          {
+            "id": 36741,
+            "slug": "piston-cup"
+          },
+          {
+            "id": 36364,
+            "slug": "mud-pump-seal-u-cup"
+          },
+          {
+            "id": 36726,
+            "slug": "o-ring-2"
+          },
+          {
+            "id": 36706,
+            "slug": "mud-pump-screen"
+          },
+          {
+            "id": 36640,
+            "slug": "filler-studs"
+          },
+          {
+            "id": 36639,
+            "slug": "filler-nut"
+          },
+          {
+            "id": 36471,
+            "slug": "backing-washer-locator"
+          },
+          {
+            "id": 36638,
+            "slug": "filler-gasket"
+          },
+          {
+            "id": 36719,
+            "slug": "steel-bushing"
+          },
+          {
+            "id": 36781,
+            "slug": "sleeve"
+          },
+          {
+            "id": 36423,
+            "slug": "4-40-x-3-8-flat-slot"
+          },
+          {
+            "id": 36379,
+            "slug": "8-star-washer-external-tooth-stainless"
+          },
+          {
+            "id": 36605,
+            "slug": "hinged-nailspotter-door"
+          }
+        ],
+        [
+          {
+            "id": 36485,
+            "slug": "hinged-nailspotter-blade"
+          },
+          {
+            "id": 36486,
+            "slug": "blade-holder"
+          },
+          {
+            "id": 36661,
+            "slug": "handle-clamp"
+          },
+          {
+            "id": 36763,
+            "slug": "handle-roll-pin"
+          },
+          {
+            "id": 36765,
+            "slug": "roll-pin-bushing"
+          },
+          {
+            "id": 36668,
+            "slug": "sub-assembled-handle-link"
+          },
+          {
+            "id": 36607,
+            "slug": "door-gasket-for-hinged-nailspotters"
+          },
+          {
+            "id": 36712,
+            "slug": "nail-spotter-handle-tightness-screw"
+          },
+          {
+            "id": 36745,
+            "slug": "pivot"
+          },
+          {
+            "id": 36812,
+            "slug": "wedge"
+          },
+          {
+            "id": 36441,
+            "slug": "6-32-x-3-16-binder-slot"
+          },
+          {
+            "id": 36431,
+            "slug": "5-32-x-7-8-roll-pin"
+          },
+          {
+            "id": 36413,
+            "slug": "3-16-x-1-spring-pin-ss"
+          },
+          {
+            "id": 36456,
+            "slug": "8-32-x-5-16-ss-socket-head"
+          },
+          {
+            "id": 36387,
+            "slug": "1-8-ss-e-clip"
+          },
+          {
+            "id": 36400,
+            "slug": "1-4-ss-e-clip"
+          },
+          {
+            "id": 36411,
+            "slug": "10-32-x-1-4-ss-set-screw"
+          },
+          {
+            "id": 36629,
+            "slug": "extension-housing"
+          },
+          {
+            "id": 36672,
+            "slug": "handle-tube"
+          },
+          {
+            "id": 36630,
+            "slug": "extension-release-trigger"
+          },
+          {
+            "id": 36753,
+            "slug": "release-clip-pin"
+          },
+          {
+            "id": 36754,
+            "slug": "pin-bushing"
+          },
+          {
+            "id": 36761,
+            "slug": "release-trigger-spring"
+          },
+          {
+            "id": 36663,
+            "slug": "grip-no-ends"
+          },
+          {
+            "id": 36669,
+            "slug": "matrix-handle-mounting-plate-anodized-black"
+          }
+        ],
+        [
+          {
+            "id": 36702,
+            "slug": "matrix-handle-head"
+          },
+          {
+            "id": 36699,
+            "slug": "matrix-lower-mounting-bracket"
+          },
+          {
+            "id": 36704,
+            "slug": "matrix-mounting-bracket-stem"
+          },
+          {
+            "id": 36664,
+            "slug": "matrix-handle-grip-anodized-black"
+          },
+          {
+            "id": 36589,
+            "slug": "matrix-connecting-link-pin"
+          },
+          {
+            "id": 36687,
+            "slug": "matrix-hinge-pin"
+          },
+          {
+            "id": 36588,
+            "slug": "matrix-connecting-link-fork"
+          },
+          {
+            "id": 36511,
+            "slug": "matrix-brake-rod-bushing"
+          },
+          {
+            "id": 36501,
+            "slug": "brake-activation-rod"
+          },
+          {
+            "id": 36727,
+            "slug": "octagon"
+          },
+          {
+            "id": 36666,
+            "slug": "matrix-handle-grip-bushing"
+          },
+          {
+            "id": 36736,
+            "slug": "matrix-pinch-brake-spring"
+          },
+          {
+            "id": 36693,
+            "slug": "matrix-large-nyliner-bushing"
+          },
+          {
+            "id": 36730,
+            "slug": "matrix-pinch-brake-activator"
+          },
+          {
+            "id": 36591,
+            "slug": "matrix-connecting-rod-housing"
+          },
+          {
+            "id": 36729,
+            "slug": "matrix-pinch-brake"
+          },
+          {
+            "id": 36732,
+            "slug": "matrix-pinch-brake-housing"
+          },
+          {
+            "id": 36733,
+            "slug": "pinch-brake-sleeve-housing"
+          },
+          {
+            "id": 36782,
+            "slug": "matrix-small-nyliner-bushing"
+          },
+          {
+            "id": 36653,
+            "slug": "matrix-grip-adjuster-housing"
+          },
+          {
+            "id": 36655,
+            "slug": "matrix-grip-adjustment-pin"
+          },
+          {
+            "id": 36654,
+            "slug": "matrix-grip-adjusting-fastener"
+          },
+          {
+            "id": 36731,
+            "slug": "matrix-pinch-brake-stem"
+          },
+          {
+            "id": 36735,
+            "slug": "matrix-pinch-brake-bushing"
+          },
+          {
+            "id": 36774,
+            "slug": "side-plate"
+          }
+        ],
+        [
+          {
+            "id": 36595,
+            "slug": "corner-flusher-box-door"
+          },
+          {
+            "id": 36586,
+            "slug": "cone-ball"
+          },
+          {
+            "id": 36711,
+            "slug": "mud-supply-valve-unit"
+          },
+          {
+            "id": 36606,
+            "slug": "door-gasket"
+          },
+          {
+            "id": 36497,
+            "slug": "box-mount"
+          },
+          {
+            "id": 36430,
+            "slug": "5-16-18-x-3-4-thumb-screw"
+          },
+          {
+            "id": 36621,
+            "slug": "door-stop"
+          },
+          {
+            "id": 36616,
+            "slug": "door-hinge"
+          },
+          {
+            "id": 36684,
+            "slug": "hinge-bushing-plastic-washer"
+          },
+          {
+            "id": 36477,
+            "slug": "bearing-sleeve-2"
+          },
+          {
+            "id": 36454,
+            "slug": "8-32-x-3-8-socket-head"
+          },
+          {
+            "id": 36449,
+            "slug": "8-32-x-1-2-socket-head"
+          },
+          {
+            "id": 36385,
+            "slug": "1-4-20-x-1-2-hex-bolt"
+          },
+          {
+            "id": 36473,
+            "slug": "taper-body"
+          },
+          {
+            "id": 36593,
+            "slug": "connection-strap"
+          },
+          {
+            "id": 36594,
+            "slug": "crimper-lever"
+          },
+          {
+            "id": 36739,
+            "slug": "piston-body"
+          },
+          {
+            "id": 36384,
+            "slug": "1-4-20-castle-nut"
+          },
+          {
+            "id": 36740,
+            "slug": "taper-piston-cup"
+          },
+          {
+            "id": 36592,
+            "slug": "slotted-bolt"
+          },
+          {
+            "id": 36657,
+            "slug": "guard-ring"
+          },
+          {
+            "id": 36789,
+            "slug": "band-adaptor"
+          },
+          {
+            "id": 36784,
+            "slug": "spool-retaining-spring"
+          },
+          {
+            "id": 36793,
+            "slug": "tape-spool"
+          },
+          {
+            "id": 36725,
+            "slug": "o-ring"
+          }
+        ],
+        [
+          {
+            "id": 36660,
+            "slug": "hand-grip-guard-ring"
+          },
+          {
+            "id": 36768,
+            "slug": "rollers"
+          },
+          {
+            "id": 36474,
+            "slug": "bearing"
+          },
+          {
+            "id": 36659,
+            "slug": "hand-grip-body"
+          },
+          {
+            "id": 36632,
+            "slug": "extension-shaft-bracket"
+          },
+          {
+            "id": 36631,
+            "slug": "extension-shaft"
+          },
+          {
+            "id": 36587,
+            "slug": "connecting-link"
+          },
+          {
+            "id": 36401,
+            "slug": "1-8-x-3-8-aluminum-backup-wash"
+          },
+          {
+            "id": 36390,
+            "slug": "1-4-20-hex-nut"
+          },
+          {
+            "id": 36386,
+            "slug": "1-4-20-x-1-2-flathead-socket"
+          },
+          {
+            "id": 36397,
+            "slug": "1-4-20-x-7-8-flat-socket"
+          },
+          {
+            "id": 36705,
+            "slug": "handle-mounting-base-anodized-black"
+          },
+          {
+            "id": 36790,
+            "slug": "strap-connecting-pin-old-style"
+          },
+          {
+            "id": 36746,
+            "slug": "180-grip-head-anodize-black"
+          },
+          {
+            "id": 36476,
+            "slug": "bearing-sleeve"
+          },
+          {
+            "id": 36517,
+            "slug": "cam"
+          },
+          {
+            "id": 36700,
+            "slug": "bh-mounting-bracket-assy"
+          },
+          {
+            "id": 36698,
+            "slug": "lower-brake-lever"
+          },
+          {
+            "id": 36808,
+            "slug": "upper-mounting-bracket"
+          },
+          {
+            "id": 36686,
+            "slug": "hinge-pin"
+          },
+          {
+            "id": 36518,
+            "slug": "cam-follower"
+          },
+          {
+            "id": 36495,
+            "slug": "brake-connecting-strap"
+          },
+          {
+            "id": 36380,
+            "slug": "1-16-x-1-2-cotter-pin"
+          },
+          {
+            "id": 36409,
+            "slug": "10-24-x-7-8-pan-slot"
+          },
+          {
+            "id": 36398,
+            "slug": "1-4-28-x-1-4-set-screw"
+          }
+        ],
+        [
+          {
+            "id": 36636,
+            "slug": "1-4-28-x-1-2-socket-head"
+          },
+          {
+            "id": 36406,
+            "slug": "10-24-x-1-4-set-screw"
+          },
+          {
+            "id": 36633,
+            "slug": "8-32-x-5-16-binder-slot"
+          },
+          {
+            "id": 36637,
+            "slug": "10-32-x-3-8-flat-socket-head"
+          },
+          {
+            "id": 36410,
+            "slug": "10-32-x-1-2-flat-socket-head"
+          },
+          {
+            "id": 36399,
+            "slug": "1-4-28-x-3-8-socket-set-screw"
+          },
+          {
+            "id": 36809,
+            "slug": "upper-mounting-bracket-2"
+          },
+          {
+            "id": 36500,
+            "slug": "brake"
+          },
+          {
+            "id": 36529,
+            "slug": "coiled-hydraulic-line"
+          },
+          {
+            "id": 36803,
+            "slug": "top-cap"
+          },
+          {
+            "id": 36493,
+            "slug": "bottom-cap"
+          },
+          {
+            "id": 36512,
+            "slug": "head-spring"
+          },
+          {
+            "id": 36509,
+            "slug": "brake-cam"
+          },
+          {
+            "id": 36510,
+            "slug": "brake-piston"
+          },
+          {
+            "id": 36656,
+            "slug": "hand-protector"
+          },
+          {
+            "id": 36742,
+            "slug": "piston-housing"
+          },
+          {
+            "id": 36492,
+            "slug": "bleeder-screw"
+          },
+          {
+            "id": 36697,
+            "slug": "line-pincher"
+          },
+          {
+            "id": 36519,
+            "slug": "cap"
+          },
+          {
+            "id": 36743,
+            "slug": "piston-o-ring"
+          },
+          {
+            "id": 36679,
+            "slug": "head-casting"
+          },
+          {
+            "id": 36766,
+            "slug": "roller"
+          },
+          {
+            "id": 36478,
+            "slug": "bearing-sleeve-3"
+          },
+          {
+            "id": 36601,
+            "slug": "cut-washer"
+          },
+          {
+            "id": 36670,
+            "slug": "handle-mounting-swivel"
+          }
+        ],
+        [
+          {
+            "id": 36662,
+            "slug": "handle-connecting-link"
+          },
+          {
+            "id": 36791,
+            "slug": "hinge-pin-2"
+          },
+          {
+            "id": 36389,
+            "slug": "1-4-x-3-4-split-pin"
+          },
+          {
+            "id": 36391,
+            "slug": "1-4-20-x-1-1-2-hex-bolt"
+          }
+        ]
+      ],
+      "error": null
+    }
+  ],
+  "baselineProductCount": 665,
+  "projectedProductCount": 669,
+  "baselineMissing": [],
+  "entryViaTaxonomyCount": 669,
+  "errors": []
+}

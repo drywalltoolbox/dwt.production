@@ -25,10 +25,12 @@ if (
 		require_once __DIR__ . '/Application/RegisterStorefrontProductRoute.php';
 	} elseif (
 		preg_match( '~^/(?:staging/)?parts(?:/|$)~D', $_dtb_request_path )
+		|| preg_match( '~^/(?:staging/)?category/[^/]+/?$~D', $_dtb_request_path )
+		|| preg_match( '~^/(?:staging/)?products/brands/[^/]+/?$~D', $_dtb_request_path )
 		|| preg_match( '~^/(?:staging/)?sitemap\.xml$~D', $_dtb_request_path )
 		|| preg_match( '~^/(?:staging/)?sitemaps/parts-brands-[0-9]+\.xml$~D', $_dtb_request_path )
 	) {
-		// Public parts routes and their sitemap need catalog query classes without
+		// Public taxonomy routes and sitemaps need catalog query classes without
 		// loading the full catalog platform on every ordinary storefront request.
 		$_dtb_cp = __DIR__;
 		require_once $_dtb_cp . '/Domain/ProductMeta.php';

@@ -190,30 +190,34 @@ function PackageCard({ pkg, index, packageCount, resumeState }) {
       transition={reduceMotion ? reducedTransition : dtbTransition.fast}
       whileHover={reduceMotion ? undefined : { y: -2 }}
     >
-      {featured && (
-        <div className="repair-package-card__recommended">
-          Recommended
-        </div>
-      )}
-
-      <div className="repair-package-card__header">
-        <div>
-          <p className="repair-package-card__eyebrow">{familyLabel}</p>
-          <h3>{pkg.name}</h3>
+      <div className="repair-package-card__identity">
+        {featured && <span className="repair-package-card__recommended">Recommended</span>}
+        <div className="repair-package-card__header">
+          <div>
+            <p className="repair-package-card__eyebrow">{familyLabel}</p>
+            <h3>{pkg.name}</h3>
+          </div>
         </div>
       </div>
 
-      <div className="repair-package-card__price">
-        <span className="repair-package-card__price-label">{price.label}</span>
-        <AnimatedPrice price={price.value} />
+      <div className="repair-package-card__price-block">
+        <div className="repair-package-card__price">
+          <span className="repair-package-card__price-label">{price.label}</span>
+          <AnimatedPrice price={price.value} />
+        </div>
+        <p className="repair-package-card__price-note">{price.note}</p>
       </div>
-      <p className="repair-package-card__price-note">
-        {price.note}
-      </p>
 
       <p className="repair-package-card__summary">
         Best for {pkg.recommendedFor.join(', ')}.
       </p>
+
+      {pkg.commonSymptoms?.length > 0 && (
+        <div className="repair-package-card__symptoms">
+          <span className="repair-package-card__detail-label">Common reasons</span>
+          <p>{pkg.commonSymptoms.join(' · ')}</p>
+        </div>
+      )}
 
       <ul className="repair-package-card__features" aria-label={`${pkg.name} includes`}>
         {pkg.includes.slice(0, 5).map((item) => (
@@ -229,6 +233,12 @@ function PackageCard({ pkg, index, packageCount, resumeState }) {
           <span>Approval before work</span>
         </div>
       )}
+
+      <div className="repair-package-card__service-details" aria-label={`${pkg.name} service details`}>
+        {pkg.estimatedTurnaroundDays?.standard && <span><b>Typical bench time</b>{pkg.estimatedTurnaroundDays.standard} business days</span>}
+        {pkg.warrantyDays > 0 && <span><b>Service warranty</b>{pkg.warrantyDays} days</span>}
+        {pkg.requiresApproval && <span><b>Work authorization</b>Quote and approval first</span>}
+      </div>
 
       <Link
         to={startUrl}
@@ -286,7 +296,7 @@ export default function RepairPackages() {
           eyebrow="Repair Services"
           title="Repair Packages"
           highlight="Choose By Tool Category."
-          description="Compare common rebuilds, tune-ups, diagnostic quotes, and service paths before starting your repair intake."
+          description="Choose a service for your tool, compare what is included, and start a repair request with the package already selected. Final scope is confirmed after inspection."
           align="left"
         />
       </section>
@@ -306,8 +316,9 @@ export default function RepairPackages() {
         <div className="repair-packages-shell">
           <div className="repair-packages-panel-heading">
             <div>
-              <p>{formatPackageCount(activeGroup.packages.length)}</p>
+              <p>Service menu · {formatPackageCount(activeGroup.packages.length)}</p>
               <h2>{activeGroup.label}</h2>
+              <span className="repair-packages-panel-heading__note">Choose the service that best matches the tool’s condition. Symptoms help guide selection; inspection confirms the final scope.</span>
             </div>
             <Link
               to="/repairs/start"

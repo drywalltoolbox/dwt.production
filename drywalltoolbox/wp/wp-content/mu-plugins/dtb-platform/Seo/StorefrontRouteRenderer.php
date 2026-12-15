@@ -190,6 +190,13 @@ final class DTB_StorefrontRouteRenderer {
 		if ( str_starts_with( $path, '/staging/' ) ) {
 			return;
 		}
+		$legacy_product_filters = self::legacy_product_brand_category_query( $path, $_GET );
+		if ( null !== $legacy_product_filters ) {
+			$url = add_query_arg( array_map( 'rawurlencode', $legacy_product_filters ), home_url( '/products' ) );
+			nocache_headers();
+			wp_safe_redirect( $url, 301, 'Drywall Toolbox' );
+			exit;
+		}
 		if ( '/schematics' === $path || str_starts_with( $path, '/schematics/' ) ) {
 			$legacy_suffix = substr( $path, strlen( '/schematics' ) );
 			$target         = '' === $legacy_suffix ? '/parts' : '/parts/schematics' . $legacy_suffix;
@@ -358,6 +365,21 @@ final class DTB_StorefrontRouteRenderer {
 		}
 
 		self::send_response( $html, $method );
+	}
+
+	/** Map legacy brand/category paths to the equivalent Products filter view. */
+	private static function legacy_product_brand_category_query( string $path, array $query ): ?array {
+		if ( ! preg_match( '~^/products/brands/([a-z0-9_-]+)/categories/([a-z0-9_-]+)$~D', $path, $matches ) ) {
+			return null;
+		}
+		$filters = [ 'brand' => $matches[1], 'display_category' => $matches[2] ];
+		// Route segments own brand and display category on the legacy view.
+		foreach ( [ 'category', 'tool_family', 'product_kind', 'builder_slot', 'workflow_scope', 'search', 'page', 'per_page', 'sort' ] as $key ) {
+			if ( isset( $query[ $key ] ) && is_string( $query[ $key ] ) ) {
+				$filters[ $key ] = sanitize_text_field( wp_unslash( $query[ $key ] ) );
+			}
+		}
+		return $filters;
 	}
 
 	/**

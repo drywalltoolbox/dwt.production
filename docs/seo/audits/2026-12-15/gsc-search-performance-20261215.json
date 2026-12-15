@@ -1,0 +1,32 @@
+{
+  "periods": [
+    {
+      "rows": [
+        {
+          "clicks": 6,
+          "impressions": 219,
+          "ctr": 0.0273972602739726,
+          "position": 6.602739726027397
+        }
+      ],
+      "startDate": "2026-11-15",
+      "endDate": "2026-12-12"
+    },
+    {
+      "rows": [
+        {
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 8.333333333333332
+        }
+      ],
+      "startDate": "2026-10-18",
+      "endDate": "2026-11-14"
+    }
+  ],
+  "aggregationType": "byProperty",
+  "dataState": "final",
+  "property": "sc-domain:drywalltoolbox.com",
+  "type": "web"
+}

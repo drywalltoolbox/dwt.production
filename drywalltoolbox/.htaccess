@@ -296,6 +296,9 @@ ErrorDocument 511 /errors/511.html
   RewriteRule ^help/guides/([a-z0-9-]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^products/brands/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
+  # Legacy brand/category views redirect through the storefront route handler.
+  RewriteRule ^products/brands/([a-z0-9_-]+)/categories/([a-z0-9_-]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
+  # Retain the existing shell behavior for non-slug legacy paths.
   RewriteRule ^products/brands/([^/]+)/categories/([^/]+)/?$ index.html [QSA,L]
   RewriteRule ^category/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   # Legacy variation paths are redirect-only aliases to parent product query state.

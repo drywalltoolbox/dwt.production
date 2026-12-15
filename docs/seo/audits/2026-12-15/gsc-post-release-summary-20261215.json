@@ -1,0 +1,37 @@
+{
+  "baseline_urls": 777,
+  "inspected_urls": 777,
+  "successful_inspections": 777,
+  "shared_successful_urls": 777,
+  "baseline_not_yet_successfully_inspected": 0,
+  "coverage_states": {
+    "Crawled - currently not indexed": 1,
+    "Discovered - currently not indexed": 432,
+    "Submitted and indexed": 7,
+    "URL is unknown to Google": 337
+  },
+  "changed_states": [
+    {
+      "before": "Discovered - currently not indexed",
+      "after": "Submitted and indexed",
+      "count": 2
+    },
+    {
+      "before": "Discovered - currently not indexed",
+      "after": "URL is unknown to Google",
+      "count": 192
+    },
+    {
+      "before": "Excluded by ‘noindex’ tag",
+      "after": "Submitted and indexed",
+      "count": 1
+    },
+    {
+      "before": "URL is unknown to Google",
+      "after": "Discovered - currently not indexed",
+      "count": 177
+    }
+  ],
+  "google_canonical_mismatches": [],
+  "inspection_errors": []
+}
