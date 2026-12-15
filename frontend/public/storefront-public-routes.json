@@ -82,7 +82,7 @@
       "links": [
         { "label": "Open the Columbia catalogue", "href": "/catalogues/columbia" },
         { "label": "Open the TapeTech catalogue", "href": "/catalogues/tapetech" },
-        { "label": "Shop Columbia Tools", "href": "/products/brands/columbia-taping-tools" },
+        { "label": "Shop Columbia Tools", "href": "/products/brands/columbia-tools" },
         { "label": "Shop TapeTech", "href": "/products/brands/tapetech" }
       ]
     },

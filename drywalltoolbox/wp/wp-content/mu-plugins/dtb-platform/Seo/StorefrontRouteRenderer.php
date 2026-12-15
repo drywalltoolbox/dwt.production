@@ -340,7 +340,7 @@ final class DTB_StorefrontRouteRenderer {
 			self::unavailable();
 		}
 
-		$canonical = home_url( $path );
+		$canonical = home_url( '/catalogues' === $path ? '/catalogues/' : $path );
 		$title     = $route['title'] . ' | Drywall Toolbox';
 		if ( '/' === $path ) {
 			$title = $route['title'];
@@ -836,7 +836,8 @@ final class DTB_StorefrontRouteRenderer {
 		) );
 		usort( $root_groups, static fn( array $left, array $right ): int => (int) ( $left['sort'] ?? PHP_INT_MAX ) <=> (int) ( $right['sort'] ?? PHP_INT_MAX ) );
 
-		$links = [ '<li><a href="' . esc_url( home_url( '/products/brands/' . rawurlencode( $brand_slug ) . '/categories/all-products' ) ) . '">All Products</a></li>' ];
+		$all_products_url = add_query_arg( 'brand', $brand_slug, home_url( '/products' ) );
+		$links = [ '<li><a href="' . esc_url( $all_products_url ) . '">All Products</a></li>' ];
 		$hidden_visibility = get_term_by( 'slug', 'exclude-from-catalog', 'product_visibility' );
 		foreach ( $root_groups as $group ) {
 			$category_slug = sanitize_title( (string) ( $group['slug'] ?? '' ) );

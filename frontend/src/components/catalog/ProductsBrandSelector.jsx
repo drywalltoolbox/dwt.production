@@ -3,7 +3,7 @@ import InteriorPageHero from '../shared/InteriorPageHero.jsx';
 import { dedupeCatalogBrandEntries } from '../../utils/catalogFacets.js';
 import { resolveProductBrandLogo } from '../../utils/brandLogoAssets.js';
 import { resolveFeaturedBrandPresentation } from '../../utils/brandSelectorPresentation.js';
-import { brandToSlug } from '../../utils/catalogUrlState.js';
+import { productBrandRouteSlug } from '../../utils/catalogUrlState.js';
 import { BrandSelectorCard, SelectorGrid } from '../selectors/SelectorCards.jsx';
 import './products-selector.css';
 
@@ -51,7 +51,7 @@ export default function ProductsBrandSelector({ brands, showHero = true, include
             <BrandSelectorCard
               key={brand.slug || brand.key || label}
               name={label}
-              to={`/products/brands/${brand.slug || brandToSlug(label)}`}
+              to={`/products/brands/${productBrandRouteSlug(brand.slug || label)}`}
               logo={brand.logo}
               className={brand.selectorClassName}
               style={brand.selectorStyle}

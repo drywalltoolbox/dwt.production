@@ -45,10 +45,9 @@ final class DTB_SitemapUrlRepository {
 	public static function static_urls(): array {
 		$urls = [];
 		foreach ( array_keys( self::static_routes() ) as $path ) {
-			// /catalogues maps to a physical asset directory and the server redirects
-			// this no-slash request, so do not publish the redirecting URL in a sitemap.
+			// The catalogue hub shares its path with a physical asset directory.
 			if ( '/catalogues' === $path ) {
-				continue;
+				$path = '/catalogues/';
 			}
 			if ( preg_match( '~^/help/guides/([a-z0-9-]+)$~D', $path, $matches ) && self::guide_record_exists( $matches[1] ) ) {
 				continue;

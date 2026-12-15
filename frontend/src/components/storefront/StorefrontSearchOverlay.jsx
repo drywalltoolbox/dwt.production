@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { X } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useRef, useState, lazy, Suspense } from 'react';
-import { brandToSlug } from '../../utils/catalogUrlState.js';
+import { productBrandRouteSlug } from '../../utils/catalogUrlState.js';
 import { buildDisplayCategoryUrl, normalizeCatalogCategoryEntry } from '../../utils/catalogFacets.js';
 import ProductModal from '../product/ProductModal.jsx';
 
@@ -169,7 +169,7 @@ export default function StorefrontSearchOverlay({
                       <h3 className="storefront-search-overlay__section-title">Popular brands</h3>
                       <div className="storefront-search-overlay__chip-list">
                         {brands.map((brand) => (
-                          <Link key={brand} to={`/products/brands/${brandToSlug(brand)}`} onClick={closeSearch} className="storefront-search-overlay__chip">
+                          <Link key={brand} to={`/products/brands/${productBrandRouteSlug(brand)}`} onClick={closeSearch} className="storefront-search-overlay__chip">
                             {brand}
                           </Link>
                         ))}

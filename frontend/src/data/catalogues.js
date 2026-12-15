@@ -40,7 +40,7 @@ export const CATALOGUES = [
     pageCount: 28,
     orientation: 'landscape',
     pageAspectRatio: 1.2678571428571428,
-    shopLink: '/products/brands/columbia-taping-tools',
+    shopLink: '/products/brands/columbia-tools',
     shopLabel: 'Shop Columbia Tools',
     contents: [
       { label: 'Sets', page: 4 },

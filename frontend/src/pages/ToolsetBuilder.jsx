@@ -15,6 +15,7 @@ import {
   WandSparkles,
 } from 'lucide-react';
 import SEOHead from '../components/shared/SEOHead.jsx';
+import { productBrandRouteSlug } from '../utils/catalogUrlState.js';
 import Breadcrumb from '../components/shared/Breadcrumb.jsx';
 import ToolsetBuilderWorkspace from '../features/toolset-builder/ToolsetBuilderWorkspace.jsx';
 import {
@@ -202,7 +203,7 @@ function BuilderLanding({ onSelectWorkflow }) {
 
           <div className="dtb-toolset-brand-grid" aria-label="Compatible major brands">
             {TOOLSET_BUILDER_BRANDS.map((brand) => (
-              <Link key={brand.slug} to={`/products/brands/${brand.slug}`} aria-label={`Shop ${brand.name}`}>
+              <Link key={brand.slug} to={`/products/brands/${productBrandRouteSlug(brand.slug || brand.name)}`} aria-label={`Shop ${brand.name}`}>
                 {brand.logo ? (
                   <img src={brand.logo} alt={brand.name} width="150" height="46" loading="lazy" decoding="async" />
                 ) : (

@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router-dom';
+import { ChevronRight, Tag } from 'lucide-react';
 import SEOHead from '../components/shared/SEOHead';
 import FlipbookViewer from '../components/catalogues/FlipbookViewer.jsx';
 import { getCatalogue } from '../data/catalogues.js';
@@ -15,7 +16,7 @@ export default function CatalogueViewer() {
           noindex
           title="Catalogue not found"
           description="The catalogue you asked for is not available. Browse the available product catalogues."
-          canonical="/catalogues"
+          canonical="/catalogues/"
         />
         <h1>Catalogue not found</h1>
         <p>
@@ -23,7 +24,7 @@ export default function CatalogueViewer() {
           or shop the full range instead.
         </p>
         <p>
-          <Link to="/catalogues">Browse all catalogues</Link>
+          <Link to="/catalogues/">Browse all catalogues</Link>
           {' · '}
           <Link to="/products">Shop products</Link>
         </p>
@@ -32,29 +33,31 @@ export default function CatalogueViewer() {
   }
 
   return (
-    <div className="catalogues-page">
+    <div className="catalogues-page catalogues-page--reader">
       <SEOHead
         noindex
         title={catalogue.title}
         description={catalogue.description}
         canonical={`/catalogues/${catalogue.slug}`}
       />
-      <p className="catalogues-page__eyebrow">
-        <Link to="/catalogues">Catalogues</Link>
-        {' / '}
-        {catalogue.brand}
-      </p>
-      <h1>{catalogue.title}</h1>
-      <p className="catalogues-page__intro">
-        {catalogue.pageCount} pages. Turn the pages with a drag, swipe, tap, or the arrow keys.
+      <nav className="catalogues-breadcrumb" aria-label="Breadcrumb">
+        <Link to="/catalogues/">Catalogues</Link>
+        <ChevronRight size={15} aria-hidden="true" />
+        <span aria-current="page">{catalogue.brand}</span>
+      </nav>
+      <header className="catalogues-reader-heading">
+        <div className="catalogues-reader-heading__title">
+          <h1>{catalogue.title}</h1>
+          <span>{catalogue.pageCount} pages</span>
+        </div>
         {catalogue.shopLink && (
-          <>
-            {' '}
-            <Link to={catalogue.shopLink}>{catalogue.shopLabel}</Link>
-          </>
+          <Link className="catalogues-primary-link" to={catalogue.shopLink}>
+            <Tag size={19} aria-hidden="true" /> {catalogue.shopLabel}
+            <ChevronRight size={17} aria-hidden="true" />
+          </Link>
         )}
-      </p>
-      <FlipbookViewer catalogue={catalogue} />
+      </header>
+      <FlipbookViewer key={catalogue.slug} catalogue={catalogue} />
     </div>
   );
 }

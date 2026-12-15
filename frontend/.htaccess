@@ -259,6 +259,8 @@ ErrorDocument 511 /errors/511.html
 
   # Catalogue page assets create a physical /catalogues/ directory. Route the
   # catalogue index and viewer before the existing-directory short circuit.
+  RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+  RewriteRule ^catalogues$ /catalogues/ [R=301,L,NE]
   RewriteRule ^catalogues/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^catalogues/[^/]+/?$ index.html [QSA,L]
 

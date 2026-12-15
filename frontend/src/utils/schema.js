@@ -6,6 +6,7 @@
  */
 
 import { absoluteSiteUrl, canonicalSiteUrl, PUBLIC_SITE_URL } from './siteUrl.js';
+import { productBrandRouteSlug } from './catalogUrlState.js';
 import { DTB_LOGO_BLACK_URL } from './dtbLogoAssets.js';
 
 const SITE_URL  = PUBLIC_SITE_URL;
@@ -217,7 +218,7 @@ export function buildBrandDirectorySchema(brands = []) {
         item: {
           '@type': 'Brand',
           name: brand.label,
-          url: canonicalSiteUrl(`/products/brands/${brand.slug}`),
+          url: canonicalSiteUrl(`/products/brands/${productBrandRouteSlug(brand.slug || brand.label)}`),
         },
       })),
     },

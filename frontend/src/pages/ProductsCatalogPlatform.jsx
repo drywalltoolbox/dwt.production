@@ -32,6 +32,7 @@ import {
   buildCatalogUrl,
   canonicalBrandLabel,
   parseCatalogQuery,
+  productBrandRouteSlug,
 } from '../utils/catalogUrlState.js';
 import {
   buildCategoryPageUrl,
@@ -834,7 +835,9 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
   };
 
   const resetToBrandList = () => navigate(isPartsPage ? '/parts' : '/products/brands');
-  const resetToCategoryCards = () => navigate(`${isPartsPage ? '/parts/brands' : '/products/brands'}/${brandToSlug(selectedBrand)}`);
+  const resetToCategoryCards = () => navigate(isPartsPage
+    ? `/parts/brands/${encodeURIComponent(brandToSlug(selectedBrand))}`
+    : `/products/brands/${encodeURIComponent(productBrandRouteSlug(selectedBrand))}`);
   const getCardDisplayProduct = useCallback((product) => product?.cardProduct || null, []);
 
   const showBrandLanding = !forceProductGrid && isBrandSelectorRoute && !query.search;
@@ -861,9 +864,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
         <Pagination
           currentPage={page}
           totalPages={totalPages}
-          getPageHref={isCategoryPageRoute && !catalogFiltered && !searchQuery
-            ? (next) => `${location.pathname}${next > 1 ? `?page=${next}` : ''}`
-            : undefined}
+          getPageHref={(next) => buildCatalogUrl({ ...query, page: next }, pathParams)}
           onPageChange={(next) => {
             setQuery({ page: next }, { resetPage: false });
             if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' });

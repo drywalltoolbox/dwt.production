@@ -231,6 +231,12 @@ if (existingDirectoryGuardPosition < 0 || catalogueRouteRules.some((rule) => {
 }
 
 if (appEnv === 'production') {
+  const catalogueRedirect = /RewriteCond %\{REQUEST_METHOD\} \^\(\?:GET\|HEAD\)\$\r?\n  RewriteRule \^catalogues\$ \/catalogues\/ \[R=301,L,NE\]/;
+  const catalogueRedirectPosition = emitted.search(catalogueRedirect);
+  const cataloguePosition = emitted.indexOf('RewriteRule ^catalogues/?$ wp/index.php?dtb_storefront=1 [QSA,L]');
+  if (catalogueRedirectPosition < 0 || cataloguePosition < catalogueRedirectPosition) {
+    throw new Error('The catalogue hub must redirect read requests to its slash canonical before internal routing.');
+  }
   const sharedRootRoutingPath = path.join(repositoryRoot, 'drywalltoolbox', '.htaccess');
   const sharedRootRouting = fs.readFileSync(sharedRootRoutingPath, 'utf8');
   if (expected !== sharedRootRouting) {
@@ -261,7 +267,7 @@ if (/<Route\s+path=["']\*["']/.test(appSource)) {
   throw new Error('The React router must not contain a wildcard route.');
 }
 const catalogueViewerSource = fs.readFileSync(path.join(frontendRoot, 'src/pages/CatalogueViewer.jsx'), 'utf8');
-if (!/return\s*\(\s*<div className="catalogues-page">[\s\S]*?<SEOHead\s+noindex\s+title=\{catalogue\.title\}/.test(catalogueViewerSource)) {
+if (!/return\s*\(\s*<div className="catalogues-page(?:\s[^"]*)?">[\s\S]*?<SEOHead\s+noindex\s+title=\{catalogue\.title\}/.test(catalogueViewerSource)) {
   throw new Error('Manufacturer catalogue flipbook routes must remain noindex while the catalogue landing page stays indexable.');
 }
 const notFoundHtml = fs.readFileSync(notFoundPath, 'utf8');

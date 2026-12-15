@@ -7,7 +7,7 @@ import StorefrontSection from '../components/storefront/StorefrontSection';
 import StorefrontProductRail from '../components/storefront/StorefrontProductRail';
 import { getBrandLogo } from '../utils/brandAssets.js';
 import { HOME_BRAND_SECTION_LOGOS } from '../generated/homeBrandSectionLogos.js';
-import { brandToSlug } from '../utils/catalogUrlState.js';
+import { brandToSlug, productBrandRouteSlug } from '../utils/catalogUrlState.js';
 import ShopByToolType from '../components/catalog/ShopByToolType.jsx';
 import { buildCategoryPageUrl, flattenCatalogNavigationGroups } from '../utils/catalogFacets.js';
 import { HOME_TOOL_TYPES } from '../constants/homeToolTypes.js';
@@ -40,7 +40,7 @@ const HOME_TRUST_BRANDS = HOME_TRUST_BRAND_NAMES.map((brandName) => {
   return {
     name,
     src: getBrandLogo(brandName),
-    to: `/products/brands/${brandToSlug(brandName)}`,
+    to: `/products/brands/${productBrandRouteSlug(brandName)}`,
   };
 });
 
@@ -62,7 +62,7 @@ const HOME_BRAND_PRODUCT_SECTIONS = HOME_BRAND_ORDER.map((brandName) => {
     logo: HOME_BRAND_SECTION_LOGOS[brandName],
     logoWidth: HOME_BRAND_LOGO_DIMENSIONS[brandName][0],
     logoHeight: HOME_BRAND_LOGO_DIMENSIONS[brandName][1],
-    to: `/products/brands/${brandToSlug(brandName)}`,
+    to: `/products/brands/${productBrandRouteSlug(brandName)}`,
   };
 });
 

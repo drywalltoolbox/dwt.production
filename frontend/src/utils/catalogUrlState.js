@@ -317,6 +317,16 @@ export function normalizeBrandParam(param) {
  * @param {string} value
  * @returns {string}
  */
+// Product taxonomy URLs can differ from normalized catalog and schematic keys.
+export function productBrandRouteSlug(value = '') {
+  const label = canonicalBrandLabel(value);
+  const publicSlugs = {
+    'Columbia Tools': 'columbia-tools',
+    'Platinum Drywall Tools': 'platinum-drywall-tools',
+  };
+  return publicSlugs[label] || brandToSlug(value);
+}
+
 export function brandToSlug(value) {
   if (!value) return '';
   const label = canonicalBrandLabel(value);

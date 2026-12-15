@@ -18,7 +18,7 @@ import { getBrandLogo } from '../../utils/brandAssets.js';
 import { resolveCategoryThumbnail } from '../../utils/categoryThumbnailImages.js';
 import HEADER_BACKGROUND_DESKTOP_URL from '../../generated/storefront-chrome/dtb-header-background-desktop.webp';
 import HEADER_BACKGROUND_MOBILE_URL from '../../generated/storefront-chrome/dtb-header-background-mobile.webp';
-import { brandToSlug } from '../../utils/catalogUrlState.js';
+import { brandToSlug, productBrandRouteSlug } from '../../utils/catalogUrlState.js';
 import '../../styles/mobile-hamburger.css';
 import '../../styles/mobile-header-actions.css';
 import '../../styles/storefront-header-utility-bar.css';
@@ -71,7 +71,7 @@ function UtilityIcon({ kind }) {
   );
 }
 
-const buildProductsBrandRoute = (slug) => `/products/brands/${slug}`;
+const buildProductsBrandRoute = (slug) => `/products/brands/${productBrandRouteSlug(slug)}`;
 const buildPartsBrandRoute = (slug) => `/parts/brands/${encodeURIComponent(slug)}`;
 const buildSchematicsBrandRoute = (slug) => `/parts?schematic_brand=${encodeURIComponent(slug)}`;
 

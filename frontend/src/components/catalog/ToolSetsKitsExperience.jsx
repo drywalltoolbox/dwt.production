@@ -2,6 +2,7 @@ import { ArrowRight, ShoppingCart } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import Breadcrumb from '../shared/Breadcrumb.jsx';
 import { getBrandLogo } from '../../utils/brandAssets.js';
+import { productBrandRouteSlug } from '../../utils/catalogUrlState.js';
 import ProductRating from '../product/ProductRating.jsx';
 import ToolSetComparison from './ToolSetComparison.jsx';
 import { buildCategoryPageUrl } from '../../utils/catalogFacets.js';
@@ -27,7 +28,7 @@ function productPrice(product) {
 export default function ToolSetsKitsExperience({ category, breadcrumbs = [], products = [], brands = [], brand = '', brandLogo = '', brandLabel = '', onAddToCart, onOpenProduct }) {
   const featured = products.slice(0, 4);
   const trustedBrands = brands
-    .map((brand) => ({ name: brand.name || brand.label, src: getBrandLogo(brand.name || brand.label) || brand.logo, to: `/products/brands/${brand.slug}` }))
+    .map((brand) => ({ name: brand.name || brand.label, src: getBrandLogo(brand.name || brand.label) || brand.logo, to: `/products/brands/${productBrandRouteSlug(brand.slug || brand.name || brand.label)}` }))
     .filter((brand) => brand.name && brand.src && brand.to)
     .slice(0, 7);
   return (
