@@ -94,21 +94,24 @@ function dtb_email_password_reset_content( string $display_name, string $action_
 	$name    = '' !== trim( $display_name ) ? $display_name : __( 'there', 'drywall-toolbox' );
 
 	$button = '' !== $url
-		? '<table role="presentation" border="0" cellpadding="0" cellspacing="0" style="margin:23px 0 0;border-collapse:separate;"><tr><td align="center" bgcolor="#2255EE" style="background-color:#2255EE;border:1px solid #1748c8;"><a href="' . $url . '" style="display:inline-block;padding:16px 28px;color:#ffffff!important;font-family:' . esc_attr( $font ) . ';font-size:15px;font-weight:700;line-height:21px;text-decoration:none;">' . esc_html__( 'Set a new password', 'drywall-toolbox' ) . '</a></td></tr></table>'
+		? '<table class="dtb-password-reset-button" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="width:100%;margin:24px 0 0;border-collapse:separate;"><tr><td align="center" bgcolor="#2255EE" style="background-color:#2255EE;border:1px solid #1748c8;"><a href="' . $url . '" style="display:block;padding:16px 20px;color:#ffffff!important;font-family:' . esc_attr( $font ) . ';font-size:15px;font-weight:700;line-height:21px;text-align:center;text-decoration:none;">' . esc_html__( 'Set a new password', 'drywall-toolbox' ) . '</a></td></tr></table>'
 		: '';
 
-	return '<table class="dtb-password-reset-content" role="presentation" border="0" cellpadding="0" cellspacing="0" width="92%" align="center" bgcolor="#ffffff" style="width:92%;max-width:600px;margin:0 auto 12px;border-collapse:collapse;background-color:#ffffff;font-family:' . esc_attr( $font ) . ';">'
-		. '<tr><td class="dtb-password-reset-copy" align="left" style="padding:33px 20px 0;">'
+	return '<table class="dtb-password-reset-content" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#ffffff" style="width:100%;border-collapse:collapse;background-color:#ffffff;font-family:' . esc_attr( $font ) . ';">'
+		. '<tr><td class="dtb-password-reset-gutter" align="left" style="padding:34px 40px 0;">'
 		. '<p style="margin:0 0 12px;color:' . $blue . ';font-family:' . esc_attr( $font ) . ';font-size:10px;font-weight:700;line-height:15px;letter-spacing:1.8px;text-transform:uppercase;">' . esc_html__( 'Account security', 'drywall-toolbox' ) . '</p>'
-		. '<h1 style="margin:0;color:#071827;font-family:' . esc_attr( $font ) . ';font-size:32px;font-weight:750;line-height:38px;letter-spacing:-.8px;">' . esc_html__( 'Reset your password', 'drywall-toolbox' ) . '</h1>'
-		. '<p style="margin:12px 0 0;color:#34445e;font-family:' . esc_attr( $font ) . ';font-size:15px;font-weight:400;line-height:24px;">' . esc_html( sprintf( __( 'Hi %s, we received a request to reset the password for your Drywall Toolbox account.', 'drywall-toolbox' ), $name ) ) . '</p>'
-		. '<p style="margin:8px 0 0;color:#34445e;font-family:' . esc_attr( $font ) . ';font-size:15px;font-weight:400;line-height:24px;">' . esc_html__( 'Use the secure link below to choose a new password.', 'drywall-toolbox' ) . '</p>'
+		. '<h1 class="dtb-password-reset-title" style="margin:0;color:#071827;font-family:' . esc_attr( $font ) . ';font-size:32px;font-weight:750;line-height:38px;letter-spacing:-.8px;">' . esc_html__( 'Reset your password', 'drywall-toolbox' ) . '</h1>'
+		. '<p style="margin:13px 0 0;color:#10213a;font-family:' . esc_attr( $font ) . ';font-size:15px;font-weight:700;line-height:23px;overflow-wrap:anywhere;">' . esc_html( sprintf( __( 'Hi %s,', 'drywall-toolbox' ), $name ) ) . '</p>'
+		. '<p style="margin:5px 0 0;color:#34445e;font-family:' . esc_attr( $font ) . ';font-size:15px;font-weight:400;line-height:24px;">' . esc_html__( 'We received a request to reset your Drywall Toolbox account password. Use the secure button below to choose a new one.', 'drywall-toolbox' ) . '</p>'
 		. $button
 		. '</td></tr>'
-		. '<tr><td class="dtb-password-reset-security" align="left" bgcolor="#f2f5f8" style="padding:17px 19px 18px;border-left:3px solid ' . $blue . ';background-color:#f2f5f8;color:#45566c;font-family:' . esc_attr( $font ) . ';font-size:12px;line-height:19px;">'
-		. '<strong style="color:#10213a;font-weight:700;">' . esc_html__( 'For your security', 'drywall-toolbox' ) . '</strong><br>'
-		. esc_html__( 'This link can be used once and expires in 24 hours. If you did not request a reset, you can ignore this email; your password will remain unchanged.', 'drywall-toolbox' )
+		. '<tr><td class="dtb-password-reset-gutter" align="left" style="padding:18px 40px 0;">'
+		. '<table class="dtb-password-reset-security" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#f2f5f8" style="width:100%;border-collapse:collapse;border:1px solid #e3e9f0;border-left:3px solid ' . $blue . ';background-color:#f2f5f8;">'
+		. '<tr><td style="padding:16px 18px 17px;color:#45566c;font-family:' . esc_attr( $font ) . ';font-size:12px;line-height:19px;">'
+		. '<p style="margin:0 0 5px;color:#10213a;font-family:' . esc_attr( $font ) . ';font-size:12px;font-weight:700;line-height:18px;">' . esc_html__( 'For your security', 'drywall-toolbox' ) . '</p>'
+		. '<p style="margin:0;color:#45566c;font-family:' . esc_attr( $font ) . ';font-size:12px;font-weight:400;line-height:19px;">' . esc_html__( 'This secure, single-use link expires in 24 hours. If you did not request a reset, you can ignore this email; your password will remain unchanged.', 'drywall-toolbox' ) . '</p>'
+		. '</td></tr></table>'
 		. '</td></tr>'
-		. '<tr><td style="height:28px;font-size:1px;line-height:1px;">&nbsp;</td></tr>'
+		. '<tr><td style="height:30px;font-size:1px;line-height:1px;">&nbsp;</td></tr>'
 		. '</table>';
 }

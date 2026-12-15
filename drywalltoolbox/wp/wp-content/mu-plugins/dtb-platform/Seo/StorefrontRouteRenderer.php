@@ -747,7 +747,7 @@ final class DTB_StorefrontRouteRenderer {
 		$description = self::truncate( $description, 160 );
 		$canonical = home_url( $path );
 		$heading   = $parts ? $term->name . ' Replacement Parts' : ( $is_product_brand ? 'Shop ' . $term->name . ' by category' : $term->name );
-		$browse_url = $parts ? '/parts' : '/products';
+		$browse_url = $is_product_brand && ! $parts ? $path . '#dtb-brand-products' : ( $parts ? '/parts' : '/products' );
 		$browse_label = $parts ? 'Browse all replacement parts' : 'Browse all products';
 		$content   = '<main class="dtb-home-static-fallback dtb-route-static-content">';
 		if ( $parts ) {
@@ -767,7 +767,8 @@ final class DTB_StorefrontRouteRenderer {
 		}
 		if ( ( $is_product_cat || $is_product_brand ) && ! empty( $products ) ) {
 			$section_heading = $parts ? 'Replacement parts from ' . $term->name : ( $is_product_cat ? 'Products in ' . $term->name : 'Products from ' . $term->name );
-			$content        .= '<section aria-labelledby="dtb-taxonomy-products-heading"><h2 id="dtb-taxonomy-products-heading">' . esc_html( $section_heading ) . '</h2><ul>';
+			$section_id     = $is_product_brand && ! $parts ? ' id="dtb-brand-products"' : '';
+			$content        .= '<section' . $section_id . ' aria-labelledby="dtb-taxonomy-products-heading"><h2 id="dtb-taxonomy-products-heading">' . esc_html( $section_heading ) . '</h2><ul>';
 			foreach ( $products as $product ) {
 				$product_slug = trim( (string) $product->get_slug() );
 				$product_name = trim( (string) $product->get_name() );

@@ -28,7 +28,7 @@ require $base . 'dtb-catalog-platform/Services/BrandNormalizer.php';
 require $base . 'dtb-catalog-platform/Infrastructure/CatalogProductRepository.php';
 
 foreach ( [ 1, 2 ] as $page ) {
-	$result = DTB_CatalogProductRepository::find_ids( [ 'brand_term' => 'columbia-tools', 'page' => $page, 'per_page' => 25 ] );
+	$result = DTB_CatalogProductRepository::find_ids( [ 'brand_term' => 'columbia-tools', 'brand' => 'columbia-taping-tools', 'page' => $page, 'per_page' => 25 ] );
 	$args = end( WP_Query::$queries );
 	if ( $result['totalPages'] !== 2 || $args['paged'] !== $page || $args['posts_per_page'] !== 25
 		|| $args['orderby'] !== [ 'menu_order' => 'ASC', 'ID' => 'ASC' ]
@@ -36,6 +36,9 @@ foreach ( [ 1, 2 ] as $page ) {
 		|| $args['tax_query'][0]['terms'] !== [ 7 ] || isset( $args['dtb_parts_first'] ) ) {
 		throw new RuntimeException( 'Brand listing query failed for page ' . $page );
 	}
+}
+if ( ! DTB_BrandNormalizer::resolve_term( 'columbia-taping-tools' ) instanceof WP_Term ) {
+	throw new RuntimeException( 'Canonical brand aliases must resolve to the existing taxonomy term.' );
 }
 $before = count( WP_Query::$queries );
 $missing = DTB_CatalogProductRepository::find_ids( [ 'brand_term' => 'missing-brand' ] );

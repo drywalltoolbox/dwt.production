@@ -396,11 +396,18 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     ...(isBrandCategorySelector && brandSlug ? { brand: brandSlug } : {}),
   };
   const productQuery = isBrandCategorySelectorRoute && !query.search
-    ? { ...query, brands: [], brandTerm: brandSlug, perPage: 25, sort: 'popular' }
+    ? { ...query, brands: [selectedBrand || brandSlug], brandTerm: brandSlug, perPage: 25, sort: 'popular' }
     : (effectivePartsFilter === null ? query : { ...query, isParts: effectivePartsFilter });
 
   const { facets, loading: facetsLoading, error: facetsError } = useCatalogFacets(scopedFacets);
   const { items, pagination, loading: itemsLoading, error: productsError } = useCatalogProducts(productQuery, { enabled: productsEnabled });
+
+  useEffect(() => {
+    if (isBrandCategorySelectorRoute && location.hash === '#dtb-brand-products' && !itemsLoading) {
+      document.getElementById('dtb-brand-products')?.scrollIntoView({ block: 'start' });
+    }
+  }, [isBrandCategorySelectorRoute, location.hash, itemsLoading]);
+
   const { category: categoryMeta, loading: categoryMetaLoading, error: categoryMetaError } = useCatalogCategory(isCategoryPageRoute ? categoryPathSlug : null);
   const { navigation: storefrontNavigation } = useStorefrontNavigation();
   const navigationBrands = effectivePartsFilter === 1
@@ -1005,7 +1012,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
             logoOnlyHeader={!isPartsBrandSelectorRoute}
             partsSelector={isPartsBrandSelectorRoute}
             brand={selectedBrandFacet?.label || selectedBrand}
-            brandSlug={selectedBrandFacet?.slug || brandToSlug(selectedBrand)}
+            brandSlug={isBrandCategorySelectorRoute ? brandSlug : (selectedBrandFacet?.slug || brandToSlug(selectedBrand))}
             brandLogo={isPartsBrandSelectorRoute ? null : (selectedBrandFacet?.logo || getBrandLogo(selectedBrand))}
             categories={brandCategoryCards}
             loading={facetsLoading}
@@ -1019,7 +1026,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
             allProductsLabel={isPartsPage ? 'All Parts' : 'All Products'}
           />
           {isBrandCategorySelectorRoute && (
-            <section aria-labelledby="dtb-brand-products-heading" className="mt-8">
+            <section id="dtb-brand-products" aria-labelledby="dtb-brand-products-heading" className="mt-8">
               <h2 id="dtb-brand-products-heading" className="text-2xl font-bold mb-5">
                 Products from {brandSeoName}
               </h2>

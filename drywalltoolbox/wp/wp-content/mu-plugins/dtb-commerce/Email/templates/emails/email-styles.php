@@ -30,6 +30,16 @@ body,table,td,th,p,a,span,div,h1,h2,h3,address{font-family:<?php echo $font; ?>}
 .dtb-v4-order,.dtb-v4-fulfillment,.dtb-v4-support,.dtb-v3-card,.dtb-email-card{width:94%!important}.dtb-v4-order>tbody>tr:first-child>td{padding-top:16px!important;padding-bottom:17px!important}.dtb-v4-order>tbody>tr:nth-child(2)>td{padding:10px 9px 2px!important}.dtb-v4-order>tbody>tr:nth-child(3)>td{padding:10px 9px 16px!important}.email-order-details>tbody>tr.order_item>td{padding-top:10px!important;padding-bottom:10px!important}.email-order-details>tbody>tr.order_item>td:nth-child(2){width:26px!important;font-size:10px!important}.email-order-details>tbody>tr.order_item>td:last-child{width:55px!important;font-size:11px!important}.dtb-order-item-image{width:50px!important;padding-right:6px!important}.dtb-order-item-image img{width:44px!important;max-width:44px!important}.dtb-order-item-name{font-size:11px!important;line-height:14px!important}.dtb-order-item-sku,.email-order-item-meta{font-size:9px!important;line-height:13px!important}.email-order-totals th,.email-order-totals td{font-size:12px!important;line-height:19px!important}.dtb-v4-fulfillment>tbody>tr:first-child>td{padding:18px 14px 13px!important}.dtb-v4-fulfillment>tbody>tr:nth-child(2)>td{padding-left:14px!important;padding-right:14px!important}.dtb-v4-fulfillment>tbody>tr:last-child>td{padding:13px 14px 18px!important}.dtb-v4-support td{padding-left:8px!important;padding-right:8px!important}#credit{padding:20px 18px!important}
 }
 
+/* Password-reset layout: preserve one full-width content surface and shared gutters. */
+@media only screen and (max-width:600px){
+ .dtb-password-reset-gutter{padding-left:24px!important;padding-right:24px!important}
+ .dtb-password-reset-title{font-size:29px!important;line-height:35px!important;letter-spacing:-.6px!important}
+}
+@media only screen and (max-width:420px){
+ .dtb-password-reset-gutter{padding-left:20px!important;padding-right:20px!important}
+ .dtb-password-reset-title{font-size:27px!important;line-height:32px!important;letter-spacing:-.45px!important}
+}
+
 /* Content rail safeguard: match branded order details, action CTAs and addresses. */
 .dtb-v4-order,.dtb-v4-fulfillment,.dtb-v4-support,.dtb-v4-action{margin-left:auto!important;margin-right:auto!important}.dtb-v4-order td,.dtb-v4-order th{box-sizing:border-box}.dtb-v4-order .order-item-data td{padding-top:0!important;padding-bottom:0!important}.dtb-v4-order .order-item-data{border-collapse:collapse}.email-order-totals tr>th,.email-order-totals tr>td{padding-top:8px;padding-bottom:8px}.email-order-details>tbody>tr.order_item>td:nth-child(2){text-align:center}.email-order-details>tbody>tr.order_item>td:last-child{text-align:right}.dtb-mobile-label{display:none}
 @media only screen and (max-width:600px){.dtb-v4-order .email-order-details>tbody>tr.order_item>td:first-child{width:62%!important}.dtb-v4-order .email-order-details>tbody>tr.order_item>td:nth-child(2){width:12%!important}.dtb-v4-order .email-order-details>tbody>tr.order_item>td:last-child{width:26%!important}.dtb-v4-order .order-item-data td{padding:0!important}.dtb-v4-order .dtb-order-item-image{padding-right:8px!important}.dtb-v4-order .email-order-totals th{width:65%}.dtb-v4-order .email-order-totals td{width:35%}.dtb-v4-action{width:92%!important;max-width:none!important}}

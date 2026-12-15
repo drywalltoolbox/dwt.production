@@ -56,3 +56,10 @@ The frontend catalog callers use the canonical routes. Legacy `drywall/v1` produ
 - Product and variation writes, product taxonomy changes, and catalog cache operations advance the existing product-cache generation. Cached card projections therefore become unreachable immediately after the owning catalog invalidation path runs; old transients expire naturally.
 - The REST response remains `private, no-store`; this is an internal server read cache and does not enable shared browser/CDN caching.
 - Homepage product rails may render their bounded browser cache (fresh or stale for at most 10 minutes) while requesting a fresh projection. Older product cards are not shown as current availability or price; cart and checkout continue to use their authoritative WooCommerce paths.
+
+
+## Public brand pagination
+
+The catalog products endpoint accepts `brand_term` for an exact public brand taxonomy route. The term is resolved through the catalog brand normalizer and unknown terms return no products. When supplied, it takes precedence over the legacy `brand` metadata filter. The query applies catalog visibility and orders by menu order, then product ID, so the server-rendered page and storefront grid use the same page boundaries. The frontend also supplies `brand` for compatibility with older servers.
+
+Brand route pages retain their existing indexing directives pending live verification of distinct page content and link reachability.

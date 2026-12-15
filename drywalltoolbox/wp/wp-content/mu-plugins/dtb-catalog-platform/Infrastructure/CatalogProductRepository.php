@@ -146,7 +146,8 @@ final class DTB_CatalogProductRepository {
 
 		$meta_query = [ 'relation' => 'AND' ];
 
-		$brand = (string) ( $filters['brand'] ?? '' );
+		// An exact taxonomy term takes precedence over the legacy brand metadata filter.
+		$brand = '' !== $brand_term_slug ? '' : (string) ( $filters['brand'] ?? '' );
 		if ( '' !== $brand ) {
 			$label = DTB_BrandNormalizer::label_from_slug( $brand );
 			if ( '' !== $label ) {
