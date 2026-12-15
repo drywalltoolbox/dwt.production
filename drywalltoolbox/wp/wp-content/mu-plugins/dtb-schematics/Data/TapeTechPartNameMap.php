@@ -3048,7 +3048,9 @@ function dtb_schematic_tapetech_official_part_name( string $canonical_id, array 
 					strtoupper( trim( (string) ( $part['sku'] ?? '' ) ) ),
 					strtoupper( trim( (string) ( $part['part_ref'] ?? '' ) ) ),
 				],
-				static fn( string $identifier ): bool => '' !== $identifier
+				static function ( string $identifier ): bool {
+					return '' !== $identifier;
+				}
 			)
 		)
 	);
