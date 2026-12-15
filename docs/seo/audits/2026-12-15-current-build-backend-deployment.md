@@ -25,6 +25,14 @@ The sitemap service backup above contains the immediately preceding deployment. 
 - The matching frontend production build completed locally. Webpack reported cache restoration warnings and an entrypoint size warning. Repository-wide lint reported three errors in unrelated files. The frontend was not published by this backend deployment.
 - No Google indexing or traffic improvement has been measured for this release.
 
+## Matching frontend release
+
+[Production publish #218](https://github.com/drywalltoolbox/dwt.production/actions/runs/49546357382) completed successfully from `7e767b1212ee12f62fcdcfb1a3008c197185d6b7`. This commit includes the SEO frontend changes. The build, managed-file snapshot and publish, and deployed-hash and public-root verification steps succeeded. The separate storefront HTML and hydration checks remain open because the public audit client received a SiteGround challenge.
+
 ## Recovery
 
 Use the recorded MCP backups with guarded writes to restore affected files if needed. Revert the bootstrap dependency before removing the new policy file. For `.htaccess`, remove only the new parts-brand category rule after checking the current file hash and surrounding rules. Purge the page cache after a rollback and recheck representative routes. Preserve any unrelated changes made since deployment.
+
+## Follow-up validation
+
+[Release #218 validation](2026-12-15-release-218-validation.md) identified two additional catalog dependencies missing from the initial deployment. Both were subsequently deployed and read back, and live API filtering was retested.

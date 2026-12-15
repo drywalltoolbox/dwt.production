@@ -14,7 +14,7 @@ The [current-build discrepancy review](2026-12-15-current-build-discrepancies.md
 | Search Console | The captured 777-URL sitemap inventory contained 449 discovered, 322 unknown, 4 indexed, 1 excluded by noindex and 1 crawled but not indexed. | Refresh the same cohort and compare outcomes after verified releases. These counts are not a domain-wide index total. |
 | Historical server errors | 55 Googlebot-user-agent 500s from common-crawler IP ranges coincided to the second with PHP parse errors on 12 December. | Monitor fresh logs and release integrity. Correlation does not prove request-level causation. |
 | Published fixes | Earlier deployment records document representative PHP readbacks and frontend publication for schematic links, category pagination and brand links. | Confirm current production behavior and broaden coverage before closing the items. |
-| Current local work | Brand grid, server query alignment, All Products destinations and sitemap policy have local validation. The six SEO PHP files and targeted hosting rewrite were deployed and read back through MCP DTB. | Publish the matching frontend build, then verify public HTML and hydrated behavior when access permits. |
+| Current local work | Brand grid, server query alignment, All Products destinations and sitemap policy have local validation. The six SEO PHP files and targeted hosting rewrite were deployed and read back through MCP DTB. | The matching frontend was published in [run #218](https://github.com/drywalltoolbox/dwt.production/actions/runs/49546357382). Verify public HTML and hydrated behavior when access permits. |
 | Crawl coverage | An earlier rendered graph found no incoming links for 58 schematic details. A later check enumerated brand pages and matched 669 product URLs to the sitemap. | Measure actual linked paths from entry points. Enumeration and API membership alone cannot prove reachability. |
 
 The latest eight-URL Search Console sample found the homepage indexed, three brand directory or landing URLs discovered but not indexed, and four URLs unknown to Google. This small sample does not establish indexing causation or improvement. The [inspection results](../../../scripts/reports/seo-brand-reachability-20261215/gsc-inspection.json) are available for review.
@@ -44,7 +44,7 @@ Ordered by the [blueprint ranked queue](../search-visibility-blueprint.md#ranked
 
 | Rank | ID | Priority | Work | Status | Evidence and next action |
 | --- | --- | --- | --- | --- | --- |
-| 1 | SEO-05 | P1 | Brand landing and pagination alignment | Local tested | PHP files deployed and read back. Matching frontend build passed locally. Public HTML and hydrated parity remain unverified behind the SiteGround challenge. |
+| 1 | SEO-05 | P1 | Brand landing and pagination alignment | Local tested | PHP files deployed and read back. Matching frontend published in run #218. Live catalog brand filtering was corrected and sampled. Public HTML and hydrated parity remain unverified behind the SiteGround challenge. |
 | 2 | SEO-04 | P1 | Product brand destinations | Live sampled | Brand normalizer fallback deployed and read back. Verify actual taxonomy destinations across all brands and direct requests. |
 | 3 | SEO-06 | P1 | Entry-point crawl reachability | Blocked | The prior 669-URL comparison enumerated pages. The latest direct crawl met a SiteGround challenge. Obtain authorized public HTML access and crawl from the homepage without seeding from the sitemap. Record raw and hydrated paths separately. |
 | 4 | SEO-15 | P1 | Route eligibility and sitemap policy | Local tested | Filter and pagination alignment, canonical policy and visibility changes deployed and read back. Compare actual eligible IDs and live route responses when public access permits. |
@@ -132,7 +132,11 @@ Remaining work, rollback reference and evidence links
 
 ### Change log
 
-- 15 December 2026 â€” [Backend deployment](2026-12-15-current-build-backend-deployment.md) completed with six PHP readbacks, targeted hosting rewrite and a successful page-cache purge. Frontend publication and public response verification remain pending.
+- 15 December 2026 - [Release #218 validation](2026-12-15-release-218-validation.md) found and corrected two missing live catalog dependencies. Targeted brand API checks now pass. Public HTML remains blocked by the hosting challenge.
+
+- 15 December 2026 - [Frontend publish #218](https://github.com/drywalltoolbox/dwt.production/actions/runs/49546357382) succeeded, including deployed hash and public-root checks. Route-level rendering verification remains open.
+
+- 15 December 2026 â€” [Backend deployment](2026-12-15-current-build-backend-deployment.md) completed with six PHP readbacks, targeted hosting rewrite and a successful page-cache purge. Public response verification remains pending.
 
 - 15 December 2026 â€” Consolidated the reference review and available implementation records. Recorded local brand alignment separately from earlier published fixes. No new production deployment or indexing gain is claimed.
 - 15 December 2026 â€” Ranked the register by impact, evidence, remaining effort and risk. Stable IDs and evidence remain unchanged.

@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react';
-import { ArrowRight, BookOpen, ChevronRight, Clock3, Search } from 'lucide-react';
+import { ArrowRight, BookOpen, Clock3 } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { getGuides } from '../../api/guides.js';
 import SEOHead from '../shared/SEOHead.jsx';
 import { HELP_RESOURCES } from '../../data/helpResources.js';
 import { RESPONSIVE_HERO_MEDIA } from '../../assets/media/responsiveHeroMedia.js';
+import { HelpHero } from './HelpCenterHome.jsx';
+import { HelpBreadcrumb } from './HelpTopics.jsx';
 import '../../styles/help-resources.css';
 
 const RESOURCE_ICONS = {
@@ -46,24 +48,8 @@ function ResourceCard({ resource }) {
   return <Link className="help-resource-card" to={resource.href}>{content}</Link>;
 }
 
-export function HelpFeaturedGuides() {
-  const featured = HELP_RESOURCES;
-  return (
-    <section className="help-featured" aria-labelledby="help-featured-title">
-      <div className="help-section-heading">
-        <div><span className="help-section-eyebrow">From the blog</span><h2 id="help-featured-title">Guides and how-tos</h2><p>Practical articles and step-by-step information from Drywall Toolbox.</p></div>
-        <Link className="help-text-link" to="/help/guides">Browse all articles <ArrowRight size={17} aria-hidden="true" /></Link>
-      </div>
-      <div className="help-resource-grid help-resource-grid--featured">
-        {featured.map((resource) => <ResourceCard key={resource.id} resource={resource} />)}
-      </div>
-    </section>
-  );
-}
-
 export default function HelpResourceLibrary() {
   const [searchParams, setSearchParams] = useSearchParams();
-  const [query, setQuery] = useState(searchParams.get('q') || '');
   const submittedQuery = (searchParams.get('q') || '').trim().toLowerCase();
   const [guidePageState, setGuidePageState] = useState({ query: submittedQuery, page: 1 });
   const guidePage = guidePageState.query === submittedQuery ? guidePageState.page : 1;
@@ -94,8 +80,7 @@ export default function HelpResourceLibrary() {
   }));
   const resources = [...editorialGuides, ...HELP_RESOURCES].filter((resource) =>
     !submittedQuery || `${resource.title} ${resource.description} ${resource.type} ${resource.category}`.toLowerCase().includes(submittedQuery));
-  const submitSearch = (event) => {
-    event.preventDefault();
+  const submitSearch = (query) => {
     const next = new URLSearchParams(searchParams);
     next.delete('category');
     const nextQuery = query.trim();
@@ -108,20 +93,9 @@ export default function HelpResourceLibrary() {
   return (
     <div className="help-page help-resource-page">
       <SEOHead title="Blog & How-to Guides" description="Read practical how-to articles and informational guides for professional drywall tools." canonical="/help/guides" />
-      <section className="help-resource-hero">
-        <div className="help-resource-hero__blueprint" aria-hidden="true" />
-        <div className="help-resource-shell help-resource-hero__inner">
-          <nav className="help-breadcrumbs" aria-label="Breadcrumb"><Link to="/help">Help Center</Link><ChevronRight size={15} aria-hidden="true" /><span aria-current="page">Blog &amp; Guides</span></nav>
-          <span className="help-section-eyebrow">Drywall Toolbox blog</span>
-          <h1>Guides, how-tos <span>&amp; articles</span></h1>
-          <p>Clear, practical information to help you understand drywall tools, setup, care, and common questions.</p>
-          <form className="help-search help-resource-search" onSubmit={submitSearch} role="search">
-            <Search size={21} aria-hidden="true" /><label className="help-sr-only" htmlFor="help-resource-search">Search articles and guides</label>
-            <input id="help-resource-search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search articles and how-to guides..." />
-            <button type="submit">Search</button>
-          </form>
-        </div>
-      </section>
+      <div className="help-home__container"><HelpBreadcrumb current="Guides & How-Tos" /></div>
+      <HelpHero key={submittedQuery} title="Guides & How-Tos" subtitle="Practical guidance for tool setup, care, and everyday drywall work."
+        compact initialQuery={searchParams.get('q') || ''} onSearch={submitSearch} searchLabel="Search guides" />
 
       <main className="help-resource-shell help-resource-content">
         <div className="help-section-heading help-resource-results-heading">
@@ -130,7 +104,7 @@ export default function HelpResourceLibrary() {
         {!requestPending && guideState.status === 'error' && <div className="help-resource-empty" role="alert"><p>Published guides could not be loaded. Please try again.</p><button type="button" onClick={() => setGuideAttempt((current) => current + 1)}>Retry</button></div>}
         {requestPending && <p className="help-resource-loading" role="status">Loading published guides…</p>}
         {resources.length ? <div className="help-resource-grid">{resources.map((resource) => <ResourceCard key={resource.id} resource={resource} />)}</div> : guideState.status === 'ready' ? (
-          <div className="help-resource-empty"><BookOpen size={26} aria-hidden="true" /><p>No articles match that search. Try another phrase or browse all articles.</p><button type="button" onClick={() => { setQuery(''); setGuidePageState({ query: '', page: 1 }); setSearchParams({}, { replace: true }); }}>Show all articles</button></div>
+          <div className="help-resource-empty"><BookOpen size={26} aria-hidden="true" /><p>No articles match that search. Try another phrase or browse all articles.</p><button type="button" onClick={() => { setGuidePageState({ query: '', page: 1 }); setSearchParams({}, { replace: true }); }}>Show all articles</button></div>
         ) : null}
         <nav className="help-resource-shortcuts" aria-label="Related tools and services">
           <h2>Continue with a tool or service</h2>

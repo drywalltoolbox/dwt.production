@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import DOMPurify from 'dompurify';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { ArrowLeft, ChevronRight, Clock3 } from 'lucide-react';
 import SEOHead from '../shared/SEOHead.jsx';
 import { formatGuideDate, getGuideBySlug } from '../../api/guides.js';
@@ -8,7 +8,8 @@ import { canonicalSiteUrl } from '../../utils/siteUrl.js';
 import '../../styles/help-resources.css';
 
 export default function HelpWordPressArticle() {
-  const { slug = '' } = useParams();
+  const { pathname } = useLocation();
+  const slug = pathname.replace(/\/+$/, '').split('/').pop() || '';
   const [attempt, setAttempt] = useState(0);
   const [state, setState] = useState({ status: 'loading', slug: '', guide: null });
 
