@@ -1,4 +1,4 @@
-# Drywall Toolbox Search Visibility — Implementation Tracker
+# Drywall Toolbox Search Visibility â€” Implementation Tracker
 
 **Last consolidated:** 15 December 2026  
 **Purpose:** Track implementation, integration, deployment and verification of search visibility improvements in one place. Work can proceed in parallel as dependencies allow. No calendar phases are required.
@@ -14,7 +14,7 @@ The [current-build discrepancy review](2026-12-15-current-build-discrepancies.md
 | Search Console | The captured 777-URL sitemap inventory contained 449 discovered, 322 unknown, 4 indexed, 1 excluded by noindex and 1 crawled but not indexed. | Refresh the same cohort and compare outcomes after verified releases. These counts are not a domain-wide index total. |
 | Historical server errors | 55 Googlebot-user-agent 500s from common-crawler IP ranges coincided to the second with PHP parse errors on 12 December. | Monitor fresh logs and release integrity. Correlation does not prove request-level causation. |
 | Published fixes | Earlier deployment records document representative PHP readbacks and frontend publication for schematic links, category pagination and brand links. | Confirm current production behavior and broaden coverage before closing the items. |
-| Current local work | Brand grid and server query alignment, All Products destination and MPN projection have local validation. | Publish the matching backend and frontend changes through their respective release processes, then verify live. |
+| Current local work | Brand grid, server query alignment, All Products destinations and sitemap policy have local validation. The six SEO PHP files and targeted hosting rewrite were deployed and read back through MCP DTB. | Publish the matching frontend build, then verify public HTML and hydrated behavior when access permits. |
 | Crawl coverage | An earlier rendered graph found no incoming links for 58 schematic details. A later check enumerated brand pages and matched 669 product URLs to the sitemap. | Measure actual linked paths from entry points. Enumeration and API membership alone cannot prove reachability. |
 
 The latest eight-URL Search Console sample found the homepage indexed, three brand directory or landing URLs discovered but not indexed, and four URLs unknown to Google. This small sample does not establish indexing causation or improvement. The [inspection results](../../../scripts/reports/seo-brand-reachability-20261215/gsc-inspection.json) are available for review.
@@ -36,7 +36,7 @@ Update each item as evidence changes. Keep implementation, deployment and Google
 
 Rank reflects expected impact, evidence, remaining effort and risk. P1 identifies the highest-value actionable work, P2 covers evidence-led improvements and safeguards, and P3 covers optional growth work. An active availability, security or integrity incident takes P0 precedence. Historical incidents remain monitored until fresh evidence warrants escalation.
 
-The register currently contains 20 items. Four have live sample evidence, two have passed local tests, and one is locally prepared. Four are under investigation, six are planned, two are monitored, and one is blocked. No item has yet met full acceptance criteria.
+The register currently contains 20 items. Four have live sample evidence, three have passed local tests, and one is locally prepared. Three are under investigation, six are planned, two are monitored, and one is blocked. No item has yet met full acceptance criteria.
 
 ## Implementation register
 
@@ -44,10 +44,10 @@ Ordered by the [blueprint ranked queue](../search-visibility-blueprint.md#ranked
 
 | Rank | ID | Priority | Work | Status | Evidence and next action |
 | --- | --- | --- | --- | --- | --- |
-| 1 | SEO-05 | P1 | Brand landing and pagination alignment | Local tested | Local grid and query tests passed. The PHP All Products link still points to the filtered generic catalog, unlike the React link. Correct and test both projections before coordinated release. |
-| 2 | SEO-04 | P1 | Product brand destinations | Live sampled | Earlier Columbia and Platinum checks found corrected hydrated links. Verify actual taxonomy destinations across all brands and direct requests. |
+| 1 | SEO-05 | P1 | Brand landing and pagination alignment | Local tested | PHP files deployed and read back. Matching frontend build passed locally. Public HTML and hydrated parity remain unverified behind the SiteGround challenge. |
+| 2 | SEO-04 | P1 | Product brand destinations | Live sampled | Brand normalizer fallback deployed and read back. Verify actual taxonomy destinations across all brands and direct requests. |
 | 3 | SEO-06 | P1 | Entry-point crawl reachability | Blocked | The prior 669-URL comparison enumerated pages. The latest direct crawl met a SiteGround challenge. Obtain authorized public HTML access and crawl from the homepage without seeding from the sitemap. Record raw and hydrated paths separately. |
-| 4 | SEO-15 | P1 | Route eligibility and sitemap policy | Investigating | Source review found category HTML and pagination ignore the brand filter. Sitemap eligibility can diverge from custom canonicals and visibility. Test actual IDs and build the route matrix. |
+| 4 | SEO-15 | P1 | Route eligibility and sitemap policy | Local tested | Filter and pagination alignment, canonical policy and visibility changes deployed and read back. Compare actual eligible IDs and live route responses when public access permits. |
 | 5 | SEO-07 | P1 | Legacy product redirects | Local prepared | The historical logs recorded 1,941 redirects and 33 explicit legacy aliases with an extra hop. The [P1 follow-up](2026-12-15-p1-p2-deployment.md) records local Apache rule changes. Verify hosting publication and representative one-hop responses. |
 | 6 | SEO-09 | P1 | Product structured-data parity | Local tested | Local MPN adapter and schema tests passed. Compare initial and hydrated product and variant data against WooCommerce, including image, currency, offer and review eligibility. Production parity remains unverified. |
 | 7 | SEO-16 | P2 | Search Console outcomes | Monitor | Preserve the 777-URL baseline and inspect the same cohort after releases. Track indexing states, impressions, clicks and query mix. No indexing or traffic gain has been established. |
@@ -132,10 +132,12 @@ Remaining work, rollback reference and evidence links
 
 ### Change log
 
-- 15 December 2026 — Consolidated the reference review and available implementation records. Recorded local brand alignment separately from earlier published fixes. No new production deployment or indexing gain is claimed.
-- 15 December 2026 — Ranked the register by impact, evidence, remaining effort and risk. Stable IDs and evidence remain unchanged.
-- 15 December 2026 — Recorded current source discrepancies in brand links, filtered categories, sitemap eligibility and parts-brand routing. The live probe encountered a challenge.
-- 15 December 2026 — Added the [engineering blueprint](../search-visibility-blueprint.md) and planned search, feed/image and guide checks. These additions have no new deployment or outcome evidence.
+- 15 December 2026 â€” [Backend deployment](2026-12-15-current-build-backend-deployment.md) completed with six PHP readbacks, targeted hosting rewrite and a successful page-cache purge. Frontend publication and public response verification remain pending.
+
+- 15 December 2026 â€” Consolidated the reference review and available implementation records. Recorded local brand alignment separately from earlier published fixes. No new production deployment or indexing gain is claimed.
+- 15 December 2026 â€” Ranked the register by impact, evidence, remaining effort and risk. Stable IDs and evidence remain unchanged.
+- 15 December 2026 â€” Recorded current source discrepancies in brand links, filtered categories, sitemap eligibility and parts-brand routing. The live probe encountered a challenge.
+- 15 December 2026 â€” Added the [engineering blueprint](../search-visibility-blueprint.md) and planned search, feed/image and guide checks. These additions have no new deployment or outcome evidence.
 
 ## Sources and limitations
 
