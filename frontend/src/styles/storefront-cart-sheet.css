@@ -1427,15 +1427,19 @@
 
   .storefront-cart-sheet--premium .scs-item-img {
     width: 100%;
-    height: var(--scs-mobile-thumb);
+    height: auto;
+    min-height: 0;
     aspect-ratio: 1;
     align-self: center;
     border: 0;
     border-radius: 15px;
-    background: #f1f4fa;
+    background: #fff;
   }
 
-  .storefront-cart-sheet--premium .scs-item-img img { padding: 7px; }
+  .storefront-cart-sheet--premium .scs-item-img img {
+    padding: clamp(5px, 1.7vw, 8px);
+    background: #fff;
+  }
 
   .storefront-cart-sheet--premium .scs-item-body {
     min-height: 0;
