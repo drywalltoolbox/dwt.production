@@ -8,6 +8,7 @@
  */
 
 .schematic-hotspot-card {
+  position: relative;
   isolation: isolate;
   background: #ffffff;
   border-color: rgba(15, 23, 42, 0.1);
@@ -50,6 +51,9 @@
 
 .schematic-hotspot-card__title {
   color: #111827;
+  font-size: clamp(15px, 1.1rem, 18px);
+  padding-right: 0;
+  text-wrap: pretty;
   text-transform: none;
   letter-spacing: -0.012em;
   line-height: 1.2;
@@ -226,12 +230,12 @@
   }
 
   .part-modal-detached .schematic-hotspot-card__info {
-    padding: 14px 16px 13px;
+    padding: 36px 16px 8px;
   }
 
   .part-modal-detached .schematic-hotspot-card__title {
     margin-bottom: 5px;
-    padding-right: 36px;
+    padding-right: 0;
   }
 
   .part-modal-detached .schematic-hotspot-card__sku {
@@ -475,7 +479,7 @@
 
   .mobile-part-modal-overlay .schematic-hotspot-card {
     display: grid;
-    grid-template-columns: minmax(0, .96fr) minmax(0, 1.04fr);
+    grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr);
     grid-template-rows: auto auto auto;
     align-items: stretch;
     gap: 0;
@@ -539,15 +543,15 @@
     justify-content: center;
     gap: 7px;
     position: static;
-    padding: 30px 4px 8px clamp(12px, 3vw, 18px);
+    padding: 38px 0 8px clamp(10px, 2.5vw, 16px);
     overflow: visible;
   }
 
   .mobile-part-modal-overlay .schematic-hotspot-card__title {
     margin: 0;
-    padding: 0 42px 0 1px;
-    font-size: clamp(12px, calc(var(--hotspot-title-font-size, 16px) * 1.08), 19px);
-    line-height: 1.14;
+    padding: 0 0 0 1px;
+    font-size: clamp(15px, 4.2vw, 19px);
+    line-height: 1.2;
     letter-spacing: -.025em;
     font-weight: 760;
     text-wrap: pretty;

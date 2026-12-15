@@ -3,8 +3,8 @@
  *
  * Positioning wrapper ported from the legacy `Schematics.jsx` desktop
  * "detached modal" + mobile overlay behavior:
- *   - Desktop: a `.part-modal.part-modal-detached` div, `position: absolute`
- *     with inline `top`/`left` px computed relative to the diagram wrapper
+ *   - Desktop: a portaled `.part-modal.part-modal-detached` div, `position: fixed`
+ *     with inline `top`/`left` px computed from the diagram wrapper
  *     (the legacy `.schematic-container` equivalent here is the
  *     `.dtb-schematic-diagram-wrap` element, passed in via `wrapRef`),
  *     placed below the clicked hotspot and flipped above / clamped to the
@@ -18,6 +18,7 @@
  * user is interacting with the card controls.
  */
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import SchematicHotspotCard from './SchematicHotspotCard';
 
 const FOCUSABLE_SELECTOR = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
@@ -76,7 +77,18 @@ export default function SchematicPartDialog({ part, schematicContext, anchorRect
       ? { width: cardRef.current.offsetWidth, height: cardRef.current.offsetHeight }
       : null;
     const next = calculatePosition(anchorRect, wrapRect, modalSize);
-    if (next) setPosition(next);
+    if (!next) return;
+    const updatePosition = () => {
+      const current = wrapRef.current?.getBoundingClientRect();
+      if (current) setPosition({ top: current.top + next.top, left: current.left + next.left });
+    };
+    updatePosition();
+    window.addEventListener('scroll', updatePosition, true);
+    window.addEventListener('resize', updatePosition);
+    return () => {
+      window.removeEventListener('scroll', updatePosition, true);
+      window.removeEventListener('resize', updatePosition);
+    };
   }, [anchorRect, isMobile, wrapRef, part]);
 
   useLayoutEffect(() => {
@@ -154,7 +166,7 @@ export default function SchematicPartDialog({ part, schematicContext, anchorRect
   const dialogLabel = part.title ? `${part.title} details` : 'Part details';
 
   if (isMobile) {
-    return (
+    return createPortal((
       <>
         <div className="mobile-modal-backdrop" onClick={onClose} />
         <div
@@ -167,15 +179,14 @@ export default function SchematicPartDialog({ part, schematicContext, anchorRect
           onClick={stopDialogPointerPropagation}
           onPointerDown={stopDialogPointerPropagation}
           onPointerUp={stopDialogPointerPropagation}
-          style={{ zIndex: 1002, pointerEvents: 'auto' }}
         >
           <SchematicHotspotCard key={part.part_ref || part.sku || part.mpn} part={part} schematicContext={schematicContext} isMobile={isMobile} onClose={onClose} />
         </div>
       </>
-    );
+    ), document.fullscreenElement || document.body);
   }
 
-  return (
+  return createPortal((
     <div
       ref={cardRef}
       className={`part-modal part-modal-detached${anchorRect ? '' : ' part-modal--centered'}`}
@@ -185,13 +196,13 @@ export default function SchematicPartDialog({ part, schematicContext, anchorRect
       onPointerDown={stopDialogPointerPropagation}
       onPointerUp={stopDialogPointerPropagation}
       style={{
-        position: 'absolute',
+        position: 'fixed',
         ...(anchorRect ? { top: `${position.top}px`, left: `${position.left}px` } : {}),
-        zIndex: 1002,
+        zIndex: 'calc(var(--dtb-z-dialog, 1200) + 1)',
         pointerEvents: 'auto',
       }}
     >
       <SchematicHotspotCard key={part.part_ref || part.sku || part.mpn} part={part} schematicContext={schematicContext} isMobile={isMobile} onClose={onClose} />
     </div>
-  );
+  ), document.fullscreenElement || document.body);
 }
