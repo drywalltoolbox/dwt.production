@@ -1,0 +1,43 @@
+{
+  "observed_at_utc": "2026-12-14T17:56:44Z",
+  "site_property": "sc-domain:drywalltoolbox.com",
+  "read_only": true,
+  "search_console": {
+    "tools": "mcp__wordpress__wp_gsc_*",
+    "list_sites": {
+      "result": "success",
+      "sites": [],
+      "count": 0
+    },
+    "list_sitemaps": {
+      "result": "permission_denied",
+      "message": "Google Search Console refused the request: User does not have sufficient permission for site 'sc-domain:drywalltoolbox.com'."
+    },
+    "url_inspection": [
+      {
+        "url": "https://drywalltoolbox.com/parts/schematics/tapetech/ez-1/",
+        "result": "permission_denied",
+        "message": "You do not own this site, or the inspected URL is not part of this property."
+      },
+      {
+        "url": "https://drywalltoolbox.com/products/columbia-hot-mud-pump/",
+        "result": "permission_denied",
+        "message": "You do not own this site, or the inspected URL is not part of this property."
+      },
+      {
+        "url": "https://drywalltoolbox.com/",
+        "result": "permission_denied",
+        "message": "You do not own this site, or the inspected URL is not part of this property."
+      }
+    ]
+  },
+  "hosting_logs": {
+    "disabled_tool_lookup": {
+      "tool": "mcp__wordpress__wp_list_disabled_tools",
+      "query": "SiteGround access logs Googlebot server request logs",
+      "result": "no_matching_switched_off_tools",
+      "limitation": "This lists site switches only; it does not establish whether SiteGround logs can be exported outside this integration."
+    }
+  },
+  "interpretation": "Search Console performance access does not grant URL Inspection or sitemap-report access in this session. No Google indexing or Googlebot access conclusion is drawn from these permission failures."
+}

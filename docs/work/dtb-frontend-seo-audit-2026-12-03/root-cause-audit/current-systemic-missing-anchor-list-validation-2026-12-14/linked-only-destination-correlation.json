@@ -1,0 +1,15 @@
+{
+  "created_at_utc": "2026-12-15T02:31:43+00:00",
+  "population": {
+    "distinct_rendered_link_only_destinations": 0,
+    "distinct_rendered_link_only_paths": 0,
+    "destinations_with_http_observation": 0,
+    "http_status_counts": {},
+    "rendered_anchor_edge_count": 0,
+    "scope": "same-origin destinations outside sitemap linked from captured sitemap-page rendered DOMs"
+  },
+  "linked_route_http_evidence_file": null,
+  "rendered_evidence_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\rendered-dom-evidence-settled.jsonl",
+  "findings": [],
+  "destinations": []
+}

@@ -1,0 +1,41 @@
+{
+  "capture_started_at_utc": "2026-12-14T19:45:00Z",
+  "capture_completed_at_utc": "2026-12-14T19:45:30Z",
+  "tool": "Context.dev web_scrape; maxAgeMs=0; rendered HTML extracted",
+  "records": [
+    {
+      "url": "https://drywalltoolbox.com/products/columbia-box-filler",
+      "request_id": "e9019de5-f9d5-4883-b5fd-310dda6c0631",
+      "cache_metadata": {
+        "status": "miss",
+        "age_ms": 0
+      },
+      "rendered_dom_success": true,
+      "app_mounted": true,
+      "title": "Columbia Box Filler | Professional Flat Box Loading Tool",
+      "canonical": "https://drywalltoolbox.com/products/columbia-box-filler",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "h1": "Columbia Box Filler",
+      "brand_anchor_html": "<a class=\"dtb-pdp-header__brand-logo-wrap\" aria-label=\"Shop Columbia Tools products\" href=\"/products/brands/columbia-taping-tools\" data-discover=\"true\"><img alt=\"Columbia Tools logo\" class=\"dtb-pdp-header__brand-logo product-detail-brand-logo\" loading=\"eager\" decoding=\"async\" src=\"https://drywalltoolbox.com/assets/images/columbia-logo.12e110a7.svg\"></a>",
+      "brand_anchor_href": "/products/brands/columbia-taping-tools",
+      "returned_http_status_and_headers": "not exposed by Context.dev web_scrape"
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/ball-grip",
+      "request_id": "a328ceac-de40-45e0-a356-12e6d105bef9",
+      "cache_metadata": {
+        "status": "miss",
+        "age_ms": 0
+      },
+      "rendered_dom_success": true,
+      "app_mounted": true,
+      "title": "Platinum Drywall Tools Ball Grip H-03 | OEM Part",
+      "canonical": "https://drywalltoolbox.com/products/ball-grip",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "h1": "Ball Grip",
+      "brand_anchor_html": "<a class=\"dtb-pdp-header__brand-logo-wrap\" aria-label=\"Shop Platinum Drywall Tools products\" href=\"/products/brands/platinum\" data-discover=\"true\"><img alt=\"Platinum Drywall Tools logo\" class=\"dtb-pdp-header__brand-logo product-detail-brand-logo\" loading=\"eager\" decoding=\"async\" src=\"https://drywalltoolbox.com/assets/images/platinum_logo.f97a73c0.svg\"></a>",
+      "brand_anchor_href": "/products/brands/platinum",
+      "returned_http_status_and_headers": "not exposed by Context.dev web_scrape"
+    }
+  ]
+}

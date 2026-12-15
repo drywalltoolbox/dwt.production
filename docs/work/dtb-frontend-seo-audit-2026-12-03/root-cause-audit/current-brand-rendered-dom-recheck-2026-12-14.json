@@ -1,0 +1,75 @@
+{
+  "capture_method": "Context.dev browser scrape with maxAgeMs=0, 1365x900 viewport, 1200ms settle, rendered-DOM extraction",
+  "scope": "three live source pages: Columbia product, Platinum product, homepage",
+  "observations": [
+    {
+      "url": "https://drywalltoolbox.com/products/columbia-box-filler",
+      "request_id": "897db01d-aa72-4920-bdab-ed24779449bc",
+      "cache_status": "miss",
+      "title": "Columbia Box Filler | Professional Flat Box Loading Tool",
+      "h1": [
+        "Columbia Box Filler"
+      ],
+      "canonical": "https://drywalltoolbox.com/products/columbia-box-filler",
+      "brand_links": [
+        {
+          "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools",
+          "text": "Shop Columbia Tools products"
+        }
+      ],
+      "rendered_app_mounted": true,
+      "extraction_status": "success"
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/ball-grip",
+      "request_id": "dcbe1a76-0858-470f-a58c-3078b5192bfc",
+      "cache_status": "miss",
+      "title": "Platinum Drywall Tools Ball Grip H-03 | OEM Part",
+      "h1": [
+        "Ball Grip"
+      ],
+      "canonical": "https://drywalltoolbox.com/products/ball-grip",
+      "brand_links": [
+        {
+          "href": "https://drywalltoolbox.com/products/brands/platinum",
+          "text": "Shop Platinum Drywall Tools products"
+        }
+      ],
+      "rendered_app_mounted": true,
+      "extraction_status": "success"
+    },
+    {
+      "url": "https://drywalltoolbox.com/",
+      "request_id": "5a8faec1-edad-4fa9-a6a0-ece7b3643857",
+      "cache_status": "miss",
+      "title": "Drywall Toolbox",
+      "h1": [
+        "The NewStandard InDrywall Tools"
+      ],
+      "canonical": "https://drywalltoolbox.com/",
+      "brand_links": [
+        {
+          "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools",
+          "text": "Shop Columbia Tools"
+        },
+        {
+          "href": "https://drywalltoolbox.com/products/brands/platinum",
+          "text": "Shop Platinum Drywall Tools"
+        }
+      ],
+      "rendered_app_mounted": true,
+      "extraction_status": "success"
+    }
+  ],
+  "pairing_artifact": "current-brand-route-http-recheck-2026-12-14T2029Z.json",
+  "expected_behavior": "Rendered product/home brand links resolve to canonical sitemap taxonomy routes.",
+  "observed_behavior": "Both product pages and homepage point to stale aliases; paired HTTP capture returned HTTP 404 for both aliases and HTTP 200 for the canonical routes. Raw source HTML from both product pages and home uses canonical routes.",
+  "affected_count": 3,
+  "population_count": 3,
+  "affected_percent": 100.0,
+  "confidence": "high for these three current rendered pages and the paired HTTP results; whole-site affected-route count not remeasured in this capture",
+  "googlebot_access_log_status": "not_tested",
+  "google_url_inspection_status": "not_tested",
+  "recorded_at_utc": "2026-12-14T20:32:26Z",
+  "observation_timestamp_limitation": "Context.dev response did not provide per-navigation timestamps; recorded_at_utc is when this evidence artifact was written, not a claim of exact browser navigation time."
+}

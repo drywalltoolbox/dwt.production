@@ -1,0 +1,10 @@
+{
+  "timestamp_utc": "2026-12-14T20:15:08+00:00",
+  "status": "not_tested_robots_fetch_failed",
+  "robots_txt_http_status": 503,
+  "seed_sitemap_urls": 1,
+  "linked_urls_fetched": 0,
+  "robots_disallowed_skipped": null,
+  "frontier_remaining_at_cap_or_exit": null,
+  "interpretation": "the bounded linked-route crawl was not started because robots.txt did not return HTTP 200; crawl permission is unknown"
+}

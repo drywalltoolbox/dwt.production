@@ -1,0 +1,30 @@
+{
+  "capture_window_start_utc": "2026-12-14 19:21:27 UTC",
+  "capture_window_end_utc": "2026-12-14 19:22:12 UTC",
+  "requested_url": "https://drywalltoolbox.com/",
+  "request_id": "bf544e09-830a-4c02-b467-84e762cda5f4",
+  "cache_metadata": {
+    "status": "miss",
+    "age_ms": 0
+  },
+  "is_partial": true,
+  "metadata": {
+    "title": "Drywall Toolbox",
+    "canonicalUrl": "https://drywalltoolbox.com/",
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+  },
+  "rendered_dom": {
+    "brand_links": [
+      {
+        "text": "Shop Columbia Tools",
+        "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools"
+      },
+      {
+        "text": "Shop Platinum Drywall Tools",
+        "href": "https://drywalltoolbox.com/products/brands/platinum"
+      }
+    ]
+  },
+  "navigation_http_status": "not_exposed_by_scrape_tool",
+  "response_headers": "not_exposed_by_scrape_tool"
+}

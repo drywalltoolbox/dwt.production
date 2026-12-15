@@ -1,0 +1,772 @@
+{
+  "recorded_at_utc": "2026-12-14T20:50:05Z",
+  "batch": {
+    "id": "batch_d221ff27a6dc41d569cc3f2749845b34",
+    "status": "completed",
+    "mode": "scrape",
+    "format": "html",
+    "started_at_utc": "2026-12-14T20:47:53.306Z",
+    "completed_at_utc": "2026-12-14T20:48:14.628Z",
+    "submitted": 25,
+    "succeeded": 25,
+    "failed": 0,
+    "credits_net": 25,
+    "maxAgeMs": 0,
+    "rendered_html_parsed_locally": true,
+    "cache_bypassed": true
+  },
+  "selector_states": [
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=columbia&schematic_category=angleheads",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "22c99434-6fef-4852-b719-21da4d61d074",
+      "cache_status": "miss",
+      "html_chars": 26783,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Angle Heads schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Angle Head\">",
+          "label": "Angle Head",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=columbia&schematic_category=corner-boxes",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "5960c76d-6c91-462f-b7dc-861e7e89e5a9",
+      "cache_status": "miss",
+      "html_chars": 26791,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Corner Boxes schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Throttle Box\">",
+          "label": "Throttle Box",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=columbia&schematic_category=corner-flushers",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "e913173d-ed27-4bd0-95ff-31210c82f513",
+      "cache_status": "miss",
+      "html_chars": 28599,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Corner Flushers schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Combo Flusher\">",
+          "label": "Combo Flusher",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Direct Corner Flusher\">",
+          "label": "Direct Corner Flusher",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Standard Corner Flusher\">",
+          "label": "Standard Corner Flusher",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=columbia&schematic_category=corner-rollers",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "fb601426-c541-44e8-ad41-3d9d32905490",
+      "cache_status": "miss",
+      "html_chars": 28575,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Corner Rollers schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Corner Cobra\">",
+          "label": "Corner Cobra",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Inside Corner Roller\">",
+          "label": "Inside Corner Roller",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Standard Outside Corner Roller\">",
+          "label": "Standard Outside Corner Roller",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=columbia&schematic_category=applicators",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "da98b6d2-be01-462e-bfe0-3343103dbf69",
+      "cache_status": "miss",
+      "html_chars": 28636,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Applicators schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"2-Way Internal Corner Applicator\">",
+          "label": "2-Way Internal Corner Applicator",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"External Corner Applicator\">",
+          "label": "External Corner Applicator",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Inside Corner Applicator\">",
+          "label": "Inside Corner Applicator",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=columbia&schematic_category=finishing-boxes",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "bc9aa66f-810f-4445-b46e-b92e596e80f3",
+      "cache_status": "miss",
+      "html_chars": 28550,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Finishing Boxes schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Automatic Flat Box\">",
+          "label": "Automatic Flat Box",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Fat Boy Box\">",
+          "label": "Fat Boy Box",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Flat Box\">",
+          "label": "Flat Box",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=columbia&schematic_category=compound-tubes",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "0286f28f-ac68-4df9-b63a-a5eddf8aa794",
+      "cache_status": "miss",
+      "html_chars": 27694,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Compound Tubes schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Cam Lock Tube\">",
+          "label": "Cam Lock Tube",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Compound Tube\">",
+          "label": "Compound Tube",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=columbia&schematic_category=automatic-tapers",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "35cc0162-76eb-443a-8d39-3e3bebdbb5a3",
+      "cache_status": "miss",
+      "html_chars": 26805,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Automatic Tapers schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Predator Taper\">",
+          "label": "Predator Taper",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=level5&schematic_category=automatic-tapers",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "e0e76613-5b64-434a-8277-1df22748b688",
+      "cache_status": "miss",
+      "html_chars": 30559,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Automatic Tapers schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Cover Plate Assembly (Old Style) (7377)\">",
+          "label": "Cover Plate Assembly (Old Style) (7377)",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Cutter Chain Assembly (9333)\">",
+          "label": "Cutter Chain Assembly (9333)",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Drive Dog Assembly (7097)\">",
+          "label": "Drive Dog Assembly (7097)",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Gooser Assembly (7293)\">",
+          "label": "Gooser Assembly (7293)",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Taper Wheel Assembly (7218)\">",
+          "label": "Taper Wheel Assembly (7218)",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=columbia&schematic_category=pumps",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "7057781d-8345-42e4-a9b3-f80566fcb5a6",
+      "cache_status": "miss",
+      "html_chars": 29403,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Pumps schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Box Filler\">",
+          "label": "Box Filler",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Gooseneck Adapter\">",
+          "label": "Gooseneck Adapter",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Mud Pump\">",
+          "label": "Mud Pump",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Tall Boy Mud Pump\">",
+          "label": "Tall Boy Mud Pump",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=columbia&schematic_category=nailspotters",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "c810b336-78be-4e17-9b9f-4704d09028f7",
+      "cache_status": "miss",
+      "html_chars": 26787,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Nail Spotters schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Nailspotter\">",
+          "label": "Nailspotter",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=level5&schematic_category=corner-finishers",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "e12db3fc-707a-4909-bb7b-8f6517499317",
+      "cache_status": "miss",
+      "html_chars": 26780,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Corner Finishers schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"3.5&quot; Corner Finisher\">",
+          "label": "3.5&quot; Corner Finisher",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=columbia&schematic_category=handles",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "776fc5a3-7b7d-4159-9809-b8cff5d09db2",
+      "cache_status": "miss",
+      "html_chars": 30362,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Handles schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Closet Monster Flat Box Handle\">",
+          "label": "Closet Monster Flat Box Handle",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Flat Box Handle\">",
+          "label": "Flat Box Handle",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Long Extendable Handle\">",
+          "label": "Long Extendable Handle",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"One\">",
+          "label": "One",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Predator Matrix Handle\">",
+          "label": "Predator Matrix Handle",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=dura-stilts&schematic_category=stilts",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "02243488-ac5e-471d-8ad2-c4fd5796e90a",
+      "cache_status": "miss",
+      "html_chars": 26819,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Stilts schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"DURA III\">",
+          "label": "DURA III",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=columbia&schematic_category=semi-automatic-tapers",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "f99c8a4a-3a21-4759-96cd-250846b8faa7",
+      "cache_status": "miss",
+      "html_chars": 26813,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Semi-Automatic Tapers schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Semi-Automatic Taper\">",
+          "label": "Semi-Automatic Taper",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=tape-tech&schematic_category=corner-tools",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "52d920fb-f17c-4d1c-a23b-93ffa9e5c2b7",
+      "cache_status": "miss",
+      "html_chars": 31311,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Corner Tools schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"2.5-inch Corner Finisher (42TT)\">",
+          "label": "2.5-inch Corner Finisher (42TT)",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"3-inch EasyRoll Adjustable Corner Finisher (48TT)\">",
+          "label": "3-inch EasyRoll Adjustable Corner Finisher (48TT)",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Outside Corner Roller (17TT)\">",
+          "label": "Outside Corner Roller (17TT)",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Tapetech 15tte\">",
+          "label": "Tapetech 15tte",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Tapetech 40tt\">",
+          "label": "Tapetech 40tt",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Tapetech 45tt\">",
+          "label": "Tapetech 45tt",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=platinum&schematic_category=corner-finishers",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "0a431391-c496-4d51-9d44-1072e332e33a",
+      "cache_status": "miss",
+      "html_chars": 26803,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Corner Finishers schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Corner Finisher\">",
+          "label": "Corner Finisher",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=tape-tech&schematic_category=automatic-tapers",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "12e59b5e-d238-42bb-b19f-f583acf10813",
+      "cache_status": "miss",
+      "html_chars": 26791,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Automatic Tapers schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Automatic Taper (07TT)\">",
+          "label": "Automatic Taper (07TT)",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=platinum&schematic_category=finishing-boxes",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "ed1da71e-1aa9-45b1-993b-c0872e1b5908",
+      "cache_status": "miss",
+      "html_chars": 26785,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Finishing Boxes schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Flat Box\">",
+          "label": "Flat Box",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=level5&schematic_category=corner-rollers",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "c5a376b5-a577-44d0-bb51-d69fa676b664",
+      "cache_status": "miss",
+      "html_chars": 26759,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Corner Rollers schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Corner Roller\">",
+          "label": "Corner Roller",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=platinum&schematic_category=pumps",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "46c0fe4a-dca6-4369-a848-ade8971750cb",
+      "cache_status": "miss",
+      "html_chars": 26779,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Pumps schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Compound Pump\">",
+          "label": "Compound Pump",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=platinum&schematic_category=handles",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "aaca0419-60cc-446b-8815-a4ea9a9881f1",
+      "cache_status": "miss",
+      "html_chars": 29459,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Handles schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Corner Applicator Handle\">",
+          "label": "Corner Applicator Handle",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Corner Finisher Handle\">",
+          "label": "Corner Finisher Handle",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Corner Roller Handle\">",
+          "label": "Corner Roller Handle",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Flat Box Handle\">",
+          "label": "Flat Box Handle",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=tape-tech&schematic_category=handles",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "2eb1f18c-8d62-4d8b-a037-d66171eac525",
+      "cache_status": "miss",
+      "html_chars": 30496,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Handles schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Box XTender Handle (88TTE)\">",
+          "label": "Box XTender Handle (88TTE)",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media dtb-selector-card--tape-handle-preview\" aria-label=\"EasyFinish Box Handle Assemblies (81XXTT)\">",
+          "label": "EasyFinish Box Handle Assemblies (81XXTT)",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Fiberglass Support Handle (FHTT)\">",
+          "label": "Fiberglass Support Handle (FHTT)",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media dtb-selector-card--tape-handle-preview\" aria-label=\"Flat Box Handle Assemblies (80XXTT)\">",
+          "label": "Flat Box Handle Assemblies (80XXTT)",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Support Handle Extension (XHTT)\">",
+          "label": "Support Handle Extension (XHTT)",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=tape-tech&schematic_category=pumps",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "5cf79729-897f-46a1-aaee-bbc08468e018",
+      "cache_status": "miss",
+      "html_chars": 27641,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Pumps schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"EasyClean Loading Pump (76TT)\">",
+          "label": "EasyClean Loading Pump (76TT)",
+          "href": null
+        },
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Filler Adapter (90T)\">",
+          "label": "Filler Adapter (90T)",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=platinum&schematic_category=corner-rollers",
+      "status": "ok",
+      "credits_used": 1,
+      "request_id": "881aa1a3-9674-4ecf-8074-71fde0e5aa09",
+      "cache_status": "miss",
+      "html_chars": 26807,
+      "app_mounted": true,
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Corner Rollers schematics"
+      ],
+      "cards": [
+        {
+          "tag": "button",
+          "opening_tag": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Outside Corner Roller\">",
+          "label": "Outside Corner Roller",
+          "href": null
+        }
+      ],
+      "raw_dom_capture_status": "captured"
+    }
+  ],
+  "observation_limits": [
+    "Context batch returns batch start/completion but no per-page navigation timestamp or HTTP status/headers; paired direct HTTP capture is separate.",
+    "DOM parser records actual card tags and href attributes from rendered HTML."
+  ]
+}

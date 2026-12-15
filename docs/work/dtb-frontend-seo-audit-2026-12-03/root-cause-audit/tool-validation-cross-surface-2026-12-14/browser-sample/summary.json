@@ -1,0 +1,103 @@
+{
+  "audit_started_utc": "2026-12-14T18:37:21+00:00",
+  "audit_completed_utc": "2026-12-14T18:37:28+00:00",
+  "site": "https://drywalltoolbox.com",
+  "user_agent": "DTB-SEO-Root-Cause-Audit/1.0 (+read-only; contact=engineering@drywalltoolbox.com)",
+  "scope": "URLs discovered in fetched sitemap index and children; not all routes unless independently enumerated",
+  "sitemap_count": 1,
+  "url_count": 2,
+  "sitemap_errors": [],
+  "robots": {
+    "status": 200,
+    "timestamp_utc": "2026-12-14T18:37:21+00:00",
+    "headers": {
+      "Server": "nginx",
+      "Date": "Mon, 14 Dec 2026 18:37:21 GMT",
+      "Content-Type": "text/plain",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "Last-Modified": "Mon, 14 Dec 2026 15:16:47 GMT",
+      "ETag": "W/\"6b20085f-250\"",
+      "Expires": "Sat, 12 Jun 2027 15:48:05 GMT",
+      "Cache-Control": "max-age=15552000",
+      "X-CDN-C": "static",
+      "X-SG-CDN": "1",
+      "X-CE": "us-east4-279j",
+      "X-Proxy-Cache": "HIT",
+      "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+    },
+    "body": "User-agent: *\nAllow: /\n\n# Utility and account routes emit a noindex directive. Keep them crawlable so\n# search engines can read that directive; robots rules are not access controls.\n\n# Keep private WordPress surfaces and generic REST resources out of crawl queues.\n# More-specific exceptions preserve public read-only storefront rendering endpoints.\nDisallow: /wp-admin/\nDisallow: /wp-json/\nAllow: /wp-json/dtb/v1/catalog/\n# Do not add an end anchor: the public endpoint uses ?breakpoint=... query values.\nAllow: /wp-json/dtb/v1/design/config\n\nSitemap: https://drywalltoolbox.com/sitemap.xml\n",
+    "fetch_error": null
+  },
+  "checks": {
+    "route_inventory": "sitemap_only; internal hrefs recorded, not recursively crawled",
+    "http_and_raw_html": "tested",
+    "browser_rendering": "not_tested",
+    "google_url_inspection": "not_tested; requires authorized GSC property access",
+    "googlebot_origin_logs": "not_tested; requires hosting access logs with verified client identity",
+    "googlebot_user_agent_variance": "not_tested unless separately implemented",
+    "dns_ssl_firewall_origin_diagnostics": "not_tested"
+  },
+  "findings": [
+    {
+      "pattern": "non_200_sitemap_url",
+      "affected_count": 0,
+      "population_count": 2,
+      "affected_percent": 0.0,
+      "suspected_owner": "hosting/WordPress routing",
+      "confidence": "not_applicable",
+      "status": "no_matching_observation",
+      "urls": [],
+      "evidence_timestamps_utc": []
+    },
+    {
+      "pattern": "canonical_mismatch",
+      "affected_count": 0,
+      "population_count": 2,
+      "affected_percent": 0.0,
+      "suspected_owner": "DTB SEO canonicalization / route owner",
+      "confidence": "not_applicable",
+      "status": "no_matching_observation",
+      "urls": [],
+      "evidence_timestamps_utc": []
+    },
+    {
+      "pattern": "noindex_sitemap_url",
+      "affected_count": 0,
+      "population_count": 2,
+      "affected_percent": 0.0,
+      "suspected_owner": "WordPress headers or DTB SEO owner",
+      "confidence": "not_applicable",
+      "status": "no_matching_observation",
+      "urls": [],
+      "evidence_timestamps_utc": []
+    },
+    {
+      "pattern": "sitemap_url_without_incoming_link_from_fetched_sitemap_pages",
+      "affected_count": 1,
+      "population_count": 2,
+      "affected_percent": 50.0,
+      "suspected_owner": "internal-link architecture; incomplete route coverage",
+      "confidence": "low",
+      "status": "observed",
+      "urls": [
+        "https://drywalltoolbox.com/"
+      ],
+      "evidence_timestamps_utc": [
+        "2026-12-14T18:37:28+00:00"
+      ]
+    },
+    {
+      "pattern": "very_short_raw_content",
+      "affected_count": 0,
+      "population_count": 2,
+      "affected_percent": 0.0,
+      "suspected_owner": "route rendering / content owner",
+      "confidence": "not_applicable",
+      "status": "no_matching_observation",
+      "urls": [],
+      "evidence_timestamps_utc": []
+    }
+  ]
+}

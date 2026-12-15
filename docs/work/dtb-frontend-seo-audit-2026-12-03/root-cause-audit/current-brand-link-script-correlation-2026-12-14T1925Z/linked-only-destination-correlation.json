@@ -1,0 +1,262 @@
+{
+  "created_at_utc": "2026-12-14T19:25:22+00:00",
+  "population": {
+    "distinct_rendered_link_only_destinations": 2,
+    "distinct_rendered_link_only_paths": 2,
+    "destinations_with_http_observation": 2,
+    "http_status_counts": {
+      "404": 2
+    },
+    "rendered_anchor_edge_count": 4,
+    "scope": "same-origin destinations outside sitemap linked from captured sitemap-page rendered DOMs"
+  },
+  "linked_route_http_evidence_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\current-brand-destination-http.jsonl",
+  "rendered_evidence_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\current-brand-rendered-links.jsonl",
+  "findings": [
+    {
+      "pattern": "rendered_internal_destination_http_error",
+      "status": "observed",
+      "expected_behavior": "Every rendered same-origin anchor target resolves successfully or redirects to an appropriate canonical destination.",
+      "observed_behavior": "One or more rendered same-origin link-only destinations returned an HTTP status >= 400.",
+      "affected_urls": [
+        "https://drywalltoolbox.com/products/brands/columbia-taping-tools",
+        "https://drywalltoolbox.com/products/brands/platinum"
+      ],
+      "affected_destination_url_count": 2,
+      "affected_destination_path_count": 2,
+      "destination_url_population": 2,
+      "destination_path_population": 2,
+      "affected_destination_path_percent": 100.0,
+      "affected_source_page_link_edge_count": 4,
+      "rendered_link_only_source_page_edge_population": 4,
+      "affected_link_edge_percent": 100.0,
+      "affected_url_observations": [
+        {
+          "url": "https://drywalltoolbox.com/products/brands/columbia-taping-tools",
+          "observed_at_utc": "2026-12-14T19:20:28+00:00",
+          "status": 404,
+          "headers": {
+            "Server": "nginx",
+            "Date": "Mon, 14 Dec 2026 19:20:29 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Content-Length": "0",
+            "Connection": "close",
+            "X-Content-Type-Options": "nosniff",
+            "Referrer-Policy": "strict-origin-when-cross-origin",
+            "X-Frame-Options": "SAMEORIGIN",
+            "X-Permitted-Cross-Domain-Policies": "none",
+            "Strict-Transport-Security": "max-age=31536000",
+            "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+            "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+            "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+            "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+            "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+            "Access-Control-Max-Age": "86400",
+            "X-DTB-Version": "1.0.0",
+            "Expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+            "Cache-Control": "public, max-age=60",
+            "X-Cache-Enabled": "True",
+            "X-XSS-Protection": "1; mode=block",
+            "X-Httpd-Modphp": "1",
+            "X-CDN-C": "static",
+            "X-SG-CDN": "1",
+            "X-CE": "us-east4-5q6n",
+            "X-Proxy-Cache": "MISS",
+            "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+            "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+          },
+          "rendered_dom_status": "not_tested"
+        },
+        {
+          "url": "https://drywalltoolbox.com/products/brands/platinum",
+          "observed_at_utc": "2026-12-14T19:20:29+00:00",
+          "status": 404,
+          "headers": {
+            "Server": "nginx",
+            "Date": "Mon, 14 Dec 2026 19:20:30 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Content-Length": "0",
+            "Connection": "close",
+            "X-Content-Type-Options": "nosniff",
+            "Referrer-Policy": "strict-origin-when-cross-origin",
+            "X-Frame-Options": "SAMEORIGIN",
+            "X-Permitted-Cross-Domain-Policies": "none",
+            "Strict-Transport-Security": "max-age=31536000",
+            "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+            "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+            "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+            "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+            "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+            "Access-Control-Max-Age": "86400",
+            "X-DTB-Version": "1.0.0",
+            "Expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+            "Cache-Control": "public, max-age=60",
+            "X-Cache-Enabled": "True",
+            "X-XSS-Protection": "1; mode=block",
+            "X-Httpd-Modphp": "1",
+            "X-CDN-C": "static",
+            "X-SG-CDN": "1",
+            "X-CE": "us-east4-t9g1",
+            "X-Proxy-Cache": "MISS",
+            "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+            "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+          },
+          "rendered_dom_status": "not_tested"
+        }
+      ],
+      "suspected_architectural_owner": "frontend route/link generation and WordPress route/catalog resolution; exact owner requires source and runtime trace",
+      "confidence": "high for captured link incidence and HTTP status; causal owner unverified",
+      "required_verification": "Reproduce against current production, trace the rendered href to the frontend/catalog source, inspect route resolver behavior, and use Search Console/origin logs to assess Google impact."
+    }
+  ],
+  "destinations": [
+    {
+      "url": "https://drywalltoolbox.com/products/brands/columbia-taping-tools",
+      "route_identity": "/products/brands/columbia-taping-tools",
+      "sitemap_member": false,
+      "incoming_source_page_count": 2,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/",
+        "https://drywalltoolbox.com/products/columbia-box-filler"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/products/columbia-box-filler",
+          "anchor_text": "Shop Columbia Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/",
+          "anchor_text": "Shop Columbia Tools",
+          "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 404",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T19:20:28+00:00",
+        "status": 404,
+        "final_url": "https://drywalltoolbox.com/products/brands/columbia-taping-tools",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 19:20:29 GMT",
+          "Content-Type": "text/html; charset=UTF-8",
+          "Content-Length": "0",
+          "Connection": "close",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+          "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+          "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+          "Access-Control-Max-Age": "86400",
+          "X-DTB-Version": "1.0.0",
+          "Expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+          "Cache-Control": "public, max-age=60",
+          "X-Cache-Enabled": "True",
+          "X-XSS-Protection": "1; mode=block",
+          "X-Httpd-Modphp": "1",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-5q6n",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": null,
+        "canonical": null,
+        "meta_robots": null,
+        "x_robots_tag": null,
+        "noindex": null,
+        "h1_count": null,
+        "raw_text_chars": null,
+        "raw_text_sample": null,
+        "html_sha256": null,
+        "rendered_dom_status": "not_tested",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "internal anchor points to a destination returning an HTTP error; check frontend URL generation and server route/data ownership",
+      "confidence": "high for observed status and link incidence; cause unverified"
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/platinum",
+      "route_identity": "/products/brands/platinum",
+      "sitemap_member": false,
+      "incoming_source_page_count": 2,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/",
+        "https://drywalltoolbox.com/products/ball-grip"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/products/ball-grip",
+          "anchor_text": "Shop Platinum Drywall Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/platinum"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/",
+          "anchor_text": "Shop Platinum Drywall Tools",
+          "href": "https://drywalltoolbox.com/products/brands/platinum"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 404",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T19:20:29+00:00",
+        "status": 404,
+        "final_url": "https://drywalltoolbox.com/products/brands/platinum",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 19:20:30 GMT",
+          "Content-Type": "text/html; charset=UTF-8",
+          "Content-Length": "0",
+          "Connection": "close",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+          "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+          "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+          "Access-Control-Max-Age": "86400",
+          "X-DTB-Version": "1.0.0",
+          "Expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+          "Cache-Control": "public, max-age=60",
+          "X-Cache-Enabled": "True",
+          "X-XSS-Protection": "1; mode=block",
+          "X-Httpd-Modphp": "1",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-t9g1",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": null,
+        "canonical": null,
+        "meta_robots": null,
+        "x_robots_tag": null,
+        "noindex": null,
+        "h1_count": null,
+        "raw_text_chars": null,
+        "raw_text_sample": null,
+        "html_sha256": null,
+        "rendered_dom_status": "not_tested",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "internal anchor points to a destination returning an HTTP error; check frontend URL generation and server route/data ownership",
+      "confidence": "high for observed status and link incidence; cause unverified"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "fixture": "local synthetic HTTP server: robots.txt=503, sitemap=200 with one route",
+  "robots_permission_reported": "not tested; not misclassified as allowed",
+  "robots_disallowed_finding": {
+    "status": "no_matching_observation",
+    "affected_count": 0
+  },
+  "linked_crawl": "not started because robots permission is unknown",
+  "passed": true
+}

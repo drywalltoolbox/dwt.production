@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-12-15T02:00:12+00:00",
+  "sitemap_population_count": 777,
+  "source_sitemap_rows_fetched": 12,
+  "linked_route_seed_count": 129,
+  "linked_urls_fetched": 20,
+  "max_depth": 1,
+  "url_cap": 20,
+  "depth_counts": {
+    "1": 20
+  },
+  "status_counts": {
+    "200": 20
+  },
+  "linked_only_count": 1,
+  "sitemap_overlap_count": 19,
+  "sitemap_only_count": 758,
+  "robots_disallowed_skipped": 0,
+  "frontier_remaining_at_cap_or_exit": 109,
+  "interpretation": "bounded link discovery seeded from links on fetched source pages; sitemap membership uses the complete sitemap inventory even when the source-page fetch is limited; no indexing verdict"
+}

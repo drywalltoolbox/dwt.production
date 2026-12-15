@@ -1,0 +1,532 @@
+{
+  "observed_at_utc": "2026-12-14T17:33:36.379716+00:00",
+  "source_population": 777,
+  "source_status_counts": {
+    "200": 777
+  },
+  "all_route_content_ready": true,
+  "page_errors": 0,
+  "unique_rendered_internal_anchor_edges_after_per_page_href_dedup": 20792,
+  "unique_normalized_rendered_destinations": 735,
+  "sitemap_url_population": 777,
+  "sitemap_urls_with_incoming_rendered_anchor": 714,
+  "sitemap_urls_without_incoming_rendered_anchor": 63,
+  "product_sitemap_population": 665,
+  "product_urls_with_incoming_rendered_anchor": 665,
+  "product_urls_without_incoming_rendered_anchor": 0,
+  "zero_impression_product_urls": 611,
+  "zero_impression_products_with_rendered_incoming_anchor": 611,
+  "zero_impression_products_without_rendered_incoming_anchor": 0,
+  "zero_impression_products_with_raw_html_incoming_anchor": 166,
+  "zero_impression_products_raw_unlinked_but_rendered_linked": 445,
+  "rendered_public_destinations_not_in_sitemap": [
+    {
+      "url": "https://drywalltoolbox.com/dashboard",
+      "incoming_source_count": 719,
+      "sources": [
+        "/",
+        "/calculators",
+        "/category/angle-boxes-corner-applicators",
+        "/category/applicator-heads",
+        "/category/automatic-tapers",
+        "/category/automatic-taping-tools",
+        "/category/automatic-tool-sets-kits",
+        "/category/bead-hoppers",
+        "/category/compound-tubes",
+        "/category/corner-bead-rollers"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/login",
+      "incoming_source_count": 719,
+      "sources": [
+        "/",
+        "/calculators",
+        "/category/angle-boxes-corner-applicators",
+        "/category/applicator-heads",
+        "/category/automatic-tapers",
+        "/category/automatic-taping-tools",
+        "/category/automatic-tool-sets-kits",
+        "/category/bead-hoppers",
+        "/category/compound-tubes",
+        "/category/corner-bead-rollers"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/brands/columbia-taping-tools",
+      "incoming_source_count": 1,
+      "sources": [
+        "/products/brands/columbia-tools"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/brands/dura-stilts",
+      "incoming_source_count": 1,
+      "sources": [
+        "/products/brands/dura-stilts"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/brands/level5",
+      "incoming_source_count": 1,
+      "sources": [
+        "/products/brands/level5"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/brands/platinum",
+      "incoming_source_count": 1,
+      "sources": [
+        "/products/brands/platinum-drywall-tools"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/brands/surpro",
+      "incoming_source_count": 1,
+      "sources": [
+        "/products/brands/surpro"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/brands/tapetech",
+      "incoming_source_count": 1,
+      "sources": [
+        "/products/brands/tapetech"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/brands/usg-sheetrock-tools",
+      "incoming_source_count": 1,
+      "sources": [
+        "/products/brands/usg-sheetrock-tools"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/columbia-taping-tools",
+      "incoming_source_count": 352,
+      "sources": [
+        "/",
+        "/products/1-16-x-1-2-cotter-pin",
+        "/products/1-16-x-1-4-split-pin-ss",
+        "/products/1-16-x-3-4-cotter-pin",
+        "/products/1-2-x-7-8-flat-washer",
+        "/products/1-4-20-castle-nut",
+        "/products/1-4-20-hex-nut",
+        "/products/1-4-20-nyloc-jam-nut",
+        "/products/1-4-20-x-1-1-2-hex-bolt",
+        "/products/1-4-20-x-1-2-flathead-socket"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/columbia-taping-tools/categories/all-products",
+      "incoming_source_count": 1,
+      "sources": [
+        "/products/brands/columbia-tools"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/dura-stilts/categories/all-products",
+      "incoming_source_count": 1,
+      "sources": [
+        "/products/brands/dura-stilts"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/level5/categories/all-products",
+      "incoming_source_count": 1,
+      "sources": [
+        "/products/brands/level5"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/platinum",
+      "incoming_source_count": 41,
+      "sources": [
+        "/",
+        "/products/ball-grip",
+        "/products/brands",
+        "/products/flat-box-door-wiper",
+        "/products/platinum-10-flat-box-door-rubber-wiper-gasket-2nd-generation",
+        "/products/platinum-2-inch-3-inch-nail-spotter-domed-hex-cap-nut",
+        "/products/platinum-2-inch-3-inch-nail-spotter-linkage-arm-assembly",
+        "/products/platinum-2-inch-3-inch-nail-spotter-pivot-spacer-sleeve",
+        "/products/platinum-2-inch-3-inch-nail-spotter-split-nylon-flange-bushing",
+        "/products/platinum-4-flat-applicator"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/platinum/categories/all-products",
+      "incoming_source_count": 1,
+      "sources": [
+        "/products/brands/platinum-drywall-tools"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/surpro/categories/all-products",
+      "incoming_source_count": 1,
+      "sources": [
+        "/products/brands/surpro"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/tapetech/categories/all-products",
+      "incoming_source_count": 1,
+      "sources": [
+        "/products/brands/tapetech"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/usg-sheetrock-tools/categories/all-products",
+      "incoming_source_count": 1,
+      "sources": [
+        "/products/brands/usg-sheetrock-tools"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/repairs/start",
+      "incoming_source_count": 3,
+      "sources": [
+        "/repairs",
+        "/repairs/packages",
+        "/terms-of-service"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/repairs/track",
+      "incoming_source_count": 2,
+      "sources": [
+        "/repairs",
+        "/terms-of-service"
+      ]
+    },
+    {
+      "url": "https://drywalltoolbox.com/returns",
+      "incoming_source_count": 5,
+      "sources": [
+        "/policies",
+        "/privacy-policy",
+        "/return-policy",
+        "/shipping-policy",
+        "/terms-of-service"
+      ]
+    }
+  ],
+  "sitemap_urls_without_rendered_inlinks": [
+    {
+      "url": "https://drywalltoolbox.com/category/corner-bead-tools",
+      "route_type": "category",
+      "raw_html_incoming_count": 2
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/hanging-tools",
+      "route_type": "category",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/category/taping-finishing-tools",
+      "route_type": "category",
+      "raw_html_incoming_count": 2
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/2-way-internal-corner",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/angle-head",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/automatic-flat-box",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/box-filler",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/cam-lock-tube",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/closet-monster-flat-box-handle",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/combo-flusher",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/compound-tube",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/corner-cobra",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/direct-corner-flusher",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/external-corner-applicator",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/fat-boy-box",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/flat-box",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/flat-box-handle",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/gooseneck-adapter",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/inside-corner-applicator",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/inside-corner-roller",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/long-extendable-handle",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/matrix",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/mud-pump",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/nailspotter",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/one",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/predator-taper",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/semi-automatic-taper",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/standard-corner-flusher",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/standard-outside-corner-roller",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/tall-boy-mud-pump",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/throttle-box",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/dura-stilts/dura-iii",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/level5/4-734-3-5-corner-finisher",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/level5/7097-drive-dog-assembly",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/level5/7218-taper-wheel-assembly",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/level5/7293-gooser-assembly",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/level5/7377-cover-plate-assembly-old-style",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/level5/9333-cutter-chain-assembly",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/level5/corner-roller-4-707",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/platinum/compound-pump",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/platinum/corner-applicator-handle",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/platinum/corner-finisher",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/platinum/corner-finisher-handle",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/platinum/corner-roller-handle",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/platinum/flat-box",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/platinum/flat-box-handle",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/platinum/outside-corner-roller",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/07tt",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/15tte",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/17tt",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/40tt",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/42tt",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/45tt",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/48tt",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/76tt",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/80xxtt",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/81xxtt",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/88tte",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/90t",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/fhtt",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/xhtt",
+      "route_type": "schematic",
+      "raw_html_incoming_count": 0
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/columbia-tools",
+      "route_type": "brand",
+      "raw_html_incoming_count": 353
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/platinum-drywall-tools",
+      "route_type": "brand",
+      "raw_html_incoming_count": 42
+    }
+  ],
+  "evidence_file": "rendered-link-discovery.jsonl"
+}

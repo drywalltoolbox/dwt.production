@@ -1,0 +1,143 @@
+{
+  "created_at_utc": "2026-12-14T20:57:59+00:00",
+  "site_host": "drywalltoolbox.com",
+  "sitemap_population": 777,
+  "systemic_patterns": {
+    "raw_html_identity": {
+      "status": "no_matching_observation",
+      "population_count": 777,
+      "affected_count": 0,
+      "affected_percent": 0.0,
+      "successful_html_population": 777,
+      "successful_urls_without_html_hash": 0,
+      "unique_successful_html_hashes": 777,
+      "duplicate_hash_group_count": 0,
+      "urls_in_duplicate_groups": 0,
+      "duplicate_url_percent_of_population": 0.0,
+      "duplicate_url_percent_of_successful_html": 0.0,
+      "expected_behavior": "Different public routes should deliver route-appropriate HTML; byte-identical bodies across distinct routes warrant inspection as a possible shared fallback or route-rendering defect.",
+      "observed_behavior": "No byte-identical full response bodies were found among successful responses with captured hashes.",
+      "affected_urls": [],
+      "suspected_owner": "server HTML rendering and route-content owner; causal owner remains unverified",
+      "confidence": "high for the exact-body comparison across the supplied captured population",
+      "rendered_dom_status": "not_tested by the raw HTML fingerprint; see separately correlated rendered evidence",
+      "google_url_inspection_status": "not inferred by raw HTML identity comparison; use separate URL Inspection evidence",
+      "verified_googlebot_access_log_status": "not inferred by raw HTML identity comparison; use separate verified access-log evidence",
+      "outstanding_verification": [
+        "Google URL Inspection for Google's fetch and canonical decision",
+        "verified production access logs for actual Googlebot requests"
+      ],
+      "by_route_type": {
+        "brand": {
+          "successful_urls": 7,
+          "unique_full_body_hashes": 7,
+          "duplicate_hash_groups": 0,
+          "urls_in_duplicate_groups": 0,
+          "duplicate_url_percent": 0.0
+        },
+        "brands_hub": {
+          "successful_urls": 1,
+          "unique_full_body_hashes": 1,
+          "duplicate_hash_groups": 0,
+          "urls_in_duplicate_groups": 0,
+          "duplicate_url_percent": 0.0
+        },
+        "category": {
+          "successful_urls": 30,
+          "unique_full_body_hashes": 30,
+          "duplicate_hash_groups": 0,
+          "urls_in_duplicate_groups": 0,
+          "duplicate_url_percent": 0.0
+        },
+        "other": {
+          "successful_urls": 15,
+          "unique_full_body_hashes": 15,
+          "duplicate_hash_groups": 0,
+          "urls_in_duplicate_groups": 0,
+          "duplicate_url_percent": 0.0
+        },
+        "parts": {
+          "successful_urls": 1,
+          "unique_full_body_hashes": 1,
+          "duplicate_hash_groups": 0,
+          "urls_in_duplicate_groups": 0,
+          "duplicate_url_percent": 0.0
+        },
+        "product": {
+          "successful_urls": 665,
+          "unique_full_body_hashes": 665,
+          "duplicate_hash_groups": 0,
+          "urls_in_duplicate_groups": 0,
+          "duplicate_url_percent": 0.0
+        },
+        "schematic": {
+          "successful_urls": 58,
+          "unique_full_body_hashes": 58,
+          "duplicate_hash_groups": 0,
+          "urls_in_duplicate_groups": 0,
+          "duplicate_url_percent": 0.0
+        }
+      },
+      "duplicate_groups": [],
+      "evidence_file": "url-evidence.jsonl",
+      "interpretation": "A matching full-response SHA-256 is exact byte identity for the captured response body. No duplicate hash does not rule out semantically similar copy, canonical conflicts, or Google's rendering and indexing decisions."
+    }
+  },
+  "rendered_source_population": 777,
+  "rendered_source_coverage": {
+    "sitemap_sources_observed": 777,
+    "sitemap_source_total": 777,
+    "coverage_percent": 100.0,
+    "complete": true,
+    "status": "complete"
+  },
+  "gsc_page_rows": 99,
+  "gsc_distinct_site_paths": 90,
+  "gsc_query": {
+    "start_date": "2026-09-15",
+    "end_date": "2026-12-13",
+    "captured_at_utc": "2026-12-14 20:54:48 UTC"
+  },
+  "sitemap_urls_with_page_performance_row": 61,
+  "sitemap_urls_without_page_performance_row": 716,
+  "without_page_row_percent": 92.15,
+  "without_page_row_by_route_type": {
+    "other": 11,
+    "product": 611,
+    "category": 29,
+    "schematic": 58,
+    "brand": 7
+  },
+  "zero_rendered_inlink_urls_with_no_performance_row": 63,
+  "raw_unlinked_but_rendered_linked_urls_with_no_performance_row": 447,
+  "no_performance_urls_with_observed_rendered_inlink_in_captured_sources": 653,
+  "gsc_url_inspection": {
+    "status": "request_refused",
+    "routes_with_evidence": 3,
+    "observations_by_status": {
+      "request_refused": 4
+    },
+    "input_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\google-url-inspection-evidence-2026-12-14T2022Z.jsonl",
+    "scope_note": "evidence routes are a targeted sample; this is not complete sitemap inspection coverage"
+  },
+  "verified_googlebot_access_logs": {
+    "status": "not_tested; no production access log supplied"
+  },
+  "google_common_crawler_ip_ranges": null,
+  "checks": {
+    "indexing_status": "not_inferred_from_performance_rows"
+  },
+  "url_evidence_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\current-full-raw-crawl-2026-12-14T2027Z\\url-evidence.jsonl",
+  "rendered_evidence_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\rendered-link-discovery.jsonl",
+  "gsc_evidence_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\google-search-console-performance-normalized-2026-12-14T2054Z.json",
+  "url_correlation_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\current-full-cross-surface-correlation-2026-12-14T2054Z\\url-correlation.jsonl",
+  "route_inventory_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\current-full-cross-surface-correlation-2026-12-14T2054Z\\route-inventory-source-reconciliation.json",
+  "linked_only_destination_correlation_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\current-full-cross-surface-correlation-2026-12-14T2054Z\\linked-only-destination-correlation.json",
+  "linked_only_destination_count": 26,
+  "linked_only_destinations_with_http_observation": 15,
+  "linked_only_destination_http_status_counts": {
+    "200": 15
+  },
+  "route_inventory_react_patterns": 47,
+  "route_inventory_unmatched_sitemap_paths": 0
+}

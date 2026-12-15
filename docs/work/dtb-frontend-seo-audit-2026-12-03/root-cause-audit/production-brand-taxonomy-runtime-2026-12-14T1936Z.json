@@ -1,0 +1,194 @@
+{
+  "observation_window_start_utc": "2026-12-14 19:39:37 UTC",
+  "observation_window_end_utc": "2026-12-14 19:39:39 UTC",
+  "taxonomies_result": {
+    "taxonomies": [
+      {
+        "slug": "category",
+        "name": "Categories",
+        "description": "",
+        "rest_base": "categories",
+        "types": [
+          "post"
+        ],
+        "hierarchical": true,
+        "rest_api": true
+      },
+      {
+        "slug": "post_tag",
+        "name": "Tags",
+        "description": "",
+        "rest_base": "tags",
+        "types": [
+          "post"
+        ],
+        "hierarchical": false,
+        "rest_api": true
+      },
+      {
+        "slug": "nav_menu",
+        "name": "Navigation Menus",
+        "description": "",
+        "rest_base": "menus",
+        "types": [
+          "nav_menu_item"
+        ],
+        "hierarchical": false,
+        "rest_api": true
+      },
+      {
+        "slug": "wp_pattern_category",
+        "name": "Pattern Categories",
+        "description": "",
+        "rest_base": "wp_pattern_category",
+        "types": [
+          "wp_block"
+        ],
+        "hierarchical": false,
+        "rest_api": true
+      },
+      {
+        "slug": "product_brand",
+        "name": "Product brands",
+        "description": "",
+        "rest_base": "product_brand",
+        "types": [
+          "product"
+        ],
+        "hierarchical": true,
+        "rest_api": true
+      },
+      {
+        "slug": "product_cat",
+        "name": "Product categories",
+        "description": "",
+        "rest_base": "product_cat",
+        "types": [
+          "product"
+        ],
+        "hierarchical": true,
+        "rest_api": true
+      },
+      {
+        "slug": "product_tag",
+        "name": "Product tags",
+        "description": "",
+        "rest_base": "product_tag",
+        "types": [
+          "product"
+        ],
+        "hierarchical": false,
+        "rest_api": true
+      },
+      {
+        "slug": "dtb_guide_topic",
+        "name": "Guide Topics",
+        "description": "",
+        "rest_base": "guide-topics",
+        "types": [
+          "dtb_guide"
+        ],
+        "hierarchical": true,
+        "rest_api": true
+      },
+      {
+        "slug": "wp_knowledge_type",
+        "name": "Guideline Types",
+        "description": "",
+        "rest_base": "wp_knowledge_type",
+        "types": [
+          "wp_knowledge"
+        ],
+        "hierarchical": true,
+        "rest_api": true
+      }
+    ]
+  },
+  "brand_terms_result": {
+    "taxonomy": "product_brand",
+    "terms": [
+      {
+        "id": 7219,
+        "name": "Columbia Tools",
+        "slug": "columbia-tools",
+        "description": "",
+        "parent": 0,
+        "count": 350,
+        "term_taxonomy_id": 7219,
+        "term_group": 0,
+        "url": "https://drywalltoolbox.com/brand/columbia-tools/"
+      },
+      {
+        "id": 7610,
+        "name": "Dura-Stilts",
+        "slug": "dura-stilts",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "term_taxonomy_id": 7610,
+        "term_group": 0,
+        "url": "https://drywalltoolbox.com/brand/dura-stilts/"
+      },
+      {
+        "id": 7616,
+        "name": "LEVEL5",
+        "slug": "level5",
+        "description": "",
+        "parent": 0,
+        "count": 26,
+        "term_taxonomy_id": 7616,
+        "term_group": 0,
+        "url": "https://drywalltoolbox.com/brand/level5/"
+      },
+      {
+        "id": 7656,
+        "name": "Platinum Drywall Tools",
+        "slug": "platinum-drywall-tools",
+        "description": "",
+        "parent": 0,
+        "count": 39,
+        "term_taxonomy_id": 7656,
+        "term_group": 0,
+        "url": "https://drywalltoolbox.com/brand/platinum-drywall-tools/"
+      },
+      {
+        "id": 7715,
+        "name": "SurPro",
+        "slug": "surpro",
+        "description": "",
+        "parent": 0,
+        "count": 8,
+        "term_taxonomy_id": 7715,
+        "term_group": 0,
+        "url": "https://drywalltoolbox.com/brand/surpro/"
+      },
+      {
+        "id": 7719,
+        "name": "TapeTech",
+        "slug": "tapetech",
+        "description": "",
+        "parent": 0,
+        "count": 229,
+        "term_taxonomy_id": 7719,
+        "term_group": 0,
+        "url": "https://drywalltoolbox.com/brand/tapetech/"
+      },
+      {
+        "id": 7727,
+        "name": "USG Sheetrock Tools",
+        "slug": "usg-sheetrock-tools",
+        "description": "",
+        "parent": 0,
+        "count": 12,
+        "term_taxonomy_id": 7727,
+        "term_group": 0,
+        "url": "https://drywalltoolbox.com/brand/usg-sheetrock-tools/"
+      }
+    ],
+    "total": 7,
+    "total_pages": 1,
+    "page": 1,
+    "per_page": 100
+  },
+  "scope": "Read-only WordPress runtime taxonomy and term observations; does not test route callback execution."
+}

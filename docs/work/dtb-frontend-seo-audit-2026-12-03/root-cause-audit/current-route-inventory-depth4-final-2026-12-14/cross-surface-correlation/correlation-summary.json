@@ -1,0 +1,51 @@
+{
+  "created_at_utc": "2026-12-14T18:53:58+00:00",
+  "site_host": "drywalltoolbox.com",
+  "sitemap_population": 777,
+  "rendered_source_population": 777,
+  "gsc_page_rows": 99,
+  "gsc_distinct_site_paths": 90,
+  "gsc_query": {
+    "start_date": "2026-09-14",
+    "end_date": "2026-12-13",
+    "captured_at_utc": "2026-12-14 17:15:34 UTC"
+  },
+  "sitemap_urls_with_page_performance_row": 61,
+  "sitemap_urls_without_page_performance_row": 716,
+  "without_page_row_percent": 92.15,
+  "without_page_row_by_route_type": {
+    "other": 11,
+    "product": 611,
+    "category": 29,
+    "schematic": 58,
+    "brand": 7
+  },
+  "zero_rendered_inlink_urls_with_no_performance_row": 63,
+  "raw_unlinked_but_rendered_linked_urls_with_no_performance_row": 447,
+  "gsc_url_inspection": {
+    "status": "not_tested; no URL Inspection evidence supplied",
+    "routes_with_evidence": 0,
+    "input_file": null
+  },
+  "verified_googlebot_access_logs": {
+    "status": "not_tested; no production access log supplied"
+  },
+  "google_common_crawler_ip_ranges": null,
+  "checks": {
+    "indexing_status": "not_inferred_from_performance_rows"
+  },
+  "url_evidence_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\current-route-inventory-depth4-final-2026-12-14\\url-evidence.jsonl",
+  "rendered_evidence_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\rendered-link-discovery.jsonl",
+  "gsc_evidence_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\gsc-page-performance-2026-09-14_2026-12-13.json",
+  "url_correlation_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\current-route-inventory-depth4-final-2026-12-14\\cross-surface-correlation\\url-correlation.jsonl",
+  "route_inventory_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\current-route-inventory-depth4-final-2026-12-14\\cross-surface-correlation\\route-inventory-source-reconciliation.json",
+  "linked_only_destination_correlation_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\current-route-inventory-depth4-final-2026-12-14\\cross-surface-correlation\\linked-only-destination-correlation.json",
+  "linked_only_destination_count": 26,
+  "linked_only_destinations_with_http_observation": 26,
+  "linked_only_destination_http_status_counts": {
+    "200": 21,
+    "404": 5
+  },
+  "route_inventory_react_patterns": 47,
+  "route_inventory_unmatched_sitemap_paths": 0
+}

@@ -1,0 +1,19 @@
+{
+  "timestamp_utc": "2026-12-14T16:55:05+00:00",
+  "seed_sitemap_urls": 20,
+  "linked_urls_fetched": 40,
+  "max_depth": 2,
+  "url_cap": 40,
+  "depth_counts": {
+    "1": 40
+  },
+  "status_counts": {
+    "200": 40
+  },
+  "linked_only_count": 29,
+  "sitemap_overlap_count": 11,
+  "sitemap_only_count": 9,
+  "robots_disallowed_skipped": 0,
+  "frontier_remaining_at_cap_or_exit": 398,
+  "interpretation": "bounded link discovery; no indexing verdict"
+}

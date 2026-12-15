@@ -1,0 +1,15 @@
+{
+  "started_at_utc": "2026-12-14T18:39:24+00:00",
+  "completed_at_utc": "2026-12-14T18:39:36+00:00",
+  "requested_url_count": 2,
+  "rendered_ready_count": 0,
+  "not_ready_count": 2,
+  "http_status_counts": {
+    "502": 2
+  },
+  "page_error_count": 0,
+  "console_error_count": 2,
+  "failed_request_count": 0,
+  "scope": "opt-in, bounded Chromium rendering of sitemap-discovered public routes; a local browser result does not establish Google rendering",
+  "evidence_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\tool-validation-cross-surface-2026-12-14\\browser-sample-recheck\\rendered-link-discovery.jsonl"
+}

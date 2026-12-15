@@ -1,0 +1,23 @@
+{
+  "observed_at_utc": "2026-12-14T18:15:48Z",
+  "source": "MCP DTB read-only runtime diagnostics",
+  "site": {
+    "url": "https://drywalltoolbox.com",
+    "wordpress_url": "https://drywalltoolbox.com/wp",
+    "environment": "production",
+    "wordpress_version": "7.2",
+    "php_version": "8.2.36",
+    "database_server_info": "8.4.11-12"
+  },
+  "cache_integration": {
+    "siteground_speed_optimizer_present": true,
+    "siteground_purge_function_available": true,
+    "external_object_cache": true,
+    "wp_cache_flush_available": true
+  },
+  "limits": [
+    "These flags establish runtime integration availability only.",
+    "They do not show whether a given page response was served from cache, cache hit/miss behavior, firewall decisions, DNS resolver path, or origin access-log events."
+  ],
+  "production_changes": false
+}

@@ -1,0 +1,364 @@
+{
+  "captured_at_utc": "2026-12-14 21:00:50 UTC",
+  "accessible_root": "/home/customer/www/drywalltoolbox.com/public_html",
+  "listings": {
+    "errors": {
+      "path": "errors",
+      "total": 38,
+      "items": [
+        {
+          "name": "400.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "401.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "402.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "403.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "404.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "405.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "406.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "408.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "409.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "410.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "411.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "412.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "413.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "414.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "415.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "416.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "417.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "421.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "422.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "423.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "424.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "426.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "428.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "429.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "431.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "451.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "500.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "501.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "502.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "503.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "504.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "505.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "507.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "508.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "511.html",
+          "type": "file",
+          "size": 2243,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "dtb-logo-black.webp",
+          "type": "file",
+          "size": 26468,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "error-page.js",
+          "type": "file",
+          "size": 3393,
+          "modified": "2026-12-14T15:16:47+00:00"
+        },
+        {
+          "name": "error.css",
+          "type": "file",
+          "size": 5220,
+          "modified": "2026-12-14T15:16:47+00:00"
+        }
+      ]
+    },
+    "wp_content": {
+      "path": "wp/wp-content",
+      "total": 17,
+      "items": [
+        {
+          "name": ".htaccess",
+          "type": "file",
+          "size": 249,
+          "modified": "2026-08-26T02:37:25+00:00"
+        },
+        {
+          "name": "advanced-cache.php",
+          "type": "file",
+          "size": 494,
+          "modified": "2026-11-12T12:48:36+00:00"
+        },
+        {
+          "name": "cache",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-14T15:20:01+00:00"
+        },
+        {
+          "name": "debug.log",
+          "type": "file",
+          "size": 1278766,
+          "modified": "2026-10-15T06:26:58+00:00"
+        },
+        {
+          "name": "dtb-mcp-admin-backups",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-13T22:51:11+00:00"
+        },
+        {
+          "name": "jetpack-waf",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-04T22:17:54+00:00"
+        },
+        {
+          "name": "mu-plugins",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-11T11:57:58+00:00"
+        },
+        {
+          "name": "object-cache-socket-missing.php",
+          "type": "file",
+          "size": 12600,
+          "modified": "2026-10-31T17:17:59+00:00"
+        },
+        {
+          "name": "object-cache.php",
+          "type": "file",
+          "size": 12599,
+          "modified": "2026-12-03T18:11:33+00:00"
+        },
+        {
+          "name": "plugins",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-12T21:05:54+00:00"
+        },
+        {
+          "name": "sgo-config.php",
+          "type": "file",
+          "size": 977,
+          "modified": "2026-12-14T15:20:00+00:00"
+        },
+        {
+          "name": "sgs_encrypt_key.php",
+          "type": "file",
+          "size": 77,
+          "modified": "2026-08-27T05:36:22+00:00"
+        },
+        {
+          "name": "themes",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-09T23:44:26+00:00"
+        },
+        {
+          "name": "updraft",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-11-10T21:22:57+00:00"
+        },
+        {
+          "name": "upgrade",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-12T21:05:54+00:00"
+        },
+        {
+          "name": "upgrade-temp-backup",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-10T07:47:13+00:00"
+        },
+        {
+          "name": "uploads",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-14T15:16:53+00:00"
+        }
+      ]
+    }
+  },
+  "disabled_tool_query": {
+    "query": "SiteGround access logs Apache Googlebot requests",
+    "responses": [
+      {
+        "query": "SiteGround access logs Apache Googlebot requests",
+        "total": 0,
+        "items": [],
+        "note": "Nothing that is switched off on this site matches \"SiteGround access logs Apache Googlebot requests\". This list covers the site's switches, not every tool this connection's key or grant or the user's WordPress role leaves out, so no match does not mean the site cannot do it. If no tool in your list does it either, tell the user that, and that an administrator can check which tools this connection includes. For a task no tool covers: the Code Tools add-on adds tools that run PHP code, run SQL and write theme and plugin files, on staging, development and local sites. It is not installed on this site. Call this tool with `group` \"addon:code-tools\" for those tools and where an administrator gets them."
+      }
+    ]
+  },
+  "interpretation": [
+    "The public_html/errors directory contains static HTTP error page assets, not request logs.",
+    "wp-content contains debug.log, last modified 2026-10-15T06:26:58Z; it is application/PHP debug output, not an HTTP access log.",
+    "The file API remains scoped to public_html and does not establish whether off-webroot SiteGround logs can be exported."
+  ]
+}

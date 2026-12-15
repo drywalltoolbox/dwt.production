@@ -1,0 +1,18 @@
+{
+  "actual_capture": {
+    "population": 777,
+    "products": 665,
+    "duplicate_groups": 0,
+    "affected_count": 0,
+    "affected_percent": 0.0
+  },
+  "synthetic_fixture": {
+    "population": 4,
+    "successful_html": 3,
+    "duplicate_groups": 1,
+    "affected_count": 2,
+    "affected_percent": 50.0,
+    "error_response_excluded": true
+  },
+  "passed": true
+}

@@ -1,0 +1,57 @@
+{
+  "capture_window_start_utc": "2026-12-14 19:15:57 UTC",
+  "capture_window_end_utc": "2026-12-14 19:17:30 UTC",
+  "source_tool": "Context.dev web-scrape rendered page DOM",
+  "cache_control": "maxAgeMs=0; response cache reported miss where available",
+  "observations": [
+    {
+      "requested_url": "https://drywalltoolbox.com/products/columbia-box-filler",
+      "request_id": "98212a25-0c9c-4b45-8b5d-21b36c40a186",
+      "cache_metadata": {
+        "status": "miss",
+        "age_ms": 0
+      },
+      "is_partial": true,
+      "metadata": {
+        "title": "Columbia Box Filler | Professional Flat Box Loading Tool",
+        "canonicalUrl": "https://drywalltoolbox.com/products/columbia-box-filler",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "rendered_dom": {
+        "brand_links": [
+          {
+            "text": "Shop Columbia Tools products",
+            "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools"
+          }
+        ]
+      },
+      "navigation_http_status": "not_exposed_by_scrape_tool",
+      "response_headers": "not_exposed_by_scrape_tool"
+    },
+    {
+      "requested_url": "https://drywalltoolbox.com/products/ball-grip",
+      "request_id": "26a506a5-244d-44de-8e7c-8d822c80d012",
+      "cache_metadata": {
+        "status": "miss",
+        "age_ms": 0
+      },
+      "is_partial": true,
+      "metadata": {
+        "title": "Platinum Drywall Tools Ball Grip H-03 | OEM Part",
+        "canonicalUrl": "https://drywalltoolbox.com/products/ball-grip",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "rendered_dom": {
+        "brand_links": [
+          {
+            "text": "Shop Platinum Drywall Tools products",
+            "href": "https://drywalltoolbox.com/products/brands/platinum"
+          }
+        ]
+      },
+      "navigation_http_status": "not_exposed_by_scrape_tool",
+      "response_headers": "not_exposed_by_scrape_tool"
+    }
+  ],
+  "limitation": "Tool returns rendered DOM extraction and request IDs but does not expose browser navigation HTTP status or response headers. Pair with raw response evidence for those fields; it does not emulate Googlebot."
+}

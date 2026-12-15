@@ -1,0 +1,16 @@
+{
+  "seed_count": 67,
+  "fetched_count": 282,
+  "depth_counts": {
+    "1": 67,
+    "2": 215
+  },
+  "status_counts": {
+    "200": 282
+  },
+  "robots_disallowed_skipped": null,
+  "canonical_mismatch": 74,
+  "noindex": 56,
+  "linked_public_urls_not_in_sitemap": 282,
+  "output": "linked-route-crawl.jsonl"
+}

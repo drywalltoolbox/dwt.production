@@ -1,0 +1,190 @@
+{
+  "observed_at_utc": "2026-12-14T18:17:00+00:00",
+  "scope": "Read-only DNS, TLS and HTTP request-profile probe. Googlebot UA is self-declared and is not verified Googlebot traffic.",
+  "dns": {
+    "drywalltoolbox.com": {
+      "addresses": [
+        "34.149.120.3",
+        "34.149.36.179",
+        "35.227.194.51",
+        "35.244.153.44"
+      ],
+      "status": "resolved"
+    },
+    "www.drywalltoolbox.com": {
+      "addresses": [
+        "34.149.36.179",
+        "34.160.17.71",
+        "34.160.81.203",
+        "35.190.31.54"
+      ],
+      "status": "resolved"
+    }
+  },
+  "tls": {
+    "status": "verified",
+    "version": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "subject": [
+      [
+        [
+          "commonName",
+          "*.drywalltoolbox.com"
+        ]
+      ]
+    ],
+    "issuer": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "Let's Encrypt"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "YR1"
+        ]
+      ]
+    ],
+    "not_before": "Oct 25 12:47:35 2026 GMT",
+    "not_after": "Jan 23 12:47:34 2027 GMT",
+    "san": [
+      [
+        "DNS",
+        "*.drywalltoolbox.com"
+      ],
+      [
+        "DNS",
+        "drywalltoolbox.com"
+      ]
+    ]
+  },
+  "http": [
+    {
+      "timestamp_utc": "2026-12-14T18:17:00+00:00",
+      "path": "/robots.txt",
+      "profile": "DTB-audit",
+      "user_agent": "DTB-SEO-Root-Cause-Audit/1.0 (+read-only; contact=engineering@drywalltoolbox.com)",
+      "status": 200,
+      "final_url": "https://drywalltoolbox.com/robots.txt",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 18:17:00 GMT",
+        "Content-Type": "text/plain",
+        "Vary": "Accept-Encoding",
+        "Last-Modified": "Mon, 14 Dec 2026 15:16:47 GMT",
+        "ETag": "W/\"6b20085f-250\"",
+        "Cache-Control": "max-age=15552000"
+      },
+      "body_bytes_read": 592,
+      "body_truncated": false,
+      "body_sha256": "72b54300eedd1688e1682116a21956158eec67c32ff3ba0d98397a40b988e5af",
+      "error": null
+    },
+    {
+      "timestamp_utc": "2026-12-14T18:17:00+00:00",
+      "path": "/robots.txt",
+      "profile": "Googlebot-UA-probe",
+      "user_agent": "Googlebot/2.1 (+http://www.google.com/bot.html)",
+      "status": 200,
+      "final_url": "https://drywalltoolbox.com/robots.txt",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 18:17:01 GMT",
+        "Content-Type": "text/plain",
+        "Vary": "Accept-Encoding",
+        "Last-Modified": "Mon, 14 Dec 2026 15:16:47 GMT",
+        "ETag": "W/\"6b20085f-250\"",
+        "Cache-Control": "max-age=15552000"
+      },
+      "body_bytes_read": 592,
+      "body_truncated": false,
+      "body_sha256": "72b54300eedd1688e1682116a21956158eec67c32ff3ba0d98397a40b988e5af",
+      "error": null
+    },
+    {
+      "timestamp_utc": "2026-12-14T18:17:01+00:00",
+      "path": "/products/columbia-hot-mud-pump/",
+      "profile": "DTB-audit",
+      "user_agent": "DTB-SEO-Root-Cause-Audit/1.0 (+read-only; contact=engineering@drywalltoolbox.com)",
+      "status": 200,
+      "final_url": "https://drywalltoolbox.com/products/columbia-hot-mud-pump",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 18:17:01 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Vary": "Accept-Encoding"
+      },
+      "body_bytes_read": 13725,
+      "body_truncated": false,
+      "body_sha256": "2b4faece630c41c1419636706299342ded5d42d8e4a0f72ec112e208aaab651e",
+      "error": null
+    },
+    {
+      "timestamp_utc": "2026-12-14T18:17:01+00:00",
+      "path": "/products/columbia-hot-mud-pump/",
+      "profile": "Googlebot-UA-probe",
+      "user_agent": "Googlebot/2.1 (+http://www.google.com/bot.html)",
+      "status": 200,
+      "final_url": "https://drywalltoolbox.com/products/columbia-hot-mud-pump",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 18:17:02 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Vary": "Accept-Encoding"
+      },
+      "body_bytes_read": 13725,
+      "body_truncated": false,
+      "body_sha256": "2b4faece630c41c1419636706299342ded5d42d8e4a0f72ec112e208aaab651e",
+      "error": null
+    },
+    {
+      "timestamp_utc": "2026-12-14T18:17:02+00:00",
+      "path": "/parts/schematics/tapetech/ez-1/",
+      "profile": "DTB-audit",
+      "user_agent": "DTB-SEO-Root-Cause-Audit/1.0 (+read-only; contact=engineering@drywalltoolbox.com)",
+      "status": 404,
+      "final_url": "https://drywalltoolbox.com/parts/schematics/tapetech/ez-1",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 18:17:05 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Content-Length": "0",
+        "Cache-Control": "public, max-age=60",
+        "X-Robots-Tag": "noindex, follow"
+      },
+      "body_bytes_read": 0,
+      "body_truncated": false,
+      "body_sha256": null,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "timestamp_utc": "2026-12-14T18:17:05+00:00",
+      "path": "/parts/schematics/tapetech/ez-1/",
+      "profile": "Googlebot-UA-probe",
+      "user_agent": "Googlebot/2.1 (+http://www.google.com/bot.html)",
+      "status": 404,
+      "final_url": "https://drywalltoolbox.com/parts/schematics/tapetech/ez-1",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 18:17:05 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Content-Length": "0",
+        "Cache-Control": "public, max-age=60",
+        "X-Robots-Tag": "noindex, follow"
+      },
+      "body_bytes_read": 0,
+      "body_truncated": false,
+      "body_sha256": null,
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "production_changes": false
+}

@@ -1,0 +1,300 @@
+{
+  "recorded_at_utc": "2026-12-14T20:39:59+00:00",
+  "capture_scope": "two live TapeTech schematic selector states: Automatic Tapers and Corner Tools; public collection API and raw HTTP source routes are paired with Context.dev rendered DOM extraction",
+  "api": {
+    "requested_url": "https://drywalltoolbox.com/wp-json/dtb/v1/schematics",
+    "observed_at_utc": "Mon, 14 Dec 2026 20:39:58 GMT",
+    "http_status": 200,
+    "response_headers": {
+      "Server": "nginx",
+      "Date": "Mon, 14 Dec 2026 20:39:58 GMT",
+      "Content-Type": "application/json; charset=UTF-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "X-Frame-Options": "SAMEORIGIN",
+      "X-Permitted-Cross-Domain-Policies": "none",
+      "Strict-Transport-Security": "max-age=31536000",
+      "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+      "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+      "Cache-Control": "no-store, no-cache, must-revalidate, max-age=0, private",
+      "Pragma": "no-cache",
+      "Expires": "0",
+      "SG-F-Cache": "BYPASS",
+      "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+      "Access-Control-Max-Age": "86400",
+      "X-DTB-Version": "2.0.0",
+      "X-Robots-Tag": "noindex",
+      "Link": "<https://drywalltoolbox.com/wp-json/>; rel=\"https://api.w.org/\"",
+      "X-XSS-Protection": "1; mode=block",
+      "Allow": "GET",
+      "X-WPVibe-PHP-Time-Ms": "51",
+      "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+      "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+      "X-Httpd-Modphp": "1",
+      "X-CDN-C": "static",
+      "X-SG-CDN": "1",
+      "X-CE": "us-east4-279j",
+      "X-Proxy-Cache": "MISS",
+      "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+      "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+    },
+    "schema_version": "v1",
+    "catalog_version": 10313,
+    "collection_count": 58,
+    "matching_brand_category_item_count": 7,
+    "matching_items": [
+      {
+        "id": "tapetech-07tt",
+        "title": "Automatic Taper (07TT)",
+        "brand": {
+          "id": "tape-tech",
+          "name": "TapeTech"
+        },
+        "category": {
+          "id": "automatic-tapers",
+          "name": "Automatic Tapers"
+        },
+        "canonical_detail_path": "/parts/schematics/tape-tech/tapetech-07tt"
+      },
+      {
+        "id": "tapetech-45tt",
+        "title": "tapetech-45tt",
+        "brand": {
+          "id": "tape-tech",
+          "name": "TapeTech"
+        },
+        "category": {
+          "id": "corner-tools",
+          "name": "Corner Tools"
+        },
+        "canonical_detail_path": "/parts/schematics/tape-tech/tapetech-45tt"
+      },
+      {
+        "id": "tapetech-48tt",
+        "title": "3-inch EasyRoll Adjustable Corner Finisher (48TT)",
+        "brand": {
+          "id": "tape-tech",
+          "name": "TapeTech"
+        },
+        "category": {
+          "id": "corner-tools",
+          "name": "Corner Tools"
+        },
+        "canonical_detail_path": "/parts/schematics/tape-tech/tapetech-48tt"
+      },
+      {
+        "id": "tapetech-40tt",
+        "title": "tapetech-40tt",
+        "brand": {
+          "id": "tape-tech",
+          "name": "TapeTech"
+        },
+        "category": {
+          "id": "corner-tools",
+          "name": "Corner Tools"
+        },
+        "canonical_detail_path": "/parts/schematics/tape-tech/tapetech-40tt"
+      },
+      {
+        "id": "tapetech-42tt",
+        "title": "2.5-inch Corner Finisher (42TT)",
+        "brand": {
+          "id": "tape-tech",
+          "name": "TapeTech"
+        },
+        "category": {
+          "id": "corner-tools",
+          "name": "Corner Tools"
+        },
+        "canonical_detail_path": "/parts/schematics/tape-tech/tapetech-42tt"
+      },
+      {
+        "id": "tapetech-17tt",
+        "title": "Outside Corner Roller (17TT)",
+        "brand": {
+          "id": "tape-tech",
+          "name": "TapeTech"
+        },
+        "category": {
+          "id": "corner-tools",
+          "name": "Corner Tools"
+        },
+        "canonical_detail_path": "/parts/schematics/tape-tech/tapetech-17tt"
+      },
+      {
+        "id": "tapetech-15tte",
+        "title": "tapetech-15tte",
+        "brand": {
+          "id": "tape-tech",
+          "name": "TapeTech"
+        },
+        "category": {
+          "id": "corner-tools",
+          "name": "Corner Tools"
+        },
+        "canonical_detail_path": "/parts/schematics/tape-tech/tapetech-15tte"
+      }
+    ],
+    "api_response_body_sha256": "f1d0948f9e6a2055eda30c176e9277c1a42d9981e44236b6b64cf872ed549e51"
+  },
+  "selector_states": [
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=tape-tech&schematic_category=automatic-tapers",
+      "request_id": "016bba9f-be27-4727-9914-088d9a302058",
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Automatic Tapers schematics"
+      ],
+      "cards": [
+        {
+          "label": "Automatic Taper (07TT)",
+          "tag": "button",
+          "href": null,
+          "outer_html": "<button type=\"button\" class=\"dtb-selector-card dtb-selector-card--media\" aria-label=\"Automatic Taper (07TT)\">"
+        }
+      ],
+      "cache_status": "miss",
+      "per_navigation_timestamp": "not provided by Context.dev",
+      "raw_http": {
+        "observed_at_utc": "2026-12-14T20:39:56+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/parts?schematic_brand=tape-tech&schematic_category=automatic-tapers",
+        "redirect_chain": [],
+        "response_headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 20:39:56 GMT",
+          "Content-Type": "text/html; charset=UTF-8",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+          "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+          "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+          "Access-Control-Max-Age": "86400",
+          "X-DTB-Version": "1.0.0",
+          "Expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+          "Cache-Control": "public, max-age=0, s-maxage=300, stale-while-revalidate=600",
+          "X-Cache-Enabled": "True",
+          "X-XSS-Protection": "1; mode=block",
+          "X-Robots-Tag": "noindex, follow",
+          "X-Httpd-Modphp": "1",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-t9g1",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "raw_html_sha256": "8bb85dc5320e9be4feb3ad998d1a16c86b3e9b899c9a662ff76c7ac53ab1cd69",
+        "canonical": "https://drywalltoolbox.com/parts",
+        "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox"
+      }
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts?schematic_brand=tape-tech&schematic_category=corner-tools",
+      "request_id": "6e02b93b-5852-485d-86b3-f2e3c2579712",
+      "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox",
+      "h1": [
+        "Corner Tools schematics"
+      ],
+      "cards": [
+        {
+          "label": "2.5-inch Corner Finisher (42TT)",
+          "tag": "button",
+          "href": null
+        },
+        {
+          "label": "3-inch EasyRoll Adjustable Corner Finisher (48TT)",
+          "tag": "button",
+          "href": null
+        },
+        {
+          "label": "Outside Corner Roller (17TT)",
+          "tag": "button",
+          "href": null
+        },
+        {
+          "label": "Tapetech 15tte",
+          "tag": "button",
+          "href": null
+        },
+        {
+          "label": "Tapetech 40tt",
+          "tag": "button",
+          "href": null
+        },
+        {
+          "label": "Tapetech 45tt",
+          "tag": "button",
+          "href": null
+        }
+      ],
+      "cache_status": "miss",
+      "per_navigation_timestamp": "not provided by Context.dev",
+      "raw_http": {
+        "observed_at_utc": "2026-12-14T20:39:56+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/parts?schematic_brand=tape-tech&schematic_category=corner-tools",
+        "redirect_chain": [],
+        "response_headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 20:39:57 GMT",
+          "Content-Type": "text/html; charset=UTF-8",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+          "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+          "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+          "Access-Control-Max-Age": "86400",
+          "X-DTB-Version": "1.0.0",
+          "Expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+          "Cache-Control": "public, max-age=0, s-maxage=300, stale-while-revalidate=600",
+          "X-Cache-Enabled": "True",
+          "X-XSS-Protection": "1; mode=block",
+          "X-Robots-Tag": "noindex, follow",
+          "X-Httpd-Modphp": "1",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-t9g1",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "raw_html_sha256": "8bb85dc5320e9be4feb3ad998d1a16c86b3e9b899c9a662ff76c7ac53ab1cd69",
+        "canonical": "https://drywalltoolbox.com/parts",
+        "title": "Drywall Tool Replacement Parts and Schematics | Drywall Toolbox"
+      }
+    }
+  ],
+  "expected_behavior": "Each public sitemap-listed schematic detail should be reachable through a crawlable anchor from its relevant selector state.",
+  "observed_behavior": "All 7 rendered schematic tool cards across these two selector states are buttons with no href. The public API returns 7 corresponding detail records and canonical sitemap paths; the shared UI callback changes the route client-side.",
+  "affected_count": 7,
+  "population_count": 7,
+  "affected_percent": 100.0,
+  "population_scope": "7 cards across 2 targeted TapeTech selector states; not a full 58-detail page population",
+  "suspected_owner": "frontend/src/components/schematics/ToolSelector.jsx and ProductsCategorySelector.jsx, with element semantics delegated to frontend/src/components/selectors/SelectorCards.jsx; route transition in SchematicsCatalog.jsx/useSchematicRouteState.js",
+  "confidence": "high for 7 current rendered cards lacking href and corresponding API records; full 58-route extent remains cross-capture from the complete rendered graph",
+  "outstanding_verification": [
+    "refresh rendered DOM evidence for all 58 detail routes/source selector states in one population capture",
+    "Google URL Inspection for representative schematic details",
+    "verified Googlebot request logs"
+  ]
+}

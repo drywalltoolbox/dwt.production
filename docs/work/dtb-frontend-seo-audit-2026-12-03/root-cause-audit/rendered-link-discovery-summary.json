@@ -1,0 +1,18 @@
+{
+  "started_from_sitemap_urls": 777,
+  "records": 777,
+  "concurrency": 4,
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.7339.16 Safari/537.36",
+  "status_counts": {
+    "200": 777
+  },
+  "mount_failures": 0,
+  "route_content_ready": 777,
+  "route_content_not_ready": 0,
+  "page_errors": 0,
+  "navigation_errors": 0,
+  "unique_rendered_href_edges": 20792,
+  "observed_at_utc": "2026-12-14T17:33:36.379716+00:00",
+  "evidence_file": "rendered-link-discovery.jsonl",
+  "readiness_basis": "Prior settled route H1 presence or route-sized content; actual pass recorded h1/root text and extracted links only after readiness."
+}

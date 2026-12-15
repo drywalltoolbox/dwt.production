@@ -1,0 +1,79 @@
+{
+  "capture_window_start_utc": "2026-12-14 19:23:57 UTC",
+  "capture_window_end_utc": "2026-12-14 19:24:02 UTC",
+  "filesystem_root": "/home/customer/www/drywalltoolbox.com/public_html",
+  "root_readable": true,
+  "root_directory_entries": 31,
+  "root_relevant_files": [
+    {
+      "name": ".htaccess",
+      "type": "file",
+      "size": 20247,
+      "modified": "2026-12-14T15:16:47+00:00"
+    },
+    {
+      "name": ".htaccess.codex-backup-20261203-products-routing",
+      "type": "file",
+      "size": 17376,
+      "modified": "2026-12-03T16:23:58+00:00"
+    },
+    {
+      "name": ".htaccess.pre-storefront-20261110.bak",
+      "type": "file",
+      "size": 15234,
+      "modified": "2026-11-10T21:13:16+00:00"
+    },
+    {
+      "name": "catalogues",
+      "type": "directory",
+      "size": null,
+      "modified": "2026-11-16T11:29:57+00:00"
+    },
+    {
+      "name": "dtb-storefront-htaccess-pre-schematic-20261203.backup",
+      "type": "file",
+      "size": 16936,
+      "modified": "2026-12-03T15:12:55+00:00"
+    },
+    {
+      "name": "errors",
+      "type": "directory",
+      "size": null,
+      "modified": "2026-12-14T15:16:47+00:00"
+    },
+    {
+      "name": "logos",
+      "type": "directory",
+      "size": null,
+      "modified": "2026-11-17T04:10:45+00:00"
+    }
+  ],
+  "explicit_log_directory_checks": [
+    {
+      "path": "logs",
+      "exists": false,
+      "error": "INVALID_ARGUMENT"
+    },
+    {
+      "path": "access-logs",
+      "exists": false,
+      "error": "INVALID_ARGUMENT"
+    },
+    {
+      "path": ".logs",
+      "exists": false,
+      "error": "INVALID_ARGUMENT"
+    },
+    {
+      "path": "wp-content/logs",
+      "exists": false,
+      "error": "INVALID_ARGUMENT"
+    },
+    {
+      "path": "wp/wp-content/logs",
+      "exists": false,
+      "error": "INVALID_ARGUMENT"
+    }
+  ],
+  "assessment": "The connected file API is confined to public_html. Root has an errors/ static-page directory; WordPress php_errorlog/debug.log and WooCommerce logs are application diagnostics, not HTTP origin access logs. Common in-root log/access-log directories were absent. This does not establish whether SiteGround can export access logs from outside document root."
+}

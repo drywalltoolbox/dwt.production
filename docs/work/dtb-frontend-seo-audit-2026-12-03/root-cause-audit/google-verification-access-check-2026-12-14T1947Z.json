@@ -1,0 +1,13 @@
+{
+  "capture_started_at_utc": "2026-12-14T19:47:51.611Z",
+  "capture_completed_at_utc": "2026-12-14T19:47:54.248Z",
+  "search_console_properties": {
+    "tool": "wp_gsc_list_sites",
+    "raw_result": "{\"sites\":[],\"count\":0}"
+  },
+  "hosting_access_log_capability": {
+    "tool": "mcp_dtb_wp_list_disabled_tools",
+    "query": "SiteGround web server access logs",
+    "raw_result": "{\"query\":\"SiteGround web server access logs\",\"total\":0,\"items\":[],\"note\":\"Nothing that is switched off on this site matches \\\"SiteGround web server access logs\\\". This list covers the site's switches, not every tool this connection's key or grant or the user's WordPress role leaves out, so no match does not mean the site cannot do it. If no tool in your list does it either, tell the user that, and that an administrator can check which tools this connection includes. For a task no tool covers: the Code Tools add-on adds tools that run PHP code, run SQL and write theme and plugin files, on staging, development and local sites. It is not installed on this site. Call this tool with `group` \\\"addon:code-tools\\\" for those tools and where an administrator gets them.\"}"
+  }
+}

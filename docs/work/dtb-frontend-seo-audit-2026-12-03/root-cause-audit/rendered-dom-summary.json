@@ -1,0 +1,186 @@
+{
+  "generated_utc": "2026-12-14T16:44:43.934670+00:00",
+  "population": 777,
+  "rendered_records": 777,
+  "family_counts": {
+    "other": 15,
+    "brand": 8,
+    "parts": 1,
+    "product": 665,
+    "category": 30,
+    "schematic": 58
+  },
+  "status_counts": {
+    "200": 777
+  },
+  "mounted_count": 777,
+  "readiness_threshold_pass_count": 757,
+  "readiness_threshold_timeouts": 20,
+  "timeouts_with_rendered_h1": 0,
+  "timeouts_with_body_over_300_chars": 20,
+  "timeouts_without_page_errors": 20,
+  "page_error_records": 0,
+  "zero_h1": 42,
+  "not_ready_urls": [
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/90t",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 446,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/fhtt",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 403,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/tape-tech/15tte",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 691,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/platinum/outside-corner-roller",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 556,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/platinum/corner-roller-handle",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 366,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/platinum/corner-finisher-handle",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 399,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/platinum/corner-finisher",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 683,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/platinum/corner-applicator-handle",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 373,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/level5/9333-cutter-chain-assembly",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 586,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/level5/7097-drive-dog-assembly",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 469,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/level5/corner-roller-4-707",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 636,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/level5/7293-gooser-assembly",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 568,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/level5/7218-taper-wheel-assembly",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 425,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/2-way-internal-corner",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 597,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/inside-corner-roller",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 575,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/gooseneck-adapter",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 466,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/one",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 440,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/box-filler",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 488,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/columbia/external-corner-applicator",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 578,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/schematics/dura-stilts/dura-iii",
+      "http": 200,
+      "mounted": true,
+      "body_chars": 424,
+      "h1": null,
+      "error": "Page.wait_for_function: Timeout 15000ms exceeded."
+    }
+  ]
+}

@@ -82,7 +82,7 @@
       "name": "TapeTech part number 050403B",
       "sku": "050403B",
       "quantity": 0,
-      "notes": "No unique exact legacy description was available in the supplied local 07TT part data."
+      "notes": "No exact TapeTech match was found for this identifier. Great Lakes' 07TT-C legend does not list 050403B; nearby identifiers are distinct and were not substituted."
     },
     {
       "part_id": "709034",
@@ -250,23 +250,23 @@
       "name": "TapeTech part number 059233",
       "sku": "059233",
       "quantity": 0,
-      "notes": "No unique exact legacy description was available in the supplied local 07TT part data."
+      "notes": "No exact TapeTech match was found for this identifier. TapeTech parts listings contain 059323, a different identifier; it was not substituted for 059233."
     },
     {
       "part_id": "051252",
       "display_id": "051252",
-      "name": "TapeTech part number 051252",
+      "name": "Control Arm Brace",
       "sku": "051252",
       "quantity": 0,
-      "notes": "No unique exact legacy description was available in the supplied local 07TT part data."
+      "notes": "Official TapeTech part name from the Great Lakes 07TT-C schematic parts legend, page 7."
     },
     {
       "part_id": "051415",
       "display_id": "051415",
-      "name": "TapeTech part number 051415",
+      "name": "Control Tube, Carbon Fiber",
       "sku": "051415",
       "quantity": 0,
-      "notes": "No unique exact legacy description was available in the supplied local 07TT part data."
+      "notes": "Official TapeTech part name from the Great Lakes 07TT-C schematic parts legend, page 7."
     },
     {
       "part_id": "050249",
@@ -290,7 +290,7 @@
       "name": "TapeTech part number 059229",
       "sku": "059229",
       "quantity": 0,
-      "notes": "No unique exact legacy description was available in the supplied local 07TT part data."
+      "notes": "No exact TapeTech match was found for this identifier. Great Lakes' 07TT-C parts legend does not list 059229; nearby identifiers were not substituted."
     },
     {
       "part_id": "059230",
@@ -306,7 +306,7 @@
       "name": "TapeTech part number 059226",
       "sku": "059226",
       "quantity": 0,
-      "notes": "No unique exact legacy description was available in the supplied local 07TT part data."
+      "notes": "No exact TapeTech match was found for this identifier. Great Lakes' 07TT-C parts legend lists 059225, a different identifier; it was not substituted for 059226."
     },
     {
       "part_id": "059225",
@@ -319,10 +319,10 @@
     {
       "part_id": "051251",
       "display_id": "051251",
-      "name": "TapeTech part number 051251",
+      "name": "Bottom Brace, Taper Tube",
       "sku": "051251",
       "quantity": 0,
-      "notes": "No unique exact legacy description was available in the supplied local 07TT part data."
+      "notes": "Official TapeTech part name from the Great Lakes 07TT-C schematic parts legend, page 7."
     },
     {
       "part_id": "059015",
@@ -367,18 +367,18 @@
     {
       "part_id": "051248",
       "display_id": "051248",
-      "name": "TapeTech part number 051248",
+      "name": "Taper Tube, Carbon Fiber",
       "sku": "051248",
       "quantity": 0,
-      "notes": "No unique exact legacy description was available in the supplied local 07TT part data."
+      "notes": "Official TapeTech part name from the Great Lakes 07TT-C schematic parts legend, page 6."
     },
     {
       "part_id": "051250",
       "display_id": "051250",
-      "name": "TapeTech part number 051250",
+      "name": "Top Brace, Taper Tube",
       "sku": "051250",
       "quantity": 0,
-      "notes": "No unique exact legacy description was available in the supplied local 07TT part data."
+      "notes": "Official TapeTech part name from the Great Lakes 07TT-C schematic parts legend, page 6."
     },
     {
       "part_id": "059330",
@@ -418,7 +418,7 @@
       "name": "TapeTech part number 059436",
       "sku": "059436",
       "quantity": 0,
-      "notes": "No unique exact legacy description was available in the supplied local 07TT part data."
+      "notes": "No exact TapeTech match was found for this identifier. Great Lakes' 07TT-C parts legend lists 059426, a different identifier; it was not substituted for 059436."
     },
     {
       "part_id": "050412",

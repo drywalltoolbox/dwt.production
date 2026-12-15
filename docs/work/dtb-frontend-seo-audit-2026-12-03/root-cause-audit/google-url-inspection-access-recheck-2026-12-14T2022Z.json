@@ -1,0 +1,25 @@
+{
+  "observed_at_utc": "2026-12-14T20:22:01Z",
+  "status": "request_refused_for_all_samples",
+  "samples": [
+    {
+      "inspection_url": "https://drywalltoolbox.com/products/columbia-hot-mud-pump",
+      "site_url": "sc-domain:drywalltoolbox.com"
+    },
+    {
+      "inspection_url": "https://drywalltoolbox.com/schematics/columbia-tools-hot-mud-pump",
+      "site_url": "sc-domain:drywalltoolbox.com"
+    },
+    {
+      "inspection_url": "https://drywalltoolbox.com/products/brands/columbia-tools",
+      "site_url": "sc-domain:drywalltoolbox.com"
+    },
+    {
+      "inspection_url": "https://drywalltoolbox.com/products/columbia-hot-mud-pump",
+      "site_url": "https://drywalltoolbox.com/"
+    }
+  ],
+  "tool_response": "Google Search Console refused the request: You do not own this site, or the inspected URL is not part of this property. A site administrator can grant access in Easy MCP AI -> Tools -> Connections -> Test connection.",
+  "impact": "No URL Inspection index status, last crawl, crawl/index allowed state, user canonical, or Google-selected canonical was returned.",
+  "next_required_evidence": "Grant the configured service account or connected Google account access to the exact Search Console property, then repeat representative and full affected-cohort inspections."
+}

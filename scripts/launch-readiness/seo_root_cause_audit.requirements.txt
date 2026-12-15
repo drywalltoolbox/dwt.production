@@ -1,0 +1,2 @@
+# Optional dependency used only with --render-browser.
+playwright>=1.45

@@ -1,0 +1,201 @@
+{
+  "captured_at_utc": "2026-12-14T19:08:18+00:00",
+  "user_agent": "DTB-SEO-Root-Cause-Audit/1.0 (+read-only; contact=engineering@drywalltoolbox.com)",
+  "observations": [
+    {
+      "requested_url": "https://drywalltoolbox.com/",
+      "timestamp_utc": "2026-12-14T19:08:16+00:00",
+      "status": 200,
+      "final_url": "https://drywalltoolbox.com/",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 19:08:17 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "close",
+        "Vary": "Accept-Encoding",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Permitted-Cross-Domain-Policies": "none",
+        "Strict-Transport-Security": "max-age=31536000",
+        "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+        "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+        "SG-F-Cache": "HIT",
+        "X-Httpd-Modphp": "1",
+        "X-CDN-C": "static",
+        "X-SG-CDN": "1",
+        "X-CE": "us-east4-t9g1",
+        "X-Proxy-Cache": "MISS",
+        "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+        "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+      },
+      "body_bytes": 12297,
+      "body_sha256": "f0289f6b3f3d8d698504c19f641caa78370a64486a9da79df2771e8691a5da07",
+      "brand_links": [
+        {
+          "anchor_text": "Columbia Tools",
+          "href": "https://drywalltoolbox.com/products/brands/columbia-tools"
+        },
+        {
+          "anchor_text": "Platinum Drywall Tools",
+          "href": "https://drywalltoolbox.com/products/brands/platinum-drywall-tools"
+        }
+      ],
+      "raw_html_excerpt": "<!doctype html><html lang=\"en\"><head><meta charset=\"UTF-8\"/><style>dtb-route-content[data-dtb-route-content]{display:none!important}html:not([data-dtb-app-mounted=true]) dtb-route-content[data-dtb-route-content]{display:block!important}</style><script>if(\"serviceWorker\"in navigator&&navigator.serviceWorker.getRegistrations().then(function(e){e.forEach(function(e){e.unregister()})}).catch(function(){}),window.caches&&caches.keys&&caches.keys().then(function(e){e.forEach(function(e){/^(workbox|dtb-)/.test(e)&&caches.delete(e)})}).catch(function(){}),window.location.search&&/(?:^|[?&])source=pwa(?:&|$)/.test(window.location.search))try{var pwaUrl=new URL(window.location.href);pwaUrl.searchParams.delete(\"source\"),window.history.replaceState(window.history.state,document.title,pwaUrl.pathname+pwaUrl.search+pwaUrl.hash)}catch(e){}!function(){var e=window.matchMedia?window.matchMedia(\"(display-mode: standalone)\"):null;function t(){var t=e&&e.matches||!0===window.navigator.standalone;document.documentElement.setAttribute(\"data-dtb-display-mode\",t?\"standalone\":\"browser\")}t(),e&&e.addEventListener&&e.addEventListener(\"change\",t)}()</script><link rel=\"icon\" type=\"image/x-icon\" href=\"/favicon.ico?v=20261020\"/><link rel=\"shortcut icon\" type=\"image/x-icon\" href=\"/favicon.ico?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"48x48\" href=\"/favicon-48x48.png?v=20261020\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png?v=20261101\"/><link rel=\"manifest\" href=\"/site.webmanifest\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\"/><meta name=\"google-site-verification\" content=\"Pl8kkhzGhgzxCc5RbB3zZEwvKXtvRzRhpR8AFwTDJUk\"/><title data-dtb-seo=\"title\">Professional Drywall Tools, Parts &amp; Repair</title><meta name=\"description\" data-dtb-seo=\"description\" content=\"Shop professional drywall tools and replacement parts. Browse tool schematics and explore repair services from Drywall Toolbox.\"/><meta name=\"robots\" data-dtb-seo=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\"/><link rel=\"canonical\" data-dtb-seo=\"canonical\" href=\"https://drywalltoolbox.com/\"/><meta property=\"og:type\" data-dtb-seo=\"og-type\" content=\"website\"/><meta property=\"og:title\" data-dtb-seo=\"og-title\" content=\"Professional Drywall Tools, Parts &amp; Repair\"/><meta property=\"og:description\" data-dtb-seo=\"og-description\" content=\"Shop professional drywall tools and replacement parts. Browse tool schematics and explore repair services from Drywall Toolbox.\"/><meta property=\"og:url\" data-dtb-seo=\"og-url\" content=\"https://drywalltoolbox.com/\"/><meta property=\"og:site_name\" data-dtb-seo=\"og-site-name\" content=\"Drywall Toolbox\"/><meta property=\"og:image\" data-dtb-seo=\"og-image\" content=\"https://drywalltoolbox.com/logos/logo-black"
+    },
+    {
+      "requested_url": "https://drywalltoolbox.com/products/columbia-box-filler",
+      "timestamp_utc": "2026-12-14T19:08:17+00:00",
+      "status": 200,
+      "final_url": "https://drywalltoolbox.com/products/columbia-box-filler",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 19:08:17 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "close",
+        "Vary": "Accept-Encoding",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Permitted-Cross-Domain-Policies": "none",
+        "Strict-Transport-Security": "max-age=31536000",
+        "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+        "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+        "SG-F-Cache": "HIT",
+        "X-Httpd-Modphp": "1",
+        "X-CDN-C": "static",
+        "X-SG-CDN": "1",
+        "X-CE": "us-east4-t9g1",
+        "X-Proxy-Cache": "MISS",
+        "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+        "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+      },
+      "body_bytes": 11147,
+      "body_sha256": "b81c8f3774c4fe30e04a1e98f25b09fdf066b4e44c98d9c2d08a9aeb03ddc0bf",
+      "brand_links": [
+        {
+          "anchor_text": "Shop Columbia Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/columbia-tools"
+        }
+      ],
+      "raw_html_excerpt": "<!doctype html><html lang=\"en\"><head><meta charset=\"UTF-8\"/><style>dtb-route-content[data-dtb-route-content]{display:none!important}html:not([data-dtb-app-mounted=true]) dtb-route-content[data-dtb-route-content]{display:block!important}</style><script>if(\"serviceWorker\"in navigator&&navigator.serviceWorker.getRegistrations().then(function(e){e.forEach(function(e){e.unregister()})}).catch(function(){}),window.caches&&caches.keys&&caches.keys().then(function(e){e.forEach(function(e){/^(workbox|dtb-)/.test(e)&&caches.delete(e)})}).catch(function(){}),window.location.search&&/(?:^|[?&])source=pwa(?:&|$)/.test(window.location.search))try{var pwaUrl=new URL(window.location.href);pwaUrl.searchParams.delete(\"source\"),window.history.replaceState(window.history.state,document.title,pwaUrl.pathname+pwaUrl.search+pwaUrl.hash)}catch(e){}!function(){var e=window.matchMedia?window.matchMedia(\"(display-mode: standalone)\"):null;function t(){var t=e&&e.matches||!0===window.navigator.standalone;document.documentElement.setAttribute(\"data-dtb-display-mode\",t?\"standalone\":\"browser\")}t(),e&&e.addEventListener&&e.addEventListener(\"change\",t)}()</script><link rel=\"icon\" type=\"image/x-icon\" href=\"/favicon.ico?v=20261020\"/><link rel=\"shortcut icon\" type=\"image/x-icon\" href=\"/favicon.ico?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"48x48\" href=\"/favicon-48x48.png?v=20261020\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png?v=20261101\"/><link rel=\"manifest\" href=\"/site.webmanifest\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\"/><meta name=\"google-site-verification\" content=\"Pl8kkhzGhgzxCc5RbB3zZEwvKXtvRzRhpR8AFwTDJUk\"/><title data-dtb-seo=\"title\">Columbia Box Filler | Professional Flat Box Loading Tool</title><meta name=\"description\" data-dtb-seo=\"description\" content=\"Efficiently load flat finishing boxes with the Columbia Box Filler. Available in Standard and Tall Boy models for fast, clean joint compound transfer.\"/><meta name=\"robots\" data-dtb-seo=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\"/><link rel=\"canonical\" data-dtb-seo=\"canonical\" href=\"https://drywalltoolbox.com/products/columbia-box-filler\"/><meta property=\"og:type\" data-dtb-seo=\"og-type\" content=\"product\"/><meta property=\"og:title\" data-dtb-seo=\"og-title\" content=\"Columbia Box Filler | Professional Flat Box Loading Tool\"/><meta property=\"og:description\" data-dtb-seo=\"og-description\" content=\"Efficiently load flat finishing boxes with the Columbia Box Filler. Available in Standard and Tall Boy models for fast, clean joint compound transfer.\"/><meta property=\"og:url\" data-dtb-seo=\"og-url\" content=\"https://drywalltoolbox.com/products/columbia-box-filler\"/><meta property=\"og:site_name\" data-dtb-seo=\"og-site-name\" content"
+    },
+    {
+      "requested_url": "https://drywalltoolbox.com/products/1-16-x-1-2-cotter-pin",
+      "timestamp_utc": "2026-12-14T19:08:17+00:00",
+      "status": 200,
+      "final_url": "https://drywalltoolbox.com/products/1-16-x-1-2-cotter-pin",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 19:08:17 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "close",
+        "Vary": "Accept-Encoding",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Permitted-Cross-Domain-Policies": "none",
+        "Strict-Transport-Security": "max-age=31536000",
+        "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+        "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+        "SG-F-Cache": "HIT",
+        "X-Httpd-Modphp": "1",
+        "X-CDN-C": "static",
+        "X-SG-CDN": "1",
+        "X-CE": "us-east4-t9g1",
+        "X-Proxy-Cache": "MISS",
+        "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+        "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+      },
+      "body_bytes": 8381,
+      "body_sha256": "8e31fa04cf5d8d2551feebb70500ba1480593da171c8c10985f73b0bd4b30764",
+      "brand_links": [
+        {
+          "anchor_text": "Shop Columbia Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/columbia-tools"
+        }
+      ],
+      "raw_html_excerpt": "<!doctype html><html lang=\"en\"><head><meta charset=\"UTF-8\"/><style>dtb-route-content[data-dtb-route-content]{display:none!important}html:not([data-dtb-app-mounted=true]) dtb-route-content[data-dtb-route-content]{display:block!important}</style><script>if(\"serviceWorker\"in navigator&&navigator.serviceWorker.getRegistrations().then(function(e){e.forEach(function(e){e.unregister()})}).catch(function(){}),window.caches&&caches.keys&&caches.keys().then(function(e){e.forEach(function(e){/^(workbox|dtb-)/.test(e)&&caches.delete(e)})}).catch(function(){}),window.location.search&&/(?:^|[?&])source=pwa(?:&|$)/.test(window.location.search))try{var pwaUrl=new URL(window.location.href);pwaUrl.searchParams.delete(\"source\"),window.history.replaceState(window.history.state,document.title,pwaUrl.pathname+pwaUrl.search+pwaUrl.hash)}catch(e){}!function(){var e=window.matchMedia?window.matchMedia(\"(display-mode: standalone)\"):null;function t(){var t=e&&e.matches||!0===window.navigator.standalone;document.documentElement.setAttribute(\"data-dtb-display-mode\",t?\"standalone\":\"browser\")}t(),e&&e.addEventListener&&e.addEventListener(\"change\",t)}()</script><link rel=\"icon\" type=\"image/x-icon\" href=\"/favicon.ico?v=20261020\"/><link rel=\"shortcut icon\" type=\"image/x-icon\" href=\"/favicon.ico?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"48x48\" href=\"/favicon-48x48.png?v=20261020\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png?v=20261101\"/><link rel=\"manifest\" href=\"/site.webmanifest\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\"/><meta name=\"google-site-verification\" content=\"Pl8kkhzGhgzxCc5RbB3zZEwvKXtvRzRhpR8AFwTDJUk\"/><title data-dtb-seo=\"title\">Columbia 1/16 x 1/2&quot; Cotter Pin | FA202 Replacement Part</title><meta name=\"description\" data-dtb-seo=\"description\" content=\"Get the genuine Columbia FA202 1/16 x 1/2&quot; Cotter Pin for your 180 Grip Box Handle. Ensure a factory-spec fit for your drywall finishing equipment.\"/><meta name=\"robots\" data-dtb-seo=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\"/><link rel=\"canonical\" data-dtb-seo=\"canonical\" href=\"https://drywalltoolbox.com/products/1-16-x-1-2-cotter-pin\"/><meta property=\"og:type\" data-dtb-seo=\"og-type\" content=\"product\"/><meta property=\"og:title\" data-dtb-seo=\"og-title\" content=\"Columbia 1/16 x 1/2&quot; Cotter Pin | FA202 Replacement Part\"/><meta property=\"og:description\" data-dtb-seo=\"og-description\" content=\"Get the genuine Columbia FA202 1/16 x 1/2&quot; Cotter Pin for your 180 Grip Box Handle. Ensure a factory-spec fit for your drywall finishing equipment.\"/><meta property=\"og:url\" data-dtb-seo=\"og-url\" content=\"https://drywalltoolbox.com/products/1-16-x-1-2-cotter-pin\"/><meta property=\"og:site_name\" data-dtb-seo=\"og-"
+    },
+    {
+      "requested_url": "https://drywalltoolbox.com/products/ball-grip",
+      "timestamp_utc": "2026-12-14T19:08:17+00:00",
+      "status": 200,
+      "final_url": "https://drywalltoolbox.com/products/ball-grip",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 19:08:18 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "close",
+        "Vary": "Accept-Encoding",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Permitted-Cross-Domain-Policies": "none",
+        "Strict-Transport-Security": "max-age=31536000",
+        "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+        "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+        "SG-F-Cache": "HIT",
+        "X-Httpd-Modphp": "1",
+        "X-CDN-C": "static",
+        "X-SG-CDN": "1",
+        "X-CE": "us-east4-5q6n",
+        "X-Proxy-Cache": "MISS",
+        "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+        "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+      },
+      "body_bytes": 8203,
+      "body_sha256": "f19ac5ffd29da24dcce218012165a2f085a149e97436d58a707337c898397a0d",
+      "brand_links": [
+        {
+          "anchor_text": "Shop Platinum Drywall Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/platinum-drywall-tools"
+        }
+      ],
+      "raw_html_excerpt": "<!doctype html><html lang=\"en\"><head><meta charset=\"UTF-8\"/><style>dtb-route-content[data-dtb-route-content]{display:none!important}html:not([data-dtb-app-mounted=true]) dtb-route-content[data-dtb-route-content]{display:block!important}</style><script>if(\"serviceWorker\"in navigator&&navigator.serviceWorker.getRegistrations().then(function(e){e.forEach(function(e){e.unregister()})}).catch(function(){}),window.caches&&caches.keys&&caches.keys().then(function(e){e.forEach(function(e){/^(workbox|dtb-)/.test(e)&&caches.delete(e)})}).catch(function(){}),window.location.search&&/(?:^|[?&])source=pwa(?:&|$)/.test(window.location.search))try{var pwaUrl=new URL(window.location.href);pwaUrl.searchParams.delete(\"source\"),window.history.replaceState(window.history.state,document.title,pwaUrl.pathname+pwaUrl.search+pwaUrl.hash)}catch(e){}!function(){var e=window.matchMedia?window.matchMedia(\"(display-mode: standalone)\"):null;function t(){var t=e&&e.matches||!0===window.navigator.standalone;document.documentElement.setAttribute(\"data-dtb-display-mode\",t?\"standalone\":\"browser\")}t(),e&&e.addEventListener&&e.addEventListener(\"change\",t)}()</script><link rel=\"icon\" type=\"image/x-icon\" href=\"/favicon.ico?v=20261020\"/><link rel=\"shortcut icon\" type=\"image/x-icon\" href=\"/favicon.ico?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"48x48\" href=\"/favicon-48x48.png?v=20261020\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png?v=20261101\"/><link rel=\"manifest\" href=\"/site.webmanifest\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\"/><meta name=\"google-site-verification\" content=\"Pl8kkhzGhgzxCc5RbB3zZEwvKXtvRzRhpR8AFwTDJUk\"/><title data-dtb-seo=\"title\">Platinum Drywall Tools Ball Grip H-03 | OEM Part</title><meta name=\"description\" data-dtb-seo=\"description\" content=\"Replace your worn equipment with the Platinum Drywall Tools Ball Grip (H-03). Authentic replacement part for Platinum Drywall Tools systems.\"/><meta name=\"robots\" data-dtb-seo=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\"/><link rel=\"canonical\" data-dtb-seo=\"canonical\" href=\"https://drywalltoolbox.com/products/ball-grip\"/><meta property=\"og:type\" data-dtb-seo=\"og-type\" content=\"product\"/><meta property=\"og:title\" data-dtb-seo=\"og-title\" content=\"Platinum Drywall Tools Ball Grip H-03 | OEM Part\"/><meta property=\"og:description\" data-dtb-seo=\"og-description\" content=\"Replace your worn equipment with the Platinum Drywall Tools Ball Grip (H-03). Authentic replacement part for Platinum Drywall Tools systems.\"/><meta property=\"og:url\" data-dtb-seo=\"og-url\" content=\"https://drywalltoolbox.com/products/ball-grip\"/><meta property=\"og:site_name\" data-dtb-seo=\"og-site-name\" content=\"Drywall Toolbox\"/><meta property=\"og:image\" data-dtb-s"
+    },
+    {
+      "requested_url": "https://drywalltoolbox.com/products/flat-box-door-wiper",
+      "timestamp_utc": "2026-12-14T19:08:18+00:00",
+      "status": 200,
+      "final_url": "https://drywalltoolbox.com/products/flat-box-door-wiper",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 19:08:18 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "close",
+        "Vary": "Accept-Encoding",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Permitted-Cross-Domain-Policies": "none",
+        "Strict-Transport-Security": "max-age=31536000",
+        "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+        "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+        "SG-F-Cache": "HIT",
+        "X-Httpd-Modphp": "1",
+        "X-CDN-C": "static",
+        "X-SG-CDN": "1",
+        "X-CE": "us-east4-5q6n",
+        "X-Proxy-Cache": "MISS",
+        "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+        "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+      },
+      "body_bytes": 8420,
+      "body_sha256": "5727c2b59f00387a8db69bbb9492650f0bf7a8c87953fb26a01e700b87732bd3",
+      "brand_links": [
+        {
+          "anchor_text": "Shop Platinum Drywall Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/platinum-drywall-tools"
+        }
+      ],
+      "raw_html_excerpt": "<!doctype html><html lang=\"en\"><head><meta charset=\"UTF-8\"/><style>dtb-route-content[data-dtb-route-content]{display:none!important}html:not([data-dtb-app-mounted=true]) dtb-route-content[data-dtb-route-content]{display:block!important}</style><script>if(\"serviceWorker\"in navigator&&navigator.serviceWorker.getRegistrations().then(function(e){e.forEach(function(e){e.unregister()})}).catch(function(){}),window.caches&&caches.keys&&caches.keys().then(function(e){e.forEach(function(e){/^(workbox|dtb-)/.test(e)&&caches.delete(e)})}).catch(function(){}),window.location.search&&/(?:^|[?&])source=pwa(?:&|$)/.test(window.location.search))try{var pwaUrl=new URL(window.location.href);pwaUrl.searchParams.delete(\"source\"),window.history.replaceState(window.history.state,document.title,pwaUrl.pathname+pwaUrl.search+pwaUrl.hash)}catch(e){}!function(){var e=window.matchMedia?window.matchMedia(\"(display-mode: standalone)\"):null;function t(){var t=e&&e.matches||!0===window.navigator.standalone;document.documentElement.setAttribute(\"data-dtb-display-mode\",t?\"standalone\":\"browser\")}t(),e&&e.addEventListener&&e.addEventListener(\"change\",t)}()</script><link rel=\"icon\" type=\"image/x-icon\" href=\"/favicon.ico?v=20261020\"/><link rel=\"shortcut icon\" type=\"image/x-icon\" href=\"/favicon.ico?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"48x48\" href=\"/favicon-48x48.png?v=20261020\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png?v=20261101\"/><link rel=\"manifest\" href=\"/site.webmanifest\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\"/><meta name=\"google-site-verification\" content=\"Pl8kkhzGhgzxCc5RbB3zZEwvKXtvRzRhpR8AFwTDJUk\"/><title data-dtb-seo=\"title\">Platinum Flat Box Door Wiper FB-26-12 | Finishing Box Part</title><meta name=\"description\" data-dtb-seo=\"description\" content=\"Replace worn components with the official Platinum Drywall Tools Flat Box Door Wiper (FB-26-12). Designed for precise fit in compatible finishing boxes.\"/><meta name=\"robots\" data-dtb-seo=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\"/><link rel=\"canonical\" data-dtb-seo=\"canonical\" href=\"https://drywalltoolbox.com/products/flat-box-door-wiper\"/><meta property=\"og:type\" data-dtb-seo=\"og-type\" content=\"product\"/><meta property=\"og:title\" data-dtb-seo=\"og-title\" content=\"Platinum Flat Box Door Wiper FB-26-12 | Finishing Box Part\"/><meta property=\"og:description\" data-dtb-seo=\"og-description\" content=\"Replace worn components with the official Platinum Drywall Tools Flat Box Door Wiper (FB-26-12). Designed for precise fit in compatible finishing boxes.\"/><meta property=\"og:url\" data-dtb-seo=\"og-url\" content=\"https://drywalltoolbox.com/products/flat-box-door-wiper\"/><meta property=\"og:site_name\" data-dtb-seo=\"og-site-name\""
+    }
+  ],
+  "interpretation": "Current server-delivered raw HTML only. Does not establish current hydrated DOM."
+}

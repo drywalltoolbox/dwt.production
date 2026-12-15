@@ -1,0 +1,16 @@
+{
+  "seed_count": 67,
+  "fetched": 432,
+  "depth_counts": {
+    "1": 67,
+    "2": 215,
+    "3": 150
+  },
+  "statuses": {
+    "200": 432
+  },
+  "canonical_mismatch": 82,
+  "noindex": 64,
+  "remaining_frontier": 0,
+  "cap": 600
+}

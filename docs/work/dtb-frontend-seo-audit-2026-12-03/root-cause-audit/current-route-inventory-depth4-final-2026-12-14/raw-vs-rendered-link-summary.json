@@ -1,0 +1,80 @@
+{
+  "created_at_utc": "2026-12-14T18:54:22Z",
+  "scope": "Route-identity join of current raw HTML responses, the settled rendered DOM graph, and the fixed-window Site Kit page performance snapshot. Raw and rendered captures were taken in separate time windows.",
+  "population": {
+    "sitemap_urls": 777,
+    "raw_html_incoming_anchor": 261,
+    "raw_html_without_incoming_anchor": 516,
+    "rendered_dom_incoming_anchor": 714,
+    "rendered_dom_without_incoming_anchor": 63,
+    "raw_only": 5,
+    "rendered_only": 458,
+    "both": 256,
+    "neither": 58
+  },
+  "route_type_counts": {
+    "other": {
+      "population": 16,
+      "raw_html_incoming_anchor": 14,
+      "rendered_dom_incoming_anchor": 16,
+      "raw_unlinked_but_rendered_linked": 2,
+      "neither_raw_nor_rendered_linked": 0,
+      "raw_linked_only": 0
+    },
+    "brands_hub": {
+      "population": 1,
+      "raw_html_incoming_anchor": 1,
+      "rendered_dom_incoming_anchor": 1,
+      "raw_unlinked_but_rendered_linked": 0,
+      "neither_raw_nor_rendered_linked": 0,
+      "raw_linked_only": 0
+    },
+    "product": {
+      "population": 665,
+      "raw_html_incoming_anchor": 209,
+      "rendered_dom_incoming_anchor": 665,
+      "raw_unlinked_but_rendered_linked": 456,
+      "neither_raw_nor_rendered_linked": 0,
+      "raw_linked_only": 0
+    },
+    "category": {
+      "population": 30,
+      "raw_html_incoming_anchor": 30,
+      "rendered_dom_incoming_anchor": 27,
+      "raw_unlinked_but_rendered_linked": 0,
+      "neither_raw_nor_rendered_linked": 0,
+      "raw_linked_only": 3
+    },
+    "schematic": {
+      "population": 58,
+      "raw_html_incoming_anchor": 0,
+      "rendered_dom_incoming_anchor": 0,
+      "raw_unlinked_but_rendered_linked": 0,
+      "neither_raw_nor_rendered_linked": 58,
+      "raw_linked_only": 0
+    },
+    "brand": {
+      "population": 7,
+      "raw_html_incoming_anchor": 7,
+      "rendered_dom_incoming_anchor": 5,
+      "raw_unlinked_but_rendered_linked": 0,
+      "neither_raw_nor_rendered_linked": 0,
+      "raw_linked_only": 2
+    }
+  },
+  "gsc_page_performance": {
+    "start_date": "2026-09-14",
+    "end_date": "2026-12-13",
+    "captured_at_utc": "2026-12-14 17:15:34 UTC",
+    "sitemap_urls_with_page_row": 61,
+    "sitemap_urls_without_page_row": 716,
+    "no_row_is_index_verdict": false
+  },
+  "observation_windows": {
+    "raw_http_first_utc": "2026-12-14T18:51:55+00:00",
+    "raw_http_last_utc": "2026-12-14T18:52:40+00:00",
+    "rendered_dom_first_utc": "2026-12-14T17:25:23.580340+00:00",
+    "rendered_dom_last_utc": "2026-12-14T17:33:35.174719+00:00"
+  },
+  "evidence_file": "current-route-inventory-depth4-final-2026-12-14/cross-surface-correlation/url-correlation.jsonl"
+}

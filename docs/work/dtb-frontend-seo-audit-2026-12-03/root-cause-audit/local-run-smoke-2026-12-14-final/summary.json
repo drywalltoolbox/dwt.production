@@ -1,0 +1,381 @@
+{
+  "audit_started_utc": "2026-12-15T02:00:05+00:00",
+  "audit_completed_utc": "2026-12-15T02:00:09+00:00",
+  "site": "https://drywalltoolbox.com",
+  "user_agent": "DTB-SEO-Root-Cause-Audit/1.0 (+read-only; contact=engineering@drywalltoolbox.com)",
+  "scope": "URLs discovered in fetched sitemap index and children; not all routes unless independently enumerated",
+  "sitemap_count": 1,
+  "url_count": 12,
+  "sitemap_errors": [],
+  "robots": {
+    "status": 200,
+    "timestamp_utc": "2026-12-15T02:00:05+00:00",
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 15 Dec 2026 02:00:05 GMT",
+      "Content-Type": "text/plain",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "Last-Modified": "Mon, 14 Dec 2026 15:16:47 GMT",
+      "ETag": "W/\"6b20085f-250\"",
+      "Expires": "Sat, 12 Jun 2027 15:48:05 GMT",
+      "Cache-Control": "max-age=15552000",
+      "X-CDN-C": "static",
+      "X-SG-CDN": "1",
+      "X-CE": "us-east4-5q6n",
+      "X-Proxy-Cache": "HIT",
+      "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+    },
+    "body": "User-agent: *\nAllow: /\n\n# Utility and account routes emit a noindex directive. Keep them crawlable so\n# search engines can read that directive; robots rules are not access controls.\n\n# Keep private WordPress surfaces and generic REST resources out of crawl queues.\n# More-specific exceptions preserve public read-only storefront rendering endpoints.\nDisallow: /wp-admin/\nDisallow: /wp-json/\nAllow: /wp-json/dtb/v1/catalog/\n# Do not add an end anchor: the public endpoint uses ?breakpoint=... query values.\nAllow: /wp-json/dtb/v1/design/config\n\nSitemap: https://drywalltoolbox.com/sitemap.xml\n",
+    "fetch_error": null
+  },
+  "systemic_patterns": {
+    "raw_html_identity": {
+      "status": "no_matching_observation",
+      "population_count": 12,
+      "affected_count": 0,
+      "affected_percent": 0.0,
+      "successful_html_population": 12,
+      "successful_urls_without_html_hash": 0,
+      "unique_successful_html_hashes": 12,
+      "duplicate_hash_group_count": 0,
+      "urls_in_duplicate_groups": 0,
+      "duplicate_url_percent_of_population": 0.0,
+      "duplicate_url_percent_of_successful_html": 0.0,
+      "expected_behavior": "Different public routes should deliver route-appropriate HTML; byte-identical bodies across distinct routes warrant inspection as a possible shared fallback or route-rendering defect.",
+      "observed_behavior": "No byte-identical full response bodies were found among successful responses with captured hashes.",
+      "affected_urls": [],
+      "suspected_owner": "server HTML rendering and route-content owner; causal owner remains unverified",
+      "confidence": "high for the exact-body comparison across the supplied captured population",
+      "rendered_dom_status": "not_tested by the raw HTML fingerprint; see separately correlated rendered evidence",
+      "google_url_inspection_status": "not inferred by raw HTML identity comparison; use separate URL Inspection evidence",
+      "verified_googlebot_access_log_status": "not inferred by raw HTML identity comparison; use separate verified access-log evidence",
+      "outstanding_verification": [
+        "Google URL Inspection for Google's fetch and canonical decision",
+        "verified production access logs for actual Googlebot requests"
+      ],
+      "by_route_type": {
+        "brands_hub": {
+          "successful_urls": 1,
+          "unique_full_body_hashes": 1,
+          "duplicate_hash_groups": 0,
+          "urls_in_duplicate_groups": 0,
+          "duplicate_url_percent": 0.0
+        },
+        "other": {
+          "successful_urls": 10,
+          "unique_full_body_hashes": 10,
+          "duplicate_hash_groups": 0,
+          "urls_in_duplicate_groups": 0,
+          "duplicate_url_percent": 0.0
+        },
+        "parts": {
+          "successful_urls": 1,
+          "unique_full_body_hashes": 1,
+          "duplicate_hash_groups": 0,
+          "urls_in_duplicate_groups": 0,
+          "duplicate_url_percent": 0.0
+        }
+      },
+      "duplicate_groups": [],
+      "evidence_file": "url-evidence.jsonl",
+      "interpretation": "A matching full-response SHA-256 is exact byte identity for the captured response body. No duplicate hash does not rule out semantically similar copy, canonical conflicts, or Google's rendering and indexing decisions."
+    }
+  },
+  "diagnostic_probes": {
+    "not_found_route": {
+      "status": "not_tested; opt-in flag not supplied"
+    }
+  },
+  "infrastructure_probe": {
+    "created_at_utc": "2026-12-15T02:00:05+00:00",
+    "site": "https://drywalltoolbox.com",
+    "dns": {
+      "drywalltoolbox.com": {
+        "observed_at_utc": "2026-12-15T02:00:05+00:00",
+        "status": "resolved",
+        "addresses": [
+          "34.120.190.48",
+          "34.149.36.179",
+          "35.227.194.51",
+          "35.244.153.44"
+        ],
+        "resolver": "local system resolver; authoritative DNS and TTL not queried"
+      },
+      "www.drywalltoolbox.com": {
+        "observed_at_utc": "2026-12-15T02:00:05+00:00",
+        "status": "resolved",
+        "addresses": [
+          "34.149.120.3",
+          "34.149.36.179",
+          "34.160.17.71",
+          "35.227.194.51"
+        ],
+        "resolver": "local system resolver; authoritative DNS and TTL not queried"
+      }
+    },
+    "tls": {
+      "observed_at_utc": "2026-12-15T02:00:05+00:00",
+      "status": "verified",
+      "hostname": "drywalltoolbox.com",
+      "tls_version": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "peer_certificate_subject": [
+        [
+          [
+            "commonName",
+            "*.drywalltoolbox.com"
+          ]
+        ]
+      ],
+      "peer_certificate_issuer": [
+        [
+          [
+            "countryName",
+            "US"
+          ]
+        ],
+        [
+          [
+            "organizationName",
+            "Let's Encrypt"
+          ]
+        ],
+        [
+          [
+            "commonName",
+            "YR1"
+          ]
+        ]
+      ],
+      "subject_alt_names": [
+        [
+          "DNS",
+          "*.drywalltoolbox.com"
+        ],
+        [
+          "DNS",
+          "drywalltoolbox.com"
+        ]
+      ],
+      "not_before": "Oct 25 12:47:35 2026 GMT",
+      "not_after": "Jan 23 12:47:34 2027 GMT",
+      "seconds_until_expiry": 3408448.2484374046,
+      "hostname_and_chain_validation": "passed using system trust store"
+    },
+    "firewall_or_waf": "not_tested; resolver and TLS handshakes do not identify firewall rules or Googlebot treatment",
+    "origin_access_logs": "not_tested; this probe does not inspect hosting logs",
+    "scope": "local system-resolver DNS lookup and one verified TLS handshake to the requested host; no DNS record mutation or application request"
+  },
+  "user_agent_comparison": {
+    "status": "not_tested; opt-in flag not supplied"
+  },
+  "checks": {
+    "route_inventory": "sitemap_only; internal hrefs recorded, not recursively crawled",
+    "http_and_raw_html": "tested",
+    "robots_txt": "tested",
+    "robots_disallowed_sitemap_url_count": 0,
+    "browser_rendering": "not_tested",
+    "google_url_inspection": "not_tested; requires authorized GSC property access",
+    "googlebot_origin_logs": "not_tested; requires hosting access logs with verified client identity",
+    "googlebot_user_agent_variance": "not tested; an optional spoofed User-Agent header comparison is not verified Googlebot",
+    "dns": "tested with local system resolver; authoritative DNS and TTL not tested",
+    "tls": "tested and verified",
+    "firewall_or_waf": "not_tested; no origin logs or provider firewall telemetry",
+    "origin_access_logs": "not_tested; no verified production logs supplied"
+  },
+  "findings": [
+    {
+      "pattern": "non_200_sitemap_url",
+      "status": "no_matching_observation",
+      "affected_count": 0,
+      "population_count": 12,
+      "affected_percent": 0.0,
+      "expected_behavior": "Every sitemap-listed public URL should return a successful response or an intentional redirect to its canonical destination.",
+      "suspected_owner": "hosting/edge response and WordPress route owner",
+      "confidence": "not_applicable",
+      "affected_urls": [],
+      "evidence_timestamps_utc": [],
+      "observations": [],
+      "evidence_file": "url-evidence.jsonl"
+    },
+    {
+      "pattern": "robots_disallowed_sitemap_url",
+      "status": "no_matching_observation",
+      "affected_count": 0,
+      "population_count": 12,
+      "affected_percent": 0.0,
+      "expected_behavior": "A public sitemap URL should not be disallowed to the audited crawler unless the exclusion is intentional and compatible with the indexing policy.",
+      "suspected_owner": "robots.txt / hosting crawler policy owner",
+      "confidence": "not_applicable",
+      "affected_urls": [],
+      "evidence_timestamps_utc": [],
+      "observations": [],
+      "evidence_file": "url-evidence.jsonl"
+    },
+    {
+      "pattern": "canonical_mismatch",
+      "status": "no_matching_observation",
+      "affected_count": 0,
+      "population_count": 12,
+      "affected_percent": 0.0,
+      "expected_behavior": "An indexable canonical sitemap URL should declare its intended canonical identity.",
+      "suspected_owner": "DTB SEO canonicalization / route owner",
+      "confidence": "not_applicable",
+      "affected_urls": [],
+      "evidence_timestamps_utc": [],
+      "observations": [],
+      "evidence_file": "url-evidence.jsonl"
+    },
+    {
+      "pattern": "noindex_sitemap_url",
+      "status": "no_matching_observation",
+      "affected_count": 0,
+      "population_count": 12,
+      "affected_percent": 0.0,
+      "expected_behavior": "A sitemap-listed URL should be indexable unless an explicit route policy documents otherwise.",
+      "suspected_owner": "WordPress headers or DTB SEO owner; confirm sitemap policy",
+      "confidence": "not_applicable",
+      "affected_urls": [],
+      "evidence_timestamps_utc": [],
+      "observations": [],
+      "evidence_file": "url-evidence.jsonl"
+    },
+    {
+      "pattern": "sitemap_url_without_incoming_link_from_fetched_sitemap_pages",
+      "status": "observed",
+      "affected_count": 2,
+      "population_count": 12,
+      "affected_percent": 16.67,
+      "expected_behavior": "Public routes should have an intentional discoverability path; sitemap membership alone does not prove internal-link discovery.",
+      "suspected_owner": "internal-link architecture; source crawl is limited to fetched sitemap-page raw HTML",
+      "confidence": "low",
+      "affected_urls": [
+        "https://drywalltoolbox.com/help/guides/automatic-taper-setup",
+        "https://drywalltoolbox.com/help/guides/find-a-replacement-part"
+      ],
+      "evidence_timestamps_utc": [
+        "2026-12-15T02:00:08+00:00",
+        "2026-12-15T02:00:08+00:00"
+      ],
+      "observations": [
+        {
+          "url": "https://drywalltoolbox.com/help/guides/automatic-taper-setup",
+          "observed_at_utc": "2026-12-15T02:00:08+00:00",
+          "expected_behavior": "Public routes should have an intentional discoverability path; sitemap membership alone does not prove internal-link discovery.",
+          "observed_behavior": {
+            "http_status": 200,
+            "final_url": "https://drywalltoolbox.com/help/guides/automatic-taper-setup",
+            "redirect_chain": [],
+            "response_headers": {
+              "Server": "nginx",
+              "Date": "Tue, 15 Dec 2026 02:00:09 GMT",
+              "Content-Type": "text/html; charset=UTF-8",
+              "Transfer-Encoding": "chunked",
+              "Connection": "close",
+              "Vary": "Accept-Encoding",
+              "X-Content-Type-Options": "nosniff",
+              "Referrer-Policy": "strict-origin-when-cross-origin",
+              "X-Frame-Options": "SAMEORIGIN",
+              "X-Permitted-Cross-Domain-Policies": "none",
+              "Strict-Transport-Security": "max-age=31536000",
+              "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+              "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+              "SG-F-Cache": "HIT",
+              "X-Httpd-Modphp": "1",
+              "X-CDN-C": "static",
+              "X-SG-CDN": "1",
+              "X-CE": "us-east4-5q6n",
+              "X-Proxy-Cache": "MISS",
+              "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+              "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+            },
+            "robots_txt_http_status": 200,
+            "robots_allowed_audit_ua": true,
+            "robots_policy_status": "observed",
+            "canonical": "https://drywalltoolbox.com/help/guides/automatic-taper-setup",
+            "canonical_matches_requested": true,
+            "meta_robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+            "x_robots_tag": "",
+            "title": "Automatic Tapers: Setup, Use &amp; Care | Drywall Toolbox",
+            "h1_count": 1,
+            "raw_text_chars": 2178,
+            "raw_text_sample": "Automatic Tapers: Setup, Use &amp; Care | Drywall Toolbox Automatic Tapers A practical cross-brand workflow for automatic taper setup, tape loading, application, cleaning, and troubleshooting, with model-specific steps clearly identified. What an automatic taper does An automatic taper feeds joint tape while delivering joint compound behind it. The goal is a straight, well-bedded pass; tape routin",
+            "raw_html_excerpt": "<!doctype html><html lang=\"en\"><head><meta charset=\"UTF-8\"/><style>dtb-route-content[data-dtb-route-content]{display:none!important}html:not([data-dtb-app-mounted=true]) dtb-route-content[data-dtb-route-content]{display:block!important}</style><script>if(\"serviceWorker\"in navigator&&navigator.serviceWorker.getRegistrations().then(function(e){e.forEach(function(e){e.unregister()})}).catch(function(){}),window.caches&&caches.keys&&caches.keys().then(function(e){e.forEach(function(e){/^(workbox|dtb-)/.test(e)&&caches.delete(e)})}).catch(function(){}),window.location.search&&/(?:^|[?&])source=pwa(?:&|$)/.test(window.location.search))try{var pwaUrl=new URL(window.location.href);pwaUrl.searchParams.delete(\"source\"),window.history.replaceState(window.history.state,document.title,pwaUrl.pathname+pwaUrl.search+pwaUrl.hash)}catch(e){}!function(){var e=window.matchMedia?window.matchMedia(\"(display-mode: standalone)\"):null;function t(){var t=e&&e.matches||!0===window.navigator.standalone;document.documentElement.setAttribute(\"data-dtb-display-mode\",t?\"standalone\":\"browser\")}t(),e&&e.addEventListener&&e.addEventListener(\"change\",t)}()</script><link rel=\"icon\" type=\"image/x-icon\" href=\"/favicon.ico?v=20261020\"/><link rel=\"shortcut icon\" type=\"image/x-icon\" href=\"/favicon.ico?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"48x48\" href=\"/favicon-48x48.png?v=20261020\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png?v=20261101\"/><link rel=\"manifest\" href=\"/site.webmanifest\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\"/><meta name=\"google-site-verification\" content=\"Pl8kkhzGhgzxCc5RbB3zZEwvKXtvRzRhpR8AFwTDJUk\"/><title data-dtb-seo=\"title\">Automatic Tapers: Setup, Use &amp; Care | Drywall Toolbox</title><meta name=\"description\" data-dtb-seo=\"description\" content=\"A professional, category-wide guide to preparing, loading, using, cleaning, and troubleshooting automatic drywall tapers.\"/><meta name=\"robots\" data-dtb-seo=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\"/><link rel=\"canonical\" data-dtb-seo=\"canonical\" href=\"https://drywalltoolbox.com/help/guides/automatic-taper-setup\"/><meta property=\"og:type\" data-dtb-seo=\"og-type\" content=\"website\"/><meta property=\"og:title\" data-dtb-seo=\"og-title\" content=\"Automatic Tapers: Setup, Use &amp; Care | Drywall Toolbox\"/><meta property=\"og:description\" data-dtb-seo=\"og-description\" content=\"A professional, category-wide guide to preparing, loading, using, cleaning, and troubleshooting automatic drywall tapers.\"/><meta property=\"og:url\" data-dtb-seo=\"og-url\" content=\"https://drywalltoolbox.com/help/guides/automatic-taper-setup\"/><meta property=\"og:site_name\" data-dtb-seo=\"og-site-name\" content=\"Drywall Toolbox\"/><meta property=\"og:image\" data-dtb-seo=\"og-image\" content=\"https://drywalltoolbox.com/logos/logo-black.svg\"/><meta property=\"og:image:alt\" data-dtb-seo=\"og-image-alt\" content=\"Drywall Toolbox\"/><meta name=\"twitter:card\" data-dtb-seo=\"twitter-card\" content=\"summary_large_image\"/><meta name=\"twitter:title\" data-dtb-seo=\"twitter-title\" content=\"Automatic Tapers: Setup, Use &amp; Care | Drywall Toolbox\"/><meta name=\"twitter:description\" data-dtb-seo=\"twitter-description\" content=\"A professional, category-wide guide to preparing, loading, using, cleaning, and troubleshooting automatic drywall tapers.\"/><meta name=\"twitter:image\" data-dtb-seo=\"twitter-image\" content=\"https://drywalltoolbox.com/logos/logo-black.svg\"/><meta name=\"twitter:image:alt\" data-dtb-seo=\"twitter-image-alt\" content=\"Drywall Toolbox\"/><meta name=\"theme-color\" content=\"#0f172a\"><meta name=\"mobile-web-app-capable\" content=\"yes\"><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black-translucent\"><meta name=\"apple-mobile-web-app-title\" content=\"Drywall Toolbox\"><script type=\"application/ld+json\">{\n \"@context\": \"https://schema.org\",\n \"@type\": \"Organization\",\n \"name\": \"Drywall Toolbox\",\n \"url\": \"https://drywalltoolbox.com/\",\n \"logo\": \"https://drywalltoolbox.com/logos/logo-black.svg\",\n \"description\": \"Professional drywall tools and equipment from top brands. Shop automatic taping tools, mud boxes, finishing tools, and more.\",\n \"contactPoint\": {\n \"@type\": \"ContactPoint\",\n \"contactType\": \"customer service\",\n \"email\": \"info@drywalltoolbox.com\",\n \"availableLanguage\": \"English\"\n }\n }</script><link href=\"/assets/css/main.54cc40a4.css\" rel=\"stylesheet\"></head><body><div id=\"root\" aria-busy=\"true\"></div><dtb-route-content data-dtb-route-content style=\"display:block\"><main class=\"dtb-home-static-fallback dtb-route-static-content\"><h1>Automatic Tapers</h1><p>A practical cross-brand workflow for automatic taper setup, tape loading, application, cleaning, and troubleshooting, with model-specific steps clearly identified.</p><section><h2>What an automatic taper does</h2><p>An automatic taper feeds joint tape while delivering joint compound behind it. The goal is a straight, well-bedded pass; tape routing, controls, filling, and adjustments differ by tool design.</p></section><section><h2>Prepare the tool and materials</h2><p>Identify the exact taper and consult its current operating guide before loading or adjusting it. Check the tape path, cutter, wheels, and moving parts for cleanliness and free movement. Confirm that the tape, compound, and filling method suit the tool, and have water and cleaning equipment ready.</p></section><section><h2>Load, fill, and prime</h2><p>Use the tape route and roll orientation shown for your model, keeping tape flat through its guides. Fill and prime the compound path using the maker&#039;s instructions until delivery is consistent. Do not force compound through a blocked tool; stop and clear the cause using the model-specific procedure.</p></section><section><h2>Test before applying tape</h2><p>Make a short test pass on scrap board. Confirm that tape tracks correctly and compound coverage is even before working on a finished joint. Use steady movement and controlled pressure, adjusting your technique for the joint and taper design.</p></section><section><h2>Clean and inspect after use</h2><p>Empty and flush the tool promptly using the maker&#039;s recommended method. Clean the tape path, head, and cutter area without forcing moving parts. Inspect feed components, wheels, cables, seals, and fasteners; lubricate or disassemble only as the exact model guide directs.</p></section><section><h2>Troubleshoot without forcing the tool</h2><p>If tape will not advance, pause and check the roll, tape path, cutter area, and dried compound. If delivery is uneven, confirm the tool is filled and primed, the compound is workable, and the path is clear. If tape lifts or wrinkles, recheck tracking and coverage on a test surface. Stop when a jam or adjustment is unclear and follow the model guide.</p></section><nav aria-label=\"Related Drywall Toolbox pages\"><ul><li><a href=\"https://drywalltoolbox.com/category/automatic-tapers\">Shop automatic tapers</a></li><li><a href=\"https://drywalltoolbox.com/parts?schematic_category=automatic-tapers\">Browse automatic taper schematics</a></li><li><a href=\"https://drywalltoolbox.com/repairs/start\">Request repair service</a></li><li><a href=\"https://drywalltoolbox.com/help/guides\">Browse more guides</a></li></ul></nav></main></dtb-route-content><script>!function(){var t=\"dtb:boot-retry\",e=!1;function o(){return\"true\"===document.documentElement.getAttribute(\"data-dtb-app-mounted\")}function a(){if(!o()&&!e){e=!0;var a=new URL(window.location.href),n=a.searchParams.has(\"_boot\");try{n=n||\"1\"===window.sessionStorage.getItem(t)}catch(t){}if(!n){try{window.sessionStorage.setItem(t,\"1\")}catch(t){}a.searchParams.set(\"_boot\",Date.now().toString(36)),window.location.replace(a.toString())}}}window.addEventListener(\"error\",function(t){t&&t.target&&\"SCRIPT\"===t.target.tagName&&window.setTimeout(a,50)},!0),window.addEventListener(\"load\",function(){if(o()){try{window.sessionStorage.removeItem(t)}catch(t){}var e=new URL(window.location.href);e.searchParams.has(\"_boot\")&&(e.searchParams.delete(\"_boot\"),window.history.replaceState(null,\"\",e.pathname+e.search+e.hash))}})}()</script><script defer=\"defer\" src=\"/assets/js/runtime.21b6a4ec.js\"></script><script defer=\"defer\" src=\"/assets/js/vendor-react.56342276.js\"></script><script defer=\"defer\" src=\"/assets/js/vendor-lucide.135cc550.js\"></script><script defer=\"defer\" src=\"/assets/js/vendor.0d00798d.js\"></script><script defer=\"defer\" src=\"/assets/js/main.599a5060.js\"></script></body></html>",
+            "raw_html_sha256": "c28d1832f1e7c97ccbeb6147848c3c7cd62cb384ce1934e775f59ea91cc0f1d8",
+            "error": null
+          },
+          "rendered_dom_status": "not_tested in raw HTTP collector; see separate rendered evidence input",
+          "google_url_inspection_status": "not_tested in raw HTTP collector",
+          "verified_googlebot_access_log_status": "not_tested unless a verified access-log input is supplied"
+        },
+        {
+          "url": "https://drywalltoolbox.com/help/guides/find-a-replacement-part",
+          "observed_at_utc": "2026-12-15T02:00:08+00:00",
+          "expected_behavior": "Public routes should have an intentional discoverability path; sitemap membership alone does not prove internal-link discovery.",
+          "observed_behavior": {
+            "http_status": 200,
+            "final_url": "https://drywalltoolbox.com/help/guides/find-a-replacement-part",
+            "redirect_chain": [],
+            "response_headers": {
+              "Server": "nginx",
+              "Date": "Tue, 15 Dec 2026 02:00:09 GMT",
+              "Content-Type": "text/html; charset=UTF-8",
+              "Transfer-Encoding": "chunked",
+              "Connection": "close",
+              "Vary": "Accept-Encoding",
+              "X-Content-Type-Options": "nosniff",
+              "Referrer-Policy": "strict-origin-when-cross-origin",
+              "X-Frame-Options": "SAMEORIGIN",
+              "X-Permitted-Cross-Domain-Policies": "none",
+              "Strict-Transport-Security": "max-age=31536000",
+              "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+              "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+              "SG-F-Cache": "HIT",
+              "X-Httpd-Modphp": "1",
+              "X-CDN-C": "static",
+              "X-SG-CDN": "1",
+              "X-CE": "us-east4-279j",
+              "X-Proxy-Cache": "MISS",
+              "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+              "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+            },
+            "robots_txt_http_status": 200,
+            "robots_allowed_audit_ua": true,
+            "robots_policy_status": "observed",
+            "canonical": "https://drywalltoolbox.com/help/guides/find-a-replacement-part",
+            "canonical_matches_requested": true,
+            "meta_robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+            "x_robots_tag": "",
+            "title": "How to Identify the Right Drywall Tool Part | Drywall Toolbox",
+            "h1_count": 1,
+            "raw_text_chars": 1430,
+            "raw_text_sample": "How to Identify the Right Drywall Tool Part | Drywall Toolbox How to Identify the Right Replacement Part Follow the tool model, schematic callout, and part listing to verify a replacement before ordering. Ask for help if any identifier is unclear. Gather identifiers before searching Record the tool manufacturer and exact model from its label, plus any generation, size, or revision. Note the schema",
+            "raw_html_excerpt": "<!doctype html><html lang=\"en\"><head><meta charset=\"UTF-8\"/><style>dtb-route-content[data-dtb-route-content]{display:none!important}html:not([data-dtb-app-mounted=true]) dtb-route-content[data-dtb-route-content]{display:block!important}</style><script>if(\"serviceWorker\"in navigator&&navigator.serviceWorker.getRegistrations().then(function(e){e.forEach(function(e){e.unregister()})}).catch(function(){}),window.caches&&caches.keys&&caches.keys().then(function(e){e.forEach(function(e){/^(workbox|dtb-)/.test(e)&&caches.delete(e)})}).catch(function(){}),window.location.search&&/(?:^|[?&])source=pwa(?:&|$)/.test(window.location.search))try{var pwaUrl=new URL(window.location.href);pwaUrl.searchParams.delete(\"source\"),window.history.replaceState(window.history.state,document.title,pwaUrl.pathname+pwaUrl.search+pwaUrl.hash)}catch(e){}!function(){var e=window.matchMedia?window.matchMedia(\"(display-mode: standalone)\"):null;function t(){var t=e&&e.matches||!0===window.navigator.standalone;document.documentElement.setAttribute(\"data-dtb-display-mode\",t?\"standalone\":\"browser\")}t(),e&&e.addEventListener&&e.addEventListener(\"change\",t)}()</script><link rel=\"icon\" type=\"image/x-icon\" href=\"/favicon.ico?v=20261020\"/><link rel=\"shortcut icon\" type=\"image/x-icon\" href=\"/favicon.ico?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"48x48\" href=\"/favicon-48x48.png?v=20261020\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png?v=20261101\"/><link rel=\"manifest\" href=\"/site.webmanifest\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\"/><meta name=\"google-site-verification\" content=\"Pl8kkhzGhgzxCc5RbB3zZEwvKXtvRzRhpR8AFwTDJUk\"/><title data-dtb-seo=\"title\">How to Identify the Right Drywall Tool Part | Drywall Toolbox</title><meta name=\"description\" data-dtb-seo=\"description\" content=\"A Drywall Toolbox guide to identifying replacement parts with the exact tool model, schematic callout, and product listing.\"/><meta name=\"robots\" data-dtb-seo=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\"/><link rel=\"canonical\" data-dtb-seo=\"canonical\" href=\"https://drywalltoolbox.com/help/guides/find-a-replacement-part\"/><meta property=\"og:type\" data-dtb-seo=\"og-type\" content=\"website\"/><meta property=\"og:title\" data-dtb-seo=\"og-title\" content=\"How to Identify the Right Drywall Tool Part | Drywall Toolbox\"/><meta property=\"og:description\" data-dtb-seo=\"og-description\" content=\"A Drywall Toolbox guide to identifying replacement parts with the exact tool model, schematic callout, and product listing.\"/><meta property=\"og:url\" data-dtb-seo=\"og-url\" content=\"https://drywalltoolbox.com/help/guides/find-a-replacement-part\"/><meta property=\"og:site_name\" data-dtb-seo=\"og-site-name\" content=\"Drywall Toolbox\"/><meta property=\"og:image\" data-dtb-seo=\"og-image\" content=\"https://drywalltoolbox.com/logos/logo-black.svg\"/><meta property=\"og:image:alt\" data-dtb-seo=\"og-image-alt\" content=\"Drywall Toolbox\"/><meta name=\"twitter:card\" data-dtb-seo=\"twitter-card\" content=\"summary_large_image\"/><meta name=\"twitter:title\" data-dtb-seo=\"twitter-title\" content=\"How to Identify the Right Drywall Tool Part | Drywall Toolbox\"/><meta name=\"twitter:description\" data-dtb-seo=\"twitter-description\" content=\"A Drywall Toolbox guide to identifying replacement parts with the exact tool model, schematic callout, and product listing.\"/><meta name=\"twitter:image\" data-dtb-seo=\"twitter-image\" content=\"https://drywalltoolbox.com/logos/logo-black.svg\"/><meta name=\"twitter:image:alt\" data-dtb-seo=\"twitter-image-alt\" content=\"Drywall Toolbox\"/><meta name=\"theme-color\" content=\"#0f172a\"><meta name=\"mobile-web-app-capable\" content=\"yes\"><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black-translucent\"><meta name=\"apple-mobile-web-app-title\" content=\"Drywall Toolbox\"><script type=\"application/ld+json\">{\n \"@context\": \"https://schema.org\",\n \"@type\": \"Organization\",\n \"name\": \"Drywall Toolbox\",\n \"url\": \"https://drywalltoolbox.com/\",\n \"logo\": \"https://drywalltoolbox.com/logos/logo-black.svg\",\n \"description\": \"Professional drywall tools and equipment from top brands. Shop automatic taping tools, mud boxes, finishing tools, and more.\",\n \"contactPoint\": {\n \"@type\": \"ContactPoint\",\n \"contactType\": \"customer service\",\n \"email\": \"info@drywalltoolbox.com\",\n \"availableLanguage\": \"English\"\n }\n }</script><link href=\"/assets/css/main.54cc40a4.css\" rel=\"stylesheet\"></head><body><div id=\"root\" aria-busy=\"true\"></div><dtb-route-content data-dtb-route-content style=\"display:block\"><main class=\"dtb-home-static-fallback dtb-route-static-content\"><h1>How to Identify the Right Replacement Part</h1><p>Follow the tool model, schematic callout, and part listing to verify a replacement before ordering. Ask for help if any identifier is unclear.</p><section><h2>Gather identifiers before searching</h2><p>Record the tool manufacturer and exact model from its label, plus any generation, size, or revision. Note the schematic callout or number printed on the old part. Take a clear photo if the label or part marking is difficult to read.</p></section><section><h2>Open the schematic for the exact tool</h2><p>Choose the diagram for the same brand, model, and configuration. Check the schematic title before relying on a numbered callout. A callout helps locate a part in a drawing; it does not by itself prove that another part is interchangeable.</p></section><section><h2>Match the callout to a product listing</h2><p>Use the verified callout to locate a listing, then compare the exact part number, product details, and stated tool fit. Similar names or appearance are not enough to confirm compatibility. Order only when the identifying details line up.</p></section><section><h2>Pause when details do not match</h2><p>If the tool label is worn, the diagram is unclear, or the part number differs, do not guess. Contact parts support with the tool model, schematic reference, and a clear photo of the old part or label so the same evidence can be checked.</p></section><nav aria-label=\"Related Drywall Toolbox pages\"><ul><li><a href=\"https://drywalltoolbox.com/category/replacement-parts\">Browse replacement parts</a></li><li><a href=\"https://drywalltoolbox.com/parts\">Search replacement parts</a></li><li><a href=\"https://drywalltoolbox.com/contact\">Contact parts support</a></li><li><a href=\"https://drywalltoolbox.com/help/guides\">Browse more guides</a></li></ul></nav></main></dtb-route-content><script>!function(){var t=\"dtb:boot-retry\",e=!1;function o(){return\"true\"===document.documentElement.getAttribute(\"data-dtb-app-mounted\")}function a(){if(!o()&&!e){e=!0;var a=new URL(window.location.href),n=a.searchParams.has(\"_boot\");try{n=n||\"1\"===window.sessionStorage.getItem(t)}catch(t){}if(!n){try{window.sessionStorage.setItem(t,\"1\")}catch(t){}a.searchParams.set(\"_boot\",Date.now().toString(36)),window.location.replace(a.toString())}}}window.addEventListener(\"error\",function(t){t&&t.target&&\"SCRIPT\"===t.target.tagName&&window.setTimeout(a,50)},!0),window.addEventListener(\"load\",function(){if(o()){try{window.sessionStorage.removeItem(t)}catch(t){}var e=new URL(window.location.href);e.searchParams.has(\"_boot\")&&(e.searchParams.delete(\"_boot\"),window.history.replaceState(null,\"\",e.pathname+e.search+e.hash))}})}()</script><script defer=\"defer\" src=\"/assets/js/runtime.21b6a4ec.js\"></script><script defer=\"defer\" src=\"/assets/js/vendor-react.56342276.js\"></script><script defer=\"defer\" src=\"/assets/js/vendor-lucide.135cc550.js\"></script><script defer=\"defer\" src=\"/assets/js/vendor.0d00798d.js\"></script><script defer=\"defer\" src=\"/assets/js/main.599a5060.js\"></script></body></html>",
+            "raw_html_sha256": "d611ce3e5b1bbd0ca967e1adc58e6b64053c8281f717b81388d01b67008a24aa",
+            "error": null
+          },
+          "rendered_dom_status": "not_tested in raw HTTP collector; see separate rendered evidence input",
+          "google_url_inspection_status": "not_tested in raw HTTP collector",
+          "verified_googlebot_access_log_status": "not_tested unless a verified access-log input is supplied"
+        }
+      ],
+      "evidence_file": "url-evidence.jsonl"
+    },
+    {
+      "pattern": "very_short_raw_content",
+      "status": "no_matching_observation",
+      "affected_count": 0,
+      "population_count": 12,
+      "affected_percent": 0.0,
+      "expected_behavior": "A public route expected to contain page content should deliver meaningful server HTML or be documented as rendering-dependent.",
+      "suspected_owner": "server-rendering / route-content owner",
+      "confidence": "not_applicable",
+      "affected_urls": [],
+      "evidence_timestamps_utc": [],
+      "observations": [],
+      "evidence_file": "url-evidence.jsonl"
+    }
+  ]
+}

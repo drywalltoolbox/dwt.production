@@ -1,0 +1,76 @@
+{
+  "observed_at_utc": "2026-12-14T18:17:51+00:00",
+  "scope": "Both routes are present in the captured sitemap. Googlebot-UA label is self-declared; requests are not verified Googlebot traffic.",
+  "excluded_invalid_probe_path": "/parts/schematics/tapetech/ez-1/ is not in the captured sitemap and its 404 is not treated as an affected sitemap URL.",
+  "evidence": [
+    {
+      "timestamp_utc": "2026-12-14T18:17:51+00:00",
+      "requested_url": "https://drywalltoolbox.com/parts/schematics/tape-tech/07tt",
+      "profile": "DTB-audit",
+      "user_agent": "DTB-SEO-Root-Cause-Audit/1.0 (+read-only; contact=engineering@drywalltoolbox.com)",
+      "status": 200,
+      "final_url": "https://drywalltoolbox.com/parts/schematics/tape-tech/07tt",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 18:17:51 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Vary": "Accept-Encoding"
+      },
+      "body_bytes_read": 29574,
+      "body_sha256": "a020ef9d5f03554813290b945192bdac4f812668ddb4b2b7c15f9dcf474e31c6",
+      "error": null
+    },
+    {
+      "timestamp_utc": "2026-12-14T18:17:51+00:00",
+      "requested_url": "https://drywalltoolbox.com/parts/schematics/tape-tech/07tt",
+      "profile": "Googlebot-UA-probe",
+      "user_agent": "Googlebot/2.1 (+http://www.google.com/bot.html)",
+      "status": 200,
+      "final_url": "https://drywalltoolbox.com/parts/schematics/tape-tech/07tt",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 18:17:52 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Vary": "Accept-Encoding"
+      },
+      "body_bytes_read": 29574,
+      "body_sha256": "a020ef9d5f03554813290b945192bdac4f812668ddb4b2b7c15f9dcf474e31c6",
+      "error": null
+    },
+    {
+      "timestamp_utc": "2026-12-14T18:17:52+00:00",
+      "requested_url": "https://drywalltoolbox.com/products/columbia-hot-mud-pump",
+      "profile": "DTB-audit",
+      "user_agent": "DTB-SEO-Root-Cause-Audit/1.0 (+read-only; contact=engineering@drywalltoolbox.com)",
+      "status": 200,
+      "final_url": "https://drywalltoolbox.com/products/columbia-hot-mud-pump",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 18:17:52 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Vary": "Accept-Encoding"
+      },
+      "body_bytes_read": 13725,
+      "body_sha256": "2b4faece630c41c1419636706299342ded5d42d8e4a0f72ec112e208aaab651e",
+      "error": null
+    },
+    {
+      "timestamp_utc": "2026-12-14T18:17:52+00:00",
+      "requested_url": "https://drywalltoolbox.com/products/columbia-hot-mud-pump",
+      "profile": "Googlebot-UA-probe",
+      "user_agent": "Googlebot/2.1 (+http://www.google.com/bot.html)",
+      "status": 200,
+      "final_url": "https://drywalltoolbox.com/products/columbia-hot-mud-pump",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 18:17:52 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Vary": "Accept-Encoding"
+      },
+      "body_bytes_read": 13725,
+      "body_sha256": "2b4faece630c41c1419636706299342ded5d42d8e4a0f72ec112e208aaab651e",
+      "error": null
+    }
+  ],
+  "production_changes": false
+}

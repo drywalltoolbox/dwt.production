@@ -1,0 +1,176 @@
+{
+  "captured_at_utc": "2026-12-14T19:07:49+00:00",
+  "source_url": "https://drywalltoolbox.com/",
+  "source_status": 200,
+  "source_timestamp_utc": "2026-12-14T19:07:47+00:00",
+  "source_headers": {
+    "Server": "nginx",
+    "Date": "Mon, 14 Dec 2026 19:07:47 GMT",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Vary": "Accept-Encoding",
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "none",
+    "Strict-Transport-Security": "max-age=31536000",
+    "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+    "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+    "SG-F-Cache": "HIT",
+    "X-Httpd-Modphp": "1",
+    "X-CDN-C": "static",
+    "X-SG-CDN": "1",
+    "X-CE": "us-east4-279j",
+    "X-Proxy-Cache": "MISS",
+    "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+    "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+  },
+  "source_body_sha256": "f0289f6b3f3d8d698504c19f641caa78370a64486a9da79df2771e8691a5da07",
+  "script_count": 5,
+  "javascript_assets": [
+    {
+      "url": "https://drywalltoolbox.com/assets/js/runtime.21b6a4ec.js",
+      "timestamp_utc": "2026-12-14T19:07:47+00:00",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 5546,
+      "sha256": "eabd4508d08bbe00c8fb67d56f40287fcd17c42b3b3080dc85adef8c6560673e",
+      "slugs": {
+        "columbia-taping-tools": {
+          "count": 0,
+          "contexts": []
+        },
+        "columbia-tools": {
+          "count": 0,
+          "contexts": []
+        },
+        "platinum-drywall-tools": {
+          "count": 0,
+          "contexts": []
+        },
+        "\"platinum\"": {
+          "count": 0,
+          "contexts": []
+        }
+      }
+    },
+    {
+      "url": "https://drywalltoolbox.com/assets/js/vendor-react.56342276.js",
+      "timestamp_utc": "2026-12-14T19:07:48+00:00",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 228900,
+      "sha256": "ac873f79904fece5104a48c69698b3a8ad9665936784b82b3b4135f5ac30c864",
+      "slugs": {
+        "columbia-taping-tools": {
+          "count": 0,
+          "contexts": []
+        },
+        "columbia-tools": {
+          "count": 0,
+          "contexts": []
+        },
+        "platinum-drywall-tools": {
+          "count": 0,
+          "contexts": []
+        },
+        "\"platinum\"": {
+          "count": 0,
+          "contexts": []
+        }
+      }
+    },
+    {
+      "url": "https://drywalltoolbox.com/assets/js/vendor-lucide.135cc550.js",
+      "timestamp_utc": "2026-12-14T19:07:48+00:00",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 31147,
+      "sha256": "e7f5d827a05f5c6fe3aa3c7f00104aa5a986d3f870bbe6a73086a92dbb6840d0",
+      "slugs": {
+        "columbia-taping-tools": {
+          "count": 0,
+          "contexts": []
+        },
+        "columbia-tools": {
+          "count": 0,
+          "contexts": []
+        },
+        "platinum-drywall-tools": {
+          "count": 0,
+          "contexts": []
+        },
+        "\"platinum\"": {
+          "count": 0,
+          "contexts": []
+        }
+      }
+    },
+    {
+      "url": "https://drywalltoolbox.com/assets/js/vendor.0d00798d.js",
+      "timestamp_utc": "2026-12-14T19:07:48+00:00",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 43466,
+      "sha256": "9db6ff2bb58040d1c5523e2000288349776a80aa42a2ac0198e148ed03c21c4c",
+      "slugs": {
+        "columbia-taping-tools": {
+          "count": 0,
+          "contexts": []
+        },
+        "columbia-tools": {
+          "count": 0,
+          "contexts": []
+        },
+        "platinum-drywall-tools": {
+          "count": 0,
+          "contexts": []
+        },
+        "\"platinum\"": {
+          "count": 0,
+          "contexts": []
+        }
+      }
+    },
+    {
+      "url": "https://drywalltoolbox.com/assets/js/main.599a5060.js",
+      "timestamp_utc": "2026-12-14T19:07:49+00:00",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 398339,
+      "sha256": "283439153771a47afc92ec91de18b101781482dd51d9121d969efbe0bffb051f",
+      "slugs": {
+        "columbia-taping-tools": {
+          "count": 5,
+          "contexts": [
+            "e\",\"href\":\"/catalogues/tapetech\"},{\"label\":\"Shop Columbia Tools\",\"href\":\"/products/brands/columbia-taping-tools\"},{\"label\":\"Shop TapeTech\",\"href\":\"/products/brands/tapetech\"}]},\"/repairs\":{\"title\":\"Dry",
+            "ematicIdPrefix:\"tapetech\"},{id:\"columbia\",name:\"Columbia Tools\",slug:\"columbia\",aliases:[\"columbia-taping-tools\",\"columbia-tools\"]},{id:\"sur-pro\",name:\"SurPro\",slug:\"sur-pro\",aliases:[\"surpro\"]},{id:\"p"
+          ]
+        },
+        "columbia-tools": {
+          "count": 3,
+          "contexts": [
+            "\"},{id:\"columbia\",name:\"Columbia Tools\",slug:\"columbia\",aliases:[\"columbia-taping-tools\",\"columbia-tools\"]},{id:\"sur-pro\",name:\"SurPro\",slug:\"sur-pro\",aliases:[\"surpro\"]},{id:\"platinum\",name:\"Pl",
+            "eetrock\u00ae Tools\":p,\"USG Sheetrock Tools\":p,USG:p},h={tapetech:n,\"columbia-taping-tools\":o,\"columbia-tools\":o,columbia:o,surpro:i,asgard:l,platinum:c,\"platinum-drywall-tools\":c,\"dura-stilts\":d,lev"
+          ]
+        },
+        "platinum-drywall-tools": {
+          "count": 3,
+          "contexts": [
+            "liases:[\"surpro\"]},{id:\"platinum\",name:\"Platinum Drywall Tools\",slug:\"platinum\",aliases:[\"platinum-drywall-tools\"]},{id:\"dura-stilts\",name:\"Dura-Stilts\",slug:\"dura-stilts\",aliases:[\"durastilts\"]},{id:\"l",
+            "h:n,\"columbia-taping-tools\":o,\"columbia-tools\":o,columbia:o,surpro:i,asgard:l,platinum:c,\"platinum-drywall-tools\":c,\"dura-stilts\":d,level5:u,\"level-5\":u,\"usg-sheetrock-tools\":p,usg:p};function g(e){if(!"
+          ]
+        },
+        "\"platinum\"": {
+          "count": 5,
+          "contexts": [
+            "23);const It=[{label:\"Columbia Tools\",key:\"columbia\"},{label:\"Platinum Drywall Tools\",key:\"platinum\"},{label:\"TapeTech\",key:\"tapetech\"},{label:\"LEVEL5\",key:\"level5\"}],Mt=[\"automatic-tapers\",",
+            "turn t.includes(\"tapetech\")?\"TapeTech\":t.includes(\"columbia\")?\"Columbia Tools\":t.includes(\"platinum\")?\"Platinum Drywall Tools\":t.includes(\"level5\")?\"LEVEL5\":t.includes(\"surpro\")?\"SurPro\":t.i"
+          ]
+        }
+      }
+    }
+  ],
+  "scope": "Current HTTP-delivered HTML and fetched JS assets only; does not prove executed/hydrated DOM."
+}

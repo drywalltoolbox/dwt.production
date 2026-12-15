@@ -1,0 +1,80 @@
+{
+  "created_at_utc": "2026-12-14T20:26:10+00:00",
+  "site": "https://drywalltoolbox.com",
+  "dns": {
+    "drywalltoolbox.com": {
+      "observed_at_utc": "2026-12-14T20:26:10+00:00",
+      "status": "resolved",
+      "addresses": [
+        "34.149.120.3",
+        "34.160.81.203",
+        "35.190.31.54",
+        "35.244.153.44"
+      ],
+      "resolver": "local system resolver; authoritative DNS and TTL not queried"
+    },
+    "www.drywalltoolbox.com": {
+      "observed_at_utc": "2026-12-14T20:26:10+00:00",
+      "status": "resolved",
+      "addresses": [
+        "34.149.36.179",
+        "34.160.17.71",
+        "34.160.81.203",
+        "35.244.153.44"
+      ],
+      "resolver": "local system resolver; authoritative DNS and TTL not queried"
+    }
+  },
+  "tls": {
+    "observed_at_utc": "2026-12-14T20:26:10+00:00",
+    "status": "verified",
+    "hostname": "drywalltoolbox.com",
+    "tls_version": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "peer_certificate_subject": [
+      [
+        [
+          "commonName",
+          "*.drywalltoolbox.com"
+        ]
+      ]
+    ],
+    "peer_certificate_issuer": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "Let's Encrypt"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "YR1"
+        ]
+      ]
+    ],
+    "subject_alt_names": [
+      [
+        "DNS",
+        "*.drywalltoolbox.com"
+      ],
+      [
+        "DNS",
+        "drywalltoolbox.com"
+      ]
+    ],
+    "not_before": "Oct 25 12:47:35 2026 GMT",
+    "not_after": "Jan 23 12:47:34 2027 GMT",
+    "seconds_until_expiry": 3428483.5219914913,
+    "hostname_and_chain_validation": "passed using system trust store"
+  },
+  "firewall_or_waf": "not_tested; resolver and TLS handshakes do not identify firewall rules or Googlebot treatment",
+  "origin_access_logs": "not_tested; this probe does not inspect hosting logs",
+  "scope": "local system-resolver DNS lookup and one verified TLS handshake to the requested host; no DNS record mutation or application request"
+}

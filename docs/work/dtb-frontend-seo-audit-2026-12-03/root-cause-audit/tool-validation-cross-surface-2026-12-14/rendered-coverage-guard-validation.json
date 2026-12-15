@@ -1,0 +1,29 @@
+{
+  "partial_capture": {
+    "rendered_coverage": {
+      "sitemap_sources_observed": 3,
+      "sitemap_source_total": 777,
+      "coverage_percent": 0.39,
+      "complete": false,
+      "status": "partial; missing rendered sources are not tested"
+    },
+    "zero_rendered_inlink_metric": null,
+    "missing_source_status": "not_tested_incomplete_rendered_population",
+    "linked_only_destinations": 2,
+    "destination_statuses": {
+      "404": 2
+    }
+  },
+  "complete_capture": {
+    "rendered_coverage": {
+      "sitemap_sources_observed": 777,
+      "sitemap_source_total": 777,
+      "coverage_percent": 100.0,
+      "complete": true,
+      "status": "complete"
+    },
+    "zero_inlinks_no_performance": 63,
+    "raw_unlinked_but_rendered_linked_no_performance": 447
+  },
+  "assertions": "passed"
+}

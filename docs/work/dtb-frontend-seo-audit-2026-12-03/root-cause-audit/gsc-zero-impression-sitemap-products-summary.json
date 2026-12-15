@@ -1,0 +1,29 @@
+{
+  "query_start_date": "2026-09-14",
+  "query_end_date": "2026-12-13",
+  "gsc_query_observed_at_utc": "2026-12-14 17:15:34 UTC",
+  "sitemap_product_population": 665,
+  "unique_sitemap_product_paths_with_gsc_page_rows": 54,
+  "with_page_row_percent": 8.12,
+  "sitemap_product_urls_without_gsc_page_rows": 611,
+  "without_page_row_percent": 91.88,
+  "gsc_product_page_rows": 60,
+  "gsc_product_impressions": 101,
+  "gsc_product_clicks": 3,
+  "note": "Rows with variation-query URLs are grouped to base product path for coverage; this is impression coverage, not index status.",
+  "interpretation": "Page-performance absence means no row for the URL path in this query window; it does not establish indexing status or crawl state.",
+  "evidence_file": "gsc-zero-impression-sitemap-products.jsonl",
+  "raw_html_link_graph": {
+    "urls_with_incoming_anchor_from_sitemap_pages": 166,
+    "urls_without_incoming_anchor_from_sitemap_pages": 445,
+    "without_incoming_anchor_percent": 72.83,
+    "scope": "raw HTML only; does not include rendered React DOM or off-sitemap/external sources"
+  },
+  "rendered_dom_link_graph": {
+    "zero_impression_products_with_incoming_rendered_anchor": 611,
+    "zero_impression_products_without_incoming_rendered_anchor": 0,
+    "zero_impression_products_with_raw_but_not_rendered_anchor": 0,
+    "raw_unlinked_rendered_linked": 445,
+    "scope": "settled rendered DOM links from all 777 sitemap routes; see rendered-link-discovery-analysis.json"
+  }
+}

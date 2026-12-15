@@ -1,0 +1,148 @@
+{
+  "read_window_start_utc": "2026-12-14 19:34:48 UTC",
+  "read_window_end_utc": "2026-12-14 19:34:52 UTC",
+  "source": "Read-only live DTB file API and current checkout comparison",
+  "files": [
+    {
+      "path": ".htaccess",
+      "production_sha256": "6c49c10feee9e8ca43681099a904fa0db8dd8eea51e94950b40349a4e36ef3dd",
+      "local_sha256": "52D14B3EBBCE23CB820DE09685CC0333FFB930DF4E2B1C3B7260A9C69719DFA7",
+      "hash_match_case_insensitive": false,
+      "selected_production_lines": [
+        {
+          "line": 284,
+          "text": "  RewriteRule ^products/brands/?$ wp/index.php?dtb_storefront=1 [QSA,L]"
+        },
+        {
+          "line": 295,
+          "text": "  RewriteRule ^products/brands/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]"
+        },
+        {
+          "line": 296,
+          "text": "  RewriteRule ^products/brands/([^/]+)/categories/([^/]+)/?$ index.html [QSA,L]"
+        }
+      ]
+    },
+    {
+      "path": "wp/wp-content/mu-plugins/00-dtb-loader.php",
+      "production_sha256": "5abafd5ae26d72e5cbc1471ceeefaee319ee4b487ff3f11ba215fa0c2396bf82",
+      "local_sha256": "5ABAFD5AE26D72E5CBC1471CEEEFAEE319EE4B487FF3F11BA215FA0C2396BF82",
+      "hash_match_case_insensitive": true,
+      "selected_production_lines": [
+        {
+          "line": 18,
+          "text": " *   1. dtb-platform/bootstrap.php"
+        },
+        {
+          "line": 19,
+          "text": " *   2. dtb-catalog-platform/bootstrap.php"
+        },
+        {
+          "line": 241,
+          "text": "function _dtb_require( string $path ): void {"
+        },
+        {
+          "line": 281,
+          "text": "_dtb_require( $_dtb_dir . '/dtb-platform/bootstrap.php' );"
+        },
+        {
+          "line": 282,
+          "text": "_dtb_require( $_dtb_dir . '/dtb-catalog-platform/bootstrap.php' );"
+        },
+        {
+          "line": 283,
+          "text": "_dtb_require( $_dtb_dir . '/dtb-commerce/bootstrap.php' );"
+        },
+        {
+          "line": 284,
+          "text": "_dtb_require( $_dtb_dir . '/dtb-order-platform/bootstrap.php' );"
+        },
+        {
+          "line": 285,
+          "text": "_dtb_require( $_dtb_dir . '/dtb-schematics/bootstrap.php' );"
+        },
+        {
+          "line": 286,
+          "text": "_dtb_require( $_dtb_dir . '/dtb-media/bootstrap.php' );"
+        },
+        {
+          "line": 287,
+          "text": "_dtb_require( $_dtb_dir . '/dtb-marketing/bootstrap.php' );"
+        },
+        {
+          "line": 288,
+          "text": "_dtb_require( $_dtb_dir . '/dtb-repair-service/bootstrap.php' );"
+        },
+        {
+          "line": 289,
+          "text": "_dtb_require( $_dtb_dir . '/dtb-integrations/bootstrap.php' );"
+        },
+        {
+          "line": 290,
+          "text": "_dtb_require( $_dtb_dir . '/dtb-support/bootstrap.php' );"
+        },
+        {
+          "line": 291,
+          "text": "_dtb_require( $_dtb_dir . '/dtb-returns/bootstrap.php' );"
+        },
+        {
+          "line": 292,
+          "text": "_dtb_require( $_dtb_dir . '/dtb-deployment/bootstrap.php' );"
+        },
+        {
+          "line": 293,
+          "text": "_dtb_require( $_dtb_dir . '/dtb-visual-designer/bootstrap.php' );"
+        }
+      ]
+    },
+    {
+      "path": "wp/wp-content/mu-plugins/dtb-platform/Seo/SitemapUrlRepository.php",
+      "production_sha256": "aaa473acee6a831b3f4e950e021b6a378d2846ad1fb33fe3977be44090db062b",
+      "local_sha256": "C56F71AA17054BAE3DAC6F5BC63B232767936640F309860F7A0A65C9B606FE4B",
+      "hash_match_case_insensitive": false,
+      "selected_production_lines": [
+        {
+          "line": 175,
+          "text": "\t\tforeach ( [ 'product_cat' => '/category', self::brand_taxonomy() => '/products/brands' ] as $taxonomy => $prefix ) {"
+        },
+        {
+          "line": 211,
+          "text": "\t\t$brand_taxonomy = self::brand_taxonomy();"
+        },
+        {
+          "line": 212,
+          "text": "\t\t$brands         = '' !== $brand_taxonomy ? self::limited_taxonomy_links( $brand_taxonomy, '/products/brands', 18 ) : [];"
+        },
+        {
+          "line": 262,
+          "text": "\tpublic static function taxonomy_urls( string $taxonomy, int $page, string $route_prefix ): array {"
+        },
+        {
+          "line": 317,
+          "text": "\t\t$brand_taxonomy = self::brand_taxonomy();"
+        },
+        {
+          "line": 319,
+          "text": "\t\t\t'' === $brand_taxonomy"
+        },
+        {
+          "line": 333,
+          "text": "\t\t\t'taxonomy'   => $brand_taxonomy,"
+        },
+        {
+          "line": 432,
+          "text": "\tpublic static function brand_taxonomy(): string {"
+        },
+        {
+          "line": 443,
+          "text": "\t\t$taxonomy = self::brand_taxonomy();"
+        },
+        {
+          "line": 465,
+          "text": "\t\t\t\t\t'loc'   => home_url( '/products/brands/' . rawurlencode( $term->slug ) ),"
+        }
+      ]
+    }
+  ],
+  "interpretation": "Production root .htaccess sends both canonical and alias /products/brands/{slug} routes to WordPress storefront dispatch without an alias-specific rewrite. The production loader documents and requires dtb-platform before dtb-catalog-platform. SitemapUrlRepository builds public brand URLs from taxonomy term slugs. These source/config observations do not by themselves identify why the live renderer produces 404 for two alias routes."
+}

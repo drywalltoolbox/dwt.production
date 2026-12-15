@@ -1,0 +1,67 @@
+{
+  "status": "observed",
+  "outcome": "not_found_http_status",
+  "requested_url": "https://drywalltoolbox.com/__dtb_seo_audit_not_found_probe_20261214T202820541004__",
+  "observed_at_utc": "2026-12-14T20:28:20+00:00",
+  "expected_behavior": "A nonce-like nonexistent public route should return HTTP 404 or 410; a 200 error page is a possible soft 404 and requires content review.",
+  "observed_behavior": {
+    "http_status": 404,
+    "final_url": "https://drywalltoolbox.com/__dtb_seo_audit_not_found_probe_20261214T202820541004__",
+    "redirect_chain": [],
+    "response_headers": {
+      "Server": "nginx",
+      "Date": "Mon, 14 Dec 2026 20:28:20 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "X-Frame-Options": "SAMEORIGIN",
+      "X-Permitted-Cross-Domain-Policies": "none",
+      "Strict-Transport-Security": "max-age=31536000",
+      "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+      "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+      "Last-Modified": "Mon, 14 Dec 2026 15:16:47 GMT",
+      "X-Httpd-Modphp": "1",
+      "Cache-Control": "no-cache, no-store, must-revalidate",
+      "Pragma": "no-cache",
+      "Expires": "0",
+      "X-CDN-C": "static",
+      "X-SG-CDN": "1",
+      "X-CE": "us-east4-5q6n",
+      "X-Proxy-Cache": "MISS",
+      "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+      "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+    },
+    "title": "404 | Drywall Toolbox",
+    "canonical": "",
+    "meta_robots": "noindex, nofollow",
+    "x_robots_tag": "",
+    "h1_count": 1,
+    "h1_text": [
+      "We could not load this page"
+    ],
+    "raw_text_chars": 280,
+    "raw_text_sample": "404 | Drywall Toolbox STORE SUPPORT Request error 404 We could not load this page Please return home or try again. Return to store → Try again Go back Contact support BUILT FOR THE WORK AHEAD DRYWALL TOOLBOX / PROFESSIONAL TOOLS, READY WHEN YOU ARE Need a hand? We’re here to help",
+    "raw_html_excerpt": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n    <meta name=\"robots\" content=\"noindex, nofollow\">\n    <meta name=\"theme-color\" content=\"#f4f6f8\">\n    <title>404 | Drywall Toolbox</title>\n    <link rel=\"icon\" href=\"/favicon.ico?v=20261020\">\n    <link rel=\"stylesheet\" href=\"/errors/error.css\">\n    <script defer src=\"/errors/error-page.js\"></script>\n  </head>\n  <body data-error-code=\"404\">\n    <main class=\"error-page\">\n      <header class=\"error-header\">\n        <a href=\"/\" aria-label=\"Drywall Toolbox home\"><img src=\"/errors/dtb-logo-black.webp\" alt=\"Drywall Toolbox\" width=\"174\" height=\"40\"></a>\n        <span>STORE SUPPORT</span>\n      </header>\n      <section class=\"error-layout\" role=\"alert\" aria-labelledby=\"error-title\">\n        <div class=\"error-content\">\n          <span class=\"error-eyebrow\"><span aria-hidden=\"true\"></span><span data-error-eyebrow>Request error</span></span>\n          <p class=\"error-code\" aria-label=\"Error code 404\">404</p>\n          <h1 id=\"error-title\" data-error-title>We could not load this page</h1>\n          <p class=\"error-message\" data-error-message>Please return home or try again.</p>\n          <div class=\"error-actions\">\n            <a class=\"error-button error-button--primary\" data-link=\"home\" href=\"/\">Return to store <span aria-hidden=\"true\">→</span></a>\n            <button class=\"error-button error-button--secondary\" type=\"button\" data-retry>Try again</button>\n          </div>\n          <div class=\"error-footer\">\n            <button type=\"button\" data-back>Go back</button>\n            <a data-link=\"contact\" href=\"/contact\">Contact support</a>\n          </div>\n        </div>\n        <aside class=\"error-visual\" aria-hidden=\"true\">\n          <div class=\"error-visual__grid\"></div>\n          <div class=\"error-visual__tool\"><span></span><i></i></div>\n          <p>BUILT FOR THE WORK AHEAD</p>\n        </aside>\n      </section>\n      <footer class=\"page-footer\"><span>DRYWALL TOOLBOX <b>/</b> PROFESSIONAL TOOLS, READY WHEN YOU ARE</span><span>Need a hand? <a href=\"mailto:info@drywalltoolbox.com\">We’re here to help</a></span></footer>\n    </main>\n  </body>\n</html>\n",
+    "raw_html_sha256": "129758736cb83d29053357d3175fdedc4d49d22c71f5b521e968d11a3f491261",
+    "not_found_text_markers": [
+      "404"
+    ],
+    "error": "HTTP Error 404: Not Found"
+  },
+  "robots_txt_http_status": 200,
+  "robots_allowed": true,
+  "population_count": 1,
+  "affected_count": 0,
+  "affected_percent_of_probe_only": 0.0,
+  "suspected_owner": "WordPress/server route handling or storefront not-found rendering; causal owner unverified",
+  "confidence": "high for captured HTTP and content signals; low for soft-404 classification from a keyword heuristic",
+  "google_url_inspection_status": "not_tested; Search Console may classify soft 404 differently",
+  "verified_googlebot_access_log_status": "not_tested; request used the audit User-Agent",
+  "outstanding_verification": [
+    "review the captured error-page content and route handling",
+    "use Search Console URL Inspection for Google's soft-404 classification"
+  ]
+}

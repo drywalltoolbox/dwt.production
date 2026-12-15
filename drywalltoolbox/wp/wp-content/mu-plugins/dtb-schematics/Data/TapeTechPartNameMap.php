@@ -1127,6 +1127,36 @@ if ( ! defined( 'DTB_TAPETECH_PART_NAME_MAP' ) ) {
     }
   },
   "tapetech-07tt": {
+  "051248": {
+    "name": "Taper Tube, Carbon Fiber",
+    "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+    "document": "https://greatlakestapingtools.com/sites/default/files/schematics/pdf/07TT-C_SCH.pdf",
+    "page": 6
+  },
+  "051250": {
+    "name": "Top Brace, Taper Tube",
+    "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+    "document": "https://greatlakestapingtools.com/sites/default/files/schematics/pdf/07TT-C_SCH.pdf",
+    "page": 6
+  },
+  "051251": {
+    "name": "Bottom Brace, Taper Tube",
+    "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+    "document": "https://greatlakestapingtools.com/sites/default/files/schematics/pdf/07TT-C_SCH.pdf",
+    "page": 7
+  },
+  "051252": {
+    "name": "Control Arm Brace",
+    "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+    "document": "https://greatlakestapingtools.com/sites/default/files/schematics/pdf/07TT-C_SCH.pdf",
+    "page": 7
+  },
+  "051415": {
+    "name": "Control Tube, Carbon Fiber",
+    "source": "manufacturer_parts_legend_cross_model_exact_mpn",
+    "document": "https://greatlakestapingtools.com/sites/default/files/schematics/pdf/07TT-C_SCH.pdf",
+    "page": 7
+  },
   "050003": {
     "name": "Wiper, Control Valve",
     "source": "manufacturer_parts_legend_exact_mpn",

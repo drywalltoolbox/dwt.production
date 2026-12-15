@@ -1,0 +1,315 @@
+{
+  "audit_started_utc": "2026-12-14T20:26:10+00:00",
+  "audit_completed_utc": "2026-12-14T20:26:13+00:00",
+  "site": "https://drywalltoolbox.com",
+  "user_agent": "DTB-SEO-Root-Cause-Audit/1.0 (+read-only; contact=engineering@drywalltoolbox.com)",
+  "scope": "URLs discovered in fetched sitemap index and children; not all routes unless independently enumerated",
+  "sitemap_count": 1,
+  "url_count": 1,
+  "sitemap_errors": [],
+  "robots": {
+    "status": 200,
+    "timestamp_utc": "2026-12-14T20:26:10+00:00",
+    "headers": {
+      "Server": "nginx",
+      "Date": "Mon, 14 Dec 2026 20:26:10 GMT",
+      "Content-Type": "text/plain",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "Last-Modified": "Mon, 14 Dec 2026 15:16:47 GMT",
+      "ETag": "W/\"6b20085f-250\"",
+      "Expires": "Sat, 12 Jun 2027 15:48:05 GMT",
+      "Cache-Control": "max-age=15552000",
+      "X-CDN-C": "static",
+      "X-SG-CDN": "1",
+      "X-CE": "us-east4-5q6n",
+      "X-Proxy-Cache": "HIT",
+      "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+    },
+    "body": "User-agent: *\nAllow: /\n\n# Utility and account routes emit a noindex directive. Keep them crawlable so\n# search engines can read that directive; robots rules are not access controls.\n\n# Keep private WordPress surfaces and generic REST resources out of crawl queues.\n# More-specific exceptions preserve public read-only storefront rendering endpoints.\nDisallow: /wp-admin/\nDisallow: /wp-json/\nAllow: /wp-json/dtb/v1/catalog/\n# Do not add an end anchor: the public endpoint uses ?breakpoint=... query values.\nAllow: /wp-json/dtb/v1/design/config\n\nSitemap: https://drywalltoolbox.com/sitemap.xml\n",
+    "fetch_error": null
+  },
+  "systemic_patterns": {
+    "raw_html_identity": {
+      "status": "no_matching_observation",
+      "population_count": 1,
+      "affected_count": 0,
+      "affected_percent": 0.0,
+      "successful_html_population": 1,
+      "successful_urls_without_html_hash": 0,
+      "unique_successful_html_hashes": 1,
+      "duplicate_hash_group_count": 0,
+      "urls_in_duplicate_groups": 0,
+      "duplicate_url_percent_of_population": 0.0,
+      "duplicate_url_percent_of_successful_html": 0.0,
+      "expected_behavior": "Different public routes should deliver route-appropriate HTML; byte-identical bodies across distinct routes warrant inspection as a possible shared fallback or route-rendering defect.",
+      "observed_behavior": "No byte-identical full response bodies were found among successful responses with captured hashes.",
+      "affected_urls": [],
+      "suspected_owner": "server HTML rendering and route-content owner; causal owner remains unverified",
+      "confidence": "high for the exact-body comparison across the supplied captured population",
+      "rendered_dom_status": "not_tested by the raw HTML fingerprint; see separately correlated rendered evidence",
+      "google_url_inspection_status": "not inferred by raw HTML identity comparison; use separate URL Inspection evidence",
+      "verified_googlebot_access_log_status": "not inferred by raw HTML identity comparison; use separate verified access-log evidence",
+      "outstanding_verification": [
+        "Google URL Inspection for Google's fetch and canonical decision",
+        "verified production access logs for actual Googlebot requests"
+      ],
+      "by_route_type": {
+        "other": {
+          "successful_urls": 1,
+          "unique_full_body_hashes": 1,
+          "duplicate_hash_groups": 0,
+          "urls_in_duplicate_groups": 0,
+          "duplicate_url_percent": 0.0
+        }
+      },
+      "duplicate_groups": [],
+      "evidence_file": "url-evidence.jsonl",
+      "interpretation": "A matching full-response SHA-256 is exact byte identity for the captured response body. No duplicate hash does not rule out semantically similar copy, canonical conflicts, or Google's rendering and indexing decisions."
+    }
+  },
+  "diagnostic_probes": {
+    "not_found_route": {
+      "status": "not_tested; opt-in flag not supplied"
+    }
+  },
+  "infrastructure_probe": {
+    "created_at_utc": "2026-12-14T20:26:10+00:00",
+    "site": "https://drywalltoolbox.com",
+    "dns": {
+      "drywalltoolbox.com": {
+        "observed_at_utc": "2026-12-14T20:26:10+00:00",
+        "status": "resolved",
+        "addresses": [
+          "34.149.120.3",
+          "34.160.81.203",
+          "35.190.31.54",
+          "35.244.153.44"
+        ],
+        "resolver": "local system resolver; authoritative DNS and TTL not queried"
+      },
+      "www.drywalltoolbox.com": {
+        "observed_at_utc": "2026-12-14T20:26:10+00:00",
+        "status": "resolved",
+        "addresses": [
+          "34.149.36.179",
+          "34.160.17.71",
+          "34.160.81.203",
+          "35.244.153.44"
+        ],
+        "resolver": "local system resolver; authoritative DNS and TTL not queried"
+      }
+    },
+    "tls": {
+      "observed_at_utc": "2026-12-14T20:26:10+00:00",
+      "status": "verified",
+      "hostname": "drywalltoolbox.com",
+      "tls_version": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "peer_certificate_subject": [
+        [
+          [
+            "commonName",
+            "*.drywalltoolbox.com"
+          ]
+        ]
+      ],
+      "peer_certificate_issuer": [
+        [
+          [
+            "countryName",
+            "US"
+          ]
+        ],
+        [
+          [
+            "organizationName",
+            "Let's Encrypt"
+          ]
+        ],
+        [
+          [
+            "commonName",
+            "YR1"
+          ]
+        ]
+      ],
+      "subject_alt_names": [
+        [
+          "DNS",
+          "*.drywalltoolbox.com"
+        ],
+        [
+          "DNS",
+          "drywalltoolbox.com"
+        ]
+      ],
+      "not_before": "Oct 25 12:47:35 2026 GMT",
+      "not_after": "Jan 23 12:47:34 2027 GMT",
+      "seconds_until_expiry": 3428483.5219914913,
+      "hostname_and_chain_validation": "passed using system trust store"
+    },
+    "firewall_or_waf": "not_tested; resolver and TLS handshakes do not identify firewall rules or Googlebot treatment",
+    "origin_access_logs": "not_tested; this probe does not inspect hosting logs",
+    "scope": "local system-resolver DNS lookup and one verified TLS handshake to the requested host; no DNS record mutation or application request"
+  },
+  "user_agent_comparison": {
+    "status": "not_tested; opt-in flag not supplied"
+  },
+  "checks": {
+    "route_inventory": "sitemap_only; internal hrefs recorded, not recursively crawled",
+    "http_and_raw_html": "tested",
+    "robots_txt": "tested",
+    "robots_disallowed_sitemap_url_count": 0,
+    "browser_rendering": "not_tested",
+    "google_url_inspection": "not_tested; requires authorized GSC property access",
+    "googlebot_origin_logs": "not_tested; requires hosting access logs with verified client identity",
+    "googlebot_user_agent_variance": "not tested; an optional spoofed User-Agent header comparison is not verified Googlebot",
+    "dns": "tested with local system resolver; authoritative DNS and TTL not tested",
+    "tls": "tested and verified",
+    "firewall_or_waf": "not_tested; no origin logs or provider firewall telemetry",
+    "origin_access_logs": "not_tested; no verified production logs supplied"
+  },
+  "findings": [
+    {
+      "pattern": "non_200_sitemap_url",
+      "status": "no_matching_observation",
+      "affected_count": 0,
+      "population_count": 1,
+      "affected_percent": 0.0,
+      "expected_behavior": "Every sitemap-listed public URL should return a successful response or an intentional redirect to its canonical destination.",
+      "suspected_owner": "hosting/edge response and WordPress route owner",
+      "confidence": "not_applicable",
+      "affected_urls": [],
+      "evidence_timestamps_utc": [],
+      "observations": [],
+      "evidence_file": "url-evidence.jsonl"
+    },
+    {
+      "pattern": "robots_disallowed_sitemap_url",
+      "status": "no_matching_observation",
+      "affected_count": 0,
+      "population_count": 1,
+      "affected_percent": 0.0,
+      "expected_behavior": "A public sitemap URL should not be disallowed to the audited crawler unless the exclusion is intentional and compatible with the indexing policy.",
+      "suspected_owner": "robots.txt / hosting crawler policy owner",
+      "confidence": "not_applicable",
+      "affected_urls": [],
+      "evidence_timestamps_utc": [],
+      "observations": [],
+      "evidence_file": "url-evidence.jsonl"
+    },
+    {
+      "pattern": "canonical_mismatch",
+      "status": "no_matching_observation",
+      "affected_count": 0,
+      "population_count": 1,
+      "affected_percent": 0.0,
+      "expected_behavior": "An indexable canonical sitemap URL should declare its intended canonical identity.",
+      "suspected_owner": "DTB SEO canonicalization / route owner",
+      "confidence": "not_applicable",
+      "affected_urls": [],
+      "evidence_timestamps_utc": [],
+      "observations": [],
+      "evidence_file": "url-evidence.jsonl"
+    },
+    {
+      "pattern": "noindex_sitemap_url",
+      "status": "no_matching_observation",
+      "affected_count": 0,
+      "population_count": 1,
+      "affected_percent": 0.0,
+      "expected_behavior": "A sitemap-listed URL should be indexable unless an explicit route policy documents otherwise.",
+      "suspected_owner": "WordPress headers or DTB SEO owner; confirm sitemap policy",
+      "confidence": "not_applicable",
+      "affected_urls": [],
+      "evidence_timestamps_utc": [],
+      "observations": [],
+      "evidence_file": "url-evidence.jsonl"
+    },
+    {
+      "pattern": "sitemap_url_without_incoming_link_from_fetched_sitemap_pages",
+      "status": "observed",
+      "affected_count": 1,
+      "population_count": 1,
+      "affected_percent": 100.0,
+      "expected_behavior": "Public routes should have an intentional discoverability path; sitemap membership alone does not prove internal-link discovery.",
+      "suspected_owner": "internal-link architecture; source crawl is limited to fetched sitemap-page raw HTML",
+      "confidence": "low",
+      "affected_urls": [
+        "https://drywalltoolbox.com/"
+      ],
+      "evidence_timestamps_utc": [
+        "2026-12-14T20:26:12+00:00"
+      ],
+      "observations": [
+        {
+          "url": "https://drywalltoolbox.com/",
+          "observed_at_utc": "2026-12-14T20:26:12+00:00",
+          "expected_behavior": "Public routes should have an intentional discoverability path; sitemap membership alone does not prove internal-link discovery.",
+          "observed_behavior": {
+            "http_status": 200,
+            "final_url": "https://drywalltoolbox.com/",
+            "redirect_chain": [],
+            "response_headers": {
+              "Server": "nginx",
+              "Date": "Mon, 14 Dec 2026 20:26:13 GMT",
+              "Content-Type": "text/html; charset=UTF-8",
+              "Transfer-Encoding": "chunked",
+              "Connection": "close",
+              "Vary": "Accept-Encoding",
+              "X-Content-Type-Options": "nosniff",
+              "Referrer-Policy": "strict-origin-when-cross-origin",
+              "X-Frame-Options": "SAMEORIGIN",
+              "X-Permitted-Cross-Domain-Policies": "none",
+              "Strict-Transport-Security": "max-age=31536000",
+              "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+              "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+              "SG-F-Cache": "HIT",
+              "X-Httpd-Modphp": "1",
+              "X-CDN-C": "static",
+              "X-SG-CDN": "1",
+              "X-CE": "us-east4-279j",
+              "X-Proxy-Cache": "MISS",
+              "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+              "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+            },
+            "robots_txt_http_status": 200,
+            "robots_allowed_audit_ua": true,
+            "robots_policy_status": "observed",
+            "canonical": "https://drywalltoolbox.com/",
+            "canonical_matches_requested": true,
+            "meta_robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+            "x_robots_tag": "",
+            "title": "Professional Drywall Tools, Parts &amp; Repair",
+            "h1_count": 1,
+            "raw_text_chars": 1534,
+            "raw_text_sample": "Professional Drywall Tools, Parts &amp; Repair Professional Drywall Tools, Parts and Repair Shop professional drywall tools and replacement parts, browse tools by category or manufacturer, and find service options for the equipment you use on the job. Tools for drywall finishing Browse professional taping and finishing equipment by product, category, or manufacturer. Parts and service for your too",
+            "raw_html_excerpt": "<!doctype html><html lang=\"en\"><head><meta charset=\"UTF-8\"/><style>dtb-route-content[data-dtb-route-content]{display:none!important}html:not([data-dtb-app-mounted=true]) dtb-route-content[data-dtb-route-content]{display:block!important}</style><script>if(\"serviceWorker\"in navigator&&navigator.serviceWorker.getRegistrations().then(function(e){e.forEach(function(e){e.unregister()})}).catch(function(){}),window.caches&&caches.keys&&caches.keys().then(function(e){e.forEach(function(e){/^(workbox|dtb-)/.test(e)&&caches.delete(e)})}).catch(function(){}),window.location.search&&/(?:^|[?&])source=pwa(?:&|$)/.test(window.location.search))try{var pwaUrl=new URL(window.location.href);pwaUrl.searchParams.delete(\"source\"),window.history.replaceState(window.history.state,document.title,pwaUrl.pathname+pwaUrl.search+pwaUrl.hash)}catch(e){}!function(){var e=window.matchMedia?window.matchMedia(\"(display-mode: standalone)\"):null;function t(){var t=e&&e.matches||!0===window.navigator.standalone;document.documentElement.setAttribute(\"data-dtb-display-mode\",t?\"standalone\":\"browser\")}t(),e&&e.addEventListener&&e.addEventListener(\"change\",t)}()</script><link rel=\"icon\" type=\"image/x-icon\" href=\"/favicon.ico?v=20261020\"/><link rel=\"shortcut icon\" type=\"image/x-icon\" href=\"/favicon.ico?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png?v=20261020\"/><link rel=\"icon\" type=\"image/png\" sizes=\"48x48\" href=\"/favicon-48x48.png?v=20261020\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png?v=20261101\"/><link rel=\"manifest\" href=\"/site.webmanifest\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\"/><meta name=\"google-site-verification\" content=\"Pl8kkhzGhgzxCc5RbB3zZEwvKXtvRzRhpR8AFwTDJUk\"/><title data-dtb-seo=\"title\">Professional Drywall Tools, Parts &amp; Repair</title><meta name=\"description\" data-dtb-seo=\"description\" content=\"Shop professional drywall tools and replacement parts. Browse tool schematics and explore repair services from Drywall Toolbox.\"/><meta name=\"robots\" data-dtb-seo=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\"/><link rel=\"canonical\" data-dtb-seo=\"canonical\" href=\"https://drywalltoolbox.com/\"/><meta property=\"og:type\" data-dtb-seo=\"og-type\" content=\"website\"/><meta property=\"og:title\" data-dtb-seo=\"og-title\" content=\"Professional Drywall Tools, Parts &amp; Repair\"/><meta property=\"og:description\" data-dtb-seo=\"og-description\" content=\"Shop professional drywall tools and replacement parts. Browse tool schematics and explore repair services from Drywall Toolbox.\"/><meta property=\"og:url\" data-dtb-seo=\"og-url\" content=\"https://drywalltoolbox.com/\"/><meta property=\"og:site_name\" data-dtb-seo=\"og-site-name\" content=\"Drywall Toolbox\"/><meta property=\"og:image\" data-dtb-seo=\"og-image\" content=\"https://drywalltoolbox.com/logos/logo-black.svg\"/><meta property=\"og:image:alt\" data-dtb-seo=\"og-image-alt\" content=\"Drywall Toolbox\"/><meta name=\"twitter:card\" data-dtb-seo=\"twitter-card\" content=\"summary_large_image\"/><meta name=\"twitter:title\" data-dtb-seo=\"twitter-title\" content=\"Professional Drywall Tools, Parts &amp; Repair\"/><meta name=\"twitter:description\" data-dtb-seo=\"twitter-description\" content=\"Shop professional drywall tools and replacement parts. Browse tool schematics and explore repair services from Drywall Toolbox.\"/><meta name=\"twitter:image\" data-dtb-seo=\"twitter-image\" content=\"https://drywalltoolbox.com/logos/logo-black.svg\"/><meta name=\"twitter:image:alt\" data-dtb-seo=\"twitter-image-alt\" content=\"Drywall Toolbox\"/><meta name=\"theme-color\" content=\"#0f172a\"><meta name=\"mobile-web-app-capable\" content=\"yes\"><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black-translucent\"><meta name=\"apple-mobile-web-app-title\" content=\"Drywall Toolbox\"><script type=\"application/ld+json\">{\n \"@context\": \"https://schema.org\",\n \"@type\": \"Organization\",\n \"name\": \"Drywall Toolbox\",\n \"url\": \"https://drywalltoolbox.com/\",\n \"logo\": \"https://drywalltoolbox.com/logos/logo-black.svg\",\n \"description\": \"Professional drywall tools and equipment from top brands. Shop automatic taping tools, mud boxes, finishing tools, and more.\",\n \"contactPoint\": {\n \"@type\": \"ContactPoint\",\n \"contactType\": \"customer service\",\n \"email\": \"info@drywalltoolbox.com\",\n \"availableLanguage\": \"English\"\n }\n }</script><link href=\"/assets/css/main.54cc40a4.css\" rel=\"stylesheet\"><link rel=\"preload\" as=\"image\" imagesrcset=\"/assets/images/home-mobile-480.06e1b44d.webp 480w, /assets/images/home-mobile-640.73dedec8.webp 640w, /assets/images/home-mobile-828.02026e38.webp 828w, /assets/images/home-mobile-960.be2526d6.webp 960w, /assets/images/home-mobile-1080.31d14cab.webp 1080w, /assets/images/home-hero-mobile.fbf0ef05.webp 1086w\" imagesizes=\"100vw\" type=\"image/webp\" media=\"(max-width: 47.99rem)\" fetchpriority=\"high\"><link rel=\"preload\" as=\"image\" imagesrcset=\"/assets/images/home-desktop-480.94638a8d.webp 480w, /assets/images/home-desktop-640.3a90215b.webp 640w, /assets/images/home-desktop-828.0fc12b77.webp 828w, /assets/images/home-desktop-960.f05116f4.webp 960w, /assets/images/home-desktop-1080.c40d4036.webp 1080w, /assets/images/home-desktop-1280.bbbc8076.webp 1280w, /assets/images/home-desktop-1600.4ee86a1a.webp 1600w, /assets/images/home-desktop-1920.0933f37d.webp 1920w, /assets/images/home-hero-desktop.9772dc26.webp 2800w\" imagesizes=\"100vw\" type=\"image/webp\" media=\"(min-width: 48rem)\" fetchpriority=\"high\"></head><body><div id=\"root\" aria-busy=\"true\"></div><dtb-route-content data-dtb-route-content style=\"display:block\"><main class=\"dtb-home-static-fallback dtb-route-static-content\"><h1>Professional Drywall Tools, Parts and Repair</h1><p>Shop professional drywall tools and replacement parts, browse tools by category or manufacturer, and find service options for the equipment you use on the job.</p><section><h2>Tools for drywall finishing</h2><p>Browse professional taping and finishing equipment by product, category, or manufacturer.</p></section><section><h2>Parts and service for your tools</h2><p>Find replacement parts with product details and schematics, or review repair packages for your tool.</p></section><nav aria-label=\"Related Drywall Toolbox pages\"><ul><li><a href=\"https://drywalltoolbox.com/products\">Shop all drywall tools</a></li><li><a href=\"https://drywalltoolbox.com/parts\">Browse replacement parts</a></li><li><a href=\"https://drywalltoolbox.com/repairs\">Learn about drywall tool repair</a></li><li><a href=\"https://drywalltoolbox.com/repairs/packages\">Compare repair packages</a></li><li><a href=\"https://drywalltoolbox.com/repairs/start\">Start a repair request</a></li><li><a href=\"https://drywalltoolbox.com/calculators\">Use drywall project calculators</a></li><li><a href=\"https://drywalltoolbox.com/shipping-policy\">Review shipping information</a></li><li><a href=\"https://drywalltoolbox.com/policies\">Read store policies</a></li><li><a href=\"https://drywalltoolbox.com/return-policy\">Review return policy</a></li></ul></nav><nav aria-label=\"Browse products\"><h2>Browse products</h2><ul><li><a href=\"https://drywalltoolbox.com/products/mud-pump-seal-u-cup\">Mud Pump Seal (U-Cup)</a></li><li><a href=\"https://drywalltoolbox.com/products/columbia-box-filler\">Columbia Box Filler</a></li><li><a href=\"https://drywalltoolbox.com/products/columbia-gooseneck\">Columbia Gooseneck</a></li><li><a href=\"https://drywalltoolbox.com/products/columbia-powerfill-5-gallon-taper-gooseneck-fill-tube\">Columbia Powerfill 5 Gallon Taper Gooseneck Fill Tube</a></li><li><a href=\"https://drywalltoolbox.com/products/10-belleville-washer\">#10 Belleville Washer</a></li><li><a href=\"https://drywalltoolbox.com/products/10-flat-washer\">#10 Flat Washer</a></li><li><a href=\"https://drywalltoolbox.com/products/10-x-3-4-fender-washer\">#10 X 3/4&#8243; Fender Washer</a></li><li><a href=\"https://drywalltoolbox.com/products/6-flat-washer\">#6 Flat Washer</a></li><li><a href=\"https://drywalltoolbox.com/products/6-lock-washer\">#6 Lock Washer</a></li><li><a href=\"https://drywalltoolbox.com/products/6-star-washer\">#6 Star Washer</a></li><li><a href=\"https://drywalltoolbox.com/products/8-flat-washer\">#8 Flat Washer</a></li><li><a href=\"https://drywalltoolbox.com/products/8-star-washer-external-tooth-stainless\">#8 Star Washer External Tooth Stainless</a></li></ul></nav><nav aria-label=\"Browse product categories\"><h2>Browse product categories</h2><ul><li><a href=\"https://drywalltoolbox.com/category/automatic-taping-tools\">Automatic Taping Tools</a></li><li><a href=\"https://drywalltoolbox.com/category/goosenecks-box-fillers-adapters\">Goosenecks, Box Fillers &amp; Adapters</a></li><li><a href=\"https://drywalltoolbox.com/category/replacement-parts\">Replacement Parts</a></li><li><a href=\"https://drywalltoolbox.com/category/applicator-heads\">Applicator Heads</a></li><li><a href=\"https://drywalltoolbox.com/category/automatic-tapers\">Automatic Tapers</a></li><li><a href=\"https://drywalltoolbox.com/category/compound-tubes\">Compound Tubes</a></li><li><a href=\"https://drywalltoolbox.com/category/angle-boxes-corner-applicators\">Angle Boxes &amp; Corner Applicators</a></li><li><a href=\"https://drywalltoolbox.com/category/corner-finishers\">Corner Finishers</a></li><li><a href=\"https://drywalltoolbox.com/category/corner-flushers\">Corner Flushers</a></li><li><a href=\"https://drywalltoolbox.com/category/corner-bead-tools\">Corner Bead Tools</a></li><li><a href=\"https://drywalltoolbox.com/category/corner-bead-rollers\">Corner Bead Rollers</a></li><li><a href=\"https://drywalltoolbox.com/category/corner-rollers\">Corner Rollers</a></li><li><a href=\"https://drywalltoolbox.com/category/flat-boxes\">Flat Boxes</a></li><li><a href=\"https://drywalltoolbox.com/category/handles\">Handles</a></li><li><a href=\"https://drywalltoolbox.com/category/loading-pumps\">Loading Pumps</a></li><li><a href=\"https://drywalltoolbox.com/category/nail-spotters\">Nail Spotters</a></li><li><a href=\"https://drywalltoolbox.com/category/taping-finishing-tools\">Taping &amp; Finishing Tools</a></li><li><a href=\"https://drywalltoolbox.com/category/semi-automatic-tapers-banjos\">Semi-Automatic Tapers &amp; Banjos</a></li></ul></nav><nav aria-label=\"Browse manufacturers\"><h2>Browse manufacturers</h2><ul><li><a href=\"https://drywalltoolbox.com/products/brands/columbia-tools\">Columbia Tools</a></li><li><a href=\"https://drywalltoolbox.com/products/brands/dura-stilts\">Dura-Stilts</a></li><li><a href=\"https://drywalltoolbox.com/products/brands/level5\">LEVEL5</a></li><li><a href=\"https://drywalltoolbox.com/products/brands/platinum-drywall-tools\">Platinum Drywall Tools</a></li><li><a href=\"https://drywalltoolbox.com/products/brands/surpro\">SurPro</a></li><li><a href=\"https://drywalltoolbox.com/products/brands/tapetech\">TapeTech</a></li><li><a href=\"https://drywalltoolbox.com/products/brands/usg-sheetrock-tools\">USG Sheetrock Tools</a></li></ul></nav></main></dtb-route-content><script>!function(){var t=\"dtb:boot-retry\",e=!1;function o(){return\"true\"===document.documentElement.getAttribute(\"data-dtb-app-mounted\")}function a(){if(!o()&&!e){e=!0;var a=new URL(window.location.href),n=a.searchParams.has(\"_boot\");try{n=n||\"1\"===window.sessionStorage.getItem(t)}catch(t){}if(!n){try{window.sessionStorage.setItem(t,\"1\")}catch(t){}a.searchParams.set(\"_boot\",Date.now().toString(36)),window.location.replace(a.toString())}}}window.addEventListener(\"error\",function(t){t&&t.target&&\"SCRIPT\"===t.target.tagName&&window.setTimeout(a,50)},!0),window.addEventListener(\"load\",function(){if(o()){try{window.sessionStorage.removeItem(t)}catch(t){}var e=new URL(window.location.href);e.searchParams.has(\"_boot\")&&(e.searchParams.delete(\"_boot\"),window.history.replaceState(null,\"\",e.pathname+e.search+e.hash))}})}()</script><script defer=\"defer\" src=\"/assets/js/runtime.21b6a4ec.js\"></scr",
+            "raw_html_sha256": "f0289f6b3f3d8d698504c19f641caa78370a64486a9da79df2771e8691a5da07",
+            "error": null
+          },
+          "rendered_dom_status": "not_tested in raw HTTP collector; see separate rendered evidence input",
+          "google_url_inspection_status": "not_tested in raw HTTP collector",
+          "verified_googlebot_access_log_status": "not_tested unless a verified access-log input is supplied"
+        }
+      ],
+      "evidence_file": "url-evidence.jsonl"
+    },
+    {
+      "pattern": "very_short_raw_content",
+      "status": "no_matching_observation",
+      "affected_count": 0,
+      "population_count": 1,
+      "affected_percent": 0.0,
+      "expected_behavior": "A public route expected to contain page content should deliver meaningful server HTML or be documented as rendering-dependent.",
+      "suspected_owner": "server-rendering / route-content owner",
+      "confidence": "not_applicable",
+      "affected_urls": [],
+      "evidence_timestamps_utc": [],
+      "observations": [],
+      "evidence_file": "url-evidence.jsonl"
+    }
+  ]
+}

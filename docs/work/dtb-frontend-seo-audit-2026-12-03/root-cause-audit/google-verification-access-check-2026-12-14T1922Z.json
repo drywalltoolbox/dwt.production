@@ -1,0 +1,28 @@
+{
+  "check_window_start_utc": "2026-12-14 19:22:27 UTC",
+  "check_window_end_utc": "2026-12-14 19:22:30 UTC",
+  "site_url": "sc-domain:drywalltoolbox.com",
+  "inspection_url": "https://drywalltoolbox.com/products/columbia-box-filler",
+  "list_sites_result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"sites\":[],\"count\":0}"
+      }
+    ]
+  },
+  "inspection_result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Error: Google Search Console refused the request: You do not own this site, or the inspected URL is not part of this property."
+      },
+      {
+        "type": "text",
+        "text": "A site administrator can grant access in Easy MCP AI → Tools → Connections → Test connection."
+      }
+    ],
+    "isError": true
+  },
+  "interpretation": "No accessible Search Console property was returned. Inspection was refused as not owned/not in property; this is an access result, not an indexing verdict."
+}

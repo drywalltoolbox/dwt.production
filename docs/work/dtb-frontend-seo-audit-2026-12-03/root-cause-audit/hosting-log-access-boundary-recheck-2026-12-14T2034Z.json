@@ -1,0 +1,43 @@
+{
+  "observed_at_utc": "2026-12-14T20:34:58Z",
+  "filesystem_tool_root": {
+    "path": "/home/customer/www/drywalltoolbox.com/public_html",
+    "readable": true,
+    "writable": true,
+    "listing": {
+      "path": "",
+      "total_entries": 31,
+      "visible_directory_names": [
+        ".well-known",
+        "assets",
+        "brands",
+        "catalogues",
+        "errors",
+        "logos",
+        "staging",
+        "wp"
+      ],
+      "visible_log_directory": false,
+      "scope_note": "Listing is confined to public_html; it cannot establish presence or absence of SiteGround logs outside this root."
+    }
+  },
+  "disabled_tool_lookup": {
+    "query": "SiteGround access logs server request logs",
+    "matching_switched_off_tools": 0,
+    "limitation": "The tool itself states this only covers switches on this WordPress site and not every connection-key/grant or external SiteGround capability."
+  },
+  "wordpress_php_error_log": {
+    "path_source": "wp-content/debug.log",
+    "path": "wp-content/debug.log",
+    "size_bytes": 1278766,
+    "modified_utc": "2026-10-15T06:26:58Z",
+    "returned_lines": 100,
+    "latest_line_timestamp": "2026-10-15T06:26:58Z",
+    "classification": "PHP/WordPress debug log; not an HTTP origin access log and stale relative to this audit capture."
+  },
+  "result": {
+    "verified_googlebot_access_logs": "not_tested; no current production request log with client IP and User-Agent was exposed",
+    "siteground_off-webroot_log_export": "not_tested; external SiteGround account/export access is not established",
+    "production_state_changed": false
+  }
+}

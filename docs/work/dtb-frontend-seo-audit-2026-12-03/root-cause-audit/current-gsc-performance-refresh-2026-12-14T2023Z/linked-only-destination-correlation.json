@@ -1,0 +1,1570 @@
+{
+  "created_at_utc": "2026-12-14T20:24:05+00:00",
+  "population": {
+    "distinct_rendered_link_only_destinations": 26,
+    "distinct_rendered_link_only_paths": 21,
+    "destinations_with_http_observation": 15,
+    "http_status_counts": {
+      "200": 15
+    },
+    "rendered_anchor_edge_count": 2578,
+    "scope": "same-origin destinations outside sitemap linked from captured sitemap-page rendered DOMs"
+  },
+  "linked_route_http_evidence_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\linked-route-crawl.jsonl",
+  "rendered_evidence_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\rendered-link-discovery.jsonl",
+  "findings": [],
+  "destinations": [
+    {
+      "url": "https://drywalltoolbox.com/dashboard",
+      "route_identity": "/dashboard",
+      "sitemap_member": false,
+      "incoming_source_page_count": 719,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/",
+        "https://drywalltoolbox.com/calculators",
+        "https://drywalltoolbox.com/category/angle-boxes-corner-applicators",
+        "https://drywalltoolbox.com/category/applicator-heads",
+        "https://drywalltoolbox.com/category/automatic-tapers",
+        "https://drywalltoolbox.com/category/automatic-taping-tools",
+        "https://drywalltoolbox.com/category/automatic-tool-sets-kits",
+        "https://drywalltoolbox.com/category/bead-hoppers",
+        "https://drywalltoolbox.com/category/compound-tubes",
+        "https://drywalltoolbox.com/category/corner-bead-rollers"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/",
+          "anchor_text": "Account Dashboard",
+          "href": "https://drywalltoolbox.com/dashboard"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/calculators",
+          "anchor_text": "Account Dashboard",
+          "href": "https://drywalltoolbox.com/dashboard"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/angle-boxes-corner-applicators",
+          "anchor_text": "Account Dashboard",
+          "href": "https://drywalltoolbox.com/dashboard"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/applicator-heads",
+          "anchor_text": "Account Dashboard",
+          "href": "https://drywalltoolbox.com/dashboard"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/automatic-tapers",
+          "anchor_text": "Account Dashboard",
+          "href": "https://drywalltoolbox.com/dashboard"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/automatic-taping-tools",
+          "anchor_text": "Account Dashboard",
+          "href": "https://drywalltoolbox.com/dashboard"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/automatic-tool-sets-kits",
+          "anchor_text": "Account Dashboard",
+          "href": "https://drywalltoolbox.com/dashboard"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/bead-hoppers",
+          "anchor_text": "Account Dashboard",
+          "href": "https://drywalltoolbox.com/dashboard"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/compound-tubes",
+          "anchor_text": "Account Dashboard",
+          "href": "https://drywalltoolbox.com/dashboard"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/corner-bead-rollers",
+          "anchor_text": "Account Dashboard",
+          "href": "https://drywalltoolbox.com/dashboard"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "not_tested; no linked-route HTTP evidence supplied",
+      "http_observation": null,
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested"
+    },
+    {
+      "url": "https://drywalltoolbox.com/dashboard?tab=orders",
+      "route_identity": "/dashboard",
+      "sitemap_member": false,
+      "incoming_source_page_count": 719,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/",
+        "https://drywalltoolbox.com/calculators",
+        "https://drywalltoolbox.com/category/angle-boxes-corner-applicators",
+        "https://drywalltoolbox.com/category/applicator-heads",
+        "https://drywalltoolbox.com/category/automatic-tapers",
+        "https://drywalltoolbox.com/category/automatic-taping-tools",
+        "https://drywalltoolbox.com/category/automatic-tool-sets-kits",
+        "https://drywalltoolbox.com/category/bead-hoppers",
+        "https://drywalltoolbox.com/category/compound-tubes",
+        "https://drywalltoolbox.com/category/corner-bead-rollers"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/",
+          "anchor_text": "Track My Order",
+          "href": "https://drywalltoolbox.com/dashboard?tab=orders"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/calculators",
+          "anchor_text": "Track My Order",
+          "href": "https://drywalltoolbox.com/dashboard?tab=orders"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/angle-boxes-corner-applicators",
+          "anchor_text": "Track My Order",
+          "href": "https://drywalltoolbox.com/dashboard?tab=orders"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/applicator-heads",
+          "anchor_text": "Track My Order",
+          "href": "https://drywalltoolbox.com/dashboard?tab=orders"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/automatic-tapers",
+          "anchor_text": "Track My Order",
+          "href": "https://drywalltoolbox.com/dashboard?tab=orders"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/automatic-taping-tools",
+          "anchor_text": "Track My Order",
+          "href": "https://drywalltoolbox.com/dashboard?tab=orders"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/automatic-tool-sets-kits",
+          "anchor_text": "Track My Order",
+          "href": "https://drywalltoolbox.com/dashboard?tab=orders"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/bead-hoppers",
+          "anchor_text": "Track My Order",
+          "href": "https://drywalltoolbox.com/dashboard?tab=orders"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/compound-tubes",
+          "anchor_text": "Track My Order",
+          "href": "https://drywalltoolbox.com/dashboard?tab=orders"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/corner-bead-rollers",
+          "anchor_text": "Track My Order",
+          "href": "https://drywalltoolbox.com/dashboard?tab=orders"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "not_tested; no linked-route HTTP evidence supplied",
+      "http_observation": null,
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested"
+    },
+    {
+      "url": "https://drywalltoolbox.com/login",
+      "route_identity": "/login",
+      "sitemap_member": false,
+      "incoming_source_page_count": 719,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/",
+        "https://drywalltoolbox.com/calculators",
+        "https://drywalltoolbox.com/category/angle-boxes-corner-applicators",
+        "https://drywalltoolbox.com/category/applicator-heads",
+        "https://drywalltoolbox.com/category/automatic-tapers",
+        "https://drywalltoolbox.com/category/automatic-taping-tools",
+        "https://drywalltoolbox.com/category/automatic-tool-sets-kits",
+        "https://drywalltoolbox.com/category/bead-hoppers",
+        "https://drywalltoolbox.com/category/compound-tubes",
+        "https://drywalltoolbox.com/category/corner-bead-rollers"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/",
+          "anchor_text": "Sign In",
+          "href": "https://drywalltoolbox.com/login"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/calculators",
+          "anchor_text": "Sign In",
+          "href": "https://drywalltoolbox.com/login"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/angle-boxes-corner-applicators",
+          "anchor_text": "Sign In",
+          "href": "https://drywalltoolbox.com/login"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/applicator-heads",
+          "anchor_text": "Sign In",
+          "href": "https://drywalltoolbox.com/login"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/automatic-tapers",
+          "anchor_text": "Sign In",
+          "href": "https://drywalltoolbox.com/login"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/automatic-taping-tools",
+          "anchor_text": "Sign In",
+          "href": "https://drywalltoolbox.com/login"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/automatic-tool-sets-kits",
+          "anchor_text": "Sign In",
+          "href": "https://drywalltoolbox.com/login"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/bead-hoppers",
+          "anchor_text": "Sign In",
+          "href": "https://drywalltoolbox.com/login"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/compound-tubes",
+          "anchor_text": "Sign In",
+          "href": "https://drywalltoolbox.com/login"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/category/corner-bead-rollers",
+          "anchor_text": "Sign In",
+          "href": "https://drywalltoolbox.com/login"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "not_tested; no linked-route HTTP evidence supplied",
+      "http_observation": null,
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/brands/columbia-taping-tools",
+      "route_identity": "/parts/brands/columbia-taping-tools",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/products/brands/columbia-tools"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/products/brands/columbia-tools",
+          "anchor_text": "Browse Columbia Tools replacement parts",
+          "href": "https://drywalltoolbox.com/parts/brands/columbia-taping-tools"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 200",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T16:47:44+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/parts/brands/columbia-taping-tools",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 16:47:46 GMT",
+          "Content-Type": "text/html; charset=UTF-8",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+          "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+          "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+          "Access-Control-Max-Age": "86400",
+          "X-DTB-Version": "1.0.0",
+          "Expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+          "Cache-Control": "public, max-age=0, s-maxage=300, stale-while-revalidate=600",
+          "X-Cache-Enabled": "True",
+          "X-XSS-Protection": "1; mode=block",
+          "X-Robots-Tag": "noindex, follow",
+          "X-Httpd-Modphp": "1",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-5q6n",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": "Columbia Tools Replacement Parts | Drywall Toolbox",
+        "canonical": "https://drywalltoolbox.com/parts/brands/columbia-taping-tools",
+        "meta_robots": "noindex, follow",
+        "x_robots_tag": "noindex, follow",
+        "noindex": true,
+        "h1_count": 1,
+        "raw_text_chars": 5581,
+        "raw_text_sample": "Columbia Tools Replacement Parts | Drywall Toolbox Home Replacement Parts Columbia Tools Replacement Parts Columbia Tools Replacement Parts Browse replacement parts for Columbia Tools drywall tools. Confirm the exact model and part number before ordering. Browse all replacement parts Need service for your equipment? Explore tool repair services Replacement parts from Columbia Tools Frame Tension S",
+        "html_sha256": "bf15958722e8f49de48fc9166760273faa7ef633d2a98c0ad64d0802bd3c6089",
+        "rendered_dom_status": "not_tested",
+        "error": null
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "none from this HTTP observation",
+      "confidence": "high for captured link and HTTP observations"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/brands/dura-stilts",
+      "route_identity": "/parts/brands/dura-stilts",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/products/brands/dura-stilts"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/products/brands/dura-stilts",
+          "anchor_text": "Browse Dura-Stilts replacement parts",
+          "href": "https://drywalltoolbox.com/parts/brands/dura-stilts"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "not_tested; no linked-route HTTP evidence supplied",
+      "http_observation": null,
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/brands/level5",
+      "route_identity": "/parts/brands/level5",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/products/brands/level5"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/products/brands/level5",
+          "anchor_text": "Browse LEVEL5 replacement parts",
+          "href": "https://drywalltoolbox.com/parts/brands/level5"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "not_tested; no linked-route HTTP evidence supplied",
+      "http_observation": null,
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/brands/platinum",
+      "route_identity": "/parts/brands/platinum",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/products/brands/platinum-drywall-tools"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/products/brands/platinum-drywall-tools",
+          "anchor_text": "Browse Platinum Drywall Tools replacement parts",
+          "href": "https://drywalltoolbox.com/parts/brands/platinum"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 200",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T16:47:44+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/parts/brands/platinum",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 16:47:46 GMT",
+          "Content-Type": "text/html; charset=UTF-8",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+          "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+          "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+          "Access-Control-Max-Age": "86400",
+          "X-DTB-Version": "1.0.0",
+          "Expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+          "Cache-Control": "public, max-age=0, s-maxage=300, stale-while-revalidate=600",
+          "X-Cache-Enabled": "True",
+          "X-XSS-Protection": "1; mode=block",
+          "X-Robots-Tag": "noindex, follow",
+          "X-Httpd-Modphp": "1",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-5q6n",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": "Platinum Drywall Tools Replacement Parts | Drywall Toolbox",
+        "canonical": "https://drywalltoolbox.com/parts/brands/platinum",
+        "meta_robots": "noindex, follow",
+        "x_robots_tag": "noindex, follow",
+        "noindex": true,
+        "h1_count": 1,
+        "raw_text_chars": 4400,
+        "raw_text_sample": "Platinum Drywall Tools Replacement Parts | Drywall Toolbox Home Replacement Parts Platinum Drywall Tools Replacement Parts Platinum Drywall Tools Replacement Parts Browse replacement parts for Platinum Drywall Tools drywall tools. Confirm the exact model and part number before ordering. Browse all replacement parts Need service for your equipment? Explore tool repair services Replacement parts fro",
+        "html_sha256": "6570ed78f72cc8ae23312d47496be37e33e3a7ba654b234bd660d3b660eb3d20",
+        "rendered_dom_status": "not_tested",
+        "error": null
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "none from this HTTP observation",
+      "confidence": "high for captured link and HTTP observations"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/brands/surpro",
+      "route_identity": "/parts/brands/surpro",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/products/brands/surpro"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/products/brands/surpro",
+          "anchor_text": "Browse SurPro replacement parts",
+          "href": "https://drywalltoolbox.com/parts/brands/surpro"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "not_tested; no linked-route HTTP evidence supplied",
+      "http_observation": null,
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/brands/tapetech",
+      "route_identity": "/parts/brands/tapetech",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/products/brands/tapetech"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/products/brands/tapetech",
+          "anchor_text": "Browse TapeTech replacement parts",
+          "href": "https://drywalltoolbox.com/parts/brands/tapetech"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 200",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T16:47:44+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/parts/brands/tapetech",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 16:47:46 GMT",
+          "Content-Type": "text/html; charset=UTF-8",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+          "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+          "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+          "Access-Control-Max-Age": "86400",
+          "X-DTB-Version": "1.0.0",
+          "Expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+          "Cache-Control": "public, max-age=0, s-maxage=300, stale-while-revalidate=600",
+          "X-Cache-Enabled": "True",
+          "X-XSS-Protection": "1; mode=block",
+          "X-Robots-Tag": "noindex, follow",
+          "X-Httpd-Modphp": "1",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-t9g1",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": "TapeTech Replacement Parts | Drywall Toolbox",
+        "canonical": "https://drywalltoolbox.com/parts/brands/tapetech",
+        "meta_robots": "noindex, follow",
+        "x_robots_tag": "noindex, follow",
+        "noindex": true,
+        "h1_count": 1,
+        "raw_text_chars": 4215,
+        "raw_text_sample": "TapeTech Replacement Parts | Drywall Toolbox Home Replacement Parts TapeTech Replacement Parts TapeTech Replacement Parts Browse replacement parts for TapeTech drywall tools. Confirm the exact model and part number before ordering. Browse all replacement parts Need service for your equipment? Explore tool repair services Replacement parts from TapeTech 4-40 X 3/16 Fillisterhead Screw Part number: ",
+        "html_sha256": "a8a860e7eda0a8048b10c39eb8ee2e2458d6d9c9744e6a5c539ddd6110746a03",
+        "rendered_dom_status": "not_tested",
+        "error": null
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "none from this HTTP observation",
+      "confidence": "high for captured link and HTTP observations"
+    },
+    {
+      "url": "https://drywalltoolbox.com/parts/brands/usg-sheetrock-tools",
+      "route_identity": "/parts/brands/usg-sheetrock-tools",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/products/brands/usg-sheetrock-tools"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/products/brands/usg-sheetrock-tools",
+          "anchor_text": "Browse USG Sheetrock Tools replacement parts",
+          "href": "https://drywalltoolbox.com/parts/brands/usg-sheetrock-tools"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 200",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T16:47:44+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/parts/brands/usg-sheetrock-tools",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 16:47:45 GMT",
+          "Content-Type": "text/html; charset=UTF-8",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+          "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+          "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+          "Access-Control-Max-Age": "86400",
+          "X-DTB-Version": "1.0.0",
+          "Expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+          "Cache-Control": "public, max-age=0, s-maxage=300, stale-while-revalidate=600",
+          "X-Cache-Enabled": "True",
+          "X-XSS-Protection": "1; mode=block",
+          "X-Robots-Tag": "noindex, follow",
+          "X-Httpd-Modphp": "1",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-t9g1",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": "USG Sheetrock Tools Replacement Parts | Drywall Toolbox",
+        "canonical": "https://drywalltoolbox.com/parts/brands/usg-sheetrock-tools",
+        "meta_robots": "noindex, follow",
+        "x_robots_tag": "noindex, follow",
+        "noindex": true,
+        "h1_count": 1,
+        "raw_text_chars": 1210,
+        "raw_text_sample": "USG Sheetrock Tools Replacement Parts | Drywall Toolbox Home Replacement Parts USG Sheetrock Tools Replacement Parts USG Sheetrock Tools Replacement Parts Browse replacement parts for USG Sheetrock Tools drywall tools. Confirm the exact model and part number before ordering. Browse all replacement parts Need service for your equipment? Explore tool repair services Replacement parts from USG Sheetr",
+        "html_sha256": "3961e1ab34123fc5f683f86bdfc0810917ce67e744383ce5ef0f4543cedcaf20",
+        "rendered_dom_status": "not_tested",
+        "error": null
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "none from this HTTP observation",
+      "confidence": "high for captured link and HTTP observations"
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/columbia-taping-tools",
+      "route_identity": "/products/brands/columbia-taping-tools",
+      "sitemap_member": false,
+      "incoming_source_page_count": 352,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/",
+        "https://drywalltoolbox.com/products/1-16-x-1-2-cotter-pin",
+        "https://drywalltoolbox.com/products/1-16-x-1-4-split-pin-ss",
+        "https://drywalltoolbox.com/products/1-16-x-3-4-cotter-pin",
+        "https://drywalltoolbox.com/products/1-2-x-7-8-flat-washer",
+        "https://drywalltoolbox.com/products/1-4-20-castle-nut",
+        "https://drywalltoolbox.com/products/1-4-20-hex-nut",
+        "https://drywalltoolbox.com/products/1-4-20-nyloc-jam-nut",
+        "https://drywalltoolbox.com/products/1-4-20-x-1-1-2-hex-bolt",
+        "https://drywalltoolbox.com/products/1-4-20-x-1-2-flathead-socket"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/",
+          "anchor_text": "Shop Columbia Tools",
+          "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/1-16-x-1-2-cotter-pin",
+          "anchor_text": "Shop Columbia Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/1-16-x-1-4-split-pin-ss",
+          "anchor_text": "Shop Columbia Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/1-16-x-3-4-cotter-pin",
+          "anchor_text": "Shop Columbia Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/1-2-x-7-8-flat-washer",
+          "anchor_text": "Shop Columbia Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/1-4-20-castle-nut",
+          "anchor_text": "Shop Columbia Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/1-4-20-hex-nut",
+          "anchor_text": "Shop Columbia Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/1-4-20-nyloc-jam-nut",
+          "anchor_text": "Shop Columbia Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/1-4-20-x-1-1-2-hex-bolt",
+          "anchor_text": "Shop Columbia Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/1-4-20-x-1-2-flathead-socket",
+          "anchor_text": "Shop Columbia Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "not_tested; no linked-route HTTP evidence supplied",
+      "http_observation": null,
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested"
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/columbia-taping-tools/categories/all-products",
+      "route_identity": "/products/brands/columbia-taping-tools/categories/all-products",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/products/brands/columbia-tools"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/products/brands/columbia-tools",
+          "anchor_text": "ALL PRODUCTS",
+          "href": "https://drywalltoolbox.com/products/brands/columbia-taping-tools/categories/all-products"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "not_tested; no linked-route HTTP evidence supplied",
+      "http_observation": null,
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested"
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/dura-stilts/categories/all-products",
+      "route_identity": "/products/brands/dura-stilts/categories/all-products",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/products/brands/dura-stilts"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/products/brands/dura-stilts",
+          "anchor_text": "ALL PRODUCTS",
+          "href": "https://drywalltoolbox.com/products/brands/dura-stilts/categories/all-products"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 200",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T16:47:51+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/products/brands/dura-stilts/categories/all-products",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 16:47:51 GMT",
+          "Content-Type": "text/html",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Last-Modified": "Mon, 14 Dec 2026 15:16:47 GMT",
+          "X-Httpd-Modphp": "1",
+          "Cache-Control": "no-cache, no-store, must-revalidate",
+          "Pragma": "no-cache",
+          "Expires": "0",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-t9g1",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": "Drywall Toolbox",
+        "canonical": "https://drywalltoolbox.com/",
+        "meta_robots": "noindex, follow",
+        "x_robots_tag": "",
+        "noindex": true,
+        "h1_count": 0,
+        "raw_text_chars": 15,
+        "raw_text_sample": "Drywall Toolbox",
+        "html_sha256": "c1ecf7dfe59f4249c66a68aff484bd4d3007e1e44d0bba2953c29b09c4b3a9b0",
+        "rendered_dom_status": "not_tested",
+        "error": null
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "none from this HTTP observation",
+      "confidence": "high for captured link and HTTP observations"
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/level5/categories/all-products",
+      "route_identity": "/products/brands/level5/categories/all-products",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/products/brands/level5"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/products/brands/level5",
+          "anchor_text": "ALL PRODUCTS",
+          "href": "https://drywalltoolbox.com/products/brands/level5/categories/all-products"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 200",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T16:47:51+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/products/brands/level5/categories/all-products",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 16:47:51 GMT",
+          "Content-Type": "text/html",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Last-Modified": "Mon, 14 Dec 2026 15:16:47 GMT",
+          "X-Httpd-Modphp": "1",
+          "Cache-Control": "no-cache, no-store, must-revalidate",
+          "Pragma": "no-cache",
+          "Expires": "0",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-5q6n",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": "Drywall Toolbox",
+        "canonical": "https://drywalltoolbox.com/",
+        "meta_robots": "noindex, follow",
+        "x_robots_tag": "",
+        "noindex": true,
+        "h1_count": 0,
+        "raw_text_chars": 15,
+        "raw_text_sample": "Drywall Toolbox",
+        "html_sha256": "c1ecf7dfe59f4249c66a68aff484bd4d3007e1e44d0bba2953c29b09c4b3a9b0",
+        "rendered_dom_status": "not_tested",
+        "error": null
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "none from this HTTP observation",
+      "confidence": "high for captured link and HTTP observations"
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/platinum",
+      "route_identity": "/products/brands/platinum",
+      "sitemap_member": false,
+      "incoming_source_page_count": 41,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/",
+        "https://drywalltoolbox.com/products/ball-grip",
+        "https://drywalltoolbox.com/products/brands",
+        "https://drywalltoolbox.com/products/flat-box-door-wiper",
+        "https://drywalltoolbox.com/products/platinum-10-flat-box-door-rubber-wiper-gasket-2nd-generation",
+        "https://drywalltoolbox.com/products/platinum-2-inch-3-inch-nail-spotter-domed-hex-cap-nut",
+        "https://drywalltoolbox.com/products/platinum-2-inch-3-inch-nail-spotter-linkage-arm-assembly",
+        "https://drywalltoolbox.com/products/platinum-2-inch-3-inch-nail-spotter-pivot-spacer-sleeve",
+        "https://drywalltoolbox.com/products/platinum-2-inch-3-inch-nail-spotter-split-nylon-flange-bushing",
+        "https://drywalltoolbox.com/products/platinum-4-flat-applicator"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/",
+          "anchor_text": "Shop Platinum Drywall Tools",
+          "href": "https://drywalltoolbox.com/products/brands/platinum"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/ball-grip",
+          "anchor_text": "Shop Platinum Drywall Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/platinum"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/brands",
+          "anchor_text": "Platinum Drywall Tools",
+          "href": "https://drywalltoolbox.com/products/brands/platinum"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/flat-box-door-wiper",
+          "anchor_text": "Shop Platinum Drywall Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/platinum"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/platinum-10-flat-box-door-rubber-wiper-gasket-2nd-generation",
+          "anchor_text": "Shop Platinum Drywall Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/platinum"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/platinum-2-inch-3-inch-nail-spotter-domed-hex-cap-nut",
+          "anchor_text": "Shop Platinum Drywall Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/platinum"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/platinum-2-inch-3-inch-nail-spotter-linkage-arm-assembly",
+          "anchor_text": "Shop Platinum Drywall Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/platinum"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/platinum-2-inch-3-inch-nail-spotter-pivot-spacer-sleeve",
+          "anchor_text": "Shop Platinum Drywall Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/platinum"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/platinum-2-inch-3-inch-nail-spotter-split-nylon-flange-bushing",
+          "anchor_text": "Shop Platinum Drywall Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/platinum"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/products/platinum-4-flat-applicator",
+          "anchor_text": "Shop Platinum Drywall Tools products",
+          "href": "https://drywalltoolbox.com/products/brands/platinum"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "not_tested; no linked-route HTTP evidence supplied",
+      "http_observation": null,
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested"
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/platinum/categories/all-products",
+      "route_identity": "/products/brands/platinum/categories/all-products",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/products/brands/platinum-drywall-tools"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/products/brands/platinum-drywall-tools",
+          "anchor_text": "ALL PRODUCTS",
+          "href": "https://drywalltoolbox.com/products/brands/platinum/categories/all-products"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "not_tested; no linked-route HTTP evidence supplied",
+      "http_observation": null,
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested"
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/surpro/categories/all-products",
+      "route_identity": "/products/brands/surpro/categories/all-products",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/products/brands/surpro"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/products/brands/surpro",
+          "anchor_text": "ALL PRODUCTS",
+          "href": "https://drywalltoolbox.com/products/brands/surpro/categories/all-products"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 200",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T16:47:52+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/products/brands/surpro/categories/all-products",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 16:47:53 GMT",
+          "Content-Type": "text/html",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Last-Modified": "Mon, 14 Dec 2026 15:16:47 GMT",
+          "X-Httpd-Modphp": "1",
+          "Cache-Control": "no-cache, no-store, must-revalidate",
+          "Pragma": "no-cache",
+          "Expires": "0",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-279j",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": "Drywall Toolbox",
+        "canonical": "https://drywalltoolbox.com/",
+        "meta_robots": "noindex, follow",
+        "x_robots_tag": "",
+        "noindex": true,
+        "h1_count": 0,
+        "raw_text_chars": 15,
+        "raw_text_sample": "Drywall Toolbox",
+        "html_sha256": "c1ecf7dfe59f4249c66a68aff484bd4d3007e1e44d0bba2953c29b09c4b3a9b0",
+        "rendered_dom_status": "not_tested",
+        "error": null
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "none from this HTTP observation",
+      "confidence": "high for captured link and HTTP observations"
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/tapetech/categories/all-products",
+      "route_identity": "/products/brands/tapetech/categories/all-products",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/products/brands/tapetech"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/products/brands/tapetech",
+          "anchor_text": "ALL PRODUCTS",
+          "href": "https://drywalltoolbox.com/products/brands/tapetech/categories/all-products"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 200",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T16:47:52+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/products/brands/tapetech/categories/all-products",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 16:47:53 GMT",
+          "Content-Type": "text/html",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Last-Modified": "Mon, 14 Dec 2026 15:16:47 GMT",
+          "X-Httpd-Modphp": "1",
+          "Cache-Control": "no-cache, no-store, must-revalidate",
+          "Pragma": "no-cache",
+          "Expires": "0",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-279j",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": "Drywall Toolbox",
+        "canonical": "https://drywalltoolbox.com/",
+        "meta_robots": "noindex, follow",
+        "x_robots_tag": "",
+        "noindex": true,
+        "h1_count": 0,
+        "raw_text_chars": 15,
+        "raw_text_sample": "Drywall Toolbox",
+        "html_sha256": "c1ecf7dfe59f4249c66a68aff484bd4d3007e1e44d0bba2953c29b09c4b3a9b0",
+        "rendered_dom_status": "not_tested",
+        "error": null
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "none from this HTTP observation",
+      "confidence": "high for captured link and HTTP observations"
+    },
+    {
+      "url": "https://drywalltoolbox.com/products/brands/usg-sheetrock-tools/categories/all-products",
+      "route_identity": "/products/brands/usg-sheetrock-tools/categories/all-products",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/products/brands/usg-sheetrock-tools"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/products/brands/usg-sheetrock-tools",
+          "anchor_text": "ALL PRODUCTS",
+          "href": "https://drywalltoolbox.com/products/brands/usg-sheetrock-tools/categories/all-products"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 200",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T16:47:52+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/products/brands/usg-sheetrock-tools/categories/all-products",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 16:47:53 GMT",
+          "Content-Type": "text/html",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Last-Modified": "Mon, 14 Dec 2026 15:16:47 GMT",
+          "X-Httpd-Modphp": "1",
+          "Cache-Control": "no-cache, no-store, must-revalidate",
+          "Pragma": "no-cache",
+          "Expires": "0",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-279j",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": "Drywall Toolbox",
+        "canonical": "https://drywalltoolbox.com/",
+        "meta_robots": "noindex, follow",
+        "x_robots_tag": "",
+        "noindex": true,
+        "h1_count": 0,
+        "raw_text_chars": 15,
+        "raw_text_sample": "Drywall Toolbox",
+        "html_sha256": "c1ecf7dfe59f4249c66a68aff484bd4d3007e1e44d0bba2953c29b09c4b3a9b0",
+        "rendered_dom_status": "not_tested",
+        "error": null
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "none from this HTTP observation",
+      "confidence": "high for captured link and HTTP observations"
+    },
+    {
+      "url": "https://drywalltoolbox.com/repairs/start",
+      "route_identity": "/repairs/start",
+      "sitemap_member": false,
+      "incoming_source_page_count": 3,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/repairs",
+        "https://drywalltoolbox.com/repairs/packages",
+        "https://drywalltoolbox.com/terms-of-service"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/repairs",
+          "anchor_text": "REQUEST A REPAIR",
+          "href": "https://drywalltoolbox.com/repairs/start"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/repairs/packages",
+          "anchor_text": "Start New Repair\nNot sure which service fits? Start here.",
+          "href": "https://drywalltoolbox.com/repairs/start"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/terms-of-service",
+          "anchor_text": "Start a repair request",
+          "href": "https://drywalltoolbox.com/repairs/start"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 200",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T16:47:52+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/repairs/start",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 16:47:53 GMT",
+          "Content-Type": "text/html; charset=UTF-8",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+          "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+          "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+          "Access-Control-Max-Age": "86400",
+          "X-DTB-Version": "1.0.0",
+          "Expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+          "Cache-Control": "public, max-age=0, s-maxage=300, stale-while-revalidate=600",
+          "X-Cache-Enabled": "True",
+          "X-XSS-Protection": "1; mode=block",
+          "X-Robots-Tag": "noindex, follow",
+          "X-Httpd-Modphp": "1",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-t9g1",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": "Start a Tool Repair | Drywall Toolbox",
+        "canonical": "https://drywalltoolbox.com/repairs/start",
+        "meta_robots": "noindex, follow",
+        "x_robots_tag": "noindex, follow",
+        "noindex": true,
+        "h1_count": 1,
+        "raw_text_chars": 559,
+        "raw_text_sample": "Start a Tool Repair | Drywall Toolbox Start a Drywall Tool Repair Begin a repair request by identifying the tool and describing the issue. Review the available service options and approval steps before arranging shipment or drop-off. Prepare the tool details Have the brand, model, symptoms, and service goal available. Photos can help document the tool condition during intake. Review packages first",
+        "html_sha256": "d2de3824c0c9ccf146d44d355c5875fb4c1c1ad2681670d2a22d45b897e27993",
+        "rendered_dom_status": "not_tested",
+        "error": null
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "none from this HTTP observation",
+      "confidence": "high for captured link and HTTP observations"
+    },
+    {
+      "url": "https://drywalltoolbox.com/repairs/start?package=diagnose_and_quote",
+      "route_identity": "/repairs/start",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/repairs"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/repairs",
+          "anchor_text": "02\nI need help diagnosing the problem\nSend the tool for inspection and review an estimate before quote-first work begins.\nStart diagnosis\n→",
+          "href": "https://drywalltoolbox.com/repairs/start?package=diagnose_and_quote"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 200",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T16:47:52+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/repairs/start",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 16:47:53 GMT",
+          "Content-Type": "text/html; charset=UTF-8",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+          "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+          "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+          "Access-Control-Max-Age": "86400",
+          "X-DTB-Version": "1.0.0",
+          "Expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+          "Cache-Control": "public, max-age=0, s-maxage=300, stale-while-revalidate=600",
+          "X-Cache-Enabled": "True",
+          "X-XSS-Protection": "1; mode=block",
+          "X-Robots-Tag": "noindex, follow",
+          "X-Httpd-Modphp": "1",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-t9g1",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": "Start a Tool Repair | Drywall Toolbox",
+        "canonical": "https://drywalltoolbox.com/repairs/start",
+        "meta_robots": "noindex, follow",
+        "x_robots_tag": "noindex, follow",
+        "noindex": true,
+        "h1_count": 1,
+        "raw_text_chars": 559,
+        "raw_text_sample": "Start a Tool Repair | Drywall Toolbox Start a Drywall Tool Repair Begin a repair request by identifying the tool and describing the issue. Review the available service options and approval steps before arranging shipment or drop-off. Prepare the tool details Have the brand, model, symptoms, and service goal available. Photos can help document the tool condition during intake. Review packages first",
+        "html_sha256": "d2de3824c0c9ccf146d44d355c5875fb4c1c1ad2681670d2a22d45b897e27993",
+        "rendered_dom_status": "not_tested",
+        "error": null
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "none from this HTTP observation",
+      "confidence": "high for captured link and HTTP observations"
+    },
+    {
+      "url": "https://drywalltoolbox.com/repairs/start?package=premium_taper_overhaul",
+      "route_identity": "/repairs/start",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/repairs/packages"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/repairs/packages",
+          "anchor_text": "Start with this package",
+          "href": "https://drywalltoolbox.com/repairs/start?package=premium_taper_overhaul"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 200",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T16:47:52+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/repairs/start",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 16:47:53 GMT",
+          "Content-Type": "text/html; charset=UTF-8",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+          "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+          "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+          "Access-Control-Max-Age": "86400",
+          "X-DTB-Version": "1.0.0",
+          "Expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+          "Cache-Control": "public, max-age=0, s-maxage=300, stale-while-revalidate=600",
+          "X-Cache-Enabled": "True",
+          "X-XSS-Protection": "1; mode=block",
+          "X-Robots-Tag": "noindex, follow",
+          "X-Httpd-Modphp": "1",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-t9g1",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": "Start a Tool Repair | Drywall Toolbox",
+        "canonical": "https://drywalltoolbox.com/repairs/start",
+        "meta_robots": "noindex, follow",
+        "x_robots_tag": "noindex, follow",
+        "noindex": true,
+        "h1_count": 1,
+        "raw_text_chars": 559,
+        "raw_text_sample": "Start a Tool Repair | Drywall Toolbox Start a Drywall Tool Repair Begin a repair request by identifying the tool and describing the issue. Review the available service options and approval steps before arranging shipment or drop-off. Prepare the tool details Have the brand, model, symptoms, and service goal available. Photos can help document the tool condition during intake. Review packages first",
+        "html_sha256": "d2de3824c0c9ccf146d44d355c5875fb4c1c1ad2681670d2a22d45b897e27993",
+        "rendered_dom_status": "not_tested",
+        "error": null
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "none from this HTTP observation",
+      "confidence": "high for captured link and HTTP observations"
+    },
+    {
+      "url": "https://drywalltoolbox.com/repairs/start?package=standard_taper_rebuild",
+      "route_identity": "/repairs/start",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/repairs/packages"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/repairs/packages",
+          "anchor_text": "Start with this package",
+          "href": "https://drywalltoolbox.com/repairs/start?package=standard_taper_rebuild"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 200",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T16:47:52+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/repairs/start",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 16:47:53 GMT",
+          "Content-Type": "text/html; charset=UTF-8",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+          "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+          "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+          "Access-Control-Max-Age": "86400",
+          "X-DTB-Version": "1.0.0",
+          "Expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+          "Cache-Control": "public, max-age=0, s-maxage=300, stale-while-revalidate=600",
+          "X-Cache-Enabled": "True",
+          "X-XSS-Protection": "1; mode=block",
+          "X-Robots-Tag": "noindex, follow",
+          "X-Httpd-Modphp": "1",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-t9g1",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": "Start a Tool Repair | Drywall Toolbox",
+        "canonical": "https://drywalltoolbox.com/repairs/start",
+        "meta_robots": "noindex, follow",
+        "x_robots_tag": "noindex, follow",
+        "noindex": true,
+        "h1_count": 1,
+        "raw_text_chars": 559,
+        "raw_text_sample": "Start a Tool Repair | Drywall Toolbox Start a Drywall Tool Repair Begin a repair request by identifying the tool and describing the issue. Review the available service options and approval steps before arranging shipment or drop-off. Prepare the tool details Have the brand, model, symptoms, and service goal available. Photos can help document the tool condition during intake. Review packages first",
+        "html_sha256": "d2de3824c0c9ccf146d44d355c5875fb4c1c1ad2681670d2a22d45b897e27993",
+        "rendered_dom_status": "not_tested",
+        "error": null
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "none from this HTTP observation",
+      "confidence": "high for captured link and HTTP observations"
+    },
+    {
+      "url": "https://drywalltoolbox.com/repairs/start?package=taper_tune_up",
+      "route_identity": "/repairs/start",
+      "sitemap_member": false,
+      "incoming_source_page_count": 1,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/repairs/packages"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/repairs/packages",
+          "anchor_text": "Start with this package",
+          "href": "https://drywalltoolbox.com/repairs/start?package=taper_tune_up"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 200",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T16:47:52+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/repairs/start",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 16:47:53 GMT",
+          "Content-Type": "text/html; charset=UTF-8",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+          "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+          "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+          "Access-Control-Max-Age": "86400",
+          "X-DTB-Version": "1.0.0",
+          "Expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+          "Cache-Control": "public, max-age=0, s-maxage=300, stale-while-revalidate=600",
+          "X-Cache-Enabled": "True",
+          "X-XSS-Protection": "1; mode=block",
+          "X-Robots-Tag": "noindex, follow",
+          "X-Httpd-Modphp": "1",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-t9g1",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": "Start a Tool Repair | Drywall Toolbox",
+        "canonical": "https://drywalltoolbox.com/repairs/start",
+        "meta_robots": "noindex, follow",
+        "x_robots_tag": "noindex, follow",
+        "noindex": true,
+        "h1_count": 1,
+        "raw_text_chars": 559,
+        "raw_text_sample": "Start a Tool Repair | Drywall Toolbox Start a Drywall Tool Repair Begin a repair request by identifying the tool and describing the issue. Review the available service options and approval steps before arranging shipment or drop-off. Prepare the tool details Have the brand, model, symptoms, and service goal available. Photos can help document the tool condition during intake. Review packages first",
+        "html_sha256": "d2de3824c0c9ccf146d44d355c5875fb4c1c1ad2681670d2a22d45b897e27993",
+        "rendered_dom_status": "not_tested",
+        "error": null
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "none from this HTTP observation",
+      "confidence": "high for captured link and HTTP observations"
+    },
+    {
+      "url": "https://drywalltoolbox.com/repairs/track",
+      "route_identity": "/repairs/track",
+      "sitemap_member": false,
+      "incoming_source_page_count": 2,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/repairs",
+        "https://drywalltoolbox.com/terms-of-service"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/repairs",
+          "anchor_text": "Track Existing Repair\n→",
+          "href": "https://drywalltoolbox.com/repairs/track"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/terms-of-service",
+          "anchor_text": "Track a repair",
+          "href": "https://drywalltoolbox.com/repairs/track"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "not_tested; no linked-route HTTP evidence supplied",
+      "http_observation": null,
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested"
+    },
+    {
+      "url": "https://drywalltoolbox.com/returns",
+      "route_identity": "/returns",
+      "sitemap_member": false,
+      "incoming_source_page_count": 5,
+      "source_page_examples": [
+        "https://drywalltoolbox.com/policies",
+        "https://drywalltoolbox.com/privacy-policy",
+        "https://drywalltoolbox.com/return-policy",
+        "https://drywalltoolbox.com/shipping-policy",
+        "https://drywalltoolbox.com/terms-of-service"
+      ],
+      "anchor_examples": [
+        {
+          "source_url": "https://drywalltoolbox.com/policies",
+          "anchor_text": "Return Portal\nStart a return request, submit order details, and receive your Return ID and instructions by email.\nStart a return",
+          "href": "https://drywalltoolbox.com/returns"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/privacy-policy",
+          "anchor_text": "Returns portal",
+          "href": "https://drywalltoolbox.com/returns"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/return-policy",
+          "anchor_text": "Start a return",
+          "href": "https://drywalltoolbox.com/returns"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/shipping-policy",
+          "anchor_text": "Start a Return\nInitiate a return or exchange request\nStart a return",
+          "href": "https://drywalltoolbox.com/returns"
+        },
+        {
+          "source_url": "https://drywalltoolbox.com/terms-of-service",
+          "anchor_text": "Open the Returns Portal",
+          "href": "https://drywalltoolbox.com/returns"
+        }
+      ],
+      "expected_behavior": "same-origin anchor target resolves successfully or redirects to its canonical destination",
+      "observed_behavior": "HTTP 200",
+      "http_observation": {
+        "observed_at_utc": "2026-12-14T16:47:52+00:00",
+        "status": 200,
+        "final_url": "https://drywalltoolbox.com/returns",
+        "redirect_chain": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Mon, 14 Dec 2026 16:47:53 GMT",
+          "Content-Type": "text/html; charset=UTF-8",
+          "Transfer-Encoding": "chunked",
+          "Connection": "close",
+          "Vary": "Accept-Encoding",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "X-Frame-Options": "SAMEORIGIN",
+          "X-Permitted-Cross-Domain-Policies": "none",
+          "Strict-Transport-Security": "max-age=31536000",
+          "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()",
+          "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+          "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+          "Access-Control-Allow-Headers": "Authorization, Content-Type, X-WP-Nonce, X-Requested-With, X-WC-Store-API-Nonce, Cart-Token",
+          "Access-Control-Expose-Headers": "X-WC-Store-API-Nonce, Nonce, Cart-Token",
+          "Access-Control-Max-Age": "86400",
+          "X-DTB-Version": "1.0.0",
+          "Expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+          "Cache-Control": "public, max-age=0, s-maxage=300, stale-while-revalidate=600",
+          "X-Cache-Enabled": "True",
+          "X-XSS-Protection": "1; mode=block",
+          "X-Robots-Tag": "noindex, follow",
+          "X-Httpd-Modphp": "1",
+          "X-CDN-C": "static",
+          "X-SG-CDN": "1",
+          "X-CE": "us-east4-5q6n",
+          "X-Proxy-Cache": "MISS",
+          "X-Proxy-Cache-Info": "0 NC:000000 UP:",
+          "Host-Header": "8441280b0c35cbc1147f8ba998a563a7"
+        },
+        "title": "Start a Return | Drywall Toolbox",
+        "canonical": "https://drywalltoolbox.com/returns",
+        "meta_robots": "noindex, follow",
+        "x_robots_tag": "noindex, follow",
+        "noindex": true,
+        "h1_count": 1,
+        "raw_text_chars": 577,
+        "raw_text_sample": "Start a Return | Drywall Toolbox Returns Review the return information for your order and follow the appropriate request steps. Keep the order details available so the support team can identify the items and advise on next steps. Before submitting a request Check the applicable return policy and order details. Return authorization and refund status are handled through the store&#039;s order workfl",
+        "html_sha256": "18db6828c115275c6b7491f41d4a3faa25709f6c900f811ca253419f96776449",
+        "rendered_dom_status": "not_tested",
+        "error": null
+      },
+      "rendered_dom_status": "source-page anchors observed; destination rendering not tested",
+      "diagnostic_hypothesis": "none from this HTTP observation",
+      "confidence": "high for captured link and HTTP observations"
+    }
+  ]
+}

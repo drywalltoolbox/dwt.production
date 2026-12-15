@@ -1,0 +1,237 @@
+{
+  "audit_started_utc": "2026-12-14T20:15:08+00:00",
+  "audit_completed_utc": "2026-12-14T20:15:08+00:00",
+  "site": "http://127.0.0.1:51547",
+  "user_agent": "DTB-SEO-Root-Cause-Audit/1.0 (+read-only; contact=engineering@drywalltoolbox.com)",
+  "scope": "URLs discovered in fetched sitemap index and children; not all routes unless independently enumerated",
+  "sitemap_count": 1,
+  "url_count": 1,
+  "sitemap_errors": [],
+  "robots": {
+    "status": 503,
+    "timestamp_utc": "2026-12-14T20:15:08+00:00",
+    "headers": {
+      "Server": "BaseHTTP/0.6 Python/3.11.9",
+      "Date": "Mon, 14 Dec 2026 20:15:08 GMT",
+      "Content-Type": "text/plain",
+      "Content-Length": "18"
+    },
+    "body": "robots unavailable",
+    "fetch_error": "HTTP Error 503: Service Unavailable"
+  },
+  "systemic_patterns": {
+    "raw_html_identity": {
+      "status": "no_matching_observation",
+      "population_count": 1,
+      "affected_count": 0,
+      "affected_percent": 0.0,
+      "successful_html_population": 1,
+      "successful_urls_without_html_hash": 0,
+      "unique_successful_html_hashes": 1,
+      "duplicate_hash_group_count": 0,
+      "urls_in_duplicate_groups": 0,
+      "duplicate_url_percent_of_population": 0.0,
+      "duplicate_url_percent_of_successful_html": 0.0,
+      "expected_behavior": "Different public routes should deliver route-appropriate HTML; byte-identical bodies across distinct routes warrant inspection as a possible shared fallback or route-rendering defect.",
+      "observed_behavior": "No byte-identical full response bodies were found among successful responses with captured hashes.",
+      "affected_urls": [],
+      "suspected_owner": "server HTML rendering and route-content owner; causal owner remains unverified",
+      "confidence": "high for the exact-body comparison across the supplied captured population",
+      "rendered_dom_status": "not_tested by the raw HTML fingerprint; see separately correlated rendered evidence",
+      "google_url_inspection_status": "not inferred by raw HTML identity comparison; use separate URL Inspection evidence",
+      "verified_googlebot_access_log_status": "not inferred by raw HTML identity comparison; use separate verified access-log evidence",
+      "outstanding_verification": [
+        "Google URL Inspection for Google's fetch and canonical decision",
+        "verified production access logs for actual Googlebot requests"
+      ],
+      "by_route_type": {
+        "other": {
+          "successful_urls": 1,
+          "unique_full_body_hashes": 1,
+          "duplicate_hash_groups": 0,
+          "urls_in_duplicate_groups": 0,
+          "duplicate_url_percent": 0.0
+        }
+      },
+      "duplicate_groups": [],
+      "evidence_file": "url-evidence.jsonl",
+      "interpretation": "A matching full-response SHA-256 is exact byte identity for the captured response body. No duplicate hash does not rule out semantically similar copy, canonical conflicts, or Google's rendering and indexing decisions."
+    }
+  },
+  "user_agent_comparison": {
+    "status": "not_tested; opt-in flag not supplied"
+  },
+  "checks": {
+    "route_inventory": "sitemap_only; internal hrefs recorded, not recursively crawled",
+    "http_and_raw_html": "tested",
+    "robots_txt": "not_tested_fetch_failed",
+    "robots_disallowed_sitemap_url_count": 0,
+    "browser_rendering": "not_tested",
+    "google_url_inspection": "not_tested; requires authorized GSC property access",
+    "googlebot_origin_logs": "not_tested; requires hosting access logs with verified client identity",
+    "googlebot_user_agent_variance": "not tested; an optional spoofed User-Agent header comparison is not verified Googlebot",
+    "dns_ssl_firewall_origin_diagnostics": "not_tested"
+  },
+  "findings": [
+    {
+      "pattern": "non_200_sitemap_url",
+      "status": "no_matching_observation",
+      "affected_count": 0,
+      "population_count": 1,
+      "affected_percent": 0.0,
+      "expected_behavior": "Every sitemap-listed public URL should return a successful response or an intentional redirect to its canonical destination.",
+      "suspected_owner": "hosting/edge response and WordPress route owner",
+      "confidence": "not_applicable",
+      "affected_urls": [],
+      "evidence_timestamps_utc": [],
+      "observations": [],
+      "evidence_file": "url-evidence.jsonl"
+    },
+    {
+      "pattern": "robots_disallowed_sitemap_url",
+      "status": "no_matching_observation",
+      "affected_count": 0,
+      "population_count": 1,
+      "affected_percent": 0.0,
+      "expected_behavior": "A public sitemap URL should not be disallowed to the audited crawler unless the exclusion is intentional and compatible with the indexing policy.",
+      "suspected_owner": "robots.txt / hosting crawler policy owner",
+      "confidence": "not_applicable",
+      "affected_urls": [],
+      "evidence_timestamps_utc": [],
+      "observations": [],
+      "evidence_file": "url-evidence.jsonl"
+    },
+    {
+      "pattern": "canonical_mismatch",
+      "status": "no_matching_observation",
+      "affected_count": 0,
+      "population_count": 1,
+      "affected_percent": 0.0,
+      "expected_behavior": "An indexable canonical sitemap URL should declare its intended canonical identity.",
+      "suspected_owner": "DTB SEO canonicalization / route owner",
+      "confidence": "not_applicable",
+      "affected_urls": [],
+      "evidence_timestamps_utc": [],
+      "observations": [],
+      "evidence_file": "url-evidence.jsonl"
+    },
+    {
+      "pattern": "noindex_sitemap_url",
+      "status": "no_matching_observation",
+      "affected_count": 0,
+      "population_count": 1,
+      "affected_percent": 0.0,
+      "expected_behavior": "A sitemap-listed URL should be indexable unless an explicit route policy documents otherwise.",
+      "suspected_owner": "WordPress headers or DTB SEO owner; confirm sitemap policy",
+      "confidence": "not_applicable",
+      "affected_urls": [],
+      "evidence_timestamps_utc": [],
+      "observations": [],
+      "evidence_file": "url-evidence.jsonl"
+    },
+    {
+      "pattern": "sitemap_url_without_incoming_link_from_fetched_sitemap_pages",
+      "status": "observed",
+      "affected_count": 1,
+      "population_count": 1,
+      "affected_percent": 100.0,
+      "expected_behavior": "Public routes should have an intentional discoverability path; sitemap membership alone does not prove internal-link discovery.",
+      "suspected_owner": "internal-link architecture; source crawl is limited to fetched sitemap-page raw HTML",
+      "confidence": "low",
+      "affected_urls": [
+        "http://127.0.0.1:51547/probe-page"
+      ],
+      "evidence_timestamps_utc": [
+        "2026-12-14T20:15:08+00:00"
+      ],
+      "observations": [
+        {
+          "url": "http://127.0.0.1:51547/probe-page",
+          "observed_at_utc": "2026-12-14T20:15:08+00:00",
+          "expected_behavior": "Public routes should have an intentional discoverability path; sitemap membership alone does not prove internal-link discovery.",
+          "observed_behavior": {
+            "http_status": 200,
+            "final_url": "http://127.0.0.1:51547/probe-page",
+            "redirect_chain": [],
+            "response_headers": {
+              "Server": "BaseHTTP/0.6 Python/3.11.9",
+              "Date": "Mon, 14 Dec 2026 20:15:08 GMT",
+              "Content-Type": "text/html",
+              "Content-Length": "213"
+            },
+            "robots_txt_http_status": 503,
+            "robots_allowed_audit_ua": null,
+            "robots_policy_status": "not_tested_robots_fetch_failed",
+            "canonical": "http://127.0.0.1:51547/probe-page",
+            "canonical_matches_requested": true,
+            "meta_robots": "",
+            "x_robots_tag": "",
+            "title": "Probe page",
+            "h1_count": 1,
+            "raw_text_chars": 54,
+            "raw_text_sample": "Probe page Probe page Meaningful public route fixture.",
+            "raw_html_excerpt": "<!doctype html><html><head><title>Probe page</title><link rel=\"canonical\" href=\"http://127.0.0.1:51547/probe-page\"></head><body><main><h1>Probe page</h1><p>Meaningful public route fixture.</p></main></body></html>",
+            "raw_html_sha256": "d6a07dc551baa62deda42a581ab303ab4f8204291401d6530e3d9c647589be2e",
+            "error": null
+          },
+          "rendered_dom_status": "not_tested in raw HTTP collector; see separate rendered evidence input",
+          "google_url_inspection_status": "not_tested in raw HTTP collector",
+          "verified_googlebot_access_log_status": "not_tested unless a verified access-log input is supplied"
+        }
+      ],
+      "evidence_file": "url-evidence.jsonl"
+    },
+    {
+      "pattern": "very_short_raw_content",
+      "status": "observed",
+      "affected_count": 1,
+      "population_count": 1,
+      "affected_percent": 100.0,
+      "expected_behavior": "A public route expected to contain page content should deliver meaningful server HTML or be documented as rendering-dependent.",
+      "suspected_owner": "server-rendering / route-content owner",
+      "confidence": "low",
+      "affected_urls": [
+        "http://127.0.0.1:51547/probe-page"
+      ],
+      "evidence_timestamps_utc": [
+        "2026-12-14T20:15:08+00:00"
+      ],
+      "observations": [
+        {
+          "url": "http://127.0.0.1:51547/probe-page",
+          "observed_at_utc": "2026-12-14T20:15:08+00:00",
+          "expected_behavior": "A public route expected to contain page content should deliver meaningful server HTML or be documented as rendering-dependent.",
+          "observed_behavior": {
+            "http_status": 200,
+            "final_url": "http://127.0.0.1:51547/probe-page",
+            "redirect_chain": [],
+            "response_headers": {
+              "Server": "BaseHTTP/0.6 Python/3.11.9",
+              "Date": "Mon, 14 Dec 2026 20:15:08 GMT",
+              "Content-Type": "text/html",
+              "Content-Length": "213"
+            },
+            "robots_txt_http_status": 503,
+            "robots_allowed_audit_ua": null,
+            "robots_policy_status": "not_tested_robots_fetch_failed",
+            "canonical": "http://127.0.0.1:51547/probe-page",
+            "canonical_matches_requested": true,
+            "meta_robots": "",
+            "x_robots_tag": "",
+            "title": "Probe page",
+            "h1_count": 1,
+            "raw_text_chars": 54,
+            "raw_text_sample": "Probe page Probe page Meaningful public route fixture.",
+            "raw_html_excerpt": "<!doctype html><html><head><title>Probe page</title><link rel=\"canonical\" href=\"http://127.0.0.1:51547/probe-page\"></head><body><main><h1>Probe page</h1><p>Meaningful public route fixture.</p></main></body></html>",
+            "raw_html_sha256": "d6a07dc551baa62deda42a581ab303ab4f8204291401d6530e3d9c647589be2e",
+            "error": null
+          },
+          "rendered_dom_status": "not_tested in raw HTTP collector; see separate rendered evidence input",
+          "google_url_inspection_status": "not_tested in raw HTTP collector",
+          "verified_googlebot_access_log_status": "not_tested unless a verified access-log input is supplied"
+        }
+      ],
+      "evidence_file": "url-evidence.jsonl"
+    }
+  ]
+}

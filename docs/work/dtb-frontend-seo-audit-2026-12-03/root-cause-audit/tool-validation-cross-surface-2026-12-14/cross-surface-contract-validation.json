@@ -1,0 +1,23 @@
+{
+  "validated_at_utc": "2026-12-14T18:34:39Z",
+  "evidence_scope": "captured production observations correlated offline; not synthetic and not a Google index verdict",
+  "assertions": {
+    "sitemap_population_777": true,
+    "gsc_performance_rows_99": true,
+    "linked_only_exact_href_population_26": true,
+    "linked_only_path_population_21": true,
+    "linked_only_status_counts_21_200_5_404": true,
+    "columbia_invalid_brand_href_352_sources_404": true,
+    "platinum_invalid_brand_href_41_sources_404": true,
+    "canonical_columbia_and_platinum_routes_have_zero_rendered_inlinks": true,
+    "all_http_error_targets_account_for_396_source_page_edges": true
+  },
+  "url_inspection": "not_tested due access refusal",
+  "verified_googlebot_origin_logs": "not_tested; no production log supplied",
+  "inspection_ingestion_validation": {
+    "fixture_file": "inspection-status-fixture.jsonl",
+    "refusal_is_not_tested": true,
+    "valid_payload_is_observed": true,
+    "fixture_only_not_production_evidence": true
+  }
+}

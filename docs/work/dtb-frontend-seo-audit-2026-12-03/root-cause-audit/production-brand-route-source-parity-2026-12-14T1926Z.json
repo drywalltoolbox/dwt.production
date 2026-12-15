@@ -1,0 +1,588 @@
+{
+  "read_window_start_utc": "2026-12-14 19:33:06 UTC",
+  "read_window_end_utc": "2026-12-14 19:33:10 UTC",
+  "source": "Read-only live DTB document-root file API, compared with current checkout",
+  "files": [
+    {
+      "path": "wp/wp-content/mu-plugins/dtb-platform/Seo/StorefrontRouteRenderer.php",
+      "production_sha256": "e82e3aeb6a1d3cd0aa1765158ed0bd674755cf68454a53a04a3ba468133f1228",
+      "local_sha256": "29AF31B6C75423E5AC25E843A83B0F432ECC6C3463883B4E6A940CFB3F3AE2AC",
+      "hash_match_case_insensitive": false,
+      "selected_production_lines": [
+        {
+          "line": 650,
+          "text": "\t\tif ( preg_match( '~^/products/brands/([^/]+)$~uD', $path, $matches ) && class_exists( 'DTB_SitemapUrlRepository' ) ) {"
+        },
+        {
+          "line": 651,
+          "text": "\t\t\t$taxonomy = DTB_SitemapUrlRepository::brand_taxonomy();"
+        },
+        {
+          "line": 652,
+          "text": "\t\t\treturn '' !== $taxonomy ? [ 'taxonomy' => $taxonomy, 'slug' => $matches[1] ] : null;"
+        },
+        {
+          "line": 653,
+          "text": "\t\t}"
+        },
+        {
+          "line": 654,
+          "text": "\t\tif ( preg_match( '~^/parts/brands/([^/]+)$~uD', $path, $matches ) && class_exists( 'DTB_SitemapUrlRepository' ) ) {"
+        },
+        {
+          "line": 655,
+          "text": "\t\t\t$taxonomy = DTB_SitemapUrlRepository::brand_taxonomy();"
+        },
+        {
+          "line": 656,
+          "text": "\t\t\treturn '' !== $taxonomy ? [ 'taxonomy' => $taxonomy, 'slug' => $matches[1], 'parts' => true ] : null;"
+        },
+        {
+          "line": 657,
+          "text": "\t\t}"
+        },
+        {
+          "line": 658,
+          "text": "\t\treturn null;"
+        },
+        {
+          "line": 659,
+          "text": "\t}"
+        },
+        {
+          "line": 660,
+          "text": ""
+        },
+        {
+          "line": 661,
+          "text": "\tprivate static function render_taxonomy( string $taxonomy, string $slug, string $path, string $method, bool $parts = false ): void {"
+        },
+        {
+          "line": 662,
+          "text": "\t\tif ( ! taxonomy_exists( $taxonomy ) ) {"
+        },
+        {
+          "line": 663,
+          "text": "\t\t\tself::unavailable( 'taxonomy_missing' );"
+        },
+        {
+          "line": 664,
+          "text": "\t\t}"
+        },
+        {
+          "line": 665,
+          "text": "\t\t$brand_taxonomy = class_exists( 'DTB_SitemapUrlRepository' ) ? DTB_SitemapUrlRepository::brand_taxonomy() : '';"
+        },
+        {
+          "line": 666,
+          "text": "\t\t// Brand URLs use the canonical brand slug (e.g. columbia-taping-tools),"
+        },
+        {
+          "line": 667,
+          "text": "\t\t// while the WooCommerce brand term uses the label-derived slug"
+        },
+        {
+          "line": 668,
+          "text": "\t\t// (e.g. columbia-tools). Resolve the URL slug to the term slug first,"
+        },
+        {
+          "line": 669,
+          "text": "\t\t// so direct visits load instead of 404ing."
+        },
+        {
+          "line": 670,
+          "text": "\t\tif ( '' !== $brand_taxonomy && $brand_taxonomy === $taxonomy && class_exists( 'DTB_BrandNormalizer' ) ) {"
+        },
+        {
+          "line": 671,
+          "text": "\t\t\t$label = DTB_BrandNormalizer::label_from_slug( $slug );"
+        },
+        {
+          "line": 672,
+          "text": "\t\t\tif ( '' !== $label ) {"
+        },
+        {
+          "line": 673,
+          "text": "\t\t\t\t$slug = sanitize_title( $label );"
+        },
+        {
+          "line": 674,
+          "text": "\t\t\t}"
+        },
+        {
+          "line": 675,
+          "text": "\t\t}"
+        },
+        {
+          "line": 676,
+          "text": "\t\t$term = get_term_by( 'slug', $slug, $taxonomy );"
+        },
+        {
+          "line": 677,
+          "text": "\t\tif ( is_wp_error( $term ) ) {"
+        },
+        {
+          "line": 678,
+          "text": "\t\t\tself::unavailable( 'term_lookup_error' );"
+        },
+        {
+          "line": 679,
+          "text": "\t\t}"
+        },
+        {
+          "line": 680,
+          "text": "\t\tglobal $wpdb;"
+        },
+        {
+          "line": 681,
+          "text": "\t\tif ( false === $term && '' !== (string) $wpdb->last_error ) {"
+        },
+        {
+          "line": 682,
+          "text": "\t\t\tself::unavailable( 'term_lookup_database_error' );"
+        },
+        {
+          "line": 683,
+          "text": "\t\t}"
+        },
+        {
+          "line": 684,
+          "text": "\t\tif ( ! $term instanceof WP_Term ) {"
+        },
+        {
+          "line": 685,
+          "text": "\t\t\tstatus_header( 404 );"
+        },
+        {
+          "line": 686,
+          "text": "\t\t\theader( 'Cache-Control: public, max-age=60' );"
+        },
+        {
+          "line": 687,
+          "text": "\t\t\texit;"
+        },
+        {
+          "line": 688,
+          "text": "\t\t}"
+        },
+        {
+          "line": 689,
+          "text": ""
+        },
+        {
+          "line": 690,
+          "text": "\t\t$is_product_cat    = 'product_cat' === $taxonomy;"
+        },
+        {
+          "line": 1081,
+          "text": "\tprivate static function render_product_relationship_links( array $product ): string {"
+        },
+        {
+          "line": 1082,
+          "text": "\t\t$links = ["
+        },
+        {
+          "line": 1083,
+          "text": "\t\t\t'/products'   => 'Browse all products',"
+        },
+        {
+          "line": 1084,
+          "text": "\t\t\t'/parts'      => 'Find replacement parts',"
+        },
+        {
+          "line": 1085,
+          "text": "\t\t\t'/repairs'    => 'Explore tool repair services',"
+        },
+        {
+          "line": 1086,
+          "text": "\t\t];"
+        },
+        {
+          "line": 1087,
+          "text": "\t\tforeach ( array_slice( is_array( $product['categories'] ?? null ) ? $product['categories'] : [], 0, 5 ) as $category ) {"
+        },
+        {
+          "line": 1088,
+          "text": "\t\t\tif ( ! is_array( $category ) || ! is_string( $category['slug'] ?? null ) || ! is_string( $category['name'] ?? null ) ) {"
+        },
+        {
+          "line": 1089,
+          "text": "\t\t\t\tcontinue;"
+        },
+        {
+          "line": 1090,
+          "text": "\t\t\t}"
+        },
+        {
+          "line": 1091,
+          "text": "\t\t\t$slug = sanitize_title( $category['slug'] );"
+        },
+        {
+          "line": 1092,
+          "text": "\t\t\t$name = html_entity_decode( $category['name'], ENT_QUOTES | ENT_HTML5, get_option( 'blog_charset' ) );"
+        },
+        {
+          "line": 1093,
+          "text": "\t\t\tif ( '' !== $slug && '' !== trim( $name ) ) {"
+        },
+        {
+          "line": 1094,
+          "text": "\t\t\t\t$links[ '/category/' . rawurlencode( $slug ) ] = 'Shop ' . $name;"
+        },
+        {
+          "line": 1095,
+          "text": "\t\t\t}"
+        },
+        {
+          "line": 1096,
+          "text": "\t\t}"
+        },
+        {
+          "line": 1097,
+          "text": ""
+        },
+        {
+          "line": 1098,
+          "text": "\t\tforeach ( array_slice( is_array( $product['brands'] ?? null ) ? $product['brands'] : [], 0, 3 ) as $brand ) {"
+        },
+        {
+          "line": 1099,
+          "text": "\t\t\tif ( ! is_array( $brand ) || ! is_string( $brand['slug'] ?? null ) || ! is_string( $brand['name'] ?? null ) ) {"
+        },
+        {
+          "line": 1100,
+          "text": "\t\t\t\tcontinue;"
+        },
+        {
+          "line": 1101,
+          "text": "\t\t\t}"
+        },
+        {
+          "line": 1102,
+          "text": "\t\t\t$slug = sanitize_title( $brand['slug'] );"
+        },
+        {
+          "line": 1103,
+          "text": "\t\t\t$name = html_entity_decode( $brand['name'], ENT_QUOTES | ENT_HTML5, get_option( 'blog_charset' ) );"
+        },
+        {
+          "line": 1104,
+          "text": "\t\t\tif ( '' !== $slug && '' !== trim( $name ) ) {"
+        },
+        {
+          "line": 1105,
+          "text": "\t\t\t\t$links[ '/products/brands/' . rawurlencode( $slug ) ] = 'Shop ' . $name . ' products';"
+        },
+        {
+          "line": 1106,
+          "text": "\t\t\t}"
+        },
+        {
+          "line": 1107,
+          "text": "\t\t}"
+        },
+        {
+          "line": 1108,
+          "text": ""
+        },
+        {
+          "line": 1109,
+          "text": "\t\t$html = '<nav aria-label=\"Related Drywall Toolbox pages\"><ul>';"
+        },
+        {
+          "line": 1110,
+          "text": "\t\tforeach ( $links as $path => $label ) {"
+        },
+        {
+          "line": 1111,
+          "text": "\t\t\t$html .= '<li><a href=\"' . esc_url( home_url( $path ) ) . '\">' . esc_html( $label ) . '</a></li>';"
+        },
+        {
+          "line": 1112,
+          "text": "\t\t}"
+        }
+      ]
+    },
+    {
+      "path": "wp/wp-content/mu-plugins/dtb-catalog-platform/Services/BrandNormalizer.php",
+      "production_sha256": "77e63ca8b03fe6bde283fe49cd8476fa1cf9e6458509f6264404ea762ea2e14b",
+      "local_sha256": "77E63CA8B03FE6BDE283FE49CD8476FA1CF9E6458509F6264404EA762EA2E14B",
+      "hash_match_case_insensitive": true,
+      "selected_production_lines": [
+        {
+          "line": 21,
+          "text": "\tconst BRAND_TO_SLUG = ["
+        },
+        {
+          "line": 22,
+          "text": "\t\t'TapeTech'               => 'tapetech',"
+        },
+        {
+          "line": 23,
+          "text": "\t\t'Columbia Tools'         => 'columbia-taping-tools',"
+        },
+        {
+          "line": 24,
+          "text": "\t\t'Asgard'                 => 'asgard',"
+        },
+        {
+          "line": 25,
+          "text": "\t\t'SurPro'                 => 'surpro',"
+        },
+        {
+          "line": 26,
+          "text": "\t\t'Graco'                  => 'graco',"
+        },
+        {
+          "line": 27,
+          "text": "\t\t'Platinum Drywall Tools' => 'platinum',"
+        },
+        {
+          "line": 28,
+          "text": "\t\t'Dura-Stilts'            => 'dura-stilts',"
+        },
+        {
+          "line": 29,
+          "text": "\t\t'LEVEL5'                 => 'level5',"
+        },
+        {
+          "line": 30,
+          "text": "\t\t'USG Sheetrock Tools'    => 'usg-sheetrock-tools',"
+        },
+        {
+          "line": 31,
+          "text": "\t];"
+        },
+        {
+          "line": 39,
+          "text": "\tconst BRAND_ALIASES = ["
+        },
+        {
+          "line": 40,
+          "text": "\t\t'Columbia'                => 'Columbia Tools',"
+        },
+        {
+          "line": 41,
+          "text": "\t\t'columbia'                => 'Columbia Tools',"
+        },
+        {
+          "line": 42,
+          "text": "\t\t'COLUMBIA'                => 'Columbia Tools',"
+        },
+        {
+          "line": 43,
+          "text": "\t\t'Columbia Taping Tools'   => 'Columbia Tools',"
+        },
+        {
+          "line": 44,
+          "text": "\t\t'columbia taping tools'   => 'Columbia Tools',"
+        },
+        {
+          "line": 45,
+          "text": "\t\t'COLUMBIA TAPING TOOLS'   => 'Columbia Tools',"
+        },
+        {
+          "line": 46,
+          "text": "\t\t'columbia-taping-tools'   => 'Columbia Tools',"
+        },
+        {
+          "line": 47,
+          "text": "\t\t'columbia-tools'          => 'Columbia Tools',"
+        },
+        {
+          "line": 48,
+          "text": "\t\t'TAPETECH'                => 'TapeTech',"
+        },
+        {
+          "line": 49,
+          "text": "\t\t'Tape Tech'               => 'TapeTech',"
+        },
+        {
+          "line": 50,
+          "text": "\t\t'LEVEL 5'                 => 'LEVEL5',"
+        },
+        {
+          "line": 51,
+          "text": "\t\t'level 5'                 => 'LEVEL5',"
+        },
+        {
+          "line": 52,
+          "text": "\t\t'Level 5'                 => 'LEVEL5',"
+        },
+        {
+          "line": 53,
+          "text": "\t\t'Level5'                  => 'LEVEL5',"
+        },
+        {
+          "line": 54,
+          "text": "\t\t'GRACO'                   => 'Graco',"
+        },
+        {
+          "line": 55,
+          "text": "\t\t'SURPRO'                  => 'SurPro',"
+        },
+        {
+          "line": 56,
+          "text": "\t\t'Sur-Pro'                 => 'SurPro',"
+        },
+        {
+          "line": 57,
+          "text": "\t\t'SUR PRO'                 => 'SurPro',"
+        },
+        {
+          "line": 58,
+          "text": "\t\t'DURA-STILTS'             => 'Dura-Stilts',"
+        },
+        {
+          "line": 59,
+          "text": "\t\t'Dura Stilts'             => 'Dura-Stilts',"
+        },
+        {
+          "line": 60,
+          "text": "\t\t'ASGARD'                  => 'Asgard',"
+        },
+        {
+          "line": 61,
+          "text": "\t\t'Platinum'                => 'Platinum Drywall Tools',"
+        },
+        {
+          "line": 62,
+          "text": "\t\t'PLATINUM'                => 'Platinum Drywall Tools',"
+        },
+        {
+          "line": 63,
+          "text": "\t\t'USG'                     => 'USG Sheetrock Tools',"
+        },
+        {
+          "line": 64,
+          "text": "\t\t'usg'                     => 'USG Sheetrock Tools',"
+        },
+        {
+          "line": 65,
+          "text": "\t\t'USG Sheetrock® Tools'    => 'USG Sheetrock Tools',"
+        },
+        {
+          "line": 66,
+          "text": "\t\t'usg sheetrock tools'     => 'USG Sheetrock Tools',"
+        },
+        {
+          "line": 67,
+          "text": "\t\t'usg-sheetrock-tools'     => 'USG Sheetrock Tools',"
+        },
+        {
+          "line": 68,
+          "text": "\t];"
+        },
+        {
+          "line": 69,
+          "text": ""
+        },
+        {
+          "line": 70,
+          "text": "\t/**"
+        },
+        {
+          "line": 71,
+          "text": "\t * Non-canonical slug aliases mapped to canonical slugs."
+        },
+        {
+          "line": 72,
+          "text": "\t *"
+        },
+        {
+          "line": 73,
+          "text": "\t * @var array<string, string>"
+        },
+        {
+          "line": 74,
+          "text": "\t */"
+        },
+        {
+          "line": 75,
+          "text": "\tconst SLUG_ALIASES = ["
+        },
+        {
+          "line": 76,
+          "text": "\t\t'columbia-tools' => 'columbia-taping-tools',"
+        },
+        {
+          "line": 77,
+          "text": "\t];"
+        },
+        {
+          "line": 133,
+          "text": "\t/**"
+        },
+        {
+          "line": 134,
+          "text": "\t * Normalize a URL brand slug (e.g. \"tapetech\") to the canonical label."
+        },
+        {
+          "line": 135,
+          "text": "\t *"
+        },
+        {
+          "line": 136,
+          "text": "\t * @param  string $slug"
+        },
+        {
+          "line": 137,
+          "text": "\t * @return string  Canonical label, or empty string if not found."
+        },
+        {
+          "line": 138,
+          "text": "\t */"
+        },
+        {
+          "line": 139,
+          "text": "\tpublic static function label_from_slug( string $slug ): string {"
+        },
+        {
+          "line": 140,
+          "text": "\t\t$slug = strtolower( trim( $slug ) );"
+        },
+        {
+          "line": 141,
+          "text": "\t\tif ( isset( self::SLUG_ALIASES[ $slug ] ) ) {"
+        },
+        {
+          "line": 142,
+          "text": "\t\t\t$slug = self::SLUG_ALIASES[ $slug ];"
+        },
+        {
+          "line": 143,
+          "text": "\t\t}"
+        },
+        {
+          "line": 144,
+          "text": "\t\tforeach ( self::BRAND_TO_SLUG as $label => $s ) {"
+        },
+        {
+          "line": 145,
+          "text": "\t\t\tif ( $s === $slug ) {"
+        },
+        {
+          "line": 146,
+          "text": "\t\t\t\treturn $label;"
+        },
+        {
+          "line": 147,
+          "text": "\t\t\t}"
+        },
+        {
+          "line": 148,
+          "text": "\t\t}"
+        },
+        {
+          "line": 149,
+          "text": "\t\treturn '';"
+        },
+        {
+          "line": 150,
+          "text": "\t}"
+        }
+      ]
+    }
+  ],
+  "interpretation": "BrandNormalizer bytes match current checkout; StorefrontRouteRenderer bytes differ. Live renderer contains brand alias normalization and emits raw relationship links from product brand term slugs, but this source read alone does not establish which runtime branch/class/taxonomy data caused the observed alias HTTP 404."
+}

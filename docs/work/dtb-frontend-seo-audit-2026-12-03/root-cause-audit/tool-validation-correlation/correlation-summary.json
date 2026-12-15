@@ -1,0 +1,32 @@
+{
+  "created_at_utc": "2026-12-14T17:50:29+00:00",
+  "site_host": "drywalltoolbox.com",
+  "sitemap_population": 777,
+  "rendered_source_population": 777,
+  "gsc_page_rows": 99,
+  "gsc_distinct_site_paths": 90,
+  "gsc_query": {
+    "start_date": "2026-09-14",
+    "end_date": "2026-12-13",
+    "captured_at_utc": "2026-12-14 17:15:34 UTC"
+  },
+  "sitemap_urls_with_page_performance_row": 61,
+  "sitemap_urls_without_page_performance_row": 716,
+  "without_page_row_percent": 92.15,
+  "without_page_row_by_route_type": {
+    "other": 47,
+    "product": 611,
+    "schematic": 58
+  },
+  "zero_rendered_inlink_urls_with_no_performance_row": 63,
+  "raw_unlinked_but_rendered_linked_urls_with_no_performance_row": 447,
+  "checks": {
+    "gsc_url_inspection": "not_tested; access not supplied",
+    "verified_googlebot_access_logs": "not_tested; actual hosting logs not supplied",
+    "indexing_status": "not_inferred_from_performance_rows"
+  },
+  "url_evidence_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\url-evidence.jsonl",
+  "rendered_evidence_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\rendered-link-discovery.jsonl",
+  "gsc_evidence_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\gsc-page-performance-2026-09-14_2026-12-13.json",
+  "url_correlation_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\tool-validation-correlation\\url-correlation.jsonl"
+}

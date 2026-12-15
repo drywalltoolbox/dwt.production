@@ -1,0 +1,96 @@
+{
+  "observed_at_utc": "2026-12-14T18:23:46+00:00",
+  "request_cache_headers": {
+    "Cache-Control": "no-cache, no-store",
+    "Pragma": "no-cache"
+  },
+  "results": [
+    {
+      "observed_at_utc": "2026-12-14T18:23:41+00:00",
+      "requested_url": "https://drywalltoolbox.com/products/brands/columbia-taping-tools",
+      "status": 404,
+      "final_url": "https://drywalltoolbox.com/products/brands/columbia-taping-tools",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 18:23:43 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Content-Length": "0",
+        "Cache-Control": "public, max-age=60"
+      },
+      "body_sha256": null,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "observed_at_utc": "2026-12-14T18:23:43+00:00",
+      "requested_url": "https://drywalltoolbox.com/products/brands/columbia-tools",
+      "status": 200,
+      "final_url": "https://drywalltoolbox.com/products/brands/columbia-tools",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 18:23:43 GMT",
+        "Content-Type": "text/html; charset=UTF-8"
+      },
+      "body_sha256": "76413ab311b7c1d5737e739b1f9d08714ccc00c37642cc957600f457cee41096",
+      "error": null
+    },
+    {
+      "observed_at_utc": "2026-12-14T18:23:43+00:00",
+      "requested_url": "https://drywalltoolbox.com/products/brands/platinum",
+      "status": 404,
+      "final_url": "https://drywalltoolbox.com/products/brands/platinum",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 18:23:44 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Content-Length": "0",
+        "Cache-Control": "public, max-age=60"
+      },
+      "body_sha256": null,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "observed_at_utc": "2026-12-14T18:23:44+00:00",
+      "requested_url": "https://drywalltoolbox.com/products/brands/platinum-drywall-tools",
+      "status": 200,
+      "final_url": "https://drywalltoolbox.com/products/brands/platinum-drywall-tools",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 18:23:45 GMT",
+        "Content-Type": "text/html; charset=UTF-8"
+      },
+      "body_sha256": "ce5a54b1419264dcfdf105530b678042d0245f65df5777deeedb57239058aaf1",
+      "error": null
+    },
+    {
+      "observed_at_utc": "2026-12-14T18:23:45+00:00",
+      "requested_url": "https://drywalltoolbox.com/products/brands/columbia-taping-tools?dtb_diag=202612141825",
+      "status": 404,
+      "final_url": "https://drywalltoolbox.com/products/brands/columbia-taping-tools?dtb_diag=202612141825",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 18:23:45 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Content-Length": "0",
+        "Cache-Control": "public, max-age=60"
+      },
+      "body_sha256": null,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "observed_at_utc": "2026-12-14T18:23:45+00:00",
+      "requested_url": "https://drywalltoolbox.com/products/brands/platinum?dtb_diag=202612141825",
+      "status": 404,
+      "final_url": "https://drywalltoolbox.com/products/brands/platinum?dtb_diag=202612141825",
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 14 Dec 2026 18:23:46 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Content-Length": "0",
+        "Cache-Control": "public, max-age=60"
+      },
+      "body_sha256": null,
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "production_changes": false
+}

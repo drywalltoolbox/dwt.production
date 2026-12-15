@@ -1,0 +1,18 @@
+{
+  "validated_at_utc": "2026-12-14T18:12:16Z",
+  "validation_type": "temporary_synthetic_fixtures_only",
+  "production_evidence": false,
+  "assertions": {
+    "multiple_url_inspection_observations_preserved_for_one_route": true,
+    "googlebot_ua_and_published_common_crawler_ip_match_required": true,
+    "out_of_range_spoofed_googlebot_ua_excluded": true,
+    "sensitive_query_values_redacted_in_joined_log_evidence": true,
+    "cache_status_preserved_for_normalized_access_log_rows": true,
+    "duplicate_same_source_anchor_edges_deduplicated": true,
+    "sitemap_routes_unmatched_to_active_react_patterns": 0
+  },
+  "google_range_source": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+  "google_range_creation_time": "2026-12-14T15:55:57.000000",
+  "production_url_inspection_status": "not_tested_due_to_search_console_permission_denial",
+  "production_access_log_status": "not_tested_due_to_no_log_export"
+}

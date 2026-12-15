@@ -1,0 +1,24 @@
+{
+  "captured_at_utc": "2026-12-14T18:32:41Z",
+  "gsc_service_account_property_list": {
+    "tool": "mcp__wordpress__wp_gsc_list_sites",
+    "result": {
+      "sites": [],
+      "count": 0
+    }
+  },
+  "url_inspection": {
+    "tool": "mcp__wordpress__wp_gsc_inspect_url",
+    "inspection_url": "https://drywalltoolbox.com/products/brands/columbia-tools",
+    "site_url": "sc-domain:drywalltoolbox.com",
+    "result": "refused",
+    "error": "You do not own this site, or the inspected URL is not part of this property.",
+    "administrator_guidance": "Grant access in Easy MCP AI → Tools → Connections → Test connection."
+  },
+  "hosting_log_feature_lookup": {
+    "tool": "mcp__wordpress__wp_list_disabled_tools",
+    "query": "SiteGround origin access logs Apache nginx access log export",
+    "disabled_matches": 0,
+    "interpretation": "No matching feature was listed as switched off. This tool checks the site's switched-off features only and does not establish whether logs can be exported from SiteGround outside this connection."
+  }
+}

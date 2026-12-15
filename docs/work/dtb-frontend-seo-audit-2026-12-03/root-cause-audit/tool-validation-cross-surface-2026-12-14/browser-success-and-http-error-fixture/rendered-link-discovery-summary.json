@@ -1,0 +1,16 @@
+{
+  "started_at_utc": "2026-12-14T19:02:31+00:00",
+  "completed_at_utc": "2026-12-14T19:02:32+00:00",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "requested_url_count": 1,
+  "rendered_ready_count": 1,
+  "not_ready_count": 0,
+  "http_status_counts": {
+    "200": 1
+  },
+  "page_error_count": 0,
+  "console_error_count": 1,
+  "failed_request_count": 0,
+  "scope": "opt-in, bounded Chromium rendering of sitemap-discovered public routes; a local browser result does not establish Google rendering",
+  "evidence_file": "docs\\work\\dtb-frontend-seo-audit-2026-12-03\\root-cause-audit\\tool-validation-cross-surface-2026-12-14\\browser-success-and-http-error-fixture\\rendered-link-discovery.jsonl"
+}

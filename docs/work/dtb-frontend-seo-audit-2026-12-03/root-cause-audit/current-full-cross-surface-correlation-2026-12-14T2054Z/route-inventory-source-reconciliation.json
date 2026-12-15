@@ -1,0 +1,364 @@
+{
+  "created_at_utc": "2026-12-14T20:57:59+00:00",
+  "scope": "Current repository route-source snapshot reconciled against captured sitemap and rendered-anchor evidence; rendered source coverage is explicit, and this does not enumerate external links or prove every historical/public URL.",
+  "sources": {
+    "frontend\\src\\App.jsx": "95433402360de73b9b6aca0493e66978a2bd35dbba7b81747aa6d9b52929126c",
+    "frontend\\public\\storefront-public-routes.json": "3ef3375579b60d403ebe4f2b4d415c7ab870929d64945fc7df4c281b0528c0d8",
+    "drywalltoolbox\\wp\\wp-content\\mu-plugins\\dtb-platform\\Seo\\SitemapUrlRepository.php": "c56f71aa17054bae3dac6f5bc63b232767936640f309860f7a0a65c9b606fe4b",
+    "drywalltoolbox\\wp\\wp-content\\mu-plugins\\dtb-platform\\Seo\\SitemapService.php": "469bd25a1074003f9ed672cc9e32d630bf0d1d20b6e03196f0dcfce917f995e3"
+  },
+  "react_router": {
+    "path_patterns": [
+      "/",
+      "/products",
+      "/products/brands",
+      "/products/brands/:brandSlug",
+      "/products/brands/:brandSlug/categories/:categorySlug",
+      "/products/:slug",
+      "/parts",
+      "/parts/brands/:brandSlug",
+      "/parts/brands/:brandSlug/categories/:categorySlug",
+      "/parts/schematics/:brandId/:toolSlug/:variantSku?",
+      "/category/:categoryPathSlug",
+      "/schematics/*",
+      "/catalogues",
+      "/catalogues/:slug",
+      "/repairs",
+      "/repairs/start",
+      "/repairs/packages",
+      "/repairs/track",
+      "/repairs/status/:id",
+      "/help/*",
+      "/calculators",
+      "/shipping-policy",
+      "/returns",
+      "/returns/status/:id",
+      "/return-policy",
+      "/policies",
+      "/terms-of-service",
+      "/privacy-policy",
+      "/preview/technical-specifications",
+      "/cart",
+      "/checkout",
+      "/checkout/complete",
+      "/checkout/payment-failed",
+      "/checkout/payment-cancelled",
+      "/checkout/order-received/:id",
+      "/order/:id",
+      "/order-tracking/:id",
+      "/contact",
+      "/support/status/:id",
+      "/settings/woocommerce",
+      "/login",
+      "/register",
+      "/forgot-password",
+      "/reset-password",
+      "/dashboard",
+      "/dashboard/repairs/:id",
+      "/error/:code"
+    ],
+    "pattern_count": 47,
+    "sitemap_unique_paths_matched": 777,
+    "sitemap_unique_paths_unmatched_count": 0,
+    "unmatched_urls": [],
+    "sitemap_paths_per_matched_pattern": {
+      "/": 1,
+      "/products": 1,
+      "/products/brands": 1,
+      "/parts": 1,
+      "/repairs": 1,
+      "/repairs/packages": 1,
+      "/help/*": 4,
+      "/calculators": 1,
+      "/shipping-policy": 1,
+      "/return-policy": 1,
+      "/policies": 1,
+      "/terms-of-service": 1,
+      "/privacy-policy": 1,
+      "/contact": 1,
+      "/products/:slug": 665,
+      "/category/:categoryPathSlug": 30,
+      "/parts/schematics/:brandId/:toolSlug/:variantSku?": 58,
+      "/products/brands/:brandSlug": 7
+    }
+  },
+  "server_rendered_route_manifest": {
+    "version": 1,
+    "path_count": 20,
+    "paths": [
+      "/",
+      "/calculators",
+      "/catalogues",
+      "/contact",
+      "/help",
+      "/help/guides",
+      "/help/guides/automatic-taper-setup",
+      "/help/guides/find-a-replacement-part",
+      "/parts",
+      "/policies",
+      "/privacy-policy",
+      "/products",
+      "/products/brands",
+      "/repairs",
+      "/repairs/packages",
+      "/repairs/start",
+      "/return-policy",
+      "/returns",
+      "/shipping-policy",
+      "/terms-of-service"
+    ]
+  },
+  "wordpress_sitemap_source": {
+    "static_route_paths": [
+      "/",
+      "/products",
+      "/products/brands",
+      "/parts",
+      "/catalogues",
+      "/repairs",
+      "/repairs/packages",
+      "/help",
+      "/help/guides",
+      "/help/guides/automatic-taper-setup",
+      "/help/guides/find-a-replacement-part",
+      "/calculators",
+      "/shipping-policy",
+      "/return-policy",
+      "/policies",
+      "/terms-of-service",
+      "/privacy-policy",
+      "/contact"
+    ],
+    "dynamic_families": [
+      {
+        "pattern": "/products/{product-slug}",
+        "owner": "published WooCommerce product query",
+        "source": "SitemapUrlRepository::product_urls"
+      },
+      {
+        "pattern": "/category/{term-slug}",
+        "owner": "published product_cat taxonomy terms",
+        "source": "SitemapUrlRepository::taxonomy_urls"
+      },
+      {
+        "pattern": "/products/brands/{brand-slug}",
+        "owner": "published brand taxonomy terms",
+        "source": "SitemapUrlRepository::taxonomy_urls"
+      },
+      {
+        "pattern": "/help/guides/{guide-slug}",
+        "owner": "published, eligible dtb_guide records",
+        "source": "SitemapUrlRepository::guide_urls"
+      },
+      {
+        "pattern": "/parts/schematics/{brand}/{tool}",
+        "owner": "public schematic projection, gated by detail-route capability",
+        "source": "SitemapUrlRepository::public_schematic_urls"
+      }
+    ],
+    "parts_brand_sitemap_pages": 0,
+    "parts_brand_policy_source": "SitemapUrlRepository::parts_brand_pages explicitly returns 0; these rendered routes remain outside the sitemap."
+  },
+  "observed_sitemap": {
+    "url_count": 777,
+    "route_type_counts": {
+      "other": 15,
+      "brands_hub": 1,
+      "parts": 1,
+      "product": 665,
+      "category": 30,
+      "schematic": 58,
+      "brand": 7
+    }
+  },
+  "internal_link_inventory": {
+    "rendered_source_population": {
+      "sitemap_sources_observed": 777,
+      "sitemap_source_total": 777,
+      "coverage_percent": 100.0,
+      "complete": true,
+      "status": "complete"
+    },
+    "settled_source_pages": 777,
+    "unique_rendered_internal_anchor_edges": 20792,
+    "unique_rendered_source_to_route_edges": 19796,
+    "unique_raw_internal_anchor_edges": 4062,
+    "unique_raw_source_to_route_edges": 4062,
+    "unique_rendered_internal_path_destinations": 735,
+    "rendered_sitemap_routes_with_incoming_anchor": 714,
+    "rendered_sitemap_routes_with_incoming_anchor_observed": 714,
+    "rendered_sitemap_routes_without_incoming_anchor": 63,
+    "unique_rendered_internal_destinations_outside_sitemap": 21,
+    "out_of_sitemap_destinations": [
+      {
+        "path": "/dashboard",
+        "incoming_rendered_anchor_count": 719,
+        "raw_html_incoming_anchor_count": 0,
+        "react_route_patterns": [
+          "/dashboard"
+        ]
+      },
+      {
+        "path": "/login",
+        "incoming_rendered_anchor_count": 719,
+        "raw_html_incoming_anchor_count": 0,
+        "react_route_patterns": [
+          "/login"
+        ]
+      },
+      {
+        "path": "/parts/brands/columbia-taping-tools",
+        "incoming_rendered_anchor_count": 1,
+        "raw_html_incoming_anchor_count": 1,
+        "react_route_patterns": [
+          "/parts/brands/:brandSlug"
+        ]
+      },
+      {
+        "path": "/parts/brands/dura-stilts",
+        "incoming_rendered_anchor_count": 1,
+        "raw_html_incoming_anchor_count": 0,
+        "react_route_patterns": [
+          "/parts/brands/:brandSlug"
+        ]
+      },
+      {
+        "path": "/parts/brands/level5",
+        "incoming_rendered_anchor_count": 1,
+        "raw_html_incoming_anchor_count": 0,
+        "react_route_patterns": [
+          "/parts/brands/:brandSlug"
+        ]
+      },
+      {
+        "path": "/parts/brands/platinum",
+        "incoming_rendered_anchor_count": 1,
+        "raw_html_incoming_anchor_count": 1,
+        "react_route_patterns": [
+          "/parts/brands/:brandSlug"
+        ]
+      },
+      {
+        "path": "/parts/brands/surpro",
+        "incoming_rendered_anchor_count": 1,
+        "raw_html_incoming_anchor_count": 0,
+        "react_route_patterns": [
+          "/parts/brands/:brandSlug"
+        ]
+      },
+      {
+        "path": "/parts/brands/tapetech",
+        "incoming_rendered_anchor_count": 1,
+        "raw_html_incoming_anchor_count": 1,
+        "react_route_patterns": [
+          "/parts/brands/:brandSlug"
+        ]
+      },
+      {
+        "path": "/parts/brands/usg-sheetrock-tools",
+        "incoming_rendered_anchor_count": 1,
+        "raw_html_incoming_anchor_count": 1,
+        "react_route_patterns": [
+          "/parts/brands/:brandSlug"
+        ]
+      },
+      {
+        "path": "/products/brands/columbia-taping-tools",
+        "incoming_rendered_anchor_count": 352,
+        "raw_html_incoming_anchor_count": 0,
+        "react_route_patterns": [
+          "/products/brands/:brandSlug"
+        ]
+      },
+      {
+        "path": "/products/brands/columbia-taping-tools/categories/all-products",
+        "incoming_rendered_anchor_count": 1,
+        "raw_html_incoming_anchor_count": 0,
+        "react_route_patterns": [
+          "/products/brands/:brandSlug/categories/:categorySlug"
+        ]
+      },
+      {
+        "path": "/products/brands/dura-stilts/categories/all-products",
+        "incoming_rendered_anchor_count": 1,
+        "raw_html_incoming_anchor_count": 1,
+        "react_route_patterns": [
+          "/products/brands/:brandSlug/categories/:categorySlug"
+        ]
+      },
+      {
+        "path": "/products/brands/level5/categories/all-products",
+        "incoming_rendered_anchor_count": 1,
+        "raw_html_incoming_anchor_count": 1,
+        "react_route_patterns": [
+          "/products/brands/:brandSlug/categories/:categorySlug"
+        ]
+      },
+      {
+        "path": "/products/brands/platinum",
+        "incoming_rendered_anchor_count": 41,
+        "raw_html_incoming_anchor_count": 0,
+        "react_route_patterns": [
+          "/products/brands/:brandSlug"
+        ]
+      },
+      {
+        "path": "/products/brands/platinum/categories/all-products",
+        "incoming_rendered_anchor_count": 1,
+        "raw_html_incoming_anchor_count": 0,
+        "react_route_patterns": [
+          "/products/brands/:brandSlug/categories/:categorySlug"
+        ]
+      },
+      {
+        "path": "/products/brands/surpro/categories/all-products",
+        "incoming_rendered_anchor_count": 1,
+        "raw_html_incoming_anchor_count": 1,
+        "react_route_patterns": [
+          "/products/brands/:brandSlug/categories/:categorySlug"
+        ]
+      },
+      {
+        "path": "/products/brands/tapetech/categories/all-products",
+        "incoming_rendered_anchor_count": 1,
+        "raw_html_incoming_anchor_count": 1,
+        "react_route_patterns": [
+          "/products/brands/:brandSlug/categories/:categorySlug"
+        ]
+      },
+      {
+        "path": "/products/brands/usg-sheetrock-tools/categories/all-products",
+        "incoming_rendered_anchor_count": 1,
+        "raw_html_incoming_anchor_count": 1,
+        "react_route_patterns": [
+          "/products/brands/:brandSlug/categories/:categorySlug"
+        ]
+      },
+      {
+        "path": "/repairs/start",
+        "incoming_rendered_anchor_count": 3,
+        "raw_html_incoming_anchor_count": 5,
+        "react_route_patterns": [
+          "/repairs/start"
+        ]
+      },
+      {
+        "path": "/repairs/track",
+        "incoming_rendered_anchor_count": 2,
+        "raw_html_incoming_anchor_count": 0,
+        "react_route_patterns": [
+          "/repairs/track"
+        ]
+      },
+      {
+        "path": "/returns",
+        "incoming_rendered_anchor_count": 5,
+        "raw_html_incoming_anchor_count": 2,
+        "react_route_patterns": [
+          "/returns"
+        ]
+      }
+    ]
+  },
+  "interpretation": "Anchor edge counts deduplicate identical hrefs per source page; route edge counts also collapse query variants to a path. A path's presence in React Router or the public route manifest is not an indexing decision. Sitemap eligibility comes from the active WordPress sitemap projection; noindex/session policy is a separate route-level check. Missing rendered source pages are not treated as pages with zero links."
+}

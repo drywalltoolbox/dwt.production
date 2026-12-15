@@ -1,0 +1,22 @@
+{
+  "actual_production_header_probe": {
+    "capture_window_utc": [
+      "2026-12-14T20:15:16+00:00",
+      "2026-12-14T20:15:21+00:00"
+    ],
+    "route_count": 7,
+    "changed_routes": 0,
+    "body_hash_differences": 0,
+    "all_robots_allowed": true,
+    "real_googlebot_verified": false
+  },
+  "synthetic_variance_fixture": {
+    "route_family_balancing": 4,
+    "routes_selected": 4,
+    "changed_routes_detected": 1,
+    "status_difference_detected": true,
+    "spoofed_ua_not_verified": true
+  },
+  "robots_fetch_failure_integration_fixture_passed": true,
+  "passed": true
+}

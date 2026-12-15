@@ -1,0 +1,21 @@
+{
+  "validated_at_utc": "2026-12-14T20:20:48Z",
+  "status": "validated_local_fixtures",
+  "fixtures": {
+    "http_200_error_page": {
+      "outcome": "possible_soft_404",
+      "http_status": 200,
+      "classification_basis": "error terms in title/H1/raw text"
+    },
+    "http_404": {
+      "outcome": "not_found_http_status",
+      "http_status": 404
+    }
+  },
+  "limits": [
+    "keyword heuristic; not Google's Search Console soft-404 verdict",
+    "one nonce-like route; affected percentage scoped to the probe only",
+    "actual Googlebot source identity and URL Inspection not tested"
+  ],
+  "production_capture": "../current-not-found-probe-2026-12-14/not-found-route-probe.json"
+}

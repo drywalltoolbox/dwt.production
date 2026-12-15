@@ -1,0 +1,903 @@
+{
+  "captured_at_utc": "2026-12-14 20:23:24 UTC",
+  "property": "sc-domain:drywalltoolbox.com",
+  "start_date": "2026-09-15",
+  "end_date": "2026-12-13",
+  "dimensions": [
+    "page"
+  ],
+  "count": 99,
+  "rows": [
+    {
+      "clicks": 1,
+      "ctr": 0.009259259259259259,
+      "impressions": 108,
+      "keys": [
+        "https://drywalltoolbox.com/"
+      ],
+      "position": 8.444444444444445
+    },
+    {
+      "clicks": 1,
+      "ctr": 0.0625,
+      "impressions": 16,
+      "keys": [
+        "https://drywalltoolbox.com/category/drywall-stilts"
+      ],
+      "position": 33.375
+    },
+    {
+      "clicks": 1,
+      "ctr": 1,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/columbia-hot-mud-pump/?attribute_model=Tall+Boy"
+      ],
+      "position": 4
+    },
+    {
+      "clicks": 1,
+      "ctr": 1,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/1-8-ss-e-clip/"
+      ],
+      "position": 6
+    },
+    {
+      "clicks": 1,
+      "ctr": 1,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/4-40-x-3-4-hex-bolt/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 1,
+      "ctr": 0.25,
+      "impressions": 4,
+      "keys": [
+        "https://drywalltoolbox.com/products/tapetech-basic-box-set/"
+      ],
+      "position": 1.25
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 12,
+      "keys": [
+        "https://drywalltoolbox.com/help"
+      ],
+      "position": 4.916666666666666
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 4,
+      "keys": [
+        "https://drywalltoolbox.com/parts"
+      ],
+      "position": 1.5
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/48-in-usg-sheetrock-tools-heavy-duty-t-square/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 2,
+      "keys": [
+        "https://drywalltoolbox.com/product/54-in-usg-sheetrock-tools-heavy-duty-t-square/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 11,
+      "keys": [
+        "https://drywalltoolbox.com/product/columbia-automatic-taper/?attribute_model=Sawed+Off+39%22"
+      ],
+      "position": 2.6363636363636367
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/columbia-compound-tube/?attribute_size=42%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/columbia-direct-flusher/?attribute_size=2.5%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/columbia-gooseneck/?attribute_model=Standard"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 2,
+      "keys": [
+        "https://drywalltoolbox.com/product/columbia-powerfill-3-5-pro-series-cordless-loading-pump/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/dura-iii-adjustable/?attribute_height-range=24%E2%80%9D-40%E2%80%9D"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/level5-compound-tube/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 3,
+      "keys": [
+        "https://drywalltoolbox.com/product/level5-corner-applicator/?attribute_size=7%E2%80%9D"
+      ],
+      "position": 4.333333333333334
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/level5-corner-finisher/?attribute_size=3%E2%80%9D"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/level5-minishot/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/platinum-compound-tube/?attribute_size=36%22"
+      ],
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/platinum-flat-box-handle/?attribute_size=34%22"
+      ],
+      "position": 7
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 2,
+      "keys": [
+        "https://drywalltoolbox.com/product/platinum-flat-box-handle/?attribute_size=54%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 3,
+      "keys": [
+        "https://drywalltoolbox.com/product/platinum-flat-finishing-box/?attribute_size=10%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/platinum-outside-90-degree-corner-bead-roller/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/predator-loading-pump/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/surpro-s1-magnesium-drywall-stilts/?attribute_height-range=20%22-30%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/surpro-s2-aluminum-drywall-stilts/?attribute_height-range=16%22-24%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 2,
+      "keys": [
+        "https://drywalltoolbox.com/product/surpro-s2-magnesium-drywall-stilts/?attribute_height-range=26%22-40%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/surpro-s2x-magnesium-drywall-stilts/?attribute_height-range=21%22-31%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/tapetech-compound-tube/?attribute_size=36%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/tapetech-compound-tube/?attribute_size=42%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/tapetech-easyclean-automatic-taper/?attribute_pa_model=standard"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/tapetech-easyclean-pump/?attribute_model=Standard"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 2,
+      "keys": [
+        "https://drywalltoolbox.com/product/tapetech-maxxbox-high-capacity-finishing-box/?attribute_size=12%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 2,
+      "keys": [
+        "https://drywalltoolbox.com/product/tapetech-maxxbox-high-capacity-finishing-box/?attribute_size=7%22"
+      ],
+      "position": 2.5
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 2,
+      "keys": [
+        "https://drywalltoolbox.com/product/tapetech-mudrunner-compound-applicator/?attribute_model=Standard"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/product/tapetech-support-handle/?attribute_model=Extension"
+      ],
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 4,
+      "keys": [
+        "https://drywalltoolbox.com/products"
+      ],
+      "position": 1.5
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/10-24-x-1-hex-bolt/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 2,
+      "keys": [
+        "https://drywalltoolbox.com/products/54-in-usg-sheetrock-tools-heavy-duty-t-square/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/adjuster-spring/?attribute_size=8%22"
+      ],
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 4,
+      "keys": [
+        "https://drywalltoolbox.com/products/brands"
+      ],
+      "position": 1.5
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/columbia-180-grip-flat-box-handle/?attribute_handle-length=3'"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/columbia-automatic-fat-boy-box/?attribute_size=10%22"
+      ],
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 3,
+      "keys": [
+        "https://drywalltoolbox.com/products/columbia-automatic-taper/?attribute_model=Standard+53%22"
+      ],
+      "position": 2.666666666666667
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/columbia-cam-lock-tube/?attribute_size=32%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/columbia-combo-flusher/?attribute_size=2.5%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/columbia-combo-flusher/?attribute_size=3%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 5,
+      "keys": [
+        "https://drywalltoolbox.com/products/columbia-compound-tube/?attribute_size=32%22"
+      ],
+      "position": 2.2
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/columbia-flat-finisher-box/?attribute_size=5.5%22"
+      ],
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/columbia-nail-spotter/?attribute_size=3%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/columbia-one-handle/?attribute_model=Stubby"
+      ],
+      "position": 11
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 2,
+      "keys": [
+        "https://drywalltoolbox.com/products/columbia-powerfill-3-5-pro-series-cordless-loading-pump/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/columbia-standard-flusher/?attribute_size=3.5%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/engraved-cover-plate-cap/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 2,
+      "keys": [
+        "https://drywalltoolbox.com/products/gooseneck-cleaning-brush/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/gooser-assembly/"
+      ],
+      "position": 9
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/hex-head-cup-bolt-1-4-20x3-4/"
+      ],
+      "position": 6
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/hinged-nailspotter-blade/?attribute_size=2%22"
+      ],
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/keeper-axle-black/"
+      ],
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 7,
+      "keys": [
+        "https://drywalltoolbox.com/products/level5-compound-tube/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/level5-corner-roller/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/level5-drywall-banjo/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 10,
+      "keys": [
+        "https://drywalltoolbox.com/products/level5-entry-to-automatic-finishing-set/?attribute_configuration=Tools+Only"
+      ],
+      "position": 1.1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/level5-flat-box-handle-fixed-length/?attribute_length=34%E2%80%9D"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/level5-outside-corner-tool/"
+      ],
+      "position": 3
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 5,
+      "keys": [
+        "https://drywalltoolbox.com/products/mud-pump-seal-u-cup"
+      ],
+      "position": 4
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/o-ring-gasket-large/"
+      ],
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/platinum-8-corner-applicator/"
+      ],
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/platinum-angle-head-corner-finisher-with-wheels/?attribute_size=3%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/platinum-angle-head-corner-finisher-with-wheels/?attribute_size=3.5%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 4,
+      "keys": [
+        "https://drywalltoolbox.com/products/platinum-compound-tube/?attribute_size=24%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/platinum-drywall-pump-w-filler/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/platinum-drywall-starter-finishing-set/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 3,
+      "keys": [
+        "https://drywalltoolbox.com/products/platinum-flat-box-handle/?attribute_size=42%22"
+      ],
+      "position": 1.6666666666666665
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 4,
+      "keys": [
+        "https://drywalltoolbox.com/products/platinum-flat-finishing-box/?attribute_size=10%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/predator-loading-pump/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/surpro-s2-aluminum-drywall-stilts/?attribute_height-range=16%22-24%22"
+      ],
+      "position": 5
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/surpro-s2-aluminum-drywall-stilts/?attribute_height-range=26%22-40%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/surpro-s2-magnesium-drywall-stilts/?attribute_height-range=16%22-24%22"
+      ],
+      "position": 3
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/surpro-s2-magnesium-drywall-stilts/?attribute_height-range=20%22-30%22"
+      ],
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/surpro-s2x-aluminum-drywall-stilts/?attribute_height-range=38%22-52%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 2,
+      "keys": [
+        "https://drywalltoolbox.com/products/surpro-s2x-magnesium-drywall-stilts/?attribute_height-range=21%22-31%22"
+      ],
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 2,
+      "keys": [
+        "https://drywalltoolbox.com/products/surpro-s2x-magnesium-drywall-stilts/?attribute_height-range=26%22-40%22"
+      ],
+      "position": 4
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/tapetech-cove-applicator-head/?attribute_size=55+mm"
+      ],
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/tapetech-direct-corner-flusher/?attribute_size=3%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/tapetech-easyclean-automatic-taper/?attribute_pa_model=carbon-fiber"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/tapetech-easyclean-automatic-taper/?attribute_pa_model=standard"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/tapetech-easyclean-finishing-box/?attribute_size=7%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/tapetech-gooseneck/?attribute_model=Extra+Long"
+      ],
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/tapetech-maxxbox-high-capacity-finishing-box/?attribute_size=7%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/tapetech-mudrunner-compound-applicator/?attribute_model=Standard"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/tapetech-mudrunner-corner-finishing-set/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/tapetech-nail-spotter/?attribute_size=2%22"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/tapetech-pro-performance-set/"
+      ],
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 1,
+      "keys": [
+        "https://drywalltoolbox.com/products/tapetech-wizard-compact-finishing-box-handle/?attribute_model=Power+Assist"
+      ],
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 4,
+      "keys": [
+        "https://drywalltoolbox.com/repairs"
+      ],
+      "position": 1.5
+    },
+    {
+      "clicks": 0,
+      "ctr": 0,
+      "impressions": 2,
+      "keys": [
+        "https://drywalltoolbox.com/schematics"
+      ],
+      "position": 1
+    }
+  ]
+}
