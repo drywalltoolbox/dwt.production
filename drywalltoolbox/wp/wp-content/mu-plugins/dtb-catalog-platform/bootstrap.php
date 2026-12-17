@@ -27,9 +27,10 @@ if (
 		preg_match( '~^/(?:staging/)?products/?$~D', $_dtb_request_path )
 		|| preg_match( '~^/(?:staging/)?parts(?:/|$)~D', $_dtb_request_path )
 		|| preg_match( '~^/(?:staging/)?category/[^/]+/?$~D', $_dtb_request_path )
-		|| preg_match( '~^/(?:staging/)?products/brands/[^/]+/?$~D', $_dtb_request_path )
+		|| preg_match( '~^/(?:staging/)?products/brands/[^/]+(?:/categories/[^/]+)?/?$~D', $_dtb_request_path )
 		|| preg_match( '~^/(?:staging/)?sitemap\.xml$~D', $_dtb_request_path )
 		|| preg_match( '~^/(?:staging/)?sitemaps/brands-[0-9]+\.xml$~D', $_dtb_request_path )
+		|| preg_match( '~^/(?:staging/)?sitemaps/product-brand-categories-[0-9]+\.xml$~D', $_dtb_request_path )
 		|| preg_match( '~^/(?:staging/)?sitemaps/parts-brands-[0-9]+\.xml$~D', $_dtb_request_path )
 		|| preg_match( '~^/(?:staging/)?sitemaps/product-variants-[0-9]+\.xml$~D', $_dtb_request_path )
 	) {

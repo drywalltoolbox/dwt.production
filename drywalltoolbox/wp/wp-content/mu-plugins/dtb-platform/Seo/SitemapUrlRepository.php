@@ -377,6 +377,122 @@ final class DTB_SitemapUrlRepository {
 		return $urls;
 	}
 
+	public static function product_brand_category_pages(): int {
+		$urls = self::public_product_brand_category_urls();
+		return empty( $urls ) ? 0 : (int) ceil( count( $urls ) / self::PAGE_SIZE );
+	}
+
+	/** @return array<int,array{loc:string}> */
+	public static function product_brand_category_urls( int $page ): array {
+		$urls = self::public_product_brand_category_urls();
+		return array_slice( $urls, ( max( 1, $page ) - 1 ) * self::PAGE_SIZE, self::PAGE_SIZE );
+	}
+
+	/** Return only brand/category combinations that contain a visible published product. */
+	private static function public_product_brand_category_urls(): array {
+		$brand_taxonomy = self::brand_taxonomy();
+		if ( '' === $brand_taxonomy || ! taxonomy_exists( $brand_taxonomy ) || ! taxonomy_exists( 'product_cat' ) ) {
+			return [];
+		}
+		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
+		$cache_key  = 'dtb_product_brand_category_urls_' . md5( $generation . '|brand-category-routes-v1' );
+		$cached     = get_transient( $cache_key );
+		if ( is_array( $cached ) ) {
+			return $cached;
+		}
+
+		$registry_path = dirname( __DIR__, 2 ) . '/dtb-catalog-platform/Resources/catalog-taxonomy.json';
+		$registry_raw  = is_readable( $registry_path ) ? file_get_contents( $registry_path ) : false;
+		$registry      = is_string( $registry_raw ) ? json_decode( $registry_raw, true ) : null;
+		if ( ! is_array( $registry ) || ! is_array( $registry['root_taxa'] ?? null ) || ! is_array( $registry['taxa'] ?? null ) ) {
+			return [];
+		}
+
+		$root_keys = array_fill_keys( array_map( 'sanitize_key', $registry['root_taxa'] ), true );
+		$groups    = array_values( array_filter(
+			$registry['taxa'],
+			static fn( $taxon ): bool => is_array( $taxon )
+				&& isset( $root_keys[ sanitize_key( (string) ( $taxon['key'] ?? '' ) ) ] )
+				&& empty( $taxon['parent_key'] )
+				&& 'replacement_parts' !== sanitize_key( (string) ( $taxon['key'] ?? '' ) )
+		) );
+		usort( $groups, static fn( array $left, array $right ): int => (int) ( $left['sort'] ?? PHP_INT_MAX ) <=> (int) ( $right['sort'] ?? PHP_INT_MAX ) );
+		if ( empty( $groups ) ) {
+			return [];
+		}
+
+		$urls  = [];
+		$offset = 0;
+		$hidden = get_term_by( 'slug', 'exclude-from-catalog', 'product_visibility' );
+		do {
+			$brands = get_terms( [
+				'taxonomy'   => $brand_taxonomy,
+				'hide_empty' => true,
+				'number'     => self::PAGE_SIZE,
+				'offset'     => $offset,
+				'orderby'    => 'term_id',
+				'order'      => 'ASC',
+			] );
+			if ( is_wp_error( $brands ) || empty( $brands ) ) {
+				break;
+			}
+
+			foreach ( $brands as $brand ) {
+				if ( ! $brand instanceof WP_Term || '' === $brand->slug ) {
+					continue;
+				}
+				foreach ( $groups as $group ) {
+					$category_slug = sanitize_title( (string) ( $group['slug'] ?? '' ) );
+					$category      = '' !== $category_slug ? get_term_by( 'slug', $category_slug, 'product_cat' ) : false;
+					if ( ! $category instanceof WP_Term ) {
+						continue;
+					}
+					$tax_query = [
+						'relation' => 'AND',
+						[
+							'taxonomy'         => $brand_taxonomy,
+							'field'            => 'term_id',
+							'terms'            => [ (int) $brand->term_id ],
+							'include_children' => false,
+						],
+						[
+							'taxonomy'         => 'product_cat',
+							'field'            => 'term_id',
+							'terms'            => [ (int) $category->term_id ],
+							'include_children' => true,
+						],
+					];
+					if ( $hidden instanceof WP_Term ) {
+						$tax_query[] = [
+							'taxonomy' => 'product_visibility',
+							'field'    => 'term_id',
+							'terms'    => [ (int) $hidden->term_id ],
+							'operator' => 'NOT IN',
+						];
+					}
+					$matches = get_posts( [
+						'post_type'              => 'product',
+						'post_status'            => 'publish',
+						'posts_per_page'         => 1,
+						'fields'                 => 'ids',
+						'no_found_rows'          => true,
+						'ignore_sticky_posts'    => true,
+						'update_post_meta_cache' => false,
+						'update_post_term_cache' => false,
+						'tax_query'              => $tax_query,
+					] );
+					if ( is_array( $matches ) && ! empty( $matches ) ) {
+						$urls[] = [ 'loc' => home_url( '/products/brands/' . rawurlencode( $brand->slug ) . '/categories/' . rawurlencode( $category->slug ) ) ];
+					}
+				}
+			}
+			$offset += self::PAGE_SIZE;
+		} while ( count( $brands ) === self::PAGE_SIZE );
+
+		set_transient( $cache_key, $urls, HOUR_IN_SECONDS );
+		return $urls;
+	}
+
 	public static function schematic_pages(): int {
 		$urls = self::public_schematic_urls();
 		return empty( $urls ) ? 0 : (int) ceil( count( $urls ) / self::PAGE_SIZE );

@@ -29,6 +29,7 @@
   width: min(100%, 1440px);
   margin: 2rem auto 3rem;
   padding-inline: max(1rem, var(--dtb-viewport-gutter, 0px));
+  min-width: 0;
 }
 
 .dtb-schematic-linked-catalog__heading {
@@ -46,33 +47,43 @@
 }
 .dtb-schematic-linked-catalog__heading p { margin: 0.55rem 0 0; color: #64748b; font-size: 0.9rem; }
 
-.dtb-schematic-linked-catalog__grid {
+.dtb-schematic-linked-catalog .dtb-schematic-linked-catalog__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 13.5rem), 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.85rem;
 }
 
-.dtb-schematic-linked-catalog__item {
-  display: grid;
+.dtb-schematic-linked-catalog__product {
+  position: relative;
   min-width: 0;
-  grid-template-rows: auto 1fr auto;
-  gap: 0.65rem;
-  padding: 0.75rem;
-  border: 1px solid #dce5f2;
-  border-radius: 0.75rem;
-  color: #102047;
-  background: #fff;
-  text-decoration: none;
 }
 
-.dtb-schematic-linked-catalog__item:hover { border-color: #9bb8ff; box-shadow: 0 5px 15px rgba(16, 32, 71, 0.08); }
-.dtb-schematic-linked-catalog__item:focus-visible { outline: 3px solid rgba(34, 85, 238, 0.42); outline-offset: 2px; }
-.dtb-schematic-linked-catalog__image { display: grid; min-height: 8rem; place-items: center; background: #fff; }
-.dtb-schematic-linked-catalog__image img { width: 100%; height: 8rem; object-fit: contain; }
-.dtb-schematic-linked-catalog__details { display: grid; align-content: start; gap: 0.2rem; }
-.dtb-schematic-linked-catalog__details strong { font-size: 0.88rem; line-height: 1.35; }
-.dtb-schematic-linked-catalog__details small { color: #64748b; font-size: 0.72rem; }
-.dtb-schematic-linked-catalog__price { font-size: 1rem; font-weight: 800; }
+.dtb-schematic-linked-catalog__callout {
+  position: absolute;
+  z-index: 4;
+  top: 0.5rem;
+  left: 0.5rem;
+  max-width: calc(100% - 1rem);
+  overflow: hidden;
+  padding: 0.26rem 0.45rem;
+  border: 1px solid rgba(34, 85, 238, 0.12);
+  border-radius: 999px;
+  background: rgba(238, 243, 255, 0.94);
+  color: #334e87;
+  font-size: 0.67rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+@media (min-width: 768px) {
+  .dtb-schematic-linked-catalog .dtb-schematic-linked-catalog__grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 13.5rem), 1fr));
+    gap: 1rem;
+  }
+}
 
 /* The parts hub shares /products/brands' branded tile treatment while its
    links remain rooted in the schematic-backed parts route tree. */

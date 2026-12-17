@@ -164,6 +164,7 @@ export const DEFAULT_QUERY = {
  * @returns {typeof DEFAULT_QUERY}
  */
 export function parseCatalogQuery(searchParams, pathParams = {}) {
+  const isProductBrandCategoryPath = pathParams.basePath !== '/parts' && Boolean(pathParams.brandSlug && pathParams.categorySlug);
   let brands = [];
   if (pathParams.brandSlug) {
     const label = normalizeBrandParam(pathParams.brandSlug);
@@ -179,7 +180,9 @@ export function parseCatalogQuery(searchParams, pathParams = {}) {
     }
   }
 
-  const rawDisplayCategory = pathParams.categorySlug
+  const rawDisplayCategory = isProductBrandCategoryPath
+    ? []
+    : pathParams.categorySlug
     ? [pathParams.categorySlug]
     : (searchParams.get('display_category') || '')
       .split(',')
@@ -198,7 +201,7 @@ export function parseCatalogQuery(searchParams, pathParams = {}) {
 
   return {
     brands,
-    category: pathParams.categoryPathSlug || searchParams.get('category') || '',
+    category: pathParams.categoryPathSlug || (isProductBrandCategoryPath ? pathParams.categorySlug : searchParams.get('category')) || '',
     displayCategory,
     toolFamily: searchParams.get('tool_family') || '',
     productKind: searchParams.get('product_kind') || '',
@@ -237,7 +240,7 @@ export function buildCatalogUrl(query, pathParams = {}) {
     ));
     if (slugs.length > 0) params.set('display_category', slugs.join(','));
   }
-  if (!pathParams.categoryPathSlug && query.category) params.set('category', query.category);
+  if (!pathParams.categoryPathSlug && !pathParams.categorySlug && query.category) params.set('category', query.category);
   if (query.toolFamily) params.set('tool_family', query.toolFamily);
   if (query.productKind) params.set('product_kind', query.productKind);
   if (query.builderSlot) params.set('builder_slot', query.builderSlot);
@@ -257,7 +260,7 @@ export function buildCatalogUrl(query, pathParams = {}) {
     if (basePath === '/parts') {
       return `/parts/brands/${encodeURIComponent(pathParams.brandSlug)}/categories/${encodeURIComponent(pathParams.categorySlug)}${qs}`;
     }
-    return `/products/brands/${pathParams.brandSlug}/categories/${pathParams.categorySlug}${qs}`;
+    return `/products/brands/${encodeURIComponent(pathParams.brandSlug)}/categories/${encodeURIComponent(pathParams.categorySlug)}${qs}`;
   }
   if (pathParams.brandSlug) {
     return `${basePath === '/parts' ? '/parts/brands' : '/products/brands'}/${pathParams.brandSlug}${qs}`;

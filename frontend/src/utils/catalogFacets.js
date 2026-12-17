@@ -1,4 +1,4 @@
-import { brandToSlug, canonicalBrandLabel, canonicalDisplayCategorySlug, sortBrandsBy } from './catalogUrlState.js';
+import { brandToSlug, canonicalBrandLabel, canonicalDisplayCategorySlug, productBrandRouteSlug, sortBrandsBy } from './catalogUrlState.js';
 
 const LEGACY_CATEGORY_SLUG_ALIASES = {
   'stilts-accessories': 'drywall-stilts',
@@ -49,8 +49,10 @@ export function buildCatalogCategoryUrl(slug) {
 
 export function buildCategoryPageUrl(slug, brand = '') {
   const path = `/category/${encodeURIComponent(canonicalCatalogCategorySlug(slug))}`;
-  const brandSlug = brandToSlug(brand);
-  return brandSlug ? `${path}?brand=${encodeURIComponent(brandSlug)}` : path;
+  const brandSlug = productBrandRouteSlug(brand);
+  return brandSlug
+    ? `/products/brands/${encodeURIComponent(brandSlug)}/categories/${encodeURIComponent(canonicalCatalogCategorySlug(slug))}`
+    : path;
 }
 
 export function normalizeCatalogBrandEntry(rawBrand = {}) {

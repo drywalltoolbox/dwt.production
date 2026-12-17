@@ -92,7 +92,6 @@ final class DTB_SitemapService {
 		status_header( 200 );
 		header( 'Content-Type: application/xml; charset=UTF-8' );
 		header( 'Cache-Control: public, max-age=300, s-maxage=3600, stale-while-revalidate=86400' );
-		header( 'X-Robots-Tag: noindex, follow' );
 		header( 'ETag: ' . $etag );
 		header( 'Vary: Accept-Encoding' );
 		echo $xml; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
@@ -203,9 +202,9 @@ final class DTB_SitemapService {
 
 	private static function document( string $type, int $page ): ?string {
 		$generation = max( 1, (int) get_option( self::GENERATION_OPTION, 1 ) );
-		$route_version = in_array( $type, [ 'static', 'index', 'products', 'product-variants', 'schematics', 'parts-brands' ], true ) && class_exists( 'DTB_SitemapUrlRepository' )
+		$route_version = in_array( $type, [ 'static', 'index', 'products', 'product-variants', 'product-brand-categories', 'schematics', 'parts-brands' ], true ) && class_exists( 'DTB_SitemapUrlRepository' )
 			? hash( 'sha256', wp_json_encode( [
-				'contract'     => 'route-contract-v7-brand-hubs-tool-parts',
+				'contract'     => 'route-contract-v8-brand-category-hubs',
 				'routes'       => DTB_SitemapUrlRepository::static_routes(),
 				'schematics'   => class_exists( 'DTB_StorefrontRouteRenderer' ) && DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled(),
 				'parts_brands' => class_exists( 'DTB_StorefrontRouteRenderer' ) && DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled(),
@@ -251,6 +250,10 @@ final class DTB_SitemapService {
 			case 'product-categories':
 				return $page <= DTB_SitemapUrlRepository::taxonomy_pages( 'product_cat' )
 					? DTB_SitemapXmlRenderer::render_urlset( DTB_SitemapUrlRepository::taxonomy_urls( 'product_cat', $page, '/category' ) )
+					: null;
+			case 'product-brand-categories':
+				return $page <= DTB_SitemapUrlRepository::product_brand_category_pages()
+					? DTB_SitemapXmlRenderer::render_urlset( DTB_SitemapUrlRepository::product_brand_category_urls( $page ) )
 					: null;
 			case 'brands':
 				$taxonomy = DTB_SitemapUrlRepository::brand_taxonomy();
@@ -299,6 +302,10 @@ final class DTB_SitemapService {
 			for ( $page = 1; $page <= $pages; $page++ ) {
 				$entries[] = [ 'loc' => home_url( '/sitemaps/brands-' . $page . '.xml' ) ];
 			}
+		}
+		$product_brand_category_pages = DTB_SitemapUrlRepository::product_brand_category_pages();
+		for ( $page = 1; $page <= $product_brand_category_pages; $page++ ) {
+			$entries[] = [ 'loc' => home_url( '/sitemaps/product-brand-categories-' . $page . '.xml' ) ];
 		}
 		$parts_brand_pages = DTB_SitemapUrlRepository::parts_brand_pages();
 		for ( $page = 1; $page <= $parts_brand_pages; $page++ ) {

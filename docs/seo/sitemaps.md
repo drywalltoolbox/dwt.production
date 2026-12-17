@@ -23,6 +23,7 @@ The index emits only child sitemaps that currently contain eligible URLs:
 - `/sitemaps/products-{page}.xml`
 - `/sitemaps/product-variants-{page}.xml` for published, uniquely routable child variations with an authoritative SKU
 - `/sitemaps/product-categories-{page}.xml`
+- `/sitemaps/product-brand-categories-{page}.xml` when eligible brand/category product combinations exist
 - `/sitemaps/parts-brands-{page}.xml` when published replacement-part brands have eligible catalog records
 - `/sitemaps/schematics-{page}.xml` when public schematic detail routes are enabled and eligible routes exist
 - `/sitemaps/brands-{page}.xml` when a supported brand taxonomy is registered
@@ -38,6 +39,7 @@ The service maps records to the active React route contract:
 - Product variations: `/products/{product-slug}/{sku-slug}` when the published child SKU maps to exactly one variation under an indexable parent
 - Product categories: `/category/{term-slug}`
 - Brands: `/products/brands/{term-slug}`
+- Brand/category product landing pages: `/products/brands/{brand-slug}/categories/{category-slug}` when the published, visible catalog contains matching products; the route has distinct server-rendered content, a self-canonical, a brand/category breadcrumb, and a sitemap entry. Legacy `/category/{category-slug}?brand={brand-slug}` links permanently redirect to this clean route when the URL contains only that single brand filter and optional tracking parameters.
 - Replacement-part brand landing routes: `/parts/brands/{brand-slug}` are indexable when published replacement parts exist for the brand and are included in the parts-brand sitemap
 - Replacement-parts brand hubs: `/parts/{brand}-parts`
 - Schematic families: `/parts/{brand}-parts/{tool}-parts` when the published schematic has one public page
@@ -208,6 +210,7 @@ The sitemap is an allowlist, not a mirror of every React Router route. The curre
 - `/products`
 - `/products/brands`
 - `/products/brands/{brand-slug}`
+- `/products/brands/{brand-slug}/categories/{category-slug}` for each non-empty, publicly visible brand/category intersection
 - `/products/{product-slug}`
 - `/parts`
 - `/parts/{brand}-parts`
@@ -229,7 +232,7 @@ The sitemap is an allowlist, not a mirror of every React Router route. The curre
 
 The following route families are deliberately outside the sitemap contract even when they exist in React Router:
 
-- brand/category faceted intersections such as `/products/brands/{brand}/categories/{category}` and parts category navigation states until they have distinct landing-page content and an explicit canonical/indexability contract;
+- noncanonical filter combinations, including sorting, search, pagination controls, and multi-facet states on brand/category landing routes; these remain navigation states, are not sitemap entries, and follow the route's query noindex/canonical policy;
 - non-SKU product options and `?variant=` states; legacy SKU query states redirect to their clean route;
 - `/catalogues/{slug}` manufacturer flipbook views, which are noindex because they expose image-based publisher catalogues with little unique searchable text; the indexable `/catalogues` landing page links users to the viewers and directly to shopable brand pages;
 - legacy `/product/{slug}` requests and `/products/{slug}/variations/{id}` links, which redirect to canonical product URLs and are never sitemap entries;

@@ -23,6 +23,24 @@ import SchematicPageTabs from './SchematicPageTabs';
 import SchematicVariantPills, { sortVariants } from './SchematicVariantPills';
 import DiagramViewer from './DiagramViewer';
 import SchematicPartsNavigator from './SchematicPartsNavigator';
+import ProductShoppingCard from '../ui/ProductShoppingCard';
+import { useCart } from '../../context/CartContext';
+
+function getProductRouteIdentity(product) {
+  const sourceUrl = String(product?.product_url || product?.url || '').trim();
+  if (!sourceUrl) return { slug: String(product?.slug || '').trim(), includedVariation: false };
+
+  try {
+    const url = new URL(sourceUrl, 'https://drywalltoolbox.com');
+    const match = url.pathname.match(/^\/products\/([^/]+)\/?$/);
+    return {
+      slug: match ? decodeURIComponent(match[1]) : String(product?.slug || '').trim(),
+      includedVariation: url.searchParams.has('variant'),
+    };
+  } catch {
+    return { slug: String(product?.slug || '').trim(), includedVariation: false };
+  }
+}
 
 function getLinkedPartsTitle(schematic, pageTitle) {
   const explicitTitle = String(pageTitle || '').trim();
@@ -42,6 +60,7 @@ function getLinkedPartsTitle(schematic, pageTitle) {
 }
 
 function LinkedPartsCatalog({ schematic, activePage, pageTitle }) {
+  const { addToCart } = useCart();
   const products = [];
   const seen = new Set();
   const pageRefs = new Set([
@@ -56,7 +75,14 @@ function LinkedPartsCatalog({ schematic, activePage, pageTitle }) {
     const key = String(part.product.id || part.product_url);
     if (seen.has(key)) return;
     seen.add(key);
-    products.push({ ...part.product, url: part.product_url, partRef: part.part_ref || part.mpn || part.sku || '' });
+    const productRoute = getProductRouteIdentity({ ...part.product, product_url: part.product_url });
+    const firstImage = Array.isArray(part.product.images) ? part.product.images[0] : null;
+    products.push({
+      ...part.product,
+      ...productRoute,
+      image: part.product.image || (typeof firstImage === 'string' ? firstImage : firstImage?.src || firstImage?.url || ''),
+      partRef: part.part_ref || part.mpn || part.sku || '',
+    });
   });
   const title = getLinkedPartsTitle(schematic, pageTitle);
   const rangeLabel = products.length
@@ -64,7 +90,7 @@ function LinkedPartsCatalog({ schematic, activePage, pageTitle }) {
     : 'Showing 0 parts';
 
   return (
-    <section className="dtb-schematic-linked-catalog" aria-labelledby="dtb-schematic-linked-catalog-title">
+    <section className="dtb-schematic-linked-catalog dtb-catalog-listing-page" aria-labelledby="dtb-schematic-linked-catalog-title">
       <div className="dtb-schematic-linked-catalog__heading">
         <div>
           <h2 id="dtb-schematic-linked-catalog-title">{title}</h2>
@@ -72,23 +98,17 @@ function LinkedPartsCatalog({ schematic, activePage, pageTitle }) {
         </div>
       </div>
       {products.length ? (
-        <div className="dtb-schematic-linked-catalog__grid">
+        <div className="dtb-schematic-linked-catalog__grid dtb-product-grid">
           {products.map((product) => (
-            <a className="dtb-schematic-linked-catalog__item" href={product.url} key={product.id || product.url}>
-              <span className="dtb-schematic-linked-catalog__image">
-                {product.images?.[0] ? <img src={product.images[0]} alt="" loading="lazy" decoding="async" /> : null}
-              </span>
-              <span className="dtb-schematic-linked-catalog__details">
-                {product.partRef && <small>Callout {product.partRef}</small>}
-                <strong>{product.name || `Part ${product.sku || ''}`}</strong>
-                {product.sku && <small>SKU {product.sku}</small>}
-              </span>
-              <span className="dtb-schematic-linked-catalog__price">
-                {Number.isFinite(Number(product.price)) && Number(product.price) > 0
-                  ? `$${Number(product.price).toFixed(2)}`
-                  : 'View part'}
-              </span>
-            </a>
+            <div className="dtb-schematic-linked-catalog__product" key={product.id || product.slug}>
+              {product.partRef && <span className="dtb-schematic-linked-catalog__callout">Callout {product.partRef}</span>}
+              <ProductShoppingCard
+                product={product}
+                variant="grid"
+                hideCommerceControls={false}
+                onAddToCart={(quantity) => addToCart(product, quantity)}
+              />
+            </div>
           ))}
         </div>
       ) : (
