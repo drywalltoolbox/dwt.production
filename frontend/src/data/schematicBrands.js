@@ -53,7 +53,11 @@ function schematicPageSlug(page = {}) {
 function pageSku(page = {}) {
   const label = String(page.label || '');
   const match = label.match(/\(([A-Z0-9][A-Z0-9.-]{1,24})\)\s*$/i);
-  return match ? match[1].toLowerCase() : '';
+  return match ? match[1].trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') : '';
+}
+
+function schematicVariantSlug(value = '') {
+  return String(value || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
 /** Canonical brand → category → tool or exact-sheet URL. */
@@ -75,16 +79,28 @@ export function buildToolPartsPath(schematicId = '', brandId = '', pageNumber = 
     .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   if (!categorySlug) return '';
   const publicPages = Array.isArray(pages) ? pages.filter((page) => page && Number(page.page_number) > 0) : [];
+  // TapeTech 07TT is a single tool with two independently named sheets. Keep
+  // its established public sheet paths aligned with the PHP route renderer.
+  if (id === 'tapetech-07tt') {
+    if (![1, 2].includes(Number(pageNumber))) return '';
+    const sheetSlug = Number(pageNumber) === 1
+      ? 'tapetech-taper-body-parts'
+      : 'tapetech-taper-header-parts';
+    return `/parts/${brandSlug}/${encodeURIComponent(categorySlug)}/${sheetSlug}`;
+  }
   if (publicPages.length > 1) {
     const page = publicPages.find((candidate) => Number(candidate.page_number) === Number(pageNumber));
     if (!page) return '';
-    const sku = String(pageSku(page) || variant).trim().toLowerCase().replace(/[^a-z0-9]+/g, '');
-    const pageSlug = sku || schematicPageSlug(page);
-    return `/parts/${brandSlug}/${encodeURIComponent(categorySlug)}/${encodeURIComponent(pageSlug)}`;
+    const sku = pageSku(page) || schematicVariantSlug(variant);
+    if (sku) return `/parts/${brandSlug}/${encodeURIComponent(categorySlug)}/${encodeURIComponent(sku)}`;
+
+    // A page label such as "Page 1" has no identity by itself. Include the
+    // schematic slug so different diagrams in the same brand/category cannot
+    // collide, and so PHP can resolve the direct request without guessing.
+    const pageSlug = schematicPageSlug(page);
+    return `/parts/${brandSlug}/${encodeURIComponent(categorySlug)}/${encodeURIComponent(`${toolSlug}-parts`)}/${encodeURIComponent(pageSlug)}`;
   }
-  const sheetSlug = id === 'tapetech-07tt'
-    ? (Number(pageNumber) === 1 ? 'tapetech-taper-body-parts' : 'tapetech-taper-header-parts')
-    : `${toolSlug}-parts`;
+  const sheetSlug = `${toolSlug}-parts`;
   return `/parts/${brandSlug}/${encodeURIComponent(categorySlug)}/${encodeURIComponent(sheetSlug)}`;
 }
 
@@ -104,6 +120,9 @@ export function parseToolPartsPath(pathname = '', catalogItems = []) {
     const [, , categorySlug, toolPartsSlug, variantSlug] = categoryVariantMatch;
     if (!toolPartsSlug.endsWith('-parts')) return null;
     const schematicId = `${getSchematicIdPrefix(brandId)}-${toolPartsSlug.slice(0, -6)}`;
+    if (catalogItems.length === 0) {
+      return { brandId, schematicId, page: 1, variant: decodeURIComponent(variantSlug) };
+    }
     const item = catalogItems.find((candidate) => String(candidate?.id) === schematicId
       && String(candidate?.category?.id || candidate?.category_id || '').toLowerCase() === decodeURIComponent(categorySlug).toLowerCase());
     return item ? { brandId, schematicId, page: 1, variant: decodeURIComponent(variantSlug) } : null;
@@ -116,6 +135,11 @@ export function parseToolPartsPath(pathname = '', catalogItems = []) {
     const schematicId = `${getSchematicIdPrefix(brandId)}-${toolPartsSlug.slice(0, -6)}`;
     const item = catalogItems.find((candidate) => String(candidate?.id) === schematicId
       && String(candidate?.category?.id || candidate?.category_id || '').toLowerCase() === decodeURIComponent(categorySlug).toLowerCase());
+    if (!item && catalogItems.length === 0) {
+      const normalizedSlug = decodeURIComponent(pageSlug).toLowerCase();
+      const pageMatch = normalizedSlug.match(/^page-?(\d+)$/);
+      return { brandId, schematicId, page: pageMatch ? Number(pageMatch[1]) : 1, variant: null };
+    }
     if (!item) return null;
     const normalizedSlug = decodeURIComponent(pageSlug).toLowerCase();
     const page = Array.isArray(item.pages) ? item.pages.find((candidate) => schematicPageSlug(candidate) === normalizedSlug) : null;
@@ -139,13 +163,28 @@ export function parseToolPartsPath(pathname = '', catalogItems = []) {
     if (!brandId) return null;
     const [, , categorySlug, targetSlug] = categoryMatch;
     const normalizedTarget = decodeURIComponent(targetSlug).toLowerCase();
+    if (catalogItems.length === 0 && normalizedTarget.endsWith('-parts')) {
+      return {
+        brandId,
+        schematicId: `${getSchematicIdPrefix(brandId)}-${normalizedTarget.slice(0, -6)}`,
+        page: 1,
+        variant: null,
+      };
+    }
     const items = catalogItems.filter((item) => String(item?.brand?.id || '').toLowerCase() === brandId
       && String(item?.category?.id || '').toLowerCase() === decodeURIComponent(categorySlug).toLowerCase());
+    const skuPageMatches = [];
     for (const item of items) {
       const id = String(item?.id || '').toLowerCase();
       const pages = Array.isArray(item?.pages) ? item.pages : [];
       const skuPage = pages.find((candidate) => pageSku(candidate) === normalizedTarget);
-      if (skuPage) return { brandId, schematicId: id, page: Number(skuPage.page_number), variant: normalizedTarget };
+      if (skuPage) skuPageMatches.push({ brandId, schematicId: id, page: Number(skuPage.page_number), variant: normalizedTarget });
+    }
+    if (skuPageMatches.length === 1) return skuPageMatches[0];
+    if (skuPageMatches.length > 1) return null;
+
+    for (const item of items) {
+      const id = String(item?.id || '').toLowerCase();
       if (id === 'tapetech-07tt') {
         const pageNumber = normalizedTarget === 'tapetech-taper-header-parts' ? 2
           : normalizedTarget === 'tapetech-taper-body-parts' ? 1 : 0;
@@ -153,8 +192,24 @@ export function parseToolPartsPath(pathname = '', catalogItems = []) {
       }
       const toolSlug = getSchematicToolSlug(id, brandId);
       if (normalizedTarget === `${toolSlug}-parts`) return { brandId, schematicId: id, page: 1, variant: null };
-      const labelPage = pages.find((candidate) => schematicPageSlug(candidate) === normalizedTarget);
-      if (labelPage) return { brandId, schematicId: id, page: Number(labelPage.page_number), variant: null };
+    }
+
+    // Accept old compact semantic sheet paths only when they resolve to one
+    // exact page. Generic page-N slugs are deliberately excluded because
+    // they are shared by unrelated schematics.
+    if (!/^page-?\d*$/i.test(normalizedTarget)) {
+      const pageMatches = items.flatMap((item) => {
+        const page = (Array.isArray(item?.pages) ? item.pages : []).find(
+          (candidate) => schematicPageSlug(candidate) === normalizedTarget,
+        );
+        return page ? [{
+          brandId,
+          schematicId: String(item.id),
+          page: Number(page.page_number),
+          variant: null,
+        }] : [];
+      });
+      if (pageMatches.length === 1) return pageMatches[0];
     }
     return null;
   }

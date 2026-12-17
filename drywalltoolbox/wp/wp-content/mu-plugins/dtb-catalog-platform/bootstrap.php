@@ -27,7 +27,8 @@ if (
 		preg_match( '~^/(?:staging/)?products/?$~D', $_dtb_request_path )
 		|| preg_match( '~^/(?:staging/)?parts(?:/|$)~D', $_dtb_request_path )
 		|| preg_match( '~^/(?:staging/)?category/[^/]+/?$~D', $_dtb_request_path )
-		|| preg_match( '~^/(?:staging/)?products/brands/[^/]+(?:/categories/[^/]+)?/?$~D', $_dtb_request_path )
+		// Load brand and catalog dependencies for brand roots, clean category paths, and legacy /categories/ aliases.
+		|| preg_match( '~^/(?:staging/)?products/brands/[a-z0-9_-]+(?:/(?:categories/)?[a-z0-9_-]+)?/?$~D', $_dtb_request_path )
 		|| preg_match( '~^/(?:staging/)?sitemap\.xml$~D', $_dtb_request_path )
 		|| preg_match( '~^/(?:staging/)?sitemaps/brands-[0-9]+\.xml$~D', $_dtb_request_path )
 		|| preg_match( '~^/(?:staging/)?sitemaps/product-brand-categories-[0-9]+\.xml$~D', $_dtb_request_path )

@@ -26,6 +26,7 @@ import { PUBLIC_SITE_URL } from '../utils/siteUrl.js';
 
 const _apiBase = (process.env.REACT_APP_API_BASE_URL || '').trim().replace(/\/+$/, '');
 const WP_API_BASE = _apiBase ? `${_apiBase}/wp-json` : `${PUBLIC_SITE_URL}/wp-json`;
+const SCHEMATICS_REQUEST_TIMEOUT_MS = 20000;
 
 export const SCHEMATICS_COLLECTION_URL = `${WP_API_BASE}/dtb/v1/schematics`;
 
@@ -59,11 +60,24 @@ async function requestJson(url, { signal } = {}) {
   if (cached?.etag) headers['If-None-Match'] = cached.etag;
 
   let response;
+  const requestController = new AbortController();
+  let timedOut = false;
+  const abortRequest = () => requestController.abort();
+  if (signal?.aborted) {
+    const abortError = new Error('The request was aborted.');
+    abortError.name = 'AbortError';
+    throw abortError;
+  }
+  signal?.addEventListener('abort', abortRequest, { once: true });
+  const timeoutId = setTimeout(() => {
+    timedOut = true;
+    requestController.abort();
+  }, SCHEMATICS_REQUEST_TIMEOUT_MS);
   try {
     response = await fetch(url, {
       method: 'GET',
       headers,
-      signal,
+      signal: requestController.signal,
       // The API intentionally advertises public max-age caching. For the
       // interactive storefront client, however, use that response only after
       // HTTP revalidation so a synchronization/publication-version change is
@@ -72,11 +86,21 @@ async function requestJson(url, { signal } = {}) {
       cache: 'no-cache',
     });
   } catch (err) {
+    if (signal?.aborted) throw err;
+    if (timedOut) {
+      throw new SchematicApiError(
+        'The schematics service took too long to respond. Please retry shortly.',
+        'network',
+      );
+    }
     if (err?.name === 'AbortError') throw err;
     throw new SchematicApiError(
       `Network error while contacting the schematics API: ${err?.message || err}`,
       'network',
     );
+  } finally {
+    clearTimeout(timeoutId);
+    signal?.removeEventListener('abort', abortRequest);
   }
 
   if (response.status === 304 && cached) {

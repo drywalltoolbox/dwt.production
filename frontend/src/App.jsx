@@ -155,6 +155,12 @@ function ScrollToTop() {
       return undefined;
     }
 
+    // Schematic and parts paths share one customer workflow. Preserve its
+    // current viewport while the URL and selected diagram change in place.
+    const wasPartsRoute = previousLocation.routeKey.startsWith('/parts/');
+    const isPartsRoute = location.pathname === '/parts' || location.pathname.startsWith('/parts/');
+    if (wasPartsRoute && isPartsRoute) return undefined;
+
     // Reset only route-owned scroll regions. Generic overflow utilities also
     // occur inside drawers, rails and nested widgets; resetting all of them
     // interrupts native momentum and causes unexpected jumps on mobile.
@@ -246,6 +252,7 @@ function RouteBackBar() {
 function AppRoutes() {
   const location = useLocation();
   const [initialPathname] = useState(location.pathname);
+  const isPartsRoute = location.pathname === '/parts' || location.pathname.startsWith('/parts/');
   const productSelectorElement = <Products title="Products" isPartsFilter={0} />;
   const routes = (
     <Suspense fallback={null}>
@@ -320,8 +327,8 @@ function AppRoutes() {
 
   return (
     <PageTransition
-      key={location.pathname}
-      animate={initialPathname !== location.pathname}
+      key={isPartsRoute ? 'parts-route' : location.pathname}
+      animate={initialPathname !== location.pathname && !isPartsRoute}
     >
       {routes}
     </PageTransition>
@@ -388,7 +395,7 @@ function AppShell({ cartOpen, toggleCart, closeCart }) {
   const isHome = location.pathname === '/';
   const minimalChrome = location.pathname === '/checkout';
   const schematicViewer = location.pathname.startsWith('/parts/schematics/')
-    || /^\/parts\/(?!brands\/|schematics\/)[^/]+\/[^/]+\/?$/.test(location.pathname)
+    || /^\/parts\/(?!brands\/|schematics\/)[^/]+\/[^/]+(?:\/|$)/.test(location.pathname)
     || (location.pathname === '/parts' && Boolean(new URLSearchParams(location.search).get('schematic')));
 
   // The provider owns conversation state; suppress its launcher only while

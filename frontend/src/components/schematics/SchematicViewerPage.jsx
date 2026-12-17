@@ -148,13 +148,14 @@ function removeVariantDescriptor(toolName, variantLabel) {
   const size = escapeRegExp(match[1]);
   const descriptorWords = match[2].trim().split(/\s+/).filter(Boolean);
   const descriptor = `\\b${size}\\s*(?:(?:["”])|-?\\s*inches?)?\\s*`
-    + descriptorWords.map(escapeRegExp).join('\\s*');
-  return String(toolName || '')
+    + descriptorWords.map(escapeRegExp).join('[®™\\s]*');
+  const normalized = String(toolName || '')
     .replace(new RegExp(descriptor, 'i'), '')
     .replace(/\s*[-–—:]\s*(?=\()/g, ' ')
     .replace(/^\s*[-–—:]\s*/, '')
     .replace(/\s{2,}/g, ' ')
     .trim();
+  return normalized || String(toolName || '').trim();
 }
 
 function handleSelectPart(partRef, _anchor, hotspotId) {
