@@ -190,6 +190,66 @@ final class DTB_StorefrontRouteRenderer {
 		if ( str_starts_with( $path, '/staging/' ) ) {
 			return;
 		}
+		if (
+			'/parts' === $path
+			&& isset( $_GET['schematic_brand'], $_GET['schematic'] )
+			&& is_string( $_GET['schematic_brand'] )
+			&& is_string( $_GET['schematic'] )
+			&& class_exists( 'DTB_StorefrontRouteRenderer' )
+			&& self::schematic_detail_routes_enabled()
+		) {
+			$schematic_parts = self::schematic_route_parts(
+				sanitize_key( wp_unslash( $_GET['schematic_brand'] ) ),
+				sanitize_key( wp_unslash( $_GET['schematic'] ) )
+			);
+			if ( null !== $schematic_parts ) {
+				$target = '/parts/schematics/' . rawurlencode( $schematic_parts['brand'] ) . '/' . rawurlencode( $schematic_parts['tool'] );
+				if ( isset( $_GET['variant'] ) && is_string( $_GET['variant'] ) && '' !== sanitize_title( wp_unslash( $_GET['variant'] ) ) ) {
+					$target .= '/' . rawurlencode( sanitize_title( wp_unslash( $_GET['variant'] ) ) );
+				}
+				$url = home_url( $target );
+				if ( isset( $_GET['page'] ) && is_string( $_GET['page'] ) && ctype_digit( $_GET['page'] ) && (int) $_GET['page'] > 1 ) {
+					$url = add_query_arg( 'page', absint( $_GET['page'] ), $url );
+				}
+				nocache_headers();
+				wp_safe_redirect( $url, 301, 'Drywall Toolbox' );
+				exit;
+			}
+		}
+		if (
+			'/parts' === $path
+			&& isset( $_GET['schematic_brand'] )
+			&& is_string( $_GET['schematic_brand'] )
+			&& ! isset( $_GET['schematic'], $_GET['schematic_category'] )
+			&& ! str_contains( (string) wp_unslash( $_GET['schematic_brand'] ), ',' )
+			&& class_exists( 'DTB_BrandNormalizer' )
+			&& class_exists( 'DTB_CatalogProductRepository' )
+		) {
+			$raw_brand = sanitize_text_field( wp_unslash( $_GET['schematic_brand'] ) );
+			// The schematic catalog's public TapeTech ID is `tape-tech`, while
+			// the canonical catalog brand identity is `TapeTech` / `tapetech`.
+			if ( 'tape-tech' === sanitize_key( $raw_brand ) ) {
+				$raw_brand = 'TapeTech';
+			}
+			$brand = DTB_BrandNormalizer::normalize( $raw_brand );
+			$slug  = sanitize_title( (string) ( $brand['slug'] ?? '' ) );
+			$term  = DTB_BrandNormalizer::resolve_term( $slug );
+			$parts = '' !== $slug ? DTB_CatalogProductRepository::find_ids(
+				[
+					'brand'         => $slug,
+					'is_parts'      => 1,
+					'page'          => 1,
+					'per_page'      => 1,
+					'sort'          => 'az',
+					'include_total' => true,
+				]
+			) : [];
+			if ( $term instanceof WP_Term && absint( $parts['total'] ?? 0 ) > 0 ) {
+				nocache_headers();
+				wp_safe_redirect( home_url( '/parts/brands/' . rawurlencode( $slug ) ), 301, 'Drywall Toolbox' );
+				exit;
+			}
+		}
 		$legacy_product_filters = self::legacy_product_brand_category_query( $path, $_GET );
 		if ( null !== $legacy_product_filters ) {
 			$url = add_query_arg( array_map( 'rawurlencode', $legacy_product_filters ), home_url( '/products' ) );

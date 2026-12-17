@@ -8,9 +8,13 @@
 .dtb-filter-sidebar__sticky {
   position: sticky;
   top: calc(var(--header-height, 5rem) + 1rem);
-  max-height: calc(100vh - 2.5rem);
-  overflow: auto;
+  /* The available scroll space starts below the sticky storefront header. */
+  max-height: calc(100vh - var(--header-height, 5rem) - 2rem);
+  max-height: calc(100dvh - var(--header-height, 5rem) - 2rem);
+  overflow-x: hidden;
+  overflow-y: auto;
   overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
   scrollbar-width: thin;
   scrollbar-color: #cbd5e1 transparent;
 }

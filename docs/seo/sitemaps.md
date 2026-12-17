@@ -22,6 +22,7 @@ The index emits only child sitemaps that currently contain eligible URLs:
 - `/sitemaps/guides-{page}.xml` when published, indexable WordPress Guides exist
 - `/sitemaps/products-{page}.xml`
 - `/sitemaps/product-categories-{page}.xml`
+- `/sitemaps/parts-brands-{page}.xml` when published replacement-part brands have eligible catalog records
 - `/sitemaps/schematics-{page}.xml` when public schematic detail routes are enabled and eligible routes exist
 - `/sitemaps/brands-{page}.xml` when a supported brand taxonomy is registered
 
@@ -34,12 +35,12 @@ The service maps records to the active React route contract:
 - Products: `/products/{product-slug}`
 - Product categories: `/category/{term-slug}`
 - Brands: `/products/brands/{term-slug}`
-- Replacement-part brand selector routes: `/parts/brands/{brand-slug}` remain crawlable for shoppers and crawlers but are noindex selector/filter surfaces, so they are not included in the sitemap
+- Replacement-part brand landing routes: `/parts/brands/{brand-slug}` are indexable when published replacement parts exist for the brand and are included in the parts-brand sitemap
 - Schematic details: `/parts/schematics/{brand}/{tool}`, with size selections sharing the family canonical
 - Static routes: the explicit public allowlist in `DTB_SitemapUrlRepository::static_routes()`, excluding `/catalogues` while its no-slash request redirects instead of returning 200
 - Guides: published, non-password-protected `dtb_guide` records that are not marked noindex; the PHP renderer resolves their initial pages from those same WordPress records. See `docs/marketing/guides-publishing.md`.
 
-Single-brand replacement-parts filters may lead to `/parts/brands/{brand-slug}` for navigation. These selector routes and their query variants remain crawlable but outside the indexable sitemap contract. Add them to the sitemap only after the active React and WordPress routes both render a useful self-canonical `index,follow` landing page.
+Legacy schematic-brand overview URLs of the form `/parts?schematic_brand={brand}` permanently redirect to the matching canonical `/parts/brands/{brand-slug}` landing when that published brand has replacement parts. Legacy schematic detail URLs carrying both `schematic_brand` and `schematic` redirect to the canonical `/parts/schematics/{brand}/{tool}` route (retaining a selected variant and page where supplied). Category-filter query states remain navigation state and are not emitted as indexable landing URLs. Other catalog filters remain crawlable with `noindex,follow` so crawlers can follow their links without indexing duplicate result sets.
 
 Production Apache routes the homepage and indexable public content paths
 through the WordPress front controller before serving the React shell. The

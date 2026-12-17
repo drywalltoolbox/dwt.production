@@ -306,12 +306,11 @@ final class DTB_SitemapUrlRepository {
 	}
 
 	public static function parts_brand_pages(): int {
-		// Parts-brand routes are selector/filter surfaces. The active React route
-		// marks them noindex, so they remain crawlable but are not sitemap URLs.
-		return 0;
+		$urls = self::public_parts_brand_urls();
+		return empty( $urls ) ? 0 : (int) ceil( count( $urls ) / self::PAGE_SIZE );
 	}
 
-	/** Return parts-brand links for the public Parts navigation, not the sitemap. */
+	/** Return canonical, indexable parts-brand landing URLs for navigation and sitemaps. */
 	/** @return array<int,array{loc:string,label?:string}> */
 	public static function parts_brand_urls( int $page ): array {
 		$urls   = self::public_parts_brand_urls();
