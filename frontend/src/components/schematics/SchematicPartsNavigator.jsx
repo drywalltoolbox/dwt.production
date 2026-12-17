@@ -4,6 +4,17 @@ import { ChevronRight, Search, X } from 'lucide-react';
 import { normalizePartRef } from '../../utils/string.js';
 
 const FOCUSABLE = 'button:not([disabled]), input:not([disabled]), a[href]';
+const PART_REFERENCE_COLLATOR = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
+
+function partCalloutLabel(part, occurrences) {
+  return occurrences.find((spot) => normalizePartRef(spot.part_ref) === normalizePartRef(part.part_ref))?.part_ref
+    || part.mpn
+    || part.part_ref;
+}
+
+function partSortKey(part, occurrences) {
+  return String(partCalloutLabel(part, occurrences) || part.sku || '').replace(/^part-/i, '').trim();
+}
 
 function pageLocations(occurrences) {
   const locations = new Map();
@@ -28,10 +39,25 @@ export default function SchematicPartsNavigator({ parts, occurrences, activePage
   const startY = useRef(null);
   const opener = useRef(null);
   const locations = useMemo(() => pageLocations(occurrences), [occurrences]);
-  const rows = useMemo(() => parts.filter((part) => {
-    const value = `${part.part_ref || ''} ${part.title || ''} ${part.sku || ''} ${part.mpn || ''}`.toLocaleLowerCase();
-    return value.includes(query.trim().toLocaleLowerCase());
-  }), [parts, query]);
+  const rows = useMemo(() => {
+    const normalizedQuery = query.trim().toLocaleLowerCase();
+    return parts
+      .map((part, index) => ({ part, index, sortKey: partSortKey(part, occurrences) }))
+      .filter(({ part }) => {
+        const value = `${part.part_ref || ''} ${part.title || ''} ${part.sku || ''} ${part.mpn || ''}`.toLocaleLowerCase();
+        return value.includes(normalizedQuery);
+      })
+      .sort((left, right) => {
+        const leftHasCallout = Boolean(locations.has(normalizePartRef(left.part.part_ref)));
+        const rightHasCallout = Boolean(locations.has(normalizePartRef(right.part.part_ref)));
+        if (leftHasCallout !== rightHasCallout) return leftHasCallout ? -1 : 1;
+
+        return PART_REFERENCE_COLLATOR.compare(left.sortKey, right.sortKey)
+          || PART_REFERENCE_COLLATOR.compare(left.part.title || '', right.part.title || '')
+          || left.index - right.index;
+      })
+      .map(({ part }) => part);
+  }, [locations, occurrences, parts, query]);
 
   useEffect(() => {
     const media = window.matchMedia('(max-width: 900px)');
@@ -123,7 +149,7 @@ export default function SchematicPartsNavigator({ parts, occurrences, activePage
               const key = part.part_ref || `part-${index}`;
               const selected = activePartRef && normalizePartRef(activePartRef) === normalizePartRef(part.part_ref);
               const image = part.product?.images?.[0];
-              const calloutLabel = occurrences.find((spot) => normalizePartRef(spot.part_ref) === normalizePartRef(part.part_ref))?.part_ref || part.mpn || part.part_ref;
+              const calloutLabel = partCalloutLabel(part, occurrences);
               return <li key={key}>
                 <button
                   type="button"

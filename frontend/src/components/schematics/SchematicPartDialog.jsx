@@ -33,7 +33,7 @@ const MODAL_HEIGHT_FALLBACK = 320;
  * prefers placing the modal below the hotspot, flips above when it would
  * overflow the bottom edge, and clamps both axes to the wrapper bounds.
  */
-function calculatePosition(hotspotRect, wrapRect, modalSize) {
+function calculatePosition(hotspotRect, wrapRect, modalSize, preferCanvasEdge = false) {
   if (!hotspotRect || !wrapRect) return null;
 
   const modalWidth = modalSize?.width || MODAL_WIDTH_FALLBACK;
@@ -43,13 +43,20 @@ function calculatePosition(hotspotRect, wrapRect, modalSize) {
   const hotspotBottom = hotspotRect.bottom - wrapRect.top;
   const hotspotTop = hotspotRect.top - wrapRect.top;
 
-  let top = hotspotBottom + OFFSET;
+  const hotspotCenterY = ((hotspotRect.top + hotspotRect.height / 2) - wrapRect.top);
+  const preferAbove = preferCanvasEdge && hotspotCenterY < wrapRect.height / 2;
+  let top = preferAbove
+    ? hotspotTop - modalHeight - OFFSET
+    : hotspotBottom + OFFSET;
   let left = hotspotCenterX - modalWidth / 2;
 
   left = Math.max(PADDING, Math.min(left, wrapRect.width - modalWidth - PADDING));
 
-  if (top + modalHeight > wrapRect.height - PADDING) {
-    top = hotspotTop - modalHeight - OFFSET;
+  const preferredPositionFits = top >= PADDING && top + modalHeight <= wrapRect.height - PADDING;
+  if (!preferredPositionFits) {
+    top = preferAbove
+      ? hotspotBottom + OFFSET
+      : hotspotTop - modalHeight - OFFSET;
   }
 
   top = Math.max(PADDING, Math.min(top, wrapRect.height - modalHeight - PADDING));
@@ -61,7 +68,7 @@ function stopDialogPointerPropagation(event) {
   event.stopPropagation();
 }
 
-export default function SchematicPartDialog({ part, schematicContext, anchorRect, wrapRef, isMobile, onClose }) {
+export default function SchematicPartDialog({ part, schematicContext, anchorRect, wrapRef, isMobile, preferCanvasEdge = false, onClose }) {
   const cardRef = useRef(null);
   const mobileDialogRef = useRef(null);
   const onCloseRef = useRef(onClose);
@@ -76,7 +83,7 @@ export default function SchematicPartDialog({ part, schematicContext, anchorRect
     const modalSize = cardRef.current
       ? { width: cardRef.current.offsetWidth, height: cardRef.current.offsetHeight }
       : null;
-    const next = calculatePosition(anchorRect, wrapRect, modalSize);
+    const next = calculatePosition(anchorRect, wrapRect, modalSize, preferCanvasEdge);
     if (!next) return;
     const updatePosition = () => {
       const current = wrapRef.current?.getBoundingClientRect();
@@ -89,7 +96,7 @@ export default function SchematicPartDialog({ part, schematicContext, anchorRect
       window.removeEventListener('scroll', updatePosition, true);
       window.removeEventListener('resize', updatePosition);
     };
-  }, [anchorRect, isMobile, wrapRef, part]);
+  }, [anchorRect, isMobile, preferCanvasEdge, wrapRef, part]);
 
   useLayoutEffect(() => {
     if (isMobile) return;

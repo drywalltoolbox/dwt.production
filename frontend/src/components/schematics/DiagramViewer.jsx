@@ -669,6 +669,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
           anchorRect={selectedFromList ? listAnchorRect : anchorRect}
           wrapRef={wrapRef}
           isMobile={isMobile}
+          preferCanvasEdge={selectedFromList}
           onClose={onCloseActivePart}
         />
       )}
