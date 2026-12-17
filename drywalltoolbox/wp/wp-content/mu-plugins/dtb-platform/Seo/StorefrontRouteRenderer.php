@@ -1744,11 +1744,14 @@ final class DTB_StorefrontRouteRenderer {
 		$shell_path    = $document_root . '/index.html';
 		$shell_size    = is_file( $shell_path ) ? filesize( $shell_path ) : false;
 		if ( false === $shell_size || $shell_size < 1 || $shell_size > self::MAX_SHELL_BYTES || ! is_readable( $shell_path ) ) {
-			self::unavailable();
+			self::unavailable( 'route_shell_unavailable' );
 		}
 		$shell = file_get_contents( $shell_path );
-		if ( ! is_string( $shell ) || ! self::has_route_markers( $shell ) ) {
-			self::unavailable();
+		if ( ! is_string( $shell ) ) {
+			self::unavailable( 'route_shell_read_failed' );
+		}
+		if ( ! self::has_route_markers( $shell ) ) {
+			self::unavailable( 'route_shell_markers_invalid' );
 		}
 		$html = self::replace_seo_tag( $shell, 'title', $title, 'text' );
 		$html = self::replace_seo_tag( $html, 'description', $description, 'content' );
@@ -1770,7 +1773,7 @@ final class DTB_StorefrontRouteRenderer {
 		$html = self::replace_seo_tag( $html, 'twitter-description', $description, 'content' );
 		$html = self::replace_route_content( $html, $content );
 		if ( ! is_string( $html ) ) {
-			self::unavailable();
+			self::unavailable( 'route_content_insertion_failed' );
 		}
 		$html = self::remove_homepage_hero_preloads( $html );
 		if ( is_array( $schema ) ) {
