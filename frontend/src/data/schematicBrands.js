@@ -80,24 +80,24 @@ export function buildToolPartsPath(schematicId = '', brandId = '', pageNumber = 
     if (!page) return '';
     const sku = String(pageSku(page) || variant).trim().toLowerCase().replace(/[^a-z0-9]+/g, '');
     const pageSlug = sku || schematicPageSlug(page);
-    return `/parts/${brandSlug}/categories/${encodeURIComponent(categorySlug)}/${encodeURIComponent(pageSlug)}`;
+    return `/parts/${brandSlug}/${encodeURIComponent(categorySlug)}/${encodeURIComponent(pageSlug)}`;
   }
   const sheetSlug = id === 'tapetech-07tt'
     ? (Number(pageNumber) === 1 ? 'tapetech-taper-body-parts' : 'tapetech-taper-header-parts')
     : `${toolSlug}-parts`;
-  return `/parts/${brandSlug}/categories/${encodeURIComponent(categorySlug)}/${encodeURIComponent(sheetSlug)}`;
+  return `/parts/${brandSlug}/${encodeURIComponent(categorySlug)}/${encodeURIComponent(sheetSlug)}`;
 }
 
 export function buildToolPartsVariantPath(schematicId = '', brandId = '', pageNumber = 1, pages = [], variant = '', categoryId = '') {
   const base = buildToolPartsPath(schematicId, brandId, pageNumber, pages, categoryId, variant);
   if (!base || (Array.isArray(pages) && pages.filter((page) => Number(page?.page_number) > 0).length > 1)) return base;
   const variantSlug = String(variant || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  return variantSlug ? `${base}/variant/${encodeURIComponent(variantSlug)}` : base;
+  return variantSlug ? `${base}/${encodeURIComponent(variantSlug)}` : base;
 }
 
 /** Resolve a canonical tool-parts route to immutable schematic identity. */
 export function parseToolPartsPath(pathname = '', catalogItems = []) {
-  const categoryVariantMatch = String(pathname).match(/^\/parts\/([^/]+)\/categories\/([^/]+)\/([^/]+)\/variant\/([^/]+)\/?$/);
+  const categoryVariantMatch = String(pathname).match(/^\/parts\/([^/]+)\/(?:categories\/)?([^/]+)\/([^/]+)\/variant\/([^/]+)\/?$/);
   if (categoryVariantMatch) {
     const brandId = getPartsBrandIdFromSlug(categoryVariantMatch[1]);
     if (!brandId) return null;
@@ -108,7 +108,7 @@ export function parseToolPartsPath(pathname = '', catalogItems = []) {
       && String(candidate?.category?.id || candidate?.category_id || '').toLowerCase() === decodeURIComponent(categorySlug).toLowerCase());
     return item ? { brandId, schematicId, page: 1, variant: decodeURIComponent(variantSlug) } : null;
   }
-  const categoryPageMatch = String(pathname).match(/^\/parts\/([^/]+)\/categories\/([^/]+)\/([^/]+-parts)\/([^/]+)\/?$/);
+  const categoryPageMatch = String(pathname).match(/^\/parts\/([^/]+)\/(?:categories\/)?([^/]+)\/([^/]+-parts)\/([^/]+)\/?$/);
   if (categoryPageMatch) {
     const brandId = getPartsBrandIdFromSlug(categoryPageMatch[1]);
     if (!brandId) return null;
@@ -116,10 +116,24 @@ export function parseToolPartsPath(pathname = '', catalogItems = []) {
     const schematicId = `${getSchematicIdPrefix(brandId)}-${toolPartsSlug.slice(0, -6)}`;
     const item = catalogItems.find((candidate) => String(candidate?.id) === schematicId
       && String(candidate?.category?.id || candidate?.category_id || '').toLowerCase() === decodeURIComponent(categorySlug).toLowerCase());
-    const page = Array.isArray(item?.pages) ? item.pages.find((candidate) => schematicPageSlug(candidate) === decodeURIComponent(pageSlug).toLowerCase()) : null;
-    return page ? { brandId, schematicId, page: Number(page.page_number), variant: null } : null;
+    if (!item) return null;
+    const normalizedSlug = decodeURIComponent(pageSlug).toLowerCase();
+    const page = Array.isArray(item.pages) ? item.pages.find((candidate) => schematicPageSlug(candidate) === normalizedSlug) : null;
+    if (page) return { brandId, schematicId, page: Number(page.page_number), variant: null };
+
+    // A one-sheet schematic may use a final path segment for its selected
+    // size/SKU. Multi-sheet records reserve that segment for the sheet slug.
+    const pages = Array.isArray(item.pages) ? item.pages.filter((candidate) => Number(candidate?.page_number) > 0) : [];
+    if (pages.length > 1) return null;
+    const options = Array.isArray(item.variant_options) ? item.variant_options : [];
+    const matches = options.filter((option) => [option?.sku, option?.key].some((value) => (
+      String(value || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') === normalizedSlug
+    )));
+    return matches.length === 1
+      ? { brandId, schematicId, page: pages[0] ? Number(pages[0].page_number) : 1, variant: normalizedSlug }
+      : null;
   }
-  const categoryMatch = String(pathname).match(/^\/parts\/([^/]+)\/categories\/([^/]+)\/([^/]+)\/?$/);
+  const categoryMatch = String(pathname).match(/^\/parts\/([^/]+)\/(?:categories\/)?([^/]+)\/([^/]+)\/?$/);
   if (categoryMatch) {
     const brandId = getPartsBrandIdFromSlug(categoryMatch[1]);
     if (!brandId) return null;

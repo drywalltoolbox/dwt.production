@@ -51,7 +51,7 @@ export function buildCategoryPageUrl(slug, brand = '') {
   const path = `/category/${encodeURIComponent(canonicalCatalogCategorySlug(slug))}`;
   const brandSlug = productBrandRouteSlug(brand);
   return brandSlug
-    ? `/products/brands/${encodeURIComponent(brandSlug)}/categories/${encodeURIComponent(canonicalCatalogCategorySlug(slug))}`
+    ? `/products/brands/${encodeURIComponent(brandSlug)}/${encodeURIComponent(canonicalCatalogCategorySlug(slug))}`
     : path;
 }
 

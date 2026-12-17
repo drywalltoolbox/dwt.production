@@ -374,7 +374,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
   const [toast, setToast] = useState(null);
 
   const isPartsPage = isPartsFilter === 1;
-  const isProductBrandCategoryRoute = !isPartsPage && Boolean(brandSlug && categorySlug);
+  const isProductBrandCategoryRoute = !isPartsPage && Boolean(brandSlug && (categorySlug || categoryPathSlug));
   const routeCategorySlug = categoryPathSlug || (isProductBrandCategoryRoute ? categorySlug : '');
   const isCategoryContextRoute = Boolean(categoryPathSlug || categorySlug);
   const isPartsAllProductsSelection = isPartsPage
@@ -400,7 +400,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
   const committedSearchRef = useRef(query.search || '');
 
   const isBrandSelectorRoute = location.pathname === '/products/brands';
-  const isBrandCategorySelectorRoute = Boolean(brandSlug) && !categorySlug && location.pathname.startsWith('/products/brands/');
+  const isBrandCategorySelectorRoute = Boolean(brandSlug) && !categorySlug && !categoryPathSlug && location.pathname.startsWith('/products/brands/');
   const isPartsBrandRoute = isPartsPage && Boolean(brandSlug) && location.pathname.startsWith('/parts/brands/');
   const isPartsBrandSelectorRoute = isPartsBrandRoute && !categorySlug && !isPartsAllProductsSelection;
   const isPartsBrandCategoryRoute = isPartsBrandRoute && Boolean(categorySlug);
@@ -565,7 +565,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
 
   const selectedCategoryLabel = useMemo(() => {
     if (isProductBrandCategoryRoute) {
-      return categoryMeta?.label || formatCategoryLabel(categorySlug);
+      return categoryMeta?.label || formatCategoryLabel(routeCategorySlug);
     }
     if (selectedDisplayCategories.length === 0) return '';
     const pool = [...filterCategories, ...brandCategoryCards];
@@ -575,7 +575,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     });
     if (labels.length === 1) return labels[0];
     return `${labels[0]} +${labels.length - 1} more`;
-  }, [brandCategoryCards, categoryMeta?.label, categorySlug, filterCategories, isProductBrandCategoryRoute, selectedDisplayCategories]);
+  }, [brandCategoryCards, categoryMeta?.label, routeCategorySlug, filterCategories, isProductBrandCategoryRoute, selectedDisplayCategories]);
 
   const activeFilterCount = (selectedBrand ? 1 : 0) + selectedPanelCategories.length;
   const categoryScopeLabel = selectedBrandFacet?.label || selectedBrand;
@@ -605,7 +605,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     : isPartsBrandRoute
       ? `/parts/brands/${brandSlug}`
     : isProductBrandCategoryRoute
-      ? `/products/brands/${encodeURIComponent(brandSlug)}/categories/${encodeURIComponent(categorySlug)}`
+      ? `/products/brands/${encodeURIComponent(brandSlug)}/${encodeURIComponent(routeCategorySlug)}`
     : isBrandCategorySelectorRoute
       ? `/products/brands/${brandSlug}`
       : canonicalCategorySlug
@@ -886,7 +886,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
       navigate(nextBrand ? `/parts/brands/${encodeURIComponent(brandToSlug(nextBrand))}` : '/parts?all=1');
       return;
     }
-    if (categorySlug) {
+    if (routeCategorySlug) {
       navigate(buildCatalogUrl(nextQuery, { basePath: '/products' }));
       return;
     }

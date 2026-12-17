@@ -254,6 +254,7 @@ function AppRoutes() {
         <Route path="/products" element={<Products forceProductGrid title="Products" isPartsFilter={0} />} />
         <Route path="/products/brands" element={productSelectorElement} />
         <Route path="/products/brands/:brandSlug" element={productSelectorElement} />
+        <Route path="/products/brands/:brandSlug/:categoryPathSlug" element={productSelectorElement} />
         <Route path="/products/brands/:brandSlug/categories/:categorySlug" element={productSelectorElement} />
         <Route path="/products/:slug/:variationSlug" element={<ProductDetailPage />} />
         <Route path="/products/:slug" element={<ProductDetailPage />} />
@@ -264,6 +265,11 @@ function AppRoutes() {
         <Route path="/parts/:partsBrandSlug/categories/:categorySlug" element={<Schematics />} />
         <Route path="/parts/:partsBrandSlug/categories/:categorySlug/:toolOrSkuSlug" element={<Schematics />} />
         <Route path="/parts/:partsBrandSlug/categories/:categorySlug/:toolPartsSlug/:pageSlug" element={<Schematics />} />
+        <Route path="/parts/:partsBrandSlug/categories/:categorySlug/:toolPartsSlug/variant/:variantSlug" element={<Schematics />} />
+        <Route path="/parts/:partsBrandSlug/:categorySlug" element={<Schematics />} />
+        <Route path="/parts/:partsBrandSlug/:categorySlug/:toolOrSkuSlug" element={<Schematics />} />
+        <Route path="/parts/:partsBrandSlug/:categorySlug/:toolPartsSlug/:pageSlug" element={<Schematics />} />
+        <Route path="/parts/:partsBrandSlug/:categorySlug/:toolPartsSlug/variant/:variantSlug" element={<Schematics />} />
         <Route path="/parts/:partsBrandSlug/:toolPartsSlug/variant/:variantSlug" element={<Schematics />} />
         <Route path="/parts/:partsBrandSlug/:toolPartsSlug/:pageSlug/variant/:variantSlug" element={<Schematics />} />
         <Route path="/parts/:partsBrandSlug/:toolPartsSlug/:pageSlug" element={<Schematics />} />

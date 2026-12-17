@@ -44,7 +44,7 @@ export function useSchematicRouteState(catalogItems = []) {
   const navigate = useNavigate();
   const match = location.pathname.match(/^\/parts\/schematics\/([^/]+)\/([^/]+)(?:\/([^/]+))?\/?$/);
   const browseMatch = location.pathname.match(/^\/parts\/brands\/([^/]+)(?:\/categories\/([^/]+))?\/?$/);
-  const partsHubMatch = location.pathname.match(/^\/parts\/([^/]+)(?:\/categories\/([^/]+))?\/?$/);
+  const partsHubMatch = location.pathname.match(/^\/parts\/([^/]+)(?:\/(?:categories\/)?([^/]+))?\/?$/);
   const toolPartsRoute = parseToolPartsPath(location.pathname, catalogItems);
   const browseRawSlug = browseMatch ? decodeURIComponent(browseMatch[1]).toLowerCase() : null;
   const browseBrandId = browseRawSlug ? canonicalizeSchematicBrandId(browseRawSlug) : null;
@@ -86,8 +86,8 @@ export function useSchematicRouteState(catalogItems = []) {
     }
     if (partsHubMatch && !toolPartsRoute && partsHubBrandId) {
       const canonicalSlug = getPartsBrandSlug(partsHubBrandId);
-      if (canonicalSlug && partsHubMatch[1] !== canonicalSlug) {
-        const categorySuffix = partsHubMatch[2] ? `/categories/${encodeURIComponent(decodeURIComponent(partsHubMatch[2]))}` : '';
+      if (canonicalSlug && (partsHubMatch[1] !== canonicalSlug || location.pathname.includes('/categories/'))) {
+        const categorySuffix = partsHubMatch[2] ? `/${encodeURIComponent(decodeURIComponent(partsHubMatch[2]))}` : '';
         navigate(`/parts/${canonicalSlug}${categorySuffix}`, { replace: true });
         return;
       }
@@ -139,7 +139,7 @@ export function useSchematicRouteState(catalogItems = []) {
     const brandId = canonicalizeSchematicBrandId(nextBrandId);
     const brandPath = getPartsBrandSlug(brandId);
     if (brandPath && nextCategoryId) {
-      navigate(`/parts/${encodeURIComponent(brandPath)}/categories/${encodeURIComponent(nextCategoryId)}`);
+      navigate(`/parts/${encodeURIComponent(brandPath)}/${encodeURIComponent(nextCategoryId)}`);
     } else if (brandPath) {
       navigate(`/parts/${encodeURIComponent(brandPath)}`);
     }
@@ -179,7 +179,7 @@ export function useSchematicRouteState(catalogItems = []) {
     const brandId = canonicalizeSchematicBrandId(derivedBrandId);
     const brandPath = getPartsBrandSlug(brandId);
     if (brandPath && derivedCategoryId) {
-      navigate(`/parts/${encodeURIComponent(brandPath)}/categories/${encodeURIComponent(derivedCategoryId)}`);
+      navigate(`/parts/${encodeURIComponent(brandPath)}/${encodeURIComponent(derivedCategoryId)}`);
     } else if (brandPath) {
       navigate(`/parts/${encodeURIComponent(brandPath)}`);
     } else {

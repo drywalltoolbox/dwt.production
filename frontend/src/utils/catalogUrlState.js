@@ -253,14 +253,15 @@ export function buildCatalogUrl(query, pathParams = {}) {
   const search = params.toString();
   const qs = search ? `?${search}` : '';
 
+  const pathCategorySlug = pathParams.categoryPathSlug || pathParams.categorySlug;
+  if (pathParams.brandSlug && pathCategorySlug) {
+    if (basePath === '/parts') {
+      return `/parts/brands/${encodeURIComponent(pathParams.brandSlug)}/categories/${encodeURIComponent(pathCategorySlug)}${qs}`;
+    }
+    return `/products/brands/${encodeURIComponent(pathParams.brandSlug)}/${encodeURIComponent(pathCategorySlug)}${qs}`;
+  }
   if (pathParams.categoryPathSlug) {
     return `/category/${encodeURIComponent(pathParams.categoryPathSlug)}${qs}`;
-  }
-  if (pathParams.brandSlug && pathParams.categorySlug) {
-    if (basePath === '/parts') {
-      return `/parts/brands/${encodeURIComponent(pathParams.brandSlug)}/categories/${encodeURIComponent(pathParams.categorySlug)}${qs}`;
-    }
-    return `/products/brands/${encodeURIComponent(pathParams.brandSlug)}/categories/${encodeURIComponent(pathParams.categorySlug)}${qs}`;
   }
   if (pathParams.brandSlug) {
     return `${basePath === '/parts' ? '/parts/brands' : '/products/brands'}/${pathParams.brandSlug}${qs}`;
