@@ -1295,7 +1295,8 @@
 .dtb-schematics-page__content--viewer .dtb-schematic-page-tabs,
 .dtb-schematics-page__content--viewer .dtb-schematic-workspace,
 .dtb-schematics-page__content--viewer .dtb-schematic-diagram-wrap,
-.dtb-schematics-page__content--viewer .dtb-schematic-diagram {
+.dtb-schematics-page__content--viewer .dtb-schematic-diagram,
+.dtb-schematics-page__content--viewer .dtb-parts-nav {
   background: #fff;
 }
 

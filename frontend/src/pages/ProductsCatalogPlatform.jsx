@@ -524,6 +524,9 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
           ...group,
           name: group.label,
           key: group.key || group.slug,
+          ...(isPartsBrandSelectorRoute ? {
+            href: `/parts/brands/${encodeURIComponent(brandSlug || brandToSlug(selectedBrand))}/categories/${encodeURIComponent(group.slug || group.key)}`,
+          } : {}),
           count: isBrandCategorySelector
             ? group.count
             : categoryMatches.reduce((sum, category) => sum + category.count, 0),
@@ -547,7 +550,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     }
 
     return categories;
-  }, [brandSlug, facets?.displayCategoriesByBrand, facets?.navigationGroups, isBrandCategorySelector, isBrandCategorySelectorRoute, selectedBrand, selectedBrandFacet]);
+  }, [brandSlug, facets?.displayCategoriesByBrand, facets?.navigationGroups, isBrandCategorySelector, isBrandCategorySelectorRoute, isPartsBrandSelectorRoute, selectedBrand, selectedBrandFacet]);
 
   const selectedDisplayCategories = useMemo(
     () => query.displayCategory || [],
@@ -611,12 +614,38 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     if (!isCategoryPageRoute || !displayCategory) return [];
     const brandFilter = selectedBrandFacet?.slug || selectedBrand;
     const crumbs = [{ label: 'Home', path: '/' }];
-    if (displayCategory.parent?.slug) {
-      crumbs.push({ label: displayCategory.parent.label, path: buildCategoryPageUrl(displayCategory.parent.slug, brandFilter) });
+    if (brandFilter) {
+      const brandPath = brandToSlug(brandFilter);
+      if (isPartsPage) {
+        crumbs.push({ label: 'Replacement Parts', path: '/parts' });
+        crumbs.push({
+          label: selectedBrandFacet?.label || canonicalBrandLabel(brandFilter),
+          path: `/parts/brands/${encodeURIComponent(brandPath)}`,
+        });
+      } else {
+        crumbs.push({ label: 'Brands', path: '/products/brands' });
+        crumbs.push({
+          label: selectedBrandFacet?.label || canonicalBrandLabel(brandFilter),
+          path: `/products/brands/${encodeURIComponent(brandPath)}`,
+        });
+      }
     }
-    crumbs.push({ label: displayCategory.label, path: buildCategoryPageUrl(categoryPathSlug, brandFilter) });
+    if (displayCategory.parent?.slug) {
+      crumbs.push({
+        label: displayCategory.parent.label,
+        path: isPartsPage && brandFilter
+          ? `/parts/brands/${encodeURIComponent(brandToSlug(brandFilter))}/categories/${encodeURIComponent(displayCategory.parent.slug)}`
+          : buildCategoryPageUrl(displayCategory.parent.slug, brandFilter),
+      });
+    }
+    crumbs.push({
+      label: displayCategory.label,
+      path: isPartsPage && brandFilter
+        ? `/parts/brands/${encodeURIComponent(brandToSlug(brandFilter))}/categories/${encodeURIComponent(categoryPathSlug)}`
+        : buildCategoryPageUrl(categoryPathSlug, brandFilter),
+    });
     return crumbs;
-  }, [displayCategory, categoryPathSlug, isCategoryPageRoute, selectedBrand, selectedBrandFacet]);
+  }, [displayCategory, categoryPathSlug, isCategoryPageRoute, isPartsPage, selectedBrand, selectedBrandFacet]);
 
   const categoryToolTypes = useMemo(
     () => {
@@ -1082,7 +1111,8 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
             brandSlug={isBrandCategorySelectorRoute ? brandSlug : (selectedBrandFacet?.slug || brandToSlug(selectedBrand))}
             brandLogo={isPartsBrandSelectorRoute ? null : (selectedBrandFacet?.logo || getBrandLogo(selectedBrand))}
             categories={brandCategoryCards}
-            compactBrandRail={isBrandCategorySelectorRoute}
+            compactBrandRail={isBrandCategorySelectorRoute || isPartsBrandSelectorRoute}
+            backLabel={isPartsBrandSelectorRoute ? 'Back to replacement parts' : 'Back to brands'}
             includeAllProducts={!isBrandCategorySelectorRoute}
             loading={facetsLoading}
             featuredProducts={[]}

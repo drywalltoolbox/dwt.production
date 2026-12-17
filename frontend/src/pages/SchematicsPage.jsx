@@ -115,7 +115,7 @@ function SchematicsPageInner() {
     };
   }, [isViewer]);
 
-  const title = 'Drywall Tool Replacement Parts & Schematics';
+  const title = 'Replacement Parts';
   const description = isViewer
     ? 'Interactive parts schematic with linked replacement parts.'
     : 'Find replacement parts for drywall tools by brand, model, or part number. Use tool schematics to identify callouts, then verify fit before ordering.';
@@ -140,8 +140,8 @@ function SchematicsPageInner() {
         <InteriorPageHero
           id="dtb-schematics-hero-title"
           breadcrumbs={[{ label: 'Home', path: '/' }, { label: 'Replacement Parts' }]}
-          title="Drywall Tool Replacement Parts"
-          description="Search by part number or tool model, browse replacement parts by brand, or use a tool schematic to identify a callout."
+          title="Replacement Parts"
+          description=""
         />
       )}
 

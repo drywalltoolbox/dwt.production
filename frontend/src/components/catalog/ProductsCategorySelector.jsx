@@ -286,6 +286,7 @@ export default function ProductsCategorySelector({
   categories,
   onSelectCategory,
   onBack,
+  backLabel = 'Back to brands',
   includeAllProducts = true,
   allProductsLabel = 'All Products',
   logoOnlyHeader = false,
@@ -323,7 +324,7 @@ export default function ProductsCategorySelector({
   return (
     <div className={`product-selector${logoOnlyHeader ? ' product-selector--brand-products' : ''}${schematicSelector ? ' product-selector--schematics' : ''}${partsSelector ? ' product-selector--parts-selector' : ''}`}>
       <div className="product-selector-header">
-        <BackButton onClick={onBack} className="dtb-product-nav-back" label="Back to brands" iconOnly />
+        <BackButton onClick={onBack} className="dtb-product-nav-back" label={backLabel} iconOnly />
         <div className="product-selector-header-content">
           {brandLogo && (
             <img
@@ -341,7 +342,7 @@ export default function ProductsCategorySelector({
         </div>
       </div>
 
-      {compactBrandRail && (
+      {compactBrandRail && !partsSelector && (
         <InteriorPageHero
           id="dtb-brand-products-hero-title"
           title={`Products from ${brand}`}
@@ -355,7 +356,7 @@ export default function ProductsCategorySelector({
       )}
 
       {compactBrandRail ? (
-        <ShopByToolType categories={normalizedCategories} brand={brandSlug || brand} />
+        <ShopByToolType categories={normalizedCategories} brand={brandSlug || brand} parentLabel={partsSelector ? `${brand} replacement parts` : ''} />
       ) : (
         <SelectorGrid
           variant="categories"

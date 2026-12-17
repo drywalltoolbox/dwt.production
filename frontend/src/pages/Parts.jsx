@@ -28,7 +28,7 @@ function PartsHero({ brand = '' }) {
 
 export default function Parts() {
   const location = useLocation();
-  const { brandSlug = '' } = useParams();
+  const { brandSlug = '', categorySlug = '' } = useParams();
   const searchParams = useMemo(() => new URLSearchParams(location.search), [location.search]);
   const hasSchematicRouteState = location.pathname.startsWith('/parts/schematics/')
     || ['schematic_brand', 'schematic_category', 'schematic'].some((key) => searchParams.has(key));
@@ -53,7 +53,7 @@ export default function Parts() {
 
   return (
     <div className="dtb-parts-page">
-      <PartsHero brand={query.brands?.[0] || ''} />
+      {!categorySlug && <PartsHero brand={query.brands?.[0] || ''} />}
       <ProductsCatalogPlatform title="Parts" isPartsFilter={1} />
     </div>
   );
