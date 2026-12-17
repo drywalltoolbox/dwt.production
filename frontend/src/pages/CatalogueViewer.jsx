@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 import { ChevronRight, Tag } from 'lucide-react';
 import SEOHead from '../components/shared/SEOHead';
+import Breadcrumb from '../components/shared/Breadcrumb.jsx';
 import FlipbookViewer from '../components/catalogues/FlipbookViewer.jsx';
 import { getCatalogue } from '../data/catalogues.js';
 import '../styles/catalogues.css';
@@ -40,11 +41,11 @@ export default function CatalogueViewer() {
         description={catalogue.description}
         canonical={`/catalogues/${catalogue.slug}`}
       />
-      <nav className="catalogues-breadcrumb" aria-label="Breadcrumb">
-        <Link to="/catalogues/">Catalogues</Link>
-        <ChevronRight size={15} aria-hidden="true" />
-        <span aria-current="page">{catalogue.brand}</span>
-      </nav>
+      <Breadcrumb items={[
+        { label: 'Home', path: '/' },
+        { label: 'Catalogues', path: '/catalogues/' },
+        { label: catalogue.brand },
+      ]} className="dtb-breadcrumb-bar--compact" />
       <header className="catalogues-reader-heading">
         <div className="catalogues-reader-heading__title">
           <h1>{catalogue.title}</h1>

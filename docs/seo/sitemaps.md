@@ -149,10 +149,13 @@ The WordPress virtual `robots.txt` filter removes duplicate `Sitemap:` declarati
 
 The production React robots source permits the exact public, read-only
 `/wp-json/dtb/v1/design/config` resource used to render published storefront
-tokens. Its response is marked `X-Robots-Tag: noindex, follow`; the broader
-`/wp-json/` disallow remains in place for cart, account, session, and operator
-routes. Other public REST resources are not opened to crawlers without a
-rendering need and an explicit review of their response data.
+tokens and `/wp-json/dtb/v1/schematics`, which supplies published schematic
+pages and their callouts to the React viewer, and `/wp-json/wp/v2/guides`, which
+supplies published guide content and links. These public data responses are
+marked `X-Robots-Tag: noindex, follow`; the broader `/wp-json/` disallow remains
+in place for cart, account, session, and operator routes. Other public REST
+resources are not opened to crawlers without a rendering need and an explicit
+review of their response data.
 
 Client-side account, cart, checkout, order, repair/return/support status, preview,
 and error routes emit `noindex, follow` through the shared frontend SEO policy.

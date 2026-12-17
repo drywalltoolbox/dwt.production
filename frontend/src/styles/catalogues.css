@@ -7,19 +7,6 @@
   color: var(--dtb-text, #0f172a);
 }
 
-.catalogues-breadcrumb {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  font-size: 0.9375rem;
-  color: #475a77;
-  margin-bottom: 0.45rem;
-}
-.catalogues-breadcrumb a { color: #183253; text-decoration: none; }
-.catalogues-breadcrumb a:hover { text-decoration: underline; }
-.catalogues-breadcrumb svg { color: #8291a7; }
-
 .catalogues-reader-heading {
   display: flex;
   align-items: center;

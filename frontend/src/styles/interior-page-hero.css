@@ -86,9 +86,19 @@
   margin-bottom: clamp(0.85rem, 1.5vw, 1.25rem);
 }
 
+.dtb-catalog-brand-layout .product-selector--brand-products > .dtb-interior-hero {
+  width: calc(100% + (2 * var(--dtb-viewport-gutter)));
+  margin-left: calc(-1 * var(--dtb-viewport-gutter));
+  margin-right: calc(-1 * var(--dtb-viewport-gutter));
+  margin-bottom: clamp(0.85rem, 1.5vw, 1.25rem);
+}
+
 @media (max-width: 767px) {
   .dtb-catalog-category-layout > .dtb-interior-hero,
   .dtb-catalog-brand-layout .products-brand-selector > .dtb-interior-hero {
+    margin-bottom: 0.75rem;
+  }
+  .dtb-catalog-brand-layout .product-selector--brand-products > .dtb-interior-hero {
     margin-bottom: 0.75rem;
   }
 }

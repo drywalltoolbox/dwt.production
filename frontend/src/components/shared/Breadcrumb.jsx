@@ -2,13 +2,12 @@ import { Link } from 'react-router-dom';
 import '../../styles/breadcrumb.css';
 
 /** Render the route hierarchy; filter state and removal belong to the catalog panel. */
-export default function Breadcrumb({ items = [], tone = 'default', className = '' }) {
+export default function Breadcrumb({ items = [], className = '' }) {
   const hasPath = items.length > 0;
   if (!hasPath) return null;
 
   const classes = [
     'dtb-breadcrumb-bar',
-    tone === 'inverse' ? 'dtb-breadcrumb-bar--inverse' : '',
     className,
   ].filter(Boolean).join(' ');
 

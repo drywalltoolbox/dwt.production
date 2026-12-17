@@ -26,6 +26,7 @@ final class DTB_GuideContentController {
 		add_action( 'save_post_' . self::POST_TYPE, [ self::class, 'save_editorial_meta' ], 20, 3 );
 		add_filter( 'rest_' . self::POST_TYPE . '_query', [ self::class, 'filter_rest_indexable_query' ], 10, 2 );
 		add_filter( 'rest_' . self::POST_TYPE . '_collection_params', [ self::class, 'register_collection_params' ] );
+		add_filter( 'rest_post_dispatch', [ self::class, 'mark_public_collection_noindex' ], 10, 3 );
 		add_filter( 'rest_pre_insert_' . self::POST_TYPE, [ self::class, 'require_editorial_hero' ], 10, 2 );
 		add_filter( 'rest_prepare_' . self::POST_TYPE, [ self::class, 'sanitize_public_rest_content' ], 10, 3 );
 		add_filter( 'dtb_storefront_guide_route', [ self::class, 'resolve_storefront_route' ], 10, 2 );
@@ -296,6 +297,15 @@ final class DTB_GuideContentController {
 			$data['excerpt']['rendered'] = wp_kses_post( $data['excerpt']['rendered'] );
 		}
 		$response->set_data( $data );
+		return $response;
+	}
+
+	/** Keep the public guide data fetchable for rendering without indexing its JSON URL. */
+	public static function mark_public_collection_noindex( $response, WP_REST_Server $server, WP_REST_Request $request ) {
+		unset( $server );
+		if ( $response instanceof WP_REST_Response && '/wp/v2/guides' === $request->get_route() ) {
+			$response->header( 'X-Robots-Tag', 'noindex, follow' );
+		}
 		return $response;
 	}
 

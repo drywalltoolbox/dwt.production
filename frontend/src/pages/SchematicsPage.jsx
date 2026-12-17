@@ -24,7 +24,7 @@ import { useLocation } from 'react-router-dom';
 import AppErrorBoundary from '../components/system/AppErrorBoundary';
 import SEOHead from '../components/shared/SEOHead';
 import InteriorPageHero from '../components/shared/InteriorPageHero.jsx';
-import { buildBreadcrumbSchema } from '../utils/schema';
+import { buildBreadcrumbSchema, buildPartsLandingSchema } from '../utils/schema';
 import { useSchematicRouteState } from '../hooks/useSchematicRouteState';
 import { useSchematicCatalog } from '../hooks/useSchematicCatalog';
 import SchematicsCatalog from '../components/schematics/SchematicsCatalog';
@@ -115,10 +115,10 @@ function SchematicsPageInner() {
     };
   }, [isViewer]);
 
-  const title = 'Replacement Parts';
+  const title = 'Drywall Tool Replacement Parts & Schematics';
   const description = isViewer
     ? 'Interactive parts schematic with linked replacement parts.'
-    : 'Choose a manufacturer to browse replacement parts or explore published tool schematics.';
+    : 'Find replacement parts for drywall tools by brand, model, or part number. Use tool schematics to identify callouts, then verify fit before ordering.';
 
   return (
     <>
@@ -127,18 +127,21 @@ function SchematicsPageInner() {
         description={description}
         canonical="/parts"
         noindex={Boolean(location.search)}
-        schema={buildBreadcrumbSchema([
-          { name: 'Home', path: '/' },
-          { name: 'Replacement Parts', path: '/parts' },
-        ])}
+        schema={[
+          buildBreadcrumbSchema([
+            { name: 'Home', path: '/' },
+            { name: 'Replacement Parts', path: '/parts' },
+          ]),
+          buildPartsLandingSchema(catalog.brands),
+        ]}
       />}
 
       {isCatalogLanding && (
         <InteriorPageHero
           id="dtb-schematics-hero-title"
           breadcrumbs={[{ label: 'Home', path: '/' }, { label: 'Replacement Parts' }]}
-          title="Replacement Parts"
-          description="Choose a manufacturer to shop replacement parts or find a part through its tool schematic."
+          title="Drywall Tool Replacement Parts"
+          description="Search by part number or tool model, browse replacement parts by brand, or use a tool schematic to identify a callout."
         />
       )}
 

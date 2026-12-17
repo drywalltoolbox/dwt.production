@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import DOMPurify from 'dompurify';
 import { Link, useLocation } from 'react-router-dom';
-import { ArrowLeft, ChevronRight, Clock3 } from 'lucide-react';
+import { ArrowLeft, Clock3 } from 'lucide-react';
 import SEOHead from '../shared/SEOHead.jsx';
+import Breadcrumb from '../shared/Breadcrumb.jsx';
 import { formatGuideDate, getGuideBySlug } from '../../api/guides.js';
 import { canonicalSiteUrl } from '../../utils/siteUrl.js';
 import '../../styles/help-resources.css';
@@ -66,7 +67,12 @@ export default function HelpWordPressArticle() {
   const title = guide.seoTitle || guide.title;
   return <main className="help-page help-article-page help-guide-page help-resource-shell">
     <SEOHead title={title} description={description} canonical={`/help/guides/${guide.slug}`} og={{ type: 'article', image: guide.image.src, imageAlt: guide.image.alt }} schema={schema} noindex={guide.noindex} />
-    <nav className="help-breadcrumbs" aria-label="Breadcrumb"><Link to="/help">Help Center</Link><ChevronRight size={15} aria-hidden="true" /><Link to="/help/guides">Blog &amp; Guides</Link><ChevronRight size={15} aria-hidden="true" /><span aria-current="page">{guide.title}</span></nav>
+    <Breadcrumb items={[
+      { label: 'Home', path: '/' },
+      { label: 'Help Center', path: '/help' },
+      { label: 'Blog & Guides', path: '/help/guides' },
+      { label: guide.title },
+    ]} className="dtb-breadcrumb-bar--compact" />
     <article className="help-guide-article">
       <header className="help-guide-article__header"><span className="help-section-eyebrow">Drywall Toolbox · Blog &amp; Guides</span><h1>{guide.title}</h1>{guide.excerpt && <p className="help-guide-article__excerpt">{guide.excerpt}</p>}<p className="help-guide-article__meta">{formatGuideDate(guide.date) && <time dateTime={guide.date}><Clock3 size={15} aria-hidden="true" />{formatGuideDate(guide.date)}</time>}<span>{guide.readMinutes} min read</span></p>
       <figure className="help-guide-article__hero"><img className="help-guide-article__image" src={guide.image.src} srcSet={guide.image.srcSet} sizes="100vw" alt={guide.image.alt} width={guide.image.width} height={guide.image.height} fetchPriority="high" decoding="async" /></figure></header>

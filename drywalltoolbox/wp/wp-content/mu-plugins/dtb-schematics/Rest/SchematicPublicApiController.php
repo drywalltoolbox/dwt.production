@@ -43,6 +43,7 @@ function dtb_schematics_public_api_apply_cache_headers( WP_REST_Request $request
 	$etag = '"' . md5( $etag_seed ) . '"';
 	$response->header( 'Cache-Control', 'public, max-age=' . max( 0, $ttl ) );
 	$response->header( 'ETag', $etag );
+	$response->header( 'X-Robots-Tag', 'noindex, follow' );
 
 	$if_none_match = $request->get_header( 'if_none_match' );
 	return is_string( $if_none_match ) && trim( $if_none_match ) === $etag;

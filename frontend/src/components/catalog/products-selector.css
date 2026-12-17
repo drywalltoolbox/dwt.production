@@ -36,16 +36,6 @@
   background: #f8fbff;
 }
 
-.products-brand-selector__breadcrumb-shell {
-  position: absolute;
-  top: 0;
-  left: var(--dtb-viewport-gutter);
-  z-index: 5;
-  width: min(36%, 42rem);
-  min-height: 2.75rem;
-  padding: 0.7rem 0 0.3rem;
-}
-
 .products-brand-selector__hero-content {
   position: relative;
   z-index: 3;
@@ -836,12 +826,6 @@
     flex-direction: column;
   }
 
-  .products-brand-selector__breadcrumb-shell {
-    left: var(--dtb-viewport-gutter);
-    width: calc(100% - (2 * var(--dtb-viewport-gutter)));
-    min-height: 2.6rem;
-    padding-top: 0.55rem;
-  }
 
   .products-brand-selector__hero-media {
     order: 1;

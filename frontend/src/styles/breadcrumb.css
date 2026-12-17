@@ -1,4 +1,6 @@
 /* Shared storefront breadcrumb + removable active-filter trail.
+   The full-view PDP is the visual reference: uppercase slash-separated links
+   on wide screens and a compact chevron path on narrow screens.
    Adapted from CodeFronts "E-Commerce Filter & Attribute Breadcrumb Navigation
    Component" (MIT). The demo wrapper and palette are replaced with DTB tokens;
    the semantic path <ol> and active-filter <ul> remain intact. */
@@ -10,8 +12,8 @@
   min-width: 0;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.65rem 1rem;
-  margin: 0 0 1.1rem;
+  gap: 0;
+  margin: 0 0 0.7rem;
   color: var(--dtb-muted, #64748b);
 }
 
@@ -24,7 +26,7 @@
   min-width: 0;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.12rem;
+  gap: 0.35rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -40,11 +42,11 @@
   /* Use the CSS code point rather than a literal UTF-8 glyph. SiteGround's
      static CSS response does not declare a character set, so literal glyphs
      can otherwise be decoded as mojibake (for example, `â€º`). */
-  content: "\203A";
-  margin: 0 0.18rem;
-  color: color-mix(in srgb, currentColor 40%, transparent);
-  font-size: 0.78rem;
-  font-weight: 650;
+  content: '/';
+  margin-inline: 0.22rem;
+  color: #a39a8e;
+  font-size: 0.68rem;
+  font-weight: 500;
   line-height: 1;
 }
 
@@ -52,14 +54,20 @@
 .dtb-breadcrumb__action,
 .dtb-breadcrumb__current {
   display: inline-flex;
-  min-height: 1.8rem;
+  min-height: 0;
   align-items: center;
-  padding: 0.24rem 0.65rem;
-  border: 1px solid #e1e8f2;
-  border-radius: 999px;
-  background: #f8fafc;
-  font-size: 0.75rem;
-  line-height: 1.1;
+  max-width: 100%;
+  overflow: visible;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 0.68rem;
+  font-weight: 580;
+  letter-spacing: 0.13em;
+  line-height: 1.3;
+  text-transform: uppercase;
   text-decoration: none;
 }
 
@@ -67,7 +75,7 @@
    constrained hero chrome. Route styles own placement only; this keeps the
    type scale, spacing, truncation and filter-chip treatment identical. */
 .dtb-breadcrumb-bar--compact {
-  margin: 0;
+  margin: 0 0 0.7rem;
 }
 
 .dtb-breadcrumb-bar--interior-hero {
@@ -107,16 +115,18 @@
 .dtb-breadcrumb__action {
   color: var(--dtb-muted, #64748b);
   cursor: pointer;
-  font: inherit;
-  font-weight: 600;
+  font-family: inherit;
+  font-size: 0.68rem;
+  font-weight: 580;
+  letter-spacing: 0.13em;
+  line-height: 1.3;
+  text-transform: uppercase;
   transition: color 150ms ease, background-color 150ms ease;
 }
 
 .dtb-breadcrumb a:hover,
 .dtb-breadcrumb__action:hover {
-  border-color: color-mix(in srgb, var(--dtb-primary, #2255ee) 24%, #e1e8f2);
   color: var(--dtb-primary, #2255ee);
-  background: color-mix(in srgb, var(--dtb-primary, #2255ee) 6%, #fff);
 }
 
 .dtb-breadcrumb a:focus-visible,
@@ -128,12 +138,10 @@
 .dtb-breadcrumb__current {
   max-width: min(46vw, 24rem);
   overflow: hidden;
-  border-color: color-mix(in srgb, var(--dtb-primary, #2255ee) 20%, #dce6f6);
-  background: color-mix(in srgb, var(--dtb-primary, #2255ee) 7%, #fff);
-  color: var(--dtb-text, #0f172a);
-  font-weight: 740;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  color: var(--dtb-primary, #2255ee);
+  text-overflow: clip;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .dtb-breadcrumb-filters {
@@ -201,75 +209,6 @@
   outline-offset: 2px;
 }
 
-/* Inverse treatment for breadcrumbs rendered inside dark merchandising heroes. */
-.dtb-breadcrumb-bar--inverse {
-  color: rgba(255, 255, 255, 0.82);
-}
-
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb a,
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb__action,
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb__current {
-  color: #fff;
-  border-color: rgba(255, 255, 255, 0.22);
-  background: rgba(255, 255, 255, 0.08);
-}
-
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb a,
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb__action {
-  opacity: 0.82;
-}
-
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb a:hover,
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb__action:hover,
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb a:focus-visible,
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb__action:focus-visible,
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb__current {
-  opacity: 1;
-}
-
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb__current {
-  border-color: rgba(255, 255, 255, 0.3);
-  background: rgba(255, 255, 255, 0.15);
-  font-weight: 740;
-}
-
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb a:hover,
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb__action:hover {
-  background: rgba(255, 255, 255, 0.08);
-}
-
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb a:focus-visible,
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb__action:focus-visible {
-  outline-color: #fff;
-}
-
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb-filter-chip {
-  border-color: rgba(255, 255, 255, 0.22);
-  background: rgba(255, 255, 255, 0.1);
-  color: #fff;
-  backdrop-filter: blur(6px);
-}
-
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb-filter-chip button {
-  background: rgba(255, 255, 255, 0.72);
-}
-
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb-filter-chip button:hover,
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb-filter-chip button:focus-visible {
-  background: #fff;
-}
-
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb-filter-chip:has(button:hover),
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb-filter-chip:has(button:focus-visible) {
-  border-color: rgba(255, 255, 255, 0.36);
-  background: rgba(255, 255, 255, 0.15);
-  color: #fff;
-}
-
-.dtb-breadcrumb-bar--inverse .dtb-breadcrumb-filter-chip button:focus-visible {
-  outline-color: #fff;
-}
-
 @media (max-width: 767px) {
   .dtb-breadcrumb-bar {
     display: flex;
@@ -302,10 +241,11 @@
 
   .dtb-breadcrumb li + li::before {
     flex: 0 0 auto;
-    margin-inline: 0.42rem;
-    color: #8b97a8;
-    font-size: 0.85rem;
-    font-weight: 600;
+    content: "\203A";
+    margin-inline: 0.28rem;
+    color: #54627e;
+    font-size: 0.9rem;
+    font-weight: 650;
   }
 
   .dtb-breadcrumb a,
@@ -314,14 +254,17 @@
     display: block;
     min-width: 0;
     max-width: 100%;
-    min-height: 2rem;
+    min-height: 0;
     overflow: hidden;
     padding: 0;
     border: 0;
     border-radius: 0;
     background: transparent;
-    font-size: 0.76rem;
-    line-height: 2rem;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: 1.35;
+    text-transform: none;
     text-overflow: ellipsis;
     white-space: nowrap;
   }
@@ -341,26 +284,21 @@
 
   .dtb-breadcrumb a:focus-visible,
   .dtb-breadcrumb__action:focus-visible {
-    outline: 0;
-    box-shadow: inset 0 -2px currentColor;
+    outline: 2px solid var(--dtb-primary, #2255ee);
+    outline-offset: 2px;
   }
 
   .dtb-breadcrumb__current {
-    color: #17243a;
-    font-weight: 760;
+    display: block;
+    min-width: 0;
+    color: var(--dtb-primary, #2255ee);
+    font-weight: 720;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 
-  .dtb-breadcrumb-bar--inverse .dtb-breadcrumb a,
-  .dtb-breadcrumb-bar--inverse .dtb-breadcrumb__action,
-  .dtb-breadcrumb-bar--inverse .dtb-breadcrumb__current {
-    border: 0;
-    background: transparent;
-  }
-
-  .dtb-breadcrumb-bar--inverse .dtb-breadcrumb a:hover,
-  .dtb-breadcrumb-bar--inverse .dtb-breadcrumb__action:hover {
-    background: transparent;
-  }
+  .dtb-breadcrumb li:not(:last-child) { flex: 0 0 auto; white-space: nowrap; }
+  .dtb-breadcrumb li:last-child { flex: 1 1 0; overflow: hidden; }
 
   .dtb-breadcrumb-filters {
     flex: 0 1 42%;
@@ -424,24 +362,6 @@
   .dtb-breadcrumb-filter-chip button:focus-visible {
     outline: 0;
     box-shadow: inset 0 0 0 2px var(--dtb-primary, #2255ee);
-  }
-
-  .dtb-breadcrumb-bar--inverse .dtb-breadcrumb-filter-chip:has(button:hover),
-  .dtb-breadcrumb-bar--inverse .dtb-breadcrumb-filter-chip:has(button:focus-visible) {
-    border-color: transparent;
-    background: transparent;
-    color: #fff;
-  }
-
-  .dtb-breadcrumb-bar--inverse .dtb-breadcrumb-filter-chip {
-    border: 0;
-    background: transparent;
-    color: #fff;
-    backdrop-filter: none;
-  }
-
-  .dtb-breadcrumb-bar--inverse .dtb-breadcrumb-filter-chip button {
-    background-color: rgba(255, 255, 255, 0.84);
   }
 
   .dtb-breadcrumb-bar--compact .dtb-breadcrumb__current {

@@ -57,17 +57,22 @@
       ]
     },
     "/parts": {
-      "title": "Drywall Tool Replacement Parts and Schematics",
-      "description": "Find replacement parts for professional drywall tools by brand and model. Browse schematics to identify callouts, then shop verified part listings.",
-      "heading": "Find Replacement Parts by Brand or Tool",
-      "intro": "Choose a manufacturer to browse replacement parts or open a tool schematic to identify a diagram callout. Check the exact part number and tool model before ordering.",
+      "title": "Drywall Tool Replacement Parts & Schematics",
+      "description": "Find drywall tool replacement parts by brand, model, or part number. Use interactive schematics to identify callouts, then verify fit before ordering.",
+      "heading": "Drywall Tool Replacement Parts",
+      "intro": "Search the replacement parts catalog by part number or product name, browse by manufacturer, or open a published tool schematic to locate a numbered component. Confirm the tool model and part number against the listing before ordering.",
       "sections": [
-        { "heading": "Identify the correct part", "text": "Use product details and tool diagrams to confirm the part you need. A shared name or appearance alone does not establish fit; verify the model and part number." },
-        { "heading": "Need help with a repair?", "text": "Review repair packages and service options if your tool needs more than a replacement part." }
+        { "heading": "Find parts by tool model or part number", "text": "If you know a part number, model number, or product name, search the parts catalog. If you are unsure which component you need, start with the manufacturer and select a tool diagram." },
+        { "heading": "Use a tool schematic to identify components", "text": "Open the diagram for the exact tool model and find the numbered callout for the component. Compare that callout and its part number with the product listing; similar names or appearance alone do not confirm compatibility." },
+        { "heading": "Check the fit before ordering", "text": "Confirm the manufacturer, tool model, callout, and part number together. If you cannot find the diagram or are uncertain about a match, contact our team with the tool model and any part reference you have." },
+        { "heading": "When a replacement part is not enough", "text": "For inspection, adjustment, or a larger rebuild, review the available drywall tool repair services and package options." }
       ],
       "links": [
+        { "label": "Shop all replacement parts", "href": "/parts?all=1" },
         { "label": "Shop tools and supplies", "href": "/products" },
-        { "label": "Compare repair packages", "href": "/repairs/packages" }
+        { "label": "Read the replacement-part identification guide", "href": "/help/guides/find-a-replacement-part" },
+        { "label": "Compare repair packages", "href": "/repairs/packages" },
+        { "label": "Contact our team", "href": "/contact" }
       ]
     },
     "/catalogues": {

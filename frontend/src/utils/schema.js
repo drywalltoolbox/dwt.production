@@ -225,6 +225,37 @@ export function buildBrandDirectorySchema(brands = []) {
   };
 }
 
+/** Build the crawlable manufacturer list shown on the replacement-parts landing page. */
+export function buildPartsLandingSchema(brands = []) {
+  const entries = Array.isArray(brands)
+    ? brands.filter((brand) => brand?.name && productBrandRouteSlug(brand.slug || brand.name))
+    : [];
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Drywall Tool Replacement Parts & Schematics',
+    description: 'Find drywall tool replacement parts by brand, model, or part number. Use tool schematics to identify callouts and verify fit before ordering.',
+    url: canonicalSiteUrl('/parts'),
+    mainEntity: {
+      '@type': 'ItemList',
+      name: 'Drywall tool brands with published parts diagrams',
+      itemListElement: entries.map((brand, index) => {
+        const slug = productBrandRouteSlug(brand.slug || brand.name);
+        return {
+          '@type': 'ListItem',
+          position: index + 1,
+          item: {
+            '@type': 'Brand',
+            name: brand.name,
+            url: canonicalSiteUrl(`/parts/brands/${slug}`),
+          },
+        };
+      }),
+    },
+  };
+}
+
 export function buildBrandCollectionSchema(brand, options = {}) {
   const { basePath = '/products/brands', collectionLabel = 'Products', description: customDescription } = options || {};
   if (!brand?.label || !brand?.slug) return null;

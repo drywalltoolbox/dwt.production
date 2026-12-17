@@ -22,7 +22,7 @@ export default function SchematicsCatalog({ catalog, routeState }) {
   if (!brandId) {
     return (
       <div className="dtb-schematics-catalog" aria-busy={status === 'loading' ? 'true' : undefined}>
-        <BrandSelector brands={brands} status={status} />
+        <BrandSelector brands={brands} status={status} catalog={catalog} />
       </div>
     );
   }
@@ -53,7 +53,7 @@ export default function SchematicsCatalog({ catalog, routeState }) {
   return (
     <div className="dtb-schematics-catalog">
       {!brandId ? (
-        <BrandSelector brands={brands} status={status} />
+        <BrandSelector brands={brands} status={status} catalog={catalog} />
       ) : !categoryId ? (
         <CategorySelector
           brandId={brandId}

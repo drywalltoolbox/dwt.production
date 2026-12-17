@@ -74,11 +74,6 @@
   .dtb-pdp-loading__summary i { animation: none; }
 }
 
-.dtb-product-page-shell > nav,
-.dtb-product-page-shell .breadcrumb {
-  margin-bottom: clamp(.8rem, 1.8vw, 1.25rem);
-}
-
 .dtb-product-page-shell .dtb-pdp,
 .dtb-product-page-shell .dtb-pdp__inner {
   width: 100%;
@@ -252,55 +247,7 @@
   width: 100%;
   min-width: 0;
   margin: 0 0 .7rem;
-  color: var(--dtb-pdp-muted);
   overflow: visible;
-}
-
-.dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb {
-  width: 100%;
-  min-width: 0;
-  overflow: visible;
-}
-
-.dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb ol {
-  flex-wrap: wrap;
-  gap: .35rem;
-  overflow: visible;
-}
-
-.dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb li {
-  min-width: 0;
-  max-width: 100%;
-}
-
-.dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb li + li::before {
-  content: '/';
-  margin-inline: .22rem;
-  color: #a39a8e;
-  font-size: .68rem;
-}
-
-.dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb a,
-.dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb__current {
-  min-height: 0;
-  max-width: 100%;
-  overflow: visible;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  color: inherit;
-  font-size: .68rem;
-  font-weight: 580;
-  letter-spacing: .13em;
-  text-transform: uppercase;
-}
-
-.dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb__current {
-  color: var(--dtb-pdp-blue);
-  white-space: normal;
-  overflow-wrap: anywhere;
-  text-overflow: clip;
 }
 
 /* Keep the accepted compact composition free of redundant hero metadata. */
@@ -646,13 +593,6 @@
     --dtb-pdp-mobile-copy: clamp(.88rem, 3.65vw, .96rem);
   }
 
-  .dtb-product-page-shell > nav,
-  .dtb-product-page-shell .breadcrumb {
-    margin-bottom: .65rem;
-    font-size: .76rem;
-    line-height: 1.3;
-  }
-
   .dtb-product-page-shell .dtb-pdp:not(.dtb-pdp--modal) .dtb-pdp__hero {
     grid-template-columns: minmax(0, 1fr);
     gap: .72rem;
@@ -936,61 +876,7 @@
   .dtb-product-page-shell .dtb-pdp__breadcrumb {
     grid-area: breadcrumb;
     margin: 0;
-    color: #19284a;
     overflow: hidden;
-  }
-
-  .dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb {
-    overflow: hidden;
-  }
-
-  .dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb ol {
-    gap: .18rem;
-    flex-wrap: nowrap;
-    overflow: hidden;
-  }
-
-  .dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb li:not(:last-child) {
-    flex: 0 0 auto;
-    white-space: nowrap;
-  }
-
-  .dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb li:last-child {
-    flex: 1 1 0;
-    overflow: hidden;
-  }
-
-  .dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb li + li::before {
-    content: "\203A";
-    margin-inline: .28rem;
-    color: #54627e;
-    font-size: .9rem;
-    font-weight: 650;
-  }
-
-  .dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb a,
-  .dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb__current {
-    min-height: 0;
-    max-width: 100%;
-    padding: 0;
-    border: 0;
-    border-radius: 0;
-    background: transparent;
-    color: #19284a;
-    font-size: .78rem;
-    font-weight: 500;
-    letter-spacing: 0;
-    text-transform: none;
-  }
-
-  .dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb__current {
-    color: var(--dtb-pdp-blue);
-    font-weight: 720;
-    display: block;
-    min-width: 0;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
   }
 
   .dtb-product-page-shell .dtb-pdp-gallery {

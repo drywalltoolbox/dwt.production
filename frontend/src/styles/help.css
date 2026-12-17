@@ -347,17 +347,6 @@
 .help-banner--compact .help-banner__eyebrow { font-size: 0.9rem; }
 .help-banner--compact .help-banner__content > p { font-size: 0.87rem; }
 .help-banner--compact .help-banner__search { min-height: 3.2rem; }
-.help-center-breadcrumb {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  padding: 1rem 0;
-  color: #536984;
-  font-size: 0.9rem;
-}
-.help-center-breadcrumb a { color: #174eaa; text-decoration: none; }
-.help-center-breadcrumb a:hover { text-decoration: underline; }
 .help-topic-page { padding-bottom: 3rem; }
 .help-topic-layout {
   display: grid;

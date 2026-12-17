@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEOHead from '../shared/SEOHead.jsx';
+import Breadcrumb from '../shared/Breadcrumb.jsx';
 import { RESPONSIVE_HERO_MEDIA } from '../../assets/media/responsiveHeroMedia.js';
 import '../../styles/help-resources.css';
 
@@ -70,13 +71,12 @@ export default function HelpAutomaticTaperArticle() {
       />
 
       <article className="help-taper-guide__shell">
-        <nav className="help-breadcrumbs" aria-label="Breadcrumb">
-          <Link to="/help">Help Center</Link>
-          <ArrowRight size={14} aria-hidden="true" />
-          <Link to="/help/guides">Blog &amp; Guides</Link>
-          <ArrowRight size={14} aria-hidden="true" />
-          <span aria-current="page">Automatic Tapers</span>
-        </nav>
+        <Breadcrumb items={[
+          { label: 'Home', path: '/' },
+          { label: 'Help Center', path: '/help' },
+          { label: 'Blog & Guides', path: '/help/guides' },
+          { label: 'Automatic Tapers' },
+        ]} className="dtb-breadcrumb-bar--compact" />
 
         <header className="help-taper-guide__hero">
           <div className="help-taper-guide__hero-copy">

@@ -31,7 +31,7 @@ export function ToolTypeTile({ category, showSelectorChevron = false, brand = ''
   const Tile = pending ? 'span' : Link;
   return (
     <Tile
-      {...(pending ? { 'aria-hidden': true } : { to: category?.to || buildCategoryPageUrl(category.slug, brand) })}
+      {...(pending ? { 'aria-hidden': true } : { to: category?.href || buildCategoryPageUrl(category.slug, brand) })}
       className={`dtb-tool-type-tile${hasImage ? '' : ' dtb-tool-type-tile--no-image'}${showSelectorChevron ? ' dtb-tool-type-tile--selector' : ''}`}
     >
       <span className="dtb-tool-type-tile__media">

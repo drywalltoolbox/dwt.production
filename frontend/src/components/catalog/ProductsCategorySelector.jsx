@@ -1,4 +1,5 @@
 import BackButton from '../shared/BackButton.jsx';
+import InteriorPageHero from '../shared/InteriorPageHero.jsx';
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { brandToSlug } from '../../utils/catalogUrlState.js';
@@ -331,12 +332,27 @@ export default function ProductsCategorySelector({
               className="product-brand-header-logo"
             />
           )}
-          <div className={logoOnlyHeader && brandLogo ? 'sr-only' : 'product-selector-header-copy'}>
-            <h1>{headerTitle || `Shop ${brand} by category`}</h1>
-            {!logoOnlyHeader && <p>{headerDescription || 'Choose a category to browse this brand’s products.'}</p>}
-          </div>
+          {!compactBrandRail && (
+            <div className={logoOnlyHeader && brandLogo ? 'sr-only' : 'product-selector-header-copy'}>
+              <h1>{headerTitle || `Shop ${brand} by category`}</h1>
+              {!logoOnlyHeader && <p>{headerDescription || 'Choose a category to browse this brand’s products.'}</p>}
+            </div>
+          )}
         </div>
       </div>
+
+      {compactBrandRail && (
+        <InteriorPageHero
+          id="dtb-brand-products-hero-title"
+          title={`Products from ${brand}`}
+          description={`Browse the full ${brand} product catalog, or choose a category to narrow your results.`}
+          breadcrumbs={[
+            { label: 'Home', path: '/' },
+            { label: 'Brands', path: '/products/brands' },
+            { label: brand },
+          ]}
+        />
+      )}
 
       {compactBrandRail ? (
         <ShopByToolType categories={normalizedCategories} brand={brandSlug || brand} />

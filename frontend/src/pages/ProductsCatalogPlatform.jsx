@@ -258,6 +258,12 @@ function canonicalCategoryKey(category = {}) {
   return canonicalDisplayCategoryId(raw);
 }
 
+function isReplacementPartsCategory(category = {}) {
+  return [category.slug, category.key, category.label, category.name]
+    .filter(Boolean)
+    .some((value) => ['parts', 'replacement_parts', 'repair_parts'].includes(canonicalDisplayCategoryId(value)));
+}
+
 function mergeCategoryEntries(items = []) {
   const merged = new Map();
 
@@ -527,13 +533,17 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
       .filter(Boolean);
 
     if (isBrandCategorySelectorRoute) {
+      const replacementPartsCategory = categories.find(isReplacementPartsCategory);
+      const toolCategories = categories.filter((category) => !isReplacementPartsCategory(category));
       categories.push({
         key: 'replacement-parts-brand-link',
         slug: 'replacement-parts',
         name: 'Replacement Parts',
         count: 0,
-        to: `/parts/brands/${encodeURIComponent(brandSlug)}`,
+        preview: replacementPartsCategory?.preview,
+        href: `/parts/brands/${encodeURIComponent(brandSlug)}`,
       });
+      return toolCategories.concat(categories[categories.length - 1]);
     }
 
     return categories;
@@ -613,14 +623,22 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
       const navGroup = normalizeCatalogNavigationGroups(storefrontNavigation?.shop)
         .find((group) => group.slug === categoryPathSlug);
       const children = navGroup?.children || displayCategory?.children || [];
+      const brandCategoryKeys = selectedBrand
+        ? new Set(mergeCategoryEntries(getDisplayCategoriesForBrand(
+          facets?.displayCategoriesByBrand,
+          selectedBrandFacet,
+          selectedBrand,
+          brandSlug,
+        )).map(canonicalCategoryKey))
+        : null;
       return children
         .map((child) => ({
           ...child,
           name: child?.label || child?.name || '',
         }))
-        .filter((child) => child.name && child.slug);
+        .filter((child) => child.name && child.slug && (!brandCategoryKeys || brandCategoryKeys.has(canonicalCategoryKey(child))));
     },
-    [displayCategory?.children, categoryPathSlug, storefrontNavigation?.shop],
+    [brandSlug, displayCategory?.children, facets?.displayCategoriesByBrand, categoryPathSlug, selectedBrand, selectedBrandFacet, storefrontNavigation?.shop],
   );
 
   const allProductsToolTypes = useMemo(
@@ -949,7 +967,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
           transient API state must not flip a public URL to noindex. Search-result
           URLs and confirmed missing taxonomy/brand routes remain excluded. */}
         <SEOHead title={canonicalCatalogPage ? `${pageSeoTitle} - Page ${seoPage}` : pageSeoTitle} description={pageSeoDescription} canonical={canonicalCatalogPage ? `${canonicalUrl}?page=${seoPage}` : canonicalUrl} schema={seoPage > 1 ? undefined : pageSeoSchema} noindex={(isPartsBrandRoute && !isPartsBrandSelectorRoute) || Boolean(searchQuery) || catalogFiltered || taxonomyPagination || invalidProductsPage || brandSeoNotFound || categorySeoNotFound} />
-      <div className={`dtb-container dtb-container--fluid py-4 pt-6${isCategoryPageRoute ? ' dtb-catalog-category-layout' : ''}${showBrandLanding ? ' dtb-catalog-brand-layout' : ''}${!isCategoryPageRoute && isCategoryProductRoute ? ' dtb-catalog-category-product-layout' : ''}`}>
+      <div className={`dtb-container dtb-container--fluid py-4 pt-6${isCategoryPageRoute ? ' dtb-catalog-category-layout' : ''}${showBrandLanding || isBrandCategorySelectorRoute ? ' dtb-catalog-brand-layout' : ''}${!isCategoryPageRoute && isCategoryProductRoute ? ' dtb-catalog-category-product-layout' : ''}`}>
         {isCategoryPageRoute && (
           displayCategory ? (
             <>
@@ -965,7 +983,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
                 onAddToCart={handleAddToCart}
                 onOpenProduct={openModal}
               />
-              {Array.isArray(displayCategory.children) && displayCategory.children.length > 0 && (
+              {categoryToolTypes.length > 0 && (
                 <ShopByToolType categories={categoryToolTypes} pending={categoryMeta?.slug !== categoryPathSlug} parentLabel={displayCategory.label} brand={selectedBrandFacet?.slug || selectedBrand} />
               )}
             </>
@@ -1075,10 +1093,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
             allProductsLabel={isPartsPage ? 'All Parts' : 'All Products'}
           />
           {(isBrandCategorySelectorRoute || isPartsBrandSelectorRoute) && (
-            <section id={isPartsBrandSelectorRoute ? 'dtb-parts-brand-products' : 'dtb-brand-products'} aria-labelledby="dtb-brand-products-heading" className="mt-8">
-              <h2 id="dtb-brand-products-heading" className="text-2xl font-bold mb-5">
-                {isPartsBrandSelectorRoute ? 'Replacement parts from' : 'Products from'} {brandSeoName}
-              </h2>
+            <section id={isPartsBrandSelectorRoute ? 'dtb-parts-brand-products' : 'dtb-brand-products'} aria-label={`${isPartsBrandSelectorRoute ? 'Replacement parts' : 'Products'} from ${brandSeoName}`} className="mt-8">
               {productsError && !itemsLoading && mappedProducts.length === 0 && (
                 <CatalogError title="Unable to load products" message="Please try again." onRetry={() => window.location.reload()} />
               )}

@@ -34,10 +34,10 @@ export default function ToolSetsKitsExperience({ category, breadcrumbs = [], pro
   return (
     <section className="dtb-toolsets-page" aria-label="Tool Sets and Kits">
       {brandLogo && <div className="dtb-toolsets-brand-context"><img src={brandLogo} alt={`${brandLabel || brand || 'Manufacturer'} logo`} /></div>}
-      <div className="dtb-toolsets-hero">
       <div className="dtb-toolsets-hero__crumbs">
-        <Breadcrumb items={breadcrumbs} tone="inverse" className="dtb-breadcrumb-bar--compact" />
+        <Breadcrumb items={breadcrumbs} className="dtb-breadcrumb-bar--compact" />
       </div>
+      <div className="dtb-toolsets-hero">
         <div className="dtb-toolsets-hero__copy">
           <p>Taping &amp; Finishing Tools</p>
           <h1>{category.label}</h1>

@@ -2,14 +2,13 @@ import { useEffect } from 'react';
 import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import { ArrowLeft, ChevronDown, ChevronRight } from 'lucide-react';
 import SEOHead from '../shared/SEOHead.jsx';
+import Breadcrumb from '../shared/Breadcrumb.jsx';
 import ToolSetBuyingGuide from '../catalog/ToolSetBuyingGuide.jsx';
 import { FAQ_CATEGORIES } from '../../data/helpFaqs.js';
 import { HelpHero } from './HelpCenterHome.jsx';
 
 export function HelpBreadcrumb({ current }) {
-  return <nav className="help-center-breadcrumb" aria-label="Breadcrumb">
-    <Link to="/help">Help Center</Link><ChevronRight size={15} aria-hidden="true" /><span aria-current="page">{current}</span>
-  </nav>;
+  return <Breadcrumb items={[{ label: 'Home', path: '/' }, { label: 'Help Center', path: '/help' }, { label: current }]} className="dtb-breadcrumb-bar--compact" />;
 }
 
 export default function HelpTopics() {

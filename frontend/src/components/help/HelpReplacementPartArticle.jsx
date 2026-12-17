@@ -1,6 +1,7 @@
 import { ArrowRight, Check, ClipboardList, FileSearch, Hash, HelpCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEOHead from '../shared/SEOHead.jsx';
+import Breadcrumb from '../shared/Breadcrumb.jsx';
 import { RESPONSIVE_HERO_MEDIA } from '../../assets/media/responsiveHeroMedia.js';
 import '../../styles/help-resources.css';
 
@@ -30,7 +31,12 @@ export default function HelpReplacementPartArticle() {
     <div className="help-page help-article-page">
       <SEOHead title="How to Identify the Right Drywall Tool Part" description="A Drywall Toolbox step-by-step guide to identifying replacement parts with the exact tool model, schematic callout, and product listing." canonical="/help/guides/find-a-replacement-part" og={{ type: 'article', image: heroImage.src, imageAlt: 'A tradesperson checks a machined replacement part against its technical drawing.' }} />
       <article className="help-article-shell">
-        <nav className="help-breadcrumbs" aria-label="Breadcrumb"><Link to="/help">Help Center</Link><ArrowRight size={14} aria-hidden="true" /><Link to="/help/guides">Blog &amp; Guides</Link><ArrowRight size={14} aria-hidden="true" /><span aria-current="page">Find a replacement part</span></nav>
+        <Breadcrumb items={[
+          { label: 'Home', path: '/' },
+          { label: 'Help Center', path: '/help' },
+          { label: 'Blog & Guides', path: '/help/guides' },
+          { label: 'Find a replacement part' },
+        ]} className="dtb-breadcrumb-bar--compact" />
         <header className="help-article-header">
           <span className="help-article-eyebrow">Drywall Toolbox field guide · Parts & schematics</span>
           <h1>How to identify the right <span>replacement part</span></h1>

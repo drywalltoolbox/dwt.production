@@ -767,6 +767,55 @@
   .dtb-schematics-page__content--viewer .dtb-schematic-viewer__toolbar .dtb-schematic-viewer__brand-logo { max-width: 82px; }
 }
 
+/* Canonical callout interaction treatment. Every occurrence keeps its
+   authored hit geometry (point, circle, rectangle, or polygon), while hover,
+   keyboard focus, and selection share one blue outline, wash, and glow.
+   These rules intentionally follow the legacy breakpoint rules above so
+   brand/tool data cannot select a different visual treatment by shape. */
+.dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot {
+  transition: background-color 180ms ease, border-color 180ms ease,
+    outline-color 180ms ease, outline-offset 180ms ease, box-shadow 180ms ease,
+    opacity 180ms ease, filter 180ms ease;
+}
+
+.dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot:hover,
+.dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot:focus-visible,
+.dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot--selected,
+.dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot--selected:hover {
+  border: 1.5px solid #2255ee !important;
+  outline: 2px solid rgba(37, 99, 235, .24) !important;
+  outline-offset: 1px;
+  background: rgba(37, 99, 235, .055) !important;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, .12), 0 0 11px rgba(37, 99, 235, .42) !important;
+}
+
+.dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot:focus-visible {
+  outline-width: 3px !important;
+  outline-color: rgba(37, 99, 235, .72) !important;
+  outline-offset: 3px;
+}
+
+.dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot::before,
+.dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot::after {
+  content: none !important;
+  animation: none !important;
+}
+
+@media (hover: none) {
+  .dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot:not(.hotspot--selected):not(:focus-visible) {
+    border-color: transparent !important;
+    outline: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot {
+    transition: none !important;
+  }
+}
+
 /* Brand selector identity is a centered stack: logo first, title directly
    below it. Keep the back affordance in its own reserved grid track. */
 .product-selector--schematics .product-selector-header {
