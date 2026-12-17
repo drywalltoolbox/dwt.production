@@ -12,7 +12,8 @@ export function buildSchematicSeoTitle(brand, tool, variant = null) {
     const escapedSku = sku.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     name = name.replace(new RegExp(`(?<![a-z0-9])\\(?${escapedSku}\\)?(?![a-z0-9])`, 'gi'), '');
   }
-  name = name.trim().replace(/\b(Box Handle) Assemblies(?=\s*(?:\(|$))/i, '$1')
+  name = name.trim()
+    .replace(/\s+Parts(?:\s+Diagram)?$/i, '')
     .replace(/\s+Parts (?:Schematic )?Diagram(?:\s*&\s*Schematic)?$/i, '').trim();
   return [maker, sku || label, name, 'Parts Diagram'].filter(Boolean).join(' ');
 }

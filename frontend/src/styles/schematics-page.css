@@ -30,6 +30,7 @@
   margin: 2rem auto 3rem;
   padding-inline: max(1rem, var(--dtb-viewport-gutter, 0px));
   min-width: 0;
+  scroll-margin-top: calc(var(--header-height, 72px) + 1rem);
 }
 
 .dtb-schematic-linked-catalog__heading {
@@ -475,9 +476,51 @@
    in SchematicPageTabs below it) — matches old .viewer-top-bar. */
 
 .dtb-schematic-viewer {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: var(--dtb-space-3);
+}
+
+.dtb-schematic-catalog-jump {
+  position: absolute;
+  z-index: 30;
+  inset-inline-start: 50%;
+  inset-block-end: 0.8rem;
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  padding: 0;
+  color: var(--dtb-primary, #2455ee);
+  background: color-mix(in srgb, white 94%, transparent);
+  border: 1px solid color-mix(in srgb, var(--dtb-primary, #2455ee) 26%, white);
+  border-radius: 999px;
+  box-shadow: 0 5px 18px rgba(15, 35, 75, 0.16);
+  cursor: pointer;
+  transform: translateX(-50%);
+  animation: dtb-schematic-catalog-nudge 2.2s ease-in-out infinite;
+  transition: background-color 160ms ease, box-shadow 160ms ease, color 160ms ease;
+}
+
+.dtb-schematic-catalog-jump:hover {
+  color: white;
+  background: var(--dtb-primary, #2455ee);
+  box-shadow: 0 7px 22px rgba(15, 35, 75, 0.22);
+}
+
+.dtb-schematic-catalog-jump:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--dtb-primary, #2455ee) 48%, white);
+  outline-offset: 3px;
+}
+
+@keyframes dtb-schematic-catalog-nudge {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 4px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dtb-schematic-catalog-jump { animation: none; transition: none; }
 }
 
 .dtb-schematic-viewer__header {

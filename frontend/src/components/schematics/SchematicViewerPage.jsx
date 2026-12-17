@@ -9,7 +9,7 @@ import { useMemo, useState } from 'react';
 import SEOHead from '../shared/SEOHead';
 import { buildBreadcrumbSchema } from '../../utils/schema';
 import { buildSchematicSeoTitle } from '../../utils/schematicSeoTitle.js';
-import { AlertTriangle } from 'lucide-react';
+import { AlertTriangle, ChevronDown } from 'lucide-react';
 import { useSchematicDetail } from '../../hooks/useSchematicDetail';
 import { humanizeLabel, normalizePartRef } from '../../utils/string.js';
 import {
@@ -89,7 +89,7 @@ function LinkedPartsCatalog({ schematic, activePage, pageTitle }) {
     : 'Showing 0 parts';
 
   return (
-    <section className="dtb-schematic-linked-catalog dtb-catalog-listing-page" aria-labelledby="dtb-schematic-linked-catalog-title">
+    <section id="dtb-schematic-linked-catalog" className="dtb-schematic-linked-catalog dtb-catalog-listing-page" aria-labelledby="dtb-schematic-linked-catalog-title" tabIndex={-1}>
       <div className="dtb-schematic-linked-catalog__heading">
         <div>
           <h2 id="dtb-schematic-linked-catalog-title">{title}</h2>
@@ -139,23 +139,57 @@ export default function SchematicViewerPage({
   return String(value || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
-function removeVariantDescriptor(toolName, variantLabel) {
-  const label = String(variantLabel || '').replace(/[®™]/g, '').trim();
-  const match = label.match(/^(\d+(?:\.\d+)?)\s*(?:["”])?\s*(.*)$/);
-  if (!match) return toolName;
+function buildSchematicViewerTitle(toolTitle, variant, suppliedTitle = '') {
+  const source = String(suppliedTitle || toolTitle || '').trim();
+  const sku = String(variant?.sku || '').trim();
+  const label = String(variant?.variant_label || variant?.label || '')
+    .replace(/\s*\([^)]*\)\s*$/, '')
+    .trim();
+  let name = source
+    .replace(/\s+Schematic\s*$/i, '')
+    .replace(/\s+Parts(?:\s+Diagram)?\s*$/i, '')
+    .replace(/\s*\((?:80|81)XXTT\)/gi, (match) => (sku ? '' : match));
 
-  const escapeRegExp = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const size = escapeRegExp(match[1]);
-  const descriptorWords = match[2].trim().split(/\s+/).filter(Boolean);
-  const descriptor = `\\b${size}\\s*(?:(?:["”])|-?\\s*inches?)?\\s*`
-    + descriptorWords.map(escapeRegExp).join('[®™\\s]*');
-  const normalized = String(toolName || '')
-    .replace(new RegExp(descriptor, 'i'), '')
+  if (sku) {
+    const escapedSku = sku.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    name = name.replace(new RegExp(`\\s*\\(?${escapedSku}\\)?`, 'gi'), ' ');
+  }
+
+  let displayLabel = label;
+  if (displayLabel) {
+    const labelMatch = displayLabel.match(/^(\d+(?:\.\d+)?)\s*(?:(?:["”])|(?:-?\s*inch(?:es)?))?\s*(.*)$/i);
+    if (labelMatch) {
+      const escapeRegExp = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const size = escapeRegExp(labelMatch[1]);
+      const descriptorWords = labelMatch[2].replace(/[®™]/g, '').trim().split(/\s+/).filter(Boolean);
+      const descriptor = `\\b${size}\\s*(?:(?:["”])|(?:-?\\s*inch(?:es)?))?\\s*`
+        + descriptorWords.map(escapeRegExp).join('[®™\\s]*');
+      name = name.replace(new RegExp(descriptor, 'gi'), ' ');
+      if (!descriptorWords.length && labelMatch[2].trim()) displayLabel = labelMatch[2].trim();
+      const isLengthOnly = /^\d+(?:\.\d+)?\s*-?\s*inch(?:es)?$/i.test(displayLabel);
+      name = isLengthOnly && /handle\s+assembl(?:y|ies)/i.test(name)
+        ? `${name} ${displayLabel}`.trim()
+        : `${displayLabel} ${name}`.trim();
+    } else {
+      const escapedLabel = displayLabel.replace(/[®™]/g, '').trim().split(/\s+/)
+        .map((word) => word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+      if (escapedLabel.length) {
+        name = name.replace(new RegExp(`\\b${escapedLabel.join('[®™\\s]*')}\\b`, 'gi'), ' ');
+      }
+      name = `${name} - ${displayLabel}`.trim();
+    }
+  }
+
+  name = name
     .replace(/\s*[-–—:]\s*(?=\()/g, ' ')
     .replace(/^\s*[-–—:]\s*/, '')
     .replace(/\s{2,}/g, ' ')
+    .replace(/\s*\(\s*\)/g, '')
     .trim();
-  return normalized || String(toolName || '').trim();
+
+  if (sku) name = `${name} (${sku})`.trim();
+  name = `${name} Parts`;
+  return name.replace(/\s{2,}/g, ' ').trim();
 }
 
 function handleSelectPart(partRef, _anchor, hotspotId) {
@@ -346,70 +380,51 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
     );
   }
 
+  const brandId = canonicalizeSchematicBrandId(detail.brand?.id || '');
+  const brandName = humanizeLabel(detail.brand?.name, brandId);
+  const toolSlug = getSchematicToolSlug(detail.id, brandId) || detail.id;
+  const toolName = detail.title || humanizeLabel(toolSlug, toolSlug);
+  const activeVariant = activePageVariant || variantNavigation.items.find(
+    (item) => String(item.id) === String(variantNavigation.activeId),
+  ) || null;
+  const viewerTitle = buildSchematicViewerTitle(toolName, activeVariant, pageTitle);
+  const title = `${buildSchematicSeoTitle(brandName, viewerTitle)} | Drywall Toolbox`;
+  const variantToolName = viewerTitle.replace(/\s+Parts$/i, '');
+  const description = `View the ${brandName} ${variantToolName} parts diagram, identify numbered callouts, and open verified replacement parts.`;
+  const canonical = canonicalPath
+    || buildToolPartsPath(detail.id, brandId, activePage?.page_number || 1, detail.pages, detail.category?.id)
+    || `/parts/schematics/${encodeURIComponent(brandId)}/${encodeURIComponent(toolSlug)}`;
+
   return (
     <>
     <div className="dtb-schematic-viewer">
-      {(() => {
-        const brandId = canonicalizeSchematicBrandId(detail.brand?.id || '');
-        const brandName = humanizeLabel(detail.brand?.name, brandId);
-        const toolSlug = getSchematicToolSlug(detail.id, brandId) || detail.id;
-        const toolName = detail.title || humanizeLabel(toolSlug, toolSlug);
-        const activeVariant = activePageVariant || variantNavigation.items.find(
-          (item) => String(item.id) === String(variantNavigation.activeId),
-        ) || null;
-        // A selected variation already identifies the exact model (for
-        // example 8034TT), so avoid repeating its generic family placeholder
-        // in the customer-facing title.
-        const variantBaseName = activeVariant?.sku
-          ? toolName.replace(/\s*\((?:80|81)XXTT\)/gi, '').trim()
-          : toolName;
-        const variantToolName = activeVariant?.variant_label
-          ? removeVariantDescriptor(variantBaseName, activeVariant.variant_label)
-          : variantBaseName;
-        const viewerTitle = pageTitle || (activeVariant
-          ? [`${activeVariant.variant_label} ${variantToolName}`.trim(), activeVariant.sku].filter(Boolean).join(' - ')
-          : `${toolName} Schematic`);
-        const title = pageTitle
-          ? `${pageTitle} | Drywall Toolbox`
-          : buildSchematicSeoTitle(brandName, variantToolName, activeVariant
-          ? { sku: activeVariant.sku, label: activeVariant.variant_label }
-          : null);
-        const description = `View the ${brandName} ${variantToolName} parts diagram, identify numbered callouts, and open verified replacement parts.`;
-        const canonical = canonicalPath
-          || buildToolPartsPath(detail.id, brandId, activePage?.page_number || 1, detail.pages, detail.category?.id)
-          || `/parts/schematics/${encodeURIComponent(brandId)}/${encodeURIComponent(toolSlug)}`;
-        return (
-          <>
-            <SEOHead
-              title={title}
-              description={description}
-              canonical={canonical}
-              noindex={typeof window !== 'undefined' && Boolean(window.location.search)}
-              schema={buildBreadcrumbSchema([
-                { name: 'Home', path: '/' },
-                { name: 'Replacement Parts', path: '/parts' },
-                { name: brandName, path: `/parts/${encodeURIComponent(getPartsBrandSlug(brandId))}` },
-                { name: pageTitle || `${brandName} ${toolName}`, path: canonical },
-              ])}
-            />
-            <div className="dtb-schematic-viewer__toolbar">
-              <SchematicHeader
-                title={viewerTitle}
-                brandName={brandName}
-                categoryName={humanizeLabel(detail.category?.name, detail.category?.id)}
-                onBack={() => onBack(detail.brand?.id, detail.category?.id)}
-              />
-              {!pagesRepresentVariants && (
-                <SchematicVariantPills
-                  variants={variantNavigation.items}
-                  activeVariantId={variantNavigation.activeId}
-                  onSelectVariant={(id) => onSelectVariant({ type: variantNavigation.mode, id })}
-                />
-              )}
-            </div>
-          </>
-        );
-      })()}
+      <SEOHead
+        title={title}
+        description={description}
+        canonical={canonical}
+        noindex={typeof window !== 'undefined' && Boolean(window.location.search)}
+        schema={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Replacement Parts', path: '/parts' },
+          { name: brandName, path: `/parts/${encodeURIComponent(getPartsBrandSlug(brandId))}` },
+          { name: viewerTitle || `${brandName} ${toolName}`, path: canonical },
+        ])}
+      />
+      <div className="dtb-schematic-viewer__toolbar">
+        <SchematicHeader
+          title={viewerTitle}
+          brandName={brandName}
+          categoryName={humanizeLabel(detail.category?.name, detail.category?.id)}
+          onBack={() => onBack(detail.brand?.id, detail.category?.id)}
+        />
+        {!pagesRepresentVariants && (
+          <SchematicVariantPills
+            variants={variantNavigation.items}
+            activeVariantId={variantNavigation.activeId}
+            onSelectVariant={(id) => onSelectVariant({ type: variantNavigation.mode, id })}
+          />
+        )}
+      </div>
 
       {pages.length === 0 ? (
         <p className="dtb-schematics-status" role="status">This schematic doesn't have any pages yet.</p>
@@ -459,8 +474,27 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
           </div>
         </>
       )}
+      {pages.length > 0 && !activePart && (
+        <button
+          type="button"
+          className="dtb-schematic-catalog-jump"
+          aria-label="Scroll to available parts"
+          onClick={() => {
+            const target = document.getElementById('dtb-schematic-linked-catalog');
+            if (!target) return;
+            const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+            target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+          }}
+        >
+          <ChevronDown size={20} strokeWidth={2.4} aria-hidden="true" />
+        </button>
+      )}
     </div>
-    <LinkedPartsCatalog schematic={detail} activePage={activePage} pageTitle={pageTitle} />
+    <LinkedPartsCatalog
+      schematic={detail}
+      activePage={activePage}
+      pageTitle={`${brandName} ${variantToolName} Parts`}
+    />
     </>
   );
 }
