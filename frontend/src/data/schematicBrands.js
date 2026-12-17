@@ -28,6 +28,15 @@ const PARTS_BRAND_SLUGS = {
   asgard: 'asgard-parts',
 };
 
+const HIDDEN_PARTS_BRAND_IDS = new Set(['asgard']);
+
+export function isPartsBrandHidden(value = '') {
+  const normalized = String(value || '').trim().toLowerCase();
+  const routeSlug = normalized.replace(/-(?:parts|tools)$/, '');
+  return HIDDEN_PARTS_BRAND_IDS.has(canonicalizeSchematicBrandId(normalized))
+    || HIDDEN_PARTS_BRAND_IDS.has(canonicalizeSchematicBrandId(routeSlug));
+}
+
 const PARTS_BRAND_ID_BY_SLUG = new Map(
   Object.entries(PARTS_BRAND_SLUGS).map(([id, slug]) => [slug, id]),
 );

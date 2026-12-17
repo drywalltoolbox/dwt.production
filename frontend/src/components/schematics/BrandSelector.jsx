@@ -5,7 +5,7 @@
  */
 import { resolveBrandLogo } from '../../utils/brandLogoAssets.js';
 import { resolveFeaturedBrandPresentation } from '../../utils/brandSelectorPresentation.js';
-import { getPartsBrandSlug } from '../../data/schematicBrands.js';
+import { getPartsBrandSlug, isPartsBrandHidden } from '../../data/schematicBrands.js';
 import { BrandSelectorCard, SelectorGrid } from '../selectors/SelectorCards.jsx';
 
 export function resolveSchematicBrandLogo(name) {
@@ -52,7 +52,7 @@ function PartsBrandCard({ brand }) {
 
 export default function BrandSelector({ brands = [], status = 'success' }) {
   const unifiedBrands = [...brands]
-    .filter((brand) => getPartsBrandSlug(brand.id))
+    .filter((brand) => getPartsBrandSlug(brand.id) && !isPartsBrandHidden(brand.id))
     .sort((a, b) => a.name.localeCompare(b.name));
   const statusMessage = status === 'loading'
     ? 'Loading parts brands…'

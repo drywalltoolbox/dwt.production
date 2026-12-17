@@ -13,7 +13,7 @@ import StorefrontSearchDock from './StorefrontSearchDock';
 import StorefrontDesktopNavigation from './StorefrontDesktopNavigation.jsx';
 import { useStorefrontNavigation } from '../../hooks/useStorefrontNavigation.js';
 import { getRepairPackageGroups } from '../../data/repairPackages.js';
-import { SCHEMATIC_BRANDS } from '../../data/schematicBrands.js';
+import { SCHEMATIC_BRANDS, isPartsBrandHidden } from '../../data/schematicBrands.js';
 import { getBrandLogo } from '../../utils/brandAssets.js';
 import { resolveCategoryThumbnail } from '../../utils/categoryThumbnailImages.js';
 import HEADER_BACKGROUND_DESKTOP_URL from '../../generated/storefront-chrome/dtb-header-background-desktop.webp';
@@ -93,7 +93,7 @@ function mapNavigationBrands(brands = []) {
 
 function buildPartsDiscoveryBrandItems(partsBrands = []) {
   const bySlug = new Map();
-  partsBrands.forEach(({ name, slug }) => {
+  partsBrands.filter(({ name, slug }) => !isPartsBrandHidden(slug || name)).forEach(({ name, slug }) => {
     bySlug.set(slug, {
       label: name,
       slug,
@@ -104,6 +104,7 @@ function buildPartsDiscoveryBrandItems(partsBrands = []) {
   });
 
   SCHEMATIC_BRANDS.forEach((brand) => {
+    if (isPartsBrandHidden(brand.id)) return;
     const slug = brandToSlug(brand.name) || brand.slug;
     const existing = bySlug.get(slug);
     bySlug.set(slug, {
