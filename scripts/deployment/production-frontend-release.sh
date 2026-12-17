@@ -67,10 +67,71 @@ collect_current_managed_files() {
 write_atomically() {
   local source="$1" relative="$2" destination temporary
   destination="$target/$relative"
-  mkdir -p "$(dirname "$destination")"
+  ensure_public_parent_directory "$relative"
   temporary="$(dirname "$destination")/.dtb-next-$(basename "$destination")-$release"
   install -m 644 "$source" "$temporary"
   mv -f "$temporary" "$destination"
+}
+
+ensure_public_parent_directory() {
+  local relative="$1" parent="$target" component directory
+  directory="${relative%/*}"
+  [[ "$directory" != "$relative" ]] || return 0
+
+  local -a components=()
+  IFS='/' read -r -a components <<< "$directory"
+  for component in "${components[@]}"; do
+    [[ -n "$component" && "$component" != "." && "$component" != ".." ]] || {
+      echo "Invalid public release directory: $relative" >&2
+      return 1
+    }
+    parent="$parent/$component"
+    [[ ! -L "$parent" ]] || {
+      echo "Symlinked public release directory is forbidden: $parent" >&2
+      return 1
+    }
+    if [[ -e "$parent" && ! -d "$parent" ]]; then
+      echo "Public release parent is not a directory: $parent" >&2
+      return 1
+    fi
+    if [[ ! -d "$parent" ]]; then
+      mkdir "$parent"
+    fi
+    # Public files need traversable directories even though private release
+    # staging intentionally runs under umask 077.
+    chmod 755 "$parent"
+  done
+}
+
+assert_public_release_permissions() {
+  local relative="$1" parent="$target" component directory mode
+  directory="${relative%/*}"
+  if [[ "$directory" != "$relative" ]]; then
+    local -a components=()
+    IFS='/' read -r -a components <<< "$directory"
+    for component in "${components[@]}"; do
+      parent="$parent/$component"
+      [[ -d "$parent" && ! -L "$parent" ]] || {
+        echo "Missing or unsafe public release directory: $parent" >&2
+        return 1
+      }
+      mode="$(stat -c '%a' "$parent")"
+      [[ "$mode" == "755" ]] || {
+        echo "Public release directory must be mode 755: $parent (found $mode)" >&2
+        return 1
+      }
+    done
+  fi
+
+  [[ -f "$target/$relative" && ! -L "$target/$relative" ]] || {
+    echo "Missing or unsafe public release file: $relative" >&2
+    return 1
+  }
+  mode="$(stat -c '%a' "$target/$relative")"
+  [[ "$mode" == "644" ]] || {
+    echo "Public release file must be mode 644: $relative (found $mode)" >&2
+    return 1
+  }
 }
 
 restore_snapshot() {
@@ -147,6 +208,10 @@ fi
 if [[ "$action" == "verify" ]]; then
   [[ -s "$record/sha256.txt" ]] || { echo "No release checksum record" >&2; exit 2; }
   (cd "$target" && sha256sum -c "$record/sha256.txt")
+  while IFS= read -r path; do
+    [[ -n "$path" ]] || continue
+    assert_public_release_permissions "$path"
+  done < "$record/files.txt"
   exit 0
 fi
 
