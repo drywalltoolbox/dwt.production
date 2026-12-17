@@ -39,17 +39,18 @@ The service maps records to the active React route contract:
 - Product variations: `/products/{product-slug}/{sku-slug}` when the published child SKU maps to exactly one variation under an indexable parent
 - Product categories: `/category/{term-slug}`
 - Brands: `/products/brands/{term-slug}`
-- Brand/category product landing pages: `/products/brands/{brand-slug}/categories/{category-slug}` when the published, visible catalog contains matching products; the route has distinct server-rendered content, a self-canonical, a brand/category breadcrumb, and a sitemap entry. Legacy `/category/{category-slug}?brand={brand-slug}` links permanently redirect to this clean route when the URL contains only that single brand filter and optional tracking parameters.
+- Brand/category product landing pages: `/products/brands/{brand-slug}/{category-slug}` when the published, visible catalog contains matching products; the route has distinct server-rendered content, a self-canonical, a brand/category breadcrumb, and a sitemap entry. Legacy `/products/brands/{brand-slug}/categories/{category-slug}` and `/category/{category-slug}?brand={brand-slug}` links permanently redirect to this clean route when the URL contains only that single brand filter and optional tracking parameters.
 - Replacement-part brand landing routes: `/parts/brands/{brand-slug}` are indexable when published replacement parts exist for the brand and are included in the parts-brand sitemap
 - Replacement-parts brand hubs: `/parts/{brand}-parts`
-- Schematic families: `/parts/{brand}-parts/{tool}-parts` when the published schematic has one public page
-- Multi-page schematics: `/parts/{brand}-parts/{tool}-parts/{page-label}` with one self-canonical URL per published sheet; the human-readable page label comes from the authoritative schematic page record
-- Single-page schematic options: `/parts/{brand}-parts/{tool}-parts/variant/{sku-slug}` when a published option has a unique official SKU
+- Replacement-parts category hubs: `/parts/{brand}-parts/{category}` as crawlable navigation state, parent-canonical and not a sitemap landing
+- Schematic families: `/parts/{brand}-parts/{category}/{tool}-parts` when the published schematic has one public page
+- Multi-page schematics: `/parts/{brand}-parts/{category}/{tool}-parts/{page-label}` with one self-canonical URL per published sheet; the page label comes from the authoritative schematic page record, or the unique official SKU when the sheet represents a distinct SKU
+- Single-page schematic options: `/parts/{brand}-parts/{category}/{tool}-parts/{sku-slug}` when a published option has a unique official SKU
 - 07TT taper body and taper head retain their established separate URLs: `/parts/tapetech-parts/tapetech-taper-body-parts` and `/parts/tapetech-parts/tapetech-taper-header-parts`
 - Static routes: the explicit public allowlist in `DTB_SitemapUrlRepository::static_routes()`, excluding `/catalogues` while its no-slash request redirects instead of returning 200
 - Guides: published, non-password-protected `dtb_guide` records that are not marked noindex; the PHP renderer resolves their initial pages from those same WordPress records. See `docs/marketing/guides-publishing.md`.
 
-Legacy schematic-brand overview URLs of the form `/parts?schematic_brand={brand}` permanently redirect to the matching canonical replacement-parts brand landing. Legacy schematic detail URLs redirect to the current brand/tool route. Multi-page schematic sheets use clean, self-canonical sheet paths. A schematic option with an official SKU uses a child route ending in `/variant/{sku-slug}` and is included in the schematic sitemap only when the family has a single public sheet. Old `?variant=` links redirect to that clean path after the option is verified against the public schematic record. Category-filter query states remain navigation state and are not emitted as indexable landing URLs. Other catalog filters remain crawlable with `noindex,follow` so crawlers can follow their links without indexing duplicate result sets.
+Legacy schematic-brand overview URLs of the form `/parts?schematic_brand={brand}` permanently redirect to the matching canonical replacement-parts brand landing. Legacy schematic detail URLs redirect to the current brand/category/tool route. Multi-page schematic sheets use clean, self-canonical sheet paths. A schematic option with an official SKU uses its SKU slug as the final path segment, with no `/variant/` marker, and is included in the schematic sitemap only when the route resolves unambiguously against the published schematic record. Old `/variant/{sku-slug}` and `?variant=` links redirect to that clean path after the option is verified against the public schematic record. Category-filter query states remain navigation state and are not emitted as indexable landing URLs. Other catalog filters remain crawlable with `noindex,follow` so crawlers can follow their links without indexing duplicate result sets.
 
 Production Apache routes the homepage and indexable public content paths
 through the WordPress front controller before serving the React shell. The
@@ -210,13 +211,13 @@ The sitemap is an allowlist, not a mirror of every React Router route. The curre
 - `/products`
 - `/products/brands`
 - `/products/brands/{brand-slug}`
-- `/products/brands/{brand-slug}/categories/{category-slug}` for each non-empty, publicly visible brand/category intersection
+- `/products/brands/{brand-slug}/{category-slug}` for each non-empty, publicly visible brand/category intersection
 - `/products/{product-slug}`
 - `/parts`
 - `/parts/{brand}-parts`
-- `/parts/{brand}-parts/categories/{category}` (crawlable navigation state; parent-canonical and not a sitemap landing)
-- `/parts/{brand}-parts/{tool}-parts` for single-page schematic families
-- `/parts/{brand}-parts/{tool}-parts/{page-label}` for each distinct public page number of multi-page schematics, after the matching frontend route release
+- `/parts/{brand}-parts/{category}` (crawlable navigation state; parent-canonical and not a sitemap landing)
+- `/parts/{brand}-parts/{category}/{tool}-parts` for single-page schematic families
+- `/parts/{brand}-parts/{category}/{tool}-parts/{page-label-or-sku}` for each distinct public sheet or uniquely routable SKU option, after the matching frontend route release
 - `/category/{term-slug}`
 - `/catalogues`
 - `/repairs`
@@ -251,7 +252,7 @@ After deploying staging or production:
 3. Confirm every sitemap URL remains on `https://drywalltoolbox.com/` and never uses the staging mount.
 4. Confirm private and utility routes are absent.
 5. Confirm product URLs use `/products/{slug}` and qualifying variation URLs use `/products/{slug}/{sku-slug}`, both resolving through the storefront.
-5d. Confirm every published schematic page has exactly one clean route, a self-canonical, one sitemap entry, and a crawlable internal link from its replacement-parts brand/category landing; multi-page sheet URLs must not use `?page=` or `?variant=`. Single-page schematic SKU options use clean `/variant/{sku-slug}` routes only when the slug resolves uniquely.
+5d. Confirm every published schematic page has exactly one clean route, a self-canonical, one sitemap entry, and a crawlable internal link from its replacement-parts brand/category landing; multi-page sheet URLs must not use `?page=` or `?variant=`. SKU options use a final SKU path segment without `/variant/` only when that slug resolves uniquely.
 5a. Inspect raw HTML before JavaScript for route-specific metadata and useful content on static, product, brand, and category pages.
 5b. Confirm `/products` contains internal links to eligible product and taxonomy URLs from the canonical catalog source.
 5c. Confirm the homepage's initial HTML contains one main heading and ordinary links to products, categories, brands, parts, and repairs before React runs.
