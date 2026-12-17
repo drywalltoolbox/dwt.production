@@ -395,7 +395,7 @@ final class DTB_SitemapUrlRepository {
 			return [];
 		}
 		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
-		$cache_key  = 'dtb_product_brand_category_urls_' . md5( $generation . '|brand-category-routes-v1' );
+		$cache_key  = 'dtb_product_brand_category_urls_' . md5( $generation . '|brand-category-routes-v2' );
 		$cached     = get_transient( $cache_key );
 		if ( is_array( $cached ) ) {
 			return $cached;
@@ -482,7 +482,7 @@ final class DTB_SitemapUrlRepository {
 						'tax_query'              => $tax_query,
 					] );
 					if ( is_array( $matches ) && ! empty( $matches ) ) {
-						$urls[] = [ 'loc' => home_url( '/products/brands/' . rawurlencode( $brand->slug ) . '/categories/' . rawurlencode( $category->slug ) ) ];
+						$urls[] = [ 'loc' => home_url( '/products/brands/' . rawurlencode( $brand->slug ) . '/' . rawurlencode( $category->slug ) ) ];
 					}
 				}
 			}
@@ -575,7 +575,7 @@ final class DTB_SitemapUrlRepository {
 		}
 
 		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
-		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|brand-category-sku-routes-v5' );
+		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|brand-category-sku-routes-v6' );
 		$cached     = get_transient( $cache_key );
 		if ( is_array( $cached ) ) {
 			return $cached;
