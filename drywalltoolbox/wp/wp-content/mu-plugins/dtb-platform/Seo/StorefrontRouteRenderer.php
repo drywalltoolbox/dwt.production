@@ -585,9 +585,13 @@ final class DTB_StorefrontRouteRenderer {
 			$leaf     = sanitize_title( $matches[3] );
 			$tool     = '';
 			$variant  = '';
+			$page     = 1;
 			$page_slug = '';
 			$prefix   = self::schematic_id_prefix( $brand ) . '-';
-			if ( defined( 'DTB_SKU_SCHEMATIC_MAP' ) && isset( DTB_SKU_SCHEMATIC_MAP[ strtoupper( $leaf ) ] ) ) {
+			if ( 'tape-tech' === $brand && 'automatic-tapers' === $category && in_array( $leaf, [ 'tapetech-taper-body-parts', 'tapetech-taper-header-parts' ], true ) ) {
+				$tool = '07tt';
+				$page = 'tapetech-taper-header-parts' === $leaf ? 2 : 1;
+			} elseif ( defined( 'DTB_SKU_SCHEMATIC_MAP' ) && isset( DTB_SKU_SCHEMATIC_MAP[ strtoupper( $leaf ) ] ) ) {
 				$sku_route = DTB_SKU_SCHEMATIC_MAP[ strtoupper( $leaf ) ];
 				$schematic_id = sanitize_key( (string) ( $sku_route['schematic_id'] ?? '' ) );
 				$mapped_category = DTB_SCHEMATIC_BRAND_CATEGORY_MAP[ $schematic_id ]['category_id'] ?? ( DTB_SCHEMATIC_BRAND_DISPLAY_MAP[ $schematic_id ]['category_id'] ?? '' );
@@ -604,7 +608,7 @@ final class DTB_StorefrontRouteRenderer {
 			} else {
 				return null;
 			}
-			return [ 'brand' => $brand, 'tool' => sanitize_key( $tool ), 'variant' => $variant, 'page' => 1, 'page_slug' => $page_slug, 'category' => $category, 'legacy' => false ];
+			return [ 'brand' => $brand, 'tool' => sanitize_key( $tool ), 'variant' => $variant, 'page' => $page, 'page_slug' => $page_slug, 'category' => $category, 'legacy' => false ];
 		}
 		if ( ! preg_match( '~^/parts/([a-z0-9-]+-parts)/([a-z0-9-]+-parts)(?:/(?!variant/)([a-z0-9-]+))?(?:/variant/([a-z0-9-]+))?$~D', $path, $matches ) ) {
 			return null;
