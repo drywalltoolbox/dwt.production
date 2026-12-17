@@ -14,6 +14,8 @@ import { useSchematicDetail } from '../../hooks/useSchematicDetail';
 import { humanizeLabel, normalizePartRef } from '../../utils/string.js';
 import {
   canonicalizeSchematicBrandId,
+  buildToolPartsPath,
+  getPartsBrandSlug,
   getSchematicToolSlug,
 } from '../../data/schematicBrands.js';
 import SchematicHeader from './SchematicHeader';
@@ -22,10 +24,17 @@ import SchematicVariantPills, { sortVariants } from './SchematicVariantPills';
 import DiagramViewer from './DiagramViewer';
 import SchematicPartsNavigator from './SchematicPartsNavigator';
 
-function LinkedPartsCatalog({ schematic }) {
+function LinkedPartsCatalog({ schematic, activePage }) {
   const products = [];
   const seen = new Set();
-  (schematic?.parts || []).forEach((part) => {
+  const pageRefs = new Set([
+    ...(activePage?.part_refs || []),
+    ...(activePage?.hotspot_dataset?.occurrences || []).map((spot) => spot.part_ref),
+  ].map(normalizePartRef));
+  const parts = schematic?.id === 'tapetech-07tt' && pageRefs.size
+    ? (schematic?.parts || []).filter((part) => pageRefs.has(normalizePartRef(part.part_ref)))
+    : (schematic?.parts || []);
+  parts.forEach((part) => {
     if (part?.resolution_state !== 'resolved' || !part?.product || !part?.product_url) return;
     const key = String(part.product.id || part.product_url);
     if (seen.has(key)) return;
@@ -76,6 +85,8 @@ export default function SchematicViewerPage({
   onPageChange,
   catalogItems,
   onSelectVariant,
+  canonicalPath = '',
+  pageTitle = '',
 }) {
   const { status, detail, error } = useSchematicDetail(schematicId);
   const [activePartRef, setActivePartRef] = useState(null);
@@ -294,24 +305,30 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
         const variantToolName = activeVariant?.sku
           ? toolName.replace(/\s*\((?:80|81)XXTT\)/gi, '').trim()
           : toolName;
-        const viewerTitle = activeVariant
+        const viewerTitle = pageTitle || (activeVariant
           ? [`${activeVariant.variant_label} ${variantToolName}`.trim(), activeVariant.sku].filter(Boolean).join(' - ')
-          : `${toolName} Schematic`;
-        const title = buildSchematicSeoTitle(brandName, toolName, initialVariant && activeVariant
+          : `${toolName} Schematic`);
+        const title = pageTitle
+          ? `${pageTitle} | Drywall Toolbox`
+          : buildSchematicSeoTitle(brandName, toolName, initialVariant && activeVariant
           ? { sku: activeVariant.sku, label: activeVariant.variant_label }
           : null);
         const description = `View the ${brandName} ${variantToolName} parts diagram, identify numbered callouts, and open verified replacement parts.`;
-        const canonical = `/parts/schematics/${encodeURIComponent(brandId)}/${encodeURIComponent(toolSlug)}`;
+        const canonical = canonicalPath
+          || buildToolPartsPath(detail.id, brandId, activePage?.page_number || 1)
+          || `/parts/schematics/${encodeURIComponent(brandId)}/${encodeURIComponent(toolSlug)}`;
         return (
           <>
             <SEOHead
               title={title}
               description={description}
               canonical={canonical}
+              noindex={typeof window !== 'undefined' && Boolean(window.location.search)}
               schema={buildBreadcrumbSchema([
                 { name: 'Home', path: '/' },
                 { name: 'Replacement Parts', path: '/parts' },
-                { name: `${brandName} ${toolName}`, path: canonical },
+                { name: brandName, path: `/parts/${encodeURIComponent(getPartsBrandSlug(brandId))}` },
+                { name: pageTitle || `${brandName} ${toolName}`, path: canonical },
               ])}
             />
             <div className="dtb-schematic-viewer__toolbar">
@@ -382,7 +399,7 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
         </>
       )}
     </div>
-    <LinkedPartsCatalog schematic={detail} />
+    <LinkedPartsCatalog schematic={detail} activePage={activePage} />
     </>
   );
 }

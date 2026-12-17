@@ -140,6 +140,7 @@
 @media (prefers-reduced-motion: reduce) {
   .dtb-parts-brand-card { transition: none; }
 }
+
 .dtb-schematics-page__content {
   width: min(100%, 1400px);
   max-width: 1400px;
@@ -517,7 +518,7 @@
 .dtb-schematic-page-tabs {
   display: flex;
   flex-wrap: nowrap;
-  justify-content: flex-start;
+  justify-content: safe center;
   min-width: 0;
   max-width: 100%;
   overflow-x: auto;

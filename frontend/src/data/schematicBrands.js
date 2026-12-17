@@ -18,6 +18,70 @@ export const SCHEMATIC_SLUG_TO_BRAND = Object.fromEntries(
   SCHEMATIC_BRANDS.flatMap(({ id, name, aliases }) => [id, ...aliases].map((value) => [value, name]))
 );
 
+const PARTS_BRAND_SLUGS = {
+  'tape-tech': 'tapetech-parts',
+  columbia: 'columbia-tools-parts',
+  'sur-pro': 'surpro-parts',
+  platinum: 'platinum-drywall-tools-parts',
+  'dura-stilts': 'dura-stilts-parts',
+  level5: 'level5-parts',
+  asgard: 'asgard-parts',
+};
+
+const PARTS_BRAND_ID_BY_SLUG = new Map(
+  Object.entries(PARTS_BRAND_SLUGS).map(([id, slug]) => [slug, id]),
+);
+
+export function getPartsBrandSlug(brandId = '') {
+  const id = canonicalizeSchematicBrandId(brandId);
+  return PARTS_BRAND_SLUGS[id] || '';
+}
+
+export function getPartsBrandIdFromSlug(value = '') {
+  return PARTS_BRAND_ID_BY_SLUG.get(String(value).trim().toLowerCase()) || '';
+}
+
+/** Canonical brand hub → tool-parts URL. 07TT sheets have separate stable destinations. */
+export function buildToolPartsPath(schematicId = '', brandId = '', pageNumber = 1) {
+  const id = String(schematicId).trim().toLowerCase();
+  const candidates = [...SCHEMATIC_BRANDS].sort(
+    (a, b) => getSchematicIdPrefix(b.id).length - getSchematicIdPrefix(a.id).length,
+  );
+  const canonicalBrandId = brandId
+    ? canonicalizeSchematicBrandId(brandId)
+    : candidates.find(({ id: candidate }) => getSchematicToolSlug(id, candidate) !== null)?.id || '';
+  const prefix = getSchematicIdPrefix(canonicalBrandId);
+  const brandSlug = getPartsBrandSlug(canonicalBrandId);
+  if (!brandSlug || !id.startsWith(`${prefix}-`)) return '';
+
+  if (id === 'tapetech-07tt') {
+    const sheetSlug = Number(pageNumber) === 1 ? 'tapetech-taper-body-parts' : 'tapetech-taper-header-parts';
+    return `/parts/${brandSlug}/${sheetSlug}`;
+  }
+
+  const toolSlug = id.slice(prefix.length + 1);
+  return `/parts/${brandSlug}/${encodeURIComponent(`${toolSlug}-parts`)}`;
+}
+
+/** Resolve a canonical tool-parts route to immutable schematic identity. */
+export function parseToolPartsPath(pathname = '') {
+  const match = String(pathname).match(/^\/parts\/([^/]+)\/([^/]+)\/?$/);
+  if (!match) return null;
+  const brandId = getPartsBrandIdFromSlug(match[1]);
+  if (!brandId) return null;
+  const toolSlug = decodeURIComponent(match[2]).toLowerCase();
+  if (brandId === 'tape-tech' && toolSlug === 'tapetech-taper-body-parts') {
+    return { brandId, schematicId: 'tapetech-07tt', page: 1 };
+  }
+  if (brandId === 'tape-tech' && toolSlug === 'tapetech-taper-header-parts') {
+    return { brandId, schematicId: 'tapetech-07tt', page: 2 };
+  }
+  if (!toolSlug.endsWith('-parts')) return null;
+  const prefix = getSchematicIdPrefix(brandId);
+  const id = `${prefix}-${toolSlug.slice(0, -6)}`;
+  return { brandId, schematicId: id, page: 1 };
+}
+
 const SCHEMATIC_BRAND_ID_BY_ALIAS = new Map(
   SCHEMATIC_BRANDS.flatMap(({ id, aliases }) => [id, ...aliases].map((value) => [value, id]))
 );

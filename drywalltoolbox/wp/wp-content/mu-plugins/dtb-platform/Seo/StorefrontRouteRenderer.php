@@ -203,14 +203,17 @@ final class DTB_StorefrontRouteRenderer {
 				sanitize_key( wp_unslash( $_GET['schematic'] ) )
 			);
 			if ( null !== $schematic_parts ) {
-				$target = '/parts/schematics/' . rawurlencode( $schematic_parts['brand'] ) . '/' . rawurlencode( $schematic_parts['tool'] );
+				$page = isset( $_GET['page'] ) && is_string( $_GET['page'] ) && ctype_digit( $_GET['page'] )
+					? max( 1, absint( $_GET['page'] ) )
+					: 1;
+				$target = self::tool_parts_path( $schematic_parts['brand'], $schematic_parts['tool'], $page );
 				if ( isset( $_GET['variant'] ) && is_string( $_GET['variant'] ) && '' !== sanitize_title( wp_unslash( $_GET['variant'] ) ) ) {
-					$target .= '/' . rawurlencode( sanitize_title( wp_unslash( $_GET['variant'] ) ) );
+					$target = add_query_arg( 'variant', sanitize_title( wp_unslash( $_GET['variant'] ) ), $target );
+				}
+				if ( 1 < $page && !( 'tape-tech' === $schematic_parts['brand'] && '07tt' === $schematic_parts['tool'] ) ) {
+					$target = add_query_arg( 'page', $page, $target );
 				}
 				$url = home_url( $target );
-				if ( isset( $_GET['page'] ) && is_string( $_GET['page'] ) && ctype_digit( $_GET['page'] ) && (int) $_GET['page'] > 1 ) {
-					$url = add_query_arg( 'page', absint( $_GET['page'] ), $url );
-				}
 				nocache_headers();
 				wp_safe_redirect( $url, 301, 'Drywall Toolbox' );
 				exit;
@@ -299,6 +302,18 @@ final class DTB_StorefrontRouteRenderer {
 				exit;
 			}
 		}
+		$public_route_query = array_diff( array_keys( $_GET ), [ 'dtb_storefront' ] );
+		if ( empty( $public_route_query ) && preg_match( '~^/parts/brands/([a-z0-9-]+)$~D', $path, $legacy_parts_brand ) ) {
+			$legacy_slug = sanitize_title( $legacy_parts_brand[1] );
+			$legacy_brand_ids = [ 'tape-tech' => 'tape-tech', 'tapetech' => 'tape-tech', 'columbia' => 'columbia', 'columbia-tools' => 'columbia', 'columbia-taping-tools' => 'columbia', 'surpro' => 'sur-pro', 'sur-pro' => 'sur-pro', 'platinum-drywall-tools' => 'platinum', 'platinum' => 'platinum', 'dura-stilts' => 'dura-stilts', 'durastilts' => 'dura-stilts', 'level5' => 'level5', 'level-5' => 'level5' ];
+			$brand_id = $legacy_brand_ids[ $legacy_slug ] ?? '';
+			$brand_slug = self::parts_brand_slug( $brand_id );
+			if ( '' !== $brand_slug && self::schematic_detail_routes_enabled() ) {
+				nocache_headers();
+				wp_safe_redirect( home_url( '/parts/' . rawurlencode( $brand_slug ) ), 301, 'Drywall Toolbox' );
+				exit;
+			}
+		}
 		if ( preg_match( '~^/parts/brands/([^/]+)$~uD', $path, $parts_brand_match ) && class_exists( 'DTB_BrandNormalizer' ) ) {
 			$label = DTB_BrandNormalizer::label_from_slug( sanitize_title( $parts_brand_match[1] ) );
 			if ( '' !== $label ) {
@@ -324,7 +339,33 @@ final class DTB_StorefrontRouteRenderer {
 
 		$schematic_route = self::schematic_route( $path );
 		if ( null !== $schematic_route ) {
-			self::render_schematic( $schematic_route['brand'], $schematic_route['tool'], $schematic_route['variant'], $method );
+			if ( isset( $_GET['page'] ) && is_string( $_GET['page'] ) && ctype_digit( $_GET['page'] ) ) {
+				$schematic_route['page'] = max( 1, absint( $_GET['page'] ) );
+			}
+			$target = self::tool_parts_path( $schematic_route['brand'], $schematic_route['tool'], $schematic_route['page'] );
+			if ( ! empty( $schematic_route['legacy'] ) && '' !== $target ) {
+				$variant = $schematic_route['variant'];
+				if ( '' !== $variant ) {
+					$target = add_query_arg( 'variant', $variant, $target );
+				}
+				if ( 1 < $schematic_route['page'] && ! ( 'tape-tech' === $schematic_route['brand'] && '07tt' === $schematic_route['tool'] ) ) {
+					$target = add_query_arg( 'page', absint( $schematic_route['page'] ), $target );
+				}
+				$url = home_url( $target );
+				nocache_headers();
+				wp_safe_redirect( $url, 301, 'Drywall Toolbox' );
+				exit;
+			}
+			$variant = $schematic_route['variant'];
+			if ( isset( $_GET['variant'] ) && is_string( $_GET['variant'] ) ) {
+				$variant = sanitize_title( wp_unslash( $_GET['variant'] ) );
+			}
+			self::render_schematic( $schematic_route['brand'], $schematic_route['tool'], $variant, $schematic_route['page'], $method );
+		}
+
+		$parts_hub = self::parts_hub_route( $path );
+		if ( null !== $parts_hub ) {
+			self::render_parts_hub( $parts_hub['brand'], $parts_hub['category'], $method );
 		}
 
 		$taxonomy_route = self::taxonomy_route( $path );
@@ -456,21 +497,63 @@ final class DTB_StorefrontRouteRenderer {
 		return $filters;
 	}
 
-	/**
-	 * Resolve /parts/schematics/{brand}/{tool}[/{sku-slug}] public routes.
-	 *
-	 * @return array{brand:string,tool:string,variant:string}|null
-	 */
+	/** Resolve legacy schematic URLs and canonical dedicated tool-parts URLs. */
 	private static function schematic_route( string $path ): ?array {
-		if ( ! preg_match( '~^/parts/schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(?:/([a-z0-9-]+))?$~D', $path, $matches ) ) {
+		if ( preg_match( '~^/parts/schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(?:/([a-z0-9-]+))?$~D', $path, $matches ) ) {
+			return [ 'brand' => self::canonical_schematic_brand_id( $matches[1] ), 'tool' => sanitize_key( $matches[2] ), 'variant' => isset( $matches[3] ) ? sanitize_title( $matches[3] ) : '', 'page' => 1, 'legacy' => true ];
+		}
+		if ( ! preg_match( '~^/parts/([a-z0-9-]+-parts)/([a-z0-9-]+-parts)$~D', $path, $matches ) ) {
 			return null;
 		}
+		$brand = self::schematic_brand_id_from_parts_slug( $matches[1] );
+		if ( '' === $brand ) {
+			return null;
+		}
+		$tool_route = sanitize_title( $matches[2] );
+		$page       = 1;
+		if ( 'tape-tech' === $brand && 'tapetech-taper-header-parts' === $tool_route ) {
+			$tool = '07tt';
+			$page = 2;
+		} elseif ( 'tape-tech' === $brand && 'tapetech-taper-body-parts' === $tool_route ) {
+			$tool = '07tt';
+		} else {
+			$tool = preg_replace( '/-parts$/', '', $tool_route );
+		}
+		return [ 'brand' => $brand, 'tool' => sanitize_key( (string) $tool ), 'variant' => '', 'page' => $page, 'legacy' => false ];
+	}
 
-		return [
-			'brand'   => sanitize_key( $matches[1] ),
-			'tool'    => sanitize_key( $matches[2] ),
-			'variant' => isset( $matches[3] ) ? sanitize_title( $matches[3] ) : '',
-		];
+	/** Resolve the canonical brand hub/category routes. */
+	private static function parts_hub_route( string $path ): ?array {
+		if ( ! preg_match( '~^/parts/([a-z0-9-]+-parts)(?:/categories/([a-z0-9-]+))?$~D', $path, $matches ) ) {
+			return null;
+		}
+		$brand = self::schematic_brand_id_from_parts_slug( $matches[1] );
+		return '' === $brand ? null : [ 'brand' => $brand, 'category' => isset( $matches[2] ) ? sanitize_title( $matches[2] ) : '' ];
+	}
+
+	private static function schematic_brand_id_from_parts_slug( string $slug ): string {
+		$map = [ 'tapetech-parts' => 'tape-tech', 'columbia-tools-parts' => 'columbia', 'surpro-parts' => 'sur-pro', 'platinum-drywall-tools-parts' => 'platinum', 'dura-stilts-parts' => 'dura-stilts', 'level5-parts' => 'level5', 'asgard-parts' => 'asgard' ];
+		return $map[ sanitize_title( $slug ) ] ?? '';
+	}
+
+	public static function parts_brand_slug( string $brand_id ): string {
+		$map = [ 'tape-tech' => 'tapetech-parts', 'columbia' => 'columbia-tools-parts', 'sur-pro' => 'surpro-parts', 'platinum' => 'platinum-drywall-tools-parts', 'dura-stilts' => 'dura-stilts-parts', 'level5' => 'level5-parts', 'asgard' => 'asgard-parts' ];
+		return $map[ self::canonical_schematic_brand_id( $brand_id ) ] ?? '';
+	}
+
+	public static function tool_parts_path( string $brand_id, string $tool_slug, int $page = 1 ): string {
+		$brand_id = self::canonical_schematic_brand_id( $brand_id );
+		$tool_slug = sanitize_key( $tool_slug );
+		$brand_slug = self::parts_brand_slug( $brand_id );
+		if ( '' === $brand_slug || '' === $tool_slug ) {
+			return '';
+		}
+		if ( 'tape-tech' === $brand_id && '07tt' === $tool_slug ) {
+			$tool_slug = 1 === $page ? 'tapetech-taper-body-parts' : 'tapetech-taper-header-parts';
+		} else {
+			$tool_slug .= '-parts';
+		}
+		return '/parts/' . rawurlencode( $brand_slug ) . '/' . rawurlencode( $tool_slug );
 	}
 
 	/**
@@ -524,7 +607,7 @@ final class DTB_StorefrontRouteRenderer {
 	 * Render a published schematic from the DTB public projection. WooCommerce
 	 * remains the authority for linked product URLs, prices, and availability.
 	 */
-	private static function render_schematic( string $brand_id, string $tool_slug, string $variant_slug, string $method ): void {
+	private static function render_schematic( string $brand_id, string $tool_slug, string $variant_slug, int $page_number, string $method ): void {
 		if ( ! self::schematic_detail_routes_enabled() ) {
 			self::not_found();
 		}
@@ -592,17 +675,24 @@ final class DTB_StorefrontRouteRenderer {
 		if ( '' === $brand_name || '' === $tool_name ) {
 			self::unavailable();
 		}
-		$canonical_path = '/parts/schematics/' . rawurlencode( $brand_id ) . '/' . rawurlencode( $tool_slug );
+		$canonical_path = self::tool_parts_path( $brand_id, $tool_slug, $page_number );
+		if ( '' === $canonical_path ) {
+			self::not_found();
+		}
 		$canonical      = home_url( $canonical_path );
-		$title          = self::schematic_seo_title( $brand_name, $tool_name, $selected_variant ) . ' | Drywall Toolbox';
+		$page_heading = 'tape-tech' === $brand_id && '07tt' === $tool_slug
+			? ( 1 === $page_number ? 'TapeTech Taper Body Parts' : 'TapeTech Taper Head Parts' )
+			: $brand_name . ' ' . $tool_name . ' Parts';
+		$title          = ( 'tape-tech' === $brand_id && '07tt' === $tool_slug ? $page_heading : self::schematic_seo_title( $brand_name, $tool_name, $selected_variant ) ) . ' | Drywall Toolbox';
 		$description = self::truncate(
 			'View the ' . $brand_name . ' ' . $tool_name . ' parts schematic, review numbered callouts, and open verified replacement parts in the Drywall Toolbox catalog.',
 			160
 		);
 
 		$content = '<main class="dtb-home-static-fallback dtb-route-static-content dtb-schematic-static-content">';
-		$content .= '<nav aria-label="Breadcrumb"><ol><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/parts' ) ) . '">Replacement Parts</a></li><li aria-current="page">' . esc_html( $brand_name . ' ' . $tool_name ) . '</li></ol></nav>';
-		$content .= '<h1>' . esc_html( $brand_name . ' ' . $tool_name . ' Parts Diagram & Schematic' ) . '</h1>';
+		$brand_hub = '/parts/' . self::parts_brand_slug( $brand_id );
+		$content .= '<nav aria-label="Breadcrumb"><ol><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/parts' ) ) . '">Replacement Parts</a></li><li><a href="' . esc_url( home_url( $brand_hub ) ) . '">' . esc_html( $brand_name ) . '</a></li><li aria-current="page">' . esc_html( $page_heading ) . '</li></ol></nav>';
+		$content .= '<h1>' . esc_html( $page_heading ) . '</h1>';
 		$content .= '<p>' . esc_html( $description ) . '</p>';
 
 		$variant_links = [];
@@ -626,6 +716,9 @@ final class DTB_StorefrontRouteRenderer {
 		}
 
 		$pages = array_values( array_filter( (array) ( $detail['pages'] ?? [] ), 'is_array' ) );
+		if ( 'tape-tech' === $brand_id && '07tt' === $tool_slug ) {
+			$pages = array_values( array_filter( $pages, static fn( array $page ): bool => absint( $page['page_number'] ?? 0 ) === $page_number ) );
+		}
 		$parts = array_values( array_filter( (array) ( $detail['parts'] ?? [] ), 'is_array' ) );
 		$parts_by_ref = [];
 		foreach ( $parts as $part ) {
@@ -725,9 +818,76 @@ final class DTB_StorefrontRouteRenderer {
 		if ( $unlinked_rows > 0 ) {
 			$content .= '<p>' . esc_html( number_format_i18n( $unlinked_rows ) ) . ' callouts do not currently have a verified public product link.</p>';
 		}
-		$content .= '</section><p><a href="' . esc_url( home_url( '/parts' ) ) . '">Back to Replacement Parts</a></p></main>';
+		$content .= '</section><p><a href="' . esc_url( home_url( $brand_hub ) ) . '">Back to ' . esc_html( $brand_name ) . ' parts</a></p></main>';
 
-		self::render_route_document( $title, $description, $canonical, $content, $method, false, $first_image );
+		$has_query_page_state = 1 < $page_number && !( 'tape-tech' === $brand_id && '07tt' === $tool_slug );
+		self::render_route_document( $title, $description, $canonical, $content, $method, '' !== $variant_slug || $has_query_page_state, $first_image );
+	}
+
+	/** Render a crawlable brand hub with tool groups and direct tool-parts links. */
+	private static function render_parts_hub( string $brand_id, string $category_slug, string $method ): void {
+		if ( ! self::schematic_detail_routes_enabled() ) {
+			self::not_found();
+		}
+		$request  = new WP_REST_Request( 'GET', '/dtb/v1/schematics' );
+		$response = rest_do_request( $request );
+		if ( is_wp_error( $response ) || ! $response instanceof WP_REST_Response || 200 !== $response->get_status() ) {
+			self::unavailable();
+		}
+		$data = $response->get_data();
+		$items = is_array( $data ) ? (array) ( $data['items'] ?? [] ) : [];
+		$brand_name = '';
+		$groups = [];
+		foreach ( $items as $item ) {
+			if ( ! is_array( $item ) || self::canonical_schematic_brand_id( (string) ( $item['brand']['id'] ?? '' ) ) !== $brand_id ) {
+				continue;
+			}
+			$brand_name = trim( (string) ( $item['brand']['name'] ?? $brand_name ) );
+			$category = is_array( $item['category'] ?? null ) ? $item['category'] : [];
+			$category_id = sanitize_title( (string) ( $category['id'] ?? 'tools' ) );
+			if ( '' !== $category_slug && $category_slug !== $category_id ) {
+				continue;
+			}
+			$category_name = sanitize_text_field( (string) ( $category['name'] ?? 'Tools' ) );
+			$groups[ $category_id ]['name'] = $category_name;
+			$groups[ $category_id ]['items'][] = $item;
+		}
+		if ( '' === $brand_name || empty( $groups ) ) {
+			self::not_found();
+		}
+		$brand_path = '/parts/' . self::parts_brand_slug( $brand_id );
+		$canonical = home_url( $brand_path );
+		$title = '' !== $category_slug ? $brand_name . ' ' . reset( $groups )['name'] . ' Parts Diagrams | Drywall Toolbox' : $brand_name . ' Replacement Parts & Schematics | Drywall Toolbox';
+		$description = 'Choose a ' . $brand_name . ' tool group, open its schematic, and find the replacement parts linked to the diagram.';
+		$content = '<main class="dtb-home-static-fallback dtb-route-static-content dtb-parts-brand-hub"><nav aria-label="Breadcrumb"><ol><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/parts' ) ) . '">Replacement Parts</a></li><li aria-current="page">' . esc_html( $brand_name ) . '</li></ol></nav><h1>' . esc_html( $brand_name . ( '' !== $category_slug ? ' ' . reset( $groups )['name'] : ' Parts' ) ) . '</h1><p>' . esc_html( $description ) . '</p>';
+		if ( '' === $category_slug && count( $groups ) > 1 ) {
+			$content .= '<nav aria-label="' . esc_attr( $brand_name ) . ' tool groups"><ul>';
+			foreach ( $groups as $id => $group ) {
+				$content .= '<li><a href="' . esc_url( home_url( $brand_path . '/categories/' . rawurlencode( $id ) ) ) . '">' . esc_html( $group['name'] ) . '</a></li>';
+			}
+			$content .= '</ul></nav>';
+		}
+		foreach ( $groups as $group ) {
+			$content .= '<section><h2>' . esc_html( $group['name'] ) . '</h2><ul>';
+			foreach ( (array) $group['items'] as $item ) {
+				$id = sanitize_key( (string) ( $item['id'] ?? '' ) );
+				$parts = self::schematic_route_parts( $brand_id, $id );
+				if ( null === $parts ) {
+					continue;
+				}
+				$name = sanitize_text_field( (string) ( $item['title'] ?? $parts['tool'] ) );
+				if ( 'tape-tech' === $brand_id && 'tapetech-07tt' === $id ) {
+					foreach ( [ 1 => 'TapeTech Taper Body Parts', 2 => 'TapeTech Taper Head Parts' ] as $page => $label ) {
+						$content .= '<li><a href="' . esc_url( home_url( self::tool_parts_path( $brand_id, $parts['tool'], $page ) ) ) . '">' . esc_html( $label ) . '</a></li>';
+					}
+				} else {
+					$content .= '<li><a href="' . esc_url( home_url( self::tool_parts_path( $brand_id, $parts['tool'], 1 ) ) ) . '">' . esc_html( $name ) . ' Parts</a></li>';
+				}
+			}
+			$content .= '</ul></section>';
+		}
+		$content .= '</main>';
+		self::render_route_document( $title, $description, $canonical, $content, $method, '' !== $category_slug );
 	}
 
 	private static function schematic_seo_title( string $brand, string $tool, ?array $variant ): string {

@@ -198,10 +198,10 @@ final class DTB_SitemapService {
 		$generation = max( 1, (int) get_option( self::GENERATION_OPTION, 1 ) );
 		$route_version = in_array( $type, [ 'static', 'index', 'schematics', 'parts-brands' ], true ) && class_exists( 'DTB_SitemapUrlRepository' )
 			? hash( 'sha256', wp_json_encode( [
-				'contract'     => 'route-contract-v6-indexable-parts-brands',
+				'contract'     => 'route-contract-v7-brand-hubs-tool-parts',
 				'routes'       => DTB_SitemapUrlRepository::static_routes(),
 				'schematics'   => class_exists( 'DTB_StorefrontRouteRenderer' ) && DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled(),
-				'parts_brands' => true,
+				'parts_brands' => class_exists( 'DTB_StorefrontRouteRenderer' ) && DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled(),
 			] ) )
 			: '';
 		$cache_key  = 'drywall_cache_sitemap_' . md5( 'product-route-policy-v1|' . $generation . '|' . $type . '|' . $page . '|' . home_url( '/' ) . '|' . $route_version );

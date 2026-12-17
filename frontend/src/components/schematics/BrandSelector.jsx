@@ -1,12 +1,12 @@
 /**
- * frontend/src/components/schematics/BrandSelector.jsx
- *
- * Compact manufacturer selector for the replacement parts landing page.
+ * Brand selector for the Replacement Parts landing page.
+ * Keeps the original compact horizontal brand cards while linking each card
+ * to its canonical, production parts hub.
  */
 import { Link } from 'react-router-dom';
 import { resolveBrandLogo, resolveProductBrandLogo } from '../../utils/brandLogoAssets.js';
 import { resolveFeaturedBrandPresentation } from '../../utils/brandSelectorPresentation.js';
-import { brandToSlug } from '../../utils/catalogUrlState.js';
+import { getPartsBrandSlug } from '../../data/schematicBrands.js';
 
 export function resolveSchematicBrandLogo(name) {
   return resolveBrandLogo(name) || null;
@@ -32,10 +32,14 @@ export function SchematicBrandLogo({ brand, className = '' }) {
 function PartsBrandCard({ brand }) {
   const presentation = resolveFeaturedBrandPresentation(brand);
   const logo = presentation?.logo || resolveProductBrandLogo(brand) || resolveBrandLogo(brand);
-  const slug = brandToSlug(brand.name);
+  const slug = getPartsBrandSlug(brand.id);
 
   return (
-    <Link className="dtb-parts-brand-card" to={`/parts/brands/${encodeURIComponent(slug)}`}>
+    <Link
+      className="dtb-parts-brand-card"
+      to={slug ? `/parts/${encodeURIComponent(slug)}` : '/parts'}
+      aria-label={`Browse ${brand.name} replacement parts and schematics`}
+    >
       {logo ? (
         <img
           src={logo}

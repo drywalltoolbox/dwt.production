@@ -6,7 +6,7 @@
  * same shared media selector card used by product-category discovery.
  */
 import ProductsCategorySelector from '../catalog/ProductsCategorySelector.jsx';
-import { buildSchematicDetailPath } from '../../data/schematicBrands.js';
+import { buildToolPartsPath } from '../../data/schematicBrands.js';
 
 export default function ToolSelector({ brandId, brandName, brandLogo, categoryName, tools, onBack, onSelectTool }) {
   if (tools.length === 0) {
@@ -24,17 +24,25 @@ export default function ToolSelector({ brandId, brandName, brandLogo, categoryNa
       headerDescription="Select a diagram to view its parts and callouts."
       schematicSelector
       brandLogo={brandLogo}
-      categories={tools.map((tool) => ({
-        ...tool,
-        key: tool.id,
-        slug: tool.id,
-        name: tool.title,
-        schematicPath: buildSchematicDetailPath(tool.id, brandId),
-        count: tool.page_count || 0,
-        selectorCardClassName: ['tapetech-80xxtt', 'tapetech-81xxtt'].includes(tool.id)
-          ? 'dtb-selector-card--tape-handle-preview'
-          : '',
-      }))}
+      categories={tools.flatMap((tool) => {
+        if (tool.id === 'tapetech-07tt') {
+          return [
+            { ...tool, key: `${tool.id}-body`, slug: `${tool.id}-body`, name: 'TapeTech Taper Body Parts', schematicPath: buildToolPartsPath(tool.id, brandId, 1), count: 1 },
+            { ...tool, key: `${tool.id}-header`, slug: `${tool.id}-header`, name: 'TapeTech Taper Head Parts', schematicPath: buildToolPartsPath(tool.id, brandId, 2), count: 1 },
+          ];
+        }
+        return [{
+          ...tool,
+          key: tool.id,
+          slug: tool.id,
+          name: tool.title,
+          schematicPath: buildToolPartsPath(tool.id, brandId, 1),
+          count: tool.page_count || 0,
+          selectorCardClassName: ['tapetech-80xxtt', 'tapetech-81xxtt'].includes(tool.id)
+            ? 'dtb-selector-card--tape-handle-preview'
+            : '',
+        }];
+      })}
       onBack={onBack}
       onSelectCategory={(tool) => onSelectTool(tool.id)}
       includeAllProducts={false}

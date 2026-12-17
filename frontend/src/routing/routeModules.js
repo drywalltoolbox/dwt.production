@@ -83,6 +83,7 @@ export function resolveRouteModuleKey(input) {
   if (pathname === '/parts') return 'parts';
   if (pathname.startsWith('/parts/brands/')) return 'parts';
   if (pathname.startsWith('/parts/schematics/')) return 'schematics';
+  if (pathname.startsWith('/parts/')) return 'schematics';
   if (pathname.startsWith('/category/')) return 'category';
   if (pathname === '/schematics' || pathname.startsWith('/schematics/')) return 'schematics';
   if (pathname === '/catalogues' || pathname === '/catalogues/') return 'catalogues';

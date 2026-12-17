@@ -25,8 +25,8 @@ import AppErrorBoundary from '../components/system/AppErrorBoundary';
 import SEOHead from '../components/shared/SEOHead';
 import InteriorPageHero from '../components/shared/InteriorPageHero.jsx';
 import { buildBreadcrumbSchema, buildPartsLandingSchema } from '../utils/schema';
-import { brandToSlug } from '../utils/catalogUrlState.js';
 import { useSchematicRouteState } from '../hooks/useSchematicRouteState';
+import { getPartsBrandSlug, buildToolPartsPath } from '../data/schematicBrands.js';
 import { useSchematicCatalog } from '../hooks/useSchematicCatalog';
 import SchematicsCatalog from '../components/schematics/SchematicsCatalog';
 import SchematicViewerPage from '../components/schematics/SchematicViewerPage';
@@ -130,11 +130,15 @@ function SchematicsPageInner() {
     : activeBrand
       ? `Choose a ${activeBrand.name} tool category to open its schematic and see the replacement parts linked to that diagram.`
       : 'Find replacement parts for drywall tools by brand, model, or part number. Open a tool schematic to identify the right parts.';
-  const canonical = activeBrand ? location.pathname : '/parts';
+  const canonical = activeBrand
+    ? activeCategory
+      ? `/parts/${encodeURIComponent(getPartsBrandSlug(activeBrand.id))}`
+      : `/parts/${encodeURIComponent(getPartsBrandSlug(activeBrand.id))}`
+    : '/parts';
   const breadcrumbs = [
     { name: 'Home', path: '/' },
     { name: 'Replacement Parts', path: '/parts' },
-    ...(activeBrand ? [{ name: activeBrand.name, path: `/parts/brands/${encodeURIComponent(brandToSlug(activeBrand.name))}` }] : []),
+    ...(activeBrand ? [{ name: activeBrand.name, path: `/parts/${encodeURIComponent(getPartsBrandSlug(activeBrand.id))}` }] : []),
     ...(activeCategory ? [{ name: activeCategory.name, path: location.pathname }] : []),
   ];
 
@@ -144,12 +148,12 @@ function SchematicsPageInner() {
         title={title}
         description={description}
         canonical={canonical}
-        noindex={Boolean(location.search)}
+        noindex={Boolean(location.search) || Boolean(activeCategory)}
         // Public brand/category selector pages already receive authoritative
         // CollectionPage + BreadcrumbList JSON-LD from the WordPress route
         // renderer. Avoid injecting a duplicate client-side breadcrumb.
         schema={activeBrand
-          ? null
+          ? buildBreadcrumbSchema(breadcrumbs)
           : isCatalogLanding
             ? [buildBreadcrumbSchema(breadcrumbs), buildPartsLandingSchema(catalog.brands)]
             : buildBreadcrumbSchema(breadcrumbs)}
@@ -167,7 +171,7 @@ function SchematicsPageInner() {
       <div className={`dtb-schematics-page${!isViewer ? ' dtb-schematics-page--catalog' : ''}`}>
         <div ref={viewerRootRef} className={`dtb-schematics-page__content${isViewer ? ' dtb-schematics-page__content--viewer' : ' dtb-schematics-page__content--catalog'}`}>
           {isViewer ? (
-            <SchematicViewerPage
+          <SchematicViewerPage
               key={routeState.schematicId}
               schematicId={routeState.schematicId}
               initialPage={routeState.page}
@@ -176,6 +180,10 @@ function SchematicsPageInner() {
               onPageChange={handlePageChange}
               catalogItems={catalog.items}
               onSelectVariant={handleSelectVariant}
+            canonicalPath={buildToolPartsPath(routeState.schematicId, routeState.brandId, routeState.page || 1)}
+            pageTitle={routeState.schematicId === 'tapetech-07tt'
+              ? routeState.page === 1 ? 'TapeTech Taper Body Parts' : 'TapeTech Taper Head Parts'
+              : ''}
             />
           ) : (
             <SchematicsCatalog

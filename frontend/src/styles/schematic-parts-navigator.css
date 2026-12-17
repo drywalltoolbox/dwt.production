@@ -179,7 +179,7 @@
 .dtb-schematics-page__content--viewer .dtb-schematic-page-tabs {
   flex: 0 0 auto;
   border-radius: 0;
-  justify-content: flex-start;
+  justify-content: safe center;
   padding: 8px clamp(16px, 2.5vw, 34px);
   background: color-mix(in srgb, var(--dtb-primary, #2255ee) 7%, var(--dtb-surface, #fff));
   color: var(--dtb-text-soft, #334155);
@@ -314,7 +314,7 @@
     overflow: visible;
   }
   .dtb-schematics-page__content--viewer .dtb-schematic-page-tabs {
-    justify-content: flex-start;
+    justify-content: safe center;
     padding: 6px 10px;
     overflow-x: auto;
     flex-wrap: nowrap;

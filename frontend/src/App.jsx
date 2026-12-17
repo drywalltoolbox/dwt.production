@@ -260,6 +260,9 @@ function AppRoutes() {
         <Route path="/parts/brands/:brandSlug" element={<Parts />} />
         <Route path="/parts/brands/:brandSlug/categories/:categorySlug" element={<Parts />} />
         <Route path="/parts/schematics/:brandId/:toolSlug/:variantSku?" element={<Schematics />} />
+        <Route path="/parts/:partsBrandSlug/categories/:categorySlug" element={<Schematics />} />
+        <Route path="/parts/:partsBrandSlug/:toolPartsSlug" element={<Schematics />} />
+        <Route path="/parts/:partsBrandSlug" element={<Schematics />} />
         <Route path="/category/:categoryPathSlug" element={<CategoryLandingPage />} />
         <Route path="/schematics/*" element={<LegacySchematicsRedirect />} />
         <Route path="/catalogues" element={<Catalogues />} />
@@ -373,6 +376,7 @@ function AppShell({ cartOpen, toggleCart, closeCart }) {
   const isHome = location.pathname === '/';
   const minimalChrome = location.pathname === '/checkout';
   const schematicViewer = location.pathname.startsWith('/parts/schematics/')
+    || /^\/parts\/(?!brands\/|schematics\/)[^/]+\/[^/]+\/?$/.test(location.pathname)
     || (location.pathname === '/parts' && Boolean(new URLSearchParams(location.search).get('schematic')));
 
   // The provider owns conversation state; suppress its launcher only while

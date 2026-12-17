@@ -130,6 +130,8 @@ ErrorDocument 504 /staging/errors/504.html
   RewriteRule ^products/([a-zA-Z0-9_-]+)/$ /staging/products/$1 [R=301,L,NE]
   RewriteRule ^products/([a-zA-Z0-9_-]+)$ /wp/index.php [QSA,L]
   RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|preview/technical-specifications|cart|contact|catalogues|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ index.html [QSA,L]
+  # Replacement Parts legacy and canonical hub/tool routes load the SPA.
+  RewriteRule ^parts/(?:brands/[^/]+(?:/categories/[^/]+)?|schematics/[^/]+/[^/]+(?:/[^/]+)?|[a-z0-9-]+-parts(?:/(?:categories/[a-z0-9-]+|[a-z0-9-]+-parts))?)/?$ index.html [QSA,L]
   RewriteRule ^(category/[^/]+|repairs(/(start|packages|track|status/[^/]+))?|returns/status/[^/]+|checkout/(complete|payment-failed|payment-cancelled)|order/[0-9]+|order-tracking/[^/]+|support/status/[^/]+|dashboard/repairs/[^/]+|error/[^/]+)/?$ index.html [QSA,L]
 </IfModule>
 

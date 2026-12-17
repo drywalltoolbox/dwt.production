@@ -318,65 +318,42 @@ final class DTB_SitemapUrlRepository {
 		return array_slice( $urls, $offset, self::PAGE_SIZE );
 	}
 
-	/** Return only brand routes represented by the authoritative replacement-parts catalog query. */
+	/** Return schematic-backed replacement-parts brand hubs. */
 	private static function public_parts_brand_urls(): array {
-		$brand_taxonomy = self::brand_taxonomy();
 		if (
-			'' === $brand_taxonomy
-			|| ! class_exists( 'DTB_BrandNormalizer' )
-			|| ! class_exists( 'DTB_CatalogProductRepository' )
+			! class_exists( 'DTB_StorefrontRouteRenderer' )
+			|| ! DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled()
+			|| ! function_exists( 'rest_do_request' )
 		) {
 			return [];
 		}
 		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
-		$cache_key  = 'dtb_parts_brand_links_' . md5( $generation . '|parts-brand-links-v3' );
+		$cache_key  = 'dtb_parts_brand_links_' . md5( $generation . '|schematic-hubs-v1' );
 		$cached     = get_transient( $cache_key );
 		if ( is_array( $cached ) ) {
 			return $cached;
 		}
 
-		$terms = get_terms( [
-			'taxonomy'   => $brand_taxonomy,
-			'hide_empty' => true,
-			'number'     => self::PAGE_SIZE,
-			'orderby'    => 'term_id',
-			'order'      => 'ASC',
-		] );
-		if ( is_wp_error( $terms ) ) {
+		$response = rest_do_request( new WP_REST_Request( 'GET', '/dtb/v1/schematics' ) );
+		if ( is_wp_error( $response ) || ! $response instanceof WP_REST_Response || 200 !== $response->get_status() ) {
 			return [];
 		}
-		$urls = [];
-		$seen = [];
-		foreach ( $terms as $term ) {
-			if ( ! $term instanceof WP_Term ) {
+		$data = $response->get_data();
+		$items = is_array( $data ) ? (array) ( $data['items'] ?? [] ) : [];
+		$brands = [];
+		foreach ( $items as $item ) {
+			if ( ! is_array( $item ) ) {
 				continue;
 			}
-			$label = trim( (string) $term->name );
-			if ( '' === $label ) {
+			$brand_id = sanitize_key( (string) ( $item['brand']['id'] ?? '' ) );
+			$brand_slug = DTB_StorefrontRouteRenderer::parts_brand_slug( $brand_id );
+			$label = sanitize_text_field( (string) ( $item['brand']['name'] ?? '' ) );
+			if ( '' === $brand_slug || '' === $label || isset( $brands[ $brand_slug ] ) ) {
 				continue;
 			}
-			$normalized = DTB_BrandNormalizer::normalize( $label );
-			$slug       = sanitize_title( (string) ( $normalized['slug'] ?? '' ) );
-			if ( '' === $slug || isset( $seen[ $slug ] ) ) {
-				continue;
-			}
-			$result = DTB_CatalogProductRepository::find_ids( [
-				'brand'         => $slug,
-				'is_parts'      => 1,
-				'page'          => 1,
-				'per_page'      => 1,
-				'sort'          => 'az',
-				'include_total' => true,
-			] );
-			if ( absint( $result['total'] ?? 0 ) < 1 ) {
-				continue;
-			}
-			$seen[ $slug ] = true;
-			$urls[]        = [
-				'loc'   => home_url( '/parts/brands/' . rawurlencode( $slug ) ),
-				'label' => sanitize_text_field( $label ),
-			];
+			$brands[ $brand_slug ] = [ 'loc' => home_url( '/parts/' . rawurlencode( $brand_slug ) ), 'label' => $label ];
 		}
+		$urls = array_values( $brands );
 		set_transient( $cache_key, $urls, HOUR_IN_SECONDS );
 		return $urls;
 	}
@@ -397,7 +374,7 @@ final class DTB_SitemapUrlRepository {
 		}
 
 		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
-		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|enabled|route-identity-v4' );
+		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|dedicated-tool-parts-v1' );
 		$cached     = get_transient( $cache_key );
 		if ( is_array( $cached ) ) {
 			return $cached;
@@ -423,16 +400,18 @@ final class DTB_SitemapUrlRepository {
 			if ( null === $route_parts ) {
 				continue;
 			}
-			$path = '/parts/schematics/' . rawurlencode( $route_parts['brand'] ) . '/' . rawurlencode( $route_parts['tool'] );
-			if ( isset( $seen[ $path ] ) ) {
-				continue;
-			}
-			$seen[ $path ] = true;
 			$label = sanitize_text_field( (string) ( $item['title'] ?? '' ) );
-			$urls[] = [
-				'loc'   => home_url( $path ),
-				'label' => '' !== $label ? $label : $route_parts['tool'],
-			];
+			$destinations = 'tape-tech' === $route_parts['brand'] && '07tt' === $route_parts['tool'] && absint( $item['page_count'] ?? 0 ) >= 2
+				? [ 1, 2 ]
+				: [ 1 ];
+			foreach ( $destinations as $page_number ) {
+				$path = DTB_StorefrontRouteRenderer::tool_parts_path( $route_parts['brand'], $route_parts['tool'], $page_number );
+				if ( '' === $path || isset( $seen[ $path ] ) ) {
+					continue;
+				}
+				$seen[ $path ] = true;
+				$urls[] = [ 'loc' => home_url( $path ), 'label' => '' !== $label ? $label : $route_parts['tool'] ];
+			}
 		}
 
 		set_transient( $cache_key, $urls, HOUR_IN_SECONDS );

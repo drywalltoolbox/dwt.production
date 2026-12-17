@@ -39,6 +39,8 @@ export default function Parts() {
   );
 
   const isAllPartsSelection = searchParams.get('all') === '1';
+  const isLegacyInteractiveCatalogRoute = location.pathname.startsWith('/parts/brands/')
+    && (Boolean(location.search) || location.pathname.includes('/categories/'));
   if (hasLegacySchematicQuery && location.pathname === '/parts') {
     const rawBrand = searchParams.get('schematic_brand') || '';
     const canonicalBrandId = canonicalizeSchematicBrandId(rawBrand);
@@ -65,6 +67,10 @@ export default function Parts() {
       const target = `/parts/brands/${encodeURIComponent(canonicalSlug)}${legacyCategory ? `/categories/${encodeURIComponent(legacyCategory)}` : ''}`;
       return <Navigate to={target} replace />;
     }
+  }
+
+  if (isLegacyInteractiveCatalogRoute) {
+    return <ProductsCatalogPlatform title="Parts" isPartsFilter={1} />;
   }
 
   if (brandSlug || !hasCatalogRouteState) return <SchematicsPage />;
