@@ -11,8 +11,10 @@ import '../../styles/selector-cards.css';
 
 export function ToolTypeTile({ category, showSelectorChevron = false, brand = '', imageLoading = 'lazy', pending = false }) {
   const [imageFailed, setImageFailed] = useState(false);
-  const image = resolveCategoryThumbnail(category);
-  const responsiveImage = resolveCategoryThumbnailSet(category);
+  const image = category?.preview?.url || resolveCategoryThumbnail(category);
+  const responsiveImage = category?.preview?.url
+    ? { src: image, srcSet: undefined }
+    : resolveCategoryThumbnailSet(category);
   const hasImage = Boolean(image) && !imageFailed;
   const description = String(category?.description || '').replace(/<[^>]*>/g, '').trim();
 
@@ -29,7 +31,7 @@ export function ToolTypeTile({ category, showSelectorChevron = false, brand = ''
   const Tile = pending ? 'span' : Link;
   return (
     <Tile
-      {...(pending ? { 'aria-hidden': true } : { to: buildCategoryPageUrl(category.slug, brand) })}
+      {...(pending ? { 'aria-hidden': true } : { to: category?.to || buildCategoryPageUrl(category.slug, brand) })}
       className={`dtb-tool-type-tile${hasImage ? '' : ' dtb-tool-type-tile--no-image'}${showSelectorChevron ? ' dtb-tool-type-tile--selector' : ''}`}
     >
       <span className="dtb-tool-type-tile__media">

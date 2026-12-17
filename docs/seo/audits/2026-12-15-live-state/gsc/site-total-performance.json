@@ -1,0 +1,61 @@
+{
+  "retrieved_on": "2026-12-15",
+  "data_state": "final",
+  "search_type": "web",
+  "current_domain": {
+    "property": "sc-domain:drywalltoolbox.com",
+    "start": "2026-11-15",
+    "end": "2026-12-12",
+    "truncated": false,
+    "rows": [
+      {
+        "clicks": 6,
+        "impressions": 219,
+        "ctr": 0.0273972602739726,
+        "position": 6.602739726027397
+      }
+    ]
+  },
+  "previous_domain": {
+    "property": "sc-domain:drywalltoolbox.com",
+    "start": "2026-10-18",
+    "end": "2026-11-14",
+    "truncated": false,
+    "rows": [
+      {
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 8.333333333333332
+      }
+    ]
+  },
+  "current_https_prefix": {
+    "property": "https://drywalltoolbox.com/",
+    "start": "2026-11-15",
+    "end": "2026-12-12",
+    "truncated": false,
+    "rows": [
+      {
+        "clicks": 5,
+        "impressions": 203,
+        "ctr": 0.024630541871921183,
+        "position": 6.157635467980295
+      }
+    ]
+  },
+  "previous_https_prefix": {
+    "property": "https://drywalltoolbox.com/",
+    "start": "2026-10-18",
+    "end": "2026-11-14",
+    "truncated": false,
+    "rows": [
+      {
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 2.428571428571429
+      }
+    ]
+  }
+}

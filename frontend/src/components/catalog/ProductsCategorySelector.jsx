@@ -5,6 +5,7 @@ import { brandToSlug } from '../../utils/catalogUrlState.js';
 import { resolveCategoryThumbnail } from '../../utils/categoryThumbnailImages.js';
 import { MediaSelectorCard, SelectorGrid } from '../selectors/SelectorCards.jsx';
 import { buildCategoryPageUrl } from '../../utils/catalogFacets.js';
+import ShopByToolType from './ShopByToolType.jsx';
 import './products-selector.css';
 
 const ALL_PRODUCTS_CATEGORY = {
@@ -296,6 +297,7 @@ export default function ProductsCategorySelector({
   headerDescription,
   schematicSelector = false,
   partsSelector = false,
+  compactBrandRail = false,
 }) {
   const normalizedCategories = useMemo(() => (Array.isArray(categories) ? categories : []), [categories]);
   const allProductsImages = useMemo(() => Array.from(new Set(
@@ -336,25 +338,29 @@ export default function ProductsCategorySelector({
         </div>
       </div>
 
-      <SelectorGrid
-        variant="categories"
-        ariaBusy={loading}
-        className={schematicSelector && displayCategories.length === 1 ? 'dtb-selector-grid--single-centered' : ''}
-      >
-        {displayCategories.map((category, index) => (
-          <ProductCategoryCard
-            key={category.key || category.slug || category.name}
-            brand={brand}
-            brandSlug={brandSlug}
-            category={category}
-            index={index}
-            partsSelector={partsSelector}
-            schematicSelector={schematicSelector}
-            onSelectCategory={onSelectCategory}
-            allProductsImages={category.isAllProducts ? allProductsImages : []}
-          />
-        ))}
-      </SelectorGrid>
+      {compactBrandRail ? (
+        <ShopByToolType categories={normalizedCategories} brand={brandSlug || brand} />
+      ) : (
+        <SelectorGrid
+          variant="categories"
+          ariaBusy={loading}
+          className={schematicSelector && displayCategories.length === 1 ? 'dtb-selector-grid--single-centered' : ''}
+        >
+          {displayCategories.map((category, index) => (
+            <ProductCategoryCard
+              key={category.key || category.slug || category.name}
+              brand={brand}
+              brandSlug={brandSlug}
+              category={category}
+              index={index}
+              partsSelector={partsSelector}
+              schematicSelector={schematicSelector}
+              onSelectCategory={onSelectCategory}
+              allProductsImages={category.isAllProducts ? allProductsImages : []}
+            />
+          ))}
+        </SelectorGrid>
+      )}
 
       {!partsSelector && (partsHref || featuredProducts.length > 0 || featuredProductsLoading || featuredProductsError) && (
         <section className="dtb-brand-featured-links" aria-labelledby="dtb-brand-featured-links-title" aria-busy={featuredProductsLoading}>

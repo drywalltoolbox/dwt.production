@@ -13,7 +13,7 @@ The exports point to three material areas for attention:
 
 1. **Discoverability and internal linking.** SiteGuru flagged 454 pages without internal links. The December 15 implementation review records a server-rendered `/products` catalog with product links and adjacent pagination deployed and read back. The full deployed crawl graph and frontend publication were still unverified in that review.
 2. **Page experience.** All 49 URLs in the PageSpeed CSV had LCP values above 2.5 seconds. Fourteen had CLS above 0.1. Category pages were prominent in the largest layout-shift readings. These are SiteGuru’s sampled measurements, not field Core Web Vitals.
-3. **Indexation eligibility and canonical policy.** Four brand directory URLs were reported as blocked by headers, alongside the intentionally excluded `/repairs/start` intake route. The review records that backend and frontend corrections for the four brand URLs were published and that a Google live test passed for Columbia. The other brand URLs still required live testing in the review.
+3. **Indexation eligibility and canonical policy.** The audit reported five URLs blocked by headers, including four `/parts/brands/{slug}` routes and `/repairs/start`. The clean parts-brand routes have conflicting contracts. Current route renderer and React code treat them as indexable, while the sitemap repository and SEO documentation call them noindex selector routes. SiteGuru still sees noindex headers, so production status has not been reconciled. `/repairs/start` remains an intended exclusion.
 
 The performance report shows **4 Google clicks and 178 impressions** for its 30-day window, alongside 4 sessions and 4 users in its traffic panel. These are small volumes. The report does not establish a sustained trend, and its percentage-change labels should be read cautiously at this scale.
 
@@ -22,7 +22,7 @@ The performance report shows **4 Google clicks and 178 impressions** for its 30-
 | Area | Export evidence | Interpretation |
 |---|---|---|
 | SiteGuru health score | 92% | Strong score within this audit’s checks, with open crawl, internal-link, and speed tasks remaining. |
-| Audited URL indexation | 781 URLs: 772 indexable, 5 blocked by headers, 4 canonicalized | The five header blocks include four public brand directories and the intended repair-intake exclusion. |
+| Audited URL indexation | 781 URLs: 772 indexable, 5 blocked by headers, 4 canonicalized | Four parts-brand route exclusions conflict with active renderer/React policy. The repair-intake exclusion is expected. |
 | Google status in indexation CSV | 540 unknown, 146 discovered but not indexed, 6 submitted and indexed, 1 crawled but not indexed, 88 blank | This is a mixed crawl/status export, not a complete or current Google index census. |
 | Canonical export | 784 URLs; 1 blank canonical; no multiple-canonical flags | The blank is the Platinum 8-inch Corner Applicator URL. The four TapeTech variant URLs are canonicalized to the family URL in the audit. |
 | PageSpeed sample | 49 URLs; median score 87; median LCP 3,096 ms; median CLS 0.06856 | All sampled LCP readings exceed 2,500 ms. Fourteen sampled CLS readings exceed 0.1. |
@@ -52,19 +52,19 @@ The indexation CSV has 781 rows. SiteGuru classifies them as follows:
 | Indexation result | URLs | Notes |
 |---|---:|---|
 | Indexable | 772 | Includes pages whose Google status is unknown or not yet indexed. “Indexable” does not mean indexed. |
-| Blocked by headers | 5 | Four public parts-brand directories and `/repairs/start`. |
+| Blocked by headers | 5 | Four parts-brand routes with unresolved route/sitemap policy and `/repairs/start`. |
 | Canonicalized | 4 | TapeTech 81XXTT variant URLs point to the family page. |
 
 Google-status values across all 781 rows are **540 URL unknown to Google**, **146 discovered but currently not indexed**, **6 submitted and indexed**, **1 crawled but currently not indexed**, and **88 blank**. Most rows have no recorded last-crawled time. Treat these as the exported report’s observations, not a live or exhaustive Search Console index report.
 
-The four brand URLs flagged by headers are:
+The four affected parts-brand URLs are:
 
 - `/parts/brands/columbia-taping-tools`
 - `/parts/brands/platinum`
 - `/parts/brands/tapetech`
 - `/parts/brands/usg-sheetrock-tools`
 
-The fifth blocked URL is `/repairs/start`. The existing review treats that intake workflow as intentionally excluded from indexing. It records that corrections for the four brand URLs were published, a live Google test passed for Columbia, and live tests for the other three remained to be completed. The stored URL Inspection API results were still unknown for all four at that point. Indexing requests and stored status should be checked after successful live tests.
+The fifth blocked URL is `/repairs/start`, which the current route code treats as an intake workflow that should remain excluded. For the four parts-brand routes, the previous repository review recorded a backend/frontend correction and a successful Columbia live test. The refreshed SiteGuru crawl still reports noindex headers. Current route renderer and React code treat clean brand routes as indexable, while `SitemapUrlRepository.php` and `docs/seo/sitemaps.md` still exclude them from the indexable sitemap. Treat the production status and intended policy as unresolved. Current Google URL Inspection results for the separate `/products/brands/` routes are summarized in the live-state report.
 
 ### Canonicals and duplicate URL handling
 
@@ -169,7 +169,7 @@ Three product pages each show one Google click: `/products/1-8-ss-e-clip`, `/pro
 
 | Priority | Action | Evidence of completion |
 |---|---|---|
-| P1 | Finish live eligibility checks for all four parts-brand URLs. Confirm response headers, rendered canonical, robots directives, and Google live-test result. Keep `/repairs/start` excluded if it remains a private/service-intake workflow. | Saved live-test evidence for all four public brand pages and a deliberate exclusion record for repair intake. |
+| P1 | Reconcile clean `/parts/brands/{slug}` indexability across route renderer, React SEO output, sitemap generation, and SEO documentation. Retain noindex for `/repairs/start`. | Deployed header/meta/canonical behavior and sitemap inclusion agree with the chosen route policy. |
 | P1 | Publish the aligned frontend catalog and verify the deployed `/products` hub and first, middle, and last catalog pages. | Rendered product links and pagination are crawlable; page canonicals and navigation are correct. |
 | P1 | Re-crawl internal links and product discovery after deployment. | Crawl graph shows products reachable through HTML links; the 454-page orphan finding is resolved or reduced with URL-level exceptions documented. |
 | P1 | Verify the Platinum product route and current live sitemap inclusion. | Public URL returns the expected status and canonical; sitemap inclusion is confirmed or intentionally corrected. |

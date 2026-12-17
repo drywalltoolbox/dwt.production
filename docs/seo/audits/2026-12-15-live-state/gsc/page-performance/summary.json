@@ -1,0 +1,43 @@
+{
+  "property": "sc-domain:drywalltoolbox.com",
+  "search_type": "web",
+  "dimension": "page",
+  "date_selection_timezone": "America/Chicago",
+  "search_console_reporting_timezone": "America/Los_Angeles",
+  "current_date_range": {
+    "start": "2026-11-15",
+    "end": "2026-12-12"
+  },
+  "previous_date_range": {
+    "start": "2026-10-18",
+    "end": "2026-11-14"
+  },
+  "current": {
+    "clicks": 6,
+    "impressions": 265,
+    "ctr": 0.022641509433962263,
+    "position": 5.920754716981132,
+    "clicks_change": 6,
+    "clicks_change_pct": null,
+    "impressions_change": 255,
+    "impressions_change_pct": 2550.0,
+    "ctr_change": 0.022641509433962263,
+    "ctr_change_pct": null,
+    "position_change": 0.12075471698113205,
+    "position_change_pct": 2.081977878985035
+  },
+  "previous": {
+    "clicks": 0,
+    "impressions": 10,
+    "ctr": 0.0,
+    "position": 5.8
+  },
+  "rows_returned": 99,
+  "current_truncated_at_limit": false,
+  "previous_truncated_at_limit": false,
+  "notes": [
+    "Search Console reports finalized Web search data in Pacific Time.",
+    "CTR peer comparison is a directional heuristic within this returned dataset, not a ranking promise.",
+    "Totals grouped by query may not reconcile with page totals because Google anonymizes some queries and applies reporting limits."
+  ]
+}

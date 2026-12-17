@@ -485,7 +485,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     );
     const categoriesByKey = new Map(brandDisplayCategories.map((category) => [canonicalCategoryKey(category), category]));
 
-    return normalizeCatalogNavigationGroups(facets?.navigationGroups)
+    const categories = normalizeCatalogNavigationGroups(facets?.navigationGroups)
       .filter((group) => group.count > 0)
       .map((group) => {
         const childKeys = new Set(group.children.map((child) => canonicalCategoryKey(child)));
@@ -525,7 +525,19 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
         };
       })
       .filter(Boolean);
-  }, [brandSlug, facets?.displayCategoriesByBrand, facets?.navigationGroups, isBrandCategorySelector, selectedBrand, selectedBrandFacet]);
+
+    if (isBrandCategorySelectorRoute) {
+      categories.push({
+        key: 'replacement-parts-brand-link',
+        slug: 'replacement-parts',
+        name: 'Replacement Parts',
+        count: 0,
+        to: `/parts/brands/${encodeURIComponent(brandSlug)}`,
+      });
+    }
+
+    return categories;
+  }, [brandSlug, facets?.displayCategoriesByBrand, facets?.navigationGroups, isBrandCategorySelector, isBrandCategorySelectorRoute, selectedBrand, selectedBrandFacet]);
 
   const selectedDisplayCategories = useMemo(
     () => query.displayCategory || [],
@@ -808,6 +820,12 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
       perPage: query.perPage || 25,
       page: 1,
     };
+    if (isBrandCategorySelectorRoute) {
+      navigate(nextBrand
+        ? `/products/brands/${encodeURIComponent(productBrandRouteSlug(nextBrand))}`
+        : '/products');
+      return;
+    }
     if (isPartsBrandRoute) {
       navigate(nextBrand ? `/parts/brands/${encodeURIComponent(brandToSlug(nextBrand))}` : '/parts?all=1');
       return;
@@ -1046,13 +1064,13 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
             brandSlug={isBrandCategorySelectorRoute ? brandSlug : (selectedBrandFacet?.slug || brandToSlug(selectedBrand))}
             brandLogo={isPartsBrandSelectorRoute ? null : (selectedBrandFacet?.logo || getBrandLogo(selectedBrand))}
             categories={brandCategoryCards}
+            compactBrandRail={isBrandCategorySelectorRoute}
+            includeAllProducts={!isBrandCategorySelectorRoute}
             loading={facetsLoading}
             featuredProducts={[]}
             featuredProductsLoading={false}
             featuredProductsError={null}
-            partsHref={isBrandCategorySelectorRoute
-              ? `/parts/brands/${encodeURIComponent(selectedBrandFacet?.slug || brandSlug)}`
-              : ''}
+            partsHref=""
             onBack={resetToBrandList}
             allProductsLabel={isPartsPage ? 'All Parts' : 'All Products'}
           />
@@ -1061,13 +1079,80 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
               <h2 id="dtb-brand-products-heading" className="text-2xl font-bold mb-5">
                 {isPartsBrandSelectorRoute ? 'Replacement parts from' : 'Products from'} {brandSeoName}
               </h2>
-              {productsError && !itemsLoading && mappedProducts.length === 0 ? (
+              {productsError && !itemsLoading && mappedProducts.length === 0 && (
                 <CatalogError title="Unable to load products" message="Please try again." onRetry={() => window.location.reload()} />
-              ) : (
-                <LoadingCardTransition loading={itemsLoading} skeleton={<ProductSkeletonGrid count={25} variant={displayMode} />} label="Loading brand products">
-                  {productGridContent}
-                </LoadingCardTransition>
               )}
+              <div className="dtb-listing-search">
+                <SearchBar
+                  placeholder={isPartsPage ? 'Search parts by name, SKU, or brand...' : 'Search products by name, SKU, or brand...'}
+                  value={searchInput}
+                  onChange={(event) => setSearchInput(event.target.value)}
+                  suggestions={searchTooShortForSuggestions ? [] : searchSuggestions}
+                  loading={searchTooShortForSuggestions ? false : searchSuggestionsLoading}
+                  onSubmit={(value) => commitSearch(value, { replace: false })}
+                  onClear={() => {
+                    setSearchInput('');
+                    setSearchSuggestions([]);
+                    commitSearch('');
+                  }}
+                  onSelectSuggestion={(product) => navigate(product?.slug ? `/products/${product.slug}` : '/products')}
+                />
+              </div>
+              <div id="dtb-category-filters" className="flex flex-col lg:flex-row gap-8">
+                <FilterPanel
+                  isOpen={showFilters}
+                  onClose={() => setShowFilters(false)}
+                  categories={filterCategories}
+                  brands={brandFacets}
+                  selectedBrands={selectedBrand ? [canonicalBrandLabel(selectedBrand)] : []}
+                  selectedCategories={selectedPanelCategories}
+                  onBrandChange={toggleBrand}
+                  onCategoryChange={toggleDisplayCategory}
+                  onClearFilters={clearCatalogFilters}
+                  resultCount={itemsLoading ? undefined : total}
+                />
+                <div className="flex-1">
+                  <div className="dtb-listing-toolbar mb-5 sm:mb-6">
+                    <button onClick={() => setShowFilters(!showFilters)} className="dtb-listing-toolbar__pill" aria-label={`Toggle filters${activeFilterCount > 0 ? ` (${activeFilterCount} active)` : ''}`}>
+                      <Filter size={18} />
+                      <span>Filters</span>
+                      {activeFilterCount > 0 && (
+                        <span className="dtb-listing-toolbar__filter-count" aria-hidden="true">{activeFilterCount}</span>
+                      )}
+                    </button>
+                    <div className="dtb-listing-toolbar__sort">
+                      <Dropdown value={query.sort} onChange={(value) => setQuery({ sort: value })} options={SORT_OPTIONS} />
+                    </div>
+                    <div className="dtb-listing-toolbar__view-toggle" role="group" aria-label="Product display mode">
+                      <button
+                        type="button"
+                        className={`dtb-listing-toolbar__view-button${displayMode === 'list' ? ' is-active' : ''}`}
+                        onClick={() => handleDisplayModeChange('list')}
+                        aria-pressed={displayMode === 'list'}
+                      >
+                        <List size={16} />
+                        <span>List</span>
+                      </button>
+                      <button
+                        type="button"
+                        className={`dtb-listing-toolbar__view-button${displayMode === 'grid' ? ' is-active' : ''}`}
+                        onClick={() => handleDisplayModeChange('grid')}
+                        aria-pressed={displayMode === 'grid'}
+                      >
+                        <LayoutGrid size={16} />
+                        <span>Grid</span>
+                      </button>
+                    </div>
+                  </div>
+                  <LoadingCardTransition
+                    loading={itemsLoading}
+                    skeleton={<ProductSkeletonGrid count={25} variant={displayMode} />}
+                    label="Loading brand products"
+                  >
+                    {productGridContent}
+                  </LoadingCardTransition>
+                </div>
+              </div>
             </section>
           )}
           </>
