@@ -377,7 +377,7 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
           : null);
         const description = `View the ${brandName} ${variantToolName} parts diagram, identify numbered callouts, and open verified replacement parts.`;
         const canonical = canonicalPath
-          || buildToolPartsPath(detail.id, brandId, activePage?.page_number || 1)
+          || buildToolPartsPath(detail.id, brandId, activePage?.page_number || 1, detail.pages, detail.category?.id)
           || `/parts/schematics/${encodeURIComponent(brandId)}/${encodeURIComponent(toolSlug)}`;
         return (
           <>

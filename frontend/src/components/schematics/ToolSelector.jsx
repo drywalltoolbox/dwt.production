@@ -34,7 +34,7 @@ export default function ToolSelector({ brandId, brandName, brandLogo, categoryNa
             key: tool.id,
             slug: tool.id,
             name: 'TapeTech Automatic Taper (07TT)',
-            schematicPath: buildToolPartsPath(tool.id, brandId, 1),
+            schematicPath: buildToolPartsPath(tool.id, brandId, 1, tool.pages, tool.category?.id || tool.category_id),
             count: tool.page_count || 0,
           }];
         }
@@ -43,7 +43,7 @@ export default function ToolSelector({ brandId, brandName, brandLogo, categoryNa
           key: tool.id,
           slug: tool.id,
           name: tool.title,
-          schematicPath: buildToolPartsPath(tool.id, brandId, 1),
+          schematicPath: buildToolPartsPath(tool.id, brandId, 1, tool.pages, tool.category?.id || tool.category_id),
           count: tool.page_count || 0,
           selectorCardClassName: ['tapetech-80xxtt', 'tapetech-81xxtt'].includes(tool.id)
             ? 'dtb-selector-card--tape-handle-preview'

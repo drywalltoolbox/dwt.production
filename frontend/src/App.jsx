@@ -262,6 +262,8 @@ function AppRoutes() {
         <Route path="/parts/brands/:brandSlug/categories/:categorySlug" element={<Parts />} />
         <Route path="/parts/schematics/:brandId/:toolSlug/:variantSku?" element={<Schematics />} />
         <Route path="/parts/:partsBrandSlug/categories/:categorySlug" element={<Schematics />} />
+        <Route path="/parts/:partsBrandSlug/categories/:categorySlug/:toolOrSkuSlug" element={<Schematics />} />
+        <Route path="/parts/:partsBrandSlug/categories/:categorySlug/:toolPartsSlug/:pageSlug" element={<Schematics />} />
         <Route path="/parts/:partsBrandSlug/:toolPartsSlug/variant/:variantSlug" element={<Schematics />} />
         <Route path="/parts/:partsBrandSlug/:toolPartsSlug/:pageSlug/variant/:variantSlug" element={<Schematics />} />
         <Route path="/parts/:partsBrandSlug/:toolPartsSlug/:pageSlug" element={<Schematics />} />

@@ -204,13 +204,13 @@ final class DTB_SitemapService {
 		$generation = max( 1, (int) get_option( self::GENERATION_OPTION, 1 ) );
 		$route_version = in_array( $type, [ 'static', 'index', 'products', 'product-variants', 'product-brand-categories', 'schematics', 'parts-brands' ], true ) && class_exists( 'DTB_SitemapUrlRepository' )
 			? hash( 'sha256', wp_json_encode( [
-				'contract'     => 'route-contract-v8-brand-category-hubs',
+				'contract'     => 'route-contract-v9-brand-category-schematics',
 				'routes'       => DTB_SitemapUrlRepository::static_routes(),
 				'schematics'   => class_exists( 'DTB_StorefrontRouteRenderer' ) && DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled(),
 				'parts_brands' => class_exists( 'DTB_StorefrontRouteRenderer' ) && DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled(),
 			] ) )
 			: '';
-		$cache_key  = 'drywall_cache_sitemap_' . md5( 'sku-variant-route-policy-v2|' . $generation . '|' . $type . '|' . $page . '|' . home_url( '/' ) . '|' . $route_version );
+		$cache_key  = 'drywall_cache_sitemap_' . md5( 'brand-category-schematic-route-policy-v3|' . $generation . '|' . $type . '|' . $page . '|' . home_url( '/' ) . '|' . $route_version );
 		$cached     = get_transient( $cache_key );
 		if ( is_string( $cached ) && '' !== $cached ) {
 			return $cached;

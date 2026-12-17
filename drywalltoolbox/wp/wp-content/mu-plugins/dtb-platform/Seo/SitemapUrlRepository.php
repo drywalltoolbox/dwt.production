@@ -575,7 +575,7 @@ final class DTB_SitemapUrlRepository {
 		}
 
 		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
-		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|sku-variant-paths-v4' );
+		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|brand-category-sku-routes-v5' );
 		$cached     = get_transient( $cache_key );
 		if ( is_array( $cached ) ) {
 			return $cached;

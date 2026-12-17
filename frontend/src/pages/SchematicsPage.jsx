@@ -186,6 +186,7 @@ function SchematicsPageInner() {
               routeState.page || 1,
               catalog.items.find((item) => String(item.id) === String(routeState.schematicId))?.pages,
               routeState.variant,
+              catalog.items.find((item) => String(item.id) === String(routeState.schematicId))?.category?.id,
             )}
             pageTitle={routeState.schematicId === 'tapetech-07tt'
               ? routeState.page === 1 ? 'TapeTech Taper Body Parts' : 'TapeTech Taper Head Parts'
@@ -194,7 +195,11 @@ function SchematicsPageInner() {
                   const pages = Array.isArray(item?.pages) ? item.pages : [];
                   if (pages.length < 2) return '';
                   const page = pages.find((entry) => Number(entry.page_number) === Number(routeState.page || 1));
-                  return page?.label ? `${item.title} ${page.label} Parts` : `${item?.title || 'Schematic'} Parts`;
+                  if (!page?.label) return `${item?.title || 'Schematic'} Parts`;
+                  const hasVariantSku = Array.isArray(item.variant_options) && item.variant_options.some((variant) =>
+                    variant?.sku && String(page.label).toLowerCase().includes(String(variant.sku).toLowerCase()));
+                  const normalizedTitle = String(item.title || 'Schematic').replace(/\s*\((?:80|81)XXTT\)/gi, '').trim();
+                  return hasVariantSku ? `${normalizedTitle} ${page.label}` : `${item.title} ${page.label} Parts`;
                 })()}
             />
           ) : (
