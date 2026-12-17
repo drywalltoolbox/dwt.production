@@ -17,8 +17,8 @@
   inset: 0;
   pointer-events: none;
   background: rgba(14, 28, 49, .035);
-  backdrop-filter: blur(.7px) saturate(.96);
-  -webkit-backdrop-filter: blur(.7px) saturate(.96);
+  backdrop-filter: blur(var(--focus-blur, .3px)) saturate(.985);
+  -webkit-backdrop-filter: blur(var(--focus-blur, .3px)) saturate(.985);
   animation: schematic-focus-wash-in 180ms ease-out both;
 }
 .dtb-schematic-focus-wash.has-focus-point {

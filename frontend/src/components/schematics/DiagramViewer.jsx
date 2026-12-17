@@ -127,10 +127,15 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
 
     const focusX = ((hotspotRect.left + hotspotRect.width / 2 - imageRect.left) / imageRect.width) * 100;
     const focusY = ((hotspotRect.top + hotspotRect.height / 2 - imageRect.top) / imageRect.height) * 100;
-    const focusRadius = Math.max(38, Math.min(72, Math.max(selectedHotspot.offsetWidth, selectedHotspot.offsetHeight) / 2 + 12));
+    // The wash lives inside the zoomed image bounds, so convert its screen-space
+    // focus size back to image coordinates. Otherwise the clear area grows with
+    // zoom and the blur spills well beyond the selected callout.
+    const screenRadius = Math.max(42, Math.min(92, Math.max(hotspotRect.width, hotspotRect.height) / 2 + 14));
+    const focusRadius = screenRadius / Math.max(scale, 0.01);
     wash.style.setProperty('--focus-x', `${focusX}%`);
     wash.style.setProperty('--focus-y', `${focusY}%`);
     wash.style.setProperty('--focus-radius', `${focusRadius}px`);
+    wash.style.setProperty('--focus-blur', `${0.3 / Math.max(scale, 0.01)}px`);
     wash.classList.add('has-focus-point');
   }, [activePart, activePartRef, imageLoaded, offset, page?.page_id, scale, selectedHotspotId]);
 
