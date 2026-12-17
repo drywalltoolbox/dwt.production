@@ -255,12 +255,15 @@ function AppRoutes() {
         <Route path="/products/brands" element={productSelectorElement} />
         <Route path="/products/brands/:brandSlug" element={productSelectorElement} />
         <Route path="/products/brands/:brandSlug/categories/:categorySlug" element={productSelectorElement} />
+        <Route path="/products/:slug/:variationSlug" element={<ProductDetailPage />} />
         <Route path="/products/:slug" element={<ProductDetailPage />} />
         <Route path="/parts" element={<Parts />} />
         <Route path="/parts/brands/:brandSlug" element={<Parts />} />
         <Route path="/parts/brands/:brandSlug/categories/:categorySlug" element={<Parts />} />
         <Route path="/parts/schematics/:brandId/:toolSlug/:variantSku?" element={<Schematics />} />
         <Route path="/parts/:partsBrandSlug/categories/:categorySlug" element={<Schematics />} />
+        <Route path="/parts/:partsBrandSlug/:toolPartsSlug/variant/:variantSlug" element={<Schematics />} />
+        <Route path="/parts/:partsBrandSlug/:toolPartsSlug/:pageSlug/variant/:variantSlug" element={<Schematics />} />
         <Route path="/parts/:partsBrandSlug/:toolPartsSlug/:pageSlug" element={<Schematics />} />
         <Route path="/parts/:partsBrandSlug/:toolPartsSlug" element={<Schematics />} />
         <Route path="/parts/:partsBrandSlug" element={<Schematics />} />

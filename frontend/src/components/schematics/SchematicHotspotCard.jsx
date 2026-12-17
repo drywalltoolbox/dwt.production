@@ -58,12 +58,13 @@ function resolveHotspotProductUrl(wcProduct, fallbackUrl = '') {
   // Schematic product projections carry identity, while the React storefront
   // owns route construction. Never prioritize a WooCommerce permalink here:
   // it may encode a variation as attributes instead of the PDP's
-  // `?variant=<id>` contract.
+  // SKU-based variation path contract.
   const variationId = Number(wcProduct?.id);
   const parentId = Number(wcProduct?.parent_id ?? wcProduct?.parentId);
   const parentSlug = String(wcProduct?.parent_slug ?? wcProduct?.parentSlug ?? '').trim();
-  if (parentId > 0 && Number.isFinite(variationId) && variationId > 0 && parentSlug) {
-    return `/products/${encodeURIComponent(parentSlug)}?variant=${variationId}`;
+  const sku = String(wcProduct?.sku || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  if (parentId > 0 && Number.isFinite(variationId) && variationId > 0 && parentSlug && sku) {
+    return `/products/${encodeURIComponent(parentSlug)}/${encodeURIComponent(sku)}`;
   }
 
   // A top-level normalized product exposes its own canonical slug.

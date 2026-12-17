@@ -21,29 +21,33 @@ The index emits only child sitemaps that currently contain eligible URLs:
 - `/sitemaps/static-1.xml`
 - `/sitemaps/guides-{page}.xml` when published, indexable WordPress Guides exist
 - `/sitemaps/products-{page}.xml`
+- `/sitemaps/product-variants-{page}.xml` for published, uniquely routable child variations with an authoritative SKU
 - `/sitemaps/product-categories-{page}.xml`
 - `/sitemaps/parts-brands-{page}.xml` when published replacement-part brands have eligible catalog records
 - `/sitemaps/schematics-{page}.xml` when public schematic detail routes are enabled and eligible routes exist
 - `/sitemaps/brands-{page}.xml` when a supported brand taxonomy is registered
 
-Each child is bounded to 1,000 records. Product and taxonomy pagination is deterministic by product ID or term ID; schematic URLs are derived from the public schematic projection and sliced into bounded pages.
+Each child is bounded to 1,000 records. Product, variation, and taxonomy pagination is deterministic by record ID or term ID; schematic URLs are derived from the public schematic projection and sliced into bounded pages.
 
 ## Canonical storefront routes
 
 The service maps records to the active React route contract:
 
 - Products: `/products/{product-slug}`
+- Product variations: `/products/{product-slug}/{sku-slug}` when a published child SKU maps to exactly one variation under an indexable parent
+- Product variations: `/products/{product-slug}/{sku-slug}` when the published child SKU maps to exactly one variation under an indexable parent
 - Product categories: `/category/{term-slug}`
 - Brands: `/products/brands/{term-slug}`
 - Replacement-part brand landing routes: `/parts/brands/{brand-slug}` are indexable when published replacement parts exist for the brand and are included in the parts-brand sitemap
 - Replacement-parts brand hubs: `/parts/{brand}-parts`
 - Schematic families: `/parts/{brand}-parts/{tool}-parts` when the published schematic has one public page
 - Multi-page schematics: `/parts/{brand}-parts/{tool}-parts/{page-label}` with one self-canonical URL per published sheet; the human-readable page label comes from the authoritative schematic page record
+- Single-page schematic options: `/parts/{brand}-parts/{tool}-parts/variant/{sku-slug}` when a published option has a unique official SKU
 - 07TT taper body and taper head retain their established separate URLs: `/parts/tapetech-parts/tapetech-taper-body-parts` and `/parts/tapetech-parts/tapetech-taper-header-parts`
 - Static routes: the explicit public allowlist in `DTB_SitemapUrlRepository::static_routes()`, excluding `/catalogues` while its no-slash request redirects instead of returning 200
 - Guides: published, non-password-protected `dtb_guide` records that are not marked noindex; the PHP renderer resolves their initial pages from those same WordPress records. See `docs/marketing/guides-publishing.md`.
 
-Legacy schematic-brand overview URLs of the form `/parts?schematic_brand={brand}` permanently redirect to the matching canonical replacement-parts brand landing. Legacy schematic detail URLs redirect to the current brand/tool route. After `capabilities.schematic_sheet_routes` is deployed with the matching React route and Apache rewrite, a multi-page schematic `?page={n}` resolves to its clean sheet URL; before that release it stays noindex and family-canonical. Variant selector state remains non-indexable and canonical to the selected clean sheet or family URL; it does not create a sitemap entry. Category-filter query states remain navigation state and are not emitted as indexable landing URLs. Other catalog filters remain crawlable with `noindex,follow` so crawlers can follow their links without indexing duplicate result sets.
+Legacy schematic-brand overview URLs of the form `/parts?schematic_brand={brand}` permanently redirect to the matching canonical replacement-parts brand landing. Legacy schematic detail URLs redirect to the current brand/tool route. Multi-page schematic sheets use clean, self-canonical sheet paths. A schematic option with an official SKU uses a child route ending in `/variant/{sku-slug}` and is included in the schematic sitemap only when the family has a single public sheet. Old `?variant=` links redirect to that clean path after the option is verified against the public schematic record. Category-filter query states remain navigation state and are not emitted as indexable landing URLs. Other catalog filters remain crawlable with `noindex,follow` so crawlers can follow their links without indexing duplicate result sets.
 
 Production Apache routes the homepage and indexable public content paths
 through the WordPress front controller before serving the React shell. The
@@ -70,20 +74,17 @@ temporary server error instead of serving a misleading homepage response. A
 confirmed missing or empty product/taxonomy route returns 404; an upstream
 catalog request failure remains temporary and is not reclassified as missing.
 
-Customer, checkout, cart, order, account, tracking, preview, operator, redirect-alias, and variation-specific routes are intentionally excluded.
+Customer, checkout, cart, order, account, tracking, preview, operator, and redirect-alias routes remain excluded. Clean SKU variation routes are included only under the product eligibility rules below.
 
 ## Product eligibility
 
-Only published WooCommerce products intended for indexing are included. Products are excluded when either of these conditions applies:
+Only published WooCommerce products intended for indexing are included. Parent products are excluded when assigned the WooCommerce `exclude-from-catalog` visibility term or when the DTB SEO flag `_dtb_seo_noindex` is enabled.
 
-- the product is assigned the WooCommerce `exclude-from-search` visibility term;
-- the DTB product SEO flag `_dtb_seo_noindex` is enabled.
-
-Variations are not emitted as independent URLs; the canonical parent product route remains authoritative. Only no-slash `/products/{slug}` URLs are product-page routes. Trailing-slash product detail URLs permanently redirect to the no-slash form. Legacy `/product/{slug}` requests permanently redirect to `/products/{slug}`, and old `/products/{slug}/variations/{id}` links redirect to the canonical parent URL with `?variant={id}` after the published variation is confirmed to belong to that parent. Redirect-only paths are never emitted in the sitemap. Variation selection stays on the canonical parent URL as query state.
+Published child variations with a non-empty SKU receive `/products/{parent-slug}/{sku-slug}` only when SKU slug resolution is unique within the parent, the parent is indexable, and the parent’s canonical remains the family route. The parent detail page links directly to these child routes; each child route displays the matching variation and emits self-canonical Product data. Variations without a usable unique SKU remain selectable on the family page and are not separate sitemap URLs. Only no-slash product routes are canonical. Trailing-slash detail URLs permanently redirect to the no-slash form. Legacy `/product/{slug}` requests permanently redirect to `/products/{slug}`. Old `/products/{slug}/variations/{id}` and query `?variant={id}` requests redirect to the clean SKU route after the published child is confirmed to belong to that parent. Redirect-only paths are never emitted in the sitemap.
 
 Known historical `/products/{old-slug}` paths may redirect directly to a renamed product only when an explicit alias maps to its current slug and the published target still matches the recorded SKU or MPN. Unknown aliases, missing targets, or identifier mismatches remain 404s. These compatibility paths are not sitemap entries.
 
-Product sitemap cache invalidation is already tied to `save_post_product`, so changes to the DTB noindex field advance the sitemap generation with the rest of the product mutation.
+Product and variation sitemap cache invalidation is tied to product and variation saves, SKU changes, visibility changes, and product SEO metadata changes.
 
 ## Guide eligibility
 
@@ -229,7 +230,7 @@ The sitemap is an allowlist, not a mirror of every React Router route. The curre
 The following route families are deliberately outside the sitemap contract even when they exist in React Router:
 
 - brand/category faceted intersections such as `/products/brands/{brand}/categories/{category}` and parts category navigation states until they have distinct landing-page content and an explicit canonical/indexability contract;
-- variation routes and `?variant=` states;
+- non-SKU product options and `?variant=` states; legacy SKU query states redirect to their clean route;
 - `/catalogues/{slug}` manufacturer flipbook views, which are noindex because they expose image-based publisher catalogues with little unique searchable text; the indexable `/catalogues` landing page links users to the viewers and directly to shopable brand pages;
 - legacy `/product/{slug}` requests and `/products/{slug}/variations/{id}` links, which redirect to canonical product URLs and are never sitemap entries;
 - repair, return, support, order, and tracking status URLs;
@@ -246,14 +247,14 @@ After deploying staging or production:
 2. Open every child listed by the index and confirm HTTP 200 with `<urlset>`.
 3. Confirm every sitemap URL remains on `https://drywalltoolbox.com/` and never uses the staging mount.
 4. Confirm private and utility routes are absent.
-5. Confirm product URLs use `/products/{slug}` and resolve through the storefront.
-5d. Confirm every published schematic page has exactly one clean route, a self-canonical, one sitemap entry, and a crawlable internal link from its replacement-parts brand/category landing; multi-page sheet URLs must not use `?page=` or `?variant=`.
+5. Confirm product URLs use `/products/{slug}` and qualifying variation URLs use `/products/{slug}/{sku-slug}`, both resolving through the storefront.
+5d. Confirm every published schematic page has exactly one clean route, a self-canonical, one sitemap entry, and a crawlable internal link from its replacement-parts brand/category landing; multi-page sheet URLs must not use `?page=` or `?variant=`. Single-page schematic SKU options use clean `/variant/{sku-slug}` routes only when the slug resolves uniquely.
 5a. Inspect raw HTML before JavaScript for route-specific metadata and useful content on static, product, brand, and category pages.
 5b. Confirm `/products` contains internal links to eligible product and taxonomy URLs from the canonical catalog source.
 5c. Confirm the homepage's initial HTML contains one main heading and ordinary links to products, categories, brands, parts, and repairs before React runs.
 6. Confirm products carrying `_dtb_seo_noindex = 1` are absent from product sitemaps.
 7. Confirm WooCommerce `exclude-from-search` products are absent.
-8. Confirm variation URLs are absent, legacy `/product/{slug}` URLs return a permanent redirect, and no legacy paths appear in the sitemap.
+8. Confirm only uniquely routable published SKU variations are present in `product-variants` sitemaps, and legacy `/product/{slug}`, `/products/{slug}/variations/{id}`, and `?variant={id}` requests permanently redirect to their clean destinations.
 9. Confirm `/robots.txt` advertises exactly one environment-correct sitemap URL where the origin-level robots policy is deployed.
 10. Run a product update and verify a subsequent sitemap request reflects the change.
 11. Confirm the DTB SEO Tools sitemap status view checks `/sitemap.xml`.

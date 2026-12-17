@@ -291,6 +291,8 @@ ErrorDocument 511 /errors/511.html
   # Canonical parts hubs and tool-parts pages are rendered by WordPress for
   # crawlable metadata, then hydrated by the same React schematic experience.
   RewriteRule ^parts/([a-z0-9-]+-parts)/$ /parts/$1 [R=301,L,NE]
+  RewriteRule ^parts/([a-z0-9-]+-parts)/([a-z0-9-]+-parts)(/[a-z0-9-]+)?/variant/([a-z0-9-]+)/$ /parts/$1/$2$3/variant/$4 [R=301,L,NE]
+  RewriteRule ^parts/([a-z0-9-]+-parts)/([a-z0-9-]+-parts)(/[a-z0-9-]+)?/variant/([a-z0-9-]+)$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^parts/([a-z0-9-]+-parts)/([a-z0-9-]+-parts)/([a-z0-9-]+)/$ /parts/$1/$2/$3 [R=301,L,NE]
   RewriteRule ^parts/([a-z0-9-]+-parts)(/categories/[a-z0-9-]+|/[a-z0-9-]+-parts)/$ /parts/$1$2 [R=301,L,NE]
   RewriteRule ^parts/([a-z0-9-]+-parts)(/categories/[a-z0-9-]+|/[a-z0-9-]+-parts(?:/[a-z0-9-]+)?)?$ wp/index.php?dtb_storefront=1 [QSA,L]
@@ -309,6 +311,8 @@ ErrorDocument 511 /errors/511.html
   RewriteRule ^category/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   # Legacy variation paths are redirect-only aliases to parent product query state.
   RewriteRule ^products/([a-zA-Z0-9_-]+)/variations/([0-9]+)/?$ wp/index.php [QSA,L]
+  RewriteRule ^products/([a-zA-Z0-9_-]+)/([a-zA-Z0-9_-]+)/$ /products/$1/$2 [R=301,L,NE]
+  RewriteRule ^products/([a-zA-Z0-9_-]+)/([a-zA-Z0-9_-]+)$ wp/index.php [QSA,L]
   # Product detail URLs are canonical without a trailing slash.
   RewriteRule ^products/([a-zA-Z0-9_-]+)/$ /products/$1 [R=301,L,NE]
   # Resolve only canonical product-detail routes through WooCommerce so missing

@@ -42,6 +42,8 @@ import {
   buildVariantSearch,
   getLegacyVariationAttributes,
   getVariantParam,
+  getVariationRouteSlug,
+  resolveVariationSlug,
   resolveInitialVariation,
 } from '../utils/variationUrl.js';
 // Full-page-only calibration intentionally stays out of the Quick View chunk.
@@ -91,23 +93,8 @@ function mergeRelatedProductSources(sources, currentSlug) {
   return merged;
 }
 
-function replaceVariantInAddressBar(location, variationId) {
-  if (typeof window === 'undefined' || !window.history?.replaceState) return;
-
-  const currentPath = window.location.pathname || location.pathname;
-  const currentSearch = window.location.search || location.search || '';
-  const currentHash = window.location.hash || location.hash || '';
-  const nextSearch = buildVariantSearch(currentSearch, variationId ?? null);
-  const nextUrl = `${currentPath}${nextSearch}${currentHash}`;
-  const currentUrl = `${currentPath}${currentSearch}${currentHash}`;
-
-  if (nextUrl !== currentUrl) {
-    window.history.replaceState(window.history.state, '', nextUrl);
-  }
-}
-
 export default function ProductDetailPage() {
-  const { slug } = useParams();
+  const { slug, variationSlug } = useParams();
   const location = useLocation();
   const navigate  = useNavigate();
   const { addToCart } = useCart();
@@ -124,14 +111,20 @@ export default function ProductDetailPage() {
   );
 
   const resolvedInitialVariation = useMemo(
-    () => resolveInitialVariation(urlVariantId, variations, legacyVariationAttributes),
-    [legacyVariationAttributes, urlVariantId, variations]
+    () => resolveVariationSlug(variationSlug, variations)
+      || resolveInitialVariation(urlVariantId, variations, legacyVariationAttributes),
+    [legacyVariationAttributes, urlVariantId, variationSlug, variations]
   );
 
   useEffect(() => {
-    if (urlVariantId != null || Object.keys(legacyVariationAttributes).length === 0 || !resolvedInitialVariation?.id) return;
-    replaceVariantInAddressBar(location, Number(resolvedInitialVariation.id));
-  }, [legacyVariationAttributes, location, resolvedInitialVariation, urlVariantId]);
+    if (!resolvedInitialVariation?.id || !product?.slug) return;
+    const routeSlug = getVariationRouteSlug(resolvedInitialVariation, variations);
+    const nextPath = routeSlug ? `/products/${product.slug}/${encodeURIComponent(routeSlug)}` : `/products/${product.slug}`;
+    const nextSearch = buildVariantSearch(location.search, null);
+    if (location.pathname !== nextPath || location.search !== nextSearch) {
+      navigate({ pathname: nextPath, search: nextSearch }, { replace: true });
+    }
+  }, [legacyVariationAttributes, location.pathname, location.search, navigate, product?.slug, resolvedInitialVariation, variations, urlVariantId]);
 
   useEffect(() => {
     let cancelled = false;
@@ -199,12 +192,16 @@ export default function ProductDetailPage() {
 
   const handleVariationChange = useCallback((variation) => {
     setLocallySelectedVariation(variation || null);
-    replaceVariantInAddressBar(location, variation?.id ? Number(variation.id) : null);
-  }, [location]);
+    const base = `/products/${product?.slug || slug}`;
+    const routeSlug = getVariationRouteSlug(variation, variations);
+    const nextPath = routeSlug ? `${base}/${encodeURIComponent(routeSlug)}` : base;
+    const search = buildVariantSearch(location.search, null);
+    navigate({ pathname: nextPath, search }, { replace: true });
+  }, [location.search, navigate, product?.slug, slug, variations]);
 
   const productSchema = useMemo(
-    () => product ? buildProductSchema(product, [], variations) : null,
-    [product, variations],
+    () => product ? buildProductSchema(product, [], variations, selectedVariation) : null,
+    [product, selectedVariation, variations],
   );
 
   useEffect(() => {
@@ -272,7 +269,8 @@ export default function ProductDetailPage() {
   const effectiveProductName = selectedVariation
     ? getVariationDisplayName(product, selectedVariation, effectiveVariationName)
     : product.name;
-  const productDetailPath = `/products/${product.slug || slug}${selectedVariation?.id ? `?variant=${encodeURIComponent(selectedVariation.id)}` : ''}`;
+  const variationRouteSlug = getVariationRouteSlug(selectedVariation, variations);
+  const productDetailPath = `/products/${product.slug || slug}${variationRouteSlug ? `/${encodeURIComponent(variationRouteSlug)}` : ''}`;
 
   const metaMap = {};
   if (Array.isArray(product.meta_data)) {
@@ -284,9 +282,8 @@ export default function ProductDetailPage() {
   const seoDesc    = metaMap['_dtb_seo_description'] || stripHtml(
     selectedVariation?.short_description || selectedVariation?.description_full || product.short_description || product.description || ''
   );
-  // Variation selections use query state and canonicalize to the parent product URL.
   const seoCanon   = metaMap['_dtb_seo_canonical']
-    || (selectedVariation ? `/products/${product.slug || slug}` : '');
+    || (selectedVariation && variationRouteSlug ? productDetailPath : '');
   const seoNoindex = metaMap['_dtb_seo_noindex'] === true || String(metaMap['_dtb_seo_noindex'] ?? '') === '1';
 
   const heroImage = [
@@ -299,8 +296,6 @@ export default function ProductDetailPage() {
     product.image,
   ].map(resolveImageSource).find(Boolean) || '';
 
-  // Google expects one stable parent/variant definition on single-page variant
-  // selectors; selecting a variant must not rewrite ProductGroup structured data.
   const breadcrumbItems  = [
     { label: 'Home',       path: '/' },
     { label: 'Products',   path: '/products' },

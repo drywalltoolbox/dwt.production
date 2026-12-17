@@ -121,6 +121,24 @@ export default function SchematicViewerPage({
   return String(value || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
+function removeVariantDescriptor(toolName, variantLabel) {
+  const label = String(variantLabel || '').replace(/[®™]/g, '').trim();
+  const match = label.match(/^(\d+(?:\.\d+)?)\s*(?:["”])?\s*(.*)$/);
+  if (!match) return toolName;
+
+  const escapeRegExp = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const size = escapeRegExp(match[1]);
+  const descriptorWords = match[2].trim().split(/\s+/).filter(Boolean);
+  const descriptor = `\\b${size}\\s*(?:(?:["”])|-?\\s*inches?)?\\s*`
+    + descriptorWords.map(escapeRegExp).join('\\s*');
+  return String(toolName || '')
+    .replace(new RegExp(descriptor, 'i'), '')
+    .replace(/\s*[-–—:]\s*(?=\()/g, ' ')
+    .replace(/^\s*[-–—:]\s*/, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
 function handleSelectPart(partRef, _anchor, hotspotId) {
     setSelectedFromList(false);
     setFocusedHotspotId(null);
@@ -323,15 +341,18 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
         // A selected variation already identifies the exact model (for
         // example 8034TT), so avoid repeating its generic family placeholder
         // in the customer-facing title.
-        const variantToolName = activeVariant?.sku
+        const variantBaseName = activeVariant?.sku
           ? toolName.replace(/\s*\((?:80|81)XXTT\)/gi, '').trim()
           : toolName;
+        const variantToolName = activeVariant?.variant_label
+          ? removeVariantDescriptor(variantBaseName, activeVariant.variant_label)
+          : variantBaseName;
         const viewerTitle = pageTitle || (activeVariant
           ? [`${activeVariant.variant_label} ${variantToolName}`.trim(), activeVariant.sku].filter(Boolean).join(' - ')
           : `${toolName} Schematic`);
         const title = pageTitle
           ? `${pageTitle} | Drywall Toolbox`
-          : buildSchematicSeoTitle(brandName, toolName, initialVariant && activeVariant
+          : buildSchematicSeoTitle(brandName, variantToolName, activeVariant
           ? { sku: activeVariant.sku, label: activeVariant.variant_label }
           : null);
         const description = `View the ${brandName} ${variantToolName} parts diagram, identify numbered callouts, and open verified replacement parts.`;

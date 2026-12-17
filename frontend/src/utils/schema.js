@@ -8,6 +8,7 @@
 import { absoluteSiteUrl, canonicalSiteUrl, PUBLIC_SITE_URL } from './siteUrl.js';
 import { productBrandRouteSlug } from './catalogUrlState.js';
 import { DTB_LOGO_BLACK_URL } from './dtbLogoAssets.js';
+import { getVariationRouteSlug } from './variationUrl.js';
 
 const SITE_URL  = PUBLIC_SITE_URL;
 const SITE_NAME = 'Drywall Toolbox';
@@ -34,7 +35,7 @@ export function stripHtml(html) {
  * @param {Array}  reviews   — array of review objects (optional)
  * @returns {object}
  */
-export function buildProductSchema(product, reviews = [], variations = []) {
+export function buildProductSchema(product, reviews = [], variations = [], selectedVariation = null) {
   if (!product) return null;
 
   const name        = product.name        || '';
@@ -62,13 +63,13 @@ export function buildProductSchema(product, reviews = [], variations = []) {
     ...(imageUrl  && { image: imageUrl }),
     ...(brand     && { brand: { '@type': 'Brand', name: brand } }),
   };
-  const offerFor = (offerProduct, url) => {
+  const offerFor = (offerProduct, url = '') => {
     const currentPrice = offerProduct?.price?.value ?? offerProduct?.price ?? '';
     const saleEnd = offerProduct?.date_on_sale_to || offerProduct?.price?.saleEnd || '';
     const onSale = Boolean(offerProduct?.on_sale ?? offerProduct?.price?.onSale);
     const offer = {
       '@type':            'Offer',
-      url,
+      ...(url && { url }),
       priceCurrency:      'USD',
       ...(currentPrice !== '' && Number.isFinite(Number(currentPrice)) && { price: String(currentPrice) }),
       ...(onSale && saleEnd && { priceValidUntil: String(saleEnd).slice(0, 10) }),
@@ -86,7 +87,26 @@ export function buildProductSchema(product, reviews = [], variations = []) {
   const productUrl = canonicalSiteUrl(product.slug ? `/products/${product.slug}` : `/products/${product.id}`);
   const variants = Array.isArray(variations) ? variations : [];
   let schema;
-  if ((product.type === 'variable' || product.is_variable || product.isVariable) && variants.length > 0) {
+  if (selectedVariation?.id) {
+    const variationSku = String(selectedVariation.sku || '').trim();
+    const variationMpn = selectedVariation.mpn || selectedVariation.meta_data?.find?.((m) => m.key === '_dtb_mpn')?.value || '';
+    const variationImage = selectedVariation.image || selectedVariation.images?.[0]?.src || selectedVariation.images?.[0] || imageUrl;
+    const variationDescription = stripHtml(selectedVariation.description || selectedVariation.short_description || description);
+    const variationSlug = getVariationRouteSlug(selectedVariation, variants);
+    schema = {
+      '@context': 'https://schema.org',
+      '@type': 'Product',
+      name: selectedVariation.name || name,
+      ...(variationDescription && { description: variationDescription }),
+      ...(variationSku && { sku: variationSku }),
+      ...(variationMpn && { mpn: variationMpn }),
+      ...(variationImage && { image: variationImage }),
+      ...(brand && { brand: { '@type': 'Brand', name: brand } }),
+      offers: offerFor(selectedVariation, variationSlug
+        ? canonicalSiteUrl(`/products/${product.slug}/${encodeURIComponent(variationSlug)}`)
+        : productUrl),
+    };
+  } else if ((product.type === 'variable' || product.is_variable || product.isVariable) && variants.length > 0) {
     schema = {
       ...common,
       '@type': 'ProductGroup',
@@ -104,7 +124,9 @@ export function buildProductSchema(product, reviews = [], variations = []) {
             && { mpn: variation.mpn || variation.meta_data.find((m) => m.key === '_dtb_mpn').value }),
           ...(variantImage && { image: variantImage }),
           ...(description && { description }),
-          offers: offerFor(variation, `${productUrl}?variant=${encodeURIComponent(variation.id)}`),
+          offers: offerFor(variation, getVariationRouteSlug(variation, variants)
+            ? `${productUrl}/${encodeURIComponent(getVariationRouteSlug(variation, variants))}`
+            : ''),
         };
       }),
     };

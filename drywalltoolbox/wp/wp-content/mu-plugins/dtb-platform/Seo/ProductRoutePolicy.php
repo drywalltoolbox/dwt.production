@@ -8,6 +8,20 @@
 defined( 'ABSPATH' ) || exit;
 
 final class DTB_ProductRoutePolicy {
+	public static function variation_slug( WC_Product_Variation $variation ): string {
+		$sku = trim( (string) $variation->get_sku() );
+		if ( '' === $sku ) {
+			return '';
+		}
+		$slug = preg_replace( '/[^a-z0-9]+/', '-', strtolower( $sku ) );
+		return is_string( $slug ) ? trim( $slug, '-' ) : '';
+	}
+
+	public static function variation_url( string $product_slug, WC_Product_Variation $variation ): string {
+		$variation_slug = self::variation_slug( $variation );
+		return '' === $variation_slug ? '' : home_url( '/products/' . rawurlencode( $product_slug ) . '/' . rawurlencode( $variation_slug ) );
+	}
+
 	public static function canonical_url( string $slug, string $override = '' ): string {
 		$path     = '/products/' . rawurlencode( $slug );
 		$override = trim( $override );

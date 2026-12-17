@@ -20,7 +20,7 @@ if (
 	&& ! ( defined( 'DOING_CRON' ) && DOING_CRON )
 ) {
 	$_dtb_request_path = (string) wp_parse_url( (string) ( $_SERVER['REQUEST_URI'] ?? '/' ), PHP_URL_PATH );
-	if ( preg_match( '~^/(?:staging/)?products/(?!brands(?:/|$))[a-zA-Z0-9_-]+(?:/variations/[0-9]+)?/?$~D', $_dtb_request_path ) ) {
+	if ( preg_match( '~^/(?:staging/)?products/(?!brands(?:/|$))[a-zA-Z0-9_-]+(?:/(?:variations/[0-9]+|[a-zA-Z0-9_-]+))?/?$~D', $_dtb_request_path ) ) {
 		require_once __DIR__ . '/Domain/CatalogSpecificationPolicy.php';
 		require_once __DIR__ . '/Application/RegisterStorefrontProductRoute.php';
 	} elseif (
@@ -31,6 +31,7 @@ if (
 		|| preg_match( '~^/(?:staging/)?sitemap\.xml$~D', $_dtb_request_path )
 		|| preg_match( '~^/(?:staging/)?sitemaps/brands-[0-9]+\.xml$~D', $_dtb_request_path )
 		|| preg_match( '~^/(?:staging/)?sitemaps/parts-brands-[0-9]+\.xml$~D', $_dtb_request_path )
+		|| preg_match( '~^/(?:staging/)?sitemaps/product-variants-[0-9]+\.xml$~D', $_dtb_request_path )
 	) {
 		// Public product, taxonomy, and sitemap routes need catalog query classes without
 		// loading the full catalog platform on every ordinary storefront request.

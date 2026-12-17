@@ -32,10 +32,14 @@ function dtb_catalog_serve_storefront_product_route(): void {
 		$path = '/' . ltrim( substr( $path, strlen( '/staging' ) ), '/' );
 	}
 
-	$variation_id = 0;
+	$legacy_variation_id = 0;
+	$variation_slug = '';
 	if ( preg_match( '~^/products/(?!brands(?:/|$))([a-zA-Z0-9_-]+)/variations/([0-9]+)$~D', $path, $matches ) ) {
-		$slug         = sanitize_title( $matches[1] );
-		$variation_id = absint( $matches[2] );
+		$slug                = sanitize_title( $matches[1] );
+		$legacy_variation_id = absint( $matches[2] );
+	} elseif ( preg_match( '~^/products/(?!brands(?:/|$))([a-zA-Z0-9_-]+)/([a-zA-Z0-9_-]+)$~D', $path, $matches ) ) {
+		$slug          = sanitize_title( $matches[1] );
+		$variation_slug = sanitize_title( $matches[2] );
 	} elseif ( preg_match( '~^/products/(?!brands(?:/|$))([a-zA-Z0-9_-]+)$~D', $path, $matches ) ) {
 		$slug = sanitize_title( $matches[1] );
 	} else {
@@ -69,22 +73,61 @@ function dtb_catalog_serve_storefront_product_route(): void {
 		header( 'X-Robots-Tag: noindex, nofollow' );
 		exit;
 	}
-	if ( $variation_id > 0 ) {
-		$variation = function_exists( 'wc_get_product' ) ? wc_get_product( $variation_id ) : null;
+	$requested_variation_id = $legacy_variation_id;
+	if ( '' !== $variation_slug ) {
+		$parent_product = function_exists( 'wc_get_product' ) ? wc_get_product( (int) $products[0]['id'] ) : null;
+		$matches = [];
+		if ( $parent_product instanceof WC_Product && $parent_product->is_type( 'variable' ) ) {
+			$children = $parent_product->get_children();
+			foreach ( count( $children ) <= 1000 ? $children : [] as $child_id ) {
+				$child = wc_get_product( absint( $child_id ) );
+				if ( $child instanceof WC_Product_Variation && 'publish' === $child->get_status() && DTB_ProductRoutePolicy::variation_slug( $child ) === $variation_slug ) {
+					$matches[] = $child;
+				}
+			}
+		}
+		if ( 1 !== count( $matches ) ) {
+			status_header( 404 );
+			header( 'Cache-Control: public, max-age=60' );
+			header( 'X-Robots-Tag: noindex, nofollow' );
+			exit;
+		}
+		$requested_variation_id = (int) $matches[0]->get_id();
+	}
+	$has_legacy_variant_query = isset( $_GET['variant'] ) && is_scalar( $_GET['variant'] );
+	if ( 0 === $requested_variation_id && $has_legacy_variant_query ) {
+		$requested_variation_id = absint( wp_unslash( $_GET['variant'] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only legacy URL normalization.
+	}
+	$selected_variation = null;
+	if ( $requested_variation_id > 0 ) {
+		$variation = function_exists( 'wc_get_product' ) ? wc_get_product( $requested_variation_id ) : null;
 		if (
 			! $variation instanceof WC_Product_Variation
 			|| (int) $products[0]['id'] !== (int) $variation->get_parent_id()
 			|| 'publish' !== $variation->get_status()
+			|| '1' === (string) get_post_meta( (int) $products[0]['id'], '_dtb_seo_noindex', true )
+			|| has_term( 'exclude-from-catalog', 'product_visibility', (int) $products[0]['id'] )
+			|| DTB_ProductRoutePolicy::canonical_url( $lookup_slug, (string) get_post_meta( (int) $products[0]['id'], '_dtb_seo_canonical', true ) ) !== home_url( '/products/' . rawurlencode( $lookup_slug ) )
 		) {
 			status_header( 404 );
 			header( 'Cache-Control: public, max-age=60' );
 			header( 'X-Robots-Tag: noindex, nofollow' );
 			exit;
 		}
+		$selected_variation = $variation;
+		$canonical_variation_slug = DTB_ProductRoutePolicy::variation_slug( $variation );
+		if ( '' === $canonical_variation_slug ) {
+			status_header( 404 );
+			header( 'X-Robots-Tag: noindex, nofollow' );
+			exit;
+		}
 		$prefix = $is_staging ? '/staging' : '';
-		$target = add_query_arg( 'variant', $variation_id, home_url( $prefix . '/products/' . rawurlencode( $lookup_slug ) ) );
-		wp_safe_redirect( $target, 301, 'DTB canonical product variation route' );
-		exit;
+		$target = home_url( $prefix . '/products/' . rawurlencode( $lookup_slug ) . '/' . rawurlencode( $canonical_variation_slug ) );
+		if ( $legacy_variation_id > 0 || $has_legacy_variant_query || $variation_slug !== $canonical_variation_slug ) {
+			nocache_headers();
+			wp_safe_redirect( $target, 301, 'DTB canonical product variation route' );
+			exit;
+		}
 	}
 	if ( is_array( $legacy_alias ) ) {
 		wp_safe_redirect( home_url( '/products/' . rawurlencode( $lookup_slug ) ), 301, 'DTB legacy product slug route' );
@@ -97,7 +140,7 @@ function dtb_catalog_serve_storefront_product_route(): void {
 			header( 'Retry-After: 60' );
 			exit;
 		}
-		DTB_StorefrontRouteRenderer::render_product( $products[0], $slug );
+		DTB_StorefrontRouteRenderer::render_product( $products[0], $slug, $selected_variation );
 	}
 
 	$shell = dirname( ABSPATH ) . ( $is_staging ? '/staging/index.html' : '/index.html' );

@@ -80,18 +80,24 @@ export function buildToolPartsPath(schematicId = '', brandId = '', pageNumber = 
   return `/parts/${brandSlug}/${encodeURIComponent(`${toolSlug}-parts`)}`;
 }
 
+export function buildToolPartsVariantPath(schematicId = '', brandId = '', pageNumber = 1, pages = [], variant = '') {
+  const base = buildToolPartsPath(schematicId, brandId, pageNumber, pages);
+  const variantSlug = String(variant || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return base && variantSlug ? `${base}/variant/${encodeURIComponent(variantSlug)}` : base;
+}
+
 /** Resolve a canonical tool-parts route to immutable schematic identity. */
 export function parseToolPartsPath(pathname = '', catalogItems = []) {
-  const match = String(pathname).match(/^\/parts\/([^/]+)\/([^/]+)(?:\/([^/]+))?\/?$/);
+  const match = String(pathname).match(/^\/parts\/([^/]+)\/([^/]+)(?:\/(?!variant\/)([^/]+))?(?:\/variant\/([^/]+))?\/?$/);
   if (!match) return null;
   const brandId = getPartsBrandIdFromSlug(match[1]);
   if (!brandId) return null;
   const toolSlug = decodeURIComponent(match[2]).toLowerCase();
   if (brandId === 'tape-tech' && toolSlug === 'tapetech-taper-body-parts') {
-    return { brandId, schematicId: 'tapetech-07tt', page: 1 };
+    return { brandId, schematicId: 'tapetech-07tt', page: 1, variant: match[4] ? decodeURIComponent(match[4]) : null };
   }
   if (brandId === 'tape-tech' && toolSlug === 'tapetech-taper-header-parts') {
-    return { brandId, schematicId: 'tapetech-07tt', page: 2 };
+    return { brandId, schematicId: 'tapetech-07tt', page: 2, variant: match[4] ? decodeURIComponent(match[4]) : null };
   }
   if (!toolSlug.endsWith('-parts')) return null;
   const prefix = getSchematicIdPrefix(brandId);
@@ -103,9 +109,9 @@ export function parseToolPartsPath(pathname = '', catalogItems = []) {
       const base = schematicPageSlug(candidate);
       return match[3] === base || match[3] === `${base}-page-${Number(candidate.page_number)}`;
     });
-    return page ? { brandId, schematicId: id, page: Number(page.page_number) } : null;
+    return page ? { brandId, schematicId: id, page: Number(page.page_number), variant: match[4] ? decodeURIComponent(match[4]) : null } : null;
   }
-  return { brandId, schematicId: id, page: 1 };
+  return { brandId, schematicId: id, page: 1, variant: match[4] ? decodeURIComponent(match[4]) : null };
 }
 
 const SCHEMATIC_BRAND_ID_BY_ALIAS = new Map(

@@ -166,6 +166,90 @@ final class DTB_SitemapUrlRepository {
 		return $urls;
 	}
 
+	public static function product_variation_pages(): int {
+		$urls = self::public_product_variation_urls();
+		return empty( $urls ) ? 0 : (int) ceil( count( $urls ) / self::PAGE_SIZE );
+	}
+
+	/** @return array<int,array{loc:string,lastmod?:string}> */
+	public static function product_variation_urls( int $page ): array {
+		$urls = self::public_product_variation_urls();
+		return array_slice( $urls, ( max( 1, $page ) - 1 ) * self::PAGE_SIZE, self::PAGE_SIZE );
+	}
+
+	/** @return array<int,array{loc:string,lastmod?:string}> */
+	private static function public_product_variation_urls(): array {
+		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
+		$cache_key = 'dtb_product_variation_urls_' . md5( $generation . '|sku-variant-paths-v1' );
+		$cached = get_transient( $cache_key );
+		if ( is_array( $cached ) ) { return $cached; }
+		$first_query = self::product_variation_query( 1, 1 );
+		$total_pages = 0 === (int) $first_query->found_posts ? 0 : (int) ceil( (int) $first_query->found_posts / self::PAGE_SIZE );
+		$urls = [];
+		for ( $page = 1; $page <= $total_pages; $page++ ) {
+			$urls = array_merge( $urls, self::product_variation_urls_for_page( $page ) );
+		}
+		set_transient( $cache_key, $urls, HOUR_IN_SECONDS );
+		return $urls;
+	}
+
+	/** @return array<int,array{loc:string,lastmod?:string}> */
+	private static function product_variation_urls_for_page( int $page ): array {
+		$query = self::product_variation_query( max( 1, $page ), self::PAGE_SIZE );
+		$urls = [];
+		$parent_slug_counts = [];
+		foreach ( $query->posts as $variation_id ) {
+			$variation = function_exists( 'wc_get_product' ) ? wc_get_product( absint( $variation_id ) ) : null;
+			if ( ! $variation instanceof WC_Product_Variation || 'publish' !== $variation->get_status() || '' === trim( (string) $variation->get_sku() ) ) { continue; }
+			$parent_id = absint( $variation->get_parent_id() );
+			$parent = $parent_id > 0 ? wc_get_product( $parent_id ) : null;
+			if ( ! $parent instanceof WC_Product_Variable || 'publish' !== $parent->get_status() || 'hidden' === $parent->get_catalog_visibility() ) { continue; }
+			if ( '1' === (string) get_post_meta( $parent_id, '_dtb_seo_noindex', true ) || has_term( 'exclude-from-catalog', 'product_visibility', $parent_id ) ) { continue; }
+			$parent_slug = trim( (string) $parent->get_slug() );
+			if ( 'brands' === $parent_slug ) { continue; }
+			if ( '' === $parent_slug || DTB_ProductRoutePolicy::canonical_url( $parent_slug, (string) get_post_meta( $parent_id, '_dtb_seo_canonical', true ) ) !== home_url( '/products/' . rawurlencode( $parent_slug ) ) ) { continue; }
+			$variation_slug = DTB_ProductRoutePolicy::variation_slug( $variation );
+			if ( '' === $variation_slug ) { continue; }
+			if ( ! array_key_exists( $parent_id, $parent_slug_counts ) ) {
+				$children = $parent->get_children();
+				if ( count( $children ) > 1000 ) {
+					$parent_slug_counts[ $parent_id ] = null;
+				} else {
+					$counts = [];
+					foreach ( $children as $child_id ) {
+						$child = wc_get_product( absint( $child_id ) );
+						if ( ! $child instanceof WC_Product_Variation || 'publish' !== $child->get_status() ) { continue; }
+						$child_slug = DTB_ProductRoutePolicy::variation_slug( $child );
+						if ( '' !== $child_slug ) { $counts[ $child_slug ] = ( $counts[ $child_slug ] ?? 0 ) + 1; }
+					}
+					$parent_slug_counts[ $parent_id ] = $counts;
+				}
+			}
+			if ( ! is_array( $parent_slug_counts[ $parent_id ] ) || 1 !== ( $parent_slug_counts[ $parent_id ][ $variation_slug ] ?? 0 ) ) { continue; }
+			$urls[] = [
+				'loc' => DTB_ProductRoutePolicy::variation_url( $parent_slug, $variation ),
+				'lastmod' => get_post_modified_time( DATE_W3C, true, absint( $variation_id ) ),
+			];
+		}
+		return $urls;
+	}
+
+	private static function product_variation_query( int $page, int $page_size ): WP_Query {
+		return new WP_Query( [
+			'post_type' => 'product_variation',
+			'post_status' => 'publish',
+			'posts_per_page' => max( 1, min( self::PAGE_SIZE, $page_size ) ),
+			'paged' => max( 1, $page ),
+			'orderby' => 'ID',
+			'order' => 'ASC',
+			'fields' => 'ids',
+			'no_found_rows' => false,
+			'update_post_meta_cache' => false,
+			'update_post_term_cache' => false,
+			'meta_query' => [ [ 'key' => '_sku', 'value' => '', 'compare' => '!=' ] ],
+		] );
+	}
+
 	/** @return array<int,array{loc:string,label:string}> */
 	public static function catalog_links(): array {
 		$query = self::product_query( 1, self::PAGE_SIZE, 'all' );
@@ -375,7 +459,7 @@ final class DTB_SitemapUrlRepository {
 		}
 
 		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
-		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|dedicated-tool-parts-v3' );
+		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|sku-variant-paths-v4' );
 		$cached     = get_transient( $cache_key );
 		if ( is_array( $cached ) ) {
 			return $cached;
@@ -413,6 +497,24 @@ final class DTB_SitemapUrlRepository {
 				}
 				$seen[ $path ] = true;
 				$urls[] = [ 'loc' => home_url( $path ), 'label' => '' !== $label ? $label : $route_parts['tool'] ];
+				if ( count( $public_pages ) <= 1 ) {
+					$variant_options = array_values( array_filter( (array) ( $item['variant_options'] ?? [] ), 'is_array' ) );
+					$variant_slug_counts = [];
+					foreach ( $variant_options as $option ) {
+						$sku = trim( (string) ( $option['sku'] ?? '' ) );
+						$slug = DTB_StorefrontRouteRenderer::schematic_variant_slug( $sku );
+						if ( '' !== $sku && '' !== $slug ) { $variant_slug_counts[ $slug ] = ( $variant_slug_counts[ $slug ] ?? 0 ) + 1; }
+					}
+					foreach ( $variant_options as $option ) {
+						$sku = trim( (string) ( $option['sku'] ?? '' ) );
+						$variant_slug = DTB_StorefrontRouteRenderer::schematic_variant_slug( $sku );
+						if ( '' === $sku || '' === $variant_slug || 1 !== ( $variant_slug_counts[ $variant_slug ] ?? 0 ) ) { continue; }
+						$variant_path = DTB_StorefrontRouteRenderer::tool_parts_path( $route_parts['brand'], $route_parts['tool'], $page_number, $public_pages, $variant_slug );
+						if ( '' === $variant_path || isset( $seen[ $variant_path ] ) ) { continue; }
+						$seen[ $variant_path ] = true;
+						$urls[] = [ 'loc' => home_url( $variant_path ), 'label' => '' !== $label ? $label : $route_parts['tool'] ];
+					}
+				}
 			}
 		}
 

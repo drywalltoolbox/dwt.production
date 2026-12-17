@@ -27,6 +27,7 @@ final class DTB_SitemapService {
 		add_filter( 'robots_txt', [ self::class, 'filter_robots_txt' ], 20, 2 );
 
 		add_action( 'save_post_product', [ self::class, 'invalidate_from_post' ], 10, 3 );
+		add_action( 'save_post_product_variation', [ self::class, 'invalidate_from_variation' ], 10, 3 );
 		add_action( 'added_post_meta', [ self::class, 'invalidate_from_product_meta' ], 10, 3 );
 		add_action( 'updated_post_meta', [ self::class, 'invalidate_from_product_meta' ], 10, 3 );
 		add_action( 'deleted_post_meta', [ self::class, 'invalidate_from_product_meta' ], 10, 3 );
@@ -138,10 +139,16 @@ final class DTB_SitemapService {
 		self::invalidate( 'product_saved' );
 	}
 
+	public static function invalidate_from_variation( int $post_id, WP_Post $post, bool $update ): void {
+		unset( $post, $update );
+		if ( wp_is_post_revision( $post_id ) || wp_is_post_autosave( $post_id ) ) { return; }
+		self::invalidate( 'product_variation_saved' );
+	}
+
 	/** Invalidate when SEO fields change independently of a product save. */
 	public static function invalidate_from_product_meta( $meta_id, int $post_id, string $key ): void {
 		unset( $meta_id );
-		if ( in_array( $key, [ '_dtb_seo_canonical', '_dtb_seo_noindex' ], true ) && 'product' === get_post_type( $post_id ) ) {
+		if ( ( in_array( $key, [ '_dtb_seo_canonical', '_dtb_seo_noindex' ], true ) && 'product' === get_post_type( $post_id ) ) || ( '_sku' === $key && 'product_variation' === get_post_type( $post_id ) ) ) {
 			self::invalidate( 'product_seo_changed' );
 		}
 	}
@@ -177,8 +184,8 @@ final class DTB_SitemapService {
 
 	public static function invalidate_from_deleted_post( int $post_id ): void {
 		$post_type = get_post_type( $post_id );
-		if ( 'product' === $post_type ) {
-			self::invalidate( 'product_deleted' );
+		if ( in_array( $post_type, [ 'product', 'product_variation' ], true ) ) {
+			self::invalidate( 'product' === $post_type ? 'product_deleted' : 'product_variation_deleted' );
 		} elseif ( 'dtb_schematic' === $post_type ) {
 			self::invalidate( 'schematic_deleted' );
 		} elseif ( 'dtb_guide' === $post_type ) {
@@ -196,7 +203,7 @@ final class DTB_SitemapService {
 
 	private static function document( string $type, int $page ): ?string {
 		$generation = max( 1, (int) get_option( self::GENERATION_OPTION, 1 ) );
-		$route_version = in_array( $type, [ 'static', 'index', 'schematics', 'parts-brands' ], true ) && class_exists( 'DTB_SitemapUrlRepository' )
+		$route_version = in_array( $type, [ 'static', 'index', 'products', 'product-variants', 'schematics', 'parts-brands' ], true ) && class_exists( 'DTB_SitemapUrlRepository' )
 			? hash( 'sha256', wp_json_encode( [
 				'contract'     => 'route-contract-v7-brand-hubs-tool-parts',
 				'routes'       => DTB_SitemapUrlRepository::static_routes(),
@@ -204,7 +211,7 @@ final class DTB_SitemapService {
 				'parts_brands' => class_exists( 'DTB_StorefrontRouteRenderer' ) && DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled(),
 			] ) )
 			: '';
-		$cache_key  = 'drywall_cache_sitemap_' . md5( 'product-route-policy-v1|' . $generation . '|' . $type . '|' . $page . '|' . home_url( '/' ) . '|' . $route_version );
+		$cache_key  = 'drywall_cache_sitemap_' . md5( 'sku-variant-route-policy-v2|' . $generation . '|' . $type . '|' . $page . '|' . home_url( '/' ) . '|' . $route_version );
 		$cached     = get_transient( $cache_key );
 		if ( is_string( $cached ) && '' !== $cached ) {
 			return $cached;
@@ -236,6 +243,10 @@ final class DTB_SitemapService {
 			case 'products':
 				return $page <= DTB_SitemapUrlRepository::product_pages()
 					? DTB_SitemapXmlRenderer::render_urlset( DTB_SitemapUrlRepository::product_urls( $page ) )
+					: null;
+			case 'product-variants':
+				return $page <= DTB_SitemapUrlRepository::product_variation_pages()
+					? DTB_SitemapXmlRenderer::render_urlset( DTB_SitemapUrlRepository::product_variation_urls( $page ) )
 					: null;
 			case 'product-categories':
 				return $page <= DTB_SitemapUrlRepository::taxonomy_pages( 'product_cat' )
@@ -271,6 +282,10 @@ final class DTB_SitemapService {
 			for ( $page = 1; $page <= $pages; $page++ ) {
 				$entries[] = [ 'loc' => home_url( '/sitemaps/' . $type . '-' . $page . '.xml' ) ];
 			}
+		}
+		$variant_pages = DTB_SitemapUrlRepository::product_variation_pages();
+		for ( $page = 1; $page <= $variant_pages; $page++ ) {
+			$entries[] = [ 'loc' => home_url( '/sitemaps/product-variants-' . $page . '.xml' ) ];
 		}
 
 		$schematic_pages = DTB_SitemapUrlRepository::schematic_pages();

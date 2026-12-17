@@ -7,11 +7,11 @@ import {
 /**
  * frontend/src/utils/variationUrl.js
  *
- * URL helpers for the ?variant=<variation_id> query-string contract.
+ * URL helpers for stable, SKU-derived product variation routes.
  *
  * Contract:
- *   /products/:slug                  — no variation selected
- *   /products/:slug?variant=12345    — pre-select variation 12345
+ *   /products/:slug                  — product family
+ *   /products/:slug/:variationSlug   — published child variation
  *
  * These helpers are pure functions with no React import so they can be used
  * in hooks, pages, and tests without any React context.
@@ -36,6 +36,25 @@ export function getVariantParam(search) {
   if (!raw) return null;
   const id = parseInt(raw, 10);
   return Number.isFinite(id) && id > 0 ? id : null;
+}
+
+/** Return a stable public route key only when the variation has a SKU. */
+export function getVariationRouteSlug(variation, variations = null) {
+  const sku = String(variation?.sku || '').trim();
+  const slug = sku.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  if (!slug) return '';
+  if (Array.isArray(variations) && variations.filter((candidate) => (
+    String(candidate?.sku || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') === slug
+  )).length !== 1) return '';
+  return slug;
+}
+
+/** Resolve a clean SKU slug to exactly one catalog variation. */
+export function resolveVariationSlug(variationSlug, variations) {
+  const wanted = String(variationSlug || '').trim().toLowerCase();
+  if (!wanted || !Array.isArray(variations)) return null;
+  const matches = variations.filter((variation) => getVariationRouteSlug(variation, variations) === wanted);
+  return matches.length === 1 ? matches[0] : null;
 }
 
 /**

@@ -26,7 +26,7 @@ import SEOHead from '../components/shared/SEOHead';
 import InteriorPageHero from '../components/shared/InteriorPageHero.jsx';
 import { buildBreadcrumbSchema, buildPartsLandingSchema } from '../utils/schema';
 import { useSchematicRouteState } from '../hooks/useSchematicRouteState';
-import { getPartsBrandSlug, buildToolPartsPath } from '../data/schematicBrands.js';
+import { getPartsBrandSlug, buildToolPartsPath, buildToolPartsVariantPath } from '../data/schematicBrands.js';
 import { useSchematicCatalog } from '../hooks/useSchematicCatalog';
 import SchematicsCatalog from '../components/schematics/SchematicsCatalog';
 import SchematicViewerPage from '../components/schematics/SchematicViewerPage';
@@ -180,11 +180,12 @@ function SchematicsPageInner() {
               onPageChange={handlePageChange}
               catalogItems={catalog.items}
               onSelectVariant={handleSelectVariant}
-            canonicalPath={buildToolPartsPath(
+            canonicalPath={buildToolPartsVariantPath(
               routeState.schematicId,
               routeState.brandId,
               routeState.page || 1,
               catalog.items.find((item) => String(item.id) === String(routeState.schematicId))?.pages,
+              routeState.variant,
             )}
             pageTitle={routeState.schematicId === 'tapetech-07tt'
               ? routeState.page === 1 ? 'TapeTech Taper Body Parts' : 'TapeTech Taper Head Parts'

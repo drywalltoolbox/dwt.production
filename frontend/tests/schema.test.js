@@ -26,7 +26,7 @@ test('sale end is emitted only from a supplied authoritative date', () => {
   );
 });
 
-test('variable product describes all variants without changing on variant selection', () => {
+test('variable product describes all variants with stable SKU-derived URLs', () => {
   const schema = buildProductSchema(
     { id: 20, slug: 'tool', type: 'variable', name: 'Tool', sku: 'TOOL', price: '15.00' },
     [],
@@ -42,9 +42,25 @@ test('variable product describes all variants without changing on variant select
   assert.equal(schema.hasVariant[0].sku, 'TOOL-8');
   assert.equal(schema.hasVariant[0].mpn, 'MFR-8');
   assert.equal('mpn' in schema.hasVariant[1], false);
-  assert.equal(schema.hasVariant[0].offers.url.endsWith('?variant=21'), true);
+  assert.equal(schema.hasVariant[0].offers.url.endsWith('/products/tool/tool-8'), true);
   assert.equal(schema.hasVariant[0].offers.availability, 'https://schema.org/OutOfStock');
   assert.equal(schema.hasVariant[1].offers.availability, 'https://schema.org/BackOrder');
+});
+
+test('a selected SKU variation gets its own Product schema and canonical offer URL', () => {
+  const product = { id: 23, slug: 'tool', type: 'variable', name: 'Tool', sku: 'TOOL' };
+  const variations = [
+    { id: 24, name: 'Tool - 8 inch', sku: 'TOOL-8', price: '15.00', stock_status: 'instock' },
+    { id: 25, name: 'Tool - 10 inch', sku: 'TOOL-10', price: '17.00', stock_status: 'outofstock' },
+  ];
+  const schema = buildProductSchema(product, [], variations, variations[1]);
+
+  assert.equal(schema['@type'], 'Product');
+  assert.equal(schema.name, 'Tool - 10 inch');
+  assert.equal(schema.sku, 'TOOL-10');
+  assert.equal(schema.offers.price, '17.00');
+  assert.equal(schema.offers.url.endsWith('/products/tool/tool-10'), true);
+  assert.equal(schema.offers.availability, 'https://schema.org/OutOfStock');
 });
 
 test('catalog adapters preserve supplied MPNs through schema generation', () => {
