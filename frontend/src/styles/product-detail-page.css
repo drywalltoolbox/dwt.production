@@ -247,7 +247,46 @@
   width: 100%;
   min-width: 0;
   margin: 0 0 .7rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: none;
+}
+
+.dtb-product-page-shell .dtb-pdp__breadcrumb::-webkit-scrollbar {
+  display: none;
+}
+
+.dtb-product-page-shell .dtb-pdp__breadcrumb:focus-visible {
+  outline: 2px solid var(--dtb-pdp-blue, #2455f5);
+  outline-offset: 2px;
+}
+
+.dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb {
+  flex: 0 0 auto;
+  width: max-content;
+  max-width: none;
   overflow: visible;
+}
+
+.dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb ol {
+  width: max-content;
+  min-width: max-content;
+  flex-wrap: nowrap;
+}
+
+.dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb li {
+  flex: 0 0 auto;
+  min-width: max-content;
+  white-space: nowrap;
+}
+
+.dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb a,
+.dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb__action,
+.dtb-product-page-shell .dtb-pdp__breadcrumb .dtb-breadcrumb__current {
+  max-width: none;
+  overflow: visible;
+  white-space: nowrap;
 }
 
 /* Keep the accepted compact composition free of redundant hero metadata. */
@@ -876,7 +915,6 @@
   .dtb-product-page-shell .dtb-pdp__breadcrumb {
     grid-area: breadcrumb;
     margin: 0;
-    overflow: hidden;
   }
 
   .dtb-product-page-shell .dtb-pdp-gallery {

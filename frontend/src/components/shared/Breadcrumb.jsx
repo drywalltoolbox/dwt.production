@@ -10,9 +10,17 @@ export default function Breadcrumb({ items = [], className = '' }) {
     'dtb-breadcrumb-bar',
     className,
   ].filter(Boolean).join(' ');
+  const scrollableTrail = className.split(/\s+/).includes('dtb-pdp__breadcrumb');
 
   return (
-    <div className={classes}>
+    <div
+      className={classes}
+      {...(scrollableTrail ? {
+        tabIndex: 0,
+        role: 'region',
+        'aria-label': 'Scrollable breadcrumb trail',
+      } : {})}
+    >
       {hasPath ? (
         <nav className="dtb-breadcrumb" aria-label="Breadcrumb">
           <ol>
