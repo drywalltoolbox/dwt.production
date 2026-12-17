@@ -24,17 +24,7 @@
   font-family: var(--dtb-font-body, var(--dtb-font-ui));
 }
 
-/* Keep the existing schematic canvas at its measured height, then continue
-   the document with the catalog linked to that exact published schematic. */
-.dtb-schematics-page__content--viewer {
-  flex-direction: column;
-}
-
-.dtb-schematics-page__content--viewer .dtb-schematic-viewer {
-  flex: 0 0 var(--dtb-schematic-available-height, calc(100dvh - var(--header-height, 72px)));
-  height: var(--dtb-schematic-available-height, calc(100dvh - var(--header-height, 72px)));
-}
-
+/* The matched parts list follows the schematic viewport in document flow. */
 .dtb-schematic-linked-catalog {
   width: min(100%, 1440px);
   margin: 2rem auto 3rem;
@@ -2080,4 +2070,33 @@
   .dtb-schematics-page--catalog .dtb-selector-card--media:active .dtb-selector-card__slide {
     transform: none !important;
   }
+}
+
+/* Final cascade guard: preserve the complete interactive canvas, then keep
+   the schematic-specific parts catalog in normal, scrollable page flow. */
+.dtb-schematics-page__content--viewer {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  min-height: 0;
+  overflow: visible;
+}
+
+.main-content--schematic-viewer > .dtb-schematics-page__content--viewer {
+  max-height: none;
+}
+
+.dtb-schematics-page__content--viewer > .dtb-schematic-viewer {
+  flex: 0 0 var(--dtb-schematic-available-height, calc(100dvh - var(--header-height, 72px)));
+  width: 100%;
+  height: var(--dtb-schematic-available-height, calc(100dvh - var(--header-height, 72px)));
+  max-height: var(--dtb-schematic-available-height, calc(100dvh - var(--header-height, 72px)));
+  min-height: 0;
+}
+
+.dtb-schematics-page__content--viewer > .dtb-schematic-linked-catalog {
+  flex: 0 0 auto;
+  width: min(100%, 1440px);
+  max-height: none;
+  overflow: visible;
 }
