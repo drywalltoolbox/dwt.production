@@ -96,7 +96,7 @@ function dtb_frontend_security_headers(): void {
  * provider origins used by the configured WooPayments runtime and eligible wallets.
  */
 function dtb_frontend_security_permissions_policy(): string {
-	return 'geolocation=(), microphone=(), camera=(), payment=(self "https://js.stripe.com" "https://hooks.stripe.com" "https://b.stripecdn.com" "https://pay.google.com"), usb=(), browsing-topics=()';
+	return 'geolocation=(), microphone=(), camera=(), payment=(self "https://js.stripe.com" "https://hooks.stripe.com" "https://b.stripecdn.com" "https://pay.google.com"), usb=()';
 }
 
 function dtb_frontend_security_cleanup_head(): void {

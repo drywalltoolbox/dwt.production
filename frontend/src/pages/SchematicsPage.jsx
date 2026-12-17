@@ -145,9 +145,14 @@ function SchematicsPageInner() {
         description={description}
         canonical={canonical}
         noindex={Boolean(location.search)}
-        schema={isCatalogLanding
-          ? [buildBreadcrumbSchema(breadcrumbs), buildPartsLandingSchema(catalog.brands)]
-          : buildBreadcrumbSchema(breadcrumbs)}
+        // Public brand/category selector pages already receive authoritative
+        // CollectionPage + BreadcrumbList JSON-LD from the WordPress route
+        // renderer. Avoid injecting a duplicate client-side breadcrumb.
+        schema={activeBrand
+          ? null
+          : isCatalogLanding
+            ? [buildBreadcrumbSchema(breadcrumbs), buildPartsLandingSchema(catalog.brands)]
+            : buildBreadcrumbSchema(breadcrumbs)}
       />}
 
       {isCatalogLanding && (

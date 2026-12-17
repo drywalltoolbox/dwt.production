@@ -324,7 +324,7 @@ ErrorDocument 511 /errors/511.html
   # Keep processor-hosted payment SDK origins and Google Pay allowed here.
   # WooPayments currently loads its secure payment surface from these origins.
   # Keep this synchronized with dtb_frontend_security_permissions_policy().
-  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=(), browsing-topics=()"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=(self \"https://js.stripe.com\" \"https://hooks.stripe.com\" \"https://b.stripecdn.com\" \"https://pay.google.com\"), usb=()"
   Header always set Cross-Origin-Opener-Policy "same-origin-allow-popups"
 
   <FilesMatch "^index\.html$">

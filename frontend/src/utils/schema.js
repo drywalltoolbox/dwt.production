@@ -148,7 +148,7 @@ export function buildProductSchema(product, reviews = [], variations = []) {
 /**
  * Build a schema.org/BreadcrumbList.
  *
- * @param {Array<{label: string, path: string}>} crumbs
+ * @param {Array<{label?: string, name?: string, title?: string, path: string}>} crumbs
  * @returns {object}
  */
 export function buildBreadcrumbSchema(crumbs) {
@@ -157,12 +157,14 @@ export function buildBreadcrumbSchema(crumbs) {
   return {
     '@context':        'https://schema.org',
     '@type':           'BreadcrumbList',
-    itemListElement:   crumbs.map((crumb, index) => ({
-      '@type':  'ListItem',
-      position: index + 1,
-      name:     crumb.label,
-      item:     canonicalSiteUrl(crumb.path),
-    })),
+    itemListElement:   crumbs
+      .filter((crumb) => crumb && typeof (crumb.label || crumb.name || crumb.title) === 'string')
+      .map((crumb, index) => ({
+        '@type':  'ListItem',
+        position: index + 1,
+        name:     (crumb.label || crumb.name || crumb.title).trim(),
+        item:     canonicalSiteUrl(crumb.path),
+      })),
   };
 }
 
