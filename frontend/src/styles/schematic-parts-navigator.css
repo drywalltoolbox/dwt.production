@@ -1284,6 +1284,89 @@
   .dtb-schematics-page__content--viewer .dtb-schematic-workspace .dtb-schematic-zoom-btn { transition: none; }
 }
 
+/* The interactive viewer is a full-width page surface. Keep its structure
+   fluid and white; the diagram and parts rail are adjacent page regions, not
+   an inset card placed over a tinted page background. */
+.main-content--schematic-viewer,
+.main-content--schematic-viewer .dtb-schematics-page,
+.dtb-schematics-page__content--viewer,
+.dtb-schematics-page__content--viewer .dtb-schematic-viewer,
+.dtb-schematics-page__content--viewer .dtb-schematic-viewer__toolbar,
+.dtb-schematics-page__content--viewer .dtb-schematic-page-tabs,
+.dtb-schematics-page__content--viewer .dtb-schematic-workspace,
+.dtb-schematics-page__content--viewer .dtb-schematic-diagram-wrap,
+.dtb-schematics-page__content--viewer .dtb-schematic-diagram {
+  background: #fff;
+}
+
+.main-content--schematic-viewer,
+.main-content--schematic-viewer .dtb-schematics-page,
+.dtb-schematics-page__content--viewer {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.dtb-schematics-page__content--viewer {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.dtb-schematics-page__content--viewer .dtb-schematic-viewer {
+  min-width: 0;
+}
+
+.dtb-schematics-page__content--viewer .dtb-schematic-viewer__toolbar {
+  background: #fff;
+  box-shadow: none;
+}
+
+.dtb-schematics-page__content--viewer .dtb-schematic-page-tabs {
+  background: #fff;
+}
+
+.dtb-schematics-page__content--viewer .dtb-schematic-workspace {
+  min-width: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: #fff;
+}
+
+.dtb-schematics-page__content--viewer .dtb-schematic-diagram-wrap {
+  min-width: 0;
+  padding: 0;
+  background: #fff;
+}
+
+.dtb-schematics-page__content--viewer .dtb-schematic-diagram {
+  border: 0;
+  border-radius: 0;
+  background: #fff;
+}
+
+@media (min-width: 901px) {
+  .dtb-schematics-page__content--viewer {
+    height: var(--dtb-schematic-available-height, calc(100dvh - var(--header-height, 72px)));
+    min-height: 0;
+  }
+
+  .dtb-schematics-page__content--viewer .dtb-schematic-viewer {
+    height: 100%;
+    min-height: 0;
+  }
+
+  .dtb-schematics-page__content--viewer .dtb-schematic-workspace {
+    grid-template-columns: minmax(0, 1fr) clamp(300px, 28vw, 440px);
+    flex: 1 1 0;
+    height: 0;
+    min-height: 0;
+    overflow: hidden;
+  }
+}
+
 @media (max-width: 900px) {
   .dtb-schematics-page__content--viewer .dtb-schematic-viewer__toolbar .dtb-schematic-viewer__header {
     grid-template-columns: 44px minmax(0, 1fr) 44px;
