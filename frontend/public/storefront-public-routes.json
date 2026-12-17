@@ -1,7 +1,8 @@
 {
   "version": 1,
   "capabilities": {
-    "schematic_detail_routes": true
+    "schematic_detail_routes": true,
+    "schematic_sheet_routes": true
   },
   "routes": {
     "/": {

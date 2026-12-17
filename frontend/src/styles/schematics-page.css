@@ -31,9 +31,20 @@
   padding-inline: max(1rem, var(--dtb-viewport-gutter, 0px));
 }
 
-.dtb-schematic-linked-catalog__heading { margin-bottom: 1rem; }
-.dtb-schematic-linked-catalog__heading h2 { margin: 0; color: #102047; font-size: clamp(1.2rem, 2vw, 1.65rem); font-weight: 800; }
-.dtb-schematic-linked-catalog__heading p { margin: 0.3rem 0 0; color: #64748b; font-size: 0.85rem; }
+.dtb-schematic-linked-catalog__heading {
+  margin-bottom: 1.25rem;
+  padding: 0.35rem 0 0.8rem;
+  border-bottom: 2px solid color-mix(in srgb, var(--dtb-primary, #2255ee) 82%, white);
+}
+.dtb-schematic-linked-catalog__heading h2 {
+  margin: 0;
+  color: #102047;
+  font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+  font-weight: 760;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.dtb-schematic-linked-catalog__heading p { margin: 0.55rem 0 0; color: #64748b; font-size: 0.9rem; }
 
 .dtb-schematic-linked-catalog__grid {
   display: grid;

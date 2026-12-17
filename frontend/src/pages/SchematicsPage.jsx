@@ -41,8 +41,8 @@ import '../styles/schematic-parts-navigator.css';
 function SchematicsPageInner() {
   const location = useLocation();
   const viewerRootRef = useRef(null);
-  const routeState = useSchematicRouteState();
   const catalog = useSchematicCatalog();
+  const routeState = useSchematicRouteState(catalog.items);
 
   const handleSelectBrand = useCallback((brandId) => {
     routeState.goToBrand(brandId);
@@ -180,10 +180,21 @@ function SchematicsPageInner() {
               onPageChange={handlePageChange}
               catalogItems={catalog.items}
               onSelectVariant={handleSelectVariant}
-            canonicalPath={buildToolPartsPath(routeState.schematicId, routeState.brandId, routeState.page || 1)}
+            canonicalPath={buildToolPartsPath(
+              routeState.schematicId,
+              routeState.brandId,
+              routeState.page || 1,
+              catalog.items.find((item) => String(item.id) === String(routeState.schematicId))?.pages,
+            )}
             pageTitle={routeState.schematicId === 'tapetech-07tt'
               ? routeState.page === 1 ? 'TapeTech Taper Body Parts' : 'TapeTech Taper Head Parts'
-              : ''}
+              : (() => {
+                  const item = catalog.items.find((entry) => String(entry.id) === String(routeState.schematicId));
+                  const pages = Array.isArray(item?.pages) ? item.pages : [];
+                  if (pages.length < 2) return '';
+                  const page = pages.find((entry) => Number(entry.page_number) === Number(routeState.page || 1));
+                  return page?.label ? `${item.title} ${page.label} Parts` : `${item?.title || 'Schematic'} Parts`;
+                })()}
             />
           ) : (
             <SchematicsCatalog

@@ -359,8 +359,9 @@ final class DTB_SitemapUrlRepository {
 	}
 
 	/**
-	 * Derive only canonical family routes from the public schematic projection.
-	 * Size variants share the family URL and are not sitemap entries.
+	 * Derive canonical public routes from the same page summary used by the
+	 * renderer. Multi-page schematics contribute one URL per published sheet;
+	 * selector-only variants remain outside the sitemap.
 	 *
 	 * @return array<int,array{loc:string}>
 	 */
@@ -374,7 +375,7 @@ final class DTB_SitemapUrlRepository {
 		}
 
 		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
-		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|dedicated-tool-parts-v1' );
+		$cache_key  = 'dtb_schematic_sitemap_urls_' . md5( $generation . '|dedicated-tool-parts-v3' );
 		$cached     = get_transient( $cache_key );
 		if ( is_array( $cached ) ) {
 			return $cached;
@@ -401,11 +402,12 @@ final class DTB_SitemapUrlRepository {
 				continue;
 			}
 			$label = sanitize_text_field( (string) ( $item['title'] ?? '' ) );
-			$destinations = 'tape-tech' === $route_parts['brand'] && '07tt' === $route_parts['tool'] && absint( $item['page_count'] ?? 0 ) >= 2
-				? [ 1, 2 ]
-				: [ 1 ];
+			$public_pages = array_values( array_filter( (array) ( $item['pages'] ?? [] ), 'is_array' ) );
+			$destinations = 'tape-tech' === $route_parts['brand'] && '07tt' === $route_parts['tool'] && count( $public_pages ) >= 2
+				? array_map( static fn( $page ) => absint( $page['page_number'] ?? 0 ), $public_pages )
+				: ( count( $public_pages ) > 1 && DTB_StorefrontRouteRenderer::schematic_sheet_routes_enabled() ? array_map( static fn( $page ) => absint( $page['page_number'] ?? 0 ), $public_pages ) : [ 1 ] );
 			foreach ( $destinations as $page_number ) {
-				$path = DTB_StorefrontRouteRenderer::tool_parts_path( $route_parts['brand'], $route_parts['tool'], $page_number );
+				$path = DTB_StorefrontRouteRenderer::tool_parts_path( $route_parts['brand'], $route_parts['tool'], $page_number, $public_pages );
 				if ( '' === $path || isset( $seen[ $path ] ) ) {
 					continue;
 				}

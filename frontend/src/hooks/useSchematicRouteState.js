@@ -37,14 +37,14 @@ function splitSchematicId(schematicId, explicitBrandId) {
   return toolSlug ? { brandId: brand, toolSlug } : null;
 }
 
-export function useSchematicRouteState() {
+export function useSchematicRouteState(catalogItems = []) {
   const [searchParams] = useSearchParams();
   const location = useLocation();
   const navigate = useNavigate();
   const match = location.pathname.match(/^\/parts\/schematics\/([^/]+)\/([^/]+)(?:\/([^/]+))?\/?$/);
   const browseMatch = location.pathname.match(/^\/parts\/brands\/([^/]+)(?:\/categories\/([^/]+))?\/?$/);
   const partsHubMatch = location.pathname.match(/^\/parts\/([^/]+)(?:\/categories\/([^/]+))?\/?$/);
-  const toolPartsRoute = parseToolPartsPath(location.pathname);
+  const toolPartsRoute = parseToolPartsPath(location.pathname, catalogItems);
   const browseRawSlug = browseMatch ? decodeURIComponent(browseMatch[1]).toLowerCase() : null;
   const browseBrandId = browseRawSlug ? canonicalizeSchematicBrandId(browseRawSlug) : null;
   const browseBrand = browseBrandId ? SCHEMATIC_BRANDS.find((item) => item.id === browseBrandId) : null;
@@ -57,6 +57,8 @@ export function useSchematicRouteState() {
   const querySchematicId = searchParams.get('schematic') || null;
   const pathSchematicId = toolPartsRoute?.schematicId || (match ? getSchematicIdFromRoute(pathBrand, pathTool) : null);
   const schematicId = toolPartsRoute?.schematicId || (match ? pathSchematicId : querySchematicId);
+  const schematicItem = catalogItems.find((item) => String(item?.id) === String(schematicId)) || null;
+  const schematicPages = Array.isArray(schematicItem?.pages) ? schematicItem.pages : [];
   const routeParts = toolPartsRoute
     ? { brandId: toolPartsRoute.brandId, toolSlug: getSchematicToolSlug(toolPartsRoute.schematicId, toolPartsRoute.brandId) }
     : match
@@ -88,14 +90,14 @@ export function useSchematicRouteState() {
       }
     }
     if (toolPartsRoute) {
-      const canonicalPath = buildToolPartsPath(toolPartsRoute.schematicId, toolPartsRoute.brandId, toolPartsRoute.page);
+      const canonicalPath = buildToolPartsPath(toolPartsRoute.schematicId, toolPartsRoute.brandId, toolPartsRoute.page, schematicPages);
       if (canonicalPath && canonicalPath !== location.pathname) {
         navigate(canonicalPath, { replace: true });
         return;
       }
     }
     if (match && pathBrand) {
-      const next = buildToolPartsPath(schematicId, pathBrand, page || 1);
+      const next = buildToolPartsPath(schematicId, pathBrand, page || 1, schematicPages);
       if (next) {
         const params = new URLSearchParams(location.search);
         if (match[3]) params.set('variant', slug(decodeURIComponent(match[3])));
@@ -104,14 +106,14 @@ export function useSchematicRouteState() {
       return;
     }
     if (!match && querySchematicId && routeParts) {
-      const next = buildToolPartsPath(querySchematicId, routeParts.brandId, page || 1);
+      const next = buildToolPartsPath(querySchematicId, routeParts.brandId, page || 1, schematicPages);
       if (next) {
         const params = new URLSearchParams();
         if (page) params.set('page', String(page));
         navigate({ pathname: next, search: params.toString() ? `?${params}` : '' }, { replace: true });
       }
     }
-  }, [browseMatch, browseRawSlug, canonicalBrowseSlug, match, rawPathBrand, pathTool, pathBrand, schematicId, navigate, location.search, location.pathname, querySchematicId, routeParts, page, searchParams, partsHubMatch, toolPartsRoute, partsHubBrandId]);
+  }, [browseMatch, browseRawSlug, canonicalBrowseSlug, match, rawPathBrand, pathTool, pathBrand, schematicId, navigate, location.search, location.pathname, querySchematicId, routeParts, page, searchParams, partsHubMatch, toolPartsRoute, partsHubBrandId, schematicPages]);
 
   const goToCatalogRoot = useCallback(() => navigate('/parts'), [navigate]);
   const goToBrand = useCallback((nextBrandId) => {
@@ -129,10 +131,11 @@ export function useSchematicRouteState() {
     }
   }, [navigate]);
   const goToSchematic = useCallback((nextSchematicId, nextPage, nextBrandId) => {
-    const next = buildToolPartsPath(nextSchematicId, nextBrandId, nextPage || 1);
+    const nextItem = catalogItems.find((item) => String(item?.id) === String(nextSchematicId));
+    const next = buildToolPartsPath(nextSchematicId, nextBrandId, nextPage || 1, nextItem?.pages);
     if (!next) return;
     navigate(next);
-  }, [navigate]);
+  }, [navigate, catalogItems]);
   const setPage = useCallback((nextPage, nextVariantSku = '') => {
     const params = new URLSearchParams(searchParams);
     if (nextPage) params.set('page', String(nextPage));
@@ -140,24 +143,24 @@ export function useSchematicRouteState() {
     if (nextVariantSku) params.delete('variant');
     const isDedicatedPartsRoute = Boolean(toolPartsRoute);
     const splitsSevenTtSheet = toolPartsRoute?.schematicId === 'tapetech-07tt';
-    const nextPath = isDedicatedPartsRoute && splitsSevenTtSheet
-      ? buildToolPartsPath(schematicId, routeParts.brandId, nextPage || 1)
+    const nextPath = isDedicatedPartsRoute && (splitsSevenTtSheet || schematicPages.length > 1)
+      ? buildToolPartsPath(schematicId, routeParts.brandId, nextPage || 1, schematicPages)
       : isDedicatedPartsRoute
         ? location.pathname
       : nextVariantSku && routeParts
         ? buildSchematicDetailPath(schematicId, routeParts.brandId, nextVariantSku)
         : location.pathname;
-    if (isDedicatedPartsRoute && splitsSevenTtSheet) params.delete('page');
+    if (isDedicatedPartsRoute && (splitsSevenTtSheet || schematicPages.length > 1)) params.delete('page');
     navigate({ pathname: nextPath, search: params.toString() ? `?${params}` : '' }, { replace: true });
-  }, [location.pathname, navigate, routeParts, schematicId, searchParams, toolPartsRoute]);
+  }, [location.pathname, navigate, routeParts, schematicId, searchParams, toolPartsRoute, schematicPages]);
   const setVariant = useCallback((nextVariant) => {
     if (!schematicId || !routeParts) return;
-    const next = buildToolPartsPath(schematicId, routeParts.brandId, page || 1);
+    const next = buildToolPartsPath(schematicId, routeParts.brandId, page || 1, schematicPages);
     if (!next) return;
     const params = new URLSearchParams(searchParams);
     params.set('variant', slug(nextVariant));
     navigate({ pathname: next, search: params.toString() ? `?${params}` : '' }, { replace: true });
-  }, [navigate, routeParts, schematicId, searchParams, page]);
+  }, [navigate, routeParts, schematicId, searchParams, page, schematicPages]);
   const backFromViewer = useCallback((derivedBrandId, derivedCategoryId) => {
     const brandId = canonicalizeSchematicBrandId(derivedBrandId);
     const brandPath = getPartsBrandSlug(brandId);

@@ -24,7 +24,24 @@ import SchematicVariantPills, { sortVariants } from './SchematicVariantPills';
 import DiagramViewer from './DiagramViewer';
 import SchematicPartsNavigator from './SchematicPartsNavigator';
 
-function LinkedPartsCatalog({ schematic, activePage }) {
+function getLinkedPartsTitle(schematic, pageTitle) {
+  const explicitTitle = String(pageTitle || '').trim();
+  if (explicitTitle) return explicitTitle.replace(/\s+Schematic$/i, '').trim();
+
+  const sourceBrand = String(schematic?.brand?.name || schematic?.brand?.id || '').trim();
+  const brand = sourceBrand.replace(/\s+(?:Drywall\s+)?Tools$/i, '').trim();
+  let tool = String(schematic?.title || '').trim();
+  if (sourceBrand && tool.toLocaleLowerCase().startsWith(sourceBrand.toLocaleLowerCase())) {
+    tool = tool.slice(sourceBrand.length).trim();
+  } else if (brand && tool.toLocaleLowerCase().startsWith(brand.toLocaleLowerCase())) {
+    tool = tool.slice(brand.length).trim();
+  }
+  tool = tool.replace(/\s*\([^)]*\)\s*$/, '').replace(/\s+Schematic$/i, '').trim();
+
+  return [brand, tool, 'Parts'].filter(Boolean).join(' ');
+}
+
+function LinkedPartsCatalog({ schematic, activePage, pageTitle }) {
   const products = [];
   const seen = new Set();
   const pageRefs = new Set([
@@ -41,13 +58,17 @@ function LinkedPartsCatalog({ schematic, activePage }) {
     seen.add(key);
     products.push({ ...part.product, url: part.product_url, partRef: part.part_ref || part.mpn || part.sku || '' });
   });
+  const title = getLinkedPartsTitle(schematic, pageTitle);
+  const rangeLabel = products.length
+    ? `Showing 1 - ${products.length} of ${products.length} parts`
+    : 'Showing 0 parts';
 
   return (
     <section className="dtb-schematic-linked-catalog" aria-labelledby="dtb-schematic-linked-catalog-title">
       <div className="dtb-schematic-linked-catalog__heading">
         <div>
-          <h2 id="dtb-schematic-linked-catalog-title">Available parts for this tool</h2>
-          <p>{products.length} matched {products.length === 1 ? 'part' : 'parts'} from this schematic</p>
+          <h2 id="dtb-schematic-linked-catalog-title">{title}</h2>
+          <p>{rangeLabel}</p>
         </div>
       </div>
       {products.length ? (
@@ -399,7 +420,7 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
         </>
       )}
     </div>
-    <LinkedPartsCatalog schematic={detail} activePage={activePage} />
+    <LinkedPartsCatalog schematic={detail} activePage={activePage} pageTitle={pageTitle} />
     </>
   );
 }

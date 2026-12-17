@@ -169,6 +169,33 @@ function dtb_schematic_resolve_preview( DTB_Schematic_Record_Entity $record ): a
 
 function dtb_schematic_generate_catalog_entry( DTB_Schematic_Record_Entity $record ): array {
 	$display = dtb_schematic_resolve_display_metadata( $record );
+	$catalog_pages_by_number = [];
+	foreach ( $record->pages as $page ) {
+		if ( ! is_array( $page ) || (int) ( $page['page_number'] ?? 0 ) < 1 || '' === (string) ( $page['page_id'] ?? '' ) ) {
+			continue;
+		}
+		if ( in_array( (string) ( $page['lifecycle_state'] ?? '' ), [ DTB_SCHEMATIC_PAGE_STATE_MISSING_ASSET, DTB_SCHEMATIC_PAGE_STATE_RETIRED ], true ) ) {
+			continue;
+		}
+		$page_number = (int) $page['page_number'];
+		$page_label  = sanitize_text_field( (string) ( $page['label'] ?? '' ) );
+		$route_slug  = sanitize_title( $page_label );
+		if ( '' === $route_slug || preg_match( '/^page-?\d*$/', $route_slug ) ) {
+			$route_slug = 'page-' . $page_number;
+		}
+		$candidate = [
+			'page_id'     => sanitize_text_field( (string) $page['page_id'] ),
+			'page_number' => $page_number,
+			'label'       => $page_label,
+			'route_slug'  => $route_slug,
+		];
+		$existing = $catalog_pages_by_number[ $page_number ] ?? null;
+		if ( ! is_array( $existing ) || dtb_schematic_page_label_is_generic( (string) $existing['label'] ) && ! dtb_schematic_page_label_is_generic( $page_label ) ) {
+			$catalog_pages_by_number[ $page_number ] = $candidate;
+		}
+	}
+	$catalog_pages = array_values( $catalog_pages_by_number );
+	usort( $catalog_pages, static fn( $a, $b ) => $a['page_number'] <=> $b['page_number'] );
 	return [
 		'schema_version'  => $record->source_schema_version ?: 'v1',
 		'catalog_version' => $record->publication_version,
@@ -179,8 +206,14 @@ function dtb_schematic_generate_catalog_entry( DTB_Schematic_Record_Entity $reco
 		'family_id'       => $record->family_id,
 		'variant_label'   => $record->variant_label,
 		'preview'         => dtb_schematic_resolve_preview( $record ),
-		'page_count'      => count( $record->pages ),
+		'page_count'      => count( $catalog_pages ),
+		'pages'           => $catalog_pages,
 	];
+}
+
+/** Identify placeholder labels that should yield to a specific official sheet name. */
+function dtb_schematic_page_label_is_generic( string $label ): bool {
+	return 1 === preg_match( '/^page\s*\d+$/i', trim( $label ) );
 }
 
 /**
@@ -297,7 +330,22 @@ function dtb_schematic_generate_detail_response( DTB_Schematic_Record_Entity $re
 				dtb_schematic_log_public_projection_failure( $record->canonical_id, 'page_media', $error );
 			}
 		}
-		$pages[] = $serialized;
+		$page_number = (int) $serialized['page_number'];
+		$existing_index = null;
+		foreach ( $pages as $index => $existing_page ) {
+			if ( (int) ( $existing_page['page_number'] ?? 0 ) === $page_number ) {
+				$existing_index = $index;
+				break;
+			}
+		}
+		if ( null === $existing_index ) {
+			$pages[] = $serialized;
+		} elseif (
+			dtb_schematic_page_label_is_generic( (string) ( $pages[ $existing_index ]['label'] ?? '' ) )
+			&& ! dtb_schematic_page_label_is_generic( (string) $serialized['label'] )
+		) {
+			$pages[ $existing_index ] = $serialized;
+		}
 	}
 
 	$product_ids = [];

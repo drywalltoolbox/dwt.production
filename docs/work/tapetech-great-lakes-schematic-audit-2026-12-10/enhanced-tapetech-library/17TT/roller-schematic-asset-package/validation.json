@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "status": "review_draft",
+  "approved_image": {
+    "filename": "schematic-review.webp",
+    "sha256": "aec06f0c34e4e71320b73606f91fdde884dc8941e699f23c03b3747e34a1ef61",
+    "width_px": 1536,
+    "height_px": 1024
+  },
+  "counts": {
+    "source_occurrences": 0,
+    "ledger_occurrences": 21,
+    "output_labels": 21,
+    "hotspots": 21,
+    "verified_mappings": 0,
+    "unresolved_mappings": 21
+  },
+  "checks": {
+    "exact_text": {
+      "status": "passed",
+      "evidence": "Visual transcription of supplied artwork only"
+    },
+    "occurrence_reconciliation": {
+      "status": "not_checked",
+      "evidence": "Manufacturer original unavailable; 21 visible labels reconciled to 21 records"
+    },
+    "mechanical_geometry": {
+      "status": "not_checked",
+      "evidence": "Manufacturer original unavailable"
+    },
+    "leader_targets": {
+      "status": "not_checked",
+      "evidence": "Manual visual estimates; not independently verified"
+    },
+    "diagram_content_preserved": {
+      "status": "passed",
+      "evidence": "Decoded RGB pixels identical"
+    },
+    "page_context_removed": {
+      "status": "passed",
+      "evidence": "No external title block visible"
+    },
+    "coordinate_bounds": {
+      "status": "passed",
+      "evidence": "All rectangles within image; normalized values derived directly"
+    },
+    "image_hash_binding": {
+      "status": "passed",
+      "evidence": "aec06f0c34e4e71320b73606f91fdde884dc8941e699f23c03b3747e34a1ef61"
+    },
+    "hit_region_collisions": {
+      "status": "passed",
+      "evidence": "Zero cross-callout rectangle intersections"
+    },
+    "product_references": {
+      "status": "not_applicable",
+      "evidence": "No catalog linkage requested"
+    }
+  },
+  "issues": [
+    {
+      "severity": "blocker",
+      "occurrence_id": null,
+      "description": "Manufacturer original and model identity unavailable",
+      "required_evidence_or_action": "Compare against official drawing before production release"
+    },
+    {
+      "severity": "review",
+      "occurrence_id": "P01-C016",
+      "description": "Leader stops short of retaining pin",
+      "required_evidence_or_action": "Confirm intended endpoint"
+    }
+  ],
+  "notes": [
+    "All leader endpoints are draft visual traces. Browser runtime not tested."
+  ]
+}

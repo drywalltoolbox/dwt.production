@@ -360,7 +360,7 @@ final class DTB_StorefrontRouteRenderer {
 			if ( isset( $_GET['variant'] ) && is_string( $_GET['variant'] ) ) {
 				$variant = sanitize_title( wp_unslash( $_GET['variant'] ) );
 			}
-			self::render_schematic( $schematic_route['brand'], $schematic_route['tool'], $variant, $schematic_route['page'], $method );
+			self::render_schematic( $schematic_route['brand'], $schematic_route['tool'], $variant, $schematic_route['page'], $method, (string) ( $schematic_route['page_slug'] ?? '' ) );
 		}
 
 		$parts_hub = self::parts_hub_route( $path );
@@ -502,7 +502,7 @@ final class DTB_StorefrontRouteRenderer {
 		if ( preg_match( '~^/parts/schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(?:/([a-z0-9-]+))?$~D', $path, $matches ) ) {
 			return [ 'brand' => self::canonical_schematic_brand_id( $matches[1] ), 'tool' => sanitize_key( $matches[2] ), 'variant' => isset( $matches[3] ) ? sanitize_title( $matches[3] ) : '', 'page' => 1, 'legacy' => true ];
 		}
-		if ( ! preg_match( '~^/parts/([a-z0-9-]+-parts)/([a-z0-9-]+-parts)$~D', $path, $matches ) ) {
+		if ( ! preg_match( '~^/parts/([a-z0-9-]+-parts)/([a-z0-9-]+-parts)(?:/([a-z0-9-]+))?$~D', $path, $matches ) ) {
 			return null;
 		}
 		$brand = self::schematic_brand_id_from_parts_slug( $matches[1] );
@@ -519,7 +519,7 @@ final class DTB_StorefrontRouteRenderer {
 		} else {
 			$tool = preg_replace( '/-parts$/', '', $tool_route );
 		}
-		return [ 'brand' => $brand, 'tool' => sanitize_key( (string) $tool ), 'variant' => '', 'page' => $page, 'legacy' => false ];
+		return [ 'brand' => $brand, 'tool' => sanitize_key( (string) $tool ), 'variant' => '', 'page' => $page, 'page_slug' => isset( $matches[3] ) ? sanitize_title( $matches[3] ) : '', 'legacy' => false ];
 	}
 
 	/** Resolve the canonical brand hub/category routes. */
@@ -541,7 +541,7 @@ final class DTB_StorefrontRouteRenderer {
 		return $map[ self::canonical_schematic_brand_id( $brand_id ) ] ?? '';
 	}
 
-	public static function tool_parts_path( string $brand_id, string $tool_slug, int $page = 1 ): string {
+	public static function tool_parts_path( string $brand_id, string $tool_slug, int $page = 1, array $pages = [] ): string {
 		$brand_id = self::canonical_schematic_brand_id( $brand_id );
 		$tool_slug = sanitize_key( $tool_slug );
 		$brand_slug = self::parts_brand_slug( $brand_id );
@@ -549,11 +549,47 @@ final class DTB_StorefrontRouteRenderer {
 			return '';
 		}
 		if ( 'tape-tech' === $brand_id && '07tt' === $tool_slug ) {
+			if ( ! in_array( $page, [ 1, 2 ], true ) ) {
+				return '';
+			}
 			$tool_slug = 1 === $page ? 'tapetech-taper-body-parts' : 'tapetech-taper-header-parts';
 		} else {
+			$tool_path_slug = $tool_slug . '-parts';
+			$public_pages = array_values( array_filter( $pages, 'is_array' ) );
+			if ( count( $public_pages ) > 1 && self::schematic_sheet_routes_enabled() ) {
+				$selected_page = null;
+				foreach ( $public_pages as $candidate ) {
+					if ( absint( $candidate['page_number'] ?? 0 ) === $page ) {
+						$selected_page = $candidate;
+						break;
+					}
+				}
+				if ( null === $selected_page ) {
+					return '';
+				}
+				$page_slug = self::schematic_page_slug( $selected_page );
+				$slug_count = 0;
+				foreach ( $public_pages as $candidate ) {
+					if ( self::schematic_page_slug( $candidate ) === $page_slug ) {
+						++$slug_count;
+					}
+				}
+				if ( $slug_count > 1 ) {
+					$page_slug .= '-page-' . absint( $selected_page['page_number'] ?? 0 );
+				}
+				return '/parts/' . rawurlencode( $brand_slug ) . '/' . rawurlencode( $tool_path_slug ) . '/' . rawurlencode( $page_slug );
+			}
 			$tool_slug .= '-parts';
 		}
 		return '/parts/' . rawurlencode( $brand_slug ) . '/' . rawurlencode( $tool_slug );
+	}
+
+	/** Stable readable route fragment for an authoritative schematic page. */
+	private static function schematic_page_slug( array $page ): string {
+		$label = sanitize_title( (string) ( $page['route_slug'] ?? $page['label'] ?? '' ) );
+		return '' !== $label && ! preg_match( '/^page-?\d*$/', $label )
+			? $label
+			: 'page-' . max( 1, absint( $page['page_number'] ?? 1 ) );
 	}
 
 	/**
@@ -592,22 +628,41 @@ final class DTB_StorefrontRouteRenderer {
 	 * frontend route contract is present in the deployed public manifest.
 	 */
 	public static function schematic_detail_routes_enabled(): bool {
+		$manifest = self::public_routes_manifest();
+		return is_array( $manifest ) && true === ( $manifest['capabilities']['schematic_detail_routes'] ?? false );
+	}
+
+	/** Enable clean per-sheet URLs only after their frontend routes ship. */
+	public static function schematic_sheet_routes_enabled(): bool {
+		$manifest = self::public_routes_manifest();
+		return self::schematic_detail_routes_enabled() && is_array( $manifest ) && true === ( $manifest['capabilities']['schematic_sheet_routes'] ?? false );
+	}
+
+	/** Read the deployed public route contract once per request. */
+	private static function public_routes_manifest(): ?array {
+		static $manifest = null;
+		static $loaded = false;
+		if ( $loaded ) {
+			return $manifest;
+		}
+		$loaded = true;
 		$manifest_path = dirname( ABSPATH ) . '/' . self::MANIFEST_FILE;
 		$manifest_size = is_file( $manifest_path ) ? filesize( $manifest_path ) : false;
 		if ( false === $manifest_size || $manifest_size < 2 || $manifest_size > self::MAX_MANIFEST_BYTES || ! is_readable( $manifest_path ) ) {
-			return false;
+			return null;
 		}
 
 		$manifest_json = file_get_contents( $manifest_path );
-		$manifest      = is_string( $manifest_json ) ? json_decode( $manifest_json, true ) : null;
-		return is_array( $manifest ) && true === ( $manifest['capabilities']['schematic_detail_routes'] ?? false );
+		$decoded = is_string( $manifest_json ) ? json_decode( $manifest_json, true ) : null;
+		$manifest = is_array( $decoded ) ? $decoded : null;
+		return $manifest;
 	}
 
 	/**
 	 * Render a published schematic from the DTB public projection. WooCommerce
 	 * remains the authority for linked product URLs, prices, and availability.
 	 */
-	private static function render_schematic( string $brand_id, string $tool_slug, string $variant_slug, int $page_number, string $method ): void {
+	private static function render_schematic( string $brand_id, string $tool_slug, string $variant_slug, int $page_number, string $method, string $requested_page_slug = '' ): void {
 		if ( ! self::schematic_detail_routes_enabled() ) {
 			self::not_found();
 		}
@@ -675,17 +730,51 @@ final class DTB_StorefrontRouteRenderer {
 		if ( '' === $brand_name || '' === $tool_name ) {
 			self::unavailable();
 		}
-		$canonical_path = self::tool_parts_path( $brand_id, $tool_slug, $page_number );
+		$all_pages = array_values( array_filter( (array) ( $detail['pages'] ?? [] ), 'is_array' ) );
+		$public_pages = array_values( array_filter( $all_pages, static fn( array $page ): bool => ! in_array( (string) ( $page['lifecycle_state'] ?? '' ), [ 'missing_asset', 'retired' ], true ) ) );
+		if ( '' !== $requested_page_slug ) {
+			$matched_page = null;
+			foreach ( $public_pages as $candidate ) {
+				$base_slug = self::schematic_page_slug( $candidate );
+				$numbered_slug = $base_slug . '-page-' . absint( $candidate['page_number'] ?? 0 );
+				if ( $requested_page_slug === $base_slug || $requested_page_slug === $numbered_slug ) {
+					$matched_page = $candidate;
+					$page_number = absint( $candidate['page_number'] ?? 0 );
+					break;
+				}
+			}
+			if ( null === $matched_page ) {
+				self::not_found();
+			}
+		}
+		$canonical_path = self::tool_parts_path( $brand_id, $tool_slug, $page_number, $public_pages );
 		if ( '' === $canonical_path ) {
 			self::not_found();
 		}
+		$request_path = '/' . trim( (string) wp_parse_url( (string) ( $_SERVER['REQUEST_URI'] ?? '/' ), PHP_URL_PATH ), '/' );
+		if ( $request_path !== $canonical_path || ( isset( $_GET['page'] ) && self::schematic_sheet_routes_enabled() ) ) {
+			nocache_headers();
+			wp_safe_redirect( home_url( $canonical_path ), 301, 'Drywall Toolbox' );
+			exit;
+		}
 		$canonical      = home_url( $canonical_path );
+		$page_label = '';
+		if ( count( $public_pages ) > 1 ) {
+			foreach ( $public_pages as $candidate ) {
+				if ( absint( $candidate['page_number'] ?? 0 ) === $page_number ) {
+					$page_label = sanitize_text_field( (string) ( $candidate['label'] ?? '' ) );
+					break;
+				}
+			}
+		}
 		$page_heading = 'tape-tech' === $brand_id && '07tt' === $tool_slug
 			? ( 1 === $page_number ? 'TapeTech Taper Body Parts' : 'TapeTech Taper Head Parts' )
-			: $brand_name . ' ' . $tool_name . ' Parts';
-		$title          = ( 'tape-tech' === $brand_id && '07tt' === $tool_slug ? $page_heading : self::schematic_seo_title( $brand_name, $tool_name, $selected_variant ) ) . ' | Drywall Toolbox';
+			: $brand_name . ' ' . $tool_name . ( '' !== $page_label ? ' ' . $page_label : '' ) . ' Parts';
+		$title          = ( count( $public_pages ) > 1 || ( 'tape-tech' === $brand_id && '07tt' === $tool_slug ) )
+			? $page_heading . ' | Drywall Toolbox'
+			: self::schematic_seo_title( $brand_name, $tool_name, $selected_variant ) . ' | Drywall Toolbox';
 		$description = self::truncate(
-			'View the ' . $brand_name . ' ' . $tool_name . ' parts schematic, review numbered callouts, and open verified replacement parts in the Drywall Toolbox catalog.',
+			'View the ' . $brand_name . ' ' . $tool_name . ( '' !== $page_label ? ' ' . $page_label : '' ) . ' parts schematic, review numbered callouts, and open verified replacement parts in the Drywall Toolbox catalog.',
 			160
 		);
 
@@ -696,7 +785,7 @@ final class DTB_StorefrontRouteRenderer {
 		$content .= '<p>' . esc_html( $description ) . '</p>';
 
 		$variant_links = [];
-		foreach ( $variants as $variant ) {
+		foreach ( count( $public_pages ) > 1 ? [] : $variants as $variant ) {
 			$sku   = is_string( $variant['sku'] ?? null ) ? trim( $variant['sku'] ) : '';
 			$key   = is_string( $variant['key'] ?? null ) ? trim( $variant['key'] ) : '';
 			$label = is_string( $variant['label'] ?? null ) ? trim( $variant['label'] ) : '';
@@ -705,7 +794,7 @@ final class DTB_StorefrontRouteRenderer {
 				continue;
 			}
 			$selected = is_array( $selected_variant ) && ( ( '' !== $sku && $sku === (string) ( $selected_variant['sku'] ?? '' ) ) || ( '' === $sku && $key === (string) ( $selected_variant['key'] ?? '' ) ) );
-			$href = home_url( $canonical_path . '/' . rawurlencode( $slug ) );
+			$href = add_query_arg( 'variant', $slug, home_url( $canonical_path ) );
 			$variant_links[] = '<li><a href="' . esc_url( $href ) . '"' . ( $selected ? ' aria-current="page"' : '' ) . '>' . esc_html( $label ) . ( '' !== $sku ? ' <span>SKU ' . esc_html( $sku ) . '</span>' : '' ) . '</a></li>';
 		}
 		if ( ! empty( $variant_links ) ) {
@@ -715,8 +804,8 @@ final class DTB_StorefrontRouteRenderer {
 			$content .= '<p>Selected size: ' . esc_html( (string) ( $selected_variant['label'] ?? '' ) ) . ( ! empty( $selected_variant['sku'] ) ? ' (SKU ' . esc_html( (string) $selected_variant['sku'] ) . ')' : '' ) . '</p>';
 		}
 
-		$pages = array_values( array_filter( (array) ( $detail['pages'] ?? [] ), 'is_array' ) );
-		if ( 'tape-tech' === $brand_id && '07tt' === $tool_slug ) {
+		$pages = $all_pages;
+		if ( count( $public_pages ) > 1 || ( 'tape-tech' === $brand_id && '07tt' === $tool_slug ) ) {
 			$pages = array_values( array_filter( $pages, static fn( array $page ): bool => absint( $page['page_number'] ?? 0 ) === $page_number ) );
 		}
 		$parts = array_values( array_filter( (array) ( $detail['parts'] ?? [] ), 'is_array' ) );
@@ -820,7 +909,7 @@ final class DTB_StorefrontRouteRenderer {
 		}
 		$content .= '</section><p><a href="' . esc_url( home_url( $brand_hub ) ) . '">Back to ' . esc_html( $brand_name ) . ' parts</a></p></main>';
 
-		$has_query_page_state = 1 < $page_number && !( 'tape-tech' === $brand_id && '07tt' === $tool_slug );
+		$has_query_page_state = 1 < $page_number && ( ! self::schematic_sheet_routes_enabled() || count( $public_pages ) < 2 ) && !( 'tape-tech' === $brand_id && '07tt' === $tool_slug );
 		self::render_route_document( $title, $description, $canonical, $content, $method, '' !== $variant_slug || $has_query_page_state, $first_image );
 	}
 
@@ -881,7 +970,22 @@ final class DTB_StorefrontRouteRenderer {
 						$content .= '<li><a href="' . esc_url( home_url( self::tool_parts_path( $brand_id, $parts['tool'], $page ) ) ) . '">' . esc_html( $label ) . '</a></li>';
 					}
 				} else {
-					$content .= '<li><a href="' . esc_url( home_url( self::tool_parts_path( $brand_id, $parts['tool'], 1 ) ) ) . '">' . esc_html( $name ) . ' Parts</a></li>';
+					$public_pages = array_values( array_filter( (array) ( $item['pages'] ?? [] ), 'is_array' ) );
+					if ( count( $public_pages ) > 1 && self::schematic_sheet_routes_enabled() ) {
+						foreach ( $public_pages as $public_page ) {
+							$page_number = absint( $public_page['page_number'] ?? 0 );
+							$path = self::tool_parts_path( $brand_id, $parts['tool'], $page_number, $public_pages );
+							$page_label = sanitize_text_field( (string) ( $public_page['label'] ?? '' ) );
+							if ( '' === $page_label ) {
+								$page_label = 'Page ' . $page_number;
+							}
+							if ( '' !== $path ) {
+								$content .= '<li><a href="' . esc_url( home_url( $path ) ) . '">' . esc_html( $name . ' ' . $page_label ) . '</a></li>';
+							}
+						}
+					} else {
+						$content .= '<li><a href="' . esc_url( home_url( self::tool_parts_path( $brand_id, $parts['tool'], 1 ) ) ) . '">' . esc_html( $name ) . ' Parts</a></li>';
+					}
 				}
 			}
 			$content .= '</ul></section>';

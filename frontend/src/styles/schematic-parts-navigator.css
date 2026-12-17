@@ -1350,12 +1350,14 @@
 
 @media (min-width: 901px) {
   .dtb-schematics-page__content--viewer {
-    height: var(--dtb-schematic-available-height, calc(100dvh - var(--header-height, 72px)));
+    height: auto;
     min-height: 0;
   }
 
   .dtb-schematics-page__content--viewer .dtb-schematic-viewer {
-    height: 100%;
+    flex: 0 0 var(--dtb-schematic-available-height, calc(100dvh - var(--header-height, 72px)));
+    height: var(--dtb-schematic-available-height, calc(100dvh - var(--header-height, 72px)));
+    max-height: var(--dtb-schematic-available-height, calc(100dvh - var(--header-height, 72px)));
     min-height: 0;
   }
 

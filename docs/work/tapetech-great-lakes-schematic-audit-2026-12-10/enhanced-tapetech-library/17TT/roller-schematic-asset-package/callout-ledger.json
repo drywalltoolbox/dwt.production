@@ -1,0 +1,359 @@
+[
+  {
+    "occurrence_id": "P01-C001",
+    "printed_text": "150004F",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 774,
+        "y": 80
+      },
+      {
+        "x": 716,
+        "y": 139
+      }
+    ],
+    "target_description": "upper vertical metal shaft"
+  },
+  {
+    "occurrence_id": "P01-C002",
+    "printed_text": "170002",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 589,
+        "y": 136
+      },
+      {
+        "x": 684,
+        "y": 287
+      }
+    ],
+    "target_description": "upper shaft mounting area"
+  },
+  {
+    "occurrence_id": "P01-C003",
+    "printed_text": "179004",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 524,
+        "y": 174
+      },
+      {
+        "x": 650,
+        "y": 314
+      }
+    ],
+    "target_description": "horizontal tab of upper bracket"
+  },
+  {
+    "occurrence_id": "P01-C004",
+    "printed_text": "059143",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 432,
+        "y": 209
+      },
+      {
+        "x": 508,
+        "y": 242
+      }
+    ],
+    "target_description": "looped retaining pin"
+  },
+  {
+    "occurrence_id": "P01-C005",
+    "printed_text": "150009",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 333,
+        "y": 287
+      },
+      {
+        "x": 407,
+        "y": 320
+      }
+    ],
+    "target_description": "small cylindrical metal pin"
+  },
+  {
+    "occurrence_id": "P01-C006",
+    "printed_text": "150003F",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 330,
+        "y": 490
+      },
+      {
+        "x": 372,
+        "y": 424
+      }
+    ],
+    "target_description": "horizontal hollow metal tube"
+  },
+  {
+    "occurrence_id": "P01-C007",
+    "printed_text": "154007",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 539,
+        "y": 472
+      },
+      {
+        "x": 577,
+        "y": 421
+      }
+    ],
+    "target_description": "angled metal bracket"
+  },
+  {
+    "occurrence_id": "P01-C008",
+    "printed_text": "359046",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 540,
+        "y": 560
+      },
+      {
+        "x": 638,
+        "y": 523
+      }
+    ],
+    "target_description": "leftmost washer in group of three"
+  },
+  {
+    "occurrence_id": "P01-C009",
+    "printed_text": "179006",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 588,
+        "y": 623
+      },
+      {
+        "x": 661,
+        "y": 537
+      }
+    ],
+    "target_description": "middle washer in group of three"
+  },
+  {
+    "occurrence_id": "P01-C010",
+    "printed_text": "179007",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 615,
+        "y": 650
+      },
+      {
+        "x": 689,
+        "y": 542
+      }
+    ],
+    "target_description": "rightmost washer in group of three"
+  },
+  {
+    "occurrence_id": "P01-C011",
+    "printed_text": "359005",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 982,
+        "y": 321
+      },
+      {
+        "x": 942,
+        "y": 332
+      }
+    ],
+    "target_description": "upper loose screw"
+  },
+  {
+    "occurrence_id": "P01-C012",
+    "printed_text": "176001",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 861,
+        "y": 400
+      },
+      {
+        "x": 788,
+        "y": 370
+      }
+    ],
+    "target_description": "upright metal plate"
+  },
+  {
+    "occurrence_id": "P01-C013",
+    "printed_text": "170003",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 1005,
+        "y": 486
+      },
+      {
+        "x": 947,
+        "y": 555
+      }
+    ],
+    "target_description": "horizontal shaft below upright plate"
+  },
+  {
+    "occurrence_id": "P01-C014",
+    "printed_text": "171005",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 1188,
+        "y": 464
+      },
+      {
+        "x": 1130,
+        "y": 554
+      }
+    ],
+    "target_description": "large white roller"
+  },
+  {
+    "occurrence_id": "P01-C015",
+    "printed_text": "179010",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 1432,
+        "y": 562
+      },
+      {
+        "x": 1393,
+        "y": 604
+      }
+    ],
+    "target_description": "rightmost retaining clip"
+  },
+  {
+    "occurrence_id": "P01-C016",
+    "printed_text": "059025",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 766,
+        "y": 674
+      },
+      {
+        "x": 807,
+        "y": 618
+      }
+    ],
+    "target_description": "lower looped retaining pin (leader stops short)"
+  },
+  {
+    "occurrence_id": "P01-C017",
+    "printed_text": "179008",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 895,
+        "y": 706
+      },
+      {
+        "x": 990,
+        "y": 584
+      }
+    ],
+    "target_description": "washer left of white spacer"
+  },
+  {
+    "occurrence_id": "P01-C018",
+    "printed_text": "179009",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 1049,
+        "y": 683
+      },
+      {
+        "x": 1040,
+        "y": 596
+      }
+    ],
+    "target_description": "white spacer left of roller"
+  },
+  {
+    "occurrence_id": "P01-C019",
+    "printed_text": "179009",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 1281,
+        "y": 700
+      },
+      {
+        "x": 1296,
+        "y": 632
+      }
+    ],
+    "target_description": "white spacer right of roller"
+  },
+  {
+    "occurrence_id": "P01-C020",
+    "printed_text": "164348",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 381,
+        "y": 771
+      },
+      {
+        "x": 332,
+        "y": 850
+      }
+    ],
+    "target_description": "brown sleeve on left assembly"
+  },
+  {
+    "occurrence_id": "P01-C021",
+    "printed_text": "164348",
+    "source": "supplied enhanced artwork",
+    "verification_status": "review",
+    "leader_polyline_px": [
+      {
+        "x": 791,
+        "y": 941
+      },
+      {
+        "x": 842,
+        "y": 859
+      }
+    ],
+    "target_description": "separate brown sleeve"
+  }
+]

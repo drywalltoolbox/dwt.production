@@ -41,8 +41,17 @@ export function getPartsBrandIdFromSlug(value = '') {
   return PARTS_BRAND_ID_BY_SLUG.get(String(value).trim().toLowerCase()) || '';
 }
 
-/** Canonical brand hub → tool-parts URL. 07TT sheets have separate stable destinations. */
-export function buildToolPartsPath(schematicId = '', brandId = '', pageNumber = 1) {
+function schematicPageSlug(page = {}) {
+  const routeSlug = String(page.route_slug || '').trim().toLowerCase();
+  if (routeSlug) return routeSlug;
+  const label = String(page.label || '').trim().toLowerCase()
+    .normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return label && !/^page-?\d*$/.test(label) ? label : `page-${Math.max(1, Number(page.page_number) || 1)}`;
+}
+
+/** Canonical brand hub → family or individual-sheet URL. */
+export function buildToolPartsPath(schematicId = '', brandId = '', pageNumber = 1, pages = []) {
   const id = String(schematicId).trim().toLowerCase();
   const candidates = [...SCHEMATIC_BRANDS].sort(
     (a, b) => getSchematicIdPrefix(b.id).length - getSchematicIdPrefix(a.id).length,
@@ -60,12 +69,20 @@ export function buildToolPartsPath(schematicId = '', brandId = '', pageNumber = 
   }
 
   const toolSlug = id.slice(prefix.length + 1);
+  const publicPages = Array.isArray(pages) ? pages.filter((page) => page && Number(page.page_number) > 0) : [];
+  if (publicPages.length > 1) {
+    const page = publicPages.find((candidate) => Number(candidate.page_number) === Number(pageNumber));
+    if (!page) return '';
+    const pageSlug = schematicPageSlug(page);
+    const collision = publicPages.filter((candidate) => schematicPageSlug(candidate) === pageSlug).length > 1;
+    return `/parts/${brandSlug}/${encodeURIComponent(`${toolSlug}-parts`)}/${encodeURIComponent(collision ? `${pageSlug}-page-${Number(page.page_number)}` : pageSlug)}`;
+  }
   return `/parts/${brandSlug}/${encodeURIComponent(`${toolSlug}-parts`)}`;
 }
 
 /** Resolve a canonical tool-parts route to immutable schematic identity. */
-export function parseToolPartsPath(pathname = '') {
-  const match = String(pathname).match(/^\/parts\/([^/]+)\/([^/]+)\/?$/);
+export function parseToolPartsPath(pathname = '', catalogItems = []) {
+  const match = String(pathname).match(/^\/parts\/([^/]+)\/([^/]+)(?:\/([^/]+))?\/?$/);
   if (!match) return null;
   const brandId = getPartsBrandIdFromSlug(match[1]);
   if (!brandId) return null;
@@ -79,6 +96,15 @@ export function parseToolPartsPath(pathname = '') {
   if (!toolSlug.endsWith('-parts')) return null;
   const prefix = getSchematicIdPrefix(brandId);
   const id = `${prefix}-${toolSlug.slice(0, -6)}`;
+  if (match[3]) {
+    const item = catalogItems.find((candidate) => String(candidate?.id) === id);
+    const pages = Array.isArray(item?.pages) ? item.pages : [];
+    const page = pages.find((candidate) => {
+      const base = schematicPageSlug(candidate);
+      return match[3] === base || match[3] === `${base}-page-${Number(candidate.page_number)}`;
+    });
+    return page ? { brandId, schematicId: id, page: Number(page.page_number) } : null;
+  }
   return { brandId, schematicId: id, page: 1 };
 }
 

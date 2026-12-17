@@ -345,7 +345,7 @@ export default function ProductsCategorySelector({
       {compactBrandRail && !partsSelector && (
         <InteriorPageHero
           id="dtb-brand-products-hero-title"
-          title={`Products from ${brand}`}
+          title={`${brand} Products`}
           description={`Browse the full ${brand} product catalog, or choose a category to narrow your results.`}
           breadcrumbs={[
             { label: 'Home', path: '/' },
