@@ -15,6 +15,7 @@ import {
   getSchematicIdPrefix,
   getSchematicToolSlug,
 } from '../data/schematicBrands.js';
+import { brandToSlug } from '../utils/catalogUrlState.js';
 
 function slug(value) {
   return String(value || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -38,10 +39,15 @@ export function useSchematicRouteState() {
   const location = useLocation();
   const navigate = useNavigate();
   const match = location.pathname.match(/^\/parts\/schematics\/([^/]+)\/([^/]+)(?:\/([^/]+))?\/?$/);
+  const browseMatch = location.pathname.match(/^\/parts\/brands\/([^/]+)(?:\/categories\/([^/]+))?\/?$/);
+  const browseRawSlug = browseMatch ? decodeURIComponent(browseMatch[1]).toLowerCase() : null;
+  const browseBrandId = browseRawSlug ? canonicalizeSchematicBrandId(browseRawSlug) : null;
+  const browseBrand = browseBrandId ? SCHEMATIC_BRANDS.find((item) => item.id === browseBrandId) : null;
+  const canonicalBrowseSlug = browseBrand ? brandToSlug(browseBrand.name) : '';
   const rawPathBrand = match ? decodeURIComponent(match[1]).toLowerCase() : null;
   const pathBrand = match ? canonicalizeSchematicBrandId(rawPathBrand) : null;
   const pathTool = match ? decodeURIComponent(match[2]).toLowerCase() : null;
-  const routeBrandId = searchParams.get('schematic_brand') || null;
+  const routeBrandId = browseBrandId || searchParams.get('schematic_brand') || null;
   const querySchematicId = searchParams.get('schematic') || null;
   const pathSchematicId = match ? getSchematicIdFromRoute(pathBrand, pathTool) : null;
   const schematicId = match ? pathSchematicId : querySchematicId;
@@ -49,13 +55,20 @@ export function useSchematicRouteState() {
     ? splitSchematicId(pathSchematicId, pathBrand)
     : splitSchematicId(querySchematicId, routeBrandId);
   const brandId = routeParts?.brandId || (routeBrandId ? canonicalizeSchematicBrandId(routeBrandId) : null);
-  const categoryId = searchParams.get('schematic_category') || null;
+  const categoryId = browseMatch?.[2]
+    ? decodeURIComponent(browseMatch[2])
+    : searchParams.get('schematic_category') || null;
   const pageParam = searchParams.get('page');
   const page = pageParam ? Number(pageParam) : null;
   const variant = match?.[3] ? slug(decodeURIComponent(match[3])) : searchParams.get('variant') || null;
   const view = schematicId ? 'viewer' : 'catalog';
 
   useEffect(() => {
+    if (browseMatch && canonicalBrowseSlug && browseRawSlug !== canonicalBrowseSlug) {
+      const categorySuffix = browseMatch[2] ? `/categories/${encodeURIComponent(decodeURIComponent(browseMatch[2]))}` : '';
+      navigate(`/parts/brands/${encodeURIComponent(canonicalBrowseSlug)}${categorySuffix}`, { replace: true });
+      return;
+    }
     if (match && pathBrand && (rawPathBrand !== pathBrand || pathTool !== routeParts?.toolSlug)) {
       const next = buildSchematicDetailPath(schematicId, pathBrand, match[3]);
       if (next) navigate({ pathname: next, search: location.search }, { replace: true });
@@ -69,19 +82,24 @@ export function useSchematicRouteState() {
         navigate({ pathname: next, search: params.toString() ? `?${params}` : '' }, { replace: true });
       }
     }
-  }, [match, rawPathBrand, pathTool, pathBrand, schematicId, navigate, location.search, querySchematicId, routeParts, page, searchParams]);
+  }, [browseMatch, browseRawSlug, canonicalBrowseSlug, match, rawPathBrand, pathTool, pathBrand, schematicId, navigate, location.search, querySchematicId, routeParts, page, searchParams]);
 
   const goToCatalogRoot = useCallback(() => navigate('/parts'), [navigate]);
   const goToBrand = useCallback((nextBrandId) => {
-    const params = new URLSearchParams();
-    if (nextBrandId) params.set('schematic_brand', nextBrandId);
-    navigate({ pathname: '/parts', search: params.toString() ? `?${params}` : '' });
+    const brandId = canonicalizeSchematicBrandId(nextBrandId);
+    const brand = SCHEMATIC_BRANDS.find((item) => item.id === brandId);
+    const brandPath = brandToSlug(brand?.name || '');
+    if (brandPath) navigate(`/parts/brands/${encodeURIComponent(brandPath)}`);
   }, [navigate]);
   const goToCategory = useCallback((nextBrandId, nextCategoryId) => {
-    const params = new URLSearchParams();
-    if (nextBrandId) params.set('schematic_brand', nextBrandId);
-    if (nextCategoryId) params.set('schematic_category', nextCategoryId);
-    navigate({ pathname: '/parts', search: params.toString() ? `?${params}` : '' });
+    const brandId = canonicalizeSchematicBrandId(nextBrandId);
+    const brand = SCHEMATIC_BRANDS.find((item) => item.id === brandId);
+    const brandPath = brandToSlug(brand?.name || '');
+    if (brandPath && nextCategoryId) {
+      navigate(`/parts/brands/${encodeURIComponent(brandPath)}/categories/${encodeURIComponent(nextCategoryId)}`);
+    } else if (brandPath) {
+      navigate(`/parts/brands/${encodeURIComponent(brandPath)}`);
+    }
   }, [navigate]);
   const goToSchematic = useCallback((nextSchematicId, nextPage, nextBrandId) => {
     const next = buildSchematicDetailPath(nextSchematicId, nextBrandId);
@@ -109,10 +127,16 @@ export function useSchematicRouteState() {
     navigate({ pathname: next, search: params.toString() ? `?${params}` : '' }, { replace: true });
   }, [navigate, routeParts, schematicId, searchParams]);
   const backFromViewer = useCallback((derivedBrandId, derivedCategoryId) => {
-    const params = new URLSearchParams();
-    if (derivedBrandId) params.set('brand', canonicalizeSchematicBrandId(derivedBrandId));
-    if (derivedCategoryId) params.set('category', derivedCategoryId);
-    navigate({ pathname: '/parts', search: params.toString() ? `?${params}` : '' });
+    const brandId = canonicalizeSchematicBrandId(derivedBrandId);
+    const brand = SCHEMATIC_BRANDS.find((item) => item.id === brandId);
+    const brandPath = brandToSlug(brand?.name || '');
+    if (brandPath && derivedCategoryId) {
+      navigate(`/parts/brands/${encodeURIComponent(brandPath)}/categories/${encodeURIComponent(derivedCategoryId)}`);
+    } else if (brandPath) {
+      navigate(`/parts/brands/${encodeURIComponent(brandPath)}`);
+    } else {
+      navigate('/parts');
+    }
   }, [navigate]);
 
   return useMemo(() => ({

@@ -32,8 +32,7 @@ export default function CategorySelector({ brandId, brandName, categories, onBac
       }))}
       onBack={onBack}
       onSelectCategory={onSelectCategory}
-      includeAllProducts
-      allProductsLabel="All Parts"
+      includeAllProducts={false}
     />
   );
 }

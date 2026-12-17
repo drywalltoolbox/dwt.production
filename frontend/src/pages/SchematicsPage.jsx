@@ -25,6 +25,7 @@ import AppErrorBoundary from '../components/system/AppErrorBoundary';
 import SEOHead from '../components/shared/SEOHead';
 import InteriorPageHero from '../components/shared/InteriorPageHero.jsx';
 import { buildBreadcrumbSchema, buildPartsLandingSchema } from '../utils/schema';
+import { brandToSlug } from '../utils/catalogUrlState.js';
 import { useSchematicRouteState } from '../hooks/useSchematicRouteState';
 import { useSchematicCatalog } from '../hooks/useSchematicCatalog';
 import SchematicsCatalog from '../components/schematics/SchematicsCatalog';
@@ -84,6 +85,12 @@ function SchematicsPageInner() {
   // back to the catalog selector.
   const isViewer = routeState.view === 'viewer';
   const isCatalogLanding = !isViewer && !routeState.brandId;
+  const activeBrand = routeState.brandId
+    ? catalog.brands.find((brand) => brand.id === routeState.brandId)
+    : null;
+  const activeCategory = activeBrand && routeState.categoryId
+    ? catalog.getCategoriesForBrand(activeBrand.id).find((category) => category.id === routeState.categoryId)
+    : null;
   // Measure the schematic viewport on resize without taking ownership of
   // document scrolling. Normal iOS page scroll must remain available.
   useLayoutEffect(() => {
@@ -115,25 +122,32 @@ function SchematicsPageInner() {
     };
   }, [isViewer]);
 
-  const title = 'Replacement Parts';
-  const description = isViewer
-    ? 'Interactive parts schematic with linked replacement parts.'
-    : 'Find replacement parts for drywall tools by brand, model, or part number. Use tool schematics to identify callouts, then verify fit before ordering.';
+  const title = activeCategory
+    ? `${activeBrand.name} ${activeCategory.name} Replacement Parts`
+    : activeBrand ? `${activeBrand.name} Replacement Parts` : 'Replacement Parts';
+  const description = activeCategory
+    ? `Browse ${activeBrand.name} ${activeCategory.name.toLowerCase()} schematics and find parts linked to each tool diagram.`
+    : activeBrand
+      ? `Choose a ${activeBrand.name} tool category to open its schematic and see the replacement parts linked to that diagram.`
+      : 'Find replacement parts for drywall tools by brand, model, or part number. Open a tool schematic to identify the right parts.';
+  const canonical = activeBrand ? location.pathname : '/parts';
+  const breadcrumbs = [
+    { name: 'Home', path: '/' },
+    { name: 'Replacement Parts', path: '/parts' },
+    ...(activeBrand ? [{ name: activeBrand.name, path: `/parts/brands/${encodeURIComponent(brandToSlug(activeBrand.name))}` }] : []),
+    ...(activeCategory ? [{ name: activeCategory.name, path: location.pathname }] : []),
+  ];
 
   return (
     <>
       {!isViewer && <SEOHead
         title={title}
         description={description}
-        canonical="/parts"
+        canonical={canonical}
         noindex={Boolean(location.search)}
-        schema={[
-          buildBreadcrumbSchema([
-            { name: 'Home', path: '/' },
-            { name: 'Replacement Parts', path: '/parts' },
-          ]),
-          buildPartsLandingSchema(catalog.brands),
-        ]}
+        schema={isCatalogLanding
+          ? [buildBreadcrumbSchema(breadcrumbs), buildPartsLandingSchema(catalog.brands)]
+          : buildBreadcrumbSchema(breadcrumbs)}
       />}
 
       {isCatalogLanding && (

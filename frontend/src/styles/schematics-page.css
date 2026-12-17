@@ -24,6 +24,55 @@
   font-family: var(--dtb-font-body, var(--dtb-font-ui));
 }
 
+/* Keep the existing schematic canvas at its measured height, then continue
+   the document with the catalog linked to that exact published schematic. */
+.dtb-schematics-page__content--viewer {
+  flex-direction: column;
+}
+
+.dtb-schematics-page__content--viewer .dtb-schematic-viewer {
+  flex: 0 0 var(--dtb-schematic-available-height, calc(100dvh - var(--header-height, 72px)));
+  height: var(--dtb-schematic-available-height, calc(100dvh - var(--header-height, 72px)));
+}
+
+.dtb-schematic-linked-catalog {
+  width: min(100%, 1440px);
+  margin: 2rem auto 3rem;
+  padding-inline: max(1rem, var(--dtb-viewport-gutter, 0px));
+}
+
+.dtb-schematic-linked-catalog__heading { margin-bottom: 1rem; }
+.dtb-schematic-linked-catalog__heading h2 { margin: 0; color: #102047; font-size: clamp(1.2rem, 2vw, 1.65rem); font-weight: 800; }
+.dtb-schematic-linked-catalog__heading p { margin: 0.3rem 0 0; color: #64748b; font-size: 0.85rem; }
+
+.dtb-schematic-linked-catalog__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 13.5rem), 1fr));
+  gap: 0.85rem;
+}
+
+.dtb-schematic-linked-catalog__item {
+  display: grid;
+  min-width: 0;
+  grid-template-rows: auto 1fr auto;
+  gap: 0.65rem;
+  padding: 0.75rem;
+  border: 1px solid #dce5f2;
+  border-radius: 0.75rem;
+  color: #102047;
+  background: #fff;
+  text-decoration: none;
+}
+
+.dtb-schematic-linked-catalog__item:hover { border-color: #9bb8ff; box-shadow: 0 5px 15px rgba(16, 32, 71, 0.08); }
+.dtb-schematic-linked-catalog__item:focus-visible { outline: 3px solid rgba(34, 85, 238, 0.42); outline-offset: 2px; }
+.dtb-schematic-linked-catalog__image { display: grid; min-height: 8rem; place-items: center; background: #fff; }
+.dtb-schematic-linked-catalog__image img { width: 100%; height: 8rem; object-fit: contain; }
+.dtb-schematic-linked-catalog__details { display: grid; align-content: start; gap: 0.2rem; }
+.dtb-schematic-linked-catalog__details strong { font-size: 0.88rem; line-height: 1.35; }
+.dtb-schematic-linked-catalog__details small { color: #64748b; font-size: 0.72rem; }
+.dtb-schematic-linked-catalog__price { font-size: 1rem; font-weight: 800; }
+
 /* Compact brand selector for the shared Replacement Parts landing page. */
 .dtb-parts-landing {
   width: min(100%, 1440px);

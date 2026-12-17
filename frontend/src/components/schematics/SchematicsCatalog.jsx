@@ -6,13 +6,12 @@
  * useSchematicRouteState; no data fetching of its own.
  */
 import BrandSelector, { resolveSchematicBrandLogo } from './BrandSelector';
-import { useNavigate } from 'react-router-dom';
+import { Navigate } from 'react-router-dom';
 import { brandToSlug } from '../../utils/catalogUrlState.js';
 import CategorySelector from './CategorySelector';
 import ToolSelector from './ToolSelector';
 
 export default function SchematicsCatalog({ catalog, routeState }) {
-  const navigate = useNavigate();
   const { status, error, brands, getCategoriesForBrand, getToolsForBrandCategory } = catalog;
   const { brandId, categoryId, goToBrand, goToCategory, goToSchematic, goToCatalogRoot } = routeState;
   const currentBrand = brandId ? brands.find((b) => b.id === brandId) : null;
@@ -50,6 +49,13 @@ export default function SchematicsCatalog({ catalog, routeState }) {
 
   if (status === 'empty') return <div className="dtb-schematics-catalog"><p className="dtb-schematics-status">No tool diagrams are published for this selection.</p></div>;
 
+  if (brandId && !currentBrand) return <Navigate to="/parts" replace />;
+
+  if (brandId && categoryId && !currentCategory) {
+    const brandPath = brandToSlug(currentBrand?.name || brandId);
+    return <Navigate to={`/parts/brands/${encodeURIComponent(brandPath)}`} replace />;
+  }
+
   return (
     <div className="dtb-schematics-catalog">
       {!brandId ? (
@@ -60,14 +66,7 @@ export default function SchematicsCatalog({ catalog, routeState }) {
           brandName={currentBrand?.name}
           categories={categories}
           onBack={goToCatalogRoot}
-          onSelectCategory={(category) => {
-            if (category.isAllProducts) {
-              const slug = brandToSlug(currentBrand?.name || brandId);
-              navigate(`/parts/brands/${encodeURIComponent(slug)}?all=1`);
-              return;
-            }
-            goToCategory(brandId, category.id);
-          }}
+          onSelectCategory={(category) => goToCategory(brandId, category.id)}
         />
       ) : (
         <ToolSelector

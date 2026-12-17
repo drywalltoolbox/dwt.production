@@ -22,6 +22,52 @@ import SchematicVariantPills, { sortVariants } from './SchematicVariantPills';
 import DiagramViewer from './DiagramViewer';
 import SchematicPartsNavigator from './SchematicPartsNavigator';
 
+function LinkedPartsCatalog({ schematic }) {
+  const products = [];
+  const seen = new Set();
+  (schematic?.parts || []).forEach((part) => {
+    if (part?.resolution_state !== 'resolved' || !part?.product || !part?.product_url) return;
+    const key = String(part.product.id || part.product_url);
+    if (seen.has(key)) return;
+    seen.add(key);
+    products.push({ ...part.product, url: part.product_url, partRef: part.part_ref || part.mpn || part.sku || '' });
+  });
+
+  return (
+    <section className="dtb-schematic-linked-catalog" aria-labelledby="dtb-schematic-linked-catalog-title">
+      <div className="dtb-schematic-linked-catalog__heading">
+        <div>
+          <h2 id="dtb-schematic-linked-catalog-title">Available parts for this tool</h2>
+          <p>{products.length} matched {products.length === 1 ? 'part' : 'parts'} from this schematic</p>
+        </div>
+      </div>
+      {products.length ? (
+        <div className="dtb-schematic-linked-catalog__grid">
+          {products.map((product) => (
+            <a className="dtb-schematic-linked-catalog__item" href={product.url} key={product.id || product.url}>
+              <span className="dtb-schematic-linked-catalog__image">
+                {product.images?.[0] ? <img src={product.images[0]} alt="" loading="lazy" decoding="async" /> : null}
+              </span>
+              <span className="dtb-schematic-linked-catalog__details">
+                {product.partRef && <small>Callout {product.partRef}</small>}
+                <strong>{product.name || `Part ${product.sku || ''}`}</strong>
+                {product.sku && <small>SKU {product.sku}</small>}
+              </span>
+              <span className="dtb-schematic-linked-catalog__price">
+                {Number.isFinite(Number(product.price)) && Number(product.price) > 0
+                  ? `$${Number(product.price).toFixed(2)}`
+                  : 'View part'}
+              </span>
+            </a>
+          ))}
+        </div>
+      ) : (
+        <p className="dtb-schematics-status">No purchasable parts are linked to this schematic yet.</p>
+      )}
+    </section>
+  );
+}
+
 export default function SchematicViewerPage({
   schematicId,
   initialPage,
@@ -232,6 +278,7 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
   }
 
   return (
+    <>
     <div className="dtb-schematic-viewer">
       {(() => {
         const brandId = canonicalizeSchematicBrandId(detail.brand?.id || '');
@@ -335,5 +382,7 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
         </>
       )}
     </div>
+    <LinkedPartsCatalog schematic={detail} />
+    </>
   );
 }

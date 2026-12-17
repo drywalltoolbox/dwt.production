@@ -5,6 +5,7 @@ import ProductsCatalogPlatform from './ProductsCatalogPlatform.jsx';
 import InteriorPageHero from '../components/shared/InteriorPageHero.jsx';
 import { getBrandLogo } from '../utils/brandAssets.js';
 import { brandToSlug, canonicalBrandLabel, parseCatalogQuery } from '../utils/catalogUrlState.js';
+import { SCHEMATIC_BRANDS, buildSchematicDetailPath, canonicalizeSchematicBrandId } from '../data/schematicBrands.js';
 import './parts.css';
 
 function PartsHero({ brand = '' }) {
@@ -28,10 +29,9 @@ function PartsHero({ brand = '' }) {
 
 export default function Parts() {
   const location = useLocation();
-  const { brandSlug = '', categorySlug = '' } = useParams();
+  const { brandSlug = '' } = useParams();
   const searchParams = useMemo(() => new URLSearchParams(location.search), [location.search]);
-  const hasSchematicRouteState = location.pathname.startsWith('/parts/schematics/')
-    || ['schematic_brand', 'schematic_category', 'schematic'].some((key) => searchParams.has(key));
+  const hasLegacySchematicQuery = ['schematic_brand', 'schematic_category', 'schematic'].some((key) => searchParams.has(key));
   const hasCatalogRouteState = Boolean(location.search || brandSlug);
   const query = useMemo(
     () => parseCatalogQuery(new URLSearchParams(location.search), { basePath: '/parts', brandSlug }),
@@ -39,21 +39,39 @@ export default function Parts() {
   );
 
   const isAllPartsSelection = searchParams.get('all') === '1';
+  if (hasLegacySchematicQuery && location.pathname === '/parts') {
+    const rawBrand = searchParams.get('schematic_brand') || '';
+    const canonicalBrandId = canonicalizeSchematicBrandId(rawBrand);
+    const schematicBrand = SCHEMATIC_BRANDS.find((item) => item.id === canonicalBrandId);
+    const brandPath = brandToSlug(schematicBrand?.name || rawBrand);
+    const schematicId = searchParams.get('schematic') || '';
+    if (schematicId) {
+      const target = buildSchematicDetailPath(schematicId, rawBrand || undefined, searchParams.get('variant') || '');
+      if (target) return <Navigate to={{ pathname: target, search: searchParams.get('page') ? `?page=${encodeURIComponent(searchParams.get('page'))}` : '' }} replace />;
+    }
+    if (brandPath) {
+      const category = searchParams.get('schematic_category');
+      const target = `/parts/brands/${encodeURIComponent(brandPath)}${category ? `/categories/${encodeURIComponent(category)}` : ''}`;
+      return <Navigate to={target} replace />;
+    }
+  }
   const legacyBrand = location.pathname === '/parts' ? searchParams.get('brand') : null;
   if (legacyBrand && !legacyBrand.includes(',') && !isAllPartsSelection) {
-    const canonicalSlug = brandToSlug(legacyBrand);
+    const canonicalBrandId = canonicalizeSchematicBrandId(legacyBrand);
+    const schematicBrand = SCHEMATIC_BRANDS.find((item) => item.id === canonicalBrandId);
+    const canonicalSlug = brandToSlug(schematicBrand?.name || legacyBrand);
     if (canonicalSlug) {
-      const remaining = new URLSearchParams(location.search);
-      remaining.delete('brand');
-      return <Navigate to={{ pathname: `/parts/brands/${encodeURIComponent(canonicalSlug)}`, search: remaining.toString() ? `?${remaining}` : '' }} replace />;
+      const legacyCategory = searchParams.get('category');
+      const target = `/parts/brands/${encodeURIComponent(canonicalSlug)}${legacyCategory ? `/categories/${encodeURIComponent(legacyCategory)}` : ''}`;
+      return <Navigate to={target} replace />;
     }
   }
 
-  if (hasSchematicRouteState || !hasCatalogRouteState) return <SchematicsPage />;
+  if (brandSlug || !hasCatalogRouteState) return <SchematicsPage />;
 
   return (
     <div className="dtb-parts-page">
-      {!categorySlug && <PartsHero brand={query.brands?.[0] || ''} />}
+      <PartsHero brand={query.brands?.[0] || ''} />
       <ProductsCatalogPlatform title="Parts" isPartsFilter={1} />
     </div>
   );
