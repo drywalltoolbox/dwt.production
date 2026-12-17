@@ -406,7 +406,7 @@ function AppShell({ cartOpen, toggleCart, closeCart }) {
         <RouteBackBar />
         <AppRoutes />
       </main>
-      {!minimalChrome && !schematicViewer && <Footer />}
+      {!minimalChrome && <Footer />}
       {!minimalChrome && <CartSidebar isOpen={cartOpen} onClose={closeCart} />}
       {!minimalChrome && isHome && !user && <HomepageSignupCtaController />}
     </>

@@ -1,0 +1,10 @@
+﻿severity,code,kind,url,mode,observed,expected,suspected_owner,timestamp
+high,http_access_failure,observed,https://drywalltoolbox.com/help,html,502,Accessible public page,hosting/routing,2026-12-17T14:06:26.367931+00:00
+high,expected_non_200,observed,https://drywalltoolbox.com/help,html,502,HTTP 200,routing,2026-12-17T14:06:26.367931+00:00
+warning,thin_or_shell,heuristic,https://drywalltoolbox.com/help/guides,html,19,Review main content,rendering/content,2026-12-17T14:06:27.292291+00:00
+warning,thin_or_shell,heuristic,https://drywalltoolbox.com/parts,html,12,Review main content,rendering/content,2026-12-17T14:06:29.461775+00:00
+warning,thin_or_shell,heuristic,https://drywalltoolbox.com/parts/dura-stilts-parts,html,23,Review main content,rendering/content,2026-12-17T14:07:03.211822+00:00
+high,http_access_failure,observed,https://drywalltoolbox.com/privacy-policy,html,502,Accessible public page,hosting/routing,2026-12-17T14:07:40.270394+00:00
+high,expected_non_200,observed,https://drywalltoolbox.com/privacy-policy,html,502,HTTP 200,routing,2026-12-17T14:07:40.270394+00:00
+high,http_access_failure,observed,https://drywalltoolbox.com/products,html,502,Accessible public page,hosting/routing,2026-12-17T14:07:40.771910+00:00
+high,expected_non_200,observed,https://drywalltoolbox.com/products,html,502,HTTP 200,routing,2026-12-17T14:07:40.771910+00:00
