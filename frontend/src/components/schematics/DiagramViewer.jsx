@@ -73,6 +73,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
   const [boundsSize, setBoundsSize] = useState(null);
   const [fitSize, setFitSize] = useState(null);
   const [anchorRect, setAnchorRect] = useState(null);
+  const [listAnchorRect, setListAnchorRect] = useState(null);
   const [focusTransition, setFocusTransition] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [isMobile, setIsMobile] = useState(
@@ -296,6 +297,45 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
   // scale/offset changes caused by this effect or a manual pan.
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [focusedHotspotId, focusRequest, imageLoaded, page?.page_id, boundsSize, clampScale]);
+
+  // List selection animates the camera to the target hotspot. Wait for that
+  // transform to finish, then anchor the detail card to the hotspot's final
+  // screen bounds, just as a direct callout click does.
+  useLayoutEffect(() => {
+    if (!selectedFromList || !focusedHotspotId || !focusRequest || !imageLoaded) {
+      setListAnchorRect(null);
+      return undefined;
+    }
+
+    setListAnchorRect(null);
+    const imageBounds = imageBoundsRef.current;
+    const imageWrapper = imageBounds?.closest('.schematic-image-wrapper');
+    let timeoutId;
+
+    const captureSelectedHotspot = () => {
+      const hotspots = Array.from(imageBounds?.querySelectorAll('.hotspot--selected') || []);
+      const hotspot = hotspots.find(
+        (item) => item.dataset.hotspotId === String(selectedHotspotId || ''),
+      ) || hotspots[0];
+      if (hotspot) setListAnchorRect(hotspot.getBoundingClientRect());
+    };
+
+    const handleTransitionEnd = (event) => {
+      if (event.target === imageWrapper && event.propertyName === 'transform') {
+        captureSelectedHotspot();
+      }
+    };
+
+    imageWrapper?.addEventListener('transitionend', handleTransitionEnd);
+    // Handles reduced motion, an already-centered target, and browsers that do
+    // not dispatch transitionend when the transform has no effective change.
+    timeoutId = window.setTimeout(captureSelectedHotspot, reduceMotion ? 0 : 420);
+
+    return () => {
+      imageWrapper?.removeEventListener('transitionend', handleTransitionEnd);
+      window.clearTimeout(timeoutId);
+    };
+  }, [focusRequest, focusedHotspotId, imageLoaded, page?.page_id, reduceMotion, selectedFromList, selectedHotspotId]);
 
   const handleWheel = useCallback((event) => {
     const rect = containerRef.current?.getBoundingClientRect();
@@ -616,7 +656,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
 
       {partsTrigger}
 
-      {activePart && (
+      {activePart && (!selectedFromList || isMobile || listAnchorRect) && (
         <SchematicPartDialog
           key={activePart.part_ref}
           part={activePart}
@@ -626,7 +666,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
             pageNumber: page?.page_number || '',
             pageLabel: page?.label || '',
           }}
-          anchorRect={selectedFromList ? null : anchorRect}
+          anchorRect={selectedFromList ? listAnchorRect : anchorRect}
           wrapRef={wrapRef}
           isMobile={isMobile}
           onClose={onCloseActivePart}

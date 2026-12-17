@@ -63,82 +63,74 @@
 .dtb-schematic-linked-catalog__details small { color: #64748b; font-size: 0.72rem; }
 .dtb-schematic-linked-catalog__price { font-size: 1rem; font-weight: 800; }
 
-/* Compact brand selector for the shared Replacement Parts landing page. */
+/* The parts hub shares /products/brands' branded tile treatment while its
+   links remain rooted in the schematic-backed parts route tree. */
 .dtb-parts-landing {
-  width: min(100%, 1440px);
+  width: 100%;
   margin-inline: auto;
-  padding-block: clamp(1.25rem, 3vw, 2rem);
 }
 
 .dtb-parts-brand-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
-  gap: 0.8rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(0.875rem, 1.4vw, 1.375rem);
+  row-gap: clamp(0.875rem, 1.4vw, 1.375rem);
+  margin-top: 0;
 }
 
-.dtb-parts-brand-card {
-  display: grid;
-  min-width: 0;
-  min-height: 8rem;
-  grid-template-columns: minmax(4rem, 6rem) minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 1rem;
-  padding: 1rem 1.1rem;
-  border: 1px solid #dce5f2;
-  border-radius: 0.75rem;
-  color: #102047;
-  background: #fff;
-  text-decoration: none;
-  transition: border-color 150ms ease, box-shadow 150ms ease;
+.dtb-schematics-page .dtb-parts-brand-grid .dtb-selector-card--brand {
+  min-height: 0;
+  aspect-ratio: 1.45 / 1;
+  padding: clamp(0.875rem, 1.4vw, 1.25rem);
+  border: 1px solid rgba(34, 85, 238, 0.2);
+  border-radius: clamp(14px, 1.6vw, 19px);
+  box-shadow: 0 6px 20px rgba(7, 20, 42, 0.12), inset 0 0 0 1px rgba(255, 255, 255, 0.1);
 }
 
-.dtb-parts-brand-card:hover {
-  border-color: #a9bff7;
-  box-shadow: 0 5px 16px rgba(16, 32, 71, 0.08);
+.dtb-schematics-page .dtb-parts-brand-grid .dtb-selector-card__brand-logo {
+  height: clamp(3.5rem, 5vw, 5rem);
+  max-height: 68%;
 }
 
-.dtb-parts-brand-card:focus-visible {
-  outline: 3px solid rgba(34, 85, 238, 0.42);
-  outline-offset: 2px;
+@media (min-width: 768px) {
+  .dtb-schematics-page .dtb-parts-brand-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-.dtb-parts-brand-card__logo {
-  display: block;
-  width: 100%;
-  height: 3.25rem;
-  object-fit: contain;
+@media (min-width: 1100px) {
+  .dtb-schematics-page .dtb-parts-brand-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 
-.dtb-parts-brand-card__fallback {
-  display: grid;
-  width: 3.25rem;
-  height: 3.25rem;
-  place-items: center;
-  border-radius: 0.6rem;
-  color: #1741c8;
-  background: #edf3ff;
-  font-size: 1.2rem;
-  font-weight: 800;
+@media (min-width: 1440px) {
+  .dtb-schematics-page .dtb-parts-brand-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 }
 
-.dtb-parts-brand-card__name {
-  font-size: 0.95rem;
-  font-weight: 750;
-  line-height: 1.3;
+@media (hover: hover) and (pointer: fine) {
+  .dtb-schematics-page .dtb-parts-brand-grid .dtb-selector-card--brand:hover {
+    border-color: #78aaff;
+    box-shadow: 0 14px 30px rgba(7, 20, 42, 0.22), 0 0 0 2px rgba(34, 85, 238, 0.16);
+    transform: translateY(-3px);
+  }
 }
 
-.dtb-parts-brand-card__arrow {
-  color: #2255ee;
-  font-size: 1.2rem;
+.dtb-schematics-page .dtb-parts-brand-grid .dtb-selector-card--brand:focus-visible {
+  outline-color: var(--dtb-primary, #2255ee);
+  outline-offset: 3px;
 }
 
-@media (max-width: 620px) {
-  .dtb-parts-brand-grid { grid-template-columns: minmax(0, 1fr); }
-  .dtb-parts-brand-card { min-height: 6.5rem; }
+@media (max-width: 767px) {
+  .dtb-schematics-page .dtb-parts-brand-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dtb-schematics-page .dtb-parts-brand-grid .dtb-selector-card--brand {
+    aspect-ratio: 1.15 / 1;
+    border-radius: 14px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .dtb-parts-brand-card { transition: none; }
+  .dtb-schematics-page .dtb-parts-brand-grid .dtb-selector-card--brand,
+  .dtb-schematics-page .dtb-parts-brand-grid .dtb-selector-card--brand:hover {
+    animation: none;
+    transition: none;
+    transform: none;
+  }
 }
 
 .dtb-schematics-page__content {

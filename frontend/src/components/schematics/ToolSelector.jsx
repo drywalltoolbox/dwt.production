@@ -26,10 +26,17 @@ export default function ToolSelector({ brandId, brandName, brandLogo, categoryNa
       brandLogo={brandLogo}
       categories={tools.flatMap((tool) => {
         if (tool.id === 'tapetech-07tt') {
-          return [
-            { ...tool, key: `${tool.id}-body`, slug: `${tool.id}-body`, name: 'TapeTech Taper Body Parts', schematicPath: buildToolPartsPath(tool.id, brandId, 1), count: 1 },
-            { ...tool, key: `${tool.id}-header`, slug: `${tool.id}-header`, name: 'TapeTech Taper Head Parts', schematicPath: buildToolPartsPath(tool.id, brandId, 2), count: 1 },
-          ];
+          // The body and head are sheets in one 07TT schematic. Keep both
+          // direct URLs available, but expose one tool card here; sheet
+          // navigation belongs inside the interactive viewer.
+          return [{
+            ...tool,
+            key: tool.id,
+            slug: tool.id,
+            name: 'TapeTech Automatic Taper (07TT)',
+            schematicPath: buildToolPartsPath(tool.id, brandId, 1),
+            count: tool.page_count || 0,
+          }];
         }
         return [{
           ...tool,
