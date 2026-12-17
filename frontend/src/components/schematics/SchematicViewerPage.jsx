@@ -81,7 +81,6 @@ function LinkedPartsCatalog({ schematic, activePage, pageTitle }) {
       ...part.product,
       ...productRoute,
       image: part.product.image || (typeof firstImage === 'string' ? firstImage : firstImage?.src || firstImage?.url || ''),
-      partRef: part.part_ref || part.mpn || part.sku || '',
     });
   });
   const title = getLinkedPartsTitle(schematic, pageTitle);
@@ -101,7 +100,6 @@ function LinkedPartsCatalog({ schematic, activePage, pageTitle }) {
         <div className="dtb-schematic-linked-catalog__grid dtb-product-grid">
           {products.map((product) => (
             <div className="dtb-schematic-linked-catalog__product" key={product.id || product.slug}>
-              {product.partRef && <span className="dtb-schematic-linked-catalog__callout">Callout {product.partRef}</span>}
               <ProductShoppingCard
                 product={product}
                 variant="grid"
