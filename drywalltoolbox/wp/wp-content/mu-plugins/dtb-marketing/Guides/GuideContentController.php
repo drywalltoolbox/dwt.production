@@ -397,7 +397,7 @@ final class DTB_GuideContentController {
 		$content .= '</main>';
 		return [
 			'title'       => 'Blog & How-to Guides | Drywall Toolbox',
-			'description' => 'Read practical how-to articles and informational guides for professional drywall tools.',
+			'description' => 'Read practical guides for setting up, maintaining and repairing professional drywall tools. Find equipment advice, schematic help and step-by-step tool care.',
 			'canonical'   => home_url( '/help/guides' ),
 			'content'     => $content,
 			'method'      => strtoupper( (string) ( $_SERVER['REQUEST_METHOD'] ?? 'GET' ) ),
