@@ -35,7 +35,7 @@ export default function HelpSearch() {
   const blogPosts = remoteReady ? remote.posts.filter((post) => !local.some((item) => item.to === '/resource-center/' + post.slug + '/'))
     .map((post) => ({ title: post.title, description: post.excerpt, to: '/resource-center/' + post.slug + '/' })) : [];
   const groups = [
-    ['Resources', destinations.map((item) => ({ title: item.title, description: item.description, to: item.to }))],
+    ['Help and support', destinations.map((item) => ({ title: item.title, description: item.description, to: item.to }))],
     ['Blog', [...local, ...blogPosts]],
     ['Questions', faqs],
   ];

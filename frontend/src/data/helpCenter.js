@@ -1,12 +1,12 @@
 export const RESOURCE_CENTER = Object.freeze({
   navLabel: 'Resource Center',
   breadcrumbLabel: 'Resource Center',
-  cardDescription: 'Articles, tips & professional techniques',
+  cardDescription: 'Tool schematics, calculators, catalogues & articles',
   heroEyebrow: 'Resource Center',
   heroTitle: 'Drywall',
   heroAccent: 'Resource Center',
-  heroSubtitle: 'Custom-built articles, practical techniques, and expert insights for your tools and projects.',
+  heroSubtitle: 'Tool schematics, project calculators, product catalogues, practical articles, and expert insights for your work.',
   sectionEyebrow: 'Explore & Learn',
   sectionTitle: 'Latest articles & insights',
-  seoTitle: 'Drywall Resource Center – Articles, Tips & Techniques | Drywall Toolbox',
+  seoTitle: 'Drywall Resource Center – Schematics, Calculators & Guides | Drywall Toolbox',
 });

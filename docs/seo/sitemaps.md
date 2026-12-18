@@ -23,15 +23,22 @@ but remains noindex and does not publish or advertise a staging sitemap.
 ├── /help                           Help Center (support and self-service)
 │   ├── ?view=faqs                 FAQ interaction state; noindex, not sitemap
 │   └── ?view=search               Search state; noindex, not sitemap
-└── /resource-center/              Resource Center (editorial library)
+└── /resource-center/              Resource Center (learning and tool library)
     └── /{blog-slug}/              Published managed DTB Blog article
+
+Resource Center links to these existing peer routes (they do not become nested
+URLs under /resource-center/):
+  /parts                            Tool schematics and replacement parts
+  /calculators                      Project calculators
+  /catalogues/                      Manufacturer product catalogues
 ```
 
-Help Center and Resource Center are peer destinations. Help Center can link to
-the editorial library, but article breadcrumbs and canonical URLs begin at the
-Resource Center root. The URL tree above describes public navigation; the XML
-sitemap remains a flat set of canonical URLs partitioned into bounded child
-sitemaps.
+Help Center and Resource Center are peer destinations with distinct purposes.
+Help Center is for FAQs, order and service assistance, and contacting support.
+Resource Center is the broader learning and tool library; blog articles are one
+part of it. Article breadcrumbs and canonical URLs begin at the Resource Center
+root. The URL tree above describes public navigation; the XML sitemap remains a
+flat set of canonical URLs partitioned into bounded child sitemaps.
 
 The index emits only child sitemaps that currently contain eligible URLs:
 
@@ -110,8 +117,10 @@ Product and variation sitemap cache invalidation is tied to product and variatio
 ## Help Center and Resource Center eligibility
 
 `/help` and `/resource-center/` are distinct static sitemap entries. `/help`
-owns support discovery, FAQs, and service links; `/resource-center/` owns the
-editorial library. Published, managed DTB Blog posts are emitted at
+owns FAQs, order and service assistance, and contact links; `/resource-center/`
+is the broader learning and tool library, linking to the existing schematics,
+calculator, and catalogue routes as well as its editorial library. These links
+do not create nested URL paths. Published, managed DTB Blog posts are emitted at
 `/resource-center/{slug}/` only when they are not password-protected or marked
 noindex. Drafts, unmanaged WordPress posts, and excluded posts are omitted.
 Legacy `/help/guides/` links are compatibility redirects into the Resource

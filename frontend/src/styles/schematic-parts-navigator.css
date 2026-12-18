@@ -290,8 +290,8 @@
 @media (max-width: 900px) {
   .dtb-schematic-workspace { display: flex; }
   .dtb-schematics-page__content--viewer .dtb-schematic-diagram-wrap { flex: 1 1 auto; }
-  .dtb-schematic-parts-trigger { display: inline-flex; position: absolute; z-index: 25; bottom: max(18px, env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); align-items: center; justify-content: center; gap: 11px; min-height: 48px; max-width: calc(100% - 32px); padding: 8px 16px; border: 1px solid color-mix(in srgb, var(--dtb-primary, #2255ee) 78%, white); border-radius: 999px; background: var(--dtb-primary-strong, #174ce1); color: var(--dtb-on-primary, #fff); box-shadow: 0 8px 25px color-mix(in srgb, var(--dtb-primary, #2255ee) 30%, transparent); font-size: 14px; font-weight: 750; white-space: nowrap; cursor: pointer; }
-  .dtb-schematic-parts-trigger span { min-width: 24px; padding: 3px 5px; border-radius: 999px; background: #fff; color: #173878; font-size: 11px; }
+  .dtb-schematic-parts-trigger { display: inline-flex; position: absolute; z-index: 25; inset-block-end: max(12px, env(safe-area-inset-bottom)); inset-inline-end: max(12px, env(safe-area-inset-right)); inset-inline-start: auto; transform: none; align-items: center; justify-content: center; gap: 7px; min-height: 40px; max-width: calc(100% - 24px); padding: 6px 11px; border: 1px solid color-mix(in srgb, var(--dtb-primary, #2255ee) 78%, white); border-radius: 999px; background: var(--dtb-primary-strong, #174ce1); color: var(--dtb-on-primary, #fff); box-shadow: 0 6px 18px color-mix(in srgb, var(--dtb-primary, #2255ee) 26%, transparent); font-size: 12px; font-weight: 750; line-height: 1; white-space: nowrap; cursor: pointer; }
+  .dtb-schematic-parts-trigger span { min-width: 20px; padding: 3px 5px; border-radius: 999px; background: #fff; color: #173878; font-size: 10px; line-height: 1; }
   .dtb-parts-nav__backdrop { position: fixed; inset: 0; z-index: 1000; width: 100%; border: 0; background: rgba(10,24,45,.54); backdrop-filter: blur(3px); }
   .dtb-parts-nav { position: fixed; z-index: 1001; inset: auto 0 0; height: min(80dvh, 740px); padding-bottom: env(safe-area-inset-bottom); border: 0; border-radius: 22px 22px 0 0; box-shadow: 0 -16px 60px rgba(0,0,0,.22); visibility: hidden; transform: translateY(105%); transition: transform .28s cubic-bezier(.2,.8,.2,1), visibility .28s; }
   .dtb-parts-nav--open { visibility: visible; transform: translateY(0); }
@@ -1078,9 +1078,6 @@
   .dtb-schematics-page__content--viewer .dtb-schematic-workspace .dtb-schematic-zoom-controls {
     bottom: max(12px, env(safe-area-inset-bottom));
   }
-  .dtb-schematics-page__content--viewer .dtb-schematic-workspace .dtb-schematic-parts-trigger {
-    bottom: calc(max(18px, env(safe-area-inset-bottom)) + 58px);
-  }
 }
 
 /* Mobile-first brand/category heading. Keep the unboxed back control inline
@@ -1276,7 +1273,63 @@
     display: flex;
   }
   .dtb-schematics-page__content--viewer .dtb-schematic-workspace .dtb-schematic-parts-trigger {
-    bottom: max(12px, env(safe-area-inset-bottom));
+    inset-block-end: max(12px, env(safe-area-inset-bottom));
+    inset-inline: auto max(12px, env(safe-area-inset-right));
+    transform: none;
+  }
+  .dtb-parts-nav__search.dtb-desktop-search-pill {
+    position: relative;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    width: auto;
+    height: 48px;
+    min-height: 48px;
+    margin: 0 16px 10px;
+    padding: 0;
+    overflow: hidden;
+  }
+  .dtb-parts-nav__search .dtb-desktop-search-icon-wrap {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 12px;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    height: 18px;
+    line-height: 0;
+  }
+  .dtb-parts-nav__search .dtb-desktop-search-icon { display: block; width: 18px; height: 18px; }
+  .dtb-parts-nav__search .dtb-desktop-search-input {
+    display: block;
+    flex: 1 1 auto;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    margin: 0;
+    padding: 0 12px 0 40px !important;
+    appearance: none;
+    -webkit-appearance: none;
+    border: 0;
+    border-radius: inherit;
+    background: transparent;
+    color: #152238;
+    font: 500 16px/1.2 var(--dtb-font-ui, system-ui, sans-serif);
+    letter-spacing: normal;
+    text-align: start;
+    box-shadow: none;
+  }
+  .dtb-parts-nav__search .dtb-desktop-search-input::placeholder {
+    color: #75849a;
+    opacity: 1;
+    line-height: 1.2;
+  }
+  .dtb-parts-nav__search .dtb-desktop-search-input:focus {
+    border: 0;
+    border-radius: inherit;
+    background: transparent;
+    box-shadow: none;
   }
 }
 @media (prefers-reduced-motion: reduce) {

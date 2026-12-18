@@ -128,35 +128,35 @@
     },
     "/help": {
       "title": "Drywall Tool Help & Support",
-      "description": "Get help choosing drywall tool sets, identifying parts with schematics, managing orders and shipping, and understanding returns, repairs and tool care.",
+      "description": "Get help with drywall tool orders, shipping, returns, repairs, warranties, and product questions.",
       "heading": "How can we help?",
-      "intro": "Find answers about repair services, shipping, warranties, account management, product support, and replacement parts. Search a question or choose a topic to find your next step.",
+      "intro": "Find answers about orders, shipping, returns, warranties, and repairs, or contact our support team for assistance.",
       "sections": [
-        { "heading": "Choose tools and kits", "text": "Compare the listed contents and product details for each setup. Ask the support team when an item, size, or compatibility detail is unclear." },
-        { "heading": "Identify parts with schematics", "text": "Use the tool brand and model to find a schematic, then confirm the part reference and product details before ordering. Similar names or appearance alone do not establish fit." },
-        { "heading": "Orders, returns, and repairs", "text": "Use the matching order, return, or repair workflow for status and next steps. Contact the support team with your order, return, or repair details when you need help." }
+        { "heading": "Frequently asked questions", "text": "Find answers about product selection, orders, shipping, returns, warranties, and account support." },
+        { "heading": "Orders and service", "text": "Use the matching order, return, or repair workflow for next steps. Contact the support team with your order or service details when you need help." }
       ],
       "links": [
-        { "label": "Browse products", "href": "/products" },
-        { "label": "Find parts with schematics", "href": "/parts" },
+        { "label": "Browse FAQs", "href": "/help?view=faqs" },
         { "label": "Start a return", "href": "/returns" },
         { "label": "Start a repair request", "href": "/repairs/start" },
         { "label": "Contact support", "href": "/contact" }
       ]
     },
     "/resource-center": {
-      "title": "Drywall Resource Center – Guides, Tips & Techniques | Drywall Toolbox",
-      "description": "Practical guides, professional techniques, and expert insights for your tools and projects.",
+      "title": "Drywall Resource Center – Schematics, Calculators & Guides | Drywall Toolbox",
+      "description": "Explore tool schematics, project calculators, manufacturer catalogues, practical articles, and expert insights.",
       "heading": "Drywall Resource Center",
-      "intro": "Practical guides, professional techniques, and expert insights for your tools and projects.",
+      "intro": "Explore tool schematics, project calculators, manufacturer catalogues, practical articles, and expert insights for your work.",
       "sections": [
-        { "heading": "Explore professional guides", "text": "Browse practical guidance, tool care, troubleshooting, trade techniques, and product education published by Drywall Toolbox." },
-        { "heading": "Find parts and service", "text": "Use the tool brand and model to open a schematic, review replacement part details, or compare repair service options." }
+        { "heading": "Browse tools and product information", "text": "Open interactive tool schematics, estimate project materials, or browse manufacturer product catalogues." },
+        { "heading": "Read practical articles", "text": "Explore tool care, troubleshooting, trade techniques, and product education published by Drywall Toolbox." }
       ],
       "links": [
+        { "label": "Browse tool schematics", "href": "/parts" },
+        { "label": "Use project calculators", "href": "/calculators" },
+        { "label": "Browse product catalogues", "href": "/catalogues/" },
         { "label": "Shop automatic tapers", "href": "/category/automatic-tapers" },
         { "label": "Browse replacement parts", "href": "/category/replacement-parts" },
-        { "label": "View automatic taper schematics", "href": "/parts?schematic_category=automatic-tapers" },
         { "label": "Review repair services", "href": "/repairs" },
         { "label": "Visit the Help Center", "href": "/help" }
       ]

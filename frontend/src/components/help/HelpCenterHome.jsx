@@ -1,22 +1,18 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
-  BookOpen, Boxes, Calculator, ChevronRight, CircleHelp, Headphones, Search,
+  ChevronRight, CircleHelp, Headphones, Search, Wrench,
 } from 'lucide-react';
 import SEOHead from '../shared/SEOHead.jsx';
 import heroSmall from '../../assets/media/help/help-center-hero-960.webp';
 import heroMedium from '../../assets/media/help/help-center-hero-1600.webp';
 import heroLarge from '../../assets/media/help/help-center-hero-2172.webp';
 import helpCenterPattern from '../../assets/media/help/help-center-pattern.jpg';
-import { RESOURCE_CENTER } from '../../data/helpCenter.js';
 
 export const HELP_DESTINATIONS = [
-  { title: 'FAQs', description: 'Common questions & answers', to: '/help?view=faqs', Icon: CircleHelp, keywords: 'questions answers shipping returns warranty orders account' },
-  { title: RESOURCE_CENTER.navLabel, description: RESOURCE_CENTER.cardDescription, to: '/resource-center/', Icon: BookOpen, keywords: 'guides tips professional techniques articles maintenance tool care instructions' },
-  { title: 'Tool Schematics', description: 'Interactive parts diagrams', to: '/parts', Icon: Boxes, keywords: 'replacement parts diagrams models' },
-  { title: 'Product Catalogues', description: 'Manufacturer resources & flipbooks', to: '/catalogues/', Icon: BookOpen, keywords: 'brands manufacturer products columbia tapetech' },
-  { title: 'Project Calculators', description: 'Material & coverage calculators', to: '/calculators', Icon: Calculator, keywords: 'estimate drywall sheets tape mud screws coverage' },
-  { title: 'Contact Support', description: 'Get expert assistance', to: '/contact', Icon: Headphones, keywords: 'phone email support repairs order help' },
+  { title: 'FAQs', description: 'Answers about orders, products, shipping & returns', to: '/help?view=faqs', Icon: CircleHelp, keywords: 'questions answers shipping returns warranty orders account' },
+  { title: 'Contact Support', description: 'Get help from our customer support team', to: '/contact', Icon: Headphones, keywords: 'phone email support order help' },
+  { title: 'Repair Services', description: 'Get your drywall tools repaired', to: '/repairs', Icon: Wrench, keywords: 'tool repair service diagnostics' },
 ];
 
 export function HelpHero({ title, accent, subtitle, compact = false, initialQuery = '', onSearch, searchLabel = 'Search the Help Center', patterned = false, showSearch = true, eyebrow = 'Help Center' }) {
@@ -64,11 +60,11 @@ export function HelpHero({ title, accent, subtitle, compact = false, initialQuer
 export default function HelpCenterHome() {
   return (
     <div className="help-page help-home">
-      <SEOHead title="Help Center" description="Find drywall tool guides, schematics, catalogues, calculators and expert support." canonical="/help" />
-      <HelpHero title="How can we" accent="help?" subtitle="Resources, guides, schematics, and support for your tools and projects." patterned />
+      <SEOHead title="Help Center" description="Find answers about your orders, products, shipping, returns, and tool repairs." canonical="/help" />
+      <HelpHero title="How can we" accent="help?" subtitle="Answers, order assistance, and repair support for your tools and projects." patterned showSearch={false} />
       <div className="help-home__body">
         <div className="help-home__container">
-          <nav className="help-destinations" aria-label="Help Center resources">
+          <nav className="help-destinations" aria-label="Help and support">
             {HELP_DESTINATIONS.map(({ title, description, to, Icon }) => (
               <Link key={to} className="help-destination" to={to}>
                 <span className="help-destination__icon"><Icon size={30} strokeWidth={1.8} aria-hidden="true" /></span>
