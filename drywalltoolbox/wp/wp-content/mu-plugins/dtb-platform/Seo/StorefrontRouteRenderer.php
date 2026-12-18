@@ -90,7 +90,9 @@ final class DTB_StorefrontRouteRenderer {
 
 		$meta        = self::product_meta( $product['meta_data'] ?? [] );
 		$seo_title   = trim( (string) ( $meta['_dtb_seo_title'] ?? '' ) );
-		$seo_desc    = trim( (string) ( $meta['_dtb_seo_description'] ?? '' ) );
+		$seo_desc    = $selected_variation instanceof WC_Product_Variation
+			? trim( (string) $selected_variation->get_meta( '_dtb_seo_description', true ) )
+			: trim( (string) ( $meta['_dtb_seo_description'] ?? '' ) );
 		$description = '' !== $seo_desc ? $seo_desc : self::plain_text( $product['short_description'] ?? $product['description'] ?? '' );
 		if ( '' === $description ) {
 			$description = 'View product details and catalog information from Drywall Toolbox.';
@@ -1169,7 +1171,7 @@ final class DTB_StorefrontRouteRenderer {
 		$brand_path = '/parts/' . self::parts_brand_slug( $brand_id );
 		$canonical = home_url( $brand_path );
 		$title = '' !== $category_slug ? $brand_name . ' ' . reset( $groups )['name'] . ' Parts Diagrams | Drywall Toolbox' : $brand_name . ' Replacement Parts & Schematics | Drywall Toolbox';
-		$description = 'Choose a ' . $brand_name . ' tool group, open its schematic, and find the replacement parts linked to the diagram.';
+		$description = 'Find ' . $brand_name . ' replacement parts by tool group. Open a schematic to identify callouts and verify the model before ordering.';
 		$content = '<main class="dtb-home-static-fallback dtb-route-static-content dtb-parts-brand-hub"><nav aria-label="Breadcrumb"><ol><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/parts' ) ) . '">Replacement Parts</a></li><li aria-current="page">' . esc_html( $brand_name ) . '</li></ol></nav><h1>' . esc_html( $brand_name . ( '' !== $category_slug ? ' ' . reset( $groups )['name'] : ' Parts' ) ) . '</h1><p>' . esc_html( $description ) . '</p>';
 		if ( '' === $category_slug && count( $groups ) > 1 ) {
 			$content .= '<nav aria-label="' . esc_attr( $brand_name ) . ' tool groups"><ul>';
@@ -1519,10 +1521,10 @@ final class DTB_StorefrontRouteRenderer {
 	private static function brand_category_description( string $brand_name, array $category_labels ): string {
 		$category_labels = array_slice( array_values( array_unique( array_filter( array_map( 'sanitize_text_field', $category_labels ) ) ) ), 0, 2 );
 		if ( empty( $category_labels ) ) {
-			return 'Browse ' . $brand_name . ' by category and find replacement parts by tool model.';
+			return 'Shop ' . $brand_name . ' drywall tools by category. Compare models and details, then find tool-model replacement parts at Drywall Toolbox online.';
 		}
 
-		return 'Browse ' . $brand_name . ' by category: ' . implode( ', ', $category_labels ) . '. Find replacement parts by tool model.';
+		return 'Shop ' . $brand_name . ' ' . implode( ' and ', $category_labels ) . '. Compare models and details, then find tool-model replacement parts at Drywall Toolbox online.';
 	}
 
 	/** Build CollectionPage, visible-item ListItem, and breadcrumb data from the rendered taxonomy page. */

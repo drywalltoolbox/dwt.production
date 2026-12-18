@@ -276,10 +276,15 @@ export default function ProductDetailPage() {
   if (Array.isArray(product.meta_data)) {
     product.meta_data.forEach(({ key: k, value: v }) => { metaMap[k] = v; });
   }
+  const variationMetaMap = {};
+  if (Array.isArray(selectedVariation?.meta_data)) {
+    selectedVariation.meta_data.forEach(({ key: k, value: v }) => { variationMetaMap[k] = v; });
+  }
   const seoTitle   = selectedVariation
     ? effectiveProductName
     : (metaMap['_dtb_seo_title'] || product.name || '');
-  const seoDesc    = metaMap['_dtb_seo_description'] || stripHtml(
+  const seoDesc    = (selectedVariation ? variationMetaMap['_dtb_seo_description'] : '')
+    || metaMap['_dtb_seo_description'] || stripHtml(
     selectedVariation?.short_description || selectedVariation?.description_full || product.short_description || product.description || ''
   );
   const seoCanon   = metaMap['_dtb_seo_canonical']

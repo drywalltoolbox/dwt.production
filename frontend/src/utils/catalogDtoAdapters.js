@@ -366,7 +366,7 @@ export function toLegacyVariationDTO(variationDto = {}, parentDto = null) {
     }
   );
 
-  const legacyMeta = toLegacyMetaData(variationDto?.metaData);
+  const legacyMeta = toLegacyMetaData(variationDto?.metaData ?? variationDto?.meta_data);
   const mergedMeta = synthesizeSpecMetaData(
     {
       sku: variationDto?.sku || parentDto?.sku || '',
