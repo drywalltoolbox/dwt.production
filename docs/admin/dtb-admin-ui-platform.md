@@ -92,10 +92,11 @@ Asset IDs must be stable and unique. Asset files must be canonical repository fi
 
 ## Operator workspace navigation
 
-The Tool Library exposes three primary workspaces:
+The Tool Library exposes four primary workspaces:
 
 - Catalog Operations;
 - Schematics;
+- DTB Blog;
 - Visual Designer.
 
 Catalog Operations is a capability-filtered composition surface for catalog health, CSV transfer, product relationships, parts and compatibility, inventory projections, media, pricing, and SEO. Each tool keeps its existing owning module, page slug, assets, REST/AJAX routes, nonces, and mutation boundary. Those bounded pages are registered with `menu_visible => false` and are reached through the shared Catalog Operations navigation.
@@ -105,6 +106,8 @@ Schematics owns its records, synchronization, readiness, and the single canonica
 Platform health, API diagnostics, cache operations, allowlisted configuration reference, and restricted recovery are surfaced through System Manager. Record cleanup requires `dtb_manage_system`; ordinary WooCommerce management is insufficient. Git-backed release controls are not exposed on the SiteGround production System Manager surface.
 
 Visual Designer remains an independently owned, visible Tool Library workspace. Catalog and platform consolidation must not change its registration, assets, REST routes, drafts, revisions, preview, publication, or rollback behavior.
+
+DTB Blog is the editorial workspace for custom-designed blog content. It uses the existing WordPress posts store and keeps its post-level edit, publish, and delete capability checks; placing its admin page under the Tool Library does not grant catalog or platform permissions.
 
 ## Shared component contract
 

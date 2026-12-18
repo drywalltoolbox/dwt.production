@@ -23,11 +23,27 @@ final class DTB_BlogAdmin {
 	}
 
 	public static function register_menu(): void {
-		add_menu_page( 'DTB Blog', 'DTB Blog', 'edit_posts', self::PAGE, [ self::class, 'render' ], 'dashicons-edit-page', 25 );
+		if ( ! function_exists( 'dtb_register_admin_page' ) ) {
+			return;
+		}
+
+		dtb_register_admin_page( [
+			'library'      => 'tools',
+			'slug'         => self::PAGE,
+			'title'        => __( 'DTB Blog', 'drywall-toolbox' ),
+			'menu_title'   => __( 'DTB Blog', 'drywall-toolbox' ),
+			'capability'   => 'edit_posts',
+			'callback'     => [ self::class, 'render' ],
+			'position'     => 20,
+			'template'     => 'tool',
+			'section'      => 'Editorial',
+			'menu_visible' => true,
+		] );
 	}
 
 	public static function enqueue_assets( string $hook ): void {
-		if ( 'toplevel_page_' . self::PAGE !== $hook ) { return; }
+		$page = isset( $_GET['page'] ) ? sanitize_key( wp_unslash( $_GET['page'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+		if ( self::PAGE !== $page ) { return; }
 		wp_enqueue_media();
 		wp_enqueue_script( 'jquery' );
 		wp_register_style( 'dtb-blog-admin', false, [], '1.0.0' );

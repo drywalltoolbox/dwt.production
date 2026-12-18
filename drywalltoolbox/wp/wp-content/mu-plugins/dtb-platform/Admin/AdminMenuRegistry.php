@@ -82,8 +82,11 @@ function dtb_register_operations_library_menu(): void {
  */
 function dtb_register_tool_library_menu(): void {
 	$pages = dtb_get_sorted_pages( 'tools' );
-
-	$first = reset( $pages );
+	$accessible_pages = array_filter(
+		$pages,
+		static fn( $page ) => current_user_can( $page['capability'] )
+	);
+	$first = reset( $accessible_pages );
 	if ( ! $first ) {
 		return;
 	}
@@ -100,11 +103,7 @@ function dtb_register_tool_library_menu(): void {
 		26
 	);
 
-	foreach ( $pages as $page ) {
-		if ( ! current_user_can( $page['capability'] ) ) {
-			continue;
-		}
-
+	foreach ( $accessible_pages as $page ) {
 		$submenu_parent = empty( $page['menu_visible'] ) ? null : $parent;
 
 		add_submenu_page(
