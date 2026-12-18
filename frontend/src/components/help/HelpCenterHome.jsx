@@ -26,7 +26,7 @@ const FEATURED_IMAGES = {
   'identify-replacement-part': partsImage,
 };
 
-export function HelpHero({ title, accent, subtitle, compact = false, initialQuery = '', onSearch, searchLabel = 'Search the Help Center', patterned = false }) {
+export function HelpHero({ title, accent, subtitle, compact = false, initialQuery = '', onSearch, searchLabel = 'Search the Help Center', patterned = false, showSearch = true }) {
   const [query, setQuery] = useState(initialQuery);
   const navigate = useNavigate();
   function submit(event) {
@@ -54,13 +54,15 @@ export function HelpHero({ title, accent, subtitle, compact = false, initialQuer
         <div className="help-banner__eyebrow"><BookOpen size={22} aria-hidden="true" /> Help Center</div>
         <h1>{title} {accent && <span>{accent}</span>}</h1>
         <p>{subtitle}</p>
-        <form className="help-banner__search" role="search" onSubmit={submit}>
-          <Search size={22} aria-hidden="true" />
-          <label className="help-sr-only" htmlFor="help-center-search">{searchLabel}</label>
-          <input id="help-center-search" type="search" value={query} onChange={(event) => setQuery(event.target.value)}
-            placeholder={searchLabel + '...'} maxLength={120} required={!onSearch} />
-          <button type="submit">Search</button>
-        </form>
+        {showSearch && (
+          <form className="help-banner__search" role="search" onSubmit={submit}>
+            <Search size={22} aria-hidden="true" />
+            <label className="help-sr-only" htmlFor="help-center-search">{searchLabel}</label>
+            <input id="help-center-search" type="search" value={query} onChange={(event) => setQuery(event.target.value)}
+              placeholder={searchLabel + '...'} maxLength={120} required={!onSearch} />
+            <button type="submit">Search</button>
+          </form>
+        )}
       </div>
     </section>
   );

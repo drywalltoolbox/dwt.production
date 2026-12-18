@@ -80,22 +80,12 @@ export default function HelpResourceLibrary() {
   }));
   const resources = [...editorialGuides, ...HELP_RESOURCES].filter((resource) =>
     !submittedQuery || `${resource.title} ${resource.description} ${resource.type} ${resource.category}`.toLowerCase().includes(submittedQuery));
-  const submitSearch = (query) => {
-    const next = new URLSearchParams(searchParams);
-    next.delete('category');
-    const nextQuery = query.trim();
-    setGuidePageState({ query: nextQuery.toLowerCase(), page: 1 });
-    if (nextQuery) next.set('q', nextQuery);
-    else next.delete('q');
-    setSearchParams(next, { replace: true });
-  };
-
   return (
     <div className="help-page help-resource-page">
       <SEOHead title="Blog & How-to Guides" description="Read practical guides for setting up, maintaining and repairing professional drywall tools. Find equipment advice, schematic help and step-by-step tool care." canonical="/help/guides" />
       <div className="help-home__container"><HelpBreadcrumb current="Guides & How-Tos" /></div>
       <HelpHero key={submittedQuery} title="Guides & How-Tos" subtitle="Practical guidance for tool setup, care, and everyday drywall work."
-        initialQuery={searchParams.get('q') || ''} onSearch={submitSearch} searchLabel="Search guides" patterned />
+        patterned showSearch={false} />
 
       <main className="help-resource-shell help-resource-content">
         <div className="help-section-heading help-resource-results-heading">

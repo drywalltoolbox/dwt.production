@@ -496,6 +496,7 @@
   .help-banner__stripe { width: 3.5rem; height: 4rem; }
   .help-banner--patterned { min-height: clamp(17rem, 66vw, 20rem); }
   .help-banner--patterned .help-banner__content { width: calc(100% - 2rem); }
+  .help-banner--patterned:not(.help-banner--compact) h1 { font-size: clamp(1.85rem, 8.5vw, 3rem); }
   .help-banner__corner { width: 11rem; height: 3rem; }
   .help-banner__corner--top-left { top: 1.5rem; left: -4.2rem; }
   .help-banner__corner--bottom-right { right: -4.2rem; bottom: 1.5rem; }
