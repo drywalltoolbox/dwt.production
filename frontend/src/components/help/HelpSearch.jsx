@@ -45,7 +45,7 @@ export default function HelpSearch() {
       <SEOHead title="Help Center Search" description="Search Drywall Toolbox help resources." canonical="/help" noindex />
       <div className="help-home__container">
         <HelpBreadcrumb current="Search" />
-        <HelpHero key={query} title="Search the Help Center" subtitle="Find resources and answers for your tools and projects." compact initialQuery={query} />
+        <HelpHero key={query} title="Search the Help Center" subtitle="Find resources and answers for your tools and projects." compact patterned initialQuery={query} />
         <section className="help-search-results" aria-live="polite">
           <h2>{query ? 'Results for “' + query + '”' : 'Search resources'}</h2>
           {query && <p>{count} {count === 1 ? 'result' : 'results'} found</p>}

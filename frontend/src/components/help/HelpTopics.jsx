@@ -23,7 +23,7 @@ export default function HelpTopics() {
       <SEOHead title="Frequently Asked Questions" description="Find answers about drywall tools, parts, orders, shipping, returns and repairs." canonical="/help" noindex />
       <div className="help-home__container">
         <HelpBreadcrumb current="FAQs" />
-        <HelpHero title="Frequently Asked Questions" subtitle="Find answers by topic, or search the Help Center." compact />
+        <HelpHero title="Frequently Asked Questions" subtitle="Find answers by topic, or search the Help Center." compact patterned />
         <div className="help-topic-layout">
           <nav className="help-topic-nav" aria-label="FAQ topics">
             <h2>Topics</h2>

@@ -95,7 +95,7 @@ export default function HelpResourceLibrary() {
       <SEOHead title="Blog & How-to Guides" description="Read practical guides for setting up, maintaining and repairing professional drywall tools. Find equipment advice, schematic help and step-by-step tool care." canonical="/help/guides" />
       <div className="help-home__container"><HelpBreadcrumb current="Guides & How-Tos" /></div>
       <HelpHero key={submittedQuery} title="Guides & How-Tos" subtitle="Practical guidance for tool setup, care, and everyday drywall work."
-        compact initialQuery={searchParams.get('q') || ''} onSearch={submitSearch} searchLabel="Search guides" />
+        initialQuery={searchParams.get('q') || ''} onSearch={submitSearch} searchLabel="Search guides" patterned />
 
       <main className="help-resource-shell help-resource-content">
         <div className="help-section-heading help-resource-results-heading">
