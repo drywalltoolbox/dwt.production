@@ -8,6 +8,30 @@
   background: #f4f7fb;
 }
 
+.help-resource-page .help-banner__breadcrumb {
+  position: absolute;
+  z-index: 3;
+  inset-block-start: 12px;
+  inset-inline-start: 50%;
+  width: min(calc(100% - 2rem), 68rem);
+  margin: 0;
+  color: #fff;
+  transform: translateX(-50%);
+  text-shadow: 0 1px 5px #001020a8;
+}
+
+.help-resource-page .help-banner__breadcrumb .dtb-breadcrumb a,
+.help-resource-page .help-banner__breadcrumb .dtb-breadcrumb__current {
+  color: #eaf2ff;
+}
+
+.help-resource-page .help-banner__breadcrumb .dtb-breadcrumb li + li::before {
+  color: #b9c9e2;
+}
+
+.help-resource-page .help-banner__eyebrow { color: var(--dtb-primary, #2255ee); }
+.help-resource-page .help-banner h1 span { color: var(--dtb-primary, #2255ee); }
+
 .help-resource-shell,
 .help-article-shell {
   width: min(1180px, calc(100% - 44px));

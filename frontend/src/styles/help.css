@@ -511,6 +511,7 @@
   .help-feature-card__copy { padding: 0.75rem; }
   .help-topic-layout { grid-template-columns: minmax(0, 1fr); }
   .help-banner--compact { min-height: 12rem; }
+  .help-banner--mobile-hide-eyebrow .help-banner__eyebrow { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

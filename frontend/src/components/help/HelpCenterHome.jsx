@@ -15,7 +15,7 @@ export const HELP_DESTINATIONS = [
   { title: 'Repair Services', description: 'Get your drywall tools repaired', to: '/repairs', Icon: Wrench, keywords: 'tool repair service diagnostics' },
 ];
 
-export function HelpHero({ title, accent, subtitle, compact = false, initialQuery = '', onSearch, searchLabel = 'Search the Help Center', patterned = false, showSearch = true, eyebrow = 'Help Center' }) {
+export function HelpHero({ title, accent, subtitle, compact = false, initialQuery = '', onSearch, searchLabel = 'Search the Help Center', patterned = false, showSearch = true, eyebrow = 'Help Center', mobileHideEyebrow = false, breadcrumb = null }) {
   const [query, setQuery] = useState(initialQuery);
   const navigate = useNavigate();
   function submit(event) {
@@ -25,7 +25,7 @@ export function HelpHero({ title, accent, subtitle, compact = false, initialQuer
     else if (term) navigate('/help?view=search&q=' + encodeURIComponent(term));
   }
   return (
-    <section className={'help-banner' + (compact ? ' help-banner--compact' : '') + (patterned ? ' help-banner--patterned' : '')}>
+    <section className={'help-banner' + (compact ? ' help-banner--compact' : '') + (patterned ? ' help-banner--patterned' : '') + (mobileHideEyebrow ? ' help-banner--mobile-hide-eyebrow' : '')}>
       {patterned ? (
         <img className="help-banner__pattern" src={helpCenterPattern} alt="" fetchPriority="high" />
       ) : (
@@ -39,6 +39,7 @@ export function HelpHero({ title, accent, subtitle, compact = false, initialQuer
           <span className="help-banner__corner help-banner__corner--bottom-right" aria-hidden="true" />
         </>
       ) : <div className="help-banner__stripe" aria-hidden="true" />}
+      {breadcrumb && <div className="help-banner__breadcrumb">{breadcrumb}</div>}
       <div className="help-banner__content">
         <div className="help-banner__eyebrow"><BookOpen size={22} aria-hidden="true" /> {eyebrow}</div>
         <h1>{title} {accent && <span>{accent}</span>}</h1>

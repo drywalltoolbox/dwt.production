@@ -88,9 +88,9 @@ export default function ResourceCenter() {
   return (
     <div className="help-page help-resource-page">
       <SEOHead title={RESOURCE_CENTER.seoTitle} description={RESOURCE_CENTER.heroSubtitle} canonical="/resource-center/" />
-      <div className="help-home__container"><Breadcrumb items={[{ label: 'Home', path: '/' }, { label: RESOURCE_CENTER.breadcrumbLabel }]} className="dtb-breadcrumb-bar--compact" /></div>
       <HelpHero key={submittedQuery} title={RESOURCE_CENTER.heroTitle} accent={RESOURCE_CENTER.heroAccent} subtitle={RESOURCE_CENTER.heroSubtitle}
-        patterned showSearch={false} eyebrow={RESOURCE_CENTER.heroEyebrow} />
+        patterned showSearch={false} eyebrow={RESOURCE_CENTER.heroEyebrow} mobileHideEyebrow
+        breadcrumb={<Breadcrumb items={[{ label: 'Home', path: '/' }, { label: RESOURCE_CENTER.breadcrumbLabel }]} className="dtb-breadcrumb-bar--compact" />} />
 
       <main className="help-resource-shell help-resource-content">
         <section aria-labelledby="resource-types-heading">
