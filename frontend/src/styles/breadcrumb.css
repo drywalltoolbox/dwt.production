@@ -1,6 +1,6 @@
 /* Shared storefront breadcrumb + removable active-filter trail.
-   The full-view PDP is the visual reference: uppercase slash-separated links
-   on wide screens and a compact chevron path on narrow screens.
+   The full-view PDP is the visual reference across widths: uppercase,
+   slash-separated links with a compact single-line path on narrow screens.
    Adapted from CodeFronts "E-Commerce Filter & Attribute Breadcrumb Navigation
    Component" (MIT). The demo wrapper and palette are replaced with DTB tokens;
    the semantic path <ol> and active-filter <ul> remain intact. */
@@ -109,6 +109,10 @@
 
 .dtb-breadcrumb-bar--compact .dtb-breadcrumb__current {
   max-width: 15rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow-wrap: normal;
 }
 
 .dtb-breadcrumb a,
@@ -215,8 +219,8 @@
     flex-wrap: nowrap;
     align-items: center;
     gap: 0;
-    min-height: 2.25rem;
-    margin-bottom: 0.8rem;
+    min-height: 0;
+    margin-bottom: 0.7rem;
     overflow: hidden;
   }
 
@@ -241,17 +245,17 @@
 
   .dtb-breadcrumb li + li::before {
     flex: 0 0 auto;
-    content: "\203A";
-    margin-inline: 0.28rem;
-    color: #54627e;
-    font-size: 0.9rem;
-    font-weight: 650;
+    content: '/';
+    margin-inline: 0.22rem;
+    color: #a39a8e;
+    font-size: 0.68rem;
+    font-weight: 500;
   }
 
   .dtb-breadcrumb a,
   .dtb-breadcrumb__action,
   .dtb-breadcrumb__current {
-    display: block;
+    display: inline-flex;
     min-width: 0;
     max-width: 100%;
     min-height: 0;
@@ -260,11 +264,12 @@
     border: 0;
     border-radius: 0;
     background: transparent;
-    font-size: 0.78rem;
-    font-weight: 500;
-    letter-spacing: 0;
-    line-height: 1.35;
-    text-transform: none;
+    align-items: center;
+    font-size: 0.68rem;
+    font-weight: 580;
+    letter-spacing: 0.1em;
+    line-height: 1.3;
+    text-transform: uppercase;
     text-overflow: ellipsis;
     white-space: nowrap;
   }
@@ -289,10 +294,11 @@
   }
 
   .dtb-breadcrumb__current {
-    display: block;
+    display: inline-flex;
     min-width: 0;
     color: var(--dtb-primary, #2255ee);
-    font-weight: 720;
+    font-weight: 650;
+    overflow-wrap: normal;
     text-overflow: ellipsis;
     white-space: nowrap;
   }
