@@ -1363,7 +1363,17 @@ final class DTB_StorefrontRouteRenderer {
 			// Keep first-response metadata aligned with the brand categories React renders.
 			$title       = 'Shop ' . $term->name . ' by Category | Drywall Toolbox';
 		}
-		$description = self::truncate( $description, 160 );
+		$page_description_suffix = '';
+		$description_limit      = 160;
+		if ( $page > 1 && ! $pagination['noindex'] ) {
+			$page_description_suffix = ' View page ' . $page . ' for more products.';
+			$suffix_length           = function_exists( 'mb_strlen' ) ? mb_strlen( $page_description_suffix ) : strlen( $page_description_suffix );
+			$description_limit       = max( 1, 170 - $suffix_length );
+		}
+		$description = self::truncate( $description, $description_limit );
+		if ( '' !== $page_description_suffix ) {
+			$description = rtrim( $description, " \t\n\r\0\x0B." ) . $page_description_suffix;
+		}
 		$canonical = home_url( $path );
 		$heading   = $parts ? $term->name . ' Replacement Parts' . ( '' !== $parts_category ? ' — ' . ucwords( str_replace( [ '-', '_' ], ' ', $parts_category ) ) : '' ) : ( $is_product_brand_category ? $brand_term->name . ' ' . $term->name : ( $is_product_brand ? 'Shop ' . $term->name . ' by category' : $term->name ) );
 		$browse_url = $is_product_brand_category ? '/products/brands/' . rawurlencode( $brand_term->slug ) : ( $is_product_brand && ! $parts ? $path . '#dtb-brand-products' : ( $parts ? '/parts' : '/products' ) );
