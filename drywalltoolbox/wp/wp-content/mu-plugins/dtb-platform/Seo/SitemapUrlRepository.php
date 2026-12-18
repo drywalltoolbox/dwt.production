@@ -52,31 +52,25 @@ final class DTB_SitemapUrlRepository {
 		return $urls;
 	}
 
-	public static function guide_pages(): int {
-		if ( ! post_type_exists( 'dtb_guide' ) ) {
-			return 0;
-		}
+	public static function blog_pages(): int {
 		$query = new WP_Query(
 			[
-				'post_type'      => 'dtb_guide',
+				'post_type'      => 'post',
 				'post_status'    => 'publish',
 				'posts_per_page' => 1,
 				'fields'         => 'ids',
 				'has_password'   => false,
-				'meta_query'     => self::guide_indexable_meta_query(),
+				'meta_query'     => self::blog_indexable_meta_query(),
 			]
 		);
 		return 0 === (int) $query->found_posts ? 0 : (int) ceil( (int) $query->found_posts / self::PAGE_SIZE );
 	}
 
 	/** @return array<int,array{loc:string,lastmod:string}> */
-	public static function guide_urls( int $page ): array {
-		if ( ! post_type_exists( 'dtb_guide' ) ) {
-			return [];
-		}
+	public static function blog_urls( int $page ): array {
 		$query = new WP_Query(
 			[
-				'post_type'              => 'dtb_guide',
+				'post_type'              => 'post',
 				'post_status'            => 'publish',
 				'posts_per_page'         => self::PAGE_SIZE,
 				'offset'                 => ( max( 1, $page ) - 1 ) * self::PAGE_SIZE,
@@ -87,7 +81,7 @@ final class DTB_SitemapUrlRepository {
 				'no_found_rows'          => true,
 				'update_post_meta_cache' => false,
 				'update_post_term_cache' => false,
-				'meta_query'             => self::guide_indexable_meta_query(),
+				'meta_query'             => self::blog_indexable_meta_query(),
 			]
 		);
 		$urls = [];
@@ -104,11 +98,11 @@ final class DTB_SitemapUrlRepository {
 	}
 
 	/** @return array<string,mixed> */
-	private static function guide_indexable_meta_query(): array {
+	private static function blog_indexable_meta_query(): array {
 		return [
-			'relation' => 'OR',
-			[ 'key' => '_dtb_guide_noindex', 'compare' => 'NOT EXISTS' ],
-			[ 'key' => '_dtb_guide_noindex', 'value' => '1', 'compare' => '!=' ],
+			'relation' => 'AND',
+			[ 'key' => '_dtb_blog_managed', 'value' => '1', 'compare' => '=' ],
+			[ 'relation' => 'OR', [ 'key' => '_dtb_blog_noindex', 'compare' => 'NOT EXISTS' ], [ 'key' => '_dtb_blog_noindex', 'value' => '1', 'compare' => '!=' ] ],
 		];
 	}
 

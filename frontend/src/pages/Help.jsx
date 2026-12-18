@@ -3,7 +3,7 @@ import HelpCenterHome from '../components/help/HelpCenterHome.jsx';
 import HelpTopics from '../components/help/HelpTopics.jsx';
 import HelpSearch from '../components/help/HelpSearch.jsx';
 import ResourceCenter from '../components/help/ResourceCenter.jsx';
-import HelpWordPressArticle from '../components/help/HelpWordPressArticle.jsx';
+import ResourceCenterArticle from '../components/help/ResourceCenterArticle.jsx';
 import '../styles/help.css';
 
 export default function Help() {
@@ -11,7 +11,7 @@ export default function Help() {
   const path = pathname.replace(/\/+$/, '');
   const params = new URLSearchParams(search);
   if (path === '/resource-center') return <ResourceCenter />;
-  if (path.startsWith('/resource-center/')) return <HelpWordPressArticle />;
+  if (path.startsWith('/resource-center/')) return <ResourceCenterArticle />;
   if (path === '/help/guides') return <Navigate to={'/resource-center/' + search} replace />;
   if (path.startsWith('/help/guides/')) return <Navigate to={path.replace('/help/guides/', '/resource-center/') + '/' + search} replace />;
   if (path === '/help' && params.get('view') === 'search') return <HelpSearch />;

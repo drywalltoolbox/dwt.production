@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import SEOHead from '../shared/SEOHead.jsx';
-import { getGuides } from '../../api/guides.js';
+import { getBlogPosts } from '../../api/blog.js';
 import { FAQ_CATEGORIES } from '../../data/helpFaqs.js';
 import { HELP_RESOURCES } from '../../data/helpResources.js';
 import { HELP_DESTINATIONS, HelpHero } from './HelpCenterHome.jsx';
@@ -15,14 +15,14 @@ function matches(text, query) {
 export default function HelpSearch() {
   const [params] = useSearchParams();
   const query = (params.get('q') || '').trim().slice(0, 120);
-  const [remote, setRemote] = useState({ query: '', status: 'idle', guides: [] });
+  const [remote, setRemote] = useState({ query: '', status: 'idle', posts: [] });
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
     if (!query) return undefined;
     const controller = new AbortController();
-    getGuides({ search: query, perPage: 24, signal: controller.signal })
-      .then((guides) => { if (!controller.signal.aborted) setRemote({ query, status: 'ready', guides }); })
-      .catch(() => { if (!controller.signal.aborted) setRemote({ query, status: 'error', guides: [] }); });
+    getBlogPosts({ search: query, perPage: 24, signal: controller.signal })
+      .then((posts) => { if (!controller.signal.aborted) setRemote({ query, status: 'ready', posts }); })
+      .catch(() => { if (!controller.signal.aborted) setRemote({ query, status: 'error', posts: [] }); });
     return () => controller.abort();
   }, [query, attempt]);
   const destinations = query ? HELP_DESTINATIONS.filter((item) => matches(item.title + ' ' + item.description + ' ' + item.keywords, query)) : [];
@@ -32,11 +32,11 @@ export default function HelpSearch() {
   const local = query ? HELP_RESOURCES.filter((item) => matches(item.title + ' ' + item.description + ' ' + item.category, query))
     .map((item) => ({ title: item.title, description: item.type, to: item.href })) : [];
   const remoteReady = remote.query === query && remote.status === 'ready';
-  const guides = remoteReady ? remote.guides.filter((guide) => !local.some((item) => item.to === '/resource-center/' + guide.slug + '/'))
-    .map((guide) => ({ title: guide.title, description: guide.excerpt, to: '/resource-center/' + guide.slug + '/' })) : [];
+  const blogPosts = remoteReady ? remote.posts.filter((post) => !local.some((item) => item.to === '/resource-center/' + post.slug + '/'))
+    .map((post) => ({ title: post.title, description: post.excerpt, to: '/resource-center/' + post.slug + '/' })) : [];
   const groups = [
     ['Resources', destinations.map((item) => ({ title: item.title, description: item.description, to: item.to }))],
-    ['Guides', [...local, ...guides]],
+    ['Blog', [...local, ...blogPosts]],
     ['Questions', faqs],
   ];
   const count = groups.reduce((total, [, items]) => total + items.length, 0);
@@ -54,8 +54,8 @@ export default function HelpSearch() {
               {items.map((item) => <Link key={item.to} to={item.to}><span><strong>{item.title}</strong><small>{item.description}</small></span><ArrowRight size={18} aria-hidden="true" /></Link>)}
             </div>
           </section>)}
-          {query && (!remote.query || remote.query !== query) && <p role="status">Searching published guides…</p>}
-          {remote.query === query && remote.status === 'error' && <p role="status">Published guides could not be searched. <button type="button" onClick={() => setAttempt((value) => value + 1)}>Try again</button></p>}
+          {query && (!remote.query || remote.query !== query) && <p role="status">Searching published blog posts…</p>}
+          {remote.query === query && remote.status === 'error' && <p role="status">Published blog posts could not be searched. <button type="button" onClick={() => setAttempt((value) => value + 1)}>Try again</button></p>}
           {query && remoteReady && count === 0 && <p>No matching resources. Try a different phrase or <Link to="/help?view=faqs">browse FAQs</Link>.</p>}
         </section>
       </div>

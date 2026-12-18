@@ -32,7 +32,10 @@ final class DTB_SitemapService {
 		add_action( 'updated_post_meta', [ self::class, 'invalidate_from_product_meta' ], 10, 3 );
 		add_action( 'deleted_post_meta', [ self::class, 'invalidate_from_product_meta' ], 10, 3 );
 		add_action( 'set_object_terms', [ self::class, 'invalidate_from_product_visibility' ], 10, 4 );
-		add_action( 'save_post_dtb_guide', [ self::class, 'invalidate_from_guide' ], 10, 3 );
+		add_action( 'save_post_post', [ self::class, 'invalidate_from_blog_post' ], 10, 3 );
+		add_action( 'added_post_meta', [ self::class, 'invalidate_from_blog_meta' ], 10, 3 );
+		add_action( 'updated_post_meta', [ self::class, 'invalidate_from_blog_meta' ], 10, 3 );
+		add_action( 'deleted_post_meta', [ self::class, 'invalidate_from_blog_meta' ], 10, 3 );
 		add_action( 'save_post_dtb_schematic', [ self::class, 'invalidate_from_schematic_post' ], 10, 3 );
 		add_action( 'added_option', [ self::class, 'invalidate_from_schematic_catalog_option' ] );
 		add_action( 'updated_option', [ self::class, 'invalidate_from_schematic_catalog_option' ] );
@@ -159,12 +162,17 @@ final class DTB_SitemapService {
 		}
 	}
 
-	public static function invalidate_from_guide( int $post_id, WP_Post $post, bool $update ): void {
-		unset( $post, $update );
-		if ( wp_is_post_revision( $post_id ) || wp_is_post_autosave( $post_id ) ) {
-			return;
+	public static function invalidate_from_blog_post( int $post_id, WP_Post $post, bool $update ): void {
+		unset( $update );
+		if ( wp_is_post_revision( $post_id ) || wp_is_post_autosave( $post_id ) || 'post' !== $post->post_type || ! (bool) get_post_meta( $post_id, '_dtb_blog_managed', true ) ) { return; }
+		self::invalidate( 'blog_post_saved' );
+	}
+
+	public static function invalidate_from_blog_meta( $meta_id, int $post_id, string $key ): void {
+		unset( $meta_id );
+		if ( 'post' === get_post_type( $post_id ) && in_array( $key, [ '_dtb_blog_managed', '_dtb_blog_noindex', '_thumbnail_id', '_dtb_blog_seo_title', '_dtb_blog_seo_description' ], true ) ) {
+			self::invalidate( 'blog_metadata_changed' );
 		}
-		self::invalidate( 'guide_saved' );
 	}
 
 	public static function invalidate_from_schematic_post( int $post_id, WP_Post $post, bool $update ): void {
@@ -187,8 +195,8 @@ final class DTB_SitemapService {
 			self::invalidate( 'product' === $post_type ? 'product_deleted' : 'product_variation_deleted' );
 		} elseif ( 'dtb_schematic' === $post_type ) {
 			self::invalidate( 'schematic_deleted' );
-		} elseif ( 'dtb_guide' === $post_type ) {
-			self::invalidate( 'guide_deleted' );
+		} elseif ( 'post' === $post_type && (bool) get_post_meta( $post_id, '_dtb_blog_managed', true ) ) {
+			self::invalidate( 'blog_post_deleted' );
 		}
 	}
 
@@ -210,7 +218,7 @@ final class DTB_SitemapService {
 				'parts_brands' => class_exists( 'DTB_StorefrontRouteRenderer' ) && DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled(),
 			] ) )
 			: '';
-		$cache_key  = 'drywall_cache_sitemap_' . md5( 'brand-category-schematic-route-policy-v3|' . $generation . '|' . $type . '|' . $page . '|' . home_url( '/' ) . '|' . $route_version );
+		$cache_key  = 'drywall_cache_sitemap_' . md5( 'resource-center-blog-route-policy-v4|' . $generation . '|' . $type . '|' . $page . '|' . home_url( '/' ) . '|' . $route_version );
 		$cached     = get_transient( $cache_key );
 		if ( is_string( $cached ) && '' !== $cached ) {
 			return $cached;
@@ -231,9 +239,9 @@ final class DTB_SitemapService {
 		switch ( $type ) {
 			case 'static':
 				return 1 === $page ? DTB_SitemapXmlRenderer::render_urlset( DTB_SitemapUrlRepository::static_urls() ) : null;
-			case 'guides':
-				return $page <= DTB_SitemapUrlRepository::guide_pages()
-					? DTB_SitemapXmlRenderer::render_urlset( DTB_SitemapUrlRepository::guide_urls( $page ) )
+			case 'blog':
+				return $page <= DTB_SitemapUrlRepository::blog_pages()
+					? DTB_SitemapXmlRenderer::render_urlset( DTB_SitemapUrlRepository::blog_urls( $page ) )
 					: null;
 			case 'schematics':
 				return $page <= DTB_SitemapUrlRepository::schematic_pages()
@@ -272,9 +280,9 @@ final class DTB_SitemapService {
 	/** @return array<int,array{loc:string}> */
 	private static function index_entries(): array {
 		$entries = [ [ 'loc' => home_url( '/sitemaps/static-1.xml' ) ] ];
-		$guide_pages = DTB_SitemapUrlRepository::guide_pages();
-		for ( $page = 1; $page <= $guide_pages; $page++ ) {
-			$entries[] = [ 'loc' => home_url( '/sitemaps/guides-' . $page . '.xml' ) ];
+		$blog_pages = DTB_SitemapUrlRepository::blog_pages();
+		for ( $page = 1; $page <= $blog_pages; $page++ ) {
+			$entries[] = [ 'loc' => home_url( '/sitemaps/blog-' . $page . '.xml' ) ];
 		}
 		foreach (
 			[

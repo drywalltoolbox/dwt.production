@@ -237,7 +237,7 @@ final class DTB_StorefrontRouteRenderer {
 		}
 		if ( preg_match( '~^/help/guides(?:/([a-z0-9-]+))?$~D', $path, $legacy_guide_match ) ) {
 			$guide_slug = isset( $legacy_guide_match[1] ) ? sanitize_title( $legacy_guide_match[1] ) : '';
-			if ( '' !== $guide_slug && class_exists( 'DTB_GuideContentController' ) && ! DTB_GuideContentController::find_published_guide( $guide_slug ) ) {
+			if ( '' !== $guide_slug && class_exists( 'DTB_BlogContentController' ) && ! DTB_BlogContentController::find_published_article( $guide_slug ) ) {
 				self::not_found();
 			}
 			$target     = home_url( '/resource-center/' . ( '' !== $guide_slug ? rawurlencode( $guide_slug ) . '/' : '' ) );
@@ -457,33 +457,33 @@ final class DTB_StorefrontRouteRenderer {
 			self::render_taxonomy( $taxonomy_route['taxonomy'], $taxonomy_route['slug'], $path, $method, (bool) ( $taxonomy_route['parts'] ?? false ), (string) ( $taxonomy_route['parts_category'] ?? '' ), (string) ( $taxonomy_route['brand_slug'] ?? '' ) );
 		}
 
-		$guide_route = apply_filters( 'dtb_storefront_guide_route', null, $path );
-		if ( is_array( $guide_route ) ) {
-			if ( ! empty( $guide_route['_dtb_guide_not_found'] ) ) {
+		$blog_route = apply_filters( 'dtb_storefront_blog_route', null, $path );
+		if ( is_array( $blog_route ) ) {
+			if ( ! empty( $blog_route['_dtb_blog_not_found'] ) ) {
 				self::not_found();
 			}
-			if ( ! empty( $guide_route['_dtb_guide_unavailable'] ) ) {
+			if ( ! empty( $blog_route['_dtb_blog_unavailable'] ) ) {
 				self::unavailable();
 			}
 			if (
-				! is_string( $guide_route['title'] ?? null )
-				|| ! is_string( $guide_route['description'] ?? null )
-				|| ! is_string( $guide_route['canonical'] ?? null )
-				|| ! is_string( $guide_route['content'] ?? null )
+				! is_string( $blog_route['title'] ?? null )
+				|| ! is_string( $blog_route['description'] ?? null )
+				|| ! is_string( $blog_route['canonical'] ?? null )
+				|| ! is_string( $blog_route['content'] ?? null )
 			) {
 				self::unavailable();
 			}
 			self::render_route_document(
-				$guide_route['title'],
-				$guide_route['description'],
-				$guide_route['canonical'],
-				$guide_route['content'],
+				$blog_route['title'],
+				$blog_route['description'],
+				$blog_route['canonical'],
+				$blog_route['content'],
 				$method,
-				(bool) ( $guide_route['noindex'] ?? false ),
-				is_string( $guide_route['image'] ?? null ) ? $guide_route['image'] : '',
-				is_array( $guide_route['schema'] ?? null ) ? $guide_route['schema'] : null,
-				is_string( $guide_route['og_type'] ?? null ) ? $guide_route['og_type'] : 'website',
-				is_string( $guide_route['image_alt'] ?? null ) ? $guide_route['image_alt'] : ''
+				(bool) ( $blog_route['noindex'] ?? false ),
+				is_string( $blog_route['image'] ?? null ) ? $blog_route['image'] : '',
+				is_array( $blog_route['schema'] ?? null ) ? $blog_route['schema'] : null,
+				is_string( $blog_route['og_type'] ?? null ) ? $blog_route['og_type'] : 'website',
+				is_string( $blog_route['image_alt'] ?? null ) ? $blog_route['image_alt'] : ''
 			);
 		}
 

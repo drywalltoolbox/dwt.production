@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { ArrowRight, BookOpen, Clock3 } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { getGuides } from '../../api/guides.js';
+import { getBlogPosts } from '../../api/blog.js';
 import SEOHead from '../shared/SEOHead.jsx';
 import { HELP_RESOURCES } from '../../data/helpResources.js';
 import { RESOURCE_CENTER } from '../../data/helpCenter.js';
@@ -28,12 +28,11 @@ const RESOURCE_HERO_IMAGES = {
 function ResourceCard({ resource }) {
   const Icon = RESOURCE_ICONS[resource.type] || BookOpen;
   const image = resource.image || RESOURCE_HERO_IMAGES[resource.id] || null;
-  if (!image?.src) return null;
   const content = (
     <>
-      <span className="help-resource-card__image-wrap">
+      {image?.src ? <span className="help-resource-card__image-wrap">
         <img src={image.src} srcSet={image.srcSet} sizes="(max-width: 680px) 80vw, 340px" width={image.width} height={image.height} alt={image.alt} loading="lazy" decoding="async" />
-      </span>
+      </span> : <span className="help-resource-card__image-wrap help-resource-card__image-wrap--placeholder" aria-hidden="true"><BookOpen size={36} /></span>}
       <span className="help-resource-card__content">
         <span className="help-resource-card__type"><Icon size={13} aria-hidden="true" />{resource.type}</span>
         <strong>{resource.title}</strong>
@@ -52,34 +51,34 @@ function ResourceCard({ resource }) {
 export default function ResourceCenter() {
   const [searchParams, setSearchParams] = useSearchParams();
   const submittedQuery = (searchParams.get('q') || '').trim().toLowerCase();
-  const [guidePageState, setGuidePageState] = useState({ query: submittedQuery, page: 1 });
-  const guidePage = guidePageState.query === submittedQuery ? guidePageState.page : 1;
-  const [guideAttempt, setGuideAttempt] = useState(0);
-  const guideRequestKey = `${submittedQuery}:${guidePage}:${guideAttempt}`;
-  const [guideState, setGuideState] = useState({ status: 'loading', requestKey: '', guides: [], hasMore: false });
+  const [blogPageState, setBlogPageState] = useState({ query: submittedQuery, page: 1 });
+  const blogPage = blogPageState.query === submittedQuery ? blogPageState.page : 1;
+  const [blogAttempt, setBlogAttempt] = useState(0);
+  const blogRequestKey = `${submittedQuery}:${blogPage}:${blogAttempt}`;
+  const [blogState, setBlogState] = useState({ status: 'loading', requestKey: '', posts: [], hasMore: false });
   useEffect(() => {
     const controller = new AbortController();
-    getGuides({ page: guidePage, perPage: 100, search: submittedQuery, signal: controller.signal })
-      .then((guides) => {
+    getBlogPosts({ page: blogPage, perPage: 100, search: submittedQuery, signal: controller.signal })
+      .then((posts) => {
         if (controller.signal.aborted) return;
-        setGuideState((current) => ({
+        setBlogState((current) => ({
           status: 'ready',
-          requestKey: guideRequestKey,
-          guides: guidePage === 1 ? guides : [...current.guides, ...guides],
-          hasMore: guides.length === 100,
+          requestKey: blogRequestKey,
+          posts: blogPage === 1 ? posts : [...current.posts, ...posts],
+          hasMore: posts.length === 100,
         }));
       })
-      .catch(() => { if (!controller.signal.aborted) setGuideState((current) => ({ ...current, status: 'error', requestKey: guideRequestKey })); });
+      .catch(() => { if (!controller.signal.aborted) setBlogState((current) => ({ ...current, status: 'error', requestKey: blogRequestKey })); });
     return () => controller.abort();
-  }, [submittedQuery, guidePage, guideAttempt, guideRequestKey]);
-  const requestPending = guideState.requestKey !== guideRequestKey;
-  const editorialGuides = guideState.guides.map((guide) => ({
-    id: `wp-guide-${guide.id}`, type: 'Article', title: guide.title,
-    description: guide.excerpt, category: guide.topics[0]?.slug || 'all',
-    image: guide.image, href: `/resource-center/${guide.slug}/`, internal: true,
-    readTime: `${guide.readMinutes} min read`,
+  }, [submittedQuery, blogPage, blogAttempt, blogRequestKey]);
+  const requestPending = blogState.requestKey !== blogRequestKey;
+  const editorialPosts = blogState.posts.map((post) => ({
+    id: `wp-blog-${post.id}`, type: 'Blog post', title: post.title,
+    description: post.excerpt, category: post.categories[0]?.slug || 'all',
+    image: post.image, href: `/resource-center/${post.slug}/`, internal: true,
+    readTime: `${post.readMinutes} min read`,
   }));
-  const resources = [...editorialGuides, ...HELP_RESOURCES].filter((resource) =>
+  const resources = [...editorialPosts, ...HELP_RESOURCES].filter((resource) =>
     !submittedQuery || `${resource.title} ${resource.description} ${resource.type} ${resource.category}`.toLowerCase().includes(submittedQuery));
   return (
     <div className="help-page help-resource-page">
@@ -92,10 +91,10 @@ export default function ResourceCenter() {
         <div className="help-section-heading help-resource-results-heading">
           <div><span className="help-section-eyebrow">{RESOURCE_CENTER.sectionEyebrow}</span><h2>{submittedQuery ? 'Search results' : RESOURCE_CENTER.sectionTitle}</h2><p aria-live="polite">{resources.length} {resources.length === 1 ? 'resource' : 'resources'}{submittedQuery ? ` for “${searchParams.get('q')}”` : ''}</p></div>
         </div>
-        {!requestPending && guideState.status === 'error' && <div className="help-resource-empty" role="alert"><p>Published guides could not be loaded. Please try again.</p><button type="button" onClick={() => setGuideAttempt((current) => current + 1)}>Retry</button></div>}
-        {requestPending && <p className="help-resource-loading" role="status">Loading published guides…</p>}
-        {resources.length ? <div className="help-resource-grid">{resources.map((resource) => <ResourceCard key={resource.id} resource={resource} />)}</div> : guideState.status === 'ready' ? (
-          <div className="help-resource-empty"><BookOpen size={26} aria-hidden="true" /><p>No resources match that search. Try another phrase or browse the Resource Center.</p><button type="button" onClick={() => { setGuidePageState({ query: '', page: 1 }); setSearchParams({}, { replace: true }); }}>Show all resources</button></div>
+        {!requestPending && blogState.status === 'error' && <div className="help-resource-empty" role="alert"><p>Published blog posts could not be loaded. Please try again.</p><button type="button" onClick={() => setBlogAttempt((current) => current + 1)}>Retry</button></div>}
+        {requestPending && <p className="help-resource-loading" role="status">Loading published blog posts…</p>}
+        {resources.length ? <div className="help-resource-grid">{resources.map((resource) => <ResourceCard key={resource.id} resource={resource} />)}</div> : blogState.status === 'ready' ? (
+          <div className="help-resource-empty"><BookOpen size={26} aria-hidden="true" /><p>No resources match that search. Try another phrase or browse the Resource Center.</p><button type="button" onClick={() => { setBlogPageState({ query: '', page: 1 }); setSearchParams({}, { replace: true }); }}>Show all resources</button></div>
         ) : null}
         <nav className="help-resource-shortcuts" aria-label="Related tools and services">
           <h2>Continue exploring</h2>
@@ -106,7 +105,7 @@ export default function ResourceCenter() {
             <li><Link to="/repairs">Review repair services</Link></li>
           </ul>
         </nav>
-        {guideState.hasMore && guideState.status === 'ready' && <button className="help-guides-load-more" type="button" onClick={() => setGuidePageState({ query: submittedQuery, page: guidePage + 1 })}>Load more articles</button>}
+        {blogState.hasMore && blogState.status === 'ready' && <button className="help-guides-load-more" type="button" onClick={() => setBlogPageState({ query: submittedQuery, page: blogPage + 1 })}>Load more posts</button>}
       </main>
     </div>
   );
