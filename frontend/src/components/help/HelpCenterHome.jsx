@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
-  ChevronRight, CircleHelp, Headphones, Search, Wrench,
+  BookOpen, ChevronRight, CircleHelp, Headphones, Search, Wrench,
 } from 'lucide-react';
 import SEOHead from '../shared/SEOHead.jsx';
 import heroSmall from '../../assets/media/help/help-center-hero-960.webp';
