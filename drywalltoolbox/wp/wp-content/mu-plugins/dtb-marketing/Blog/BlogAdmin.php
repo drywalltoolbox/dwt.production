@@ -16,7 +16,10 @@ final class DTB_BlogAdmin {
 	private const MAX_HTML_BYTES = 524288;
 
 	public static function register(): void {
-		add_action( 'admin_menu', [ self::class, 'register_menu' ] );
+		// The marketing module loads after the platform registry. Register this
+		// page immediately so AdminMenuRegistry always sees it when admin_menu
+		// runs, rather than depending on a later hook to populate the registry.
+		self::register_menu();
 		add_action( 'admin_enqueue_scripts', [ self::class, 'enqueue_assets' ] );
 		add_action( 'admin_post_dtb_blog_save', [ self::class, 'save' ] );
 		add_action( 'admin_post_dtb_blog_trash', [ self::class, 'trash' ] );
