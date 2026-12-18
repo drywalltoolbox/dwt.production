@@ -299,12 +299,12 @@ const storefrontRoutes = JSON.parse(fs.readFileSync(storefrontRoutesPath, 'utf8'
 if (storefrontRoutes.version !== 1 || !storefrontRoutes.routes || typeof storefrontRoutes.routes !== 'object') {
   throw new Error('The public storefront route manifest has an unsupported shape.');
 }
-if (Object.keys(storefrontRoutes.routes).length !== 20) {
+if (Object.keys(storefrontRoutes.routes).length !== 18) {
   throw new Error('The public storefront route manifest is missing registered server-rendered routes.');
 }
 for (const routePath of [
   '/', '/products', '/products/brands', '/parts', '/catalogues', '/repairs', '/repairs/start',
-  '/repairs/packages', '/help', '/help/guides', '/help/guides/automatic-taper-setup', '/help/guides/find-a-replacement-part', '/calculators', '/shipping-policy', '/returns',
+  '/repairs/packages', '/help', '/resource-center', '/calculators', '/shipping-policy', '/returns',
   '/return-policy', '/policies', '/terms-of-service', '/privacy-policy', '/contact',
 ]) {
   const route = storefrontRoutes.routes[routePath];
@@ -373,8 +373,9 @@ if (appEnv === 'production') {
   for (const routeRule of [
     'RewriteRule ^products/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
     'RewriteRule ^products/brands/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
-    'RewriteRule ^help/guides/([a-z0-9-]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
-    'RewriteRule ^(parts|schematics|help|help/guides|help/guides/automatic-taper-setup|help/guides/find-a-replacement-part|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
+    'RewriteRule ^resource-center(?:/[a-z0-9-]+)?/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
+    'RewriteRule ^help/guides(?:/[a-z0-9-]+)?/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
+    'RewriteRule ^(parts|schematics|help|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
     'RewriteRule ^catalogues/[^/]+/?$ index.html [QSA,L]',
     'RewriteRule ^products/brands/([^/]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',
     'RewriteRule ^products/brands/([a-z0-9_-]+)/([a-z0-9_-]+)/?$ wp/index.php?dtb_storefront=1 [QSA,L]',

@@ -144,61 +144,21 @@
         { "label": "Contact support", "href": "/contact" }
       ]
     },
-    "/help/guides": {
-      "title": "Drywall Tool Guides & Resources",
-      "description": "Read practical guides for setting up, maintaining and repairing professional drywall tools. Find equipment advice, schematic help and step-by-step tool care.",
-      "heading": "Drywall Tool Guides and Resources",
-      "intro": "Find model-specific setup and maintenance guidance, browse equipment categories, and use schematics to identify tool parts.",
+    "/resource-center": {
+      "title": "Drywall Resource Center – Guides, Tips & Techniques | Drywall Toolbox",
+      "description": "Practical guides, professional techniques, and expert insights for your tools and projects.",
+      "heading": "Drywall Resource Center",
+      "intro": "Practical guides, professional techniques, and expert insights for your tools and projects.",
       "sections": [
-        { "heading": "Browse guides by tool or topic", "text": "Search the resource library and filter by equipment, maintenance, schematics, or video resources. Confirm model-specific instructions against the guide for your tool." },
+        { "heading": "Explore professional guides", "text": "Browse practical guidance, tool care, troubleshooting, trade techniques, and product education published by Drywall Toolbox." },
         { "heading": "Find parts and service", "text": "Use the tool brand and model to open a schematic, review replacement part details, or compare repair service options." }
       ],
       "links": [
-        { "label": "Read the Automatic Tapers guide", "href": "/help/guides/automatic-taper-setup" },
-        { "label": "Read the replacement parts guide", "href": "/help/guides/find-a-replacement-part" },
         { "label": "Shop automatic tapers", "href": "/category/automatic-tapers" },
         { "label": "Browse replacement parts", "href": "/category/replacement-parts" },
         { "label": "View automatic taper schematics", "href": "/parts?schematic_category=automatic-tapers" },
         { "label": "Review repair services", "href": "/repairs" },
         { "label": "Visit the Help Center", "href": "/help" }
-      ]
-    },
-    "/help/guides/automatic-taper-setup": {
-      "title": "Automatic Tapers: Setup, Use & Care",
-      "description": "A professional, category-wide guide to preparing, loading, using, cleaning, and troubleshooting automatic drywall tapers.",
-      "heading": "Automatic Tapers",
-      "intro": "A practical cross-brand workflow for automatic taper setup, tape loading, application, cleaning, and troubleshooting, with model-specific steps clearly identified.",
-      "sections": [
-        { "heading": "What an automatic taper does", "text": "An automatic taper feeds joint tape while delivering joint compound behind it. The goal is a straight, well-bedded pass; tape routing, controls, filling, and adjustments differ by tool design." },
-        { "heading": "Prepare the tool and materials", "text": "Identify the exact taper and consult its current operating guide before loading or adjusting it. Check the tape path, cutter, wheels, and moving parts for cleanliness and free movement. Confirm that the tape, compound, and filling method suit the tool, and have water and cleaning equipment ready." },
-        { "heading": "Load, fill, and prime", "text": "Use the tape route and roll orientation shown for your model, keeping tape flat through its guides. Fill and prime the compound path using the maker's instructions until delivery is consistent. Do not force compound through a blocked tool; stop and clear the cause using the model-specific procedure." },
-        { "heading": "Test before applying tape", "text": "Make a short test pass on scrap board. Confirm that tape tracks correctly and compound coverage is even before working on a finished joint. Use steady movement and controlled pressure, adjusting your technique for the joint and taper design." },
-        { "heading": "Clean and inspect after use", "text": "Empty and flush the tool promptly using the maker's recommended method. Clean the tape path, head, and cutter area without forcing moving parts. Inspect feed components, wheels, cables, seals, and fasteners; lubricate or disassemble only as the exact model guide directs." },
-        { "heading": "Troubleshoot without forcing the tool", "text": "If tape will not advance, pause and check the roll, tape path, cutter area, and dried compound. If delivery is uneven, confirm the tool is filled and primed, the compound is workable, and the path is clear. If tape lifts or wrinkles, recheck tracking and coverage on a test surface. Stop when a jam or adjustment is unclear and follow the model guide." }
-      ],
-      "links": [
-        { "label": "Shop automatic tapers", "href": "/category/automatic-tapers" },
-        { "label": "Browse automatic taper schematics", "href": "/parts?schematic_category=automatic-tapers" },
-        { "label": "Request repair service", "href": "/repairs/start" },
-        { "label": "Browse more guides", "href": "/help/guides" }
-      ]
-    },
-    "/help/guides/find-a-replacement-part": {
-      "title": "How to Identify the Right Drywall Tool Part",
-      "description": "A Drywall Toolbox guide to identifying replacement parts with the exact tool model, schematic callout, and product listing.",
-      "heading": "How to Identify the Right Replacement Part",
-      "intro": "Follow the tool model, schematic callout, and part listing to verify a replacement before ordering. Ask for help if any identifier is unclear.",
-      "sections": [
-        { "heading": "Gather identifiers before searching", "text": "Record the tool manufacturer and exact model from its label, plus any generation, size, or revision. Note the schematic callout or number printed on the old part. Take a clear photo if the label or part marking is difficult to read." },
-        { "heading": "Open the schematic for the exact tool", "text": "Choose the diagram for the same brand, model, and configuration. Check the schematic title before relying on a numbered callout. A callout helps locate a part in a drawing; it does not by itself prove that another part is interchangeable." },
-        { "heading": "Match the callout to a product listing", "text": "Use the verified callout to locate a listing, then compare the exact part number, product details, and stated tool fit. Similar names or appearance are not enough to confirm compatibility. Order only when the identifying details line up." },
-        { "heading": "Pause when details do not match", "text": "If the tool label is worn, the diagram is unclear, or the part number differs, do not guess. Contact parts support with the tool model, schematic reference, and a clear photo of the old part or label so the same evidence can be checked." }
-      ],
-      "links": [
-        { "label": "Browse replacement parts", "href": "/category/replacement-parts" },
-        { "label": "Search replacement parts", "href": "/parts" },
-        { "label": "Contact parts support", "href": "/contact" },
-        { "label": "Browse more guides", "href": "/help/guides" }
       ]
     },
     "/calculators": {
