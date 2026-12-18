@@ -44,10 +44,18 @@ function getProductRouteIdentity(product) {
 
 function getLinkedPartsTitle(schematic, pageTitle) {
   const explicitTitle = String(pageTitle || '').trim();
-  if (explicitTitle) return explicitTitle.replace(/\s+Schematic$/i, '').trim();
-
   const sourceBrand = String(schematic?.brand?.name || schematic?.brand?.id || '').trim();
   const brand = sourceBrand.replace(/\s+(?:Drywall\s+)?Tools$/i, '').trim();
+
+  if (explicitTitle) {
+    let title = explicitTitle.replace(/\s+Schematic$/i, '').trim();
+    if (brand) {
+      const escapedBrand = brand.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      title = title.replace(new RegExp(`^(?:${escapedBrand}\\s+){2,}`, 'i'), `${brand} `);
+    }
+    return title;
+  }
+
   let tool = String(schematic?.title || '').trim();
   if (sourceBrand && tool.toLocaleLowerCase().startsWith(sourceBrand.toLocaleLowerCase())) {
     tool = tool.slice(sourceBrand.length).trim();

@@ -239,7 +239,6 @@ class Audit:
         self.skips = co.Counter()
         self.render_error = ""
         self.infrastructure = {}
-        self.consecutive_5xx = 0
         self.sitemap_complete = True
         self.graph_limited = False
         self.inventory_limited = False
@@ -371,9 +370,6 @@ class Audit:
                 with self.session.get(url, headers={"User-Agent": ua, "Accept": "*/*"},
                                       timeout=(8, 20), allow_redirects=False, stream=True) as res:
                     status = res.status_code
-                    self.consecutive_5xx = self.consecutive_5xx + 1 if 500 <= status < 600 else 0
-                    if self.consecutive_5xx >= 3:
-                        self.stop = "Three consecutive HTTP 5xx responses"
                     headers = {k.lower(): v for k, v in res.headers.items() if k.lower() in HEADERS}
                     raw_tags = res.raw.headers.getlist("X-Robots-Tag")
                     if raw_tags:
