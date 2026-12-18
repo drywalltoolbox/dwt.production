@@ -35,12 +35,6 @@ const loadAccountHubSheet = () => import('../account/AccountHubSheet.jsx');
 // Restore calculator navigation after launch without removing the calculator routes.
 const SHOW_CALCULATORS_NAV = false;
 
-const DRAWER_NAV_ROWS = [
-  ...(SHOW_CALCULATORS_NAV ? [{ to: '/calculators', label: 'Calculators' }] : []),
-  { to: '/help', label: 'Help Center' },
-  { to: '/contact', label: 'Contact Us' },
-];
-
 function UtilityIcon({ kind }) {
   const paths = {
     shipping: (
@@ -213,16 +207,10 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
   const partsBrands = useMemo(() => mapNavigationBrands(navigation?.parts?.brands), [navigation]);
   const partsDiscoveryBrands = useMemo(() => buildPartsDiscoveryBrandItems(partsBrands), [partsBrands]);
   const repairPackageGroups = useMemo(() => getRepairPackageGroups().filter(({ id }) => id !== 'diagnostic'), []);
-  const drawerRepairPackages = useMemo(() => repairPackageGroups.map(({ id, label }) => ({
-    id,
-    label,
-    to: `/repairs/packages?tool=${encodeURIComponent(id)}`,
-  })), [repairPackageGroups]);
   const canonicalProductNavigation = useMemo(
     () => normalizeCatalogNavigationGroups(navigation?.shop),
     [navigation],
   );
-  const drawerProductNavigation = canonicalProductNavigation;
 
   const desktopProductNavigation = useMemo(() => canonicalProductNavigation.map((group) => ({
     ...group,
@@ -332,6 +320,24 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
       items: [],
     },
   ], [desktopProductNavigation, drawerBrands, partsDiscoveryBrands, repairPackageGroups]);
+
+  // Keep mobile top-level navigation aligned with the desktop mega menus.
+  // Deriving these sections from desktopNavItems keeps Resources destinations
+  // (including the Resource Center) from drifting between navigation modes.
+  const mobileNavSections = desktopNavItems
+    .filter(({ id }) => ['products', 'brands', 'parts', 'repairs', 'resources'].includes(id))
+    .map(({ id, label, landingTo, items = [] }) => ({
+      id,
+      label,
+      to: landingTo,
+      items: items.map((item) => ({
+        ...item,
+        label: item.label || item.name,
+        items: Array.isArray(item.children)
+          ? item.children.map((child) => ({ ...child, label: child.label || child.name }))
+          : item.items,
+      })),
+    }));
 
   const closeMobileMenu = useCallback(() => {
     setMobileMenuOpen(false);
@@ -806,23 +812,8 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
           isAuthenticated={isAuthenticated}
           isLoading={isLoading}
           accountUnreadCount={accountUnreadCount}
-          links={DRAWER_NAV_ROWS}
-          sections={[
-            { id: 'products', label: 'Shop by Tool', to: '/products', items: drawerProductNavigation.map((item) => ({
-              ...item, label: item.label || item.name, to: item.to || buildCategoryPageUrl(item.slug),
-              thumbnail: resolveCategoryThumbnail(item),
-              items: (item.children || []).map((child) => ({
-                ...child, label: child.label || child.name, to: child.to || buildCategoryPageUrl(child.slug),
-                thumbnail: resolveCategoryThumbnail(child),
-              })),
-            })) },
-            { id: 'brands', label: 'Shop by Brand', to: '/products/brands',
-              items: drawerBrands.map(({ name, slug }) => ({ label: name, to: buildProductsBrandRoute(slug), logo: getBrandLogo(slug) || getBrandLogo(name) })) },
-            { id: 'parts', label: 'Replacement Parts', to: '/parts',
-              items: partsDiscoveryBrands.map(({ label, to, logo }) => ({ label, to, logo })) },
-            { id: 'repairs', label: 'Repair Services', to: '/repairs',
-              items: drawerRepairPackages.map(({ label, to }) => ({ label, to })) },
-          ]}
+          links={[]}
+          sections={mobileNavSections}
         />
       </StorefrontMobileDrawer>
 
