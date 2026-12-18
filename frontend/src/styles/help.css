@@ -38,6 +38,16 @@
   mask-image: linear-gradient(to right, transparent, #000 25%);
 }
 
+.help-banner__pattern {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
 .help-banner::after {
   position: absolute;
   z-index: -1;
@@ -45,6 +55,12 @@
   content: '';
   background: linear-gradient(90deg, transparent 12%, #08152255 36%, #08152255 63%, transparent 79%);
   pointer-events: none;
+}
+
+.help-banner--patterned::after {
+  background:
+    linear-gradient(90deg, #03132646, #03132618 48%, #03132642),
+    linear-gradient(0deg, #03132665, transparent 44%, #03132636);
 }
 
 .help-banner__stripe {
@@ -58,10 +74,43 @@
   pointer-events: none;
 }
 
+.help-banner__corner {
+  position: absolute;
+  z-index: 1;
+  width: clamp(11rem, 18vw, 22rem);
+  height: clamp(3.5rem, 4.5vw, 4.8rem);
+  border-block: 1px solid #40caff;
+  background: linear-gradient(180deg, #02baff 0%, #0875ff 12%, #1056df 27%, #082c72 29%, #061d43 72%, #04172f 100%);
+  box-shadow: 0 0 1.3rem #087eff77, inset 0 1px 0 #b6f0ff72;
+  pointer-events: none;
+  transform: rotate(-45deg);
+}
+
+.help-banner__corner--top-left {
+  top: 2rem;
+  left: -5rem;
+}
+
+.help-banner__corner--bottom-right {
+  right: -5rem;
+  bottom: 2rem;
+}
+
 .help-banner__content {
+  position: relative;
+  z-index: 2;
   width: min(100% - 2rem, 68rem);
   padding: clamp(1.1rem, 1.6vw, 2rem) 0;
   text-align: center;
+}
+
+.help-banner--patterned {
+  min-height: clamp(18rem, 23vw, 23rem);
+  background-color: #061a32;
+}
+
+.help-banner--patterned .help-banner__content {
+  width: min(100% - 3rem, 68rem);
 }
 
 .help-banner__eyebrow {
@@ -150,6 +199,15 @@
   font-weight: 550;
 }
 .help-banner__search input::placeholder { color: #425571; opacity: 1; }
+.help-banner--patterned .help-banner__search {
+  border-color: #9db8d4a6;
+  color: #eaf6ff;
+  background: #071a31d9;
+  box-shadow: 0 10px 28px #00102080, inset 0 1px 0 #ffffff20;
+  backdrop-filter: blur(10px);
+}
+.help-banner--patterned .help-banner__search input { color: #fff; }
+.help-banner--patterned .help-banner__search input::placeholder { color: #c0d0e4; }
 .help-banner__search button {
   align-self: stretch;
   min-width: clamp(5.5rem, 8.7vw, 9.4rem);
@@ -436,6 +494,11 @@
   .help-banner { min-height: 17rem; }
   .help-banner__photo { width: 100%; max-width: none; opacity: 0.45; mask-image: none; }
   .help-banner__stripe { width: 3.5rem; height: 4rem; }
+  .help-banner--patterned { min-height: clamp(17rem, 66vw, 20rem); }
+  .help-banner--patterned .help-banner__content { width: calc(100% - 2rem); }
+  .help-banner__corner { width: 11rem; height: 3rem; }
+  .help-banner__corner--top-left { top: 1.5rem; left: -4.2rem; }
+  .help-banner__corner--bottom-right { right: -4.2rem; bottom: 1.5rem; }
   .help-banner__content { width: calc(100% - 1.5rem); }
   .help-banner h1 { font-size: clamp(2.35rem, 10vw, 3.5rem); }
   .help-banner__content > p { font-size: 0.8rem; letter-spacing: 0.06em; }
