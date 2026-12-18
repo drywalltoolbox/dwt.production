@@ -16,10 +16,27 @@ but remains noindex and does not publish or advertise a staging sitemap.
 
 ## Sitemap topology
 
+### Public content route tree
+
+```text
+/
+├── /help                           Help Center (support and self-service)
+│   ├── ?view=faqs                 FAQ interaction state; noindex, not sitemap
+│   └── ?view=search               Search state; noindex, not sitemap
+└── /resource-center/              Resource Center (editorial library)
+    └── /{blog-slug}/              Published managed DTB Blog article
+```
+
+Help Center and Resource Center are peer destinations. Help Center can link to
+the editorial library, but article breadcrumbs and canonical URLs begin at the
+Resource Center root. The URL tree above describes public navigation; the XML
+sitemap remains a flat set of canonical URLs partitioned into bounded child
+sitemaps.
+
 The index emits only child sitemaps that currently contain eligible URLs:
 
 - `/sitemaps/static-1.xml`
-- `/sitemaps/guides-{page}.xml` when published, indexable WordPress Guides exist
+- `/sitemaps/blog-{page}.xml` when published, managed DTB Blog posts are eligible for indexing
 - `/sitemaps/products-{page}.xml`
 - `/sitemaps/product-variants-{page}.xml` for published, uniquely routable child variations with an authoritative SKU
 - `/sitemaps/product-categories-{page}.xml`
@@ -48,7 +65,8 @@ The service maps records to the active React route contract:
 - Single-page schematic options: `/parts/{brand}-parts/{category}/{tool}-parts/{sku-slug}` when a published option has a unique official SKU
 - 07TT taper body and taper head retain their established separate URLs: `/parts/tapetech-parts/tapetech-taper-body-parts` and `/parts/tapetech-parts/tapetech-taper-header-parts`
 - Static routes: the explicit public allowlist in `DTB_SitemapUrlRepository::static_routes()`, excluding `/catalogues` while its no-slash request redirects instead of returning 200
-- Guides: published, non-password-protected `dtb_guide` records that are not marked noindex; the PHP renderer resolves their initial pages from those same WordPress records. See `docs/marketing/guides-publishing.md`.
+- Help Center: `/help` is the standalone customer support and self-service hub.
+- Resource Center: `/resource-center/` is a separate editorial landing page. Published, managed, non-password-protected DTB Blog posts that are not marked noindex use `/resource-center/{slug}/`. Help Center may link to Resource Center, but it is not a parent route or breadcrumb level. See `docs/marketing/blog/dtb-blog-integration.md`.
 
 Legacy schematic-brand overview URLs of the form `/parts?schematic_brand={brand}` permanently redirect to the matching canonical replacement-parts brand landing. Legacy schematic detail URLs redirect to the current brand/category/tool route. Multi-page schematic sheets use clean, self-canonical sheet paths. A schematic option with an official SKU uses its SKU slug as the final path segment, with no `/variant/` marker, and is included in the schematic sitemap only when the route resolves unambiguously against the published schematic record. Old `/variant/{sku-slug}` and `?variant=` links redirect to that clean path after the option is verified against the public schematic record. Category-filter query states remain navigation state and are not emitted as indexable landing URLs. Other catalog filters remain crawlable with `noindex,follow` so crawlers can follow their links without indexing duplicate result sets.
 
@@ -89,15 +107,17 @@ Known historical `/products/{old-slug}` paths may redirect directly to a renamed
 
 Product and variation sitemap cache invalidation is tied to product and variation saves, SKU changes, visibility changes, and product SEO metadata changes.
 
-## Guide eligibility
+## Help Center and Resource Center eligibility
 
-Guide URLs come from published `dtb_guide` records and exclude records marked
-`_dtb_guide_noindex`. Guide saves and deletions invalidate sitemap cache
-generation. Unpublished, deleted, and unknown guide slugs are not indexable;
-a known unpublished slug returns 404 even when a legacy route manifest
-contains the same path. The React guide index and article page consume the
-standard `/wp-json/wp/v2/guides` API while the PHP renderer supplies initial
-HTML and route metadata from the same source.
+`/help` and `/resource-center/` are distinct static sitemap entries. `/help`
+owns support discovery, FAQs, and service links; `/resource-center/` owns the
+editorial library. Published, managed DTB Blog posts are emitted at
+`/resource-center/{slug}/` only when they are not password-protected or marked
+noindex. Drafts, unmanaged WordPress posts, and excluded posts are omitted.
+Legacy `/help/guides/` links are compatibility redirects into the Resource
+Center and are not separate sitemap destinations. Resource Center breadcrumbs
+start at Home and proceed directly to Resource Center; Help Center is a related
+destination, not an ancestor.
 
 ## Brand taxonomy detection
 
@@ -158,8 +178,14 @@ The WordPress virtual `robots.txt` filter removes duplicate `Sitemap:` declarati
 The production React robots source permits the exact public, read-only
 `/wp-json/dtb/v1/design/config` resource used to render published storefront
 tokens and `/wp-json/dtb/v1/schematics`, which supplies published schematic
-pages and their callouts to the React viewer, and `/wp-json/wp/v2/guides`, which
-supplies published guide content and links. These public data responses are
+pages and their callouts to the React viewer. Managed Blog content is consumed
+by the read-only `/wp-json/wp/v2/posts` endpoint, which is explicitly allowed
+through the broader REST crawl disallow so crawlers can discover the feed when
+rendering the Resource Center. The Blog controller is configured to mark that
+REST response noindex; confirm the header against production because Blog hook
+activation is a separate runtime verification item. The REST endpoint itself
+is never a sitemap URL.
+These public data responses are
 marked `X-Robots-Tag: noindex, follow`; the broader `/wp-json/` disallow remains
 in place for cart, account, session, and operator routes. Other public REST
 resources are not opened to crawlers without a rendering need and an explicit
@@ -223,6 +249,8 @@ The sitemap is an allowlist, not a mirror of every React Router route. The curre
 - `/repairs`
 - `/repairs/packages`
 - `/help`
+- `/resource-center/`
+- `/resource-center/{slug}/` for published, managed, indexable DTB Blog posts
 - `/calculators`
 - `/shipping-policy`
 - `/return-policy`

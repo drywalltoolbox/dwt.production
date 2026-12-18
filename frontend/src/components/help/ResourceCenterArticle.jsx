@@ -11,7 +11,9 @@ import '../../styles/help-resources.css';
 
 export default function ResourceCenterArticle() {
   const { pathname } = useLocation();
-  const slug = pathname.replace(/\/+$/, '').split('/').pop() || '';
+  const segments = pathname.split('/').filter(Boolean);
+  const slug = segments.length === 2 && segments[0] === 'resource-center' ? segments[1] : '';
+  const canonical = slug ? `/resource-center/${slug}/` : '/resource-center/';
   const [attempt, setAttempt] = useState(0);
   const [state, setState] = useState({ status: 'loading', slug: '', article: null });
 
@@ -44,9 +46,8 @@ export default function ResourceCenterArticle() {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: canonicalSiteUrl('/') },
-        { '@type': 'ListItem', position: 2, name: 'Help Center', item: canonicalSiteUrl('/help') },
-        { '@type': 'ListItem', position: 3, name: RESOURCE_CENTER.navLabel, item: canonicalSiteUrl('/resource-center/') },
-        { '@type': 'ListItem', position: 4, name: article.title, item: canonicalSiteUrl(`/resource-center/${article.slug}/`) },
+        { '@type': 'ListItem', position: 2, name: RESOURCE_CENTER.navLabel, item: canonicalSiteUrl('/resource-center/') },
+        { '@type': 'ListItem', position: 3, name: article.title, item: canonicalSiteUrl(`/resource-center/${article.slug}/`) },
       ],
     },
   ] : null, [article]);
@@ -57,7 +58,7 @@ export default function ResourceCenterArticle() {
     const busy = state.slug !== slug || state.status === 'loading';
     const title = busy ? 'Loading blog post' : state.status === 'error' ? 'Blog post temporarily unavailable' : 'Blog post not found';
     return <main className="help-page help-resource-shell help-guide-state" aria-live="polite">
-      {!busy && state.status === 'missing' && <SEOHead title={title} description="Custom blog posts and professional insights from Drywall Toolbox." canonical={`/resource-center/${slug}/`} noindex />}
+      {!busy && state.status === 'missing' && <SEOHead title={title} description="Custom blog posts and professional insights from Drywall Toolbox." canonical={canonical} noindex />}
       <p>{busy ? 'Loading this blog post…' : state.status === 'error' ? 'We could not load this blog post. Please try again in a moment.' : 'This blog post is no longer available.'}</p>
       {state.slug === slug && state.status === 'error' && <button type="button" onClick={() => setAttempt((current) => current + 1)}>Try again</button>}
       <Link to="/resource-center/"><ArrowLeft size={17} /> Browse Resource Center</Link>
@@ -70,7 +71,6 @@ export default function ResourceCenterArticle() {
     <SEOHead title={title} description={description} canonical={`/resource-center/${article.slug}/`} og={article.image ? { type: 'article', image: article.image.src, imageAlt: article.image.alt } : { type: 'article' }} schema={schema} noindex={article.noindex} />
     <Breadcrumb items={[
       { label: 'Home', path: '/' },
-      { label: 'Help Center', path: '/help' },
       { label: RESOURCE_CENTER.breadcrumbLabel, path: '/resource-center/' },
       { label: article.title },
     ]} className="dtb-breadcrumb-bar--compact" />

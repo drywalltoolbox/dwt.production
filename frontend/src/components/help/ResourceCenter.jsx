@@ -3,11 +3,10 @@ import { ArrowRight, BookOpen, Clock3 } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { getBlogPosts } from '../../api/blog.js';
 import SEOHead from '../shared/SEOHead.jsx';
-import { HELP_RESOURCES } from '../../data/helpResources.js';
+import Breadcrumb from '../shared/Breadcrumb.jsx';
 import { RESOURCE_CENTER } from '../../data/helpCenter.js';
 import { RESPONSIVE_HERO_MEDIA } from '../../assets/media/responsiveHeroMedia.js';
 import { HelpHero } from './HelpCenterHome.jsx';
-import { HelpBreadcrumb } from './HelpTopics.jsx';
 import '../../styles/help-resources.css';
 
 const RESOURCE_ICONS = {
@@ -78,14 +77,14 @@ export default function ResourceCenter() {
     image: post.image, href: `/resource-center/${post.slug}/`, internal: true,
     readTime: `${post.readMinutes} min read`,
   }));
-  const resources = [...editorialPosts, ...HELP_RESOURCES].filter((resource) =>
+  const resources = editorialPosts.filter((resource) =>
     !submittedQuery || `${resource.title} ${resource.description} ${resource.type} ${resource.category}`.toLowerCase().includes(submittedQuery));
   return (
     <div className="help-page help-resource-page">
       <SEOHead title={RESOURCE_CENTER.seoTitle} description={RESOURCE_CENTER.heroSubtitle} canonical="/resource-center/" />
-      <div className="help-home__container"><HelpBreadcrumb current={RESOURCE_CENTER.breadcrumbLabel} /></div>
+      <div className="help-home__container"><Breadcrumb items={[{ label: 'Home', path: '/' }, { label: RESOURCE_CENTER.breadcrumbLabel }]} className="dtb-breadcrumb-bar--compact" /></div>
       <HelpHero key={submittedQuery} title={RESOURCE_CENTER.heroTitle} accent={RESOURCE_CENTER.heroAccent} subtitle={RESOURCE_CENTER.heroSubtitle}
-        patterned showSearch={false} />
+        patterned showSearch={false} eyebrow={RESOURCE_CENTER.heroEyebrow} />
 
       <main className="help-resource-shell help-resource-content">
         <div className="help-section-heading help-resource-results-heading">

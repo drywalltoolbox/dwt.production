@@ -79,6 +79,8 @@ const ResetPassword = createLazyRoute('resetPassword');
 const Dashboard = createLazyRoute('dashboard');
 const Calculators = createLazyRoute('calculators');
 const Help = createLazyRoute('help');
+const ResourceCenter = createLazyRoute('resourceCenter');
+const ResourceCenterArticle = createLazyRoute('resourceCenterArticle');
 const ShippingPolicy = createLazyRoute('shippingPolicy');
 const ReturnPortal = createLazyRoute('returnPortal');
 const StorePolicies = createLazyRoute('storePolicies');
@@ -291,8 +293,10 @@ function AppRoutes() {
         <Route path="/repairs/packages" element={<RepairPackages />} />
         <Route path="/repairs/track" element={<RepairTrack />} />
         <Route path="/repairs/status/:id" element={<RepairStatus />} />
-          <Route path="/help/*" element={<Help />} />
-          <Route path="/resource-center/*" element={<Help />} />
+        <Route path="/help/*" element={<Help />} />
+        <Route path="/resource-center/" element={<ResourceCenter />} />
+        <Route path="/resource-center/:slug/" element={<ResourceCenterArticle />} />
+        <Route path="/resource-center/*" element={<ResourceCenterArticle />} />
         <Route path="/calculators" element={<Calculators />} />
         <Route path="/shipping-policy" element={<ShippingPolicy />} />
         <Route path="/returns" element={<ReturnPortal />} />

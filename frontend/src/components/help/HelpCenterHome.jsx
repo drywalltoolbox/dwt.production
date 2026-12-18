@@ -1,12 +1,9 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
-  ArrowRight, BookOpen, Boxes, Calculator, ChevronRight, CircleHelp, Headphones, Search,
+  BookOpen, Boxes, Calculator, ChevronRight, CircleHelp, Headphones, Search,
 } from 'lucide-react';
 import SEOHead from '../shared/SEOHead.jsx';
-import { HELP_RESOURCES } from '../../data/helpResources.js';
-import taperImage from '../../assets/media/help/articles/automatic-taper-setup-and-care.webp';
-import partsImage from '../../assets/media/help/articles/replacement-part-identification.webp';
 import heroSmall from '../../assets/media/help/help-center-hero-960.webp';
 import heroMedium from '../../assets/media/help/help-center-hero-1600.webp';
 import heroLarge from '../../assets/media/help/help-center-hero-2172.webp';
@@ -22,12 +19,7 @@ export const HELP_DESTINATIONS = [
   { title: 'Contact Support', description: 'Get expert assistance', to: '/contact', Icon: Headphones, keywords: 'phone email support repairs order help' },
 ];
 
-const FEATURED_IMAGES = {
-  'automatic-tapers-guide': taperImage,
-  'identify-replacement-part': partsImage,
-};
-
-export function HelpHero({ title, accent, subtitle, compact = false, initialQuery = '', onSearch, searchLabel = 'Search the Help Center', patterned = false, showSearch = true }) {
+export function HelpHero({ title, accent, subtitle, compact = false, initialQuery = '', onSearch, searchLabel = 'Search the Help Center', patterned = false, showSearch = true, eyebrow = 'Help Center' }) {
   const [query, setQuery] = useState(initialQuery);
   const navigate = useNavigate();
   function submit(event) {
@@ -52,7 +44,7 @@ export function HelpHero({ title, accent, subtitle, compact = false, initialQuer
         </>
       ) : <div className="help-banner__stripe" aria-hidden="true" />}
       <div className="help-banner__content">
-        <div className="help-banner__eyebrow"><BookOpen size={22} aria-hidden="true" /> Help Center</div>
+        <div className="help-banner__eyebrow"><BookOpen size={22} aria-hidden="true" /> {eyebrow}</div>
         <h1>{title} {accent && <span>{accent}</span>}</h1>
         <p>{subtitle}</p>
         {showSearch && (
@@ -66,19 +58,6 @@ export function HelpHero({ title, accent, subtitle, compact = false, initialQuer
         )}
       </div>
     </section>
-  );
-}
-
-export function FeaturedGuideCard({ resource }) {
-  return (
-    <Link className="help-feature-card" to={resource.href}>
-      <span className="help-feature-card__image"><img src={FEATURED_IMAGES[resource.id]} alt="" loading="lazy" decoding="async" /></span>
-      <span className="help-feature-card__copy">
-        <span className="help-feature-card__type"><BookOpen size={15} aria-hidden="true" /> {resource.type}</span>
-        <strong>{resource.title}</strong>
-        <span className="help-feature-card__description">{resource.description}</span>
-      </span>
-    </Link>
   );
 }
 
@@ -98,15 +77,6 @@ export default function HelpCenterHome() {
               </Link>
             ))}
           </nav>
-          <section className="help-home-featured" aria-labelledby="help-featured-heading">
-            <div className="help-home-heading">
-              <div><h2 id="help-featured-heading">Featured Guides</h2><p>Popular articles and resources to keep your tools working their best.</p></div>
-              <Link to="/resource-center/">Browse Resource Center <ArrowRight size={19} aria-hidden="true" /></Link>
-            </div>
-            <div className="help-feature-grid">
-              {HELP_RESOURCES.map((resource) => <FeaturedGuideCard key={resource.id} resource={resource} />)}
-            </div>
-          </section>
         </div>
       </div>
     </div>

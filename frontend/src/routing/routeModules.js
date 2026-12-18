@@ -29,6 +29,8 @@ const moduleLoaders = {
   dashboard: () => import('../pages/Dashboard.jsx'),
   calculators: () => import('../pages/Calculators.jsx'),
   help: () => import('../pages/Help.jsx'),
+  resourceCenter: () => import('../components/help/ResourceCenter.jsx'),
+  resourceCenterArticle: () => import('../components/help/ResourceCenterArticle.jsx'),
   shippingPolicy: () => import('../pages/ShippingPolicy.jsx'),
   returnPortal: () => import('../pages/ReturnPortal.jsx'),
   storePolicies: () => import('../pages/StorePolicies.jsx'),
@@ -113,7 +115,9 @@ export function resolveRouteModuleKey(input) {
   if (pathname === '/reset-password') return 'resetPassword';
   if (pathname === '/dashboard') return 'dashboard';
   if (pathname === '/calculators') return 'calculators';
-  if (pathname === '/help' || pathname.startsWith('/help/') || pathname === '/resource-center' || pathname.startsWith('/resource-center/')) return 'help';
+  if (pathname === '/help' || pathname.startsWith('/help/')) return 'help';
+  if (pathname === '/resource-center' || pathname === '/resource-center/') return 'resourceCenter';
+  if (pathname.startsWith('/resource-center/')) return 'resourceCenterArticle';
   if (pathname === '/shipping-policy') return 'shippingPolicy';
   if (pathname === '/preview/technical-specifications') return 'technicalSpecificationsPreview';
 

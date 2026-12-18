@@ -13,7 +13,9 @@ Allow: /wp-json/dtb/v1/catalog/
 Allow: /wp-json/dtb/v1/design/config
 # Public, read-only published schematic data is required to render schematic pages.
 Allow: /wp-json/dtb/v1/schematics
-# Public, read-only published guides collection supplies article content and links.
-Allow: /wp-json/wp/v2/guides
+# Public, read-only WordPress posts endpoint supplies managed DTB Blog content
+# for the Resource Center. The endpoint itself remains noindex and is not a
+# canonical page or sitemap destination.
+Allow: /wp-json/wp/v2/posts
 
 __DTB_SITEMAP_RULE__

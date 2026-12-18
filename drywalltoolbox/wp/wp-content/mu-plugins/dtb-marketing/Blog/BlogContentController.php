@@ -93,31 +93,40 @@ final class DTB_BlogContentController {
 
 	/** Protect MCP/REST publication as well as the custom admin workflow. */
 	public static function validate_rest_publish( $prepared_post, WP_REST_Request $request ) {
-		if ( $prepared_post instanceof WP_Error || ! $prepared_post instanceof WP_Post ) {
+		if ( $prepared_post instanceof WP_Error || ! is_object( $prepared_post ) ) {
 			return $prepared_post;
 		}
+		// WP_REST_Posts_Controller::prepare_item_for_database() returns a stdClass
+		// containing only fields supplied by the request (and ID on updates).
+		// Resolve omitted update fields from the existing post so a status-only
+		// publish request cannot bypass the managed Blog publication contract.
+		$post_id = isset( $prepared_post->ID ) ? absint( $prepared_post->ID ) : 0;
+		$existing = $post_id > 0 ? get_post( $post_id ) : null;
 		$meta = $request->get_param( 'meta' );
 		$managed = is_array( $meta ) && array_key_exists( self::META_MANAGED, $meta )
 			? rest_sanitize_boolean( $meta[ self::META_MANAGED ] )
-			: ( $prepared_post->ID > 0 && (bool) get_post_meta( $prepared_post->ID, self::META_MANAGED, true ) );
+			: ( $post_id > 0 && (bool) get_post_meta( $post_id, self::META_MANAGED, true ) );
 		if ( ! $managed ) {
 			return $prepared_post;
 		}
 		$status = $request->get_param( 'status' );
 		if ( ! is_string( $status ) || '' === $status ) {
-			$status = $prepared_post->ID > 0 ? get_post_status( $prepared_post->ID ) : 'draft';
+			$status = $post_id > 0 ? get_post_status( $post_id ) : 'draft';
 		}
 		if ( ! in_array( $status, [ 'publish', 'future' ], true ) ) {
 			return $prepared_post;
 		}
-		if ( ! self::has_valid_slug( (string) $prepared_post->post_name ) ) {
+		$title = isset( $prepared_post->post_title ) ? (string) $prepared_post->post_title : ( $existing instanceof WP_Post ? $existing->post_title : '' );
+		$content = isset( $prepared_post->post_content ) ? (string) $prepared_post->post_content : ( $existing instanceof WP_Post ? $existing->post_content : '' );
+		$slug = isset( $prepared_post->post_name ) ? (string) $prepared_post->post_name : ( $existing instanceof WP_Post ? $existing->post_name : '' );
+		if ( ! self::has_valid_slug( $slug ) ) {
 			return new WP_Error( 'dtb_blog_slug_invalid', 'A published DTB Blog post needs a lowercase URL slug containing letters, numbers, and hyphens.', [ 'status' => 400 ] );
 		}
-		if ( ! self::has_valid_article_heading( (string) $prepared_post->post_content, (string) $prepared_post->post_title ) ) {
+		if ( ! self::has_valid_article_heading( $content, $title ) ) {
 			return new WP_Error( 'dtb_blog_heading_required', 'A public DTB Blog post must contain exactly one H1 matching its post title.', [ 'status' => 400 ] );
 		}
-		$attachment_id = $request->has_param( 'featured_media' ) ? absint( $request->get_param( 'featured_media' ) ) : ( $prepared_post->ID > 0 ? absint( get_post_thumbnail_id( $prepared_post->ID ) ) : 0 );
-		return self::validate_featured_image( $attachment_id, $prepared_post->ID ) ?? $prepared_post;
+		$attachment_id = $request->has_param( 'featured_media' ) ? absint( $request->get_param( 'featured_media' ) ) : ( $post_id > 0 ? absint( get_post_thumbnail_id( $post_id ) ) : 0 );
+		return self::validate_featured_image( $attachment_id, $post_id ) ?? $prepared_post;
 	}
 
 	public static function has_valid_article_heading( string $html, string $title ): bool {

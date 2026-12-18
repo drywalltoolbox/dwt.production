@@ -10,7 +10,7 @@ The admin menu is **DTB Blog**. It hides the native Posts editor and provides a 
 
 ## Routes, rendering, and indexation
 
-Published DTB Blog posts use `/resource-center/{slug}/`; the hub is `/resource-center/`. Managed native `/ {year}/{month}/{slug}/` permalinks redirect to the Resource Center URL. Legacy `/help/guides/` paths redirect to their Resource Center equivalents where the matching blog post exists. Public HTML and REST output are sanitized. Article pages return canonical, metadata, BlogPosting structured data, and the configured noindex state.
+Published DTB Blog posts use `/resource-center/{slug}/`; the hub is `/resource-center/`. Help Center `/help` remains a separate peer route for support and self-service; a Help Center link to the Resource Center does not make it a child route. Managed native `/{year}/{month}/{slug}/` permalinks redirect to the Resource Center URL. Legacy `/help/guides/` paths redirect to their Resource Center equivalents where the matching blog post exists. Public HTML and REST output are sanitized. Article pages return canonical, metadata, BlogPosting structured data, and the configured noindex state.
 
 The REST collection is `/wp-json/wp/v2/posts`. Query `dtb_blog=true` restricts results to DTB Blog records; `dtb_indexable=true` further restricts results to records eligible for the public listing/sitemap. The registered `_dtb_blog_*` metadata is REST-visible only to users who can edit the specific post. The MCP DTB administrator can use the existing post CRUD and REST write tools; no site-wide permission expansion or new credentials are required.
 
