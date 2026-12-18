@@ -292,6 +292,7 @@ function AppRoutes() {
         <Route path="/repairs/track" element={<RepairTrack />} />
         <Route path="/repairs/status/:id" element={<RepairStatus />} />
           <Route path="/help/*" element={<Help />} />
+          <Route path="/resource-center/*" element={<Help />} />
         <Route path="/calculators" element={<Calculators />} />
         <Route path="/shipping-policy" element={<ShippingPolicy />} />
         <Route path="/returns" element={<ReturnPortal />} />

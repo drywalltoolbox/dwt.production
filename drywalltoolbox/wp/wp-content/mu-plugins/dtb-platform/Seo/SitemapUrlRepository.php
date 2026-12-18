@@ -28,9 +28,7 @@ final class DTB_SitemapUrlRepository {
 			'/repairs'          => 'repairs',
 			'/repairs/packages' => 'repair-packages',
 			'/help'             => 'help',
-			'/help/guides'      => 'help-guides',
-			'/help/guides/automatic-taper-setup' => 'help-guide-automatic-taper-setup',
-			'/help/guides/find-a-replacement-part' => 'help-guide-find-a-replacement-part',
+			'/resource-center/' => 'resource-center',
 			'/calculators'      => 'calculators',
 			'/shipping-policy'  => 'shipping-policy',
 			'/return-policy'    => 'return-policy',
@@ -48,9 +46,6 @@ final class DTB_SitemapUrlRepository {
 			// The catalogue hub shares its path with a physical asset directory.
 			if ( '/catalogues' === $path ) {
 				$path = '/catalogues/';
-			}
-			if ( preg_match( '~^/help/guides/([a-z0-9-]+)$~D', $path, $matches ) && self::guide_record_exists( $matches[1] ) ) {
-				continue;
 			}
 			$urls[] = [ 'loc' => home_url( $path ) ];
 		}
@@ -101,28 +96,11 @@ final class DTB_SitemapUrlRepository {
 				continue;
 			}
 			$urls[] = [
-				'loc'     => home_url( '/help/guides/' . rawurlencode( $post->post_name ) ),
+				'loc'     => home_url( '/resource-center/' . rawurlencode( $post->post_name ) . '/' ),
 				'lastmod' => get_post_modified_time( DATE_W3C, true, $post ),
 			];
 		}
 		return $urls;
-	}
-
-	private static function guide_record_exists( string $slug ): bool {
-		$posts = get_posts(
-			[
-				'post_type'              => 'dtb_guide',
-				'post_status'            => [ 'publish', 'future', 'draft', 'pending', 'private', 'trash' ],
-				'name'                   => sanitize_title( $slug ),
-				'posts_per_page'         => 1,
-				'fields'                 => 'ids',
-				'has_password'           => false,
-				'no_found_rows'          => true,
-				'update_post_meta_cache' => false,
-				'update_post_term_cache' => false,
-			]
-		);
-		return ! empty( $posts );
 	}
 
 	/** @return array<string,mixed> */

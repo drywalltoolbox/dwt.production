@@ -4,6 +4,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { getGuides } from '../../api/guides.js';
 import SEOHead from '../shared/SEOHead.jsx';
 import { HELP_RESOURCES } from '../../data/helpResources.js';
+import { RESOURCE_CENTER } from '../../data/helpCenter.js';
 import { RESPONSIVE_HERO_MEDIA } from '../../assets/media/responsiveHeroMedia.js';
 import { HelpHero } from './HelpCenterHome.jsx';
 import { HelpBreadcrumb } from './HelpTopics.jsx';
@@ -48,7 +49,7 @@ function ResourceCard({ resource }) {
   return <Link className="help-resource-card" to={resource.href}>{content}</Link>;
 }
 
-export default function HelpResourceLibrary() {
+export default function ResourceCenter() {
   const [searchParams, setSearchParams] = useSearchParams();
   const submittedQuery = (searchParams.get('q') || '').trim().toLowerCase();
   const [guidePageState, setGuidePageState] = useState({ query: submittedQuery, page: 1 });
@@ -75,29 +76,29 @@ export default function HelpResourceLibrary() {
   const editorialGuides = guideState.guides.map((guide) => ({
     id: `wp-guide-${guide.id}`, type: 'Article', title: guide.title,
     description: guide.excerpt, category: guide.topics[0]?.slug || 'all',
-    image: guide.image, href: `/help/guides/${guide.slug}`, internal: true,
+    image: guide.image, href: `/resource-center/${guide.slug}/`, internal: true,
     readTime: `${guide.readMinutes} min read`,
   }));
   const resources = [...editorialGuides, ...HELP_RESOURCES].filter((resource) =>
     !submittedQuery || `${resource.title} ${resource.description} ${resource.type} ${resource.category}`.toLowerCase().includes(submittedQuery));
   return (
     <div className="help-page help-resource-page">
-      <SEOHead title="Blog & How-to Guides" description="Read practical guides for setting up, maintaining and repairing professional drywall tools. Find equipment advice, schematic help and step-by-step tool care." canonical="/help/guides" />
-      <div className="help-home__container"><HelpBreadcrumb current="Guides & How-Tos" /></div>
-      <HelpHero key={submittedQuery} title="Guides & How-Tos" subtitle="Practical guidance for tool setup, care, and everyday drywall work."
+      <SEOHead title={RESOURCE_CENTER.seoTitle} description={RESOURCE_CENTER.heroSubtitle} canonical="/resource-center/" />
+      <div className="help-home__container"><HelpBreadcrumb current={RESOURCE_CENTER.breadcrumbLabel} /></div>
+      <HelpHero key={submittedQuery} title={RESOURCE_CENTER.heroTitle} accent={RESOURCE_CENTER.heroAccent} subtitle={RESOURCE_CENTER.heroSubtitle}
         patterned showSearch={false} />
 
       <main className="help-resource-shell help-resource-content">
         <div className="help-section-heading help-resource-results-heading">
-          <div><span className="help-section-eyebrow">Articles</span><h2>{submittedQuery ? 'Search results' : 'Latest guides & articles'}</h2><p aria-live="polite">{resources.length} {resources.length === 1 ? 'article' : 'articles'}{submittedQuery ? ` for “${searchParams.get('q')}”` : ''}</p></div>
+          <div><span className="help-section-eyebrow">{RESOURCE_CENTER.sectionEyebrow}</span><h2>{submittedQuery ? 'Search results' : RESOURCE_CENTER.sectionTitle}</h2><p aria-live="polite">{resources.length} {resources.length === 1 ? 'resource' : 'resources'}{submittedQuery ? ` for “${searchParams.get('q')}”` : ''}</p></div>
         </div>
         {!requestPending && guideState.status === 'error' && <div className="help-resource-empty" role="alert"><p>Published guides could not be loaded. Please try again.</p><button type="button" onClick={() => setGuideAttempt((current) => current + 1)}>Retry</button></div>}
         {requestPending && <p className="help-resource-loading" role="status">Loading published guides…</p>}
         {resources.length ? <div className="help-resource-grid">{resources.map((resource) => <ResourceCard key={resource.id} resource={resource} />)}</div> : guideState.status === 'ready' ? (
-          <div className="help-resource-empty"><BookOpen size={26} aria-hidden="true" /><p>No articles match that search. Try another phrase or browse all articles.</p><button type="button" onClick={() => { setGuidePageState({ query: '', page: 1 }); setSearchParams({}, { replace: true }); }}>Show all articles</button></div>
+          <div className="help-resource-empty"><BookOpen size={26} aria-hidden="true" /><p>No resources match that search. Try another phrase or browse the Resource Center.</p><button type="button" onClick={() => { setGuidePageState({ query: '', page: 1 }); setSearchParams({}, { replace: true }); }}>Show all resources</button></div>
         ) : null}
         <nav className="help-resource-shortcuts" aria-label="Related tools and services">
-          <h2>Continue with a tool or service</h2>
+          <h2>Continue exploring</h2>
           <ul>
             <li><Link to="/category/automatic-tapers">Shop automatic tapers</Link></li>
             <li><Link to="/category/replacement-parts">Browse replacement parts</Link></li>

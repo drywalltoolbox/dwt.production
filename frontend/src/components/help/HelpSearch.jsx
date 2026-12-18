@@ -32,8 +32,8 @@ export default function HelpSearch() {
   const local = query ? HELP_RESOURCES.filter((item) => matches(item.title + ' ' + item.description + ' ' + item.category, query))
     .map((item) => ({ title: item.title, description: item.type, to: item.href })) : [];
   const remoteReady = remote.query === query && remote.status === 'ready';
-  const guides = remoteReady ? remote.guides.filter((guide) => !local.some((item) => item.to === '/help/guides/' + guide.slug))
-    .map((guide) => ({ title: guide.title, description: guide.excerpt, to: '/help/guides/' + guide.slug })) : [];
+  const guides = remoteReady ? remote.guides.filter((guide) => !local.some((item) => item.to === '/resource-center/' + guide.slug + '/'))
+    .map((guide) => ({ title: guide.title, description: guide.excerpt, to: '/resource-center/' + guide.slug + '/' })) : [];
   const groups = [
     ['Resources', destinations.map((item) => ({ title: item.title, description: item.description, to: item.to }))],
     ['Guides', [...local, ...guides]],

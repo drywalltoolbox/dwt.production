@@ -235,6 +235,20 @@ final class DTB_StorefrontRouteRenderer {
 		if ( str_starts_with( $path, '/staging/' ) ) {
 			return;
 		}
+		if ( preg_match( '~^/help/guides(?:/([a-z0-9-]+))?$~D', $path, $legacy_guide_match ) ) {
+			$guide_slug = isset( $legacy_guide_match[1] ) ? sanitize_title( $legacy_guide_match[1] ) : '';
+			if ( '' !== $guide_slug && class_exists( 'DTB_GuideContentController' ) && ! DTB_GuideContentController::find_published_guide( $guide_slug ) ) {
+				self::not_found();
+			}
+			$target     = home_url( '/resource-center/' . ( '' !== $guide_slug ? rawurlencode( $guide_slug ) . '/' : '' ) );
+			$query      = wp_parse_url( $request_uri, PHP_URL_QUERY );
+			if ( is_string( $query ) && '' !== $query ) {
+				$target .= '?' . $query;
+			}
+			nocache_headers();
+			wp_safe_redirect( $target, 301, 'DTB Resource Center URL migration' );
+			exit;
+		}
 		if ( preg_match( '~^/products/brands/([a-z0-9_-]+)/categories/([a-z0-9_-]+)$~D', $path, $legacy_category_match ) ) {
 			$query  = wp_parse_url( $request_uri, PHP_URL_QUERY );
 			$target = home_url( '/products/brands/' . rawurlencode( $legacy_category_match[1] ) . '/' . rawurlencode( $legacy_category_match[2] ) );
@@ -486,7 +500,7 @@ final class DTB_StorefrontRouteRenderer {
 			? ( $manifest['routes'][ $path ] ?? null )
 			: null;
 		if ( ! is_array( $route ) ) {
-			if ( preg_match( '~^/help/guides/[a-z0-9-]+$~D', $path ) ) {
+			if ( preg_match( '~^/resource-center/[a-z0-9-]+$~D', $path ) ) {
 				self::not_found();
 			}
 			self::unavailable();

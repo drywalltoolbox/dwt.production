@@ -307,11 +307,11 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
       heading: 'Find answers, identify parts, and plan your next step.',
       description: 'Open a tool schematic, estimate materials, learn a workflow, or get help from our team.',
       size: 'wide',
-      activePrefixes: ['/help', '/calculators', '/contact', '/parts/schematics', '/schematics'],
+      activePrefixes: ['/help', '/resource-center', '/calculators', '/contact', '/parts/schematics', '/schematics'],
       items: [
         { label: 'Tool Schematics', description: 'Find a tool diagram and identify replacement parts.', to: '/parts' },
         { label: 'Material Calculators', description: 'Estimate drywall, mud, tape, and fastener quantities.', to: '/calculators' },
-        { label: 'How-to Guides', description: 'Setup, care, and part identification guidance.', to: '/help' },
+        { label: 'Resource Center', description: 'Guides, tips & professional techniques.', to: '/resource-center/' },
         { label: 'Help Center', description: 'Browse answers and customer resources.', to: '/help' },
         { label: 'Contact Support', description: 'Get help with tools, parts, orders, or service.', to: '/contact' },
         { label: 'Repair Services', description: 'Explore repair options for your tools.', to: '/repairs' },

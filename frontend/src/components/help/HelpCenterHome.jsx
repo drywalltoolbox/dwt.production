@@ -11,10 +11,11 @@ import heroSmall from '../../assets/media/help/help-center-hero-960.webp';
 import heroMedium from '../../assets/media/help/help-center-hero-1600.webp';
 import heroLarge from '../../assets/media/help/help-center-hero-2172.webp';
 import helpCenterPattern from '../../assets/media/help/help-center-pattern.jpg';
+import { RESOURCE_CENTER } from '../../data/helpCenter.js';
 
 export const HELP_DESTINATIONS = [
   { title: 'FAQs', description: 'Common questions & answers', to: '/help?view=faqs', Icon: CircleHelp, keywords: 'questions answers shipping returns warranty orders account' },
-  { title: 'Guides & How-Tos', description: 'Step-by-step articles & setup', to: '/help/guides', Icon: BookOpen, keywords: 'articles blog maintenance tool care instructions' },
+  { title: RESOURCE_CENTER.navLabel, description: RESOURCE_CENTER.cardDescription, to: '/resource-center/', Icon: BookOpen, keywords: 'guides tips professional techniques articles maintenance tool care instructions' },
   { title: 'Tool Schematics', description: 'Interactive parts diagrams', to: '/parts', Icon: Boxes, keywords: 'replacement parts diagrams models' },
   { title: 'Product Catalogues', description: 'Manufacturer resources & flipbooks', to: '/catalogues/', Icon: BookOpen, keywords: 'brands manufacturer products columbia tapetech' },
   { title: 'Project Calculators', description: 'Material & coverage calculators', to: '/calculators', Icon: Calculator, keywords: 'estimate drywall sheets tape mud screws coverage' },
@@ -100,7 +101,7 @@ export default function HelpCenterHome() {
           <section className="help-home-featured" aria-labelledby="help-featured-heading">
             <div className="help-home-heading">
               <div><h2 id="help-featured-heading">Featured Guides</h2><p>Popular articles and resources to keep your tools working their best.</p></div>
-              <Link to="/help/guides">Browse All Guides <ArrowRight size={19} aria-hidden="true" /></Link>
+              <Link to="/resource-center/">Browse Resource Center <ArrowRight size={19} aria-hidden="true" /></Link>
             </div>
             <div className="help-feature-grid">
               {HELP_RESOURCES.map((resource) => <FeaturedGuideCard key={resource.id} resource={resource} />)}
