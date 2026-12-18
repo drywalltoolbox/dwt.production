@@ -287,6 +287,10 @@
   transition: color 160ms ease, background-color 160ms ease;
 }
 
+.dtb-menu-pages__row:not(.has-visual) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .dtb-menu-pages__row-label {
   min-width: 0;
   display: -webkit-box;
@@ -318,19 +322,6 @@
   width: 100%;
   height: 100%;
   object-fit: contain;
-}
-
-.dtb-menu-pages__row-visual.is-icon {
-  width: 34px;
-  height: 36px;
-  justify-self: center;
-  background: transparent;
-  color: #102a69;
-}
-
-.dtb-menu-pages__row-visual.is-substack-icon {
-  border: 1px solid #e0e9f6;
-  background: #edf4ff;
 }
 
 .dtb-menu-pages--root .dtb-menu-pages__list {

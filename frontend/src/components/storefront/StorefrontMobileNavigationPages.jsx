@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Wrench } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import MobileHamburgerToggle from './MobileHamburgerToggle.jsx';
 import HEADER_BACKGROUND_MOBILE_URL from '../../generated/storefront-chrome/dtb-header-background-mobile.webp';
@@ -118,7 +117,7 @@ export default function StorefrontMobileNavigationPages({ sections, links, onNav
               <button
                 type="button"
                 key={item.id || item.slug || item.to || label}
-                className="dtb-menu-pages__row"
+                className={`dtb-menu-pages__row${current && rowImage ? ' has-visual' : ''}`}
                 onClick={() => (hasChildren || categoriesLoading) ? openPage({
                   id: item.id || item.slug || label,
                   title: label,
@@ -127,9 +126,9 @@ export default function StorefrontMobileNavigationPages({ sections, links, onNav
                   isParentCategory: current?.id === 'products',
                 }) : goTo(item.to)}
               >
-                {current && (
-                  <span className={`dtb-menu-pages__row-visual${rowImage ? ' has-image' : ' is-icon is-substack-icon'}`} aria-hidden="true">
-                    {rowImage ? <img src={rowImage} alt="" loading="lazy" /> : <Wrench size={20} strokeWidth={1.8} />}
+                {current && rowImage && (
+                  <span className="dtb-menu-pages__row-visual has-image" aria-hidden="true">
+                    <img src={rowImage} alt="" loading="lazy" />
                   </span>
                 )}
                 <span className="dtb-menu-pages__row-label">{label}</span>
