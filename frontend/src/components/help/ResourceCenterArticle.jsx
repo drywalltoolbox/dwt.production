@@ -8,6 +8,7 @@ import { getBlogPostBySlug } from '../../api/blog.js';
 import { RESOURCE_CENTER } from '../../data/helpCenter.js';
 import { canonicalSiteUrl } from '../../utils/siteUrl.js';
 import '../../styles/help-resources.css';
+import '../../styles/blog-article-design.css';
 
 export default function ResourceCenterArticle() {
   const { pathname } = useLocation();

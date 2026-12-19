@@ -2,7 +2,6 @@ import { Navigate, useLocation } from 'react-router-dom';
 import HelpCenterHome from '../components/help/HelpCenterHome.jsx';
 import HelpTopics from '../components/help/HelpTopics.jsx';
 import HelpSearch from '../components/help/HelpSearch.jsx';
-import '../styles/help.css';
 
 export default function Help() {
   const { pathname, search } = useLocation();

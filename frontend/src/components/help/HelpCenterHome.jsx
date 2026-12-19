@@ -8,6 +8,7 @@ import heroSmall from '../../assets/media/help/help-center-hero-960.webp';
 import heroMedium from '../../assets/media/help/help-center-hero-1600.webp';
 import heroLarge from '../../assets/media/help/help-center-hero-2172.webp';
 import helpCenterPattern from '../../assets/media/help/help-center-pattern.jpg';
+import '../../styles/help.css';
 
 export const HELP_DESTINATIONS = [
   { title: 'FAQs', description: 'Answers about orders, products, shipping & returns', to: '/help?view=faqs', Icon: CircleHelp, keywords: 'questions answers shipping returns warranty orders account' },

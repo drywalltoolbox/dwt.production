@@ -11,7 +11,8 @@
 
 defined( 'ABSPATH' ) || exit;
 
-if ( class_exists( 'DTB_BlogContentController' ) ) {
+if ( class_exists( 'DTB_BlogContentController', false ) ) {
+	DTB_BlogContentController::register();
 	return;
 }
 

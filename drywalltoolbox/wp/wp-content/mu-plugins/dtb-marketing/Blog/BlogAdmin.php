@@ -7,19 +7,21 @@
 
 defined( 'ABSPATH' ) || exit;
 
-if ( class_exists( 'DTB_BlogAdmin' ) ) {
+if ( class_exists( 'DTB_BlogAdmin', false ) ) {
+	DTB_BlogAdmin::register();
 	return;
 }
 
 final class DTB_BlogAdmin {
 	private const PAGE = 'dtb-blog-library';
 	private const MAX_HTML_BYTES = 524288;
+	private const MAX_INLINE_IMAGE_COUNT = 12;
+	private const MAX_INLINE_IMAGE_BYTES = 524288;
 
 	public static function register(): void {
-		// The marketing module loads after the platform registry. Register this
-		// page immediately so AdminMenuRegistry always sees it when admin_menu
-		// runs, rather than depending on a later hook to populate the registry.
-		self::register_menu();
+		// Match the DTB Tool Library contract: register page metadata during init,
+		// before AdminMenuRegistry builds menus at admin_menu priority 20.
+		add_action( 'init', [ self::class, 'register_menu' ], 15 );
 		add_action( 'admin_enqueue_scripts', [ self::class, 'enqueue_assets' ] );
 		add_action( 'admin_post_dtb_blog_save', [ self::class, 'save' ] );
 		add_action( 'admin_post_dtb_blog_trash', [ self::class, 'trash' ] );
@@ -48,51 +50,93 @@ final class DTB_BlogAdmin {
 		$page = isset( $_GET['page'] ) ? sanitize_key( wp_unslash( $_GET['page'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 		if ( self::PAGE !== $page ) { return; }
 		wp_enqueue_media();
-		wp_enqueue_script( 'jquery' );
+		wp_enqueue_script( 'media-views' );
 		wp_register_style( 'dtb-blog-admin', false, [], '1.0.0' );
 		wp_enqueue_style( 'dtb-blog-admin' );
 		$script = <<<'JS'
 (function(){
+function initializeDtbBlogControls(){
   const picker = document.querySelector('[data-dtb-blog-pick]');
   const imageId = document.querySelector('#dtb-blog-featured-id');
+  const imageAlt = document.querySelector('#dtb-blog-featured-alt');
   const imagePreview = document.querySelector('#dtb-blog-featured-preview');
-  if (picker && window.wp && wp.media) {
+  const imageStatus = document.querySelector('#dtb-blog-image-status');
+  if (picker) {
     picker.addEventListener('click', function(event) {
       event.preventDefault();
+      if (!window.wp || typeof wp.media !== 'function') {
+        if (imageStatus) imageStatus.textContent = 'The WordPress media library did not load. Refresh this page and try again.';
+        return;
+      }
       const frame = wp.media({ title: 'Choose blog post card image', button: { text: 'Use image' }, library: { type: 'image' }, multiple: false });
       frame.on('select', function() {
-        const item = frame.state().get('selection').first().toJSON();
-        imageId.value = item.id;
+        const selected = frame.state().get('selection').first();
+        if (!selected) return;
+        const item = selected.toJSON();
+        if (!imageId || !imageAlt || !imagePreview || !item.id || !item.url) return;
+        imageId.value = String(item.id);
+        imageAlt.value = item.alt || '';
         imagePreview.src = item.url;
         imagePreview.hidden = false;
         imagePreview.alt = item.alt || '';
+        if (imageStatus) imageStatus.textContent = 'Featured image selected.';
       });
       frame.open();
     });
   }
   const content = document.querySelector('#dtb-blog-html');
   const file = document.querySelector('#dtb-blog-import');
-  if (content && file) file.addEventListener('change', async function() {
+  const importStatus = document.querySelector('#dtb-blog-import-status');
+  if (content && file) file.addEventListener('change', function() {
     const selected = file.files && file.files[0];
     if (!selected) return;
     if (selected.size > 524288) { window.alert('The HTML file must be 512 KB or smaller.'); file.value = ''; return; }
-    const source = await selected.text();
-    const documentHtml = new DOMParser().parseFromString(source, 'text/html');
-    documentHtml.querySelectorAll('script, iframe, object, embed, form, link, base').forEach((node) => node.remove());
-    content.value = documentHtml.body ? documentHtml.body.innerHTML : source;
-    content.dispatchEvent(new Event('input', { bubbles: true }));
+    const reader = new FileReader();
+    if (importStatus) importStatus.textContent = 'Reading HTML file…';
+    reader.onload = function() {
+      try {
+        const source = String(reader.result || '');
+        const documentHtml = new DOMParser().parseFromString(source, 'text/html');
+        documentHtml.querySelectorAll('script, iframe, object, embed, form, link, base').forEach((node) => node.remove());
+        const hadInlineStyles = documentHtml.querySelectorAll('style').length > 0;
+        documentHtml.querySelectorAll('style').forEach((node) => node.remove());
+        content.value = documentHtml.body ? documentHtml.body.innerHTML : source;
+        content.dispatchEvent(new Event('input', { bubbles: true }));
+        if (importStatus) importStatus.textContent = hadInlineStyles
+          ? 'HTML imported. Inline CSS is removed; use the storefront DTB Blog article design system. Embedded images are added to the WordPress Media Library when saved. Review before saving.'
+          : 'HTML imported. Embedded images are added to the WordPress Media Library when saved. Review before saving.';
+      } catch (error) {
+        if (importStatus) importStatus.textContent = 'Could not read this HTML file. Try another .html file or paste the content.';
+      }
+    };
+    reader.onerror = function() {
+      if (importStatus) importStatus.textContent = 'Could not read this HTML file. Try another .html file or paste the content.';
+    };
+    reader.readAsText(selected);
   });
   const previewButton = document.querySelector('[data-dtb-blog-preview]');
   const preview = document.querySelector('#dtb-blog-preview');
+  const previewStatus = document.querySelector('#dtb-blog-preview-status');
   if (previewButton && preview && content) previewButton.addEventListener('click', function() {
-    const safeShell = '<!doctype html><html><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src \'none\'; img-src https://drywalltoolbox.com data:; style-src \'unsafe-inline\'; font-src https://drywalltoolbox.com"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font:16px/1.6 system-ui,sans-serif;padding:24px;color:#15243b}img{max-width:100%;height:auto}</style></head><body>';
-    preview.srcdoc = safeShell + content.value + '</body></html>';
-    preview.hidden = false;
-    preview.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    try {
+      const safeShell = `<!doctype html><html><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https://drywalltoolbox.com data:; style-src 'unsafe-inline'; font-src https://drywalltoolbox.com"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font:16px/1.6 system-ui,sans-serif;padding:24px;color:#15243b}img{max-width:100%;height:auto}</style></head><body>`;
+      preview.srcdoc = safeShell + content.value + '</body></html>';
+      preview.hidden = false;
+      if (previewStatus) previewStatus.textContent = 'Preview updated below. Scripts remain disabled.';
+      preview.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } catch (error) {
+      if (previewStatus) previewStatus.textContent = 'The preview could not be rendered. Check the HTML and try again.';
+    }
   });
+}
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initializeDtbBlogControls, { once: true });
+} else {
+  initializeDtbBlogControls();
+}
 })();
 JS;
-		wp_add_inline_script( 'jquery', $script, 'after' );
+		wp_add_inline_script( 'media-views', $script, 'after' );
 		wp_add_inline_style( 'dtb-blog-admin', '.dtb-blog-wrap{max-width:1180px}.dtb-blog-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);gap:24px}.dtb-blog-panel{background:#fff;border:1px solid #dcdcde;border-radius:8px;padding:20px;margin:16px 0}.dtb-blog-panel label{font-weight:600;display:block;margin:0 0 6px}.dtb-blog-panel input[type=text],.dtb-blog-panel input[type=url],.dtb-blog-panel textarea,.dtb-blog-panel select{width:100%;max-width:none}.dtb-blog-panel textarea{font-family:Consolas,monospace;min-height:420px}.dtb-blog-preview{width:100%;min-height:700px;border:1px solid #8c8f94;background:#fff}.dtb-blog-image-preview{display:block;max-width:260px;height:auto;margin:12px 0}.dtb-blog-actions{display:flex;gap:8px;align-items:center;margin:16px 0}.dtb-blog-help{color:#646970}.dtb-blog-table{width:100%}@media(max-width:900px){.dtb-blog-grid{grid-template-columns:1fr}}' );
 	}
 
@@ -122,6 +166,7 @@ JS;
 			'saved' => [ 'success', 'Blog post saved.' ],
 			'draft-hero' => [ 'warning', 'Blog post saved as a draft. The featured image needs descriptive alt text and dimensions of at least 1200 × 675 pixels.' ],
 			'draft-heading' => [ 'warning', 'Blog post saved as a draft. Add exactly one H1 that matches the blog post title before publishing.' ],
+			'inline-image' => [ 'error', 'The post was not saved because an embedded image is invalid or could not be added to the WordPress Media Library. Replace it with a supported PNG, JPEG, or WebP image and try again.' ],
 			'error' => [ 'error', 'The blog post could not be saved. Check required fields and try again.' ],
 			'trashed' => [ 'success', 'Blog post moved to Trash.' ],
 		];
@@ -176,14 +221,14 @@ JS;
 					<p><label for="dtb-blog-title">Article title</label><input id="dtb-blog-title" name="post_title" type="text" required maxlength="240" value="<?php echo esc_attr( $title ); ?>" /></p>
 					<p><label for="dtb-blog-slug">URL slug</label><input id="dtb-blog-slug" name="post_name" type="text" maxlength="200" value="<?php echo esc_attr( $slug ); ?>" /><span class="dtb-blog-help">Public URL: /resource-center/{slug}/</span></p>
 					<p><label for="dtb-blog-excerpt">Search and card description</label><textarea id="dtb-blog-excerpt" name="post_excerpt" rows="3" maxlength="500"><?php echo esc_textarea( $excerpt ); ?></textarea></p>
-					<p><label for="dtb-blog-html">Custom blog post HTML</label><input id="dtb-blog-import" type="file" accept=".html,text/html" /><span class="dtb-blog-help">Import a local .html file or paste a blog post body. Scripts, forms, iframes, and unsafe markup are removed when saved. Use one H1 matching the blog post title.</span><textarea id="dtb-blog-html" name="post_content" required><?php echo esc_textarea( $html ); ?></textarea></p>
-					<div class="dtb-blog-actions"><button type="button" class="button" data-dtb-blog-preview>Preview custom HTML</button><span class="dtb-blog-help">Preview runs in a sandbox with scripts disabled.</span></div>
+					<p><label for="dtb-blog-html">Custom blog post HTML</label><input id="dtb-blog-import" type="file" accept=".html,text/html" /><span id="dtb-blog-import-status" class="dtb-blog-help" role="status" aria-live="polite">Import a local .html file or paste a blog post body. Scripts, forms, iframes, and unsafe markup are removed when saved. Use one H1 matching the blog post title.</span><textarea id="dtb-blog-html" name="post_content" required><?php echo esc_textarea( $html ); ?></textarea></p>
+					<div class="dtb-blog-actions"><button type="button" class="button" data-dtb-blog-preview>Preview custom HTML</button><span id="dtb-blog-preview-status" class="dtb-blog-help" role="status" aria-live="polite">Preview runs in a sandbox with scripts disabled.</span></div>
 					<iframe id="dtb-blog-preview" class="dtb-blog-preview" title="Custom blog post HTML preview" sandbox hidden></iframe>
 				</section>
 				<aside>
 					<section class="dtb-blog-panel">
 						<p><label for="dtb-blog-status">Publishing status</label><select id="dtb-blog-status" name="post_status"><option value="draft" <?php selected( $status, 'draft' ); ?>>Draft</option><option value="pending" <?php selected( $status, 'pending' ); ?>>Pending review</option><option value="publish" <?php selected( $status, 'publish' ); ?>>Published</option></select></p>
-						<p><label>Optional featured image for Resource Center card</label><input id="dtb-blog-featured-id" name="featured_media" type="hidden" value="<?php echo esc_attr( (string) $featured_id ); ?>" /><img id="dtb-blog-featured-preview" class="dtb-blog-image-preview" src="<?php echo esc_url( $image_url ); ?>" alt="" <?php echo $image_url ? '' : 'hidden'; ?> /><button type="button" class="button" data-dtb-blog-pick>Choose image</button><span class="dtb-blog-help">If selected, the image needs descriptive alt text and dimensions of at least 1200 × 675 pixels.</span></p>
+						<p><label>Optional featured image for Resource Center card</label><input id="dtb-blog-featured-id" name="featured_media" type="hidden" value="<?php echo esc_attr( (string) $featured_id ); ?>" /><img id="dtb-blog-featured-preview" class="dtb-blog-image-preview" src="<?php echo esc_url( $image_url ); ?>" alt="" <?php echo $image_url ? '' : 'hidden'; ?> /><button type="button" class="button" data-dtb-blog-pick>Choose image</button><span id="dtb-blog-image-status" class="dtb-blog-help" role="status" aria-live="polite">If selected, the image needs descriptive alt text and dimensions of at least 1200 × 675 pixels.</span><label for="dtb-blog-featured-alt">Featured image alt text</label><input id="dtb-blog-featured-alt" name="featured_image_alt" type="text" maxlength="500" value="<?php echo esc_attr( $featured_id > 0 ? (string) get_post_meta( $featured_id, '_wp_attachment_image_alt', true ) : '' ); ?>" /><span class="dtb-blog-help">Saved to this image’s WordPress media alt text. Required when publishing with a featured image.</span></p>
 						<p><label for="dtb-blog-seo-title">SEO title</label><input id="dtb-blog-seo-title" name="seo_title" type="text" maxlength="160" value="<?php echo esc_attr( $seo_title ); ?>" /></p>
 						<p><label for="dtb-blog-seo-description">SEO description</label><textarea id="dtb-blog-seo-description" name="seo_description" rows="4" maxlength="320"><?php echo esc_textarea( $seo_desc ); ?></textarea></p>
 						<p><label><input name="noindex" type="checkbox" value="1" <?php checked( $noindex ); ?> /> Keep out of search and the sitemap</label></p>
@@ -208,8 +253,17 @@ JS;
 		$raw_html = wp_unslash( (string) ( $_POST['post_content'] ?? '' ) );
 		$requested_status = sanitize_key( wp_unslash( (string) ( $_POST['post_status'] ?? 'draft' ) ) );
 		$featured_id = absint( $_POST['featured_media'] ?? 0 );
+		$featured_alt = sanitize_text_field( substr( wp_unslash( (string) ( $_POST['featured_image_alt'] ?? '' ) ), 0, 500 ) );
 		if ( '' === $title || ! DTB_BlogContentController::has_valid_slug( $slug ) || strlen( $raw_html ) > self::MAX_HTML_BYTES || ! in_array( $requested_status, [ 'draft', 'pending', 'publish' ], true ) ) { self::redirect( 'error', $post_id ); }
-		$content = wp_kses_post( $raw_html );
+		if ( $featured_id > 0 ) {
+			if ( ! wp_attachment_is_image( $featured_id ) || ! current_user_can( 'edit_post', $featured_id ) ) { self::redirect( 'error', $post_id ); }
+			update_post_meta( $featured_id, '_wp_attachment_image_alt', $featured_alt );
+			if ( $featured_alt !== (string) get_post_meta( $featured_id, '_wp_attachment_image_alt', true ) ) { self::redirect( 'error', $post_id ); }
+		}
+		$prepared_images = self::prepare_inline_images( $raw_html );
+		if ( is_wp_error( $prepared_images ) ) { self::redirect( 'inline-image', $post_id ); }
+		$content = wp_kses_post( $prepared_images['content'] );
+		$inline_image_ids = $prepared_images['attachment_ids'];
 		$notice = 'saved';
 		$status = $requested_status;
 		if ( 'publish' === $status ) {
@@ -225,14 +279,102 @@ JS;
 		$postarr = [ 'post_type' => 'post', 'post_status' => $status, 'post_title' => $title, 'post_name' => $slug, 'post_excerpt' => $excerpt, 'post_content' => $content ];
 		if ( $post_id > 0 ) { $postarr['ID'] = $post_id; }
 		$saved_id = $post_id > 0 ? wp_update_post( wp_slash( $postarr ), true ) : wp_insert_post( wp_slash( $postarr ), true );
-		if ( is_wp_error( $saved_id ) || (int) $saved_id < 1 ) { self::redirect( 'error', $post_id ); }
+		if ( is_wp_error( $saved_id ) || (int) $saved_id < 1 ) {
+			self::delete_inline_images( $inline_image_ids );
+			self::redirect( 'error', $post_id );
+		}
 		$saved_id = (int) $saved_id;
+		foreach ( $inline_image_ids as $attachment_id ) {
+			wp_update_post( [ 'ID' => $attachment_id, 'post_parent' => $saved_id ] );
+		}
 		update_post_meta( $saved_id, DTB_BlogContentController::META_MANAGED, true );
 		update_post_meta( $saved_id, DTB_BlogContentController::META_SEO_TITLE, sanitize_text_field( substr( wp_unslash( (string) ( $_POST['seo_title'] ?? '' ) ), 0, 640 ) ) );
 		update_post_meta( $saved_id, DTB_BlogContentController::META_SEO_DESCRIPTION, sanitize_textarea_field( substr( wp_unslash( (string) ( $_POST['seo_description'] ?? '' ) ), 0, 1280 ) ) );
 		update_post_meta( $saved_id, DTB_BlogContentController::META_NOINDEX, isset( $_POST['noindex'] ) && '1' === (string) $_POST['noindex'] );
 		if ( $featured_id > 0 ) { set_post_thumbnail( $saved_id, $featured_id ); } else { delete_post_thumbnail( $saved_id ); }
 		self::redirect( $notice, $saved_id );
+	}
+
+	/** Move small, explicitly supported data-URI images into the Media Library before KSES strips their scheme. */
+	private static function prepare_inline_images( string $html ): array|WP_Error {
+		$attachment_ids = [];
+		$image_count = 0;
+		$failure = false;
+		$prepared = preg_replace_callback(
+			'~<img\b[^>]*>~is',
+			static function ( array $tag_match ) use ( &$attachment_ids, &$image_count, &$failure ): string {
+				$tag = $tag_match[0];
+				if ( ! preg_match( '~\bsrc\s*=\s*(["\'])\s*(data:image/(png|jpeg|jpg|webp);base64,([a-z0-9+/=\r\n]+))\1~i', $tag, $source_match ) ) {
+					return $tag;
+				}
+				if ( $failure || ++$image_count > self::MAX_INLINE_IMAGE_COUNT ) {
+					$failure = true;
+					return $tag;
+				}
+
+				$bytes = base64_decode( preg_replace( '/\s+/', '', $source_match[4] ), true );
+				if ( ! is_string( $bytes ) || '' === $bytes || strlen( $bytes ) > self::MAX_INLINE_IMAGE_BYTES ) {
+					$failure = true;
+					return $tag;
+				}
+
+				$expected_mime = 'jpg' === strtolower( $source_match[3] ) ? 'image/jpeg' : 'image/' . strtolower( $source_match[3] );
+				$image_info = @getimagesizefromstring( $bytes ); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged
+				if ( ! is_array( $image_info ) || empty( $image_info['mime'] ) || $expected_mime !== $image_info['mime'] ) {
+					$failure = true;
+					return $tag;
+				}
+
+				$extension = 'image/webp' === $expected_mime ? 'webp' : ( 'image/png' === $expected_mime ? 'png' : 'jpg' );
+				$upload = wp_upload_bits( 'dtb-blog-inline-' . wp_generate_uuid4() . '.' . $extension, null, $bytes );
+				if ( ! is_array( $upload ) || ! empty( $upload['error'] ) || empty( $upload['file'] ) || empty( $upload['url'] ) ) {
+					$failure = true;
+					return $tag;
+				}
+
+				$attachment_id = wp_insert_attachment(
+					[ 'post_mime_type' => $expected_mime, 'post_title' => 'DTB Blog inline image', 'post_status' => 'inherit' ],
+					$upload['file'],
+					0,
+					true
+				);
+				if ( is_wp_error( $attachment_id ) || (int) $attachment_id < 1 ) {
+					wp_delete_file( $upload['file'] );
+					$failure = true;
+					return $tag;
+				}
+
+				$attachment_id = (int) $attachment_id;
+				$attachment_ids[] = $attachment_id;
+				$metadata = wp_generate_attachment_metadata( $attachment_id, $upload['file'] );
+				if ( is_array( $metadata ) ) { wp_update_attachment_metadata( $attachment_id, $metadata ); }
+				if ( preg_match( '~\balt\s*=\s*(["\'])(.*?)\1~is', $tag, $alt_match ) ) {
+					update_post_meta( $attachment_id, '_wp_attachment_image_alt', sanitize_text_field( html_entity_decode( $alt_match[2], ENT_QUOTES | ENT_HTML5, 'UTF-8' ) ) );
+				}
+
+				$url = wp_get_attachment_url( $attachment_id );
+				if ( ! is_string( $url ) || '' === $url ) {
+					$failure = true;
+					return $tag;
+				}
+				return str_replace( $source_match[0], 'src=' . $source_match[1] . esc_url( $url ) . $source_match[1], $tag );
+			},
+			$html
+		);
+
+		if ( ! is_string( $prepared ) || $failure ) {
+			self::delete_inline_images( $attachment_ids );
+			return new WP_Error( 'dtb_blog_inline_image_invalid', 'An embedded article image could not be saved.' );
+		}
+
+		return [ 'content' => $prepared, 'attachment_ids' => $attachment_ids ];
+	}
+
+	/** Remove attachments created by a failed post save. */
+	private static function delete_inline_images( array $attachment_ids ): void {
+		foreach ( $attachment_ids as $attachment_id ) {
+			wp_delete_attachment( absint( $attachment_id ), true );
+		}
 	}
 
 	public static function trash(): void {
