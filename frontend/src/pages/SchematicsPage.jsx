@@ -21,6 +21,7 @@
  */
 import { useCallback, useLayoutEffect, useRef } from 'react';
 import { useLocation } from 'react-router-dom';
+import storefrontPublicRoutes from '../../public/storefront-public-routes.json';
 import AppErrorBoundary from '../components/system/AppErrorBoundary';
 import SEOHead from '../components/shared/SEOHead';
 import InteriorPageHero from '../components/shared/InteriorPageHero.jsx';
@@ -124,7 +125,7 @@ function SchematicsPageInner() {
 
   const title = activeCategory
     ? `${activeBrand.name} ${activeCategory.name} Replacement Parts`
-    : activeBrand ? `${activeBrand.name} Replacement Parts` : 'Replacement Parts';
+    : activeBrand ? `${activeBrand.name} Replacement Parts` : storefrontPublicRoutes.routes['/parts'].title;
   const description = activeCategory
     ? `Browse ${activeBrand.name} ${activeCategory.name.toLowerCase()} schematics and find parts linked to each tool diagram.`
     : activeBrand
@@ -163,7 +164,7 @@ function SchematicsPageInner() {
         <InteriorPageHero
           id="dtb-schematics-hero-title"
           breadcrumbs={[{ label: 'Home', path: '/' }, { label: 'Replacement Parts' }]}
-          title="Replacement Parts"
+          title={storefrontPublicRoutes.routes['/parts'].heading}
           description=""
         />
       )}

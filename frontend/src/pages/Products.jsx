@@ -1,6 +1,7 @@
 import { useLocation } from 'react-router-dom';
 import ProductsCatalogPlatform from './ProductsCatalogPlatform.jsx';
 import InteriorPageHero from '../components/shared/InteriorPageHero.jsx';
+import storefrontPublicRoutes from '../../public/storefront-public-routes.json';
 import './products.css';
 import './products-selector.css';
 import '../styles/tool-selector.css';
@@ -10,7 +11,7 @@ function ProductsHero() {
   return (
     <InteriorPageHero
       id="dtb-products-hero-title"
-      title="All Products"
+      title={storefrontPublicRoutes.routes['/products'].heading}
       description="Professional drywall tools, parts and supplies."
       breadcrumbs={[{ label: 'Home', path: '/' }, { label: 'All Products' }]}
     />

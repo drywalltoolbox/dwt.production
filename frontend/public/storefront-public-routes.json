@@ -27,9 +27,9 @@
       ]
     },
     "/products": {
-      "title": "Drywall Tools & Replacement Parts",
+      "title": "Drywall Taping & Finishing Tools",
       "description": "Shop professional drywall tools, automatic tapers, finishing boxes, corner tools and replacement parts from leading brands. Compare models and verify fit.",
-      "heading": "Shop Professional Drywall Tools and Parts",
+      "heading": "Drywall Taping & Finishing Tools",
       "intro": "Browse professional drywall tools, finishing equipment, and replacement parts for contractors. Use brand and category filters to narrow the catalog, then review product details and compatibility before ordering.",
       "sections": [
         { "heading": "Find tools by brand or category", "text": "Compare equipment for taping, applying joint compound, finishing corners, and completing drywall work. Brand and category pages help narrow the catalog to the tools and supplies that fit your work." },
@@ -60,7 +60,7 @@
     "/parts": {
       "title": "Drywall Tool Replacement Parts & Schematics",
       "description": "Find drywall tool replacement parts by brand, model, or part number. Use interactive schematics to identify callouts, then verify fit before ordering.",
-      "heading": "Replacement Parts",
+      "heading": "Drywall Tool Replacement Parts & Schematics",
       "intro": "Choose a brand to browse replacement parts and tool diagrams.",
       "sections": [],
       "links": []

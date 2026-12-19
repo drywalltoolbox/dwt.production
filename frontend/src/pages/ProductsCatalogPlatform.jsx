@@ -10,6 +10,7 @@ import Pagination from '../components/catalog/Pagination';
 import ProductShoppingCard from '../components/ui/ProductShoppingCard';
 import ProductModal from '../components/product/ProductModal';
 import ProductDetailPlatform from '../components/product/ProductDetailPlatform';
+import storefrontPublicRoutes from '../../public/storefront-public-routes.json';
 import Toast from '../components/ui/Toast';
 import { ProductSkeletonGrid } from '../components/catalog/ProductShoppingCardSkeleton';
 import ProductsBrandSelector from '../components/catalog/ProductsBrandSelector.jsx';
@@ -701,7 +702,9 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     ? `Shop ${brandSeoName} by Category`
     : isBrandSelectorRoute
       ? 'Drywall Tool Brands'
-      : categorySeoTitle;
+      : !isPartsPage && !isCategoryPageRoute && !searchQuery && location.pathname === '/products'
+        ? storefrontPublicRoutes.routes['/products'].title
+        : categorySeoTitle;
   const categorySeoDescription = isCategoryPageRoute
     ? (isProductBrandCategoryRoute
       ? `Browse ${selectedBrandFacet?.label || canonicalBrandLabel(selectedBrand)} ${categoryMeta?.label || formatCategoryLabel(routeCategorySlug)} products from Drywall Toolbox.`
