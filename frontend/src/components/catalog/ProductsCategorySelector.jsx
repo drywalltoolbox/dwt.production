@@ -7,6 +7,7 @@ import { resolveCategoryThumbnail } from '../../utils/categoryThumbnailImages.js
 import { MediaSelectorCard, SelectorGrid } from '../selectors/SelectorCards.jsx';
 import { buildCategoryPageUrl } from '../../utils/catalogFacets.js';
 import ShopByToolType from './ShopByToolType.jsx';
+import BrandCatalogLoadingScreen from '../routing/BrandCatalogLoadingScreen.jsx';
 import './products-selector.css';
 
 const ALL_PRODUCTS_CATEGORY = {
@@ -320,6 +321,10 @@ export default function ProductsCategorySelector({
       ...normalizedCategories.filter((category) => !['all-products', 'all_products'].includes(String(category?.slug || category?.key || '').toLowerCase())),
     ]
     : normalizedCategories;
+
+  if (compactBrandRail && !partsSelector && loading && normalizedCategories.length === 0) {
+    return <BrandCatalogLoadingScreen brand={brandSlug || brand} />;
+  }
 
   return (
     <div className={`product-selector${logoOnlyHeader ? ' product-selector--brand-products' : ''}${schematicSelector ? ' product-selector--schematics' : ''}${partsSelector ? ' product-selector--parts-selector' : ''}`}>

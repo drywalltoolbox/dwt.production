@@ -1,0 +1,144 @@
+.dtb-brand-transition {
+  --dtb-brand-blue: var(--dtb-primary, #2255ee);
+  position: relative;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  min-height: max(460px, calc(100svh - var(--header-height, 72px)));
+  padding: clamp(2.5rem, 8vw, 6rem) 1.25rem;
+  color: #f8fbff;
+  background:
+    radial-gradient(ellipse at 50% 48%, rgba(20, 88, 232, .2), transparent 43%),
+    linear-gradient(135deg, #071326 0%, #0a1b38 52%, #061126 100%);
+}
+
+.dtb-brand-transition__grid {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  opacity: .2;
+  background-image: linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(90deg, transparent, #000 24%, #000 76%, transparent);
+}
+
+.dtb-brand-transition__accent {
+  position: absolute;
+  z-index: -1;
+  width: min(45vw, 34rem);
+  height: 1.2rem;
+  background: linear-gradient(90deg, transparent, var(--dtb-brand-blue), #56a2ff, transparent);
+  opacity: .8;
+  transform: rotate(-42deg);
+  filter: drop-shadow(0 0 18px rgba(20, 88, 232, .7));
+}
+
+.dtb-brand-transition__accent--top { top: 17%; right: -12%; }
+.dtb-brand-transition__accent--bottom { bottom: 17%; left: -12%; }
+
+.dtb-brand-transition__content {
+  width: min(100%, 34rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: dtb-brand-transition-in 420ms cubic-bezier(.16, 1, .3, 1) both;
+}
+
+.dtb-brand-transition__eyebrow {
+  margin-bottom: 1.25rem;
+  color: #90b8ff;
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+
+.dtb-brand-transition__logo {
+  display: block;
+  width: auto;
+  max-width: min(68vw, 17rem);
+  height: clamp(3rem, 9vw, 4.75rem);
+  object-fit: contain;
+  margin-bottom: 1.1rem;
+  filter: drop-shadow(0 8px 22px rgba(0, 0, 0, .25));
+}
+
+.dtb-brand-transition__title {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(1.75rem, 5vw, 3.25rem);
+  font-weight: 800;
+  letter-spacing: -.045em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.dtb-brand-transition__message {
+  margin: 1rem 0 1.5rem;
+  color: #c7d6ed;
+  font-size: clamp(.95rem, 2.5vw, 1.1rem);
+}
+
+.dtb-brand-transition__progress {
+  position: relative;
+  display: block;
+  width: min(15rem, 70%);
+  height: 3px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: rgba(255,255,255,.18);
+}
+
+.dtb-brand-transition__progress > span {
+  position: absolute;
+  inset: 0 auto 0 -42%;
+  width: 42%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, transparent, #4d91ff, #d9e9ff, transparent);
+  animation: dtb-brand-transition-progress 1.35s ease-in-out infinite;
+}
+
+.dtb-page-transition__content[data-route-enter='brand'] {
+  animation: dtb-brand-route-reveal var(--dtb-motion-duration-normal, 420ms)
+    var(--dtb-motion-ease-emphasized, cubic-bezier(.16, 1, .3, 1)) both;
+  will-change: transform, opacity;
+}
+
+.dtb-page-transition__content[data-route-enter='brand'][data-route-direction='0'] {
+  animation-name: dtb-brand-route-replace;
+}
+
+@keyframes dtb-brand-transition-progress {
+  to { transform: translateX(340%); }
+}
+
+@keyframes dtb-brand-transition-in {
+  from { opacity: 0; transform: translateY(12px) scale(.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes dtb-brand-route-reveal {
+  from { opacity: 0; clip-path: inset(0 0 2%); transform: translateX(var(--dtb-route-enter-offset, 22px)); }
+  to { opacity: 1; clip-path: inset(0); transform: translateX(0); }
+}
+
+@keyframes dtb-brand-route-replace {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 640px) {
+  .dtb-brand-transition { min-height: max(400px, calc(100svh - var(--header-height, 72px))); }
+  .dtb-brand-transition__grid { background-size: 36px 36px; }
+  .dtb-brand-transition__accent { width: 65vw; height: .8rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dtb-brand-transition__content,
+  .dtb-brand-transition__progress > span,
+  .dtb-page-transition__content[data-route-enter='brand'] { animation: none; will-change: auto; }
+  .dtb-brand-transition__progress > span { inset-inline-start: 0; width: 100%; opacity: .75; }
+}

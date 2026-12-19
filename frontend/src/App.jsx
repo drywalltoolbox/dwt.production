@@ -3,6 +3,8 @@ import { useState, useEffect, useLayoutEffect, Suspense, lazy, useCallback, useR
 import { LazyMotion } from 'framer-motion';
 import loadMotionFeatures from './motion/asyncFeatures.js';
 import PageTransition from './components/routing/PageTransition';
+import BrandCatalogLoadingScreen from './components/routing/BrandCatalogLoadingScreen.jsx';
+import { canonicalBrandLabel } from './utils/catalogUrlState.js';
 import RouteIntentPrefetcher from './components/routing/RouteIntentPrefetcher.jsx';
 import StorefrontScrollExperience from './components/routing/StorefrontScrollExperience.jsx';
 import { createLazyRoute } from './routing/routeModules.js';
@@ -253,11 +255,27 @@ function RouteBackBar() {
 
 function AppRoutes() {
   const location = useLocation();
+  const navigationType = useNavigationType();
+  const historyIndex = typeof window === 'undefined' ? null : window.history.state?.idx;
+  const previousHistoryIndexRef = useRef(historyIndex);
   const [initialPathname] = useState(location.pathname);
   const isPartsRoute = location.pathname === '/parts' || location.pathname.startsWith('/parts/');
+  const routeDirection = navigationType === 'REPLACE'
+    ? 0
+    : navigationType === 'POP'
+      ? (Number.isFinite(historyIndex) && Number.isFinite(previousHistoryIndexRef.current)
+        ? Math.sign(historyIndex - previousHistoryIndexRef.current)
+        : 1)
+      : 1;
+  const routeEnterOffset = `${routeDirection * 22}px`;
+  const brandRouteMatch = location.pathname.match(/^\/products\/brands\/([^/]+)\/?$/);
+  const brandSlug = brandRouteMatch?.[1] || '';
+  const brandLoadingFallback = brandRouteMatch
+    ? <BrandCatalogLoadingScreen brand={canonicalBrandLabel(brandSlug) || brandSlug} />
+    : null;
   const productSelectorElement = <Products title="Products" isPartsFilter={0} />;
   const routes = (
-    <Suspense fallback={null}>
+    <Suspense fallback={brandLoadingFallback}>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/products" element={<Products forceProductGrid title="Products" isPartsFilter={0} />} />
@@ -328,12 +346,19 @@ function AppRoutes() {
     </Suspense>
   );
 
+  useLayoutEffect(() => {
+    previousHistoryIndexRef.current = Number.isFinite(historyIndex) ? historyIndex : null;
+  }, [historyIndex, location.key]);
+
   if (location.pathname === '/checkout') return routes;
 
   return (
     <PageTransition
       key={isPartsRoute ? 'parts-route' : location.pathname}
       animate={initialPathname !== location.pathname && !isPartsRoute}
+      variant={brandRouteMatch ? 'brand' : 'default'}
+      direction={routeDirection}
+      enterOffset={routeEnterOffset}
     >
       {routes}
     </PageTransition>
