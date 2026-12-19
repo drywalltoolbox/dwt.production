@@ -132,8 +132,10 @@ export function parseToolPartsPath(pathname = '', catalogItems = []) {
     if (catalogItems.length === 0) {
       return { brandId, schematicId, page: 1, variant: decodeURIComponent(variantSlug) };
     }
-    const item = catalogItems.find((candidate) => String(candidate?.id) === schematicId
-      && String(candidate?.category?.id || candidate?.category_id || '').toLowerCase() === decodeURIComponent(categorySlug).toLowerCase());
+    // Tool identity comes from the exact brand-prefixed `*-parts` slug. Older
+    // public links can carry a stale category segment, so do not let that
+    // secondary route label hide an otherwise exact schematic record.
+    const item = catalogItems.find((candidate) => String(candidate?.id).toLowerCase() === schematicId);
     return item ? { brandId, schematicId, page: 1, variant: decodeURIComponent(variantSlug) } : null;
   }
   const categoryPageMatch = String(pathname).match(/^\/parts\/([^/]+)\/(?:categories\/)?([^/]+)\/([^/]+-parts)\/([^/]+)\/?$/);
@@ -142,8 +144,9 @@ export function parseToolPartsPath(pathname = '', catalogItems = []) {
     if (!brandId) return null;
     const [, , categorySlug, toolPartsSlug, pageSlug] = categoryPageMatch;
     const schematicId = `${getSchematicIdPrefix(brandId)}-${toolPartsSlug.slice(0, -6)}`;
-    const item = catalogItems.find((candidate) => String(candidate?.id) === schematicId
-      && String(candidate?.category?.id || candidate?.category_id || '').toLowerCase() === decodeURIComponent(categorySlug).toLowerCase());
+    // Resolve by the exact tool identity first; category slugs in established
+    // links may predate the catalog's current category assignment.
+    const item = catalogItems.find((candidate) => String(candidate?.id).toLowerCase() === schematicId);
     if (!item && catalogItems.length === 0) {
       const normalizedSlug = decodeURIComponent(pageSlug).toLowerCase();
       const pageMatch = normalizedSlug.match(/^page-?(\d+)$/);
@@ -151,20 +154,21 @@ export function parseToolPartsPath(pathname = '', catalogItems = []) {
     }
     if (!item) return null;
     const normalizedSlug = decodeURIComponent(pageSlug).toLowerCase();
-    const page = Array.isArray(item.pages) ? item.pages.find((candidate) => schematicPageSlug(candidate) === normalizedSlug) : null;
-    if (page) return { brandId, schematicId, page: Number(page.page_number), variant: null };
-
     // A one-sheet schematic may use a final path segment for its selected
-    // size/SKU. Multi-sheet records reserve that segment for the sheet slug.
     const pages = Array.isArray(item.pages) ? item.pages.filter((candidate) => Number(candidate?.page_number) > 0) : [];
-    if (pages.length > 1) return null;
     const options = Array.isArray(item.variant_options) ? item.variant_options : [];
     const matches = options.filter((option) => [option?.sku, option?.key].some((value) => (
       String(value || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') === normalizedSlug
     )));
-    return matches.length === 1
-      ? { brandId, schematicId, page: pages[0] ? Number(pages[0].page_number) : 1, variant: normalizedSlug }
-      : null;
+    if (matches.length === 1) {
+      return { brandId, schematicId, page: pages[0] ? Number(pages[0].page_number) : 1, variant: normalizedSlug };
+    }
+    if (matches.length > 1) return null;
+
+    // If the same segment is also a SKU, the exact catalog variant takes
+    // precedence; otherwise resolve the semantic page slug.
+    const page = pages.find((candidate) => schematicPageSlug(candidate) === normalizedSlug);
+    return page ? { brandId, schematicId, page: Number(page.page_number), variant: null } : null;
   }
   const categoryMatch = String(pathname).match(/^\/parts\/([^/]+)\/(?:categories\/)?([^/]+)\/([^/]+)\/?$/);
   if (categoryMatch) {

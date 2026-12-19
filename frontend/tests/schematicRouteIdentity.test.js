@@ -6,6 +6,7 @@ import {
   getSchematicIdFromRoute,
   getSchematicIdPrefix,
   getSchematicToolSlug,
+  parseToolPartsPath,
 } from '../src/data/schematicBrands.js';
 
 test('TapeTech route identity maps the public brand ID to its established record prefix', () => {
@@ -43,4 +44,36 @@ test('brands whose route and record prefixes match retain their existing route i
   assert.equal(getSchematicIdFromRoute('columbia', 'angle-head'), 'columbia-angle-head');
   assert.equal(getSchematicToolSlug('columbia-angle-head', 'columbia'), 'angle-head');
   assert.equal(buildSchematicDetailPath('columbia-angle-head', 'columbia', '2.5AH'), '/parts/schematics/columbia/angle-head/2-5ah');
+});
+
+test('established category-page routes resolve exact tool identity despite a stale category slug', () => {
+  const catalog = [{
+    id: 'columbia-angle-head',
+    brand: { id: 'columbia' },
+    category: { id: 'angleheads' },
+    pages: [{ page_number: 1, label: '3.5AH', route_slug: '3-5ah' }],
+    variant_options: [{ sku: '3.5AH', key: '3.5AH' }],
+  }];
+
+  assert.deepEqual(
+    parseToolPartsPath('/parts/columbia-tools-parts/automatic-tapers/angle-head-parts/3-5ah', catalog),
+    { brandId: 'columbia', schematicId: 'columbia-angle-head', page: 1, variant: '3-5ah' },
+  );
+});
+
+test('multi-page tool routes continue to resolve their page when the category slug differs', () => {
+  const catalog = [{
+    id: 'columbia-predator-taper',
+    brand: { id: 'columbia' },
+    category: { id: 'automatic-tapers' },
+    pages: [
+      { page_number: 1, label: 'Predator Taper Body', route_slug: 'predator-taper-body' },
+      { page_number: 2, label: 'Predator Taper Head', route_slug: 'predator-taper-head' },
+    ],
+  }];
+
+  assert.deepEqual(
+    parseToolPartsPath('/parts/columbia-tools-parts/old-category/predator-taper-parts/predator-taper-head', catalog),
+    { brandId: 'columbia', schematicId: 'columbia-predator-taper', page: 2, variant: null },
+  );
 });
