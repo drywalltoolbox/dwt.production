@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useReducedMotion } from 'framer-motion';
 import RepairHero from '../RepairHero';
+import storefrontPublicRoutes from '../../../public/storefront-public-routes.json';
 import { HOME_HERO_CAMPAIGNS, HOME_HERO_CAMPAIGN_COUNT } from './homeHeroCampaigns.js';
 import { RESPONSIVE_HERO_MEDIA, RESPONSIVE_HERO_MEDIA_QUERY } from '@assets/media/responsiveHeroMedia.js';
 import { getResponsiveImageSource } from '../media/ResponsivePicture.jsx';
@@ -32,6 +33,7 @@ function HomeHeroSlide({ campaign, reduceMotion, isActive, isEntering = false, i
         <RepairHero
           campaign={campaign}
           titleId={isActive ? titleId : null}
+          pageHeading={storefrontPublicRoutes.routes[standalone ? '/repairs' : '/'].heading}
           media={media}
           homeSlide
           isActive={isActive}

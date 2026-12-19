@@ -8,7 +8,7 @@
     "/": {
       "title": "Professional Drywall Tools, Parts & Repair",
       "description": "Shop professional drywall tools and replacement parts. Browse tool schematics and explore repair services from Drywall Toolbox.",
-      "heading": "Professional Drywall Tools, Parts and Repair",
+      "heading": "Drywall Toolbox: Professional Drywall Tools, Parts & Repair",
       "intro": "Shop professional drywall tools and replacement parts, browse tools by category or manufacturer, and find service options for the equipment you use on the job.",
       "sections": [
         { "heading": "Tools for drywall finishing", "text": "Browse professional taping and finishing equipment by product, category, or manufacturer." },
@@ -84,7 +84,7 @@
     "/repairs": {
       "title": "Drywall Tool Repair Services",
       "description": "Explore repair for TapeTech, Columbia, Asgard and other drywall finishing tools. Compare service paths and review the process before starting a request.",
-      "heading": "Drywall Tool Repair Services",
+      "heading": "Drywall Tool Repair Services at Drywall Toolbox",
       "intro": "Explore repair and service options for professional drywall tools. Review the available package paths and how inspection, estimates, and customer approval work before sending a tool in.",
       "sections": [
         { "heading": "Choose a service path", "text": "Compare standard repair packages with diagnostic, quote-first service. The appropriate path depends on the tool and the work it needs." },

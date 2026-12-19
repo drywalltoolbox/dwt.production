@@ -216,10 +216,10 @@
   }
   .dtb-home-page .home-hero__repair-surface .repair-hero.repair-hero--home-slide .repair-hero__content { width: 100%; max-width: 36rem; margin: 0; padding: 0; align-items: flex-start; text-align: left; transform: translateY(clamp(.75rem, 4.5vw, 1.125rem)); }
   .dtb-home-page .home-hero__slide[data-campaign="tools"] .home-hero__repair-surface .repair-hero.repair-hero--home-slide .repair-hero__content { transform: translateY(clamp(2rem, 10vw, 2.5rem)); }
-  .dtb-home-page .home-hero__repair-surface .repair-hero.repair-hero--home-slide h1,
+  .dtb-home-page .home-hero__repair-surface .repair-hero.repair-hero--home-slide .repair-hero__heading,
   .dtb-home-page .home-hero__repair-surface .repair-hero.repair-hero--home-slide .repair-hero__lead { max-width: 100%; text-align: left; }
-  .dtb-home-page .home-hero__repair-surface .repair-hero.repair-hero--home-slide h1 { align-items: flex-start; margin-bottom: clamp(1.25rem, 5vw, 1.5rem); font-size: clamp(2.5rem, 12.5vw, 3.25rem); line-height: .94; letter-spacing: -.045em; }
-  .dtb-home-page .home-hero__repair-surface .repair-hero.repair-hero--home-slide h1 .repair-hero__title-line { line-height: .98; }
+  .dtb-home-page .home-hero__repair-surface .repair-hero.repair-hero--home-slide .repair-hero__heading { align-items: flex-start; margin-bottom: clamp(1.25rem, 5vw, 1.5rem); font-size: clamp(2.5rem, 12.5vw, 3.25rem); line-height: .94; letter-spacing: -.045em; }
+  .dtb-home-page .home-hero__repair-surface .repair-hero.repair-hero--home-slide .repair-hero__heading .repair-hero__title-line { line-height: .98; }
   .dtb-home-page .home-hero__repair-surface .repair-hero.repair-hero--home-slide .repair-eyebrow { justify-content: flex-start; font-size: clamp(.7rem, 2.8vw, .78rem); }
   .dtb-home-page .home-hero__repair-surface .repair-hero.repair-hero--home-slide .repair-hero__lead { max-width: 42ch; margin-bottom: clamp(1.25rem, 4.5vw, 1.5rem); font-size: clamp(.875rem, 3.6vw, 1rem); font-weight: 450; line-height: 1.45; letter-spacing: -.01em; }
   .dtb-home-page .home-hero__repair-surface .repair-hero.repair-hero--home-slide .repair-hero__actions { width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.5rem, 2.5vw, .75rem); }
@@ -246,7 +246,7 @@
     pointer-events: none;
   }
 
-  .dtb-home-page .home-hero .home-hero__repair-surface .repair-hero.repair-hero--home-slide h1 {
+  .dtb-home-page .home-hero .home-hero__repair-surface .repair-hero.repair-hero--home-slide .repair-hero__heading {
     text-shadow: 0 2px 12px rgba(2, 10, 25, .38);
   }
 
@@ -457,7 +457,7 @@
 
 /* Keep the first mobile paint calm and avoid clip-path animation work in Safari. */
 @media (max-width: 767px) {
-  .home-hero__slide[aria-hidden="false"] .repair-hero h1 .repair-hero__title-line,
+  .home-hero__slide[aria-hidden="false"] .repair-hero .repair-hero__heading .repair-hero__title-line,
   .home-hero__slide[aria-hidden="false"] .repair-hero__lead,
   .home-hero__slide[aria-hidden="false"] .repair-hero__actions {
     animation: none !important;
@@ -548,7 +548,7 @@
   width: min(760px, 60%);
 }
 
-.home-hero__slide[data-campaign="tools"] .repair-hero h1 {
+.home-hero__slide[data-campaign="tools"] .repair-hero .repair-hero__heading {
   max-width: 15ch;
   margin-bottom: clamp(12px, 1.5vw, 20px);
   font-size: clamp(2.75rem, 5.2vw, 5rem);
@@ -579,7 +579,7 @@
     width: min(100%, 32rem);
   }
 
-  .home-hero__slide[data-campaign="tools"] .repair-hero h1 {
+  .home-hero__slide[data-campaign="tools"] .repair-hero .repair-hero__heading {
     max-width: 100%;
     font-size: clamp(1.55rem, 7.6vw, 2.75rem);
     line-height: .99;
@@ -599,7 +599,7 @@
     width: min(980px, 62%);
   }
 
-  .home-hero__slide[data-campaign] .repair-hero h1 {
+  .home-hero__slide[data-campaign] .repair-hero .repair-hero__heading {
     max-width: 100%;
     margin-bottom: clamp(14px, 1.25vw, 22px);
     font-size: clamp(3.5rem, 4.6vw, 5.5rem);
@@ -607,7 +607,7 @@
     letter-spacing: -.06em;
   }
 
-  .home-hero__slide[data-campaign] .repair-hero h1 .repair-hero__title-line {
+  .home-hero__slide[data-campaign] .repair-hero .repair-hero__heading .repair-hero__title-line {
     white-space: nowrap;
   }
 
@@ -647,7 +647,7 @@
 
 /* Shared hero type palette: enforce clean white primary lines and the exact
    DTB brand blue accent above the older shared gradient text treatments. */
-.home-hero__slide[data-campaign] .repair-hero h1 .repair-hero__title-line--primary {
+.home-hero__slide[data-campaign] .repair-hero .repair-hero__heading .repair-hero__title-line--primary {
   color: #fff;
   background: none;
   -webkit-background-clip: border-box;
@@ -657,7 +657,7 @@
   text-shadow: 0 2px 8px rgba(5, 12, 27, .34), 0 10px 24px rgba(5, 12, 27, .1);
 }
 
-.home-hero__slide[data-campaign] .repair-hero h1 .repair-hero__title-line--accent {
+.home-hero__slide[data-campaign] .repair-hero .repair-hero__heading .repair-hero__title-line--accent {
   color: #2255EE;
   background: none;
   -webkit-background-clip: border-box;
@@ -670,27 +670,27 @@
 
 /* Treat the three title lines as one lockup with a precise rhythm and a clear
    color hierarchy. */
-.home-hero__slide[data-campaign] .repair-hero h1 {
+.home-hero__slide[data-campaign] .repair-hero .repair-hero__heading {
   font-weight: 850;
   letter-spacing: -.06em;
 }
 
-.home-hero__slide[data-campaign] .repair-hero h1 .repair-hero__title-line {
+.home-hero__slide[data-campaign] .repair-hero .repair-hero__heading .repair-hero__title-line {
   display: block;
 }
 
 /* A crisp upward mask reveal draws the eye to each incoming campaign without
    blur, shimmer, or motion after the title settles. */
-.home-hero__slide[aria-hidden="false"]:not(.home-hero__slide--entering) .repair-hero h1 .repair-hero__title-line {
+.home-hero__slide[aria-hidden="false"]:not(.home-hero__slide--entering) .repair-hero .repair-hero__heading .repair-hero__title-line {
   transform-origin: left center;
   animation: homeHeroTitleReveal 720ms cubic-bezier(.18, .78, .22, 1) both;
 }
 
-.home-hero__slide[aria-hidden="false"]:not(.home-hero__slide--entering) .repair-hero h1 .repair-hero__title-line:nth-child(2) {
+.home-hero__slide[aria-hidden="false"]:not(.home-hero__slide--entering) .repair-hero .repair-hero__heading .repair-hero__title-line:nth-child(2) {
   animation-delay: 100ms;
 }
 
-.home-hero__slide[aria-hidden="false"]:not(.home-hero__slide--entering) .repair-hero h1 .repair-hero__title-line:nth-child(3) {
+.home-hero__slide[aria-hidden="false"]:not(.home-hero__slide--entering) .repair-hero .repair-hero__heading .repair-hero__title-line:nth-child(3) {
   animation-delay: 200ms;
 }
 
@@ -713,7 +713,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .home-hero__slide[aria-hidden="false"]:not(.home-hero__slide--entering) .repair-hero h1 .repair-hero__title-line,
+  .home-hero__slide[aria-hidden="false"]:not(.home-hero__slide--entering) .repair-hero .repair-hero__heading .repair-hero__title-line,
   .home-hero__slide[aria-hidden="false"]:not(.home-hero__slide--entering) .repair-hero__lead,
   .home-hero__slide[aria-hidden="false"]:not(.home-hero__slide--entering) .repair-hero__actions {
     animation: none;
