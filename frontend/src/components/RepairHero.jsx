@@ -40,8 +40,10 @@ export default function RepairHero({
   homeSlide = false,
   showGuarantees = !homeSlide,
   isActive = true,
+  pageHeading,
 }) {
   const actionPresentation = ACTION_PRESENTATION[campaign.id];
+  const Heading = isActive ? 'h1' : 'h2';
 
   return (
     <section
@@ -60,8 +62,8 @@ export default function RepairHero({
       <div className="repair-hero__inner">
         <div className="repair-hero__content">
           {campaign.eyebrow && <p className="repair-eyebrow">{campaign.eyebrow}</p>}
-          <h1 id={titleId}>
-            {campaign.titleLines.map((line, index) => (
+          <Heading id={titleId} className={`repair-hero__heading${pageHeading ? ' repair-hero__heading--page' : ''}`}>
+            {pageHeading || campaign.titleLines.map((line, index) => (
               <span
                 key={line}
                 className={`repair-hero__title-line ${index === campaign.accentLine
@@ -71,7 +73,7 @@ export default function RepairHero({
                 {line}
               </span>
             ))}
-          </h1>
+          </Heading>
           <p className="repair-hero__lead">{campaign.description}</p>
           <div className="repair-hero__actions" aria-label={`${campaign.label} actions`}>
             <Link className="repair-button repair-button--primary" to={campaign.primaryAction.to}>

@@ -67,8 +67,8 @@
   text-transform: uppercase;
 }
 
-.repair-landing .repair-hero h1,
-.home-hero__repair-surface .repair-hero h1 {
+.repair-landing .repair-hero .repair-hero__heading,
+.home-hero__repair-surface .repair-hero .repair-hero__heading {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -87,14 +87,14 @@
 
 @media (min-width: 48rem) {
   /* Keep each display line deliberate while allowing it to fit the copy column. */
-  .home-hero__repair-surface .repair-hero.repair-hero--home-slide h1 {
+  .home-hero__repair-surface .repair-hero.repair-hero--home-slide .repair-hero__heading {
     font-size: clamp(3.4rem, 5.2vw, 5.35rem);
     line-height: 1;
   }
 }
 
-.repair-landing .repair-hero h1 .repair-hero__title-line,
-.home-hero__repair-surface .repair-hero h1 .repair-hero__title-line {
+.repair-landing .repair-hero .repair-hero__heading .repair-hero__title-line,
+.home-hero__repair-surface .repair-hero .repair-hero__heading .repair-hero__title-line {
   display: block;
   flex: none;
   width: fit-content;
@@ -107,16 +107,16 @@
   white-space: nowrap;
 }
 
-.repair-landing .repair-hero h1 .repair-hero__title-line--primary,
-.home-hero__repair-surface .repair-hero h1 .repair-hero__title-line--primary {
+.repair-landing .repair-hero .repair-hero__heading .repair-hero__title-line--primary,
+.home-hero__repair-surface .repair-hero .repair-hero__heading .repair-hero__title-line--primary {
   color: #fff;
   background: none;
   -webkit-text-fill-color: #fff;
   text-shadow: 0 2px 12px rgba(0, 0, 0, .28);
 }
 
-.repair-landing .repair-hero h1 .repair-hero__title-line--accent,
-.home-hero__repair-surface .repair-hero h1 .repair-hero__title-line--accent {
+.repair-landing .repair-hero .repair-hero__heading .repair-hero__title-line--accent,
+.home-hero__repair-surface .repair-hero .repair-hero__heading .repair-hero__title-line--accent {
   color: #2255ee;
   background: none;
   -webkit-text-fill-color: #2255ee;
@@ -339,15 +339,15 @@
     padding: 0;
   }
 
-  .repair-landing .repair-hero h1,
-  .home-hero__repair-surface .repair-hero h1 {
+  .repair-landing .repair-hero .repair-hero__heading,
+  .home-hero__repair-surface .repair-hero .repair-hero__heading {
     margin-bottom: 18px;
     font-size: clamp(3rem, 6.4vw, 4.25rem);
     line-height: .94;
   }
 
-  .repair-landing .repair-hero h1 .repair-hero__title-line,
-  .home-hero__repair-surface .repair-hero h1 .repair-hero__title-line { white-space: nowrap; }
+  .repair-landing .repair-hero .repair-hero__heading .repair-hero__title-line,
+  .home-hero__repair-surface .repair-hero .repair-hero__heading .repair-hero__title-line { white-space: nowrap; }
 
   .repair-landing .repair-hero__actions,
   .home-hero__repair-surface .repair-hero__actions { gap: 12px; flex-wrap: wrap; }
@@ -402,8 +402,8 @@
     padding: 0;
   }
 
-  .repair-landing .repair-hero h1,
-  .home-hero__repair-surface .repair-hero h1 {
+  .repair-landing .repair-hero .repair-hero__heading,
+  .home-hero__repair-surface .repair-hero .repair-hero__heading {
     margin-bottom: 20px;
     font-size: clamp(4rem, 5.2vw, 5.5rem);
     font-weight: 820;
@@ -411,8 +411,8 @@
     letter-spacing: -.06em;
   }
 
-  .repair-landing .repair-hero h1 .repair-hero__title-line,
-  .home-hero__repair-surface .repair-hero h1 .repair-hero__title-line { white-space: nowrap; }
+  .repair-landing .repair-hero .repair-hero__heading .repair-hero__title-line,
+  .home-hero__repair-surface .repair-hero .repair-hero__heading .repair-hero__title-line { white-space: nowrap; }
 }
 
 @media (min-width: 64rem) and (max-width: 79.99rem) {
@@ -422,8 +422,8 @@
   .repair-landing .repair-hero__content,
   .home-hero__repair-surface .repair-hero__content { width: 74%; }
 
-  .repair-landing .repair-hero h1,
-  .home-hero__repair-surface .repair-hero h1 { font-size: clamp(3.6rem, 5vw, 4.4rem); }
+  .repair-landing .repair-hero .repair-hero__heading,
+  .home-hero__repair-surface .repair-hero .repair-hero__heading { font-size: clamp(3.6rem, 5vw, 4.4rem); }
 
   .repair-landing .repair-hero__actions,
   .home-hero__repair-surface .repair-hero__actions { gap: 10px; }
@@ -550,16 +550,16 @@
     letter-spacing: .15em;
   }
 
-  .repair-landing .repair-hero h1,
-  .home-hero__repair-surface .repair-hero h1 {
+  .repair-landing .repair-hero .repair-hero__heading,
+  .home-hero__repair-surface .repair-hero .repair-hero__heading {
     margin-bottom: 12px;
     font-size: clamp(30px, 8.2vw, 40px);
     line-height: .96;
     letter-spacing: -.055em;
   }
 
-  .repair-landing .repair-hero h1 .repair-hero__title-line,
-  .home-hero__repair-surface .repair-hero h1 .repair-hero__title-line { white-space: normal; }
+  .repair-landing .repair-hero .repair-hero__heading .repair-hero__title-line,
+  .home-hero__repair-surface .repair-hero .repair-hero__heading .repair-hero__title-line { white-space: normal; }
 
   .repair-landing .repair-hero__lead,
   .home-hero__repair-surface .repair-hero__lead {
@@ -669,7 +669,7 @@
     border-radius: 2px;
     background: #2255ee;
   }
-  .repair-landing .repair-hero h1 {
+  .repair-landing .repair-hero .repair-hero__heading {
     max-width: 52%;
     margin-bottom: 10px;
     font-size: clamp(30px, 9.4vw, 58px);
@@ -731,7 +731,7 @@
 }
 @media (max-width: 360px) {
   .repair-landing .repair-hero__actions { grid-template-columns: minmax(0, 1fr); }
-  .repair-landing .repair-hero h1, .repair-landing .repair-hero__lead { max-width: 65%; }
+  .repair-landing .repair-hero .repair-hero__heading, .repair-landing .repair-hero__lead { max-width: 65%; }
 }
 
 .repair-button__mobile-label { display: none; }
@@ -793,7 +793,7 @@
     justify-content: flex-start;
     margin-bottom: 8px;
   }
-  .home-hero__repair-surface .repair-hero h1 {
+  .home-hero__repair-surface .repair-hero .repair-hero__heading {
     align-items: flex-start;
     max-width: 100%;
     margin-bottom: 14px;
@@ -898,7 +898,7 @@
   content: '';
 }
 
-.home-hero__repair-surface .repair-hero h1 {
+.home-hero__repair-surface .repair-hero .repair-hero__heading {
   max-width: 100%;
   width: 100%;
   margin-bottom: 18px;
@@ -911,11 +911,11 @@
   text-transform: uppercase;
 }
 
-.home-hero__repair-surface .repair-hero h1 .repair-hero__title-line {
+.home-hero__repair-surface .repair-hero .repair-hero__heading .repair-hero__title-line {
   line-height: 1;
 }
 
-.home-hero__repair-surface .repair-hero h1::before {
+.home-hero__repair-surface .repair-hero .repair-hero__heading::before {
   position: absolute;
   z-index: -1;
   inset: -24% -18% -22% -16%;
@@ -932,8 +932,8 @@
   content: '';
 }
 
-.home-hero__repair-surface .repair-hero h1 .repair-hero__title-line--primary,
-.home-hero__repair-surface .repair-hero h1 .repair-hero__title-line--accent {
+.home-hero__repair-surface .repair-hero .repair-hero__heading .repair-hero__title-line--primary,
+.home-hero__repair-surface .repair-hero .repair-hero__heading .repair-hero__title-line--accent {
   filter: none;
 }
 
@@ -1098,7 +1098,7 @@
     letter-spacing: 0.1em;
   }
 
-  .home-hero__repair-surface .repair-hero h1 {
+  .home-hero__repair-surface .repair-hero .repair-hero__heading {
     max-width: 100%;
     width: 100%;
     margin-bottom: 14px;
@@ -1109,12 +1109,12 @@
     text-wrap: balance;
   }
 
-  .home-hero__repair-surface .repair-hero h1::before {
+  .home-hero__repair-surface .repair-hero .repair-hero__heading::before {
     inset: -18% -10% -18% -10%;
     filter: blur(22px);
   }
 
-  .home-hero__repair-surface .repair-hero h1 .repair-hero__title-line {
+  .home-hero__repair-surface .repair-hero .repair-hero__heading .repair-hero__title-line {
     line-height: 1;
     white-space: normal;
   }
@@ -1177,11 +1177,26 @@
 }
 
 /* Keep homepage campaign emphasis on the exact DTB brand blue. */
-.home-hero__repair-surface .repair-hero h1 .repair-hero__title-line--accent {
+.home-hero__repair-surface .repair-hero .repair-hero__heading .repair-hero__title-line--accent {
   color: var(--dtb-primary, #2255EE);
   background: none;
   -webkit-background-clip: border-box;
   background-clip: border-box;
   -webkit-text-fill-color: var(--dtb-primary, #2255EE);
   filter: none;
+}
+
+/* Page headings stay readable across both home campaigns and on narrow screens. */
+.home-hero__repair-surface .repair-hero .repair-hero__heading--page {
+  color: white;
+  font-size: clamp(2.25rem, 4.25vw, 4.5rem);
+  line-height: 1.04;
+  text-transform: none;
+  text-wrap: balance;
+}
+
+@media (max-width: 767px) {
+  .home-hero__repair-surface .repair-hero .repair-hero__heading--page {
+    font-size: clamp(1.9rem, 7.5vw, 2.6rem);
+  }
 }

@@ -8,7 +8,7 @@
     "/": {
       "title": "Professional Drywall Tools, Parts & Repair",
       "description": "Shop professional drywall tools and replacement parts. Browse tool schematics and explore repair services from Drywall Toolbox.",
-      "heading": "Professional Drywall Tools, Parts and Repair",
+      "heading": "Drywall Toolbox: Professional Drywall Tools, Parts & Repair",
       "intro": "Shop professional drywall tools and replacement parts, browse tools by category or manufacturer, and find service options for the equipment you use on the job.",
       "sections": [
         { "heading": "Tools for drywall finishing", "text": "Browse professional taping and finishing equipment by product, category, or manufacturer." },
@@ -27,9 +27,9 @@
       ]
     },
     "/products": {
-      "title": "Drywall Taping & Finishing Tools",
+      "title": "Drywall Tools & Replacement Parts",
       "description": "Shop professional drywall tools, automatic tapers, finishing boxes, corner tools and replacement parts from leading brands. Compare models and verify fit.",
-      "heading": "Drywall Taping & Finishing Tools",
+      "heading": "Shop Professional Drywall Tools and Parts",
       "intro": "Browse professional drywall tools, finishing equipment, and replacement parts for contractors. Use brand and category filters to narrow the catalog, then review product details and compatibility before ordering.",
       "sections": [
         { "heading": "Find tools by brand or category", "text": "Compare equipment for taping, applying joint compound, finishing corners, and completing drywall work. Brand and category pages help narrow the catalog to the tools and supplies that fit your work." },
@@ -60,7 +60,7 @@
     "/parts": {
       "title": "Drywall Tool Replacement Parts & Schematics",
       "description": "Find drywall tool replacement parts by brand, model, or part number. Use interactive schematics to identify callouts, then verify fit before ordering.",
-      "heading": "Drywall Tool Replacement Parts & Schematics",
+      "heading": "Replacement Parts",
       "intro": "Choose a brand to browse replacement parts and tool diagrams.",
       "sections": [],
       "links": []
@@ -84,7 +84,7 @@
     "/repairs": {
       "title": "Drywall Tool Repair Services",
       "description": "Explore repair for TapeTech, Columbia, Asgard and other drywall finishing tools. Compare service paths and review the process before starting a request.",
-      "heading": "Drywall Tool Repair Services",
+      "heading": "Drywall Tool Repair Services at Drywall Toolbox",
       "intro": "Explore repair and service options for professional drywall tools. Review the available package paths and how inspection, estimates, and customer approval work before sending a tool in.",
       "sections": [
         { "heading": "Choose a service path", "text": "Compare standard repair packages with diagnostic, quote-first service. The appropriate path depends on the tool and the work it needs." },
