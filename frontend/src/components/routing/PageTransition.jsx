@@ -1,3 +1,5 @@
+import '../../styles/brand-page-transition.css';
+
 /** Keeps route content geometry stable and applies the small route-enter motion. */
 export default function PageTransition({ children, animate = true, variant = 'default', direction = 1, enterOffset = '22px' }) {
   const routeEnter = animate ? (variant === 'brand' ? 'brand' : 'true') : undefined;

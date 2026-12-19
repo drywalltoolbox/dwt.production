@@ -3,7 +3,7 @@ import { useState, useEffect, useLayoutEffect, Suspense, lazy, useCallback, useR
 import { LazyMotion } from 'framer-motion';
 import loadMotionFeatures from './motion/asyncFeatures.js';
 import PageTransition from './components/routing/PageTransition';
-import BrandCatalogLoadingScreen from './components/routing/BrandCatalogLoadingScreen.jsx';
+import StorefrontShellLoader from './components/routing/StorefrontShellLoader.jsx';
 import { canonicalBrandLabel } from './utils/catalogUrlState.js';
 import RouteIntentPrefetcher from './components/routing/RouteIntentPrefetcher.jsx';
 import StorefrontScrollExperience from './components/routing/StorefrontScrollExperience.jsx';
@@ -270,12 +270,20 @@ function AppRoutes() {
   const routeEnterOffset = `${routeDirection * 22}px`;
   const brandRouteMatch = location.pathname.match(/^\/products\/brands\/([^/]+)\/?$/);
   const brandSlug = brandRouteMatch?.[1] || '';
-  const brandLoadingFallback = brandRouteMatch
-    ? <BrandCatalogLoadingScreen brand={canonicalBrandLabel(brandSlug) || brandSlug} />
-    : null;
+  const brandLabel = brandRouteMatch ? canonicalBrandLabel(brandSlug) || brandSlug : '';
+  const isResourceCenterIndex = location.pathname === '/resource-center' || location.pathname === '/resource-center/';
+  const isSchematicRoute = location.pathname === '/parts'
+    || location.pathname.startsWith('/parts/schematics')
+    || (location.pathname.startsWith('/parts/') && /\/categories\//.test(location.pathname));
+  let routeLoadingLabel = 'Loading page';
+  if (isSchematicRoute) routeLoadingLabel = 'Loading tool diagrams';
+  else if (location.pathname.startsWith('/parts')) routeLoadingLabel = 'Loading replacement parts';
+  else if (isResourceCenterIndex) routeLoadingLabel = 'Loading published blog posts';
+  else if (location.pathname.startsWith('/resource-center/')) routeLoadingLabel = 'Loading this blog post';
+  else if (brandLabel) routeLoadingLabel = `Loading ${brandLabel} catalog`;
   const productSelectorElement = <Products title="Products" isPartsFilter={0} />;
   const routes = (
-    <Suspense fallback={brandLoadingFallback}>
+    <Suspense fallback={<StorefrontShellLoader label={routeLoadingLabel} />}>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/products" element={<Products forceProductGrid title="Products" isPartsFilter={0} />} />

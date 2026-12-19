@@ -4,6 +4,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
 import SEOHead from '../shared/SEOHead.jsx';
 import Breadcrumb from '../shared/Breadcrumb.jsx';
+import StorefrontShellLoader from '../routing/StorefrontShellLoader.jsx';
 import { getBlogPostBySlug } from '../../api/blog.js';
 import { RESOURCE_CENTER } from '../../data/helpCenter.js';
 import { canonicalSiteUrl } from '../../utils/siteUrl.js';
@@ -90,6 +91,8 @@ export default function ResourceCenterArticle() {
   if (!article) {
     const busy = state.slug !== slug || state.status === 'loading';
     const title = busy ? 'Loading blog post' : state.status === 'error' ? 'Blog post temporarily unavailable' : 'Blog post not found';
+    if (busy) return <StorefrontShellLoader label="Loading this blog post" />;
+
     return <main className="help-page help-resource-shell help-guide-state" aria-live="polite">
       {!busy && state.status === 'missing' && <SEOHead title={title} description="Custom blog posts and professional insights from Drywall Toolbox." canonical={canonical} noindex />}
       <p>{busy ? 'Loading this blog post…' : state.status === 'error' ? 'We could not load this blog post. Please try again in a moment.' : 'This blog post is no longer available.'}</p>

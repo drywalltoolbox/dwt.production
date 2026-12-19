@@ -7,6 +7,19 @@
  */
 import { useRef } from 'react';
 
+function getCustomerPageLabel(page = {}) {
+  const label = String(page.label || '').trim();
+  if (/^page\s*[-#]?\s*\d+$/i.test(label)) {
+    const schematicId = String(page.schematic_id || '').toLowerCase();
+    const pageNumber = Number(page.page_number) || 1;
+    if (/columbia.*predator.*taper|predator.*taper/.test(schematicId)) {
+      return pageNumber === 1 ? 'Predator Taper Body' : 'Predator Taper Head';
+    }
+    return `Diagram ${pageNumber}`;
+  }
+  return label || `Diagram ${Number(page.page_number) || 1}`;
+}
+
 export default function SchematicPageTabs({ pages, activePageId, onSelectPage }) {
   const tabRefs = useRef(new Map());
 
@@ -54,7 +67,7 @@ export default function SchematicPageTabs({ pages, activePageId, onSelectPage })
     >
       {pages.map((page, index) => {
         const selected = page.page_id === activePageId;
-        const label = page.label || `Page ${page.page_number}`;
+        const label = getCustomerPageLabel(page);
         return (
           <button
             key={page.page_id}

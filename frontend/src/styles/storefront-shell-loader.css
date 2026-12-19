@@ -1,0 +1,43 @@
+.dtb-shell-loader {
+  --dtb-shell-loader-blue: var(--dtb-primary, #2255ee);
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 1rem;
+  width: 100%;
+  min-height: calc(100vh - var(--header-height, 72px));
+  min-height: calc(100svh - var(--header-height, 72px));
+  padding: 2rem 1rem;
+  color: #8994a4;
+  background: #fff;
+  text-align: center;
+}
+
+.dtb-shell-loader__spinner {
+  display: block;
+  width: clamp(3.25rem, 8vw, 3.75rem);
+  aspect-ratio: 1;
+  border: 5px solid #e2eafb;
+  border-top-color: var(--dtb-shell-loader-blue);
+  border-left-color: var(--dtb-shell-loader-blue);
+  border-radius: 50%;
+  box-shadow: 0 0 0 7px rgb(34 85 238 / 4%), 0 5px 20px rgb(34 85 238 / 12%);
+  animation: dtb-shell-loader-spin 850ms linear infinite;
+}
+
+.dtb-shell-loader__label {
+  max-width: 32rem;
+  color: #8792a2;
+  font-size: .95rem;
+  font-weight: 650;
+  line-height: 1.45;
+  text-wrap: balance;
+}
+
+@keyframes dtb-shell-loader-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dtb-shell-loader__spinner { animation: none; }
+}

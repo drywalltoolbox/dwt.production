@@ -7,6 +7,7 @@ import Breadcrumb from '../shared/Breadcrumb.jsx';
 import { RESOURCE_CENTER } from '../../data/helpCenter.js';
 import { RESPONSIVE_HERO_MEDIA } from '../../assets/media/responsiveHeroMedia.js';
 import { HelpHero } from './HelpCenterHome.jsx';
+import StorefrontShellLoader from '../routing/StorefrontShellLoader.jsx';
 import '../../styles/help-resources.css';
 
 const RESOURCE_HERO_IMAGES = {
@@ -164,6 +165,11 @@ export default function ResourceCenter() {
   }));
   const resources = editorialPosts.filter((resource) =>
     !submittedQuery || `${resource.title} ${resource.description} ${resource.type}`.toLowerCase().includes(submittedQuery));
+
+  if (requestPending && blogState.status === 'loading') {
+    return <StorefrontShellLoader label="Loading published blog posts" />;
+  }
+
   return (
     <div className="help-page help-resource-page">
       <SEOHead title={RESOURCE_CENTER.seoTitle} description={RESOURCE_CENTER.heroSubtitle} canonical="/resource-center/" />
