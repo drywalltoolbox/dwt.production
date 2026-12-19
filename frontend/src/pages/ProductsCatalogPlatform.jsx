@@ -15,6 +15,7 @@ import { ProductSkeletonGrid } from '../components/catalog/ProductShoppingCardSk
 import ProductsBrandSelector from '../components/catalog/ProductsBrandSelector.jsx';
 import ProductsCategorySelector from '../components/catalog/ProductsCategorySelector.jsx';
 import CategoryHero from '../components/catalog/CategoryHero.jsx';
+import DrywallStiltsBuyingGuide from '../components/catalog/DrywallStiltsBuyingGuide.jsx';
 import ShopByToolType from '../components/catalog/ShopByToolType.jsx';
 import Breadcrumb from '../components/shared/Breadcrumb.jsx';
 import LoadingCardTransition from '../components/shared/LoadingCardTransition.jsx';
@@ -1288,6 +1289,10 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
           </>
         )}
       </div>
+
+      {isCategoryPageRoute && routeCategorySlug === 'drywall-stilts' && !query.search && !catalogFiltered && !taxonomyPagination && (
+        <DrywallStiltsBuyingGuide />
+      )}
 
       {toast && <Toast message={toast.message} type={toast.type} onClose={() => setToast(null)} />}
 

@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react';
-import { ArrowRight, BookOpen, Boxes, Calculator, Clock3, Headphones } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { ArrowRight, BookOpen, Boxes, Calculator, ChevronLeft, ChevronRight, Clock3, Headphones } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { getBlogPosts } from '../../api/blog.js';
 import SEOHead from '../shared/SEOHead.jsx';
@@ -8,10 +8,6 @@ import { RESOURCE_CENTER } from '../../data/helpCenter.js';
 import { RESPONSIVE_HERO_MEDIA } from '../../assets/media/responsiveHeroMedia.js';
 import { HelpHero } from './HelpCenterHome.jsx';
 import '../../styles/help-resources.css';
-
-const RESOURCE_ICONS = {
-  'How-to guide': BookOpen,
-};
 
 const RESOURCE_HERO_IMAGES = {
   'automatic-tapers-guide': {
@@ -30,27 +26,108 @@ const RESOURCE_DESTINATIONS = [
   { title: 'Project Calculators', description: 'Estimate materials and coverage for drywall projects.', to: '/calculators', Icon: Calculator },
 ];
 
-function ResourceCard({ resource }) {
-  const Icon = RESOURCE_ICONS[resource.type] || BookOpen;
+function ResourceCard({ resource, index }) {
+  const [imageFailed, setImageFailed] = useState(false);
   const image = resource.image || RESOURCE_HERO_IMAGES[resource.id] || null;
+  const showImage = Boolean(image?.src && !imageFailed);
   const content = (
     <>
-      {image?.src ? <span className="help-resource-card__image-wrap">
-        <img src={image.src} srcSet={image.srcSet} sizes="(max-width: 680px) 80vw, 340px" width={image.width} height={image.height} alt={image.alt} loading="lazy" decoding="async" />
-      </span> : <span className="help-resource-card__image-wrap help-resource-card__image-wrap--placeholder" aria-hidden="true"><BookOpen size={36} /></span>}
-      <span className="help-resource-card__content">
-        <span className="help-resource-card__type"><Icon size={13} aria-hidden="true" />{resource.type}</span>
+      {showImage ? <span className="dtb-blog-rail__media">
+        <img
+          src={image.cardSrc || image.src}
+          srcSet={image.srcSet}
+          sizes="(max-width: 640px) 82vw, (max-width: 1100px) 40vw, 24rem"
+          width={image.width}
+          height={image.height}
+          alt={image.alt}
+          loading="lazy"
+          decoding="async"
+          onError={() => setImageFailed(true)}
+        />
+      </span> : <span className="dtb-blog-rail__media dtb-blog-rail__media--placeholder" aria-hidden="true"><BookOpen size={36} /></span>}
+      <span className="dtb-blog-rail__number">{String(index + 1).padStart(2, '0')}</span>
+      <span className="dtb-blog-rail__category">{resource.category || 'Blog post'}</span>
+      <span className="dtb-blog-rail__content">
         <strong>{resource.title}</strong>
-        <span className="help-resource-card__description">{resource.description}</span>
-        <span className="help-resource-card__meta">
-          {resource.readTime ? <><Clock3 size={14} aria-hidden="true" />{resource.readTime}</> : <>{resource.detail}</>}
+        <span className="dtb-blog-rail__excerpt">{resource.description}</span>
+        <span className="dtb-blog-rail__meta">
+          <span>{resource.authorName || 'Drywall Toolbox'}</span>
+          <span><Clock3 size={14} aria-hidden="true" />{resource.readTime}</span>
           <ArrowRight size={16} aria-hidden="true" />
         </span>
       </span>
     </>
   );
 
-  return <Link className="help-resource-card" to={resource.href}>{content}</Link>;
+  return <li className="dtb-blog-rail__item"><Link className="dtb-blog-rail__card" to={resource.href}>{content}</Link></li>;
+}
+
+function FeaturedArticleRail({ resources, title, eyebrow, resultLabel }) {
+  const railRef = useRef(null);
+  const [edgeState, setEdgeState] = useState({ start: true, end: false });
+
+  useEffect(() => {
+    const rail = railRef.current;
+    if (!rail) return undefined;
+
+    let frame = 0;
+    const syncEdges = () => {
+      const maxScroll = Math.max(0, rail.scrollWidth - rail.clientWidth);
+      const next = { start: rail.scrollLeft <= 2, end: rail.scrollLeft >= maxScroll - 2 };
+      setEdgeState((current) => current.start === next.start && current.end === next.end ? current : next);
+    };
+    const onScroll = () => {
+      if (frame) return;
+      frame = window.requestAnimationFrame(() => {
+        frame = 0;
+        syncEdges();
+      });
+    };
+
+    syncEdges();
+    rail.addEventListener('scroll', onScroll, { passive: true });
+    const observer = typeof ResizeObserver === 'function' ? new ResizeObserver(syncEdges) : null;
+    observer?.observe(rail);
+    if (rail.firstElementChild) observer?.observe(rail.firstElementChild);
+
+    return () => {
+      rail.removeEventListener('scroll', onScroll);
+      observer?.disconnect();
+      if (frame) window.cancelAnimationFrame(frame);
+    };
+  }, [resources.length]);
+
+  const scrollRail = (direction) => {
+    const rail = railRef.current;
+    if (!rail) return;
+    const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    rail.scrollBy({ left: direction * Math.max(240, rail.clientWidth * 0.8), behavior: reducedMotion ? 'auto' : 'smooth' });
+  };
+
+  return (
+    <section className="dtb-blog-rail" aria-labelledby="dtb-blog-rail-title">
+      <header className="dtb-blog-rail__head">
+        <div>
+          <p className="dtb-blog-rail__eyebrow">{eyebrow}</p>
+          <h2 id="dtb-blog-rail-title">{title}</h2>
+          <p className="dtb-blog-rail__count">{resultLabel}</p>
+        </div>
+        <div className="dtb-blog-rail__arrows">
+          <button type="button" onClick={() => scrollRail(-1)} disabled={edgeState.start} aria-label="Scroll to previous articles">
+            <ChevronLeft size={19} aria-hidden="true" />
+          </button>
+          <button type="button" onClick={() => scrollRail(1)} disabled={edgeState.end} aria-label="Scroll to next articles">
+            <ChevronRight size={19} aria-hidden="true" />
+          </button>
+        </div>
+      </header>
+      <ul className="dtb-blog-rail__track" ref={railRef} tabIndex={0} aria-label="Articles, horizontally scrollable">
+        {resources.map((resource, index) => <ResourceCard key={resource.id} resource={resource} index={index} />)}
+      </ul>
+      <div className="dtb-blog-rail__progress-track" aria-hidden="true"><div className="dtb-blog-rail__progress" /></div>
+      <p className="dtb-blog-rail__hint">Swipe, scroll, or use the arrows to browse articles.</p>
+    </section>
+  );
 }
 
 export default function ResourceCenter() {
@@ -79,9 +156,10 @@ export default function ResourceCenter() {
   const requestPending = blogState.requestKey !== blogRequestKey;
   const editorialPosts = blogState.posts.map((post) => ({
     id: `wp-blog-${post.id}`, type: 'Blog post', title: post.title,
-    description: post.excerpt, category: post.categories[0]?.slug || 'all',
+    description: post.excerpt, category: post.categories[0]?.name || 'Field guide',
     image: post.image, href: `/resource-center/${post.slug}/`, internal: true,
     readTime: `${post.readMinutes} min read`,
+    authorName: post.authorName,
   }));
   const resources = editorialPosts.filter((resource) =>
     !submittedQuery || `${resource.title} ${resource.description} ${resource.type} ${resource.category}`.toLowerCase().includes(submittedQuery));
@@ -108,25 +186,18 @@ export default function ResourceCenter() {
           </nav>
         </section>
 
-        <div className="help-section-heading help-resource-results-heading">
-          <div><span className="help-section-eyebrow">{RESOURCE_CENTER.sectionEyebrow}</span><h2>{submittedQuery ? 'Article search results' : RESOURCE_CENTER.sectionTitle}</h2><p aria-live="polite">{resources.length} {resources.length === 1 ? 'article' : 'articles'}{submittedQuery ? ` for “${searchParams.get('q')}”` : ''}</p></div>
-        </div>
         {!requestPending && blogState.status === 'error' && <div className="help-resource-empty" role="alert"><p>Published blog posts could not be loaded. Please try again.</p><button type="button" onClick={() => setBlogAttempt((current) => current + 1)}>Retry</button></div>}
         {requestPending && <p className="help-resource-loading" role="status">Loading published blog posts…</p>}
-        {resources.length ? <div className="help-resource-grid">{resources.map((resource) => <ResourceCard key={resource.id} resource={resource} />)}</div> : blogState.status === 'ready' && submittedQuery ? (
+        {resources.length ? <FeaturedArticleRail
+          resources={resources}
+          eyebrow={RESOURCE_CENTER.sectionEyebrow}
+          title={submittedQuery ? 'Article search results' : RESOURCE_CENTER.sectionTitle}
+          resultLabel={`${resources.length} ${resources.length === 1 ? 'article' : 'articles'}${submittedQuery ? ` for “${searchParams.get('q')}”` : ''}`}
+        /> : blogState.status === 'ready' && submittedQuery ? (
           <div className="help-resource-empty"><BookOpen size={26} aria-hidden="true" /><p>No articles match “{searchParams.get('q')}”. Try a different phrase or browse the resource types above.</p><button type="button" onClick={() => { setBlogPageState({ query: '', page: 1 }); setSearchParams({}, { replace: true }); }}>Show all articles</button></div>
         ) : blogState.status === 'ready' ? (
           <div className="help-resource-empty"><BookOpen size={26} aria-hidden="true" /><p>New articles and insights are coming soon. In the meantime, explore the tools and product resources above.</p><Link to="/contact" className="help-text-link"><Headphones size={17} aria-hidden="true" /> Contact our team</Link></div>
         ) : null}
-        <nav className="help-resource-shortcuts" aria-label="Shop and support links">
-          <h2>Continue exploring</h2>
-          <ul>
-            <li><Link to="/category/automatic-tapers">Shop automatic tapers</Link></li>
-            <li><Link to="/category/replacement-parts">Browse replacement parts</Link></li>
-            <li><Link to="/repairs">Review repair services</Link></li>
-            <li><Link to="/help">Visit the Help Center</Link></li>
-          </ul>
-        </nav>
         {blogState.hasMore && blogState.status === 'ready' && <button className="help-guides-load-more" type="button" onClick={() => setBlogPageState({ query: submittedQuery, page: blogPage + 1 })}>Load more posts</button>}
       </main>
     </div>

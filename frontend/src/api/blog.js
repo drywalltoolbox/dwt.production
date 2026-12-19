@@ -25,8 +25,13 @@ function normalizePost(item) {
   if (!title) return null;
   const media = item._embedded?.['wp:featuredmedia']?.[0] || null;
   const sizes = Object.values(media?.media_details?.sizes || {})
-    .filter((size) => size && typeof size.source_url === 'string' && Number(size.width) > 0)
+    .filter((size) => {
+      if (!size || typeof size.source_url !== 'string' || Number(size.width) <= 0 || Number(size.height) <= 0) return false;
+      const sizeRatio = Number(size.width) / Number(size.height);
+      return sizeRatio >= 1.45 && sizeRatio <= 2.2;
+    })
     .sort((a, b) => Number(a.width) - Number(b.width));
+  const cardSource = sizes.find((size) => Number(size.width) >= 600)?.source_url || sizes[sizes.length - 1]?.source_url || '';
   const source = safeImageUrl(media?.source_url);
   const width = Number(media?.media_details?.width) || 0;
   const height = Number(media?.media_details?.height) || 0;
@@ -48,7 +53,7 @@ function normalizePost(item) {
     seoDescription: typeof meta._dtb_blog_seo_description === 'string' ? decodeHtml(meta._dtb_blog_seo_description) : '',
     noindex: Boolean(meta._dtb_blog_noindex),
     categories: categories.filter((term) => typeof term.slug === 'string').map((term) => ({ id: Number(term.id), slug: term.slug, name: decodeHtml(term.name) })),
-    image: validImage ? { src: source, srcSet: srcSet || undefined, alt, width, height } : null,
+    image: validImage ? { src: source, cardSrc: safeImageUrl(cardSource) || source, srcSet: srcSet || undefined, alt, width, height } : null,
     readMinutes: Math.max(1, Math.ceil(words / 220)),
   };
 }
