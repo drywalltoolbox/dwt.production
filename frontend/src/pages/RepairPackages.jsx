@@ -7,8 +7,9 @@ import {
   Check,
 } from 'lucide-react';
 import SEOHead from '../components/shared/SEOHead';
-import PageHeroBanner from '../components/shared/PageHeroBanner.jsx';
+import Breadcrumb from '../components/shared/Breadcrumb.jsx';
 import { getRepairPackageGroups, REPAIR_TOOL_FAMILIES } from '../data/repairPackages.js';
+import repairPackagesPattern from '../assets/media/help/help-center-pattern.jpg';
 import '../styles/repair-packages.css';
 
 function formatPackageCount(count) {
@@ -291,14 +292,23 @@ export default function RepairPackages() {
         canonical="/repairs/packages"
       />
 
-      <section className="repair-packages-hero">
-        <PageHeroBanner
-          eyebrow="Repair Services"
-          title="Repair Packages"
-          highlight="Choose By Tool Category."
-          description="Choose a service for your tool, compare what is included, and start a repair request with the package already selected. Final scope is confirmed after inspection."
-          align="left"
-        />
+      <section className="repair-packages-hero" aria-labelledby="repair-packages-title">
+        <img className="repair-packages-hero__pattern" src={repairPackagesPattern} alt="" fetchPriority="high" />
+        <span className="repair-packages-hero__corner repair-packages-hero__corner--top-left" aria-hidden="true" />
+        <span className="repair-packages-hero__corner repair-packages-hero__corner--bottom-right" aria-hidden="true" />
+        <div className="repair-packages-hero__inner">
+          <div className="repair-packages-hero__breadcrumb">
+            <Breadcrumb items={[
+              { label: 'Home', path: '/' },
+              { label: 'Repair Services', path: '/repairs' },
+              { label: 'Packages' },
+            ]} className="dtb-breadcrumb-bar--compact" />
+          </div>
+          <div className="repair-packages-hero__content">
+            <h1 id="repair-packages-title"><span>Tool Repair</span><strong>Service Packages</strong></h1>
+            <p>Choose your tool category, compare service packages, and start a repair request. Final scope is confirmed after inspection.</p>
+          </div>
+        </div>
       </section>
 
       <section className="repair-packages-tabs-section">
