@@ -395,7 +395,16 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
   const activeVariant = activePageVariant || variantNavigation.items.find(
     (item) => String(item.id) === String(variantNavigation.activeId),
   ) || null;
-  const viewerTitle = buildSchematicViewerTitle(toolName, activeVariant, pageTitle);
+  const isColumbiaPredatorTaper = brandId === 'columbia'
+    && /predator.*taper|taper.*predator/i.test(`${detail.id} ${toolName}`);
+  const customerPageName = isColumbiaPredatorTaper
+    ? (Number(activePage?.page_number) === 1 ? 'Predator Taper Body' : 'Predator Taper Head')
+    : '';
+  const viewerTitle = buildSchematicViewerTitle(
+    toolName,
+    activeVariant,
+    customerPageName ? `${customerPageName} Parts` : pageTitle,
+  );
   const title = `${buildSchematicSeoTitle(brandName, viewerTitle)} | Drywall Toolbox`;
   const variantToolName = viewerTitle.replace(/\s+Parts$/i, '');
   const description = `View the ${brandName} ${variantToolName} parts diagram, identify numbered callouts, and open verified replacement parts.`;
