@@ -36,7 +36,7 @@ function ResourceCard({ resource, index }) {
         <img
           src={image.cardSrc || image.src}
           srcSet={image.srcSet}
-          sizes="(max-width: 640px) 82vw, (max-width: 1100px) 40vw, 24rem"
+          sizes="(max-width: 600px) 78vw, (max-width: 1100px) 40vw, 24rem"
           width={image.width}
           height={image.height}
           alt={image.alt}
@@ -46,7 +46,6 @@ function ResourceCard({ resource, index }) {
         />
       </span> : <span className="dtb-blog-rail__media dtb-blog-rail__media--placeholder" aria-hidden="true"><BookOpen size={36} /></span>}
       <span className="dtb-blog-rail__number">{String(index + 1).padStart(2, '0')}</span>
-      <span className="dtb-blog-rail__category">{resource.category || 'Blog post'}</span>
       <span className="dtb-blog-rail__content">
         <strong>{resource.title}</strong>
         <span className="dtb-blog-rail__excerpt">{resource.description}</span>
@@ -64,7 +63,7 @@ function ResourceCard({ resource, index }) {
 
 function FeaturedArticleRail({ resources, title, eyebrow, resultLabel }) {
   const railRef = useRef(null);
-  const [edgeState, setEdgeState] = useState({ start: true, end: false });
+  const [edgeState, setEdgeState] = useState({ start: true, end: true, overflow: false });
 
   useEffect(() => {
     const rail = railRef.current;
@@ -73,8 +72,8 @@ function FeaturedArticleRail({ resources, title, eyebrow, resultLabel }) {
     let frame = 0;
     const syncEdges = () => {
       const maxScroll = Math.max(0, rail.scrollWidth - rail.clientWidth);
-      const next = { start: rail.scrollLeft <= 2, end: rail.scrollLeft >= maxScroll - 2 };
-      setEdgeState((current) => current.start === next.start && current.end === next.end ? current : next);
+      const next = { start: rail.scrollLeft <= 2, end: rail.scrollLeft >= maxScroll - 2, overflow: maxScroll > 2 };
+      setEdgeState((current) => current.start === next.start && current.end === next.end && current.overflow === next.overflow ? current : next);
     };
     const onScroll = () => {
       if (frame) return;
@@ -124,8 +123,10 @@ function FeaturedArticleRail({ resources, title, eyebrow, resultLabel }) {
       <ul className="dtb-blog-rail__track" ref={railRef} tabIndex={0} aria-label="Articles, horizontally scrollable">
         {resources.map((resource, index) => <ResourceCard key={resource.id} resource={resource} index={index} />)}
       </ul>
-      <div className="dtb-blog-rail__progress-track" aria-hidden="true"><div className="dtb-blog-rail__progress" /></div>
-      <p className="dtb-blog-rail__hint">Swipe, scroll, or use the arrows to browse articles.</p>
+      {edgeState.overflow && <>
+        <div className="dtb-blog-rail__progress-track" aria-hidden="true"><div className="dtb-blog-rail__progress" /></div>
+        <p className="dtb-blog-rail__hint">Swipe, scroll, or use the arrows to browse articles.</p>
+      </>}
     </section>
   );
 }
@@ -156,13 +157,13 @@ export default function ResourceCenter() {
   const requestPending = blogState.requestKey !== blogRequestKey;
   const editorialPosts = blogState.posts.map((post) => ({
     id: `wp-blog-${post.id}`, type: 'Blog post', title: post.title,
-    description: post.excerpt, category: post.categories[0]?.name || 'Field guide',
+    description: post.excerpt,
     image: post.image, href: `/resource-center/${post.slug}/`, internal: true,
     readTime: `${post.readMinutes} min read`,
     authorName: post.authorName,
   }));
   const resources = editorialPosts.filter((resource) =>
-    !submittedQuery || `${resource.title} ${resource.description} ${resource.type} ${resource.category}`.toLowerCase().includes(submittedQuery));
+    !submittedQuery || `${resource.title} ${resource.description} ${resource.type}`.toLowerCase().includes(submittedQuery));
   return (
     <div className="help-page help-resource-page">
       <SEOHead title={RESOURCE_CENTER.seoTitle} description={RESOURCE_CENTER.heroSubtitle} canonical="/resource-center/" />

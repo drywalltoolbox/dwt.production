@@ -170,10 +170,19 @@ final class DTB_BlogContentController {
 		}
 		$data = $response->get_data();
 		if ( is_array( $data['content'] ?? null ) && is_string( $data['content']['rendered'] ?? null ) ) {
-			$data['content']['rendered'] = wp_kses_post( $data['content']['rendered'] );
+			// Project the stored custom HTML directly. WordPress's rendered field has
+			// already passed through the_content filters; SiteGround's lazy-image
+			// filter can replace image sources with data-URI placeholders, which a
+			// second KSES pass mangles and can truncate for the storefront consumer.
+			$data['content']['rendered'] = self::public_article_content( $post );
 		}
 		$response->set_data( $data );
 		return $response;
+	}
+
+	/** Return the sanitized saved HTML fragment used by all public Blog projections. */
+	private static function public_article_content( WP_Post $post ): string {
+		return wp_kses_post( $post->post_content );
 	}
 
 	public static function mark_collection_noindex( $response, WP_REST_Server $server, WP_REST_Request $request ) {
@@ -247,7 +256,7 @@ final class DTB_BlogContentController {
 		$image = self::featured_image( $post->ID );
 		if ( '' === $title ) { return [ '_dtb_blog_unavailable' => true ]; }
 		$canonical = home_url( '/resource-center/' . rawurlencode( $post->post_name ) . '/' );
-		$body = wp_kses_post( $post->post_content );
+		$body = self::public_article_content( $post );
 		$content = '<main class="dtb-home-static-fallback dtb-route-static-content"><nav class="help-breadcrumbs" aria-label="Breadcrumb"><a href="' . esc_url( home_url( '/help' ) ) . '">Help Center</a><span aria-hidden="true">›</span><a href="' . esc_url( home_url( '/resource-center/' ) ) . '">Resource Center</a><span aria-hidden="true">›</span><span aria-current="page">' . esc_html( $title ) . '</span></nav><div class="dtb-blog-custom-html">' . $body . '</div></main>';
 		$schema = [ '@context' => 'https://schema.org', '@type' => 'BlogPosting', 'headline' => $title, 'description' => $description, 'mainEntityOfPage' => [ '@type' => 'WebPage', '@id' => $canonical ], 'datePublished' => get_post_time( DATE_W3C, true, $post ), 'dateModified' => get_post_modified_time( DATE_W3C, true, $post ), 'author' => [ '@type' => 'Person', 'name' => get_the_author_meta( 'display_name', (int) $post->post_author ) ?: 'Drywall Toolbox' ], 'publisher' => [ '@type' => 'Organization', 'name' => 'Drywall Toolbox', 'url' => home_url( '/' ) ] ];
 		if ( '' !== $image['src'] ) { $schema['image'] = [ $image['src'] ]; }

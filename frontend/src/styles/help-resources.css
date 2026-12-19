@@ -2298,6 +2298,7 @@
   --blog-rail-muted: #536780;
   --blog-rail-accent: #075bff;
   display: grid;
+  timeline-scope: --dtb-blog-rail-scroll;
   gap: 1rem;
   width: 100%;
   margin: 0 auto 1.5rem;
@@ -2386,6 +2387,7 @@
   scrollbar-color: #93add0 #e3eaf3;
   list-style: none;
   -webkit-overflow-scrolling: touch;
+  scroll-timeline: --dtb-blog-rail-scroll inline;
 }
 
 .dtb-blog-rail__item { min-width: 0; scroll-snap-align: center; }
@@ -2450,15 +2452,6 @@
   letter-spacing: 0.05em;
 }
 
-.dtb-blog-rail__category {
-  margin-top: 0.15rem;
-  color: var(--blog-rail-accent);
-  font-size: 0.66rem;
-  font-weight: 850;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
-}
-
 .dtb-blog-rail__content { display: grid; gap: 0.55rem; min-width: 0; }
 .dtb-blog-rail__content strong { font-size: 1.13rem; font-weight: 820; letter-spacing: -0.025em; line-height: 1.2; }
 
@@ -2505,12 +2498,12 @@
   transform-origin: left center;
 }
 
-@supports (animation-timeline: scroll()) {
-  .dtb-blog-rail__progress { animation: dtb-blog-rail-progress linear both; animation-timeline: scroll(nearest inline); }
+@supports (animation-timeline: --dtb-blog-rail-scroll) and (timeline-scope: --dtb-blog-rail-scroll) {
+  .dtb-blog-rail__progress { animation: dtb-blog-rail-progress linear both; animation-timeline: --dtb-blog-rail-scroll; animation-range: 0% 100%; }
   @keyframes dtb-blog-rail-progress { from { transform: scaleX(0.14); } to { transform: scaleX(1); } }
 }
 
-@supports not (animation-timeline: scroll()) {
+@supports not ((animation-timeline: --dtb-blog-rail-scroll) and (timeline-scope: --dtb-blog-rail-scroll)) {
   .dtb-blog-rail__progress-track { display: none; }
 }
 
@@ -2527,8 +2520,13 @@
   .dtb-blog-rail { gap: 0.8rem; margin-bottom: 1rem; }
   .dtb-blog-rail__head { align-items: end; }
   .dtb-blog-rail__arrows button { width: 2.5rem; height: 2.5rem; }
-  .dtb-blog-rail__track { grid-auto-columns: minmax(min(82vw, 18rem), 24rem); gap: 0.85rem; }
-  .dtb-blog-rail__card { padding: 0.65rem 0.65rem 0.85rem; border-radius: 0.95rem; }
+  .dtb-blog-rail__track {
+    grid-auto-columns: min(78vw, 24rem);
+    gap: clamp(0.8rem, 3vw, 1rem);
+    padding-inline: 0.1rem;
+    scroll-padding-inline: 0.1rem;
+  }
+  .dtb-blog-rail__card { padding: 0.8rem 0.8rem 1rem; border-radius: 1.05rem; }
   .dtb-blog-rail__number { inset-block-start: 1rem; inset-inline-end: 1rem; }
   .dtb-blog-rail__content strong { font-size: 1.02rem; }
   .dtb-blog-rail__excerpt { font-size: 0.84rem; }

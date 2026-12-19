@@ -5,7 +5,7 @@ export const RESOURCE_CENTER = Object.freeze({
   heroEyebrow: 'Resource Center',
   heroTitle: 'Drywall',
   heroAccent: 'Resource Center',
-  heroSubtitle: 'Tool schematics, project calculators, product catalogues, practical articles, and expert insights for your work.',
+  heroSubtitle: 'Schematics, calculators, catalogues, and field-tested guides — everything you need to find the right part, plan the job, and finish it right.',
   sectionEyebrow: 'Explore & Learn',
   sectionTitle: 'Latest articles & insights',
   seoTitle: 'Drywall Resource Center – Schematics, Calculators & Guides | Drywall Toolbox',
