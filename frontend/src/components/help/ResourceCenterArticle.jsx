@@ -10,6 +10,24 @@ import { canonicalSiteUrl } from '../../utils/siteUrl.js';
 import '../../styles/help-resources.css';
 import '../../styles/blog-article-design.css';
 
+function extractFaqEntities(safeHtml) {
+  if (!safeHtml || typeof DOMParser === 'undefined') return [];
+
+  const document = new DOMParser().parseFromString(safeHtml, 'text/html');
+  return Array.from(document.querySelectorAll('.dtb-faq details'))
+    .map((detail) => {
+      const summary = Array.from(detail.children).find((child) => child.tagName === 'SUMMARY');
+      const answer = detail.cloneNode(true);
+      answer.querySelector('summary')?.remove();
+
+      return {
+        question: summary?.textContent?.replace(/\s+/g, ' ').trim() || '',
+        answer: answer.textContent?.replace(/\s+/g, ' ').trim() || '',
+      };
+    })
+    .filter(({ question, answer }) => question && answer);
+}
+
 export default function ResourceCenterArticle() {
   const { pathname } = useLocation();
   const segments = pathname.split('/').filter(Boolean);
@@ -29,31 +47,45 @@ export default function ResourceCenterArticle() {
   }, [slug, attempt]);
 
   const article = state.slug === slug ? state.article : null;
-  const schema = useMemo(() => article ? [
-    {
-      '@context': 'https://schema.org',
-      '@type': 'BlogPosting',
-      headline: article.title,
-      description: article.seoDescription || article.excerpt || article.title,
-      mainEntityOfPage: canonicalSiteUrl(`/resource-center/${article.slug}/`),
-      datePublished: article.date || undefined,
-      dateModified: article.modified || undefined,
-      image: article.image?.src ? [article.image.src] : undefined,
-      author: { '@type': 'Person', name: article.authorName || 'Drywall Toolbox' },
-      publisher: { '@type': 'Organization', name: 'Drywall Toolbox' },
-    },
-    {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: canonicalSiteUrl('/') },
-        { '@type': 'ListItem', position: 2, name: RESOURCE_CENTER.navLabel, item: canonicalSiteUrl('/resource-center/') },
-        { '@type': 'ListItem', position: 3, name: article.title, item: canonicalSiteUrl(`/resource-center/${article.slug}/`) },
-      ],
-    },
-  ] : null, [article]);
   const articleContentHtml = article?.contentHtml || '';
   const safeContent = useMemo(() => DOMPurify.sanitize(articleContentHtml, { USE_PROFILES: { html: true } }), [articleContentHtml]);
+  const schema = useMemo(() => {
+    if (!article) return null;
+    const faqEntities = extractFaqEntities(safeContent);
+
+    return [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: article.title,
+        description: article.seoDescription || article.excerpt || article.title,
+        mainEntityOfPage: canonicalSiteUrl(`/resource-center/${article.slug}/`),
+        datePublished: article.date || undefined,
+        dateModified: article.modified || undefined,
+        image: article.image?.src ? [article.image.src] : undefined,
+        author: { '@type': 'Person', name: article.authorName || 'Drywall Toolbox' },
+        publisher: { '@type': 'Organization', name: 'Drywall Toolbox' },
+      },
+      ...(faqEntities.length ? [{
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faqEntities.map(({ question, answer }) => ({
+          '@type': 'Question',
+          name: question,
+          acceptedAnswer: { '@type': 'Answer', text: answer },
+        })),
+      }] : []),
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: canonicalSiteUrl('/') },
+          { '@type': 'ListItem', position: 2, name: RESOURCE_CENTER.navLabel, item: canonicalSiteUrl('/resource-center/') },
+          { '@type': 'ListItem', position: 3, name: article.title, item: canonicalSiteUrl(`/resource-center/${article.slug}/`) },
+        ],
+      },
+    ];
+  }, [article, safeContent]);
 
   if (!article) {
     const busy = state.slug !== slug || state.status === 'loading';
