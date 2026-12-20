@@ -173,6 +173,22 @@ export default function SchematicPartDialog({ part, schematicContext, anchorRect
   const dialogLabel = part.title ? `${part.title} details` : 'Part details';
 
   if (isMobile) {
+    const mobilePosition = anchorRect
+      ? {
+        top: anchorRect.top + anchorRect.height / 2 > window.innerHeight / 2
+          ? 'max(12px, env(safe-area-inset-top))'
+          : 'auto',
+        bottom: anchorRect.top + anchorRect.height / 2 > window.innerHeight / 2
+          ? 'auto'
+          : 'max(12px, env(safe-area-inset-bottom))',
+        left: anchorRect.left + anchorRect.width / 2 > window.innerWidth / 2
+          ? 'max(12px, env(safe-area-inset-left))'
+          : 'auto',
+        right: anchorRect.left + anchorRect.width / 2 > window.innerWidth / 2
+          ? 'auto'
+          : 'max(12px, env(safe-area-inset-right))',
+      }
+      : undefined;
     return createPortal((
       <>
         <div className="mobile-modal-backdrop" onClick={onClose} />
@@ -180,6 +196,7 @@ export default function SchematicPartDialog({ part, schematicContext, anchorRect
           ref={mobileDialogRef}
           tabIndex={-1}
           className="mobile-part-modal-overlay"
+          style={mobilePosition}
           role="dialog"
           aria-modal="true"
           aria-label={dialogLabel}

@@ -48,6 +48,13 @@ export default function SchematicPartsNavigator({ parts, occurrences, activePage
         return value.includes(normalizedQuery);
       })
       .sort((left, right) => {
+        // The API's orderable flag is the authoritative published and
+        // purchasable WooCommerce projection. Keep these parts first on both
+        // desktop and mobile, then preserve callout and numeric part ordering.
+        const leftOrderable = left.part.orderable === true;
+        const rightOrderable = right.part.orderable === true;
+        if (leftOrderable !== rightOrderable) return leftOrderable ? -1 : 1;
+
         const leftHasCallout = Boolean(locations.has(normalizePartRef(left.part.part_ref)));
         const rightHasCallout = Boolean(locations.has(normalizePartRef(right.part.part_ref)));
         if (leftHasCallout !== rightHasCallout) return leftHasCallout ? -1 : 1;

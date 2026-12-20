@@ -20,6 +20,7 @@ import { AlertTriangle, ImageOff } from 'lucide-react';
 import DiagramImage from './DiagramImage';
 import ZoomControls from './ZoomControls';
 import HotspotLayer from './HotspotLayer';
+import CalloutInkRecolorLayer from './CalloutInkRecolorLayer';
 import SchematicPartDialog from './SchematicPartDialog';
 
 const MIN_SCALE = 1;
@@ -618,6 +619,13 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
               }}
               imgRef={imgRef}
             />
+            {imageLoaded && schematicContext?.id === 'tapetech-40tt' && (
+              <CalloutInkRecolorLayer
+                imageRef={imgRef}
+                occurrences={hotspotDataset?.occurrences}
+                parts={parts}
+              />
+            )}
             {activePart && <div ref={focusWashRef} className="dtb-schematic-focus-wash" aria-hidden="true" />}
             {imageLoaded && (
               <HotspotLayer
