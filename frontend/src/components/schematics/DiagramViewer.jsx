@@ -624,6 +624,8 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
                 imageRef={imgRef}
                 occurrences={hotspotDataset?.occurrences}
                 parts={parts}
+                activeHotspotId={selectedHotspotId}
+                activePartRef={activePartRef}
               />
             )}
             {activePart && <div ref={focusWashRef} className="dtb-schematic-focus-wash" aria-hidden="true" />}
