@@ -776,18 +776,29 @@
 }
 
 .dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot:hover,
-.dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot:focus-visible,
+.dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot:focus-visible {
+  border: 0 !important;
+  outline: 0 !important;
+  outline-offset: 0;
+  background: transparent !important;
+  box-shadow: 0 0 9px 4px rgba(37, 99, 235, .38) !important;
+}
+
 .dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot--selected,
 .dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot--selected:hover {
   border: 0 !important;
   outline: 0 !important;
   outline-offset: 0;
   background: transparent !important;
-  box-shadow: 0 0 7px 2px rgba(37, 99, 235, .34) !important;
+  box-shadow:
+    0 0 10px 4px rgba(37, 99, 235, .56),
+    0 0 22px 9px rgba(37, 99, 235, .3) !important;
 }
 
-.dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot:focus-visible {
-  box-shadow: 0 0 9px 2px rgba(37, 99, 235, .46) !important;
+.dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot--selected:focus-visible {
+  box-shadow:
+    0 0 10px 4px rgba(37, 99, 235, .62),
+    0 0 24px 10px rgba(37, 99, 235, .34) !important;
 }
 
 .dtb-schematics-page__content--viewer .dtb-schematic-hotspot-layer .hotspot::before,
