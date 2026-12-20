@@ -147,8 +147,12 @@ function dtb_schematics_public_api_annotate_parts( array $parts ): array {
 			if ( ! is_array( $part ) ) {
 				return null;
 			}
-			$part['available'] = DTB_SCHEMATIC_PART_STATE_RESOLVED === ( $part['resolution_state'] ?? '' )
-				&& is_array( $part['product'] ?? null );
+			$part['orderable'] = DTB_SCHEMATIC_PART_STATE_RESOLVED === ( $part['resolution_state'] ?? '' )
+				&& is_array( $part['product'] ?? null )
+				&& true === ( $part['product']['purchasable'] ?? false );
+			// Compatibility field; availability here means the linked product
+			// can currently be purchased, not merely that a record was resolved.
+			$part['available'] = $part['orderable'];
 			return $part;
 		},
 		$parts

@@ -22,7 +22,7 @@
  * `hotspot--linked-product`. The class is deliberately derived from existing
  * API state; the frontend does not infer or create schematic/product links.
  */
-import { useMemo } from 'react';
+import { Fragment, useMemo } from 'react';
 import { normalizePartRef } from '../../utils/string.js';
 import { isSchematicHotspotGlowEnabled } from '../../utils/featureFlags.js';
 
@@ -125,16 +125,19 @@ export default function HotspotLayer({ hotspotDataset, parts, onSelectPart, acti
         const shape = occurrence.shape_type === 'rect'
           ? 'rectangle'
           : occurrence.shape_type || 'circle';
-        const isLinkedProduct = part?.resolution_state === 'resolved' && part?.product != null;
+        const isOrderable = part?.orderable === true;
+        const isSelected = activeHotspotId
+          ? String(activeHotspotId) === String(occurrence.hotspot_id)
+          : activePartRef && normalizePartRef(activePartRef) === normalizePartRef(occurrence.part_ref);
 
         const activate = (event) => {
           onSelectPart(occurrence.part_ref, event.currentTarget.getBoundingClientRect(), occurrence.hotspot_id);
         };
 
         return (
+          <Fragment key={occurrence.hotspot_id}>
           <div
-            key={occurrence.hotspot_id}
-            className={`hotspot hotspot-${shape}${showLinkedProductGlow && isLinkedProduct ? ' hotspot--linked-product' : ''}${(activeHotspotId ? String(activeHotspotId) === String(occurrence.hotspot_id) : activePartRef && normalizePartRef(activePartRef) === normalizePartRef(occurrence.part_ref)) ? ' hotspot--selected' : ''}`}
+            className={`hotspot hotspot-${shape}${showLinkedProductGlow && isOrderable ? ' hotspot--linked-product' : ''}${isSelected ? ' hotspot--selected' : ''}`}
             data-hotspot-id={occurrence.hotspot_id}
             role="button"
             tabIndex={0}
@@ -157,6 +160,14 @@ export default function HotspotLayer({ hotspotDataset, parts, onSelectPart, acti
             aria-label={`Hotspot: ${label}${sku ? ` (${sku})` : ''}`}
             title={sku ? `${label} (${sku})` : label}
           />
+          <span
+            className={`hotspot-label${isOrderable ? ' hotspot-label--orderable' : ' hotspot-label--unavailable'}${isSelected ? ' hotspot-label--selected' : ''}`}
+            style={{ position: 'absolute', top: style.top, left: style.left, transform: 'translate(8px, -50%)', zIndex: 101, pointerEvents: 'none' }}
+            aria-hidden="true"
+          >
+            {label}
+          </span>
+          </Fragment>
         );
       })}
     </div>
