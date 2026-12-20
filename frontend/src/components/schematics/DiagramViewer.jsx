@@ -619,7 +619,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
               }}
               imgRef={imgRef}
             />
-            {imageLoaded && schematicContext?.id === 'tapetech-40tt' && (
+            {imageLoaded && (
               <CalloutInkRecolorLayer
                 imageRef={imgRef}
                 occurrences={hotspotDataset?.occurrences}
