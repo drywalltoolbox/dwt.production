@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-20T21:33:30+00:00",
+  "index_url": "https://www.level5tools.com/parts-components/#",
+  "pages_attempted": [
+    "https://www.level5tools.com/parts-components/"
+  ],
+  "page_count": 1,
+  "schematic_pdf_links": 39,
+  "unique_pdfs": 34,
+  "part_rows": 1355,
+  "pdfs_downloaded": 34,
+  "failures": [],
+  "discovery": {
+    "sitemap_urls_tried": [
+      {
+        "url": "https://www.level5tools.com/sitemap.php",
+        "status": 200
+      }
+    ],
+    "sitemap_pages": 1
+  },
+  "coverage_note": "Review failures and sitemap count before treating the export as complete."
+}

@@ -1,0 +1,11 @@
+{
+  "categories": 10,
+  "tool_folders": 25,
+  "parts_indexed": 946,
+  "removed_schematic_count": 9,
+  "removed_part_rows": 409,
+  "removed_labels": [
+    "First-generation schematic where a Gen 2 schematic exists",
+    "Explicitly discontinued schematic"
+  ]
+}\n

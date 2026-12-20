@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "status": "review_draft",
+  "approved_image": {
+    "filename": "storefront.webp",
+    "mime_type": "image/webp",
+    "sha256": "d31bca62c182abc3734d2027c214a16583fff7e9bccaa32f8d3dd650abc574b8",
+    "width_px": 1030,
+    "height_px": 1527
+  },
+  "counts": {
+    "source_occurrences": 30,
+    "ledger_occurrences": 30,
+    "output_labels": 30,
+    "hotspots": 30,
+    "verified_mappings": 0,
+    "unresolved_mappings": 30
+  },
+  "checks": {
+    "exact_text": {
+      "status": "passed",
+      "evidence": "30 visible label occurrences transcribed from the supplied image; repeated IDs are separate records."
+    },
+    "occurrence_reconciliation": {
+      "status": "passed",
+      "evidence": "30 occurrences represented consistently in ledger, manifest, and CSV."
+    },
+    "mechanical_geometry": {
+      "status": "passed",
+      "evidence": "Master/source and storefront images are byte-for-byte copies of supplied WebP; no crop, resize, recompression, or geometry edit."
+    },
+    "leader_targets": {
+      "status": "not_checked",
+      "evidence": "Leader routes and anchors are first-pass manual measurements and require independent image review."
+    },
+    "diagram_content_preserved": {
+      "status": "passed",
+      "evidence": "Supplied full image retained with no image alterations."
+    },
+    "page_context_removed": {
+      "status": "not_applicable",
+      "evidence": "User-provided enhanced drawing and SurPro branding retained as supplied."
+    },
+    "coordinate_bounds": {
+      "status": "passed",
+      "evidence": "All callout boxes, paths, and anchors are within 1030 \u00d7 1527 bounds."
+    },
+    "image_hash_binding": {
+      "status": "passed",
+      "evidence": "Storefront/source SHA-256 d31bca62c182abc3734d2027c214a16583fff7e9bccaa32f8d3dd650abc574b8; manifest and validation bind to this exact file."
+    },
+    "hit_region_collisions": {
+      "status": "not_checked",
+      "evidence": "Viewer runtime interaction audit remains pending."
+    },
+    "product_references": {
+      "status": "not_applicable",
+      "evidence": "No catalog records supplied or inferred; links are null."
+    }
+  },
+  "issues": [
+    {
+      "severity": "blocker",
+      "occurrence_id": null,
+      "description": "Only the enhanced SurPro S1 artwork was supplied. Hotspot leader routes/target anchors are manual first-pass measurements, not independently verified against a separate authoritative manufacturer original.",
+      "required_evidence_or_action": "Inspect each occurrence at readable zoom and confirm the anchor against the manufacturer source before production release."
+    },
+    {
+      "severity": "review",
+      "occurrence_id": null,
+      "description": "Some labels are small and image source is a raster WebP; OCR is only a transcription aid.",
+      "required_evidence_or_action": "Complete a second visual text and leader tracing pass."
+    }
+  ],
+  "notes": [
+    "No live product associations or orderability states are included.",
+    "The viewer is standalone with no remote dependencies."
+  ]
+}

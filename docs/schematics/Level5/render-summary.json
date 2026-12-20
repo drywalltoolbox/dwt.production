@@ -1,0 +1,343 @@
+{
+  "dpi": 180,
+  "rendered_tools": 34,
+  "total_pages": 63,
+  "missing_pdf_tools": [],
+  "tools": [
+    {
+      "tool": "Cover_Plate_Assembly_1st_Gen",
+      "status": "rendered",
+      "pages": 1,
+      "parts": 14,
+      "diagram_assets": [
+        "Library/01 Automatic Taper/Cover_Plate_Assembly_1st_Gen/Diagram/page-001.png"
+      ]
+    },
+    {
+      "tool": "Cutter_Chain_Assembly_2nd_Gen",
+      "status": "rendered",
+      "pages": 1,
+      "parts": 10,
+      "diagram_assets": [
+        "Library/01 Automatic Taper/Cutter_Chain_Assembly_2nd_Gen/Diagram/page-001.png"
+      ]
+    },
+    {
+      "tool": "Drive_Dog_Assembly_2nd_Gen",
+      "status": "rendered",
+      "pages": 1,
+      "parts": 6,
+      "diagram_assets": [
+        "Library/01 Automatic Taper/Drive_Dog_Assembly_2nd_Gen/Diagram/page-001.png"
+      ]
+    },
+    {
+      "tool": "Gooser_Assembly_2nd_Gen",
+      "status": "rendered",
+      "pages": 1,
+      "parts": 10,
+      "diagram_assets": [
+        "Library/01 Automatic Taper/Gooser_Assembly_2nd_Gen/Diagram/page-001.png"
+      ]
+    },
+    {
+      "tool": "Taper_Head_Assembly_2nd_Gen_two",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 57,
+      "diagram_assets": [
+        "Library/01 Automatic Taper/Taper_Head_Assembly_2nd_Gen_two/Diagram/page-001.png",
+        "Library/01 Automatic Taper/Taper_Head_Assembly_2nd_Gen_two/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "Taper_Tube_Assembly_2nd_Gen_one",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 28,
+      "diagram_assets": [
+        "Library/01 Automatic Taper/Taper_Tube_Assembly_2nd_Gen_one/Diagram/page-001.png",
+        "Library/01 Automatic Taper/Taper_Tube_Assembly_2nd_Gen_one/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "Taper_Wheel_Assembly_2nd_Gen",
+      "status": "rendered",
+      "pages": 1,
+      "parts": 5,
+      "diagram_assets": [
+        "Library/01 Automatic Taper/Taper_Wheel_Assembly_2nd_Gen/Diagram/page-001.png"
+      ]
+    },
+    {
+      "tool": "MiniShot",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 38,
+      "diagram_assets": [
+        "Library/02 MiniShot/MiniShot/Diagram/page-001.png",
+        "Library/02 MiniShot/MiniShot/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "Extendable_Flat_Box_Handle_23in_-_32in",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 33,
+      "diagram_assets": [
+        "Library/03 Tool Handles/Extendable_Flat_Box_Handle_23in_-_32in/Diagram/page-001.png",
+        "Library/03 Tool Handles/Extendable_Flat_Box_Handle_23in_-_32in/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "Extendable_Flat_Box_Handle_30in_-_42in",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 33,
+      "diagram_assets": [
+        "Library/03 Tool Handles/Extendable_Flat_Box_Handle_30in_-_42in/Diagram/page-001.png",
+        "Library/03 Tool Handles/Extendable_Flat_Box_Handle_30in_-_42in/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "Extendable_Flat_Box_Handle_40in_-_62in",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 33,
+      "diagram_assets": [
+        "Library/03 Tool Handles/Extendable_Flat_Box_Handle_40in_-_62in/Diagram/page-001.png",
+        "Library/03 Tool Handles/Extendable_Flat_Box_Handle_40in_-_62in/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "Extendable_Handle_Only_31in_-_50in",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 21,
+      "diagram_assets": [
+        "Library/03 Tool Handles/Extendable_Handle_Only_31in_-_50in/Diagram/page-001.png",
+        "Library/03 Tool Handles/Extendable_Handle_Only_31in_-_50in/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "Extendable_Handle_Only_43in_-_72in",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 21,
+      "diagram_assets": [
+        "Library/03 Tool Handles/Extendable_Handle_Only_43in_-_72in/Diagram/page-001.png",
+        "Library/03 Tool Handles/Extendable_Handle_Only_43in_-_72in/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "10in_Flat_Box_1st_Gen",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 47,
+      "diagram_assets": [
+        "Library/04 Flat Boxes/10in_Flat_Box_1st_Gen/Diagram/page-001.png",
+        "Library/04 Flat Boxes/10in_Flat_Box_1st_Gen/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "10in_MEGA_Flat_Box_1st_Gen",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 47,
+      "diagram_assets": [
+        "Library/04 Flat Boxes/10in_MEGA_Flat_Box_1st_Gen/Diagram/page-001.png",
+        "Library/04 Flat Boxes/10in_MEGA_Flat_Box_1st_Gen/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "12in_Flat_Box_1st_Gen",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 47,
+      "diagram_assets": [
+        "Library/04 Flat Boxes/12in_Flat_Box_1st_Gen/Diagram/page-001.png",
+        "Library/04 Flat Boxes/12in_Flat_Box_1st_Gen/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "12in_MEGA_Flat_Box_1st_Gen",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 47,
+      "diagram_assets": [
+        "Library/04 Flat Boxes/12in_MEGA_Flat_Box_1st_Gen/Diagram/page-001.png",
+        "Library/04 Flat Boxes/12in_MEGA_Flat_Box_1st_Gen/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "14in_Flat_Box_1st_Gen",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 45,
+      "diagram_assets": [
+        "Library/04 Flat Boxes/14in_Flat_Box_1st_Gen/Diagram/page-001.png",
+        "Library/04 Flat Boxes/14in_Flat_Box_1st_Gen/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "7in_Flat_Box_1st_Gen",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 47,
+      "diagram_assets": [
+        "Library/04 Flat Boxes/7in_Flat_Box_1st_Gen/Diagram/page-001.png",
+        "Library/04 Flat Boxes/7in_Flat_Box_1st_Gen/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "7in_MEGA_Flat_Box_1st_Gen",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 47,
+      "diagram_assets": [
+        "Library/04 Flat Boxes/7in_MEGA_Flat_Box_1st_Gen/Diagram/page-001.png",
+        "Library/04 Flat Boxes/7in_MEGA_Flat_Box_1st_Gen/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "7in_MEGA_Flat_Box_2nd_Gen",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 46,
+      "diagram_assets": [
+        "Library/04 Flat Boxes/7in_MEGA_Flat_Box_2nd_Gen/Diagram/page-001.png",
+        "Library/04 Flat Boxes/7in_MEGA_Flat_Box_2nd_Gen/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "7in_Standard_Flat_Box_2nd_Gen",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 45,
+      "diagram_assets": [
+        "Library/04 Flat Boxes/7in_Standard_Flat_Box_2nd_Gen/Diagram/page-001.png",
+        "Library/04 Flat Boxes/7in_Standard_Flat_Box_2nd_Gen/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "Compound_Pump_1st_Gen",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 48,
+      "diagram_assets": [
+        "Library/05 Compound Pump/Compound_Pump_1st_Gen/Diagram/page-001.png",
+        "Library/05 Compound Pump/Compound_Pump_1st_Gen/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "Compound_Pump_2nd_Gen",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 49,
+      "diagram_assets": [
+        "Library/05 Compound Pump/Compound_Pump_2nd_Gen/Diagram/page-001.png",
+        "Library/05 Compound Pump/Compound_Pump_2nd_Gen/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "2.5in_Corner_Finisher",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 23,
+      "diagram_assets": [
+        "Library/06 Corner Finishers/2.5in_Corner_Finisher/Diagram/page-001.png",
+        "Library/06 Corner Finishers/2.5in_Corner_Finisher/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "3.5in_Corner_Finisher",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 25,
+      "diagram_assets": [
+        "Library/06 Corner Finishers/3.5in_Corner_Finisher/Diagram/page-001.png",
+        "Library/06 Corner Finishers/3.5in_Corner_Finisher/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "3in_Corner_Finisher",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 25,
+      "diagram_assets": [
+        "Library/06 Corner Finishers/3in_Corner_Finisher/Diagram/page-001.png",
+        "Library/06 Corner Finishers/3in_Corner_Finisher/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "4in_Corner_Finisher",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 25,
+      "diagram_assets": [
+        "Library/06 Corner Finishers/4in_Corner_Finisher/Diagram/page-001.png",
+        "Library/06 Corner Finishers/4in_Corner_Finisher/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "7in_Corner_Applicator",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 22,
+      "diagram_assets": [
+        "Library/07 Corner Applicators/7in_Corner_Applicator/Diagram/page-001.png",
+        "Library/07 Corner Applicators/7in_Corner_Applicator/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "8in_Corner_Applicator",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 22,
+      "diagram_assets": [
+        "Library/07 Corner Applicators/8in_Corner_Applicator/Diagram/page-001.png",
+        "Library/07 Corner Applicators/8in_Corner_Applicator/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "Corner_Roller_2nd_Gen",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 14,
+      "diagram_assets": [
+        "Library/08 Corner Roller/Corner_Roller_2nd_Gen/Diagram/page-001.png",
+        "Library/08 Corner Roller/Corner_Roller_2nd_Gen/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "2in_Nail_Spotter_Discontinued",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 34,
+      "diagram_assets": [
+        "Library/09 Nail Spotters/2in_Nail_Spotter_Discontinued/Diagram/page-001.png",
+        "Library/09 Nail Spotters/2in_Nail_Spotter_Discontinued/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "Nail_Spotters_2nd_Gen",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 94,
+      "diagram_assets": [
+        "Library/09 Nail Spotters/Nail_Spotters_2nd_Gen/Diagram/page-001.png",
+        "Library/09 Nail Spotters/Nail_Spotters_2nd_Gen/Diagram/page-002.png"
+      ]
+    },
+    {
+      "tool": "Compound_Tube",
+      "status": "rendered",
+      "pages": 2,
+      "parts": 20,
+      "diagram_assets": [
+        "Library/10 Compound Tube/Compound_Tube/Diagram/page-001.png",
+        "Library/10 Compound Tube/Compound_Tube/Diagram/page-002.png"
+      ]
+    }
+  ]
+}

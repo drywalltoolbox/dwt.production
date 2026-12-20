@@ -17,6 +17,82 @@ function normalizeInkPolygon(rawPoints, width, height) {
   return points.every(Boolean) ? points : null;
 }
 
+function getInkPolygons(occurrence, imageAspectRatio) {
+  const explicitRegions = Array.isArray(occurrence?.label_ink_regions)
+    ? occurrence.label_ink_regions.filter((region) => Array.isArray(region) && region.length >= 3)
+    : [];
+  if (explicitRegions.length > 0) return explicitRegions;
+
+  const coordinates = occurrence.coordinates || {};
+  const x = Number(coordinates.x_pct);
+  const y = Number(coordinates.y_pct);
+  if (![x, y].every(Number.isFinite)) return [];
+
+  // The 07TT head-page P02-C occurrence polygons were authored tightly around
+  // the original printed callouts. Reuse those verified points as an ink mask
+  // until the live API transports label_ink_regions; do not generalize this
+  // fallback to arbitrary product-location polygons.
+  if (occurrence?.shape_type === 'polygon'
+    && /^P02-C\d+-P\d+$/.test(String(occurrence.hotspot_id || ''))
+    && Array.isArray(coordinates.points_pct)) {
+    return [coordinates.points_pct];
+  }
+
+  let width = Number(coordinates.width_pct);
+  let height = Number(coordinates.height_pct);
+  const hasBounds = Number.isFinite(width) && Number.isFinite(height) && width > 0 && height > 0;
+
+  if (!hasBounds) {
+    if (occurrence?.shape_type !== 'rect' && occurrence?.shape_type !== 'circle') return [];
+    // Legacy datasets identify the center of a printed part-number bubble but
+    // predate width/height fields. Bound a conservative inner text area using
+    // the source part-ref length; keep the bubble ring and surrounding drawing
+    // outside the mask. Sized rectangles and explicit regions always win.
+    const label = String(occurrence.label || occurrence.part_ref || '').replace(/\s+/g, '');
+    if (!label) return [];
+    width = Math.min(6, Math.max(2.2, 1.8 + label.length * 0.52));
+    height = width * imageAspectRatio;
+    const radiusX = width * 0.36;
+    const radiusY = height * 0.36;
+    return [Array.from({ length: 32 }, (_, index) => {
+      const angle = (index / 32) * Math.PI * 2;
+      return [
+        Math.max(0, Math.min(100, x + Math.cos(angle) * radiusX)),
+        Math.max(0, Math.min(100, y + Math.sin(angle) * radiusY)),
+      ];
+    })];
+  }
+
+  if (occurrence?.shape_type === 'circle') {
+    // Circular callouts in several manufacturer diagrams contain the printed
+    // part number. Keep the printed ring untouched by limiting the mask to the
+    // inner text area; the original ink threshold still controls the result.
+    const radiusX = width * 0.36;
+    const radiusY = height * 0.36;
+    const points = Array.from({ length: 32 }, (_, index) => {
+      const angle = (index / 32) * Math.PI * 2;
+      return [
+        Math.max(0, Math.min(100, x + Math.cos(angle) * radiusX)),
+        Math.max(0, Math.min(100, y + Math.sin(angle) * radiusY)),
+      ];
+    });
+    return [points];
+  }
+
+  // Preserve the established callout recoloring for rectangle datasets while
+  // allowing polygon hotspot pages to opt into independently authored label
+  // regions. A hotspot polygon is not a reliable substitute for label bounds.
+  if (occurrence?.shape_type !== 'rect') return [];
+  const halfWidth = width / 2;
+  const halfHeight = height / 2;
+  return [[
+    [Math.max(0, x - halfWidth), Math.max(0, y - halfHeight)],
+    [Math.min(100, x + halfWidth), Math.max(0, y - halfHeight)],
+    [Math.min(100, x + halfWidth), Math.min(100, y + halfHeight)],
+    [Math.max(0, x - halfWidth), Math.min(100, y + halfHeight)],
+  ]];
+}
+
 function isInsidePolygon(x, y, points) {
   let inside = false;
   for (let current = 0, previous = points.length - 1; current < points.length; previous = current, current += 1) {
@@ -78,7 +154,7 @@ function recolorInkRegion(context, sourceData, polygon, rgb, glowData) {
   context.putImageData(region, left, top);
 }
 
-/** Recolors only explicit original-callout ink regions; hotspot geometry stays independent. */
+/** Recolors explicit original-callout ink regions, retaining legacy rectangle coverage. */
 export default function CalloutInkRecolorLayer({ imageRef, occurrences, parts, activeHotspotId, activePartRef }) {
   const canvasRef = useRef(null);
   const colorByPart = useMemo(() => {
@@ -113,8 +189,8 @@ export default function CalloutInkRecolorLayer({ imageRef, occurrences, parts, a
 
       const selectedRegions = [];
       for (const occurrence of occurrences || []) {
-        const inkRegions = Array.isArray(occurrence.label_ink_regions) ? occurrence.label_ink_regions : [];
-        if (inkRegions.length === 0) continue;
+        const inkRegions = getInkPolygons(occurrence, canvas.width / canvas.height);
+        if (!inkRegions.length) continue;
         const normalizedPartRef = normalizePartRef(occurrence.part_ref);
         const orderable = colorByPart.get(normalizedPartRef) === ORDERABLE_RGB;
         const selected = activeHotspotId

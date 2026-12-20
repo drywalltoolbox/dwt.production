@@ -1,0 +1,656 @@
+{
+  "drawing_id": "surpro-s1x-leg-assembly",
+  "source_file": "image(20261220-204111).webp",
+  "source_dimensions": {
+    "width_px": 1064,
+    "height_px": 1478
+  },
+  "model_or_tool": "S1X leg assembly",
+  "revision": null,
+  "callouts": [
+    {
+      "occurrence_id": "P01-C001",
+      "printed_text": "Wraparound Leg Band",
+      "part_identifier": null,
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.2969925,
+        0.1637348
+      ],
+      "leader_tip_xy": [
+        0.1879699,
+        0.2395129
+      ],
+      "target_description": "Main wraparound leg-band assembly; title has no visible leader",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C002",
+      "printed_text": "HS104S-B",
+      "part_identifier": "HS104S-B",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.3110902,
+        0.1853857
+      ],
+      "leader_tip_xy": [
+        0.268797,
+        0.1874154
+      ],
+      "target_description": "Buckle/end fitting on wraparound band",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C003",
+      "printed_text": "HS101W-F",
+      "part_identifier": "HS101W-F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.1362782,
+        0.2631935
+      ],
+      "leader_tip_xy": [
+        0.1607143,
+        0.282138
+      ],
+      "target_description": "Fastener/hinge group on band assembly",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C004",
+      "printed_text": "HS134W",
+      "part_identifier": "HS134W",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.2988722,
+        0.2584574
+      ],
+      "leader_tip_xy": [
+        0.2537594,
+        0.2456022
+      ],
+      "target_description": "Lower of two loose fasteners beside the band cuff",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C005",
+      "printed_text": "HS110W",
+      "part_identifier": "HS110W",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.4887218,
+        0.2192152
+      ],
+      "leader_tip_xy": [
+        0.5028195,
+        0.2388363
+      ],
+      "target_description": "Upper foot plate",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C006",
+      "printed_text": "HS107W-B",
+      "part_identifier": "HS107W-B",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.6165414,
+        0.1759134
+      ],
+      "leader_tip_xy": [
+        0.6343985,
+        0.2009472
+      ],
+      "target_description": "Upper arch strap end fitting",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C007",
+      "printed_text": "HS107W-F",
+      "part_identifier": "HS107W-F",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7988722,
+        0.2070365
+      ],
+      "leader_tip_xy": [
+        0.8261278,
+        0.1806495
+      ],
+      "target_description": "Upper optional wide arch strap",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C008",
+      "printed_text": "Optional 1\u00bd\u201d Wide Arch Strap",
+      "part_identifier": null,
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7988722,
+        0.2280108
+      ],
+      "leader_tip_xy": [
+        0.8261278,
+        0.1806495
+      ],
+      "target_description": "Warning note for upper optional arch strap",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C009",
+      "printed_text": "HS108W-B",
+      "part_identifier": "HS108W-B",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.6268797,
+        0.2510149
+      ],
+      "leader_tip_xy": [
+        0.6550752,
+        0.2692828
+      ],
+      "target_description": "Lower arch strap end fitting",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C010",
+      "printed_text": "HS109S",
+      "part_identifier": "HS109S",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7678571,
+        0.3504736
+      ],
+      "leader_tip_xy": [
+        0.7368421,
+        0.3335589
+      ],
+      "target_description": "Rear end of foot/sole assembly",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C011",
+      "printed_text": "HS131S",
+      "part_identifier": "HS131S",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.4483083,
+        0.3389716
+      ],
+      "leader_tip_xy": [
+        0.4605263,
+        0.3585927
+      ],
+      "target_description": "Top fork/yoke on center rail",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C012",
+      "printed_text": "HS138S",
+      "part_identifier": "HS138S",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.5103383,
+        0.3694181
+      ],
+      "leader_tip_xy": [
+        0.4924812,
+        0.3565629
+      ],
+      "target_description": "Small pin beside center fork",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C013",
+      "printed_text": "HS127W",
+      "part_identifier": "HS127W",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.393797,
+        0.3991881
+      ],
+      "leader_tip_xy": [
+        0.3731203,
+        0.3822733
+      ],
+      "target_description": "Loose horizontal pin immediately left of center fork",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C014",
+      "printed_text": "HS127W",
+      "part_identifier": "HS127W",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7678571,
+        0.4242219
+      ],
+      "leader_tip_xy": [
+        0.7490602,
+        0.3964817
+      ],
+      "target_description": "Loose horizontal pin above and right of right fork",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C015",
+      "printed_text": "HP129W",
+      "part_identifier": "HP129W",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.1447368,
+        0.4154263
+      ],
+      "leader_tip_xy": [
+        0.1644737,
+        0.4343708
+      ],
+      "target_description": "Curved connector above left pole",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C016",
+      "printed_text": "HS132W",
+      "part_identifier": "HS132W",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.2424812,
+        0.4032476
+      ],
+      "leader_tip_xy": [
+        0.2114662,
+        0.3917456
+      ],
+      "target_description": "Pin set beside left pole",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C017",
+      "printed_text": "HS124W",
+      "part_identifier": "HS124W",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.1240602,
+        0.4810555
+      ],
+      "leader_tip_xy": [
+        0.1362782,
+        0.4411367
+      ],
+      "target_description": "Upper loose fastener beside left pole",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C018",
+      "printed_text": "HP105S-XX",
+      "part_identifier": "HP105S-XX",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.2048872,
+        0.6001353
+      ],
+      "leader_tip_xy": [
+        0.1785714,
+        0.5920162
+      ],
+      "target_description": "Long straight leg pole",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C019",
+      "printed_text": "HP150M-XXXX",
+      "part_identifier": "HP150M-XXXX",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.4238722,
+        0.4830853
+      ],
+      "leader_tip_xy": [
+        0.4539474,
+        0.4675237
+      ],
+      "target_description": "Center vertical rail assembly",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C020",
+      "printed_text": "HS145W-0",
+      "part_identifier": "HS145W-0",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.5930451,
+        0.4891746
+      ],
+      "leader_tip_xy": [
+        0.5930451,
+        0.5054127
+      ],
+      "target_description": "Central spring assembly in inset",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C021",
+      "printed_text": "HP147M-XXXX",
+      "part_identifier": "HP147M-XXXX",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7453008,
+        0.5135318
+      ],
+      "leader_tip_xy": [
+        0.7095865,
+        0.4986468
+      ],
+      "target_description": "Right vertical rail assembly",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C022",
+      "printed_text": "HS142S",
+      "part_identifier": "HS142S",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.3881579,
+        0.5751015
+      ],
+      "leader_tip_xy": [
+        0.4398496,
+        0.5690122
+      ],
+      "target_description": "Pair of fasteners beside center rail",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C023",
+      "printed_text": "HS142S",
+      "part_identifier": "HS142S",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7838346,
+        0.6163735
+      ],
+      "leader_tip_xy": [
+        0.7537594,
+        0.6035183
+      ],
+      "target_description": "Pair of fasteners beside right rail",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C024",
+      "printed_text": "HS148M",
+      "part_identifier": "HS148M",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.4379699,
+        0.623816
+      ],
+      "leader_tip_xy": [
+        0.4736842,
+        0.623816
+      ],
+      "target_description": "Upper square cap beside center rail",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C025",
+      "printed_text": "HS149M",
+      "part_identifier": "HS149M",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.4379699,
+        0.6427605
+      ],
+      "leader_tip_xy": [
+        0.4727444,
+        0.6434371
+      ],
+      "target_description": "Lower rectangular cap beside center rail",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C026",
+      "printed_text": "HP151W-XX",
+      "part_identifier": "HP151W-XX",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.5422932,
+        0.6813261
+      ],
+      "leader_tip_xy": [
+        0.5169173,
+        0.6799729
+      ],
+      "target_description": "Lower center telescoping rail",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C027",
+      "printed_text": "HS123S-XX",
+      "part_identifier": "HS123S-XX",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.2462406,
+        0.6935047
+      ],
+      "leader_tip_xy": [
+        0.2086466,
+        0.6935047
+      ],
+      "target_description": "Curved lower section of left leg pole",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C028",
+      "printed_text": "HS124W",
+      "part_identifier": "HS124W",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.2885338,
+        0.7571042
+      ],
+      "leader_tip_xy": [
+        0.2603383,
+        0.7489851
+      ],
+      "target_description": "Lower loose fastener beside curved pole",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C029",
+      "printed_text": "HS127W",
+      "part_identifier": "HS127W",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.5695489,
+        0.7537212
+      ],
+      "leader_tip_xy": [
+        0.5441729,
+        0.7368065
+      ],
+      "target_description": "Loose horizontal pin beside lower center foot assembly",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C030",
+      "printed_text": "HS148M",
+      "part_identifier": "HS148M",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7706767,
+        0.6454668
+      ],
+      "leader_tip_xy": [
+        0.7133459,
+        0.6414073
+      ],
+      "target_description": "Upper square cap beside right rail; leader traced from label to cap",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C031",
+      "printed_text": "HS149M",
+      "part_identifier": "HS149M",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7706767,
+        0.6637348
+      ],
+      "leader_tip_xy": [
+        0.7133459,
+        0.661705
+      ],
+      "target_description": "Lower rectangular cap beside right rail; leader traced from label to cap",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C032",
+      "printed_text": "HP151W-XX",
+      "part_identifier": "HP151W-XX",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7415414,
+        0.7083897
+      ],
+      "leader_tip_xy": [
+        0.7086466,
+        0.7083897
+      ],
+      "target_description": "Lower right telescoping rail; horizontal leader traced to rail",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C033",
+      "printed_text": "HS127W",
+      "part_identifier": "HS127W",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.7866541,
+        0.7767253
+      ],
+      "leader_tip_xy": [
+        0.7612782,
+        0.7496617
+      ],
+      "target_description": "Loose horizontal pin beside lower right foot assembly",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C034",
+      "printed_text": "HT192W",
+      "part_identifier": "HT192W",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.5582707,
+        0.8254398
+      ],
+      "leader_tip_xy": [
+        0.5545113,
+        0.8457375
+      ],
+      "target_description": "Upper area of bottom foot pad assembly",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    },
+    {
+      "occurrence_id": "P01-C035",
+      "printed_text": "SS2006",
+      "part_identifier": "SS2006",
+      "quantity_text": null,
+      "leader_origin_xy": [
+        0.4708647,
+        0.9648173
+      ],
+      "leader_tip_xy": [
+        0.4708647,
+        0.9499323
+      ],
+      "target_description": "Two detached molded foot pads below assembly",
+      "source_read_status": "clear",
+      "independent_confirmation": null,
+      "verification_status": "unresolved"
+    }
+  ],
+  "notes": [
+    {
+      "printed_text": "MODEL",
+      "location": "top header",
+      "verification_status": "verified"
+    }
+  ],
+  "verification_summary": {
+    "source_occurrence_count": 35,
+    "ledger_occurrence_count": 35,
+    "verified_count": 0,
+    "unresolved_count": 35,
+    "conflict_count": 0
+  }
+}

@@ -1,0 +1,2453 @@
+{
+  "schema_version": "1.0",
+  "image_sha256": "c287b5110917450e488487500a2d94c3b1f4f871d669d0dcf7823361ca8dc6dc",
+  "image_width_px": 1064,
+  "image_height_px": 1478,
+  "coordinate_system": "top-left; normalized x/y/width/height in 0\u20131; pixel points in source image pixels",
+  "hotspots": [
+    {
+      "id": "H001",
+      "occurrence_id": "P01-C001",
+      "callout_type": "assembly_note",
+      "mpn": null,
+      "printed_label": "Wraparound Leg Band",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 209,
+        "y": 217,
+        "width": 214,
+        "height": 26
+      },
+      "label_bounds": {
+        "x": 0.1964286,
+        "y": 0.14682,
+        "width": 0.2011278,
+        "height": 0.0175913
+      },
+      "hit_regions_px": [
+        {
+          "x": 209,
+          "y": 217,
+          "width": 214,
+          "height": 26
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.1964286,
+          "y": 0.14682,
+          "width": 0.2011278,
+          "height": 0.0175913
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 316.0,
+          "y": 242.0
+        },
+        {
+          "x": 200.0,
+          "y": 354.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.2969925,
+          "y": 0.1637348
+        },
+        {
+          "x": 0.1879699,
+          "y": 0.2395129
+        }
+      ],
+      "target_anchor_px": {
+        "x": 200.0,
+        "y": 354.0
+      },
+      "target_anchor": {
+        "x": 0.1879699,
+        "y": 0.2395129
+      },
+      "target_description": "Main wraparound leg-band assembly; title has no visible leader",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H002",
+      "occurrence_id": "P01-C002",
+      "callout_type": "part",
+      "mpn": "HS104S-B",
+      "printed_label": "HS104S-B",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 331,
+        "y": 259,
+        "width": 99,
+        "height": 26
+      },
+      "label_bounds": {
+        "x": 0.3110902,
+        "y": 0.1752368,
+        "width": 0.0930451,
+        "height": 0.0175913
+      },
+      "hit_regions_px": [
+        {
+          "x": 331,
+          "y": 259,
+          "width": 99,
+          "height": 26
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.3110902,
+          "y": 0.1752368,
+          "width": 0.0930451,
+          "height": 0.0175913
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 331.0,
+          "y": 274.0
+        },
+        {
+          "x": 286.0,
+          "y": 277.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.3110902,
+          "y": 0.1853857
+        },
+        {
+          "x": 0.268797,
+          "y": 0.1874154
+        }
+      ],
+      "target_anchor_px": {
+        "x": 286.0,
+        "y": 277.0
+      },
+      "target_anchor": {
+        "x": 0.268797,
+        "y": 0.1874154
+      },
+      "target_description": "Buckle/end fitting on wraparound band",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H003",
+      "occurrence_id": "P01-C003",
+      "callout_type": "part",
+      "mpn": "HS101W-F",
+      "printed_label": "HS101W-F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 74,
+        "y": 367,
+        "width": 95,
+        "height": 28
+      },
+      "label_bounds": {
+        "x": 0.0695489,
+        "y": 0.2483085,
+        "width": 0.0892857,
+        "height": 0.0189445
+      },
+      "hit_regions_px": [
+        {
+          "x": 74,
+          "y": 367,
+          "width": 95,
+          "height": 28
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.0695489,
+          "y": 0.2483085,
+          "width": 0.0892857,
+          "height": 0.0189445
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 145.0,
+          "y": 389.0
+        },
+        {
+          "x": 171.0,
+          "y": 417.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.1362782,
+          "y": 0.2631935
+        },
+        {
+          "x": 0.1607143,
+          "y": 0.282138
+        }
+      ],
+      "target_anchor_px": {
+        "x": 171.0,
+        "y": 417.0
+      },
+      "target_anchor": {
+        "x": 0.1607143,
+        "y": 0.282138
+      },
+      "target_description": "Fastener/hinge group on band assembly",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H004",
+      "occurrence_id": "P01-C004",
+      "callout_type": "part",
+      "mpn": "HS134W",
+      "printed_label": "HS134W",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 318,
+        "y": 372,
+        "width": 87,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.2988722,
+        "y": 0.2516915,
+        "width": 0.0817669,
+        "height": 0.0142084
+      },
+      "hit_regions_px": [
+        {
+          "x": 318,
+          "y": 372,
+          "width": 87,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.2988722,
+          "y": 0.2516915,
+          "width": 0.0817669,
+          "height": 0.0142084
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 318.0,
+          "y": 382.0
+        },
+        {
+          "x": 301.0,
+          "y": 377.0
+        },
+        {
+          "x": 270.0,
+          "y": 363.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.2988722,
+          "y": 0.2584574
+        },
+        {
+          "x": 0.2828947,
+          "y": 0.2550744
+        },
+        {
+          "x": 0.2537594,
+          "y": 0.2456022
+        }
+      ],
+      "target_anchor_px": {
+        "x": 270.0,
+        "y": 363.0
+      },
+      "target_anchor": {
+        "x": 0.2537594,
+        "y": 0.2456022
+      },
+      "target_description": "Lower of two loose fasteners beside the band cuff",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H005",
+      "occurrence_id": "P01-C005",
+      "callout_type": "part",
+      "mpn": "HS110W",
+      "printed_label": "HS110W",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 487,
+        "y": 301,
+        "width": 78,
+        "height": 18
+      },
+      "label_bounds": {
+        "x": 0.4577068,
+        "y": 0.2036536,
+        "width": 0.0733083,
+        "height": 0.0121786
+      },
+      "hit_regions_px": [
+        {
+          "x": 487,
+          "y": 301,
+          "width": 78,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.4577068,
+          "y": 0.2036536,
+          "width": 0.0733083,
+          "height": 0.0121786
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 520.0,
+          "y": 324.0
+        },
+        {
+          "x": 535.0,
+          "y": 353.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.4887218,
+          "y": 0.2192152
+        },
+        {
+          "x": 0.5028195,
+          "y": 0.2388363
+        }
+      ],
+      "target_anchor_px": {
+        "x": 535.0,
+        "y": 353.0
+      },
+      "target_anchor": {
+        "x": 0.5028195,
+        "y": 0.2388363
+      },
+      "target_description": "Upper foot plate",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H006",
+      "occurrence_id": "P01-C006",
+      "callout_type": "part",
+      "mpn": "HS107W-B",
+      "printed_label": "HS107W-B",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 637,
+        "y": 241,
+        "width": 105,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.5986842,
+        "y": 0.1630582,
+        "width": 0.0986842,
+        "height": 0.0128552
+      },
+      "hit_regions_px": [
+        {
+          "x": 637,
+          "y": 241,
+          "width": 105,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5986842,
+          "y": 0.1630582,
+          "width": 0.0986842,
+          "height": 0.0128552
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 656.0,
+          "y": 260.0
+        },
+        {
+          "x": 675.0,
+          "y": 297.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.6165414,
+          "y": 0.1759134
+        },
+        {
+          "x": 0.6343985,
+          "y": 0.2009472
+        }
+      ],
+      "target_anchor_px": {
+        "x": 675.0,
+        "y": 297.0
+      },
+      "target_anchor": {
+        "x": 0.6343985,
+        "y": 0.2009472
+      },
+      "target_description": "Upper arch strap end fitting",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H007",
+      "occurrence_id": "P01-C007",
+      "callout_type": "part",
+      "mpn": "HS107W-F",
+      "printed_label": "HS107W-F",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 850,
+        "y": 301,
+        "width": 98,
+        "height": 18
+      },
+      "label_bounds": {
+        "x": 0.7988722,
+        "y": 0.2036536,
+        "width": 0.0921053,
+        "height": 0.0121786
+      },
+      "hit_regions_px": [
+        {
+          "x": 850,
+          "y": 301,
+          "width": 98,
+          "height": 18
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7988722,
+          "y": 0.2036536,
+          "width": 0.0921053,
+          "height": 0.0121786
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 850.0,
+          "y": 306.0
+        },
+        {
+          "x": 879.0,
+          "y": 267.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.7988722,
+          "y": 0.2070365
+        },
+        {
+          "x": 0.8261278,
+          "y": 0.1806495
+        }
+      ],
+      "target_anchor_px": {
+        "x": 879.0,
+        "y": 267.0
+      },
+      "target_anchor": {
+        "x": 0.8261278,
+        "y": 0.1806495
+      },
+      "target_description": "Upper optional wide arch strap",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H008",
+      "occurrence_id": "P01-C008",
+      "callout_type": "technical_note",
+      "mpn": null,
+      "printed_label": "Optional 1\u00bd\u201d Wide Arch Strap",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 850,
+        "y": 323,
+        "width": 103,
+        "height": 54
+      },
+      "label_bounds": {
+        "x": 0.7988722,
+        "y": 0.2185386,
+        "width": 0.0968045,
+        "height": 0.0365359
+      },
+      "hit_regions_px": [
+        {
+          "x": 850,
+          "y": 323,
+          "width": 103,
+          "height": 54
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7988722,
+          "y": 0.2185386,
+          "width": 0.0968045,
+          "height": 0.0365359
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 850.0,
+          "y": 337.0
+        },
+        {
+          "x": 879.0,
+          "y": 267.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.7988722,
+          "y": 0.2280108
+        },
+        {
+          "x": 0.8261278,
+          "y": 0.1806495
+        }
+      ],
+      "target_anchor_px": {
+        "x": 879.0,
+        "y": 267.0
+      },
+      "target_anchor": {
+        "x": 0.8261278,
+        "y": 0.1806495
+      },
+      "target_description": "Warning note for upper optional arch strap",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H009",
+      "occurrence_id": "P01-C009",
+      "callout_type": "part",
+      "mpn": "HS108W-B",
+      "printed_label": "HS108W-B",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 644,
+        "y": 349,
+        "width": 100,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.6052632,
+        "y": 0.2361299,
+        "width": 0.093985,
+        "height": 0.0135318
+      },
+      "hit_regions_px": [
+        {
+          "x": 644,
+          "y": 349,
+          "width": 100,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.6052632,
+          "y": 0.2361299,
+          "width": 0.093985,
+          "height": 0.0135318
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 667.0,
+          "y": 371.0
+        },
+        {
+          "x": 697.0,
+          "y": 398.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.6268797,
+          "y": 0.2510149
+        },
+        {
+          "x": 0.6550752,
+          "y": 0.2692828
+        }
+      ],
+      "target_anchor_px": {
+        "x": 697.0,
+        "y": 398.0
+      },
+      "target_anchor": {
+        "x": 0.6550752,
+        "y": 0.2692828
+      },
+      "target_description": "Lower arch strap end fitting",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H010",
+      "occurrence_id": "P01-C010",
+      "callout_type": "part",
+      "mpn": "HS109S",
+      "printed_label": "HS109S",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 817,
+        "y": 508,
+        "width": 73,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.7678571,
+        "y": 0.3437077,
+        "width": 0.068609,
+        "height": 0.0128552
+      },
+      "hit_regions_px": [
+        {
+          "x": 817,
+          "y": 508,
+          "width": 73,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7678571,
+          "y": 0.3437077,
+          "width": 0.068609,
+          "height": 0.0128552
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 817.0,
+          "y": 518.0
+        },
+        {
+          "x": 784.0,
+          "y": 493.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.7678571,
+          "y": 0.3504736
+        },
+        {
+          "x": 0.7368421,
+          "y": 0.3335589
+        }
+      ],
+      "target_anchor_px": {
+        "x": 784.0,
+        "y": 493.0
+      },
+      "target_anchor": {
+        "x": 0.7368421,
+        "y": 0.3335589
+      },
+      "target_description": "Rear end of foot/sole assembly",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H011",
+      "occurrence_id": "P01-C011",
+      "callout_type": "part",
+      "mpn": "HS131S",
+      "printed_label": "HS131S",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 464,
+        "y": 479,
+        "width": 71,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.4360902,
+        "y": 0.3240866,
+        "width": 0.0667293,
+        "height": 0.0135318
+      },
+      "hit_regions_px": [
+        {
+          "x": 464,
+          "y": 479,
+          "width": 71,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.4360902,
+          "y": 0.3240866,
+          "width": 0.0667293,
+          "height": 0.0135318
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 477.0,
+          "y": 501.0
+        },
+        {
+          "x": 490.0,
+          "y": 530.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.4483083,
+          "y": 0.3389716
+        },
+        {
+          "x": 0.4605263,
+          "y": 0.3585927
+        }
+      ],
+      "target_anchor_px": {
+        "x": 490.0,
+        "y": 530.0
+      },
+      "target_anchor": {
+        "x": 0.4605263,
+        "y": 0.3585927
+      },
+      "target_description": "Top fork/yoke on center rail",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H012",
+      "occurrence_id": "P01-C012",
+      "callout_type": "part",
+      "mpn": "HS138S",
+      "printed_label": "HS138S",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 543,
+        "y": 536,
+        "width": 71,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.5103383,
+        "y": 0.3626522,
+        "width": 0.0667293,
+        "height": 0.0142084
+      },
+      "hit_regions_px": [
+        {
+          "x": 543,
+          "y": 536,
+          "width": 71,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5103383,
+          "y": 0.3626522,
+          "width": 0.0667293,
+          "height": 0.0142084
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 543.0,
+          "y": 546.0
+        },
+        {
+          "x": 524.0,
+          "y": 527.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.5103383,
+          "y": 0.3694181
+        },
+        {
+          "x": 0.4924812,
+          "y": 0.3565629
+        }
+      ],
+      "target_anchor_px": {
+        "x": 524.0,
+        "y": 527.0
+      },
+      "target_anchor": {
+        "x": 0.4924812,
+        "y": 0.3565629
+      },
+      "target_description": "Small pin beside center fork",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H013",
+      "occurrence_id": "P01-C013",
+      "callout_type": "part",
+      "mpn": "HS127W",
+      "printed_label": "HS127W",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 419,
+        "y": 579,
+        "width": 76,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.393797,
+        "y": 0.3917456,
+        "width": 0.0714286,
+        "height": 0.0135318
+      },
+      "hit_regions_px": [
+        {
+          "x": 419,
+          "y": 579,
+          "width": 76,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.393797,
+          "y": 0.3917456,
+          "width": 0.0714286,
+          "height": 0.0135318
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 419.0,
+          "y": 590.0
+        },
+        {
+          "x": 405.0,
+          "y": 582.0
+        },
+        {
+          "x": 397.0,
+          "y": 565.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.393797,
+          "y": 0.3991881
+        },
+        {
+          "x": 0.3806391,
+          "y": 0.3937754
+        },
+        {
+          "x": 0.3731203,
+          "y": 0.3822733
+        }
+      ],
+      "target_anchor_px": {
+        "x": 397.0,
+        "y": 565.0
+      },
+      "target_anchor": {
+        "x": 0.3731203,
+        "y": 0.3822733
+      },
+      "target_description": "Loose horizontal pin immediately left of center fork",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H014",
+      "occurrence_id": "P01-C014",
+      "callout_type": "part",
+      "mpn": "HS127W",
+      "printed_label": "HS127W",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 817,
+        "y": 613,
+        "width": 79,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.7678571,
+        "y": 0.4147497,
+        "width": 0.0742481,
+        "height": 0.0142084
+      },
+      "hit_regions_px": [
+        {
+          "x": 817,
+          "y": 613,
+          "width": 79,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7678571,
+          "y": 0.4147497,
+          "width": 0.0742481,
+          "height": 0.0142084
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 817.0,
+          "y": 627.0
+        },
+        {
+          "x": 837.0,
+          "y": 610.0
+        },
+        {
+          "x": 797.0,
+          "y": 586.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.7678571,
+          "y": 0.4242219
+        },
+        {
+          "x": 0.7866541,
+          "y": 0.4127199
+        },
+        {
+          "x": 0.7490602,
+          "y": 0.3964817
+        }
+      ],
+      "target_anchor_px": {
+        "x": 797.0,
+        "y": 586.0
+      },
+      "target_anchor": {
+        "x": 0.7490602,
+        "y": 0.3964817
+      },
+      "target_description": "Loose horizontal pin above and right of right fork",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H015",
+      "occurrence_id": "P01-C015",
+      "callout_type": "part",
+      "mpn": "HP129W",
+      "printed_label": "HP129W",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 113,
+        "y": 599,
+        "width": 81,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.106203,
+        "y": 0.4052774,
+        "width": 0.0761278,
+        "height": 0.0135318
+      },
+      "hit_regions_px": [
+        {
+          "x": 113,
+          "y": 599,
+          "width": 81,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.106203,
+          "y": 0.4052774,
+          "width": 0.0761278,
+          "height": 0.0135318
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 154.0,
+          "y": 614.0
+        },
+        {
+          "x": 175.0,
+          "y": 642.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.1447368,
+          "y": 0.4154263
+        },
+        {
+          "x": 0.1644737,
+          "y": 0.4343708
+        }
+      ],
+      "target_anchor_px": {
+        "x": 175.0,
+        "y": 642.0
+      },
+      "target_anchor": {
+        "x": 0.1644737,
+        "y": 0.4343708
+      },
+      "target_description": "Curved connector above left pole",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H016",
+      "occurrence_id": "P01-C016",
+      "callout_type": "part",
+      "mpn": "HS132W",
+      "printed_label": "HS132W",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 258,
+        "y": 586,
+        "width": 76,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.2424812,
+        "y": 0.3964817,
+        "width": 0.0714286,
+        "height": 0.0135318
+      },
+      "hit_regions_px": [
+        {
+          "x": 258,
+          "y": 586,
+          "width": 76,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.2424812,
+          "y": 0.3964817,
+          "width": 0.0714286,
+          "height": 0.0135318
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 258.0,
+          "y": 596.0
+        },
+        {
+          "x": 225.0,
+          "y": 579.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.2424812,
+          "y": 0.4032476
+        },
+        {
+          "x": 0.2114662,
+          "y": 0.3917456
+        }
+      ],
+      "target_anchor_px": {
+        "x": 225.0,
+        "y": 579.0
+      },
+      "target_anchor": {
+        "x": 0.2114662,
+        "y": 0.3917456
+      },
+      "target_description": "Pin set beside left pole",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H017",
+      "occurrence_id": "P01-C017",
+      "callout_type": "part",
+      "mpn": "HS124W",
+      "printed_label": "HS124W",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 86,
+        "y": 708,
+        "width": 80,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.0808271,
+        "y": 0.4790257,
+        "width": 0.075188,
+        "height": 0.0135318
+      },
+      "hit_regions_px": [
+        {
+          "x": 86,
+          "y": 708,
+          "width": 80,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.0808271,
+          "y": 0.4790257,
+          "width": 0.075188,
+          "height": 0.0135318
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 132.0,
+          "y": 711.0
+        },
+        {
+          "x": 145.0,
+          "y": 652.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.1240602,
+          "y": 0.4810555
+        },
+        {
+          "x": 0.1362782,
+          "y": 0.4411367
+        }
+      ],
+      "target_anchor_px": {
+        "x": 145.0,
+        "y": 652.0
+      },
+      "target_anchor": {
+        "x": 0.1362782,
+        "y": 0.4411367
+      },
+      "target_description": "Upper loose fastener beside left pole",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H018",
+      "occurrence_id": "P01-C018",
+      "callout_type": "part",
+      "mpn": "HP105S-XX",
+      "printed_label": "HP105S-XX",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 219,
+        "y": 876,
+        "width": 105,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.2058271,
+        "y": 0.5926928,
+        "width": 0.0986842,
+        "height": 0.0142084
+      },
+      "hit_regions_px": [
+        {
+          "x": 219,
+          "y": 876,
+          "width": 105,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.2058271,
+          "y": 0.5926928,
+          "width": 0.0986842,
+          "height": 0.0142084
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 218.0,
+          "y": 887.0
+        },
+        {
+          "x": 190.0,
+          "y": 875.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.2048872,
+          "y": 0.6001353
+        },
+        {
+          "x": 0.1785714,
+          "y": 0.5920162
+        }
+      ],
+      "target_anchor_px": {
+        "x": 190.0,
+        "y": 875.0
+      },
+      "target_anchor": {
+        "x": 0.1785714,
+        "y": 0.5920162
+      },
+      "target_description": "Long straight leg pole",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H019",
+      "occurrence_id": "P01-C019",
+      "callout_type": "part",
+      "mpn": "HP150M-XXXX",
+      "printed_label": "HP150M-XXXX",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 353,
+        "y": 700,
+        "width": 132,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.3317669,
+        "y": 0.473613,
+        "width": 0.1240602,
+        "height": 0.0142084
+      },
+      "hit_regions_px": [
+        {
+          "x": 353,
+          "y": 700,
+          "width": 132,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.3317669,
+          "y": 0.473613,
+          "width": 0.1240602,
+          "height": 0.0142084
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 451.0,
+          "y": 714.0
+        },
+        {
+          "x": 483.0,
+          "y": 691.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.4238722,
+          "y": 0.4830853
+        },
+        {
+          "x": 0.4539474,
+          "y": 0.4675237
+        }
+      ],
+      "target_anchor_px": {
+        "x": 483.0,
+        "y": 691.0
+      },
+      "target_anchor": {
+        "x": 0.4539474,
+        "y": 0.4675237
+      },
+      "target_description": "Center vertical rail assembly",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H020",
+      "occurrence_id": "P01-C020",
+      "callout_type": "part",
+      "mpn": "HS145W-0",
+      "printed_label": "HS145W-0",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 581,
+        "y": 700,
+        "width": 97,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.5460526,
+        "y": 0.473613,
+        "width": 0.0911654,
+        "height": 0.0142084
+      },
+      "hit_regions_px": [
+        {
+          "x": 581,
+          "y": 700,
+          "width": 97,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5460526,
+          "y": 0.473613,
+          "width": 0.0911654,
+          "height": 0.0142084
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 631.0,
+          "y": 723.0
+        },
+        {
+          "x": 631.0,
+          "y": 747.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.5930451,
+          "y": 0.4891746
+        },
+        {
+          "x": 0.5930451,
+          "y": 0.5054127
+        }
+      ],
+      "target_anchor_px": {
+        "x": 631.0,
+        "y": 747.0
+      },
+      "target_anchor": {
+        "x": 0.5930451,
+        "y": 0.5054127
+      },
+      "target_description": "Central spring assembly in inset",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H021",
+      "occurrence_id": "P01-C021",
+      "callout_type": "part",
+      "mpn": "HP147M-XXXX",
+      "printed_label": "HP147M-XXXX",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 792,
+        "y": 748,
+        "width": 132,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.7443609,
+        "y": 0.5060893,
+        "width": 0.1240602,
+        "height": 0.0142084
+      },
+      "hit_regions_px": [
+        {
+          "x": 792,
+          "y": 748,
+          "width": 132,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7443609,
+          "y": 0.5060893,
+          "width": 0.1240602,
+          "height": 0.0142084
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 793.0,
+          "y": 759.0
+        },
+        {
+          "x": 755.0,
+          "y": 737.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.7453008,
+          "y": 0.5135318
+        },
+        {
+          "x": 0.7095865,
+          "y": 0.4986468
+        }
+      ],
+      "target_anchor_px": {
+        "x": 755.0,
+        "y": 737.0
+      },
+      "target_anchor": {
+        "x": 0.7095865,
+        "y": 0.4986468
+      },
+      "target_description": "Right vertical rail assembly",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H022",
+      "occurrence_id": "P01-C022",
+      "callout_type": "part",
+      "mpn": "HS142S",
+      "printed_label": "HS142S",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 342,
+        "y": 843,
+        "width": 69,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.3214286,
+        "y": 0.5703654,
+        "width": 0.0648496,
+        "height": 0.0135318
+      },
+      "hit_regions_px": [
+        {
+          "x": 342,
+          "y": 843,
+          "width": 69,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.3214286,
+          "y": 0.5703654,
+          "width": 0.0648496,
+          "height": 0.0135318
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 413.0,
+          "y": 850.0
+        },
+        {
+          "x": 442.0,
+          "y": 826.0
+        },
+        {
+          "x": 468.0,
+          "y": 841.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.3881579,
+          "y": 0.5751015
+        },
+        {
+          "x": 0.4154135,
+          "y": 0.5588633
+        },
+        {
+          "x": 0.4398496,
+          "y": 0.5690122
+        }
+      ],
+      "target_anchor_px": {
+        "x": 468.0,
+        "y": 841.0
+      },
+      "target_anchor": {
+        "x": 0.4398496,
+        "y": 0.5690122
+      },
+      "target_description": "Pair of fasteners beside center rail",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H023",
+      "occurrence_id": "P01-C023",
+      "callout_type": "part",
+      "mpn": "HS142S",
+      "printed_label": "HS142S",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 837,
+        "y": 898,
+        "width": 69,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.7866541,
+        "y": 0.6075778,
+        "width": 0.0648496,
+        "height": 0.0142084
+      },
+      "hit_regions_px": [
+        {
+          "x": 837,
+          "y": 898,
+          "width": 69,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7866541,
+          "y": 0.6075778,
+          "width": 0.0648496,
+          "height": 0.0142084
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 834.0,
+          "y": 911.0
+        },
+        {
+          "x": 802.0,
+          "y": 892.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.7838346,
+          "y": 0.6163735
+        },
+        {
+          "x": 0.7537594,
+          "y": 0.6035183
+        }
+      ],
+      "target_anchor_px": {
+        "x": 802.0,
+        "y": 892.0
+      },
+      "target_anchor": {
+        "x": 0.7537594,
+        "y": 0.6035183
+      },
+      "target_description": "Pair of fasteners beside right rail",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H024",
+      "occurrence_id": "P01-C024",
+      "callout_type": "part",
+      "mpn": "HS148M",
+      "printed_label": "HS148M",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 382,
+        "y": 912,
+        "width": 78,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.3590226,
+        "y": 0.6170501,
+        "width": 0.0733083,
+        "height": 0.0142084
+      },
+      "hit_regions_px": [
+        {
+          "x": 382,
+          "y": 912,
+          "width": 78,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.3590226,
+          "y": 0.6170501,
+          "width": 0.0733083,
+          "height": 0.0142084
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 466.0,
+          "y": 922.0
+        },
+        {
+          "x": 504.0,
+          "y": 922.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.4379699,
+          "y": 0.623816
+        },
+        {
+          "x": 0.4736842,
+          "y": 0.623816
+        }
+      ],
+      "target_anchor_px": {
+        "x": 504.0,
+        "y": 922.0
+      },
+      "target_anchor": {
+        "x": 0.4736842,
+        "y": 0.623816
+      },
+      "target_description": "Upper square cap beside center rail",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H025",
+      "occurrence_id": "P01-C025",
+      "callout_type": "part",
+      "mpn": "HS149M",
+      "printed_label": "HS149M",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 382,
+        "y": 939,
+        "width": 78,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.3590226,
+        "y": 0.635318,
+        "width": 0.0733083,
+        "height": 0.0142084
+      },
+      "hit_regions_px": [
+        {
+          "x": 382,
+          "y": 939,
+          "width": 78,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.3590226,
+          "y": 0.635318,
+          "width": 0.0733083,
+          "height": 0.0142084
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 466.0,
+          "y": 950.0
+        },
+        {
+          "x": 503.0,
+          "y": 951.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.4379699,
+          "y": 0.6427605
+        },
+        {
+          "x": 0.4727444,
+          "y": 0.6434371
+        }
+      ],
+      "target_anchor_px": {
+        "x": 503.0,
+        "y": 951.0
+      },
+      "target_anchor": {
+        "x": 0.4727444,
+        "y": 0.6434371
+      },
+      "target_description": "Lower rectangular cap beside center rail",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H026",
+      "occurrence_id": "P01-C026",
+      "callout_type": "part",
+      "mpn": "HP151W-XX",
+      "printed_label": "HP151W-XX",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 577,
+        "y": 993,
+        "width": 110,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.5422932,
+        "y": 0.6718539,
+        "width": 0.1033835,
+        "height": 0.0142084
+      },
+      "hit_regions_px": [
+        {
+          "x": 577,
+          "y": 993,
+          "width": 110,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5422932,
+          "y": 0.6718539,
+          "width": 0.1033835,
+          "height": 0.0142084
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 577.0,
+          "y": 1007.0
+        },
+        {
+          "x": 550.0,
+          "y": 1005.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.5422932,
+          "y": 0.6813261
+        },
+        {
+          "x": 0.5169173,
+          "y": 0.6799729
+        }
+      ],
+      "target_anchor_px": {
+        "x": 550.0,
+        "y": 1005.0
+      },
+      "target_anchor": {
+        "x": 0.5169173,
+        "y": 0.6799729
+      },
+      "target_description": "Lower center telescoping rail",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H027",
+      "occurrence_id": "P01-C027",
+      "callout_type": "part",
+      "mpn": "HS123S-XX",
+      "printed_label": "HS123S-XX",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 263,
+        "y": 1012,
+        "width": 106,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.2471805,
+        "y": 0.6847091,
+        "width": 0.0996241,
+        "height": 0.0135318
+      },
+      "hit_regions_px": [
+        {
+          "x": 263,
+          "y": 1012,
+          "width": 106,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.2471805,
+          "y": 0.6847091,
+          "width": 0.0996241,
+          "height": 0.0135318
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 262.0,
+          "y": 1025.0
+        },
+        {
+          "x": 222.0,
+          "y": 1025.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.2462406,
+          "y": 0.6935047
+        },
+        {
+          "x": 0.2086466,
+          "y": 0.6935047
+        }
+      ],
+      "target_anchor_px": {
+        "x": 222.0,
+        "y": 1025.0
+      },
+      "target_anchor": {
+        "x": 0.2086466,
+        "y": 0.6935047
+      },
+      "target_description": "Curved lower section of left leg pole",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H028",
+      "occurrence_id": "P01-C028",
+      "callout_type": "part",
+      "mpn": "HS124W",
+      "printed_label": "HS124W",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 306,
+        "y": 1106,
+        "width": 77,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.287594,
+        "y": 0.7483085,
+        "width": 0.0723684,
+        "height": 0.0135318
+      },
+      "hit_regions_px": [
+        {
+          "x": 306,
+          "y": 1106,
+          "width": 77,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.287594,
+          "y": 0.7483085,
+          "width": 0.0723684,
+          "height": 0.0135318
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 307.0,
+          "y": 1119.0
+        },
+        {
+          "x": 277.0,
+          "y": 1107.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.2885338,
+          "y": 0.7571042
+        },
+        {
+          "x": 0.2603383,
+          "y": 0.7489851
+        }
+      ],
+      "target_anchor_px": {
+        "x": 277.0,
+        "y": 1107.0
+      },
+      "target_anchor": {
+        "x": 0.2603383,
+        "y": 0.7489851
+      },
+      "target_description": "Lower loose fastener beside curved pole",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H029",
+      "occurrence_id": "P01-C029",
+      "callout_type": "part",
+      "mpn": "HS127W",
+      "printed_label": "HS127W",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 606,
+        "y": 1104,
+        "width": 84,
+        "height": 19
+      },
+      "label_bounds": {
+        "x": 0.5695489,
+        "y": 0.7469553,
+        "width": 0.0789474,
+        "height": 0.0128552
+      },
+      "hit_regions_px": [
+        {
+          "x": 606,
+          "y": 1104,
+          "width": 84,
+          "height": 19
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5695489,
+          "y": 0.7469553,
+          "width": 0.0789474,
+          "height": 0.0128552
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 606.0,
+          "y": 1114.0
+        },
+        {
+          "x": 588.0,
+          "y": 1101.0
+        },
+        {
+          "x": 579.0,
+          "y": 1089.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.5695489,
+          "y": 0.7537212
+        },
+        {
+          "x": 0.5526316,
+          "y": 0.7449256
+        },
+        {
+          "x": 0.5441729,
+          "y": 0.7368065
+        }
+      ],
+      "target_anchor_px": {
+        "x": 579.0,
+        "y": 1089.0
+      },
+      "target_anchor": {
+        "x": 0.5441729,
+        "y": 0.7368065
+      },
+      "target_description": "Loose horizontal pin beside lower center foot assembly",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H030",
+      "occurrence_id": "P01-C030",
+      "callout_type": "part",
+      "mpn": "HS148M",
+      "printed_label": "HS148M",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 820,
+        "y": 943,
+        "width": 82,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.7706767,
+        "y": 0.6380244,
+        "width": 0.0770677,
+        "height": 0.0142084
+      },
+      "hit_regions_px": [
+        {
+          "x": 820,
+          "y": 943,
+          "width": 82,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7706767,
+          "y": 0.6380244,
+          "width": 0.0770677,
+          "height": 0.0142084
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 820.0,
+          "y": 954.0
+        },
+        {
+          "x": 781.0,
+          "y": 954.0
+        },
+        {
+          "x": 759.0,
+          "y": 948.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.7706767,
+          "y": 0.6454668
+        },
+        {
+          "x": 0.7340226,
+          "y": 0.6454668
+        },
+        {
+          "x": 0.7133459,
+          "y": 0.6414073
+        }
+      ],
+      "target_anchor_px": {
+        "x": 759.0,
+        "y": 948.0
+      },
+      "target_anchor": {
+        "x": 0.7133459,
+        "y": 0.6414073
+      },
+      "target_description": "Upper square cap beside right rail; leader traced from label to cap",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H031",
+      "occurrence_id": "P01-C031",
+      "callout_type": "part",
+      "mpn": "HS149M",
+      "printed_label": "HS149M",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 820,
+        "y": 970,
+        "width": 82,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.7706767,
+        "y": 0.6562923,
+        "width": 0.0770677,
+        "height": 0.0142084
+      },
+      "hit_regions_px": [
+        {
+          "x": 820,
+          "y": 970,
+          "width": 82,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7706767,
+          "y": 0.6562923,
+          "width": 0.0770677,
+          "height": 0.0142084
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 820.0,
+          "y": 981.0
+        },
+        {
+          "x": 781.0,
+          "y": 981.0
+        },
+        {
+          "x": 759.0,
+          "y": 978.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.7706767,
+          "y": 0.6637348
+        },
+        {
+          "x": 0.7340226,
+          "y": 0.6637348
+        },
+        {
+          "x": 0.7133459,
+          "y": 0.661705
+        }
+      ],
+      "target_anchor_px": {
+        "x": 759.0,
+        "y": 978.0
+      },
+      "target_anchor": {
+        "x": 0.7133459,
+        "y": 0.661705
+      },
+      "target_description": "Lower rectangular cap beside right rail; leader traced from label to cap",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H032",
+      "occurrence_id": "P01-C032",
+      "callout_type": "part",
+      "mpn": "HP151W-XX",
+      "printed_label": "HP151W-XX",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 789,
+        "y": 1036,
+        "width": 119,
+        "height": 22
+      },
+      "label_bounds": {
+        "x": 0.7415414,
+        "y": 0.7009472,
+        "width": 0.1118421,
+        "height": 0.014885
+      },
+      "hit_regions_px": [
+        {
+          "x": 789,
+          "y": 1036,
+          "width": 119,
+          "height": 22
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7415414,
+          "y": 0.7009472,
+          "width": 0.1118421,
+          "height": 0.014885
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 789.0,
+          "y": 1047.0
+        },
+        {
+          "x": 754.0,
+          "y": 1047.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.7415414,
+          "y": 0.7083897
+        },
+        {
+          "x": 0.7086466,
+          "y": 0.7083897
+        }
+      ],
+      "target_anchor_px": {
+        "x": 754.0,
+        "y": 1047.0
+      },
+      "target_anchor": {
+        "x": 0.7086466,
+        "y": 0.7083897
+      },
+      "target_description": "Lower right telescoping rail; horizontal leader traced to rail",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H033",
+      "occurrence_id": "P01-C033",
+      "callout_type": "part",
+      "mpn": "HS127W",
+      "printed_label": "HS127W",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 837,
+        "y": 1137,
+        "width": 85,
+        "height": 22
+      },
+      "label_bounds": {
+        "x": 0.7866541,
+        "y": 0.7692828,
+        "width": 0.0798872,
+        "height": 0.014885
+      },
+      "hit_regions_px": [
+        {
+          "x": 837,
+          "y": 1137,
+          "width": 85,
+          "height": 22
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.7866541,
+          "y": 0.7692828,
+          "width": 0.0798872,
+          "height": 0.014885
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 837.0,
+          "y": 1148.0
+        },
+        {
+          "x": 855.0,
+          "y": 1130.0
+        },
+        {
+          "x": 810.0,
+          "y": 1108.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.7866541,
+          "y": 0.7767253
+        },
+        {
+          "x": 0.8035714,
+          "y": 0.7645467
+        },
+        {
+          "x": 0.7612782,
+          "y": 0.7496617
+        }
+      ],
+      "target_anchor_px": {
+        "x": 810.0,
+        "y": 1108.0
+      },
+      "target_anchor": {
+        "x": 0.7612782,
+        "y": 0.7496617
+      },
+      "target_description": "Loose horizontal pin beside lower right foot assembly",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H034",
+      "occurrence_id": "P01-C034",
+      "callout_type": "part",
+      "mpn": "HT192W",
+      "printed_label": "HT192W",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 553,
+        "y": 1206,
+        "width": 78,
+        "height": 21
+      },
+      "label_bounds": {
+        "x": 0.5197368,
+        "y": 0.8159675,
+        "width": 0.0733083,
+        "height": 0.0142084
+      },
+      "hit_regions_px": [
+        {
+          "x": 553,
+          "y": 1206,
+          "width": 78,
+          "height": 21
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.5197368,
+          "y": 0.8159675,
+          "width": 0.0733083,
+          "height": 0.0142084
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 594.0,
+          "y": 1220.0
+        },
+        {
+          "x": 590.0,
+          "y": 1250.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.5582707,
+          "y": 0.8254398
+        },
+        {
+          "x": 0.5545113,
+          "y": 0.8457375
+        }
+      ],
+      "target_anchor_px": {
+        "x": 590.0,
+        "y": 1250.0
+      },
+      "target_anchor": {
+        "x": 0.5545113,
+        "y": 0.8457375
+      },
+      "target_description": "Upper area of bottom foot pad assembly",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    },
+    {
+      "id": "H035",
+      "occurrence_id": "P01-C035",
+      "callout_type": "part",
+      "mpn": "SS2006",
+      "printed_label": "SS2006",
+      "quantity_text": null,
+      "label_bounds_px": {
+        "x": 465,
+        "y": 1422,
+        "width": 71,
+        "height": 20
+      },
+      "label_bounds": {
+        "x": 0.4370301,
+        "y": 0.962111,
+        "width": 0.0667293,
+        "height": 0.0135318
+      },
+      "hit_regions_px": [
+        {
+          "x": 465,
+          "y": 1422,
+          "width": 71,
+          "height": 20
+        }
+      ],
+      "hit_regions": [
+        {
+          "x": 0.4370301,
+          "y": 0.962111,
+          "width": 0.0667293,
+          "height": 0.0135318
+        }
+      ],
+      "leader_polyline_px": [
+        {
+          "x": 501.0,
+          "y": 1426.0
+        },
+        {
+          "x": 501.0,
+          "y": 1404.0
+        }
+      ],
+      "leader_polyline": [
+        {
+          "x": 0.4708647,
+          "y": 0.9648173
+        },
+        {
+          "x": 0.4708647,
+          "y": 0.9499323
+        }
+      ],
+      "target_anchor_px": {
+        "x": 501.0,
+        "y": 1404.0
+      },
+      "target_anchor": {
+        "x": 0.4708647,
+        "y": 0.9499323
+      },
+      "target_description": "Two detached molded foot pads below assembly",
+      "text_status": "verified",
+      "mapping_status": "review",
+      "product_reference": null
+    }
+  ]
+}

@@ -39,4 +39,17 @@ Local geometry groups are Asgard 833 legacy rectangle coordinate rows; Columbia 
 
 The current 07TT source has 71 page-1 rectangle hotspots and 143 page-2 polygon hotspots. Its two page image byte hashes match the candidate source package. The importer carries independent `label_ink_regions`: body regions come from the package's label bounds, while head regions use manually positioned text-tight polygons because 23 pairs of head axis-aligned label bounds overlap. The candidate package reports two slight cross-callout polygon collisions and remains `review_draft`; all 196 source callouts retain review-level text and mapping status. The pilot validates data transport and rendering; final text and mapping sign-off remains a separate QA gate.
 
-The renderer uses only explicit label-ink polygons and API-projected orderability, leaving interaction geometry and artwork pixels outside the ink polygons intact. Existing records without ink regions show their original artwork until page-level label regions are authored and verified.
+The renderer consumes API-projected orderability and uses a pixel mask over original artwork; it does not draw replacement labels or fill hotspot geometry. See the live geometry follow-up for the supported shape paths and remaining coverage gaps.
+
+## Live geometry follow-up
+
+A second read-only live detail pass on 2026-12-20 inspected 70 page details across Columbia Tools, Level5, Platinum Drywall Tools, and TapeTech. The Dura-Stilts detail lists three pages but reports no hotspot dataset or occurrences. No inspected live occurrence returned `label_ink_regions`. The complete per-page shape and bounds counts are in [`live-geometry-snapshot.csv`](live-geometry-snapshot.csv).
+
+| Brand | Page details | Occurrences | Sized rectangles | Unsized legacy rectangles | Sized circles | Polygons without ink regions |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Columbia Tools | 34 | 886 | 0 | 886 | 0 | 0 |
+| Level5 | 7 | 81 | 0 | 81 | 0 | 0 |
+| Platinum Drywall Tools | 8 | 145 | 0 | 0 | 145 | 0 |
+| TapeTech | 21 | 663 | 520 | 0 | 0 | 143 |
+
+The frontend now retains sized-rectangle recoloring, targets only the inner text area of measured circular callouts, infers a conservative inner callout region for legacy unsized rectangle centers, and uses the source-verified P02-C polygons for 07TT head labels. Point-only pages without callout occurrences remain uncovered and need source label regions before their orderability state can be rendered accurately. The live API transport still needs `label_ink_regions` deployed for general polygon records; the 07TT P02-C fallback covers the currently audited polygon set.
