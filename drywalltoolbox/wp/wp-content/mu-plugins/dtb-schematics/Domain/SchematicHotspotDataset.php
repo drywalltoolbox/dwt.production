@@ -62,6 +62,7 @@ function dtb_schematic_hotspot_part_make( array $data ): array {
  *     @type int    $page       1-based page number within the schematic (matches SchematicPageDefinition page_number).
  *     @type string $shape_type One of rect|circle|polygon|point.
  *     @type array  $coordinates Normalized coordinate payload, shape-dependent (see dtb_schematic_hotspot_normalize_coordinates()).
+ *     @type array  $label_ink_regions Optional normalized polygons that target original printed callout ink, independent of interaction geometry.
  *     @type string $label      Optional display label/override distinct from the part name.
  * }
  */
@@ -72,8 +73,49 @@ function dtb_schematic_hotspot_occurrence_make( array $data ): array {
 		'page'        => max( 1, (int) ( $data['page'] ?? 1 ) ),
 		'shape_type'  => dtb_schematic_hotspot_normalize_shape_type( (string) ( $data['shape_type'] ?? 'point' ) ),
 		'coordinates' => dtb_schematic_hotspot_normalize_coordinates( is_array( $data['coordinates'] ?? null ) ? $data['coordinates'] : [] ),
+		'label_ink_regions' => dtb_schematic_hotspot_normalize_label_ink_regions( is_array( $data['label_ink_regions'] ?? null ) ? $data['label_ink_regions'] : [] ),
 		'label'       => sanitize_text_field( (string) ( $data['label'] ?? '' ) ),
 	];
+}
+
+/** Normalize optional printed-callout polygons without changing hotspot geometry. */
+function dtb_schematic_hotspot_normalize_label_ink_regions( array $regions ): array {
+	$out = [];
+	foreach ( $regions as $region ) {
+		if ( ! is_array( $region ) ) {
+			$out[] = $region;
+			continue;
+		}
+		$points = [];
+		foreach ( $region as $point ) {
+			$points[] = is_array( $point ) && count( $point ) >= 2
+				? [ is_numeric( $point[0] ) ? (float) $point[0] : $point[0], is_numeric( $point[1] ) ? (float) $point[1] : $point[1] ]
+				: $point;
+		}
+		$out[] = $points;
+	}
+	return $out;
+}
+
+/** Validate each optional ink polygon in the normalized 0..100 page space. */
+function dtb_schematic_hotspot_occurrence_has_valid_label_ink_regions( array $occurrence ): bool {
+	$regions = $occurrence['label_ink_regions'] ?? [];
+	if ( ! is_array( $regions ) || empty( $regions ) ) {
+		return false;
+	}
+	foreach ( $regions as $region ) {
+		if ( ! is_array( $region ) || count( $region ) < 3 ) {
+			return false;
+		}
+		foreach ( $region as $point ) {
+			if ( ! is_array( $point ) || count( $point ) < 2
+				|| ! dtb_schematic_hotspot_percent_is_valid( $point[0] )
+				|| ! dtb_schematic_hotspot_percent_is_valid( $point[1] ) ) {
+				return false;
+			}
+		}
+	}
+	return true;
 }
 
 function dtb_schematic_hotspot_normalize_shape_type( string $type ): string {
@@ -264,6 +306,9 @@ function dtb_schematic_hotspot_dataset_integrity_issues( array $dataset, array $
 		}
 		if ( ! dtb_schematic_hotspot_occurrence_has_valid_coordinates( $hotspot ) ) {
 			$issues[] = 'hotspot_coordinates_invalid';
+		}
+		if ( ! empty( $hotspot['label_ink_regions'] ) && ! dtb_schematic_hotspot_occurrence_has_valid_label_ink_regions( $hotspot ) ) {
+			$issues[] = 'hotspot_label_ink_regions_invalid';
 		}
 		if ( $page <= 0 || ( $valid_pages && ! in_array( $page, $valid_pages, true ) ) ) {
 			$issues[] = 'hotspot_page_invalid';

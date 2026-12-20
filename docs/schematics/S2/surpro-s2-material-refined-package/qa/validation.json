@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "status": "review_draft",
+  "approved_image": {
+    "filename": "storefront.webp",
+    "sha256": "88f2170c70e890267ae64da30672b11e0cb4cbfa6819ee2e123c2ec4784f02ec",
+    "width_px": 1047,
+    "height_px": 1502
+  },
+  "counts": {
+    "source_occurrences": 32,
+    "ledger_occurrences": 32,
+    "output_labels": 32,
+    "hotspots": 32,
+    "verified_mappings": 0,
+    "unresolved_mappings": 32
+  },
+  "checks": {
+    "exact_text": {
+      "status": "passed",
+      "evidence": "32 visible label occurrences transcribed from the supplied image; repeated identifiers preserved as separate occurrences."
+    },
+    "occurrence_reconciliation": {
+      "status": "passed",
+      "evidence": "32 manually inventoried occurrences represented in ledger, JSON manifest and CSV."
+    },
+    "mechanical_geometry": {
+      "status": "passed",
+      "evidence": "Source master and storefront image are both byte-for-byte copies of the supplied WebP; no crop, resize, recompression or geometry edit."
+    },
+    "leader_targets": {
+      "status": "not_checked",
+      "evidence": "Leader paths and anchors are first-pass visual measurements and require independent image review."
+    },
+    "diagram_content_preserved": {
+      "status": "passed",
+      "evidence": "No crop or geometry edits applied; master retains supplied full image."
+    },
+    "page_context_removed": {
+      "status": "not_applicable",
+      "evidence": "User-provided enhanced diagram and branding retained as supplied."
+    },
+    "coordinate_bounds": {
+      "status": "passed",
+      "evidence": "Coordinates and label rectangles are within the 1047 \u00d7 1502 image bounds."
+    },
+    "image_hash_binding": {
+      "status": "passed",
+      "evidence": "Storefront WebP SHA-256 88f2170c70e890267ae64da30672b11e0cb4cbfa6819ee2e123c2ec4784f02ec; manifest and validation bind to this file."
+    },
+    "hit_region_collisions": {
+      "status": "not_checked",
+      "evidence": "Requires browser/viewer interaction audit."
+    },
+    "product_references": {
+      "status": "not_applicable",
+      "evidence": "No catalog links supplied or inferred; all product_reference values are null."
+    }
+  },
+  "issues": [
+    {
+      "severity": "blocker",
+      "occurrence_id": null,
+      "description": "This supplied enhanced image is the source artifact, not a separate manufacturer-original drawing. Hotspot leader paths and target anchors are manual first-pass measurements, not independently verified to the source geometry.",
+      "required_evidence_or_action": "Compare every mapped leader tip at readable zoom and approve or correct the per-occurrence coordinates before production use."
+    },
+    {
+      "severity": "review",
+      "occurrence_id": null,
+      "description": "Supplied WebP was retained byte-for-byte; no additional lossy compression or resampling was applied.",
+      "required_evidence_or_action": "Review small callout text at normal storefront zoom before deployment."
+    }
+  ],
+  "notes": [
+    "No live product associations are included.",
+    "The review viewer is standalone and has no remote dependencies."
+  ]
+}

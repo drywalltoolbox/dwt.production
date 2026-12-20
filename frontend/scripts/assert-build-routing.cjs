@@ -157,11 +157,67 @@ const sourceSchematicDatasets = collectSchematicDatasets(schematicSourceRoot);
 if (sourceSchematicDatasets.size === 0) {
   throw new Error('frontend/public/brands contains no schematic_data*.json source datasets.');
 }
+let explicitLabelInkRegions = 0;
 for (const [relativePath, sourceContent] of sourceSchematicDatasets) {
+  let dataset;
   try {
-    JSON.parse(sourceContent.toString('utf8'));
+    dataset = JSON.parse(sourceContent.toString('utf8'));
   } catch (error) {
     throw new Error(`Invalid schematic hotspot JSON at frontend/public/brands/${relativePath}: ${error.message}`);
+  }
+
+  const hotspots = Array.isArray(dataset.hotspots) ? dataset.hotspots : [];
+  const hasLabelInkData = hotspots.some((hotspot) => Array.isArray(hotspot.label_ink_regions));
+  if (hasLabelInkData) {
+    const partRefs = new Set((Array.isArray(dataset.parts_catalog) ? dataset.parts_catalog : [])
+      .map((part) => String(part.part_id || '').trim().toUpperCase()).filter(Boolean));
+    const pageNumbers = new Set((Array.isArray(dataset.diagram?.pages) ? dataset.diagram.pages : [])
+      .map((page) => Number(page.page)).filter(Number.isInteger));
+    const hotspotIds = new Set();
+
+    for (const hotspot of hotspots) {
+      const hotspotId = String(hotspot.hotspot_id || '').trim();
+      if (!hotspotId || hotspotIds.has(hotspotId)) {
+        throw new Error(`Missing or duplicate hotspot ID in ${relativePath}: ${hotspotId || '(empty)'}.`);
+      }
+      hotspotIds.add(hotspotId);
+      const regions = hotspot.label_ink_regions;
+      if (!Array.isArray(regions) || regions.length === 0) {
+        throw new Error(`Missing label ink geometry for ${relativePath} hotspot ${hotspot.hotspot_id || '(missing id)'}.`);
+      }
+      if (!partRefs.has(String(hotspot.part_ref || '').trim().toUpperCase())) {
+        throw new Error(`Dangling label ink part reference in ${relativePath} hotspot ${hotspot.hotspot_id || '(missing id)'}.`);
+      }
+      if (!pageNumbers.has(Number(hotspot.page))) {
+        throw new Error(`Label ink hotspot page is not declared by ${relativePath}: ${hotspot.page}.`);
+      }
+
+      for (const region of regions) {
+        if (!Array.isArray(region) || region.length < 3) {
+          throw new Error(`Invalid label ink polygon in ${relativePath} hotspot ${hotspot.hotspot_id || '(missing id)'}.`);
+        }
+        let twiceArea = 0;
+        for (let index = 0; index < region.length; index += 1) {
+          const point = region[index];
+          const next = region[(index + 1) % region.length];
+          if (!Array.isArray(point) || point.length < 2
+            || !point.slice(0, 2).every((value) => Number.isFinite(value) && value >= 0 && value <= 100)
+            || !Array.isArray(next) || next.length < 2
+            || !next.slice(0, 2).every((value) => Number.isFinite(value) && value >= 0 && value <= 100)) {
+            throw new Error(`Out-of-bounds label ink polygon in ${relativePath} hotspot ${hotspot.hotspot_id || '(missing id)'}.`);
+          }
+          twiceArea += point[0] * next[1] - next[0] * point[1];
+        }
+        if (Math.abs(twiceArea) < 0.0001) {
+          throw new Error(`Zero-area label ink polygon in ${relativePath} hotspot ${hotspot.hotspot_id || '(missing id)'}.`);
+        }
+        explicitLabelInkRegions += 1;
+      }
+    }
+  }
+
+  if (dataset.diagram?.id === 'tapetech-07tt' && hotspots.length > 0 && !hasLabelInkData) {
+    throw new Error('The TapeTech 07TT source must provide explicit label ink geometry for every hotspot.');
   }
 }
 function collectFiles(root) {
@@ -592,5 +648,6 @@ process.stdout.write(
   `Routing contract verified: ${path.relative(repositoryRoot, emittedPath)} ` +
   `matches ${path.relative(repositoryRoot, sourcePath)}; ` +
   `${sourceSchematicDatasets.size} source schematic hotspot datasets are valid; ` +
+  `${explicitLabelInkRegions} explicit label ink regions are valid; ` +
   'production brands/ contains only those datasets (staging excludes it).\n'
 );

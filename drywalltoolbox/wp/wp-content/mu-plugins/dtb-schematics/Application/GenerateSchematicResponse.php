@@ -270,6 +270,9 @@ function dtb_schematic_generate_detail_response( DTB_Schematic_Record_Entity $re
 						'part_ref'    => $occurrence_part_ref,
 						'shape_type'  => sanitize_key( (string) ( $occurrence['shape_type'] ?? '' ) ),
 						'coordinates' => (array) ( $occurrence['coordinates'] ?? [] ),
+						'label_ink_regions' => dtb_schematic_hotspot_occurrence_has_valid_label_ink_regions( $occurrence )
+							? (array) ( $occurrence['label_ink_regions'] ?? [] )
+							: [],
 						'label'       => sanitize_text_field( (string) ( $occurrence['label'] ?? '' ) ),
 					];
 				}

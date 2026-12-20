@@ -33,6 +33,40 @@ function assertBounded(value, label) {
   }
 }
 
+function labelInkRegions(sourceHotspot, page) {
+  if (page === 1) {
+    const bounds = sourceHotspot.label_bounds;
+    if (!bounds || !['x', 'y', 'width', 'height'].every((key) => Number.isFinite(bounds[key]))) {
+      throw new Error(`${sourceHotspot.occurrence_id}: label_bounds are required for page 1 ink targeting.`);
+    }
+    for (const key of ['x', 'y', 'width', 'height']) assertBounded(bounds[key], `${sourceHotspot.occurrence_id}.label_bounds.${key}`);
+    if (bounds.width <= 0 || bounds.height <= 0 || bounds.x + bounds.width > 1 || bounds.y + bounds.height > 1) {
+      throw new Error(`${sourceHotspot.occurrence_id}: label_bounds are outside the approved page.`);
+    }
+    return [[
+      [bounds.x * 100, bounds.y * 100],
+      [(bounds.x + bounds.width) * 100, bounds.y * 100],
+      [(bounds.x + bounds.width) * 100, (bounds.y + bounds.height) * 100],
+      [bounds.x * 100, (bounds.y + bounds.height) * 100],
+    ]];
+  }
+
+  // Page 2 has dense rotated labels. Use its manually positioned text-tight
+  // polygons, not the overlapping axis-aligned label_bounds rectangles.
+  const polygons = sourceHotspot.hit_polygons || [];
+  if (!polygons.length) throw new Error(`${sourceHotspot.occurrence_id}: page 2 label polygons are required.`);
+  return polygons.map((polygon) => {
+    if (!Array.isArray(polygon) || polygon.length < 3) {
+      throw new Error(`${sourceHotspot.occurrence_id}: label polygon is incomplete.`);
+    }
+    return polygon.map((point) => {
+      assertBounded(point.x, `${sourceHotspot.occurrence_id}.label_point.x`);
+      assertBounded(point.y, `${sourceHotspot.occurrence_id}.label_point.y`);
+      return [point.x * 100, point.y * 100];
+    });
+  });
+}
+
 function addUniquePart(partsById, legacyParts, sourceHotspot) {
   const partId = String(sourceHotspot.mpn || sourceHotspot.printed_label || '').trim();
   if (!/^[A-Za-z0-9][A-Za-z0-9._:-]*$/.test(partId)) {
@@ -74,6 +108,7 @@ function addRectangleHotspots(hotspots, page, sourceHotspot, imageMeta) {
       part_ref: String(sourceHotspot.mpn || sourceHotspot.printed_label),
       page,
       label: String(sourceHotspot.printed_label || sourceHotspot.mpn),
+      label_ink_regions: labelInkRegions(sourceHotspot, page),
       shape: { type: 'rect', x_px: px.x, y_px: px.y, width_px: px.width, height_px: px.height },
       normalized: {
         x_pct: region.x * 100,
@@ -106,6 +141,7 @@ function addPolygonHotspots(hotspots, page, sourceHotspot) {
       part_ref: String(sourceHotspot.mpn || sourceHotspot.printed_label),
       page,
       label: String(sourceHotspot.printed_label || sourceHotspot.mpn),
+      label_ink_regions: labelInkRegions(sourceHotspot, 2),
       shape: { type: 'polygon', points_px: polygonPx.map(({ x, y }) => [x, y]) },
       normalized: { points_pct: polygon.map(({ x, y }) => [x * 100, y * 100]) },
     });
@@ -116,7 +152,11 @@ function main() {
   if (!fs.existsSync(legacyPath)) throw new Error(`Legacy 07TT source is missing: ${legacyPath}`);
   if (!fs.existsSync(legacyArchivePath)) fs.copyFileSync(legacyPath, legacyArchivePath);
   const legacy = readJson(legacyArchivePath);
-  const partsById = new Map();
+  const currentDataset = readJson(legacyPath);
+  const currentParts = Array.isArray(currentDataset.parts_catalog) ? currentDataset.parts_catalog : [];
+  const partsById = new Map(currentParts
+    .filter((part) => part && String(part.part_id || '').trim())
+    .map((part) => [String(part.part_id).trim(), part]));
   const hotspots = [];
   const pages = [];
   const manifestRows = [];
@@ -135,7 +175,9 @@ function main() {
     }
 
     const destination = path.join(diagramRoot, source.filename);
-    fs.writeFileSync(destination, imageBytes);
+    if (!fs.existsSync(destination) || sha256(fs.readFileSync(destination)) !== actualHash) {
+      throw new Error(`${source.filename} differs from the current 07TT source asset; this ink-only import will not replace it.`);
+    }
     const page = {
       page: source.page,
       image: { src: source.filename, natural_width: imageMeta.width_px, natural_height: imageMeta.height_px },
@@ -154,33 +196,31 @@ function main() {
     }
   }
 
-  const dataset = {
-    schema_version: '2.0',
-    diagram: {
-      id: 'tapetech-07tt',
-      title: 'TapeTech EasyClean Automatic Taper (07TT)',
-      description: 'TapeTech 07TT taper body and head diagrams with image-bound interactive part-label hit regions.',
-      pages,
-    },
-    parts_catalog: [...partsById.values()],
-    hotspots,
-    ui_defaults: { shape_render: 'auto', show_labels: false, hotspot_style: 'outline', tap_target_min_px: 40 },
-    validation: {
-      require_unique_hotspot_id: true,
-      require_part_ref_exists: true,
-      clamp_hotspots_to_page_bounds: true,
-      normalized_is_derived_from_px: false,
-    },
-  };
+  const existingHotspots = Array.isArray(currentDataset.hotspots) ? currentDataset.hotspots : [];
+  const existingById = new Map(existingHotspots.map((hotspot) => [hotspot.hotspot_id, hotspot]));
+  if (existingHotspots.length !== hotspots.length || existingById.size !== hotspots.length) {
+    throw new Error('Ink-only 07TT import requires a one-to-one match with existing stable hotspot IDs.');
+  }
 
-  const partIds = new Set(dataset.parts_catalog.map((part) => part.part_id));
+  const partIds = new Set((Array.isArray(currentDataset.parts_catalog) ? currentDataset.parts_catalog : [])
+    .map((part) => String(part.part_id || '').trim()));
   const hotspotIds = new Set();
   for (const hotspot of hotspots) {
     if (!partIds.has(hotspot.part_ref)) throw new Error(`Missing parts_catalog entry for ${hotspot.part_ref}`);
     if (hotspotIds.has(hotspot.hotspot_id)) throw new Error(`Duplicate hotspot id ${hotspot.hotspot_id}`);
     hotspotIds.add(hotspot.hotspot_id);
+    const existing = existingById.get(hotspot.hotspot_id);
+    if (!existing || existing.part_ref !== hotspot.part_ref || Number(existing.page) !== Number(hotspot.page)) {
+      throw new Error(`Ink-only import identity mismatch for ${hotspot.hotspot_id}; existing part mappings are preserved.`);
+    }
+    existing.label_ink_regions = hotspot.label_ink_regions;
   }
 
+  const dataset = {
+    ...currentDataset,
+    hotspots: existingHotspots,
+    validation: { ...(currentDataset.validation || {}), source_review_state: 'review_draft' },
+  };
   fs.writeFileSync(legacyPath, `${JSON.stringify(dataset, null, 2)}\n`);
 
   const manifest = fs.readFileSync(manifestPath, 'utf8');

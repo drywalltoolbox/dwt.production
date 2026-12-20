@@ -213,6 +213,7 @@ function dtb_schematic_hotspot_normalize_v2( array $decoded, string $checksum, b
 				'page'        => (int) ( $hotspot['page'] ?? 1 ),
 				'shape_type'  => $shape_type,
 				'coordinates' => $coordinates,
+				'label_ink_regions' => is_array( $hotspot['label_ink_regions'] ?? null ) ? $hotspot['label_ink_regions'] : [],
 				'label'       => (string) ( $hotspot['label'] ?? '' ),
 			]
 		);
