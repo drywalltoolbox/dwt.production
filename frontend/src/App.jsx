@@ -257,17 +257,25 @@ function AppRoutes() {
   const location = useLocation();
   const navigationType = useNavigationType();
   const historyIndex = typeof window === 'undefined' ? null : window.history.state?.idx;
-  const previousHistoryIndexRef = useRef(historyIndex);
+  const [historyTraversal, setHistoryTraversal] = useState(() => ({
+    key: location.key,
+    previousIndex: historyIndex,
+    direction: 1,
+  }));
+  if (historyTraversal.key !== location.key) {
+    const direction = Number.isFinite(historyIndex) && Number.isFinite(historyTraversal.previousIndex)
+      ? Math.sign(historyIndex - historyTraversal.previousIndex)
+      : 1;
+    setHistoryTraversal({ key: location.key, previousIndex: historyIndex, direction });
+  }
   const [initialPathname] = useState(location.pathname);
   const isPartsRoute = location.pathname === '/parts' || location.pathname.startsWith('/parts/');
   const routeDirection = navigationType === 'REPLACE'
     ? 0
     : navigationType === 'POP'
-      ? (Number.isFinite(historyIndex) && Number.isFinite(previousHistoryIndexRef.current)
-        ? Math.sign(historyIndex - previousHistoryIndexRef.current)
-        : 1)
+      ? historyTraversal.direction
       : 1;
-  const routeEnterOffset = `${routeDirection * 22}px`;
+  const routeEnterOffset = `${routeDirection * 8}px`;
   const brandRouteMatch = location.pathname.match(/^\/products\/brands\/([^/]+)\/?$/);
   const brandSlug = brandRouteMatch?.[1] || '';
   const brandLabel = brandRouteMatch ? canonicalBrandLabel(brandSlug) || brandSlug : '';
@@ -354,16 +362,13 @@ function AppRoutes() {
     </Suspense>
   );
 
-  useLayoutEffect(() => {
-    previousHistoryIndexRef.current = Number.isFinite(historyIndex) ? historyIndex : null;
-  }, [historyIndex, location.key]);
-
   if (location.pathname === '/checkout') return routes;
 
   return (
     <PageTransition
       key={isPartsRoute ? 'parts-route' : location.pathname}
-      animate={initialPathname !== location.pathname && !isPartsRoute}
+      routeKey={location.pathname}
+      animate={initialPathname !== location.pathname}
       variant={brandRouteMatch ? 'brand' : 'default'}
       direction={routeDirection}
       enterOffset={routeEnterOffset}

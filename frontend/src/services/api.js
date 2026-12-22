@@ -6,7 +6,6 @@
  * never receives WooCommerce REST credentials.
  */
 
-import { apiClient } from '../api/client.js';
 import { CATEGORY_MAP } from '../utils/parseProductCsv.js';
 import { isCatalogPlaceholderImage, PLACEHOLDER_IMAGE } from '../constants/images.js';
 import {

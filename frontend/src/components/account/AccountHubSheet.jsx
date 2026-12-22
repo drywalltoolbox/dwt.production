@@ -207,7 +207,9 @@ export default function AccountHubSheet({ isOpen, onClose, user, onLogin, onRegi
   const sheetRef = useRef(null);
   const closeButtonRef = useRef(null);
   const previouslyFocusedRef = useRef(null);
-  const [activeTab, setActiveTab] = useState('home');
+  const [activeTab, setActiveTab] = useState(() => (
+    isOpen && !user && ['login', 'register'].includes(initialAuthMode) ? 'account' : 'home'
+  ));
   const [historyFilter, setHistoryFilter] = useState('product');
   const [recentlyViewed, setRecentlyViewed] = useState([]);
   const [orders, setOrders] = useState([]);
@@ -221,13 +223,22 @@ export default function AccountHubSheet({ isOpen, onClose, user, onLogin, onRegi
   const [notificationReadUserId, setNotificationReadUserId] = useState('');
   const [isSigningOut, setIsSigningOut] = useState(false);
   const [signOutError, setSignOutError] = useState('');
-  const [guestAuthMode, setGuestAuthMode] = useState('login');
-
-  useEffect(() => {
-    if (!isOpen || user || !['login', 'register'].includes(initialAuthMode)) return;
-    setActiveTab('account');
-    setGuestAuthMode(initialAuthMode);
-  }, [initialAuthMode, isOpen, user]);
+  const [guestAuthMode, setGuestAuthMode] = useState(() => (
+    !user && ['login', 'register'].includes(initialAuthMode) ? initialAuthMode : 'login'
+  ));
+  const [authEntryProps, setAuthEntryProps] = useState({ isOpen, initialAuthMode, user });
+  if (authEntryProps.isOpen !== isOpen
+    || authEntryProps.initialAuthMode !== initialAuthMode
+    || authEntryProps.user !== user) {
+    const shouldOpenAuth = isOpen && !user
+      && (!authEntryProps.isOpen || authEntryProps.user !== user || authEntryProps.initialAuthMode !== initialAuthMode)
+      && ['login', 'register'].includes(initialAuthMode);
+    setAuthEntryProps({ isOpen, initialAuthMode, user });
+    if (shouldOpenAuth) {
+      setActiveTab('account');
+      setGuestAuthMode(initialAuthMode);
+    }
+  }
 
   const showOrdersTab = useCallback((filter = 'product') => {
     setHistoryFilter(filter);

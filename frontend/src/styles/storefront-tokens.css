@@ -81,18 +81,18 @@
    * emphasized  — elevated surfaces, indicators and deliberate reveals
    * exit        — compact dismissal without a sluggish tail
    */
-  --dtb-motion-ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --dtb-motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
   --dtb-motion-ease-emphasized: cubic-bezier(0.16, 1, 0.3, 1);
-  --dtb-motion-ease-soft: cubic-bezier(0.2, 0.8, 0.2, 1);
-  --dtb-motion-ease-exit: cubic-bezier(0.4, 0, 0.2, 1);
+  --dtb-motion-ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --dtb-motion-ease-exit: cubic-bezier(0.4, 0, 1, 1);
 
   --dtb-motion-duration-instant: 100ms;
-  --dtb-motion-duration-fast: 180ms;
-  --dtb-motion-duration-async: 220ms;
-  --dtb-motion-duration-normal: 320ms;
-  --dtb-motion-duration-elevated: 360ms;
-  --dtb-motion-duration-overlay: 400ms;
-  --dtb-motion-duration-slow: 440ms;
+  --dtb-motion-duration-fast: 150ms;
+  --dtb-motion-duration-async: 180ms;
+  --dtb-motion-duration-normal: 260ms;
+  --dtb-motion-duration-elevated: 280ms;
+  --dtb-motion-duration-overlay: 320ms;
+  --dtb-motion-duration-slow: 360ms;
   --dtb-motion-shimmer-duration: 1450ms;
 
   --dtb-motion-distance-micro: 4px;

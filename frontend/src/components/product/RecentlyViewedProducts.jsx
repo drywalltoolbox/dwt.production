@@ -46,12 +46,10 @@ export default function RecentlyViewedProducts({ product, onAddToCart, onOpenPro
     .map(Number)
     .filter((recentId) => Number.isSafeInteger(recentId) && recentId > 0);
   const includeIdsKey = [...new Set(includeIds)].sort((a, b) => a - b).join(',');
+  const displayedCatalogProductsById = includeIdsKey ? catalogProductsById : {};
 
   useEffect(() => {
-    if (!includeIdsKey) {
-      setCatalogProductsById({});
-      return undefined;
-    }
+    if (!includeIdsKey) return undefined;
 
     let active = true;
     fetchCatalogProducts({
@@ -85,9 +83,9 @@ export default function RecentlyViewedProducts({ product, onAddToCart, onOpenPro
       {products.length > 0 ? (
         <StorefrontRail label="Recently viewed products" className="storefront-rail--fixed-tiles storefront-rail--equal-height storefront-rail--two-up-mobile product-recently-viewed__rail">
           {products.slice(0, 10).map((entry, index) => {
-            const product = catalogProductsById[String(entry.id)] || toCardProduct(entry);
+            const product = displayedCatalogProductsById[String(entry.id)] || toCardProduct(entry);
             const cardProduct = product.cardProduct || product;
-            const hasCurrentCatalogData = Boolean(catalogProductsById[String(entry.id)]);
+            const hasCurrentCatalogData = Boolean(displayedCatalogProductsById[String(entry.id)]);
             return (
               <ProductShoppingCard
                 key={entry.id}

@@ -126,7 +126,7 @@ export function parseToolPartsPath(pathname = '', catalogItems = []) {
   if (categoryVariantMatch) {
     const brandId = getPartsBrandIdFromSlug(categoryVariantMatch[1]);
     if (!brandId) return null;
-    const [, , categorySlug, toolPartsSlug, variantSlug] = categoryVariantMatch;
+    const [, , , toolPartsSlug, variantSlug] = categoryVariantMatch;
     if (!toolPartsSlug.endsWith('-parts')) return null;
     const schematicId = `${getSchematicIdPrefix(brandId)}-${toolPartsSlug.slice(0, -6)}`;
     if (catalogItems.length === 0) {
@@ -142,7 +142,7 @@ export function parseToolPartsPath(pathname = '', catalogItems = []) {
   if (categoryPageMatch) {
     const brandId = getPartsBrandIdFromSlug(categoryPageMatch[1]);
     if (!brandId) return null;
-    const [, , categorySlug, toolPartsSlug, pageSlug] = categoryPageMatch;
+    const [, , , toolPartsSlug, pageSlug] = categoryPageMatch;
     const schematicId = `${getSchematicIdPrefix(brandId)}-${toolPartsSlug.slice(0, -6)}`;
     // Resolve by the exact tool identity first; category slugs in established
     // links may predate the catalog's current category assignment.

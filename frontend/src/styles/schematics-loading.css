@@ -1,9 +1,9 @@
 /*
  * Schematics loading/render integration.
  *
- * Motion consumes the storefront timing/easing authorities. The detail-view
- * loader is intentionally compact and centered; it does not impersonate the
- * final schematic layout or introduce a second skeleton UI.
+ * Motion consumes the storefront timing/easing authorities. Detail loading
+ * reserves toolbar and diagram space while keeping the shared animated loader
+ * visible; image decoding reserves its own final aspect-ratio bounds below.
  */
 
 .dtb-schematic-viewer[aria-busy='true'],
@@ -14,10 +14,43 @@
 /* Detail transition: replace the previous text + shimmer badge with one
    quiet progress indicator centered in the available viewer canvas. */
 .dtb-schematic-viewer--loading {
-  min-height: clamp(18rem, 52dvh, 34rem);
-  align-items: center;
-  justify-content: center;
+  position: relative;
+  display: flow-root;
+  min-height: min(72dvh, 680px);
   animation: dtb-schematics-content-enter var(--dtb-document-fade-duration, 180ms) var(--dtb-loading-ease, var(--dtb-ease-exit)) both;
+}
+
+.dtb-schematic-viewer__toolbar-skeleton {
+  height: 76px;
+  margin: 8px 12px 14px;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #edf0f4 25%, #f6f7f9 38%, #edf0f4 62%);
+  background-size: 400% 100%;
+  animation: dtb-schematic-skeleton var(--dtb-motion-shimmer-duration, 1450ms) linear infinite;
+}
+
+.dtb-schematic-diagram-skeleton {
+  width: min(calc(100% - 24px), 820px);
+  aspect-ratio: 1.35;
+  margin: 0 auto;
+  border-radius: 12px;
+  background: #f1f3f6;
+}
+
+.dtb-schematic-viewer--loading .dtb-schematic-loader {
+  position: absolute;
+  z-index: 1;
+  inset: 50% auto auto 50%;
+  padding: 16px 20px;
+  border: 1px solid rgba(20, 39, 70, .08);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .96);
+  box-shadow: 0 12px 34px rgba(18, 35, 62, .12);
+  transform: translate(-50%, -50%);
+}
+
+@keyframes dtb-schematic-skeleton {
+  to { background-position: -100% 0; }
 }
 
 .dtb-schematics-catalog--loading {
@@ -109,19 +142,6 @@
   animation: dtb-schematics-hotspots-enter var(--dtb-fast, 160ms) var(--dtb-ease-emphasized, var(--dtb-ease)) both;
 }
 
-/* Dialog/backdrop motion inherits the same global timing curve rather than
-   maintaining a schematics-only animation cadence. */
-.mobile-modal-backdrop {
-  animation-duration: var(--dtb-fast, 160ms) !important;
-  animation-timing-function: var(--dtb-loading-ease, var(--dtb-ease-exit)) !important;
-}
-
-.mobile-part-modal-overlay,
-.schematic-hotspot-card {
-  animation-duration: var(--dtb-normal, 280ms) !important;
-  animation-timing-function: var(--dtb-ease-emphasized, var(--dtb-ease)) !important;
-}
-
 @keyframes dtb-schematic-loader-spin {
   to { transform: rotate(1turn); }
 }
@@ -144,6 +164,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .dtb-schematic-viewer--loading,
+  .dtb-schematic-viewer__toolbar-skeleton,
   .dtb-schematic-loader__spinner,
   .dtb-schematics-catalog--loading,
   .schematic-image-wrapper--loading .schematic-image-bounds::before,

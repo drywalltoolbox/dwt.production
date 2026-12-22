@@ -4,31 +4,31 @@
 // semantic transitions/variants below instead of inventing local easings.
 
 export const dtbEase = {
-  standard: [0.22, 1, 0.36, 1],
+  standard: [0.2, 0, 0, 1],
   emphasized: [0.16, 1, 0.3, 1],
-  soft: [0.2, 0.8, 0.2, 1],
-  exit: [0.4, 0, 0.2, 1],
-  fade: [0.4, 0, 0.2, 1],
+  soft: [0.22, 1, 0.36, 1],
+  exit: [0.4, 0, 1, 1],
+  fade: [0.2, 0, 0, 1],
 };
 
 export const dtbDuration = {
   instant: 0.1,
-  fast: 0.18,
-  async: 0.22,
-  normal: 0.32,
-  elevated: 0.36,
-  overlay: 0.4,
-  slow: 0.44,
+  fast: 0.15,
+  async: 0.18,
+  normal: 0.26,
+  elevated: 0.28,
+  overlay: 0.32,
+  slow: 0.36,
 };
 
 export const dtbDurationMs = {
   instant: 100,
-  fast: 180,
-  async: 220,
-  normal: 320,
-  elevated: 360,
-  overlay: 400,
-  slow: 440,
+  fast: 150,
+  async: 180,
+  normal: 260,
+  elevated: 280,
+  overlay: 320,
+  slow: 360,
 };
 
 export const dtbDistance = {
@@ -67,10 +67,10 @@ export const dtbTransition = {
   exit: { duration: dtbDuration.fast, ease: dtbEase.exit },
 };
 
-// MotionConfig's application-wide default. Explicit semantic transitions are
-// used where deterministic timing matters; everything else inherits this
-// restrained physical response on desktop, tablet and mobile alike.
-export const motionConfigTransition = dtbSpring.responsive;
+// MotionConfig's application-wide default. Discrete UI state changes use the
+// shared, deterministic timing curve; direct-manipulation controls can still
+// opt into the explicit low-bounce spring tokens below.
+export const motionConfigTransition = dtbTransition.standard;
 
 export const routeVariants = {
   initial: {

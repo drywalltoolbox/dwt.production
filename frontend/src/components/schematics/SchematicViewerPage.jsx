@@ -343,10 +343,12 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
 
   if (status === 'loading') {
     return (
-      <div className="dtb-schematic-viewer dtb-schematic-viewer--loading" aria-busy="true">
+      <div className="dtb-schematic-viewer dtb-schematic-viewer--loading" aria-busy="true" aria-live="polite">
+        <div className="dtb-schematic-viewer__toolbar-skeleton" aria-hidden="true" />
+        <div className="dtb-schematic-diagram-skeleton" aria-hidden="true" />
         <div className="dtb-schematic-loader" role="status" aria-label="Loading schematic">
           <span className="dtb-schematic-loader__spinner" aria-hidden="true" />
-          <span className="dtb-schematic-loader__label">Loading schematic</span>
+          <span className="dtb-schematic-loader__label">Preparing your schematic</span>
         </div>
       </div>
     );

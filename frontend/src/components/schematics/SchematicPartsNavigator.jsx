@@ -120,7 +120,17 @@ export default function SchematicPartsNavigator({ parts, occurrences, activePage
 
   const sheet = (
     <>
-      {mobile && open && <button type="button" className="dtb-parts-nav__backdrop" aria-label="Close parts list" onClick={onClose} />}
+      {mobile && (
+        <button
+          type="button"
+          className={`dtb-parts-nav__backdrop${open ? ' dtb-parts-nav__backdrop--open' : ''}`}
+          aria-label="Close parts list"
+          aria-hidden={!open}
+          tabIndex={open ? 0 : -1}
+          disabled={!open}
+          onClick={onClose}
+        />
+      )}
       <aside
         ref={sheetRef}
         id="dtb-schematic-parts"

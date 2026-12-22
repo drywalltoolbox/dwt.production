@@ -22,6 +22,7 @@ import ZoomControls from './ZoomControls';
 import HotspotLayer from './HotspotLayer';
 import CalloutInkRecolorLayer from './CalloutInkRecolorLayer';
 import SchematicPartDialog from './SchematicPartDialog';
+import MotionPresence from '../motion/MotionPresence.jsx';
 
 const MIN_SCALE = 1;
 // Keep zoom responsive and predictable while allowing close inspection on
@@ -74,7 +75,12 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
   const [boundsSize, setBoundsSize] = useState(null);
   const [fitSize, setFitSize] = useState(null);
   const [anchorRect, setAnchorRect] = useState(null);
-  const [listAnchorRect, setListAnchorRect] = useState(null);
+  const [listAnchorState, setListAnchorState] = useState(null);
+  const listAnchorRect = selectedFromList
+    && listAnchorState?.request === focusRequest
+    && listAnchorState?.hotspotId === focusedHotspotId
+    ? listAnchorState.rect
+    : null;
   const [focusTransition, setFocusTransition] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [isMobile, setIsMobile] = useState(
@@ -303,12 +309,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
   // transform to finish, then anchor the detail card to the hotspot's final
   // screen bounds, just as a direct callout click does.
   useLayoutEffect(() => {
-    if (!selectedFromList || !focusedHotspotId || !focusRequest || !imageLoaded) {
-      setListAnchorRect(null);
-      return undefined;
-    }
-
-    setListAnchorRect(null);
+    if (!selectedFromList || !focusedHotspotId || !focusRequest || !imageLoaded) return undefined;
     const imageBounds = imageBoundsRef.current;
     const imageWrapper = imageBounds?.closest('.schematic-image-wrapper');
     let timeoutId;
@@ -318,7 +319,13 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
       const hotspot = hotspots.find(
         (item) => item.dataset.hotspotId === String(selectedHotspotId || ''),
       ) || hotspots[0];
-      if (hotspot) setListAnchorRect(hotspot.getBoundingClientRect());
+      if (hotspot) {
+        setListAnchorState({
+          request: focusRequest,
+          hotspotId: focusedHotspotId,
+          rect: hotspot.getBoundingClientRect(),
+        });
+      }
     };
 
     const handleTransitionEnd = (event) => {
@@ -666,23 +673,25 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
 
       {partsTrigger}
 
-      {activePart && (!selectedFromList || isMobile || listAnchorRect) && (
-        <SchematicPartDialog
-          key={activePart.part_ref}
-          part={activePart}
-          schematicContext={{
-            ...(schematicContext || {}),
-            pageId: page?.page_id || '',
-            pageNumber: page?.page_number || '',
-            pageLabel: page?.label || '',
-          }}
-          anchorRect={selectedFromList ? listAnchorRect : anchorRect}
-          wrapRef={wrapRef}
-          isMobile={isMobile}
-          preferCanvasEdge={selectedFromList}
-          onClose={onCloseActivePart}
-        />
-      )}
+      <MotionPresence initial={false}>
+        {activePart && (!selectedFromList || isMobile || listAnchorRect) && (
+          <SchematicPartDialog
+            key={activePart.part_ref}
+            part={activePart}
+            schematicContext={{
+              ...(schematicContext || {}),
+              pageId: page?.page_id || '',
+              pageNumber: page?.page_number || '',
+              pageLabel: page?.label || '',
+            }}
+            anchorRect={selectedFromList ? listAnchorRect : anchorRect}
+            wrapRef={wrapRef}
+            isMobile={isMobile}
+            preferCanvasEdge={selectedFromList}
+            onClose={onCloseActivePart}
+          />
+        )}
+      </MotionPresence>
     </div>
   );
 }
