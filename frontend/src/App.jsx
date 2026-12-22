@@ -268,7 +268,6 @@ function AppRoutes() {
       : 1;
     setHistoryTraversal({ key: location.key, previousIndex: historyIndex, direction });
   }
-  const [initialPathname] = useState(location.pathname);
   const isPartsRoute = location.pathname === '/parts' || location.pathname.startsWith('/parts/');
   const routeDirection = navigationType === 'REPLACE'
     ? 0
@@ -290,8 +289,7 @@ function AppRoutes() {
   else if (location.pathname.startsWith('/resource-center/')) routeLoadingLabel = 'Loading this blog post';
   else if (brandLabel) routeLoadingLabel = `Loading ${brandLabel} catalog`;
   const productSelectorElement = <Products title="Products" isPartsFilter={0} />;
-  const routes = (
-    <Suspense fallback={<StorefrontShellLoader label={routeLoadingLabel} />}>
+  const routeElements = (
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/products" element={<Products forceProductGrid title="Products" isPartsFilter={0} />} />
@@ -359,22 +357,24 @@ function AppRoutes() {
         <Route path="/dashboard/repairs/:id" element={<ProtectedRoute><RepairStatus /></ProtectedRoute>} />
         <Route path="/error/:code" element={<CustomerErrorPage />} />
       </Routes>
-    </Suspense>
   );
 
-  if (location.pathname === '/checkout') return routes;
+  if (location.pathname === '/checkout') {
+    return <Suspense fallback={<StorefrontShellLoader label={routeLoadingLabel} />}>{routeElements}</Suspense>;
+  }
 
   return (
-    <PageTransition
-      key={isPartsRoute ? 'parts-route' : location.pathname}
-      routeKey={location.pathname}
-      animate={initialPathname !== location.pathname}
-      variant={brandRouteMatch ? 'brand' : 'default'}
-      direction={routeDirection}
-      enterOffset={routeEnterOffset}
-    >
-      {routes}
-    </PageTransition>
+    <Suspense fallback={<StorefrontShellLoader label={routeLoadingLabel} />}>
+      <PageTransition
+        key={isPartsRoute ? 'parts-route' : location.pathname}
+        routeKey={location.pathname}
+        variant={brandRouteMatch ? 'brand' : 'default'}
+        direction={routeDirection}
+        enterOffset={routeEnterOffset}
+      >
+        {routeElements}
+      </PageTransition>
+    </Suspense>
   );
 }
 

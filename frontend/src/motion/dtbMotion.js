@@ -74,15 +74,13 @@ export const motionConfigTransition = dtbTransition.standard;
 
 export const routeVariants = {
   initial: {
-    // Route-level motion may never hide a fully rendered page. Keeping the
-    // surface opaque prevents a white/blank compositor frame between routes.
-    opacity: 1,
-    y: dtbDistance.micro,
+    opacity: 0,
+    y: dtbDistance.small,
   },
   animate: {
     opacity: 1,
     y: 0,
-    transition: dtbTransition.fast,
+    transition: dtbTransition.standard,
   },
 };
 
@@ -96,9 +94,7 @@ export const reducedRouteVariants = {
 // visual grammar as route navigation without replaying a full route motion.
 export const contentVariants = {
   hidden: {
-    // Content can mount during data resolution or a concurrent presence
-    // change. It must never uncover the page behind it for a frame.
-    opacity: 1,
+    opacity: 0,
     y: dtbDistance.micro,
     scale: 1,
   },
@@ -109,8 +105,8 @@ export const contentVariants = {
     transition: dtbTransition.standard,
   },
   exit: {
-    opacity: 1,
-    y: 0,
+    opacity: 0,
+    y: -dtbDistance.micro,
     scale: 1,
     transition: dtbTransition.exit,
   },
@@ -135,7 +131,7 @@ export const staggerContainerVariants = {
 };
 
 export const staggerItemVariants = {
-  hidden: { opacity: 1, y: dtbDistance.micro },
+  hidden: { opacity: 0, y: dtbDistance.micro },
   visible: {
     opacity: 1,
     y: 0,
@@ -144,7 +140,7 @@ export const staggerItemVariants = {
 };
 
 export const surfaceVariants = {
-  hidden: { opacity: 1, y: dtbDistance.micro, scale: 1 },
+  hidden: { opacity: 0, y: dtbDistance.small, scale: 0.995 },
   visible: {
     opacity: 1,
     y: 0,
@@ -152,9 +148,9 @@ export const surfaceVariants = {
     transition: dtbTransition.standard,
   },
   exit: {
-    opacity: 1,
-    y: 0,
-    scale: 1,
+    opacity: 0,
+    y: dtbDistance.micro,
+    scale: 0.998,
     transition: dtbTransition.exit,
   },
 };
