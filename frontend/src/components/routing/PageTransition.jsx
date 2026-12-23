@@ -3,7 +3,7 @@ import { m as Motion, useAnimationControls } from 'framer-motion';
 import '../../styles/brand-page-transition.css';
 import { dtbTransition } from '../../motion/dtbMotion.js';
 
-/** Keeps route content geometry stable and applies the small route-enter motion. */
+/** Keeps route geometry stable and applies a restrained, shared route settle. */
 export default function PageTransition({ children, routeKey, animate = true, variant = 'default', direction = 1, enterOffset = '8px' }) {
   const controls = useAnimationControls();
 
@@ -14,8 +14,8 @@ export default function PageTransition({ children, routeKey, animate = true, var
     }
 
     const distance = direction === 0 ? 0 : Number.parseFloat(enterOffset) || 0;
-    controls.set({ opacity: 0, x: distance });
-    void controls.start({ opacity: 1, x: 0, transition: dtbTransition.standard });
+    controls.set({ opacity: 0.68, x: distance });
+    void controls.start({ opacity: 1, x: 0, transition: dtbTransition.route });
   }, [animate, controls, direction, enterOffset, routeKey]);
 
   const routeEnter = animate ? 'true' : undefined;

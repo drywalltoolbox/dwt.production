@@ -65,6 +65,7 @@ export const dtbTransition = {
   overlay: { duration: dtbDuration.overlay, ease: dtbEase.emphasized },
   slow: { duration: dtbDuration.slow, ease: dtbEase.emphasized },
   exit: { duration: dtbDuration.fast, ease: dtbEase.exit },
+  route: { duration: dtbDuration.overlay, ease: dtbEase.soft },
 };
 
 // MotionConfig's application-wide default. Discrete UI state changes use the

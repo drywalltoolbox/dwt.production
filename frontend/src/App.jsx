@@ -274,7 +274,7 @@ function AppRoutes() {
     : navigationType === 'POP'
       ? historyTraversal.direction
       : 1;
-  const routeEnterOffset = `${routeDirection * 8}px`;
+  const routeEnterOffset = `${routeDirection * 4}px`;
   const brandRouteMatch = location.pathname.match(/^\/products\/brands\/([^/]+)\/?$/);
   const brandSlug = brandRouteMatch?.[1] || '';
   const brandLabel = brandRouteMatch ? canonicalBrandLabel(brandSlug) || brandSlug : '';
