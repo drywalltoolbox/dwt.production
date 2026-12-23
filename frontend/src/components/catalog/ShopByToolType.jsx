@@ -29,9 +29,10 @@ export function ToolTypeTile({ category, showSelectorChevron = false, brand = ''
   }
 
   const Tile = pending ? 'span' : Link;
+  const destination = category?.href || buildCategoryPageUrl(category.slug, brand);
   return (
     <Tile
-      {...(pending ? { 'aria-hidden': true } : { to: category?.href || buildCategoryPageUrl(category.slug, brand) })}
+      {...(pending ? { 'aria-hidden': true } : { to: destination })}
       className={`dtb-tool-type-tile${hasImage ? '' : ' dtb-tool-type-tile--no-image'}${showSelectorChevron ? ' dtb-tool-type-tile--selector' : ''}`}
     >
       <span className="dtb-tool-type-tile__media">
@@ -39,6 +40,8 @@ export function ToolTypeTile({ category, showSelectorChevron = false, brand = ''
           <img
             src={image}
             srcSet={responsiveImage.srcSet}
+            width={responsiveImage.width}
+            height={responsiveImage.height}
             sizes="(max-width: 767px) 264px, 180px"
             alt=""
             className="dtb-tool-type-tile__image"
@@ -73,7 +76,9 @@ export function ToolTypeTile({ category, showSelectorChevron = false, brand = ''
  * 348x128 intrinsic ratio.
  */
 export default function ShopByToolType({ categories = [], parentLabel = '', brand = '', viewAllHref = '', homeVariant = false, pending = false }) {
-  const items = Array.isArray(categories) ? categories : [];
+  const items = Array.isArray(categories)
+    ? categories.filter((category) => category?.slug !== 'replacement-parts')
+    : [];
   if (items.length === 0) return null;
 
   const categoryRail = (

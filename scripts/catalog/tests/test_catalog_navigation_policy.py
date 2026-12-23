@@ -90,9 +90,18 @@ def test_unknown_leaf_never_guesses():
     assert navigation_for_row(row(categories="Taping & Finishing Tools > Future Mystery Tool")) is None
 
 
-def test_taxonomy_validator_rejects_variation_drift():
-    parent = row(sku="PARENT", type_="variable", categories="Taping & Finishing Tools > Flat Boxes", category="finishing", display="flat_boxes")
+def test_taxonomy_validator_accepts_native_blank_variation_categories():
+    categories = "Automatic Taping Tools > Corner Rollers, Corner Bead Tools > Corner Bead Rollers"
+    parent = row(sku="PARENT", type_="variable", categories=categories, category="finishing", display="flat_boxes")
     child = row(sku="CHILD", type_="variation", kind="variation", categories="", category="finishing", display="flat_boxes", parent="PARENT")
+    child["Parent"] = "PARENT"
+    assert validate_taxonomy_rows([parent, child])["variations"] == 1
+
+
+def test_taxonomy_validator_rejects_explicit_variation_category_drift():
+    categories = "Automatic Taping Tools > Corner Rollers, Corner Bead Tools > Corner Bead Rollers"
+    parent = row(sku="PARENT", type_="variable", categories=categories, category="finishing", display="flat_boxes")
+    child = row(sku="CHILD", type_="variation", kind="variation", categories="Replacement Parts", category="finishing", display="flat_boxes", parent="PARENT")
     child["Parent"] = "PARENT"
     try:
         validate_taxonomy_rows([parent, child])

@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 
 from catalog_change_manifest import MANIFEST_FIELDS, approval_sha256, file_sha256, row_sha256
-from official_catalog_schema import CatalogValidationError, validate_catalog
+from official_catalog_schema import CatalogValidationError, normalize_catalog_row, validate_catalog
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -32,7 +32,7 @@ def read_csv(path: Path) -> tuple[list[str], list[dict[str, str]]]:
     with path.open("r", encoding="utf-8-sig", newline="") as handle:
         reader = csv.DictReader(handle)
         fields = list(reader.fieldnames or [])
-        rows = list(reader)
+        rows = [normalize_catalog_row(row) for row in reader]
     return fields, rows
 
 

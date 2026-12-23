@@ -411,7 +411,7 @@ export default function Repairs() {
     <div style={{ minHeight: '100vh' }} className="page-wrapper">
       <SEOHead
         title="Drywall Tool Repair Services"
-        description="Package-driven drywall tool repair services for TapeTech, Columbia, Asgard, and other professional finishing tools."
+        description="Package-driven drywall tool repair services for TapeTech, Columbia, and other professional finishing tools."
         canonical="/repairs"
       />
 

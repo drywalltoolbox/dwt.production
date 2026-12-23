@@ -5,11 +5,12 @@ import { resolveProductBrandLogo } from '../../utils/brandLogoAssets.js';
 import { resolveFeaturedBrandPresentation } from '../../utils/brandSelectorPresentation.js';
 import { productBrandRouteSlug } from '../../utils/catalogUrlState.js';
 import { BrandSelectorCard, SelectorGrid } from '../selectors/SelectorCards.jsx';
+import { isHiddenStorefrontBrand } from '../../utils/storefrontBrandVisibility.js';
 import './products-selector.css';
 
 function normalizeBrandList(brands = [], { includeSchematicOnly = false } = {}) {
   if (!Array.isArray(brands) || brands.length === 0) return [];
-  return dedupeCatalogBrandEntries(brands).map((brand) => {
+  return dedupeCatalogBrandEntries(brands).filter((brand) => !isHiddenStorefrontBrand(brand)).map((brand) => {
     const presentation = resolveFeaturedBrandPresentation(brand, { includeSchematicOnly });
     return {
       ...brand,

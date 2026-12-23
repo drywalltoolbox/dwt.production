@@ -13,7 +13,6 @@ import './styles/responsive-foundation.css';
 
 /* Shared feature and component authorities. */
 import './styles/machined-design.css';
-import './styles/hero-section.css';
 import './styles/trusted-brands.css';
 import './styles/home-hero.css';
 import './styles/home-hero-desktop.css';

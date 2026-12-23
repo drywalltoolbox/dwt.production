@@ -115,6 +115,8 @@ export function resolveCategoryThumbnailSet(category) {
 
   return {
     src: bundledAsset.src,
+    width: bundledAsset.width,
+    height: bundledAsset.height,
     srcSet: bundledAsset.variants.map(({ src, width }) => `${src} ${width}w`).join(', '),
   };
 }

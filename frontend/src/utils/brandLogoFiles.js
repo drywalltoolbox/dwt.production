@@ -5,8 +5,6 @@ import columbiaLogo from '/brands/Columbia/columbia-logo.svg';
 import columbiaWhiteLogo from '/brands/Columbia/columbia_logo_white.svg';
 import surproLogo from '/brands/SurPro/surpro_logo.svg';
 import surproSelectorLogo from '/brands/SurPro/surpro_logo_icon.svg';
-import asgardLogo from '/brands/Asgard/asgard_logo.svg';
-import asgardSelectorLogo from '/brands/Asgard/asgard_logo2.svg';
 import platinumLogo from '/brands/Platinum/platinum_logo.svg';
 import duraStiltsLogo from '/brands/Dura-Stilts/dura-stilts-logo.svg';
 import level5Logo from '/brands/Level5/Level5.svg';
@@ -25,7 +23,6 @@ export const BRAND_LOGO_FILES = {
   tapeTech: tapeTechLogo,
   columbia: columbiaLogo,
   surpro: surproLogo,
-  asgard: asgardLogo,
   platinum: platinumLogo,
   duraStilts: duraStiltsLogo,
   level5: level5Logo,
@@ -33,7 +30,6 @@ export const BRAND_LOGO_FILES = {
 };
 
 export const FEATURED_BRAND_LOGO_FILES = {
-  asgard: asgardSelectorLogo,
   columbia: columbiaWhiteLogo,
   level5: level5WhiteLogo,
   surpro: surproSelectorLogo,

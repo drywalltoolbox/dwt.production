@@ -245,7 +245,7 @@ export default function TrendingProducts() {
       <div ref={railRef}>
         <LoadingCardTransition
           loading={loading}
-          skeleton={<StorefrontSkeletons count={6} variant="rail" />}
+          skeleton={<StorefrontSkeletons count={shouldLoad ? 6 : 2} variant="rail" />}
           label="Loading trending products"
         >
           <StorefrontRail label="Trending products" className="storefront-rail--fixed-tiles storefront-rail--equal-height">

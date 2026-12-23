@@ -3,7 +3,6 @@ import { FEATURED_BRAND_LOGO_FILES, HOME_STRIP_BRAND_LOGO_FILES } from './brandL
 import { BRAND_SELECTOR_BACKGROUNDS } from '../generated/brandSelectorAssets.js';
 
 const {
-  asgard: asgardSelectorLogo,
   columbia: columbiaSelectorLogo,
   level5: level5SelectorLogo,
   surpro: surproSelectorLogo,
@@ -15,22 +14,6 @@ const duraStiltsCompactLogo = HOME_STRIP_BRAND_LOGO_FILES['Dura-Stilts'];
 const platinumCompactLogo = HOME_STRIP_BRAND_LOGO_FILES['Platinum Drywall Tools'];
 
 export const FEATURED_BRAND_PRESENTATION = {
-  asgard: {
-    logo: asgardSelectorLogo,
-    logoWidth: 1538,
-    logoHeight: 966,
-    className: 'products-brand-selector__card--asgard',
-    cardStyle: {
-      backgroundColor: 'rgba(0, 116, 191, 1)',
-      padding: 0,
-    },
-    logoStyle: {
-      width: '72%',
-      height: 'auto',
-      maxWidth: '72%',
-      maxHeight: '54%',
-    },
-  },
   tapetech: {
     logo: tapeTechCompactLogo,
     logoWidth: 320,
@@ -155,14 +138,13 @@ export const FEATURED_BRAND_PRESENTATION = {
   },
 };
 
-export function resolveFeaturedBrandPresentation(brand = {}, { includeSchematicOnly = false } = {}) {
+export function resolveFeaturedBrandPresentation(brand = {}) {
   const candidates = [brand.slug, brand.key, brand.label, brand.name, brand.id];
 
   for (const candidate of candidates) {
     const normalized = normalizeBrandAssetKey(candidate);
     if (!normalized) continue;
 
-    if (includeSchematicOnly && normalized === 'asgard') return FEATURED_BRAND_PRESENTATION.asgard;
     if (normalized.includes('columbia')) return FEATURED_BRAND_PRESENTATION.columbia;
     if (normalized === 'durastilts' || normalized === 'durastilt') return FEATURED_BRAND_PRESENTATION.durastilts;
     if (normalized === 'tapetech' || normalized === 'tapetechtools') return FEATURED_BRAND_PRESENTATION.tapetech;

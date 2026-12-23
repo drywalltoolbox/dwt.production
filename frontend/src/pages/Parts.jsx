@@ -6,6 +6,7 @@ import InteriorPageHero from '../components/shared/InteriorPageHero.jsx';
 import { getBrandLogo } from '../utils/brandAssets.js';
 import { brandToSlug, canonicalBrandLabel, parseCatalogQuery } from '../utils/catalogUrlState.js';
 import { SCHEMATIC_BRANDS, buildSchematicDetailPath, canonicalizeSchematicBrandId } from '../data/schematicBrands.js';
+import { isHiddenStorefrontBrand } from '../utils/storefrontBrandVisibility.js';
 import './parts.css';
 
 function PartsHero({ brand = '' }) {
@@ -37,6 +38,8 @@ export default function Parts() {
     () => parseCatalogQuery(new URLSearchParams(location.search), { basePath: '/parts', brandSlug }),
     [location.search, brandSlug],
   );
+
+  if (isHiddenStorefrontBrand(brandSlug)) return <Navigate to="/parts" replace />;
 
   const isAllPartsSelection = searchParams.get('all') === '1';
   const isLegacyInteractiveCatalogRoute = location.pathname.startsWith('/parts/brands/')

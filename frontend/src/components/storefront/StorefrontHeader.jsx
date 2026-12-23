@@ -14,6 +14,7 @@ import StorefrontDesktopNavigation from './StorefrontDesktopNavigation.jsx';
 import { useStorefrontNavigation } from '../../hooks/useStorefrontNavigation.js';
 import { getRepairPackageGroups } from '../../data/repairPackages.js';
 import { SCHEMATIC_BRANDS, isPartsBrandHidden } from '../../data/schematicBrands.js';
+import { isHiddenStorefrontBrand } from '../../utils/storefrontBrandVisibility.js';
 import { getBrandLogo } from '../../utils/brandAssets.js';
 import { resolveCategoryThumbnail } from '../../utils/categoryThumbnailImages.js';
 import HEADER_BACKGROUND_DESKTOP_URL from '../../generated/storefront-chrome/dtb-header-background-desktop.webp';
@@ -78,7 +79,7 @@ function toSearchProduct(product) {
 }
 
 function mapNavigationBrands(brands = []) {
-  return (Array.isArray(brands) ? brands : []).map((brand) => {
+  return (Array.isArray(brands) ? brands : []).filter((brand) => !isHiddenStorefrontBrand(brand)).map((brand) => {
     const name = String(brand?.label || brand?.name || '').trim();
     const slug = brandToSlug(name) || String(brand?.slug || '').trim();
     return name && slug ? { name, slug } : null;

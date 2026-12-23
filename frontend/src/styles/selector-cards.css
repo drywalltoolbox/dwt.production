@@ -250,7 +250,6 @@
 
 .dtb-selector-card--brand.products-brand-selector__card--surpro,
 .dtb-selector-card--brand.products-brand-selector__card--columbia,
-.dtb-selector-card--brand.products-brand-selector__card--asgard,
 .dtb-selector-card--brand.products-brand-selector__card--tapetech,
 .dtb-selector-card--brand.products-brand-selector__card--dura-stilts,
 .dtb-selector-card--brand.products-brand-selector__card--platinum {
@@ -260,7 +259,6 @@
 
 .dtb-selector-card--brand.products-brand-selector__card--surpro .dtb-selector-card__brand-meta,
 .dtb-selector-card--brand.products-brand-selector__card--columbia .dtb-selector-card__brand-meta,
-.dtb-selector-card--brand.products-brand-selector__card--asgard .dtb-selector-card__brand-meta,
 .dtb-selector-card--brand.products-brand-selector__card--tapetech .dtb-selector-card__brand-meta,
 .dtb-selector-card--brand.products-brand-selector__card--dura-stilts .dtb-selector-card__brand-meta,
 .dtb-selector-card--brand.products-brand-selector__card--platinum .dtb-selector-card__brand-meta {
@@ -359,29 +357,6 @@
   filter:
     drop-shadow(0 0 1px rgba(0, 0, 0, 0.72))
     drop-shadow(0 2px 4px rgba(0, 0, 0, 0.16));
-}
-
-.dtb-selector-card--brand.products-brand-selector__card--asgard::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background:
-    repeating-linear-gradient(
-      45deg,
-      rgba(255, 255, 255, 0.12) 0,
-      rgba(255, 255, 255, 0.12) 2px,
-      rgba(0, 48, 86, 0.09) 2px,
-      rgba(0, 48, 86, 0.09) 4px
-    ),
-    radial-gradient(circle at 30% 22%, rgba(255, 255, 255, 0.22), transparent 34%),
-    linear-gradient(135deg, rgba(45, 170, 224, 0.34), rgba(0, 63, 116, 0.2));
-  z-index: 0;
-}
-
-.dtb-selector-card--brand.products-brand-selector__card--asgard .dtb-selector-card__brand-logo {
-  filter:
-    drop-shadow(0 0 1px rgba(255, 255, 255, 0.3))
-    drop-shadow(0 3px 7px rgba(0, 35, 65, 0.32));
 }
 
 .dtb-selector-card--brand.products-brand-selector__card--platinum {

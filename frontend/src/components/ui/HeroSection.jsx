@@ -7,6 +7,7 @@ import { m as Motion, useReducedMotion } from 'framer-motion';
 import { ChevronRight } from 'lucide-react';
 import TrustedBrands from './TrustedBrands';
 import HeroQuickLinks from './HeroQuickLinks';
+import '../../styles/hero-section.css';
 import { useEditableComponent } from '../../designer/useEditableComponent.js';
 import {
   reducedContentVariants,

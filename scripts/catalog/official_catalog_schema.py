@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Canonical ordered schema, validation, and safe file operations for the official catalog."""
+"""Canonical catalog column contract, validation, and safe file operations."""
 
 from __future__ import annotations
 
@@ -192,6 +192,22 @@ EXPECTED_COLUMNS = (
     'Meta: _wc_gla_adult',
 )
 
+# WooCommerce exports the canonical fields above alongside these current
+# integration/plugin columns. They are accepted as known export fields, while
+# unknown columns remain blocking so an importer/exporter change is reviewed.
+# Header order is intentionally not constrained: WooCommerce CSV import maps by
+# header name, and plugin exports may insert or move columns between releases.
+ALLOWED_EXPORT_COLUMNS = {
+    'MPN',
+    'Upsells',
+    'Meta: _wc_agent_readiness_failed',
+    'Meta: _last_change_time',
+    'Meta: _wc_facebook_sync_enabled_v2',
+    'Meta: fb_visibility',
+    'Meta: fb_size',
+    'Meta: _wc_agent_readiness_written_at',
+}
+
 ALLOWED_TYPES = {"simple", "variable", "variation"}
 ALLOWED_SCHEMA_CONDITIONS = {"NewCondition"}
 EXCLUDED_PDP_SPEC_LABELS = {
@@ -209,6 +225,28 @@ def normalize_spec_label(value: object) -> str:
 
 class CatalogValidationError(RuntimeError):
     """The canonical catalog contract was violated."""
+
+
+def validate_catalog_header(fields: tuple[str, ...] | list[str]) -> list[str]:
+    """Validate name-based required and recognized export columns."""
+    errors: list[str] = []
+    if len(fields) != len(set(fields)):
+        errors.append("header contains duplicate columns")
+    missing_columns = [column for column in EXPECTED_COLUMNS if column not in fields]
+    if missing_columns:
+        errors.append("missing required columns: " + ", ".join(missing_columns))
+    unexpected_columns = [
+        column for column in fields
+        if column not in EXPECTED_COLUMNS and column not in ALLOWED_EXPORT_COLUMNS
+    ]
+    if unexpected_columns:
+        errors.append("unrecognized export columns: " + ", ".join(unexpected_columns))
+    return errors
+
+
+def normalize_catalog_row(row: dict[str | None, str | None]) -> dict[str, str]:
+    """Treat omitted trailing CSV cells as blank values, not missing identity."""
+    return {key: value or "" for key, value in row.items() if key is not None}
 
 
 def validate_taxonomy_rows(rows: list[dict[str, str]]) -> dict[str, int]:
@@ -238,7 +276,7 @@ def validate_taxonomy_rows(rows: list[dict[str, str]]) -> dict[str, int]:
         parent_sku = (row.get("Parent") or row.get("Meta: _dtb_parent_product_sku") or "").strip()
         parent = by_sku.get(parent_sku) if is_variation else None
         paths = [tuple(path) for path in split_category_paths(row.get("Categories"))]
-        if not paths:
+        if not paths and not is_variation:
             errors.append(f"{sku}: Categories is empty")
         for path in paths:
             if path not in valid_paths:
@@ -252,6 +290,11 @@ def validate_taxonomy_rows(rows: list[dict[str, str]]) -> dict[str, int]:
                 for field in ("Categories", CATEGORY_FIELD, DISPLAY_FIELD):
                     actual = (row.get(field) or "").strip()
                     expected = (parent.get(field) or "").strip()
+                    # WooCommerce product categories belong to the variable
+                    # parent, and native CSV export leaves child category
+                    # cells empty. Accept that shape but reject explicit drift.
+                    if field == "Categories" and not actual:
+                        continue
                     if actual != expected:
                         errors.append(f"{sku}: {field} expected {expected!r}, found {actual!r}")
     if errors:
@@ -351,23 +394,14 @@ def validate_catalog(catalog_path: Path, gap_audit_path: Path) -> dict[str, obje
         with catalog_path.open("r", encoding="utf-8-sig", newline="") as handle:
             reader = csv.DictReader(handle)
             fields = tuple(reader.fieldnames or ())
-            rows = list(reader)
+            raw_rows = list(reader)
     except (OSError, UnicodeError, csv.Error) as exc:
         raise CatalogValidationError(f"Cannot parse {catalog_path}: {exc}") from exc
 
-    errors: list[str] = []
-    if fields != EXPECTED_COLUMNS:
-        errors.append(
-            f"header mismatch: expected {len(EXPECTED_COLUMNS)} ordered columns, found {len(fields)}"
-        )
-        for index, (expected, actual) in enumerate(zip(EXPECTED_COLUMNS, fields), start=1):
-            if expected != actual:
-                errors.append(f"column {index}: expected {expected!r}, found {actual!r}")
-                break
-    if len(fields) != len(set(fields)):
-        errors.append("header contains duplicate columns")
-    if any(None in row for row in rows):
+    errors = validate_catalog_header(fields)
+    if any(None in row for row in raw_rows):
         errors.append("one or more rows contain more values than the header")
+    rows = [normalize_catalog_row(row) for row in raw_rows]
 
     sku_counts = Counter((row.get("SKU") or "").strip() for row in rows)
     if sku_counts.get(""):

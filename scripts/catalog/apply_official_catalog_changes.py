@@ -20,6 +20,7 @@ from official_catalog_schema import (
     validate_catalog,
     validate_taxonomy_rows,
     write_catalog_atomic,
+    normalize_catalog_row,
 )
 
 
@@ -68,7 +69,7 @@ def load_catalog(path: Path) -> tuple[list[str], list[dict[str, str]], dict[str,
     with path.open("r", encoding="utf-8-sig", newline="") as handle:
         reader = csv.DictReader(handle)
         fields = list(reader.fieldnames or [])
-        rows = list(reader)
+        rows = [normalize_catalog_row(row) for row in reader]
     return fields, rows, {(row.get("SKU") or "").strip().upper(): row for row in rows}
 
 

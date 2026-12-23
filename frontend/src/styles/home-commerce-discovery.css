@@ -90,7 +90,7 @@
 
 .dtb-home-page .storefront-section__subtitle {
   margin-top: .35rem;
-  color: #61738f;
+  color: #526581;
   font-family: var(--dtb-font-body, sans-serif);
   font-size: clamp(.84rem, 1vw, .96rem);
   line-height: 1.45;
@@ -495,9 +495,8 @@
 }
 
 .dtb-home-page .dtb-loading-bar {
-  background: linear-gradient(90deg, #e6ecf4 0%, #dfe7f1 38%, #f7f9fc 50%, #dfe7f1 62%, #e6ecf4 100%);
-  background-size: 220% 100%;
-  animation: dtb-loading-pulse 2.15s ease-in-out infinite;
+  background: #e6ecf4;
+  animation: none;
 }
 
 .dtb-home-page .dtb-product-card-skeleton--rail:nth-child(2) .dtb-product-card-skeleton__image-shimmer,

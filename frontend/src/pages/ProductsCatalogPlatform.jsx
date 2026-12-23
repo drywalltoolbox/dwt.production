@@ -28,6 +28,7 @@ import { useCart } from '../context/CartContext';
 import { useWorkflowTransition } from '../context/WorkflowTransitionContext.jsx';
 import { buildBrandCategoryDescription, buildBrandCollectionSchema, buildBrandDirectorySchema, buildBreadcrumbSchema, buildCategorySchema, buildSiteLinksSearchBoxSchema } from '../utils/schema';
 import { getBrandLogo } from '../utils/brandAssets.js';
+import { isHiddenStorefrontBrand } from '../utils/storefrontBrandVisibility.js';
 import {
   brandToSlug,
   buildCatalogUrl,
@@ -451,7 +452,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     () => dedupeCatalogBrandEntries(
       (facets && Array.isArray(facets.brands) ? facets.brands : (navigationBrands || []))
         .map(toBrandFacet)
-        .filter((brand) => brand.label)
+        .filter((brand) => brand.label && !isHiddenStorefrontBrand(brand))
     ),
     [facets, navigationBrands]
   );

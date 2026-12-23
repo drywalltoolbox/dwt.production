@@ -42,7 +42,6 @@ const TOOLSET_BUILDER_BRANDS = [
   { name: 'Level5', slug: 'level5' },
   { name: 'SurPro', slug: 'surpro' },
   { name: 'Dura-Stilts', slug: 'dura-stilts' },
-  { name: 'Asgard', slug: 'asgard' },
 ].map((brand) => ({ ...brand, logo: getBrandLogo(brand.name) }));
 
 const WORKFLOW_MEDIA = {

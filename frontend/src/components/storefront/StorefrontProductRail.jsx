@@ -160,7 +160,7 @@ export default function StorefrontProductRail({
       <div ref={railRef}>
         <LoadingCardTransition
           loading={loading}
-          skeleton={<StorefrontSkeletons count={6} variant="rail" />}
+          skeleton={<StorefrontSkeletons count={shouldLoad ? 6 : 2} variant="rail" />}
           label={`Loading ${label.toLowerCase()}`}
         >
           <StorefrontRail label={label} className="storefront-rail--fixed-tiles storefront-rail--equal-height">

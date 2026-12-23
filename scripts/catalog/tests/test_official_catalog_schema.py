@@ -11,9 +11,12 @@ if str(CATALOG_DIR) not in sys.path:
     sys.path.insert(0, str(CATALOG_DIR))
 
 from official_catalog_schema import (  # noqa: E402
+    ALLOWED_EXPORT_COLUMNS,
     CatalogValidationError,
+    EXPECTED_COLUMNS,
     _load_gap_audit,
     create_catalog_backup,
+    validate_catalog_header,
     write_catalog_atomic,
 )
 
@@ -27,6 +30,33 @@ def test_existing_invalid_gap_audit_is_blocking(tmp_path: Path) -> None:
     path.write_text("{}", encoding="utf-8")
     with pytest.raises(CatalogValidationError):
         _load_gap_audit(path)
+
+
+def test_current_woocommerce_export_columns_are_accepted_without_order_lock() -> None:
+    # WooCommerce and installed integrations may insert recognized columns at
+    # different positions; import mapping is by header name.
+    fields = list(EXPECTED_COLUMNS)
+    fields.insert(3, "MPN")
+    fields.insert(fields.index("Cross-sells"), "Upsells")
+    fields.extend(sorted(ALLOWED_EXPORT_COLUMNS - {"MPN", "Upsells"}))
+
+    assert validate_catalog_header(fields) == []
+
+
+def test_catalog_header_rejects_missing_and_unrecognized_columns() -> None:
+    fields = [column for column in EXPECTED_COLUMNS if column != "SKU"]
+    fields.append("Unknown integration field")
+
+    errors = validate_catalog_header(fields)
+
+    assert any("missing required columns: SKU" in error for error in errors)
+    assert any("unrecognized export columns: Unknown integration field" in error for error in errors)
+
+
+def test_catalog_header_rejects_duplicate_columns() -> None:
+    assert "header contains duplicate columns" in validate_catalog_header(
+        list(EXPECTED_COLUMNS) + ["SKU"]
+    )
 
 
 def test_run_scoped_backup_preserves_exact_catalog_bytes(tmp_path: Path) -> None:

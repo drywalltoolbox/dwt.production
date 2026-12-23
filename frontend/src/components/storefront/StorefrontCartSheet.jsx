@@ -299,7 +299,7 @@ export default function StorefrontCartSheet({
       aria-hidden={!isOpen}
       inert={!isOpen ? true : undefined}
     >
-      <aside
+      <div
         className="cart-panel dtb-side-sheet__panel storefront-cart-sheet storefront-cart-sheet--premium"
         onClick={(event) => event.stopPropagation()}
         role="dialog"
@@ -538,7 +538,7 @@ export default function StorefrontCartSheet({
             </a>
           </footer>
         )}
-      </aside>
+      </div>
 
     </div>
   );
