@@ -338,7 +338,7 @@
 }
 
 .product-modal-content > .dtb-pdp.dtb-pdp--modal .dtb-pdp-header__price {
-  color: var(--dtb-text, #172033);
+  color: var(--dtb-primary, #2255ee);
   font-size: clamp(2rem, 4.5cqi, 2.25rem);
   font-weight: 700;
   letter-spacing: -.035em;
@@ -729,7 +729,7 @@
 }
 
 .product-modal-content > .dtb-pdp.dtb-pdp--modal .dtb-pdp-header__price {
-  color: var(--dtb-text, #172033);
+  color: var(--dtb-primary, #2255ee);
   font-size: clamp(2rem, 4.5cqi, 2.25rem);
   font-weight: 720;
 }
@@ -741,8 +741,8 @@
 .product-modal-content > .dtb-pdp.dtb-pdp--modal .dtb-pdp-header__savings {
   padding: .25rem .6rem;
   border-radius: var(--dtb-radius-pill, 999px);
-  background: #e8f7ef;
-  color: var(--dtb-success, #16794b);
+  background: var(--dtb-primary-soft, #eef3ff);
+  color: var(--dtb-primary, #2255ee);
   font-size: .8125rem;
   font-weight: 650;
 }
