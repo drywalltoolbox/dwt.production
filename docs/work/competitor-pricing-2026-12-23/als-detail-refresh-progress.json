@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-12-24T01:46:54+00:00",
+  "updated_utc": "2026-12-24T01:48:12+00:00",
+  "stop_reason": "http_429 retry_after=not provided",
+  "candidate_urls": 393,
+  "already_recorded": 62,
+  "fetched_this_run": 5,
+  "rows_without_candidate": 386,
+  "interval_seconds": 15.0
+}

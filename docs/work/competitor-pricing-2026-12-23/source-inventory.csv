@@ -1,0 +1,114 @@
+﻿FullName,Length,LastWriteTime
+D:\AMD\projects\dwt.production\docs\catalog_prices\generate_pricing_review.py,29354,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\README.md,10283,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\allwall\allwall_pricing_master.csv,229219,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\allwall\allwall_pricing_report.md,1233,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\allwall\allwall_pricing_review.csv,52536,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\allwall\allwall_sale_price_application_summary.json,2036,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\allwall\normalization_rules.csv,80,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\allwall\README.md,230,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\allwall\unmatched_products.csv,34933,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\als\als_fallback_application_summary.json,1100,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\als\als_fallback_pricing_master.csv,26549,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\als\README.md,631,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\csrtools\csrtools_columbia_repair_part_pages.csv,2770,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\csrtools\csrtools_columbia_repair_parts_catalog_cross_reference_summary.json,556,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\csrtools\csrtools_columbia_repair_parts_catalog_cross_reference.csv,178572,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\csrtools\csrtools_columbia_repair_parts_catalog_price_application_summary.json,1081,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\csrtools\csrtools_columbia_repair_parts_catalog_price_application.csv,29686,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\csrtools\csrtools_columbia_repair_parts.csv,131647,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\csrtools\official_catalog_part_price_equalization_summary.json,654,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\csrtools\official_catalog_part_price_equalization.csv,33062,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\csrtools\README.md,598,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\official\dtb_official_catalog.csv,2290489,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\review\dtb_catalog_pricing_review.html,20846,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\review\README.md,3788,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\supplier_sources\level5\level5_catalog_minimal_with_pricing.csv,4487,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\supplier_sources\level5\level5_order_input_individual_parts.csv,11154,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\supplier_sources\level5\level5_order_input_level5.csv,31713,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\supplier_sources\tsw\2025 Mapp Pricing - TapeTech - EIFS - Decorative - Asgard - FINAL 092425.xlsx,11258133,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\supplier_sources\tsw\TSW MAPS US HT June 26.pdf,185678,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\supplier_sources\tsw\TSW Product Data - TapeTech Parts - Enriched.csv,59174,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\supplier_sources\tsw\TSW Product Data.xlsx,566710,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\supplier_sources\tsw\US MAP MAR26.pdf,259417,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\temp\dtb_official_catalog_pricing_only.csv,40623,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\temp\dtb_official_catalog_pricing_only.csv.bak,40547,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\validated\map-pricing-optimization-report.json,78258,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\validated\margin-policy-analysis.json,17888,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\validated\margin-policy-sku-detail.csv,115976,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\validated\official-catalog-cogs-migration-report.json,133789,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\validated\pricing-category-audit.json,1175,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\validated\pricing-data-gaps.csv,63367,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\validated\temp-sale-prices-below-cogs.csv,2891,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\validated\tsw-costs.csv,257380,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\catalog_prices\validated\tsw-supplier-cost-migration-report.json,797,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\pricing_engine\imports\price_strategy_catalog.csv,53570,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\pricing_engine\imports\pricing_catalog_import_template.csv,36,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\pricing_engine\reports\columbia_price_backfill_report.csv,16467,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\pricing_engine\reports\live_price_unmatched_after_alstaping.csv,14722,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\pricing_engine\reports\live_price_update_report_alstaping.csv,4831,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\pricing_engine\reports\live_price_update_report_csr_normalized_en_us.csv,66059,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\pricing_engine\reports\live_price_update_report_csr_normalized.csv,63748,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\pricing_engine\reports\live_price_update_report_walltools.csv,113,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\market-research\deep-research-report.md,16970,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\market-research\dtb-competitor-landscape-register.md,13947,10/30/2026 2:38:23 AM
+D:\AMD\projects\dwt.production\docs\reference\data\brands\drywall-tools-catalog-2026-08-09.csv,116188,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\brands\level5_catalog_minimal_with_pricing.csv,4487,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\brands\level5_order_input_level5.csv,31713,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\brands\platinum-products-weight-dimensions.csv,4465,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\brands\tapetech-upc-codes-weights-dimensions.csv,14479,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\brands\veeqo_import.csv,278546,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\brands\tapetech\Copy of TT Where Parts Are Used.xlsx,315636,10/23/2026 3:57:56 AM
+D:\AMD\projects\dwt.production\docs\reference\data\brands\tapetech\Copy-of-TT-Where-Parts-Are-Used.csv,334001,10/25/2026 12:19:07 PM
+D:\AMD\projects\dwt.production\docs\reference\data\brands\tapetech\enhanced_products_tt_parts.csv,285944,10/25/2026 12:45:15 PM
+D:\AMD\projects\dwt.production\docs\reference\data\research\dtb_official_catalog.include-gaps.json,230,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\research\dtb_pricing_research_findings.csv,8731,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\research\dtb_pricing_research.csv,196014,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\research\enhanced_products.csv,1431119,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\research\price-extraction.csv,35300,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\research\tsw_all_brands.csv,354106,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\TSW\2025 Mapp Pricing - TapeTech - EIFS - Decorative - Asgard - FINAL 092425.xlsx,11258133,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\TSW\TSW MAPS US HT June 26.pdf,185678,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\TSW\TSW Product Data - DTB Brands.csv,153746,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\TSW\TSW Product Data - DTB Brands.csv.bak,132645,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\TSW\TSW Product Data - TapeTech Parts - Enriched.csv,59174,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\TSW\TSW Product Data.xlsx,566710,10/23/2026 4:03:12 AM
+D:\AMD\projects\dwt.production\docs\reference\data\TSW\tsw-costs.csv,337629,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\TSW\tsw-costs.csv.bak,372736,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\reference\data\TSW\US MAP MAR26.pdf,259417,10/13/2026 5:56:30 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\.gitignore,31,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\analyze_competitor_price_conflicts.py,9242,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\analyze_identifier_collision_evidence.py,7756,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\competitor_catalog_scraper.py,58781,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\competitor_identifier_aliases.csv,3872,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\competitor_identity.py,6156,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\competitor_pricing_core.py,22797,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\create_competition_catalog.py,6456,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\create_competitor_price_comparison.py,14287,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\create_friendly_match_report.py,17176,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\filter_current_dtb_brands.py,5490,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\finalize_scrape_outputs.py,10021,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\match_official_catalog_to_competitors.py,18108,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\README.md,3457,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\requirements.txt,88,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\run_competitor_pricing_pipeline.py,1361,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\reports\competitor-catalog\dtb_competitor_price_catalog.csv,42197,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\reports\competitor-catalog\all_wall\catalog.csv,2061951,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\reports\competitor-catalog\all_wall\failures.jsonl,11581,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\reports\competitor-catalog\all_wall\products.jsonl,4748553,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\reports\competitor-catalog\als_taping_tools\catalog.csv,548694,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\reports\competitor-catalog\als_taping_tools\failures.jsonl,41768,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\reports\competitor-catalog\als_taping_tools\products.jsonl,2367532,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\reports\competitor-catalog\wall_tools\catalog.csv,560445,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\reports\competitor-catalog\wall_tools\failures.jsonl,20656,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\reports\competitor-catalog\wall_tools\products.jsonl,2164564,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\tests\test_pricing_intelligence.py,9155,10/13/2026 5:56:32 AM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\tests\__pycache__\test_pricing_intelligence.cpython-311.pyc,18045,12/23/2026 6:53:24 PM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\__pycache__\competitor_catalog_scraper.cpython-311.pyc,92468,12/23/2026 6:51:09 PM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\__pycache__\competitor_identity.cpython-311.pyc,10711,12/23/2026 6:53:24 PM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\__pycache__\competitor_pricing_core.cpython-311.pyc,36706,12/23/2026 6:53:24 PM
+D:\AMD\projects\dwt.production\docs\work\dtb_scraper\dtb\__pycache__\match_official_catalog_to_competitors.cpython-311.pyc,36472,12/23/2026 6:54:27 PM
+D:\AMD\projects\dwt.production\products\launch\official\dtb_official_catalog.csv,2536949,2026-12-23T07:02:41.524885+00:00
+C:\Users\AMD\Downloads\products_2026-12-23_01-51-30.zip,852041,2026-12-23T07:51:43.040664+00:00
+C:\Users\AMD\Downloads\Your most popular products with price benchmarks_2026-12-23_01-29-42.csv,35822,2026-12-23T07:29:53.164193+00:00
+C:\Users\AMD\Downloads\Price comparison across your brands_2026-12-23_01-33-57.csv,403,2026-12-23T07:34:06.834080+00:00

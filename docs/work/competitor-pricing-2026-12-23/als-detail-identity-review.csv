@@ -1,0 +1,18 @@
+﻿dtb_sku,detail_title,retailer_sku,manufacturer,detail_price,currency,decision,contradictions,third_party_label,url,observed_utc
+FA302,1/4-28 X 1/4in Set Screw - FA302,FA302,TapeTech Parts,1.05,USD,review_or_unavailable,brand_mismatch:columbia!=tapetech,False,https://www.alstapingtools.com/1-4-28-x-1-4in-set-screw-fa302/,2026-12-24T01:29:43+00:00
+256027G,"10"" Pressure Plate (Gold) - 256027",256027G,Porter Cable Parts,51.64,USD,review_current_title_code_conflict,competitor_brand_unknown,True,https://www.alstapingtools.com/10-pressure-plate-gold-256027/,2026-12-24T01:29:58+00:00
+306027G,"12"" Pressure Plate (Gold) - 306027G",306027G,Graco Parts,55.23,USD,review_or_unavailable,competitor_brand_unknown,False,https://www.alstapingtools.com/12-pressure-plate-gold-306027g/,2026-12-24T01:30:14+00:00
+251023G,251023G - Flat Box Left Side Plate,251023G,Columbia Parts,101.52,USD,review_or_unavailable,brand_mismatch:tapetech!=columbia,False,https://www.alstapingtools.com/251023g-flat-box-left-side-plate/,2026-12-24T01:30:30+00:00
+486001F,"3"" Easy Roll Head Casting",486001F,TapeWorm Parts,251.64,USD,review_or_unavailable,competitor_brand_unknown,False,https://www.alstapingtools.com/3-easy-roll-head-casting/,2026-12-24T01:30:46+00:00
+310071,"310071 - 12"" Spacer Rod",310071,NorthStar Parts,25.94,USD,review_or_unavailable,competitor_brand_unknown,True,https://www.alstapingtools.com/310071-12-spacer-rod/,2026-12-24T01:31:01+00:00
+804234,"34"" Connector Assembly - 804234",804234,NorthStar Parts,86.72,USD,review_or_unavailable,competitor_brand_unknown,True,https://www.alstapingtools.com/34-connector-assembly-804234/,2026-12-24T01:31:17+00:00
+059005,4-40 Hex Nut - 059005,059005,NorthStar Parts,1.4,USD,review_or_unavailable,competitor_brand_unknown,True,https://www.alstapingtools.com/4-40-hex-nut-059005/,2026-12-24T01:31:33+00:00
+059061F,Valve Spring - 059061,059061F,TapeTech Parts,5.61,USD,review_current_title_code_conflict,,False,https://www.alstapingtools.com/059061-valve-spring/,2026-12-24T01:32:01+00:00
+196003,TapeTech Xtender Handle Hinge Assembly - 196003,196003,NorthStar Parts,185,USD,review_or_unavailable,competitor_brand_unknown,True,https://www.alstapingtools.com/196003-tapetech-xtender-handle-hinge-assembly/,2026-12-24T01:33:51+00:00
+200052F,Shoulder Screw - 200052,200052F,TapeTech Parts,5.25,USD,review_current_title_code_conflict,,False,https://www.alstapingtools.com/200052-shoulder-screw/,2026-12-24T01:34:38+00:00
+212086,TapeTech Replacement Hook - 212086,212086,Porter Cable Parts,38.52,USD,review_or_unavailable,competitor_brand_unknown,True,https://www.alstapingtools.com/212086-tapetech-replacement-hook/,2026-12-24T01:35:41+00:00
+310024F,"12"" Wiper For Power Assist TTEC/ECH Boxes - 310024",310024F,TapeTech Parts,62.07,USD,review_current_title_code_conflict,,False,https://www.alstapingtools.com/310024-12-wiper-for-power-assist-ttec-ech-boxes/,2026-12-24T01:36:44+00:00
+500028,"TapeTech Replacement Wiper for 7"" Angle Box - 500028",500028,NorthStar Parts,50.73,USD,review_or_unavailable,competitor_brand_unknown,True,https://www.alstapingtools.com/500028-tapetech-replacement-wiper-for-7-angle-box/,2026-12-24T01:38:12+00:00
+502005F,Pivot - 502005,502005F,TapeTech Parts,58.32,USD,review_current_title_code_conflict,,False,https://www.alstapingtools.com/502005-pivot/,2026-12-24T01:38:28+00:00
+PT-3CF,"Platinum Drywall Tools 2.5"" Angle Head Corner Finisher with Wheels",PT-CF2.5,Platinum Drywall Tools,145,USD,review_or_unavailable,,False,https://www.alstapingtools.com/platinum-drywall-tools-2-5-angle-head-corner-finisher-with-wheels/,2026-12-24T01:41:37+00:00
+PT-MNBH,,,,,,review_or_unavailable,,False,https://www.alstapingtools.com/platinum-drywall-tools-mini-flat-box-handle/,2026-12-24T01:44:46+00:00

@@ -428,7 +428,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
     ? { ...query, brands: [selectedBrand || brandSlug], brandTerm: brandSlug, perPage: 25, sort: 'popular' }
     : (effectivePartsFilter === null ? query : { ...query, isParts: effectivePartsFilter });
 
-  const { facets, loading: facetsLoading, error: facetsError } = useCatalogFacets(scopedFacets);
+  const { facets, loading: facetsLoading, refreshing: facetsRefreshing, error: facetsError } = useCatalogFacets(scopedFacets);
   const { items, pagination, loading: itemsLoading, error: productsError } = useCatalogProducts(productQuery, { enabled: productsEnabled });
 
   useEffect(() => {
@@ -740,9 +740,9 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
       ? buildBrandDirectorySchema(brandFacets)
       : null;
   const pageSeoSchema = brandSeoSchema || categorySeoSchema;
-  // Wait for successful facet resolution before declaring a public brand route
-  // invalid. Empty initial state is normal while the catalog API is loading.
-  const brandSeoNotFound = !facetsLoading && !facetsError
+  // Wait for the fresh facet response before declaring a public brand route
+  // invalid. Stale cached facets can omit a valid brand during revalidation.
+  const brandSeoNotFound = !facetsLoading && !facetsRefreshing && !facetsError
     && ((isBrandSelectorRoute && brandFacets.length === 0)
       || (isPartsBrandRoute && (!selectedBrandFacet || (!itemsLoading && !productsError && total < 1)))
       || (isBrandCategorySelectorRoute && (!selectedBrandFacet || brandCategoryCards.length === 0)));
