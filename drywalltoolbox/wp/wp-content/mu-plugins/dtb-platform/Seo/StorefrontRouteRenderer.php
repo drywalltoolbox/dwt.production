@@ -1110,7 +1110,7 @@ final class DTB_StorefrontRouteRenderer {
 			}
 		}
 		if ( '' !== $first_image ) {
-			$content .= '<figure><img src="' . $first_image . '" alt="' . esc_attr( $brand_name . ' ' . $tool_name . ' parts schematic diagram' ) . '" width="' . $image_width . '" height="' . $image_height . '" loading="eager" decoding="async" />';
+			$content .= '<figure><img src="' . $first_image . '" alt="' . esc_attr( $brand_name . ' ' . $tool_name . ' parts schematic diagram' ) . '" width="' . $image_width . '" height="' . $image_height . '" loading="eager" fetchpriority="high" decoding="async" />';
 			if ( ! empty( $pages[0]['label'] ) ) {
 				$content .= '<figcaption>' . esc_html( (string) $pages[0]['label'] ) . '</figcaption>';
 			}
@@ -1443,7 +1443,7 @@ final class DTB_StorefrontRouteRenderer {
 			$content .= '<p>Need service for your equipment? <a href="' . esc_url( home_url( '/repairs' ) ) . '">Explore tool repair services</a></p>';
 		}
 		if ( $is_product_brand && ! $parts ) {
-			$parts_brand_path = self::parts_brand_landing_path( $term );
+			$parts_brand_path = self::parts_brand_landing_path( (string) $term->name );
 			$parts_href = '' !== $parts_brand_path ? $parts_brand_path : '/parts';
 			$parts_label = '' !== $parts_brand_path
 				? 'Browse ' . $term->name . ' replacement parts and schematics'
@@ -1493,12 +1493,12 @@ final class DTB_StorefrontRouteRenderer {
 	}
 
 	/** Resolve this catalog brand to its authoritative public parts landing route. */
-	private static function parts_brand_landing_path( WP_Term $brand ): string {
+	private static function parts_brand_landing_path( string $brand_name ): string {
 		if ( ! class_exists( 'DTB_SitemapUrlRepository' ) || ! class_exists( 'DTB_BrandNormalizer' ) ) {
 			return '';
 		}
 
-		$brand_key = sanitize_key( (string) ( DTB_BrandNormalizer::normalize( (string) $brand->name )['key'] ?? '' ) );
+		$brand_key = sanitize_key( (string) ( DTB_BrandNormalizer::normalize( $brand_name )['key'] ?? '' ) );
 		if ( '' === $brand_key ) {
 			return '';
 		}
@@ -1817,6 +1817,10 @@ final class DTB_StorefrontRouteRenderer {
 			$name = html_entity_decode( $brand['name'], ENT_QUOTES | ENT_HTML5, get_option( 'blog_charset' ) );
 			if ( '' !== $slug && '' !== trim( $name ) ) {
 				$links[ '/products/brands/' . rawurlencode( $slug ) ] = 'Shop ' . $name . ' products';
+				$parts_path = self::parts_brand_landing_path( $name );
+				if ( '' !== $parts_path ) {
+					$links[ $parts_path ] = 'Browse ' . $name . ' replacement parts and schematics';
+				}
 			}
 		}
 
