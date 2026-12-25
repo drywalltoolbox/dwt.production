@@ -1494,7 +1494,7 @@ final class DTB_StorefrontRouteRenderer {
 
 	/** Resolve this catalog brand to its authoritative public parts landing route. */
 	private static function parts_brand_landing_path( string $brand_name, string $brand_slug = '' ): string {
-		if ( ! class_exists( 'DTB_SitemapUrlRepository' ) || ! class_exists( 'DTB_BrandNormalizer' ) ) {
+		if ( ! class_exists( 'DTB_BrandNormalizer' ) ) {
 			return '';
 		}
 
@@ -1504,19 +1504,21 @@ final class DTB_StorefrontRouteRenderer {
 			return '';
 		}
 
-		foreach ( DTB_SitemapUrlRepository::parts_brand_urls( 1 ) as $parts_brand ) {
-			$label = is_string( $parts_brand['label'] ?? null ) ? $parts_brand['label'] : '';
-			$path = wp_parse_url( (string) ( $parts_brand['loc'] ?? '' ), PHP_URL_PATH );
-			if ( ! is_string( $path ) || ! preg_match( '~^/parts/(?:([a-z0-9-]+-parts)|brands/([a-z0-9-]+))$~D', $path, $matches ) ) {
-				continue;
-			}
-			$route_brand_slug = '' !== ( $matches[1] ?? '' )
-				? (string) preg_replace( '/-parts$/', '', $matches[1] )
-				: (string) ( $matches[2] ?? '' );
-			$label_matches = '' !== $label && $brand_key === sanitize_key( (string) ( DTB_BrandNormalizer::normalize( $label )['key'] ?? '' ) );
-			$slug_matches = '' !== $brand_slug && $brand_slug === $route_brand_slug;
-			if ( $label_matches || $slug_matches ) {
-				return $path;
+		if ( class_exists( 'DTB_SitemapUrlRepository' ) ) {
+			foreach ( DTB_SitemapUrlRepository::parts_brand_urls( 1 ) as $parts_brand ) {
+				$label = is_string( $parts_brand['label'] ?? null ) ? $parts_brand['label'] : '';
+				$path = wp_parse_url( (string) ( $parts_brand['loc'] ?? '' ), PHP_URL_PATH );
+				if ( ! is_string( $path ) || ! preg_match( '~^/parts/(?:([a-z0-9-]+-parts)|brands/([a-z0-9-]+))$~D', $path, $matches ) ) {
+					continue;
+				}
+				$route_brand_slug = '' !== ( $matches[1] ?? '' )
+					? (string) preg_replace( '/-parts$/', '', $matches[1] )
+					: (string) ( $matches[2] ?? '' );
+				$label_matches = '' !== $label && $brand_key === sanitize_key( (string) ( DTB_BrandNormalizer::normalize( $label )['key'] ?? '' ) );
+				$slug_matches = '' !== $brand_slug && $brand_slug === $route_brand_slug;
+				if ( $label_matches || $slug_matches ) {
+					return $path;
+				}
 			}
 		}
 
@@ -1524,14 +1526,18 @@ final class DTB_StorefrontRouteRenderer {
 		// transient sitemap inventory is incomplete during its refresh window.
 		$schematic_brand_ids = [
 			'tapetech'               => 'tape-tech',
+			'tapetech-tools'         => 'tape-tech',
 			'columbia-taping-tools'  => 'columbia',
+			'columbia-tools'         => 'columbia',
 			'asgard'                 => 'asgard',
 			'surpro'                 => 'sur-pro',
+			'sur-pro'                => 'sur-pro',
 			'platinum'               => 'platinum',
+			'platinum-drywall-tools' => 'platinum',
 			'dura-stilts'            => 'dura-stilts',
 			'level5'                 => 'level5',
 		];
-		$schematic_brand_id = $schematic_brand_ids[ $brand_key ] ?? '';
+		$schematic_brand_id = $schematic_brand_ids[ $brand_key ] ?? $schematic_brand_ids[ $brand_slug ] ?? '';
 		if ( '' !== $schematic_brand_id ) {
 			$parts_slug = self::parts_brand_slug( $schematic_brand_id );
 			if ( '' !== $parts_slug ) {
