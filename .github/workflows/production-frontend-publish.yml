@@ -74,7 +74,7 @@ jobs:
         run: |
           set -euo pipefail
           root=dist
-          for file in index.html .htaccess asset-manifest.json storefront-public-routes.json robots.txt site.webmanifest; do
+          for file in index.html private-index.html .htaccess asset-manifest.json storefront-public-routes.json robots.txt site.webmanifest; do
             test -s "$root/$file" || { echo "::error::Missing or empty $file"; exit 2; }
           done
           test ! -e "$root/storefront.html" || { echo "::error::Duplicate storefront shell emitted"; exit 2; }
@@ -127,7 +127,8 @@ jobs:
           expected_public_routes.add("schematics")
           assert len(public_route_rules) == 1 and set(public_route_rules[0].split("|")) == expected_public_routes, "Server-rendered public route rule differs from the public route manifest"
           assert "RewriteRule ^parts/schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?$ wp/index.php?dtb_storefront=1 [QSA,L]" in rules, "Parts-scoped schematic detail route is missing"
-          assert "RewriteRule ^(preview/technical-specifications|cart|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ index.html [QSA,L]" in rules, "Explicit frontend shell routes missing or include server-rendered legal routes"
+          assert "RewriteRule ^(preview/technical-specifications|cart|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ private-index.html [QSA,L]" in rules, "Explicit private frontend shell routes missing or include server-rendered legal routes"
+          assert "RewriteRule ^(repairs/(track|status/[^/]+)|returns/status/[^/]+|checkout/(complete|payment-failed|payment-cancelled)|order/[0-9]+|order-tracking/[^/]+|support/status/[^/]+|dashboard/repairs/[^/]+|error/[^/]+)/?$ private-index.html [QSA,L]" in rules, "Case-specific and error shell routes must use the noindex shell"
           assert "RewriteRule ^ index.html [QSA,L]" not in rules, "Retired storefront catch-all found"
           assert "RewriteRule ^products/([a-zA-Z0-9_-]+)/variations/([0-9]+)/?$ wp/index.php [QSA,L]" in rules, "Redirect-only product variation alias missing"
           assert "RewriteRule ^products/$ /products [R=301,L,NE]" in rules, "Products index trailing-slash redirect missing"

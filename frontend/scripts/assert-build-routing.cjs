@@ -29,6 +29,7 @@ const sourcePath = appEnv === 'staging'
 const manifestPath = path.join(outputRoot, 'asset-manifest.json');
 const storefrontRoutesPath = path.join(outputRoot, 'storefront-public-routes.json');
 const indexPath = path.join(outputRoot, 'index.html');
+const privateIndexPath = path.join(outputRoot, 'private-index.html');
 const notFoundPath = path.join(outputRoot, '404.html');
 const robotsPath = path.join(outputRoot, 'robots.txt');
 const llmsPath = path.join(outputRoot, 'llms.txt');
@@ -114,6 +115,15 @@ for (const obsoleteDirective of [
 const emittedIndex = fs.readFileSync(indexPath, 'utf8');
 if (!/<meta\s+name="robots"[^>]*content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/i.test(emittedIndex)) {
   throw new Error('The application shell must default to indexable; private and non-public routes opt out explicitly.');
+}
+if (appEnv === 'production') {
+  if (!fs.existsSync(privateIndexPath) || !/<meta\s+name="robots"[^>]*content="noindex, follow"/i.test(fs.readFileSync(privateIndexPath, 'utf8'))) {
+    throw new Error('Production must emit a dedicated noindex shell for private and case-specific routes.');
+  }
+  if (!emitted.includes('RewriteRule ^(preview/technical-specifications|cart|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ private-index.html [QSA,L]')
+    || !emitted.includes('RewriteRule ^(repairs/(track|status/[^/]+)|returns/status/[^/]+|checkout/(complete|payment-failed|payment-cancelled)|order/[0-9]+|order-tracking/[^/]+|support/status/[^/]+|dashboard/repairs/[^/]+|error/[^/]+)/?$ private-index.html [QSA,L]')) {
+    throw new Error('Private and case-specific routes must use the dedicated noindex shell before React hydrates.');
+  }
 }
 
 const sitemapDirectives = robotsDirectives.filter((line) => /^Sitemap:/i.test(line));
@@ -319,7 +329,7 @@ if (appEnv === 'production' && /^\s*RewriteRule\s+\^cart/m.test(emitted)) {
 }
 if (!/SetEnvIfNoCase\s+Request_URI\s+"\^\/\(\?:cart\|checkout/.test(emitted)
   || !/^\s*Header\s+always\s+set\s+X-Robots-Tag\s+"noindex, follow"\s+env=DTB_PRIVATE_ROUTE\s*$/m.test(emitted)) {
-  throw new Error('The emitted .htaccess must apply noindex only to explicitly private and case-specific routes before React hydrates.');
+  throw new Error('The emitted .htaccess must apply noindex only to explicitly private and case-specific routes.');
 }
 
 const appSource = fs.readFileSync(appSourcePath, 'utf8');
