@@ -1063,8 +1063,9 @@ final class DTB_StorefrontRouteRenderer {
 				$parts_by_ref[ $part_key ] = $part;
 			}
 			$product_projection = is_array( $part['product'] ?? null ) ? $part['product'] : [];
-			$product_id         = ! empty( $part['available'] ) ? absint( $product_projection['id'] ?? 0 ) : 0;
-			if ( $product_id > 0 && '' !== (string) ( $part['product_url'] ?? '' ) ) {
+			$product_id         = absint( $product_projection['id'] ?? 0 );
+			$product_url        = trim( (string) ( $part['product_url'] ?? '' ) );
+			if ( $product_id > 0 && '' !== $product_url ) {
 				$display_product_ids[] = $product_id;
 			}
 		}
@@ -1131,7 +1132,7 @@ final class DTB_StorefrontRouteRenderer {
 				$part_key = sanitize_key( $reference );
 				$part     = $parts_by_ref[ $part_key ] ?? [];
 				$product_projection = is_array( $part['product'] ?? null ) ? $part['product'] : [];
-				$product_id         = ! empty( $part['available'] ) ? absint( $product_projection['id'] ?? 0 ) : 0;
+				$product_id         = absint( $product_projection['id'] ?? 0 );
 				$product_name       = trim( (string) ( $product_projection['name'] ?? '' ) );
 				$product_sku        = trim( (string) ( $product_projection['sku'] ?? '' ) );
 				$product_url        = $product_id > 0 ? esc_url_raw( (string) ( $part['product_url'] ?? '' ) ) : '';
