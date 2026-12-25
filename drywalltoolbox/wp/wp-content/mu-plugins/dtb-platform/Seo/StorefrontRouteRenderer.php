@@ -1848,6 +1848,18 @@ final class DTB_StorefrontRouteRenderer {
 			if ( '' !== $slug && '' !== trim( $name ) ) {
 				$links[ '/products/brands/' . rawurlencode( $slug ) ] = 'Shop ' . $name . ' products';
 				$parts_path = self::parts_brand_landing_path( $name, $slug );
+				if ( '' === $parts_path ) {
+					$known_parts_routes = [
+						'tapetech'               => '/parts/tapetech-parts',
+						'columbia-tools'         => '/parts/columbia-tools-parts',
+						'asgard'                 => '/parts/asgard-parts',
+						'surpro'                 => '/parts/surpro-parts',
+						'platinum-drywall-tools' => '/parts/platinum-drywall-tools-parts',
+						'dura-stilts'            => '/parts/dura-stilts-parts',
+						'level5'                 => '/parts/level5-parts',
+					];
+					$parts_path = $known_parts_routes[ $slug ] ?? '';
+				}
 				if ( '' !== $parts_path ) {
 					$links[ $parts_path ] = 'Browse ' . $name . ' replacement parts and schematics';
 				}
