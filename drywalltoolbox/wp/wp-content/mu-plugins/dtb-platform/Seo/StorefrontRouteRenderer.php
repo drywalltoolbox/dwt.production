@@ -1133,12 +1133,12 @@ final class DTB_StorefrontRouteRenderer {
 				$part     = $parts_by_ref[ $part_key ] ?? [];
 				$product_projection = is_array( $part['product'] ?? null ) ? $part['product'] : [];
 				$product_id         = absint( $product_projection['id'] ?? 0 );
-				$product_name       = trim( (string) ( $product_projection['name'] ?? '' ) );
-				$product_sku        = trim( (string) ( $product_projection['sku'] ?? '' ) );
-				$product_url        = $product_id > 0 ? esc_url_raw( (string) ( $part['product_url'] ?? '' ) ) : '';
+				$product_name       = trim( (string) ( $product_projection['name'] ?? $part['title'] ?? $part['name'] ?? '' ) );
+				$product_sku        = trim( (string) ( $product_projection['sku'] ?? $part['sku'] ?? $part['mpn'] ?? '' ) );
+				$product_url        = esc_url_raw( (string) ( $part['product_url'] ?? '' ) );
 				$product            = $display_products[ $product_id ] ?? null;
 
-				$linked = $product_id > 0 && '' !== $product_name && '' !== $product_url;
+				$linked = '' !== $product_name && '' !== $product_url;
 				$part_label = $linked ? $product_name : '';
 				if ( '' === $part_label ) {
 					$part_label = is_string( $part['name'] ?? null ) && '' !== trim( $part['name'] ) ? trim( $part['name'] ) : 'Catalog match not verified';
@@ -1156,7 +1156,10 @@ final class DTB_StorefrontRouteRenderer {
 				$rows_html .= '<td>' . ( '' !== $price_html ? wp_kses_post( $price_html ) : '—' ) . '</td>';
 				$stock_status = $linked ? sanitize_key( (string) ( $product_projection['stock_status'] ?? '' ) ) : '';
 				$availability = [ 'instock' => 'In stock', 'outofstock' => 'Out of stock', 'onbackorder' => 'Available on backorder' ];
-				$rows_html .= '<td>' . ( $linked && isset( $availability[ $stock_status ] ) ? esc_html( $availability[ $stock_status ] ) : 'No verified catalog link' ) . '</td></tr>';
+				$availability_label = isset( $availability[ $stock_status ] )
+					? $availability[ $stock_status ]
+					: ( $linked ? 'Check product page for availability' : 'No verified catalog link' );
+				$rows_html .= '<td>' . esc_html( $availability_label ) . '</td></tr>';
 				if ( ! $linked ) {
 					++$unlinked_rows;
 				}
