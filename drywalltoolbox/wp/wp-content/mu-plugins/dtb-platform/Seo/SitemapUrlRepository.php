@@ -15,7 +15,9 @@ if ( class_exists( 'DTB_SitemapUrlRepository' ) ) {
 }
 
 final class DTB_SitemapUrlRepository {
-	public const PAGE_SIZE = 1000;
+	public const PAGE_SIZE                   = 1000;
+	private const PARTS_BRAND_SCAN_PAGE_SIZE = 100;
+	private const PARTS_BRAND_SCAN_MAX_PAGES = 100;
 
 	/** @return array<string,string> */
 	public static function static_routes(): array {
@@ -490,42 +492,91 @@ final class DTB_SitemapUrlRepository {
 		return array_slice( $urls, $offset, self::PAGE_SIZE );
 	}
 
-	/** Return schematic-backed replacement-parts brand hubs. */
+/** Return replacement-parts brand hubs backed by public catalog products. */
 	private static function public_parts_brand_urls(): array {
-		if (
-			! class_exists( 'DTB_StorefrontRouteRenderer' )
-			|| ! DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled()
-			|| ! function_exists( 'rest_do_request' )
-		) {
+		if ( ! class_exists( 'DTB_StorefrontRouteRenderer' ) ) {
 			return [];
 		}
 		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
-		$cache_key  = 'dtb_parts_brand_links_' . md5( $generation . '|schematic-hubs-v1' );
+		$cache_key  = 'dtb_parts_brand_links_' . md5( $generation . '|catalog-schematic-hubs-v2' );
 		$cached     = get_transient( $cache_key );
 		if ( is_array( $cached ) ) {
 			return $cached;
 		}
 
-		$response = rest_do_request( new WP_REST_Request( 'GET', '/dtb/v1/schematics' ) );
-		if ( is_wp_error( $response ) || ! $response instanceof WP_REST_Response || 200 !== $response->get_status() ) {
-			return [];
-		}
-		$data = $response->get_data();
-		$items = is_array( $data ) ? (array) ( $data['items'] ?? [] ) : [];
-		$brands = [];
-		foreach ( $items as $item ) {
-			if ( ! is_array( $item ) ) {
-				continue;
+		$brands_by_path = [];
+		if ( DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled() && function_exists( 'rest_do_request' ) ) {
+			$response = rest_do_request( new WP_REST_Request( 'GET', '/dtb/v1/schematics' ) );
+			if ( ! is_wp_error( $response ) && $response instanceof WP_REST_Response && 200 === $response->get_status() ) {
+				$data  = $response->get_data();
+				$items = is_array( $data ) ? (array) ( $data['items'] ?? [] ) : [];
+				foreach ( $items as $item ) {
+					if ( ! is_array( $item ) ) {
+						continue;
+					}
+					$brand_id   = sanitize_key( (string) ( $item['brand']['id'] ?? '' ) );
+					$brand_slug = DTB_StorefrontRouteRenderer::parts_brand_slug( $brand_id );
+					$label      = sanitize_text_field( (string) ( $item['brand']['name'] ?? '' ) );
+					if ( '' === $brand_slug || '' === $label ) {
+						continue;
+					}
+					$path = '/parts/' . rawurlencode( $brand_slug );
+					$brands_by_path[ $path ] = [ 'loc' => home_url( $path ), 'label' => $label ];
+				}
 			}
-			$brand_id = sanitize_key( (string) ( $item['brand']['id'] ?? '' ) );
-			$brand_slug = DTB_StorefrontRouteRenderer::parts_brand_slug( $brand_id );
-			$label = sanitize_text_field( (string) ( $item['brand']['name'] ?? '' ) );
-			if ( '' === $brand_slug || '' === $label || isset( $brands[ $brand_slug ] ) ) {
-				continue;
-			}
-			$brands[ $brand_slug ] = [ 'loc' => home_url( '/parts/' . rawurlencode( $brand_slug ) ), 'label' => $label ];
 		}
-		$urls = array_values( $brands );
+
+		$brand_taxonomy = self::brand_taxonomy();
+		if ( '' !== $brand_taxonomy && class_exists( 'DTB_CatalogProductRepository' ) && class_exists( 'DTB_BrandNormalizer' ) ) {
+			$page        = 1;
+			$total_pages = 1;
+			$complete    = true;
+			do {
+				$result = DTB_CatalogProductRepository::find_ids( [
+					'is_parts'      => 1,
+					'page'          => $page,
+					'per_page'      => self::PARTS_BRAND_SCAN_PAGE_SIZE,
+					'include_total' => true,
+				] );
+				$product_ids = array_values( array_filter( array_map( 'absint', (array) ( $result['ids'] ?? [] ) ) ) );
+				if ( empty( $product_ids ) ) {
+					break;
+				}
+
+				$terms = wp_get_object_terms( $product_ids, $brand_taxonomy, [ 'fields' => 'all_with_object_id' ] );
+				if ( is_wp_error( $terms ) ) {
+					$complete = false;
+					break;
+				}
+				foreach ( $terms as $term ) {
+					if ( ! $term instanceof WP_Term || '' === $term->slug || '' === trim( $term->name ) ) {
+						continue;
+					}
+					$normalized_brand = DTB_BrandNormalizer::normalize( $term->name );
+					$parts_slug       = DTB_StorefrontRouteRenderer::parts_brand_slug( sanitize_key( (string) ( $normalized_brand['key'] ?? '' ) ) );
+					$path             = '' !== $parts_slug
+						? '/parts/' . rawurlencode( $parts_slug )
+						: '/parts/brands/' . rawurlencode( sanitize_title( $term->slug ) );
+					$brands_by_path[ $path ] = [
+						'loc'   => home_url( $path ),
+						'label' => sanitize_text_field( $term->name ),
+					];
+				}
+
+				$reported_pages = max( 1, absint( $result['totalPages'] ?? 1 ) );
+				if ( $reported_pages > self::PARTS_BRAND_SCAN_MAX_PAGES ) {
+					$complete = false;
+				}
+				$total_pages = min( self::PARTS_BRAND_SCAN_MAX_PAGES, $reported_pages );
+				++$page;
+			} while ( $page <= $total_pages );
+			if ( ! $complete ) {
+				return array_values( $brands_by_path );
+			}
+		}
+
+		ksort( $brands_by_path, SORT_STRING );
+		$urls = array_values( $brands_by_path );
 		set_transient( $cache_key, $urls, HOUR_IN_SECONDS );
 		return $urls;
 	}
