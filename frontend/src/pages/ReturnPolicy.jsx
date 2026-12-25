@@ -121,7 +121,7 @@ export default function ReturnPolicy() {
     <div className="store-policy-page">
       <SEOHead
         title="Return Policy"
-        description="Drywall Toolbox return policy: 45-day standard returns, item-level eligibility, approval before shipping, inspection, refund handling, damaged-order support, and warranty routing."
+        description="Review the 45-day return window, item eligibility, approval before shipping, inspection and refund steps, and how to report damaged or incorrect orders."
         canonical="/return-policy"
       />
 
