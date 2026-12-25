@@ -1056,6 +1056,17 @@ final class DTB_StorefrontRouteRenderer {
 		}
 		$parts = array_values( array_filter( (array) ( $detail['parts'] ?? [] ), 'is_array' ) );
 		$parts_by_ref = [];
+		$visible_part_refs = [];
+		foreach ( $pages as $page ) {
+			foreach ( (array) ( $page['part_refs'] ?? [] ) as $reference ) {
+				if ( is_string( $reference ) ) {
+					$part_key = sanitize_key( $reference );
+					if ( '' !== $part_key ) {
+						$visible_part_refs[ $part_key ] = true;
+					}
+				}
+			}
+		}
 		$display_product_ids = [];
 		foreach ( $parts as $part ) {
 			$part_key = sanitize_key( (string) ( $part['part_ref'] ?? '' ) );
@@ -1065,7 +1076,7 @@ final class DTB_StorefrontRouteRenderer {
 			$product_projection = is_array( $part['product'] ?? null ) ? $part['product'] : [];
 			$product_id         = absint( $product_projection['id'] ?? 0 );
 			$product_url        = trim( (string) ( $part['product_url'] ?? '' ) );
-			if ( $product_id > 0 && '' !== $product_url ) {
+			if ( isset( $visible_part_refs[ $part_key ] ) && $product_id > 0 && '' !== $product_url ) {
 				$display_product_ids[] = $product_id;
 			}
 		}
@@ -1147,8 +1158,9 @@ final class DTB_StorefrontRouteRenderer {
 				$rows_html .= $linked ? '<a href="' . esc_url( $product_url ) . '">' . esc_html( $part_label ) . '</a>' : esc_html( $part_label );
 				$rows_html .= '</td><td>' . ( $linked && '' !== $product_sku ? esc_html( $product_sku ) : '—' ) . '</td>';
 				$price_html = '';
-				if ( $linked && ! ( $product instanceof WC_Product ) && function_exists( 'wc_get_product' ) ) {
-					$product = wc_get_product( $product_id );
+				if ( $linked && $product_id > 0 && ! array_key_exists( $product_id, $display_products ) && function_exists( 'wc_get_product' ) ) {
+					$display_products[ $product_id ] = wc_get_product( $product_id );
+					$product = $display_products[ $product_id ];
 				}
 				if ( $linked && $product instanceof WC_Product && '' !== (string) $product->get_price() && function_exists( 'wc_get_price_to_display' ) && function_exists( 'wc_price' ) ) {
 					$price_html = wc_price( wc_get_price_to_display( $product ) );
