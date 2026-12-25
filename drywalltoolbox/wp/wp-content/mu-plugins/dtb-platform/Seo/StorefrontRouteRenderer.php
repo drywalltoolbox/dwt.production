@@ -1478,16 +1478,7 @@ final class DTB_StorefrontRouteRenderer {
 			}
 			$content .= '</ul></section>';
 			if ( $max_pages > 1 ) {
-				$content .= '<nav aria-label="Product list pages"><ul>';
-				if ( $page > 1 ) {
-					$previous_url = self::catalog_page_url( $path, $page - 1 );
-					$content .= '<li><a rel="prev" href="' . esc_url( $previous_url ) . '">Previous product page</a></li>';
-				}
-				if ( $page < $max_pages ) {
-					$next_url = self::catalog_page_url( $path, $page + 1 );
-					$content .= '<li><a rel="next" href="' . esc_url( $next_url ) . '">Next product page</a></li>';
-				}
-				$content .= '</ul></nav>';
+				$content .= self::render_product_pagination( $path, $page, $max_pages );
 			}
 		}
 		$content .= '</main>';
@@ -2056,14 +2047,7 @@ final class DTB_StorefrontRouteRenderer {
 			}
 			$html .= '</ul></section>';
 			if ( $catalog_page['max_pages'] > 1 ) {
-				$html .= '<nav aria-label="Product list pages"><ul>';
-				if ( $catalog_page['page'] > 1 ) {
-					$html .= '<li><a rel="prev" href="' . esc_url( self::catalog_page_url( '/products', $catalog_page['page'] - 1 ) ) . '">Previous product page</a></li>';
-				}
-				if ( $catalog_page['page'] < min( 100, $catalog_page['max_pages'] ) ) {
-					$html .= '<li><a rel="next" href="' . esc_url( self::catalog_page_url( '/products', $catalog_page['page'] + 1 ) ) . '">Next product page</a></li>';
-				}
-				$html .= '</ul></nav>';
+				$html .= self::render_product_pagination( '/products', $catalog_page['page'], $catalog_page['max_pages'] );
 			}
 		}
 		if ( '/products' === $path && class_exists( 'DTB_SitemapUrlRepository' ) && ( null === $catalog_page || 1 === $catalog_page['page'] ) ) {
@@ -2381,6 +2365,30 @@ final class DTB_StorefrontRouteRenderer {
 			$query['page'] = $page;
 		}
 		return $query ? add_query_arg( $query, home_url( $path ) ) : home_url( $path );
+	}
+
+	/** Render bounded direct pagination links so catalog pages are reachable without a long chain. */
+	private static function render_product_pagination( string $path, int $page, int $max_pages ): string {
+		$last_page = min( 100, max( 1, $max_pages ) );
+		if ( $last_page < 2 ) {
+			return '';
+		}
+
+		$html = '<nav aria-label="Product list pages"><ul>';
+		if ( $page > 1 ) {
+			$html .= '<li><a rel="prev" href="' . esc_url( self::catalog_page_url( $path, $page - 1 ) ) . '">Previous product page</a></li>';
+		}
+		for ( $number = 1; $number <= $last_page; $number++ ) {
+			if ( $number === $page ) {
+				$html .= '<li><span aria-current="page">Page ' . esc_html( (string) $number ) . '</span></li>';
+				continue;
+			}
+			$html .= '<li><a href="' . esc_url( self::catalog_page_url( $path, $number ) ) . '" aria-label="Page ' . esc_attr( (string) $number ) . '">' . esc_html( (string) $number ) . '</a></li>';
+		}
+		if ( $page < $last_page ) {
+			$html .= '<li><a rel="next" href="' . esc_url( self::catalog_page_url( $path, $page + 1 ) ) . '">Next product page</a></li>';
+		}
+		return $html . '</ul></nav>';
 	}
 
 	private static function has_noncanonical_catalog_query( string $path ): bool {
