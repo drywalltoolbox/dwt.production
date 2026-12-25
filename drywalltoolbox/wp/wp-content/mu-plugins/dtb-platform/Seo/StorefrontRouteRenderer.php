@@ -107,7 +107,9 @@ final class DTB_StorefrontRouteRenderer {
 		$canonical = $selected_variation instanceof WC_Product_Variation
 			? DTB_ProductRoutePolicy::variation_url( $slug, $selected_variation )
 			: DTB_ProductRoutePolicy::canonical_url( $slug, $custom_canonical );
-		$title     = $selected_variation instanceof WC_Product_Variation ? $name . ' | Drywall Toolbox' : ( '' !== $seo_title ? $seo_title : $name . ' | Drywall Toolbox' );
+		$title     = $selected_variation instanceof WC_Product_Variation
+			? self::compact_variation_title( $name . ' | Drywall Toolbox' )
+			: ( '' !== $seo_title ? $seo_title : $name . ' | Drywall Toolbox' );
 		$noindex   = '1' === (string) ( $meta['_dtb_seo_noindex'] ?? '' );
 		$image     = '';
 		if ( isset( $product['images'][0]['src'] ) && is_string( $product['images'][0]['src'] ) ) {
@@ -996,6 +998,7 @@ final class DTB_StorefrontRouteRenderer {
 		$title          = ( count( $public_pages ) > 1 || ( 'tape-tech' === $brand_id && '07tt' === $tool_slug ) )
 			? $page_heading . ' | Drywall Toolbox'
 			: self::schematic_seo_title( $brand_name, $tool_name, $selected_variant ) . ' | Drywall Toolbox';
+		$title          = self::compact_parts_title( $title );
 		$description_tool_name = count( $public_pages ) > 1 && is_array( $selected_variant ) ? trim( (string) $normalized_tool_name ) : $tool_name;
 		$description = self::truncate(
 			'View the ' . $brand_name . ' ' . $description_tool_name . ( '' !== $page_label ? ' ' . $page_label : '' ) . ' parts schematic, review numbered callouts, and open verified replacement parts in the Drywall Toolbox catalog.',
@@ -1042,10 +1045,38 @@ final class DTB_StorefrontRouteRenderer {
 		}
 		$parts = array_values( array_filter( (array) ( $detail['parts'] ?? [] ), 'is_array' ) );
 		$parts_by_ref = [];
+		$display_product_ids = [];
 		foreach ( $parts as $part ) {
 			$part_key = sanitize_key( (string) ( $part['part_ref'] ?? '' ) );
 			if ( '' !== $part_key ) {
 				$parts_by_ref[ $part_key ] = $part;
+			}
+			$product_projection = is_array( $part['product'] ?? null ) ? $part['product'] : [];
+			$product_id         = ! empty( $part['available'] ) ? absint( $product_projection['id'] ?? 0 ) : 0;
+			if ( $product_id > 0 && '' !== (string) ( $part['product_url'] ?? '' ) ) {
+				$display_product_ids[] = $product_id;
+			}
+		}
+		$display_products = [];
+		$display_product_ids = array_slice( array_values( array_unique( $display_product_ids ) ), 0, 500 );
+		if ( $display_product_ids && function_exists( 'wc_get_products' ) ) {
+			try {
+				$loaded_products = wc_get_products(
+					[
+						'include' => $display_product_ids,
+						'limit'   => count( $display_product_ids ),
+						'status'  => 'publish',
+						'return'  => 'objects',
+					]
+				);
+				foreach ( is_array( $loaded_products ) ? $loaded_products : [] as $loaded_product ) {
+					if ( $loaded_product instanceof WC_Product ) {
+						$display_products[ $loaded_product->get_id() ] = $loaded_product;
+					}
+				}
+			} catch ( Throwable $error ) {
+				// Product labels, links, and availability remain available from the
+				// public projection if optional display-price objects cannot be read.
 			}
 		}
 
@@ -1088,29 +1119,14 @@ final class DTB_StorefrontRouteRenderer {
 				}
 				$part_key = sanitize_key( $reference );
 				$part     = $parts_by_ref[ $part_key ] ?? [];
-				$dto_product = is_array( $part['product'] ?? null ) ? $part['product'] : [];
-				$product_id = ! empty( $part['available'] ) ? absint( $dto_product['id'] ?? 0 ) : 0;
-				$product = $product_id > 0 && function_exists( 'wc_get_product' ) ? wc_get_product( $product_id ) : null;
-				$product_name = $product instanceof WC_Product ? trim( (string) $product->get_name() ) : '';
-				$product_sku  = $product instanceof WC_Product ? trim( (string) $product->get_sku() ) : '';
-				$product_url = '';
+				$product_projection = is_array( $part['product'] ?? null ) ? $part['product'] : [];
+				$product_id         = ! empty( $part['available'] ) ? absint( $product_projection['id'] ?? 0 ) : 0;
+				$product_name       = trim( (string) ( $product_projection['name'] ?? '' ) );
+				$product_sku        = trim( (string) ( $product_projection['sku'] ?? '' ) );
+				$product_url        = $product_id > 0 ? esc_url_raw( (string) ( $part['product_url'] ?? '' ) ) : '';
+				$product            = $display_products[ $product_id ] ?? null;
 
-				if ( $product instanceof WC_Product && 'publish' === $product->get_status() ) {
-					if ( $product->is_type( 'variation' ) ) {
-						$parent = wc_get_product( $product->get_parent_id() );
-						$parent_slug = $parent instanceof WC_Product && 'publish' === $parent->get_status() ? trim( (string) $parent->get_slug() ) : '';
-						if ( '' !== $parent_slug && preg_match( '~^[a-z0-9-]+$~D', $parent_slug ) ) {
-							$product_url = add_query_arg( 'variant', absint( $product->get_id() ), home_url( '/products/' . rawurlencode( $parent_slug ) ) );
-						}
-					} else {
-						$product_slug = trim( (string) $product->get_slug() );
-						if ( '' !== $product_slug && preg_match( '~^[a-z0-9-]+$~D', $product_slug ) ) {
-							$product_url = home_url( '/products/' . rawurlencode( $product_slug ) );
-						}
-					}
-				}
-
-				$linked = $product instanceof WC_Product && '' !== $product_url;
+				$linked = $product_id > 0 && '' !== $product_name && '' !== $product_url;
 				$part_label = $linked ? $product_name : '';
 				if ( '' === $part_label ) {
 					$part_label = is_string( $part['name'] ?? null ) && '' !== trim( $part['name'] ) ? trim( $part['name'] ) : 'Catalog match not verified';
@@ -1119,11 +1135,14 @@ final class DTB_StorefrontRouteRenderer {
 				$rows_html .= $linked ? '<a href="' . esc_url( $product_url ) . '">' . esc_html( $part_label ) . '</a>' : esc_html( $part_label );
 				$rows_html .= '</td><td>' . ( $linked && '' !== $product_sku ? esc_html( $product_sku ) : '—' ) . '</td>';
 				$price_html = '';
-				if ( $linked && '' !== (string) $product->get_price() && function_exists( 'wc_get_price_to_display' ) && function_exists( 'wc_price' ) ) {
+				if ( $linked && ! ( $product instanceof WC_Product ) && function_exists( 'wc_get_product' ) ) {
+					$product = wc_get_product( $product_id );
+				}
+				if ( $linked && $product instanceof WC_Product && '' !== (string) $product->get_price() && function_exists( 'wc_get_price_to_display' ) && function_exists( 'wc_price' ) ) {
 					$price_html = wc_price( wc_get_price_to_display( $product ) );
 				}
 				$rows_html .= '<td>' . ( '' !== $price_html ? wp_kses_post( $price_html ) : '—' ) . '</td>';
-				$stock_status = $linked ? $product->get_stock_status() : '';
+				$stock_status = $linked ? sanitize_key( (string) ( $product_projection['stock_status'] ?? '' ) ) : '';
 				$availability = [ 'instock' => 'In stock', 'outofstock' => 'Out of stock', 'onbackorder' => 'Available on backorder' ];
 				$rows_html .= '<td>' . ( $linked && isset( $availability[ $stock_status ] ) ? esc_html( $availability[ $stock_status ] ) : 'No verified catalog link' ) . '</td></tr>';
 				if ( ! $linked ) {
@@ -2145,6 +2164,38 @@ final class DTB_StorefrontRouteRenderer {
 			}
 		}
 		return $meta;
+	}
+
+	/** Keep variation values while removing verbose attribute labels from result titles. */
+	private static function compact_variation_title( string $title ): string {
+		$compact = preg_replace(
+			'~(?:Height Range|Handle Length|Size / Model|Applicator Type|Adapter Type|Tool Type|Corner Type|Configuration|Model|Length|Size):\s*~iu',
+			'',
+			$title
+		);
+		if ( ! is_string( $compact ) ) {
+			return $title;
+		}
+		$compact = trim( preg_replace( '~\s{2,}~u', ' ', $compact ) ?? $compact );
+		$length  = function_exists( 'mb_strlen' ) ? mb_strlen( $compact ) : strlen( $compact );
+		if ( $length > 70 && str_ends_with( $compact, ' | Drywall Toolbox' ) ) {
+			$compact = trim( substr( $compact, 0, -strlen( ' | Drywall Toolbox' ) ) );
+		}
+		return $compact;
+	}
+
+	/** Shorten long schematic titles while preserving the tool and model wording. */
+	private static function compact_parts_title( string $title ): string {
+		$length = function_exists( 'mb_strlen' ) ? mb_strlen( $title ) : strlen( $title );
+		if ( $length > 70 && str_ends_with( $title, ' | Drywall Toolbox' ) ) {
+			$title = trim( substr( $title, 0, -strlen( ' | Drywall Toolbox' ) ) );
+		}
+		$length = function_exists( 'mb_strlen' ) ? mb_strlen( $title ) : strlen( $title );
+		if ( $length > 70 ) {
+			$shorter = str_replace( ' Parts Diagram', ' Parts', $title );
+			$title   = $shorter;
+		}
+		return $title;
 	}
 
 	private static function plain_text( $value ): string {

@@ -128,7 +128,7 @@
     },
     "/help": {
       "title": "Drywall Tool Help & Support",
-      "description": "Get help with drywall tool orders, shipping, returns, repairs, warranties, and product questions.",
+      "description": "Get help with drywall tool orders, shipping, returns, repairs, warranties, product selection, and account questions. Contact our support team for next steps.",
       "heading": "How can we help?",
       "intro": "Find answers about orders, shipping, returns, warranties, and repairs, or contact our support team for assistance.",
       "sections": [
@@ -143,8 +143,8 @@
       ]
     },
     "/resource-center": {
-      "title": "Drywall Resource Center – Schematics, Calculators & Guides | Drywall Toolbox",
-      "description": "Explore tool schematics, project calculators, manufacturer catalogues, practical articles, and expert insights.",
+      "title": "Drywall Resource Center | Tool Guides & Schematics | Drywall Toolbox",
+      "description": "Browse drywall tool schematics, project calculators, manufacturer catalogues, and practical guides to identify parts, plan projects, and improve your finishing work.",
       "heading": "Drywall Resource Center",
       "intro": "Explore tool schematics, project calculators, manufacturer catalogues, practical articles, and expert insights for your work.",
       "sections": [

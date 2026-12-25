@@ -58,6 +58,13 @@ function getVariationDisplayName(product, selectedVariation, effectiveVariationN
   return [parentName, effectiveVariationName].filter(Boolean).join(' — ');
 }
 
+function compactVariationSeoTitle(title) {
+  return String(title || '')
+    .replace(/(?:Height Range|Handle Length|Size \/ Model|Applicator Type|Adapter Type|Tool Type|Corner Type|Configuration|Model|Length|Size):\s*/giu, '')
+    .replace(/\s{2,}/gu, ' ')
+    .trim();
+}
+
 function resolveImageSource(image) {
   if (typeof image === 'string') return image.trim();
   if (!image || typeof image !== 'object') return '';
@@ -281,8 +288,10 @@ export default function ProductDetailPage() {
     selectedVariation.meta_data.forEach(({ key: k, value: v }) => { variationMetaMap[k] = v; });
   }
   const seoTitle   = selectedVariation
-    ? effectiveProductName
+    ? compactVariationSeoTitle(effectiveProductName)
     : (metaMap['_dtb_seo_title'] || product.name || '');
+  const variationTitleHasRoomForSiteName = selectedVariation
+    && `${seoTitle} | Drywall Toolbox`.length <= 70;
   const seoDesc    = (selectedVariation ? variationMetaMap['_dtb_seo_description'] : '')
     || metaMap['_dtb_seo_description'] || stripHtml(
     selectedVariation?.short_description || selectedVariation?.description_full || product.short_description || product.description || ''
@@ -314,7 +323,7 @@ export default function ProductDetailPage() {
         title={seoTitle}
         description={seoDesc}
         canonical={seoCanon}
-        noSuffix={!!metaMap['_dtb_seo_title'] && !selectedVariation}
+        noSuffix={selectedVariation ? !variationTitleHasRoomForSiteName : !!metaMap['_dtb_seo_title']}
         noindex={seoNoindex}
         og={{ type: 'product', image: heroImage, imageAlt: effectiveProductName }}
         schema={[breadcrumbSchema].filter(Boolean)}

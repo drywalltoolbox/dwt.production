@@ -300,6 +300,8 @@ ErrorDocument 511 /errors/511.html
   # Legacy schematic URLs are routed to WordPress for a permanent redirect.
   RewriteRule ^schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?/$ /parts/schematics/$1/$2$3 [R=301,L,NE]
   RewriteRule ^schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?$ wp/index.php?dtb_storefront=1 [QSA,L]
+  # Retired guide path: send readers to the existing tape-failure troubleshooting section.
+  RewriteRule ^resource-center/why-drywall-tape-bubbles-cracks-peels/?$ /resource-center/how-to-tape-drywall-joints/ [R=301,L,NE]
   RewriteRule ^resource-center(?:/[a-z0-9-]+)?/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^help/guides(?:/[a-z0-9-]+)?/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^(parts|schematics|help|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]
