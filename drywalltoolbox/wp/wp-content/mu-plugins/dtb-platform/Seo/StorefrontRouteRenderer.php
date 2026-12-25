@@ -1441,6 +1441,16 @@ final class DTB_StorefrontRouteRenderer {
 			$content .= '<nav aria-label="Breadcrumb"><ol><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/parts' ) ) . '">Replacement Parts</a></li><li aria-current="page">' . esc_html( $term->name . ' Replacement Parts' ) . '</li></ol></nav>';
 		} elseif ( $is_product_brand_category ) {
 			$content .= '<nav aria-label="Breadcrumb"><ol><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/products/brands' ) ) . '">Brands</a></li><li><a href="' . esc_url( home_url( '/products/brands/' . rawurlencode( $brand_term->slug ) ) ) . '">' . esc_html( $brand_term->name ) . '</a></li><li aria-current="page">' . esc_html( $term->name ) . '</li></ol></nav>';
+		} elseif ( $is_product_cat ) {
+			$content .= '<nav aria-label="Breadcrumb"><ol><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/products' ) ) . '">Products</a></li>';
+			$category_ancestors = array_reverse( get_ancestors( (int) $term->term_id, 'product_cat' ) );
+			foreach ( $category_ancestors as $ancestor_id ) {
+				$ancestor = get_term( (int) $ancestor_id, 'product_cat' );
+				if ( $ancestor instanceof WP_Term && ! is_wp_error( $ancestor ) ) {
+					$content .= '<li><a href="' . esc_url( home_url( '/category/' . rawurlencode( $ancestor->slug ) ) ) . '">' . esc_html( $ancestor->name ) . '</a></li>';
+				}
+			}
+			$content .= '<li aria-current="page">' . esc_html( $term->name ) . '</li></ol></nav>';
 		}
 		$content .= '<h1>' . esc_html( $heading ) . '</h1><p>' . esc_html( $description ) . '</p><p><a href="' . esc_url( home_url( $browse_url ) ) . '">' . esc_html( $browse_label ) . '</a></p>';
 		if ( $is_product_cat || $is_product_brand ) {
