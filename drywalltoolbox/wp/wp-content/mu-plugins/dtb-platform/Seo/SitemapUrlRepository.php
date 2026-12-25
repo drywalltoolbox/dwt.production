@@ -498,13 +498,14 @@ final class DTB_SitemapUrlRepository {
 			return [];
 		}
 		$generation = max( 1, (int) get_option( 'dtb_sitemap_generation', 1 ) );
-		$cache_key  = 'dtb_parts_brand_links_' . md5( $generation . '|catalog-schematic-hubs-v2' );
+		$cache_key  = 'dtb_parts_brand_links_' . md5( $generation . '|catalog-schematic-hubs-v3-canonical' );
 		$cached     = get_transient( $cache_key );
 		if ( is_array( $cached ) ) {
 			return $cached;
 		}
 
-		$brands_by_path = [];
+		$brands_by_path               = [];
+		$schematic_paths_by_brand_key = [];
 		if ( DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled() && function_exists( 'rest_do_request' ) ) {
 			$response = rest_do_request( new WP_REST_Request( 'GET', '/dtb/v1/schematics' ) );
 			if ( ! is_wp_error( $response ) && $response instanceof WP_REST_Response && 200 === $response->get_status() ) {
@@ -522,6 +523,13 @@ final class DTB_SitemapUrlRepository {
 					}
 					$path = '/parts/' . rawurlencode( $brand_slug );
 					$brands_by_path[ $path ] = [ 'loc' => home_url( $path ), 'label' => $label ];
+					if ( class_exists( 'DTB_BrandNormalizer' ) ) {
+						$normalized_brand = DTB_BrandNormalizer::normalize( $label );
+						$brand_key        = sanitize_key( (string) ( $normalized_brand['key'] ?? '' ) );
+						if ( '' !== $brand_key ) {
+							$schematic_paths_by_brand_key[ $brand_key ] = $path;
+						}
+					}
 				}
 			}
 		}
@@ -553,10 +561,12 @@ final class DTB_SitemapUrlRepository {
 						continue;
 					}
 					$normalized_brand = DTB_BrandNormalizer::normalize( $term->name );
-					$parts_slug       = DTB_StorefrontRouteRenderer::parts_brand_slug( sanitize_key( (string) ( $normalized_brand['key'] ?? '' ) ) );
-					$path             = '' !== $parts_slug
-						? '/parts/' . rawurlencode( $parts_slug )
-						: '/parts/brands/' . rawurlencode( sanitize_title( $term->slug ) );
+					$brand_key        = sanitize_key( (string) ( $normalized_brand['key'] ?? '' ) );
+					$parts_slug       = DTB_StorefrontRouteRenderer::parts_brand_slug( $brand_key );
+					$path             = $schematic_paths_by_brand_key[ $brand_key ]
+						?? ( '' !== $parts_slug
+							? '/parts/' . rawurlencode( $parts_slug )
+							: '/parts/brands/' . rawurlencode( sanitize_title( $term->slug ) ) );
 					$brands_by_path[ $path ] = [
 						'loc'   => home_url( $path ),
 						'label' => sanitize_text_field( $term->name ),
