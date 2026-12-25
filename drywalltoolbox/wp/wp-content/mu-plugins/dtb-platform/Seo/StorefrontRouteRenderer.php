@@ -1443,7 +1443,12 @@ final class DTB_StorefrontRouteRenderer {
 			$content .= '<p>Need service for your equipment? <a href="' . esc_url( home_url( '/repairs' ) ) . '">Explore tool repair services</a></p>';
 		}
 		if ( $is_product_brand && ! $parts ) {
-			$content .= '<p>Looking for a replacement part? <a href="' . esc_url( home_url( '/parts' ) ) . '">Find replacement parts by brand or tool</a></p>';
+			$parts_brand_path = self::parts_brand_landing_path( $term );
+			$parts_href = '' !== $parts_brand_path ? $parts_brand_path : '/parts';
+			$parts_label = '' !== $parts_brand_path
+				? 'Browse ' . $term->name . ' replacement parts and schematics'
+				: 'Find replacement parts by brand or tool';
+			$content .= '<p>Looking for a replacement part? <a href="' . esc_url( home_url( $parts_href ) ) . '">' . esc_html( $parts_label ) . '</a></p>';
 		}
 		if ( $is_product_brand && ! $parts ) {
 			if ( '' !== $brand_category_links ) {
@@ -1494,6 +1499,32 @@ final class DTB_StorefrontRouteRenderer {
 		}
 		$schema = $noindex || $paginated ? null : self::build_taxonomy_schema( $taxonomy, $term, $path, $products, $description, $is_product_cat, $is_product_brand, $parts, $brand_term instanceof WP_Term ? $brand_term : null );
 		self::render_route_document( $title, $description, $canonical, $content, $method, $noindex, '', $schema );
+	}
+
+	/** Resolve this catalog brand to its authoritative public parts landing route. */
+	private static function parts_brand_landing_path( WP_Term $brand ): string {
+		if ( ! class_exists( 'DTB_SitemapUrlRepository' ) || ! class_exists( 'DTB_BrandNormalizer' ) ) {
+			return '';
+		}
+
+		$brand_key = sanitize_key( (string) ( DTB_BrandNormalizer::normalize( (string) $brand->name )['key'] ?? '' ) );
+		if ( '' === $brand_key ) {
+			return '';
+		}
+
+		foreach ( DTB_SitemapUrlRepository::parts_brand_urls( 1 ) as $parts_brand ) {
+			$label = is_string( $parts_brand['label'] ?? null ) ? $parts_brand['label'] : '';
+			if ( '' === $label || $brand_key !== sanitize_key( (string) ( DTB_BrandNormalizer::normalize( $label )['key'] ?? '' ) ) ) {
+				continue;
+			}
+
+			$path = wp_parse_url( (string) ( $parts_brand['loc'] ?? '' ), PHP_URL_PATH );
+			if ( is_string( $path ) && preg_match( '~^/parts/(?:[a-z0-9-]+-parts|brands/[a-z0-9-]+)$~D', $path ) ) {
+				return $path;
+			}
+		}
+
+		return '';
 	}
 
 	/** Render canonical categories with visible products for this brand. */
