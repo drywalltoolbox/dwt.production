@@ -165,7 +165,7 @@ export default function SchematicPartsNavigator({ parts, occurrences, activePage
               const targetHotspotId = refs[nextIndex] || null;
               const key = part.part_ref || `part-${index}`;
               const selected = activePartRef && normalizePartRef(activePartRef) === normalizePartRef(part.part_ref);
-              const image = part.product?.images?.[0];
+              const image = part.product?.thumbnail || part.product?.images?.[0];
               const calloutLabel = partCalloutLabel(part, occurrences);
               return <li key={key}>
                 <button
@@ -177,7 +177,7 @@ export default function SchematicPartsNavigator({ parts, occurrences, activePage
                 >
                   <span className="dtb-parts-nav__reference" aria-hidden="true">{String(calloutLabel || part.mpn || part.sku || '—').replace(/^part-/i, '')}</span>
                   <span className="dtb-parts-nav__media">
-                    {typeof image === 'string' && image ? <img src={image} alt="" loading="lazy" /> : <span className="dtb-parts-nav__media-fallback" aria-hidden="true">PART</span>}
+                    {typeof image === 'string' && image ? <img src={image} alt="" width="300" height="300" loading="lazy" decoding="async" /> : <span className="dtb-parts-nav__media-fallback" aria-hidden="true">PART</span>}
                   </span>
                   <span className="dtb-parts-nav__item-body">
                     <strong>{part.product?.name || part.title || `Part ${part.mpn || part.sku || part.part_ref || ''}`}</strong>

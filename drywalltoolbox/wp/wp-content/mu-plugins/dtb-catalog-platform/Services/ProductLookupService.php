@@ -214,6 +214,10 @@ function dtb_catalog_lookup_storefront_projections_by_ids( array $ids ): array {
 		}
 
 		$parent_id = (int) ( $dto['parentId'] ?? 0 );
+		$image_id = absint( $product->get_image_id() );
+		$thumbnail_url = $image_id > 0 && function_exists( 'wp_get_attachment_image_url' )
+			? wp_get_attachment_image_url( $image_id, 'woocommerce_thumbnail' )
+			: false;
 		// A variation's own slug is not a storefront route. Preserve the parent
 		// product identity so consumers can construct the canonical React route
 		// without trusting a legacy WooCommerce permalink.
@@ -234,6 +238,7 @@ function dtb_catalog_lookup_storefront_projections_by_ids( array $ids ): array {
 			'stock_status'=> sanitize_key( (string) ( $dto['inventory']['stockStatus'] ?? 'unknown' ) ),
 			'purchasable' => true === ( $dto['inventory']['purchasable'] ?? false ),
 			'images'      => array_values( array_filter( array_map( 'esc_url_raw', (array) ( $dto['media']['images'] ?? [] ) ) ) ),
+			'thumbnail'   => is_string( $thumbnail_url ) ? esc_url_raw( $thumbnail_url ) : '',
 		];
 	}
 
