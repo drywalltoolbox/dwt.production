@@ -20,7 +20,7 @@ export default function HelpTopics() {
   }, [hash, category.id]);
   return (
     <div className="help-page help-topic-page">
-      <SEOHead title="Frequently Asked Questions" description="Find answers about drywall tools, parts, orders, shipping, returns and repairs." canonical="/help" noindex />
+      <SEOHead title="Frequently Asked Questions" description="Find answers about drywall tools, parts, orders, shipping, returns and repairs." canonical="/help" />
       <div className="help-home__container">
         <HelpBreadcrumb current="FAQs" />
         <HelpHero title="Frequently Asked Questions" subtitle="Find answers by topic, or search the Help Center." compact patterned />

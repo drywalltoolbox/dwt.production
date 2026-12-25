@@ -112,8 +112,8 @@ for (const obsoleteDirective of [
 }
 
 const emittedIndex = fs.readFileSync(indexPath, 'utf8');
-if (!/<meta\s+name="robots"[^>]*content="noindex, follow"/i.test(emittedIndex)) {
-  throw new Error('The application shell must default to noindex, follow; public server-rendered routes opt in to indexing.');
+if (!/<meta\s+name="robots"[^>]*content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/i.test(emittedIndex)) {
+  throw new Error('The application shell must default to indexable; private and non-public routes opt out explicitly.');
 }
 
 const sitemapDirectives = robotsDirectives.filter((line) => /^Sitemap:/i.test(line));
@@ -317,14 +317,18 @@ if (appEnv === 'production') {
 if (appEnv === 'production' && /^\s*RewriteRule\s+\^cart/m.test(emitted)) {
   throw new Error('The emitted .htaccess incorrectly routes the React /cart page to WordPress.');
 }
+if (!/SetEnvIfNoCase\s+Request_URI\s+"\^\/\(\?:cart\|checkout/.test(emitted)
+  || !/^\s*Header\s+always\s+set\s+X-Robots-Tag\s+"noindex, follow"\s+env=DTB_PRIVATE_ROUTE\s*$/m.test(emitted)) {
+  throw new Error('The emitted .htaccess must apply noindex only to explicitly private and case-specific routes before React hydrates.');
+}
 
 const appSource = fs.readFileSync(appSourcePath, 'utf8');
 if (/<Route\s+path=["']\*["']/.test(appSource)) {
   throw new Error('The React router must not contain a wildcard route.');
 }
 const catalogueViewerSource = fs.readFileSync(path.join(frontendRoot, 'src/pages/CatalogueViewer.jsx'), 'utf8');
-if (!/return\s*\(\s*<div className="catalogues-page(?:\s[^"]*)?">[\s\S]*?<SEOHead\s+noindex\s+title=\{catalogue\.title\}/.test(catalogueViewerSource)) {
-  throw new Error('Manufacturer catalogue flipbook routes must remain noindex while the catalogue landing page stays indexable.');
+if (!/<SEOHead\s+noindex\s+title="Catalogue not found"/.test(catalogueViewerSource) || /<SEOHead\s+noindex\s+title=\{catalogue\.title\}/.test(catalogueViewerSource)) {
+  throw new Error('Available manufacturer catalogue routes must be indexable; only missing catalogue routes stay noindex.');
 }
 const notFoundHtml = fs.readFileSync(notFoundPath, 'utf8');
 if (/location\.replace|segmentCount|github pages spa redirect/i.test(notFoundHtml)) {

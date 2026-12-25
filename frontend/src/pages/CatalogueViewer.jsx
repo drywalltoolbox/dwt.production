@@ -36,7 +36,6 @@ export default function CatalogueViewer() {
   return (
     <div className="catalogues-page catalogues-page--reader">
       <SEOHead
-        noindex
         title={catalogue.title}
         description={catalogue.description}
         canonical={`/catalogues/${catalogue.slug}`}
