@@ -1530,9 +1530,6 @@ final class DTB_StorefrontRouteRenderer {
 			'tapetech-tools'         => 'tape-tech',
 			'columbia-taping-tools'  => 'columbia',
 			'columbia-tools'         => 'columbia',
-			'asgard'                 => 'asgard',
-			'surpro'                 => 'sur-pro',
-			'sur-pro'                => 'sur-pro',
 			'platinum'               => 'platinum',
 			'platinum-drywall-tools' => 'platinum',
 			'dura-stilts'            => 'dura-stilts',
@@ -1853,8 +1850,6 @@ final class DTB_StorefrontRouteRenderer {
 					$known_parts_routes = [
 						'tapetech'               => '/parts/tapetech-parts',
 						'columbia-tools'         => '/parts/columbia-tools-parts',
-						'asgard'                 => '/parts/asgard-parts',
-						'surpro'                 => '/parts/surpro-parts',
 						'platinum-drywall-tools' => '/parts/platinum-drywall-tools-parts',
 						'dura-stilts'            => '/parts/dura-stilts-parts',
 						'level5'                 => '/parts/level5-parts',
