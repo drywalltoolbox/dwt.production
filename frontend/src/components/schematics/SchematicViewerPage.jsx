@@ -69,6 +69,7 @@ function getLinkedPartsTitle(schematic, pageTitle) {
 
 function LinkedPartsCatalog({ schematic, activePage, pageTitle }) {
   const { addToCart } = useCart();
+  const [visibleCount, setVisibleCount] = useState(12);
   const products = [];
   const seen = new Set();
   const pageRefs = new Set([
@@ -92,8 +93,9 @@ function LinkedPartsCatalog({ schematic, activePage, pageTitle }) {
     });
   });
   const title = getLinkedPartsTitle(schematic, pageTitle);
+  const visibleProducts = products.slice(0, visibleCount);
   const rangeLabel = products.length
-    ? `Showing 1 - ${products.length} of ${products.length} parts`
+    ? `Showing 1 - ${visibleProducts.length} of ${products.length} parts`
     : 'Showing 0 parts';
 
   return (
@@ -101,12 +103,13 @@ function LinkedPartsCatalog({ schematic, activePage, pageTitle }) {
       <div className="dtb-schematic-linked-catalog__heading">
         <div>
           <h2 id="dtb-schematic-linked-catalog-title">{title}</h2>
-          <p>{rangeLabel}</p>
+          <p aria-live="polite">{rangeLabel}</p>
         </div>
       </div>
       {products.length ? (
-        <div className="dtb-schematic-linked-catalog__grid dtb-product-grid">
-          {products.map((product) => (
+        <>
+        <div id="dtb-schematic-linked-catalog-grid" className="dtb-schematic-linked-catalog__grid dtb-product-grid">
+          {visibleProducts.map((product) => (
             <div className="dtb-schematic-linked-catalog__product" key={product.id || product.slug}>
               <ProductShoppingCard
                 product={product}
@@ -117,6 +120,17 @@ function LinkedPartsCatalog({ schematic, activePage, pageTitle }) {
             </div>
           ))}
         </div>
+        {visibleCount < products.length ? (
+          <button
+            type="button"
+            className="dtb-schematic-linked-catalog__more"
+            aria-controls="dtb-schematic-linked-catalog-grid"
+            onClick={() => setVisibleCount((count) => Math.min(count + 12, products.length))}
+          >
+            Show more parts
+          </button>
+        ) : null}
+        </>
       ) : (
         <p className="dtb-schematics-status">No purchasable parts are linked to this schematic yet.</p>
       )}
@@ -510,6 +524,7 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
       )}
     </div>
     <LinkedPartsCatalog
+      key={`${detail?.id || ''}:${activePage?.page_number || initialPage || 1}`}
       schematic={detail}
       activePage={activePage}
       pageTitle={`${brandName} ${variantToolName} Parts`}
