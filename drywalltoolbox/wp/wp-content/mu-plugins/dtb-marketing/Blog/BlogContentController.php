@@ -21,6 +21,7 @@ final class DTB_BlogContentController {
 	public const META_SEO_TITLE = '_dtb_blog_seo_title';
 	public const META_SEO_DESCRIPTION = '_dtb_blog_seo_description';
 	public const META_NOINDEX = '_dtb_blog_noindex';
+	private const RESOURCE_CENTER_DESCRIPTION = 'Browse drywall tool schematics, project calculators, manufacturer catalogues, and practical guides to identify parts and plan finishing work.';
 	private const MIN_HERO_WIDTH = 1200;
 	private const MIN_HERO_HEIGHT = 675;
 	private const PAGE_SIZE = 1000;
@@ -242,8 +243,8 @@ final class DTB_BlogContentController {
 				$links[] = '<li><a href="' . esc_url( home_url( '/resource-center/' . rawurlencode( $post->post_name ) . '/' ) ) . '">' . esc_html( get_the_title( $post ) ) . '</a></li>';
 			}
 		}
-		$content = '<main class="dtb-home-static-fallback dtb-route-static-content"><nav aria-label="Breadcrumb"><ol><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/help' ) ) . '">Help Center</a></li><li aria-current="page">Resource Center</li></ol></nav><h1>Drywall Resource Center</h1><p>Practical articles, professional techniques, and expert insights for your tools and projects.</p>' . ( $links ? '<ul>' . implode( '', $links ) . '</ul>' : '<p>New blog posts are being prepared.</p>' ) . '</main>';
-		return [ 'title' => 'Drywall Resource Center – Articles, Tips & Techniques | Drywall Toolbox', 'description' => 'Practical articles, professional techniques, and expert insights for your tools and projects.', 'canonical' => home_url( '/resource-center/' ), 'content' => $content, 'method' => strtoupper( (string) ( $_SERVER['REQUEST_METHOD'] ?? 'GET' ) ), 'noindex' => false ];
+		$content = '<main class="dtb-home-static-fallback dtb-route-static-content"><nav aria-label="Breadcrumb"><ol><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/help' ) ) . '">Help Center</a></li><li aria-current="page">Resource Center</li></ol></nav><h1>Drywall Resource Center</h1><p>' . esc_html( self::RESOURCE_CENTER_DESCRIPTION ) . '</p>' . ( $links ? '<ul>' . implode( '', $links ) . '</ul>' : '<p>New blog posts are being prepared.</p>' ) . '</main>';
+		return [ 'title' => 'Drywall Resource Center – Articles, Tips & Techniques | Drywall Toolbox', 'description' => self::RESOURCE_CENTER_DESCRIPTION, 'canonical' => home_url( '/resource-center/' ), 'content' => $content, 'method' => strtoupper( (string) ( $_SERVER['REQUEST_METHOD'] ?? 'GET' ) ), 'noindex' => false ];
 	}
 
 	private static function article_route( WP_Post $post ): array {
