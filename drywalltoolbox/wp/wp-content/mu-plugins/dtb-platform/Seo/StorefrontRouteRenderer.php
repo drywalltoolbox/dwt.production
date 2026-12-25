@@ -1357,6 +1357,16 @@ final class DTB_StorefrontRouteRenderer {
 
 		$is_product_cat    = 'product_cat' === $taxonomy;
 		$is_product_brand  = '' !== $brand_taxonomy && $brand_taxonomy === $taxonomy;
+		if ( $is_product_brand && ! $parts && $slug !== $term->slug ) {
+			$query  = wp_parse_url( (string) ( $_SERVER['REQUEST_URI'] ?? '' ), PHP_URL_QUERY );
+			$target = home_url( '/products/brands/' . rawurlencode( $term->slug ) );
+			if ( is_string( $query ) && '' !== $query ) {
+				$target .= '?' . $query;
+			}
+			nocache_headers();
+			wp_safe_redirect( $target, 301, 'Drywall Toolbox canonical brand route' );
+			exit;
+		}
 		$is_product_brand_category = $is_product_cat && $brand_term instanceof WP_Term && ! $parts;
 		$indexable_parts_brand = $parts && $is_product_brand && 1 === preg_match( '~^/parts/brands/[a-z0-9-]+$~D', $path );
 		$pagination        = self::taxonomy_pagination_policy( $_GET, $parts, $is_product_cat, self::has_noncanonical_catalog_query( $path ), $indexable_parts_brand ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- public catalog pagination.
