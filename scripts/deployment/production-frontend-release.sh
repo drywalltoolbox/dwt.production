@@ -40,7 +40,7 @@ record="$release_records/$release"
 is_release_file() {
   [[ "$1" =~ ^catalogues/(columbia|tapetech)/page-[0-9]{2,3}\.jpg$ ]] && return 0
   case "$1" in
-    .htaccess|index.html|asset-manifest.json|storefront-public-routes.json|robots.txt|llms.txt|site.webmanifest|404.html|favicon.ico|favicon.png|favicon-16x16.png|favicon-32x32.png|favicon-48x48.png|apple-touch-icon.png|android-chrome-192x192.png|android-chrome-512x512.png|android-chrome-maskable-192x192.png|android-chrome-maskable-512x512.png) return 0 ;;
+    .htaccess|index.html|private-index.html|asset-manifest.json|storefront-public-routes.json|robots.txt|llms.txt|site.webmanifest|404.html|favicon.ico|favicon.png|favicon-16x16.png|favicon-32x32.png|favicon-48x48.png|apple-touch-icon.png|android-chrome-192x192.png|android-chrome-512x512.png|android-chrome-maskable-192x192.png|android-chrome-maskable-512x512.png) return 0 ;;
     assets/css/*|assets/fonts/*|assets/images/*|assets/js/*|errors/[0-9][0-9][0-9].html|errors/error.css|errors/error-page.js|errors/dtb-logo-black.webp|brands/*/schematic_data*.json) return 0 ;;
     *) return 1 ;;
   esac
@@ -48,7 +48,7 @@ is_release_file() {
 
 collect_current_managed_files() {
   local path
-  for path in .htaccess index.html asset-manifest.json storefront-public-routes.json robots.txt llms.txt site.webmanifest 404.html \
+  for path in .htaccess index.html private-index.html asset-manifest.json storefront-public-routes.json robots.txt llms.txt site.webmanifest 404.html \
     favicon.ico favicon.png favicon-16x16.png favicon-32x32.png favicon-48x48.png \
     apple-touch-icon.png android-chrome-192x192.png android-chrome-512x512.png \
     android-chrome-maskable-192x192.png android-chrome-maskable-512x512.png; do
@@ -230,7 +230,7 @@ if [[ "$action" == "rollback" ]]; then
 fi
 
 [[ "$current" != "$release" ]] || { echo "Already published: $release"; exit 0; }
-[[ -d "$incoming" && -s "$incoming/index.html" && -s "$incoming/.htaccess" &&
+[[ -d "$incoming" && -s "$incoming/index.html" && -s "$incoming/private-index.html" && -s "$incoming/.htaccess" &&
    -s "$incoming/asset-manifest.json" && -s "$incoming/site.webmanifest" &&
    -s "$incoming/storefront-public-routes.json" && -s "$incoming/robots.txt" && -s "$incoming/llms.txt" && -s "$incoming/.dtb-file-sha256" ]] ||
   { echo "Incomplete production frontend payload" >&2; exit 2; }
@@ -249,6 +249,8 @@ grep -Fq 'RewriteRule ^products/([a-zA-Z0-9_-]+)/$ /products/$1 [R=301,L,NE]' "$
 grep -Fq 'RewriteRule ^products/$ /products [R=301,L,NE]' "$incoming/.htaccess" || { echo "Products index trailing-slash redirect missing" >&2; exit 2; }
 grep -Fq 'RewriteRule ^products/?$ wp/index.php?dtb_storefront=1 [QSA,L]' "$incoming/.htaccess" || { echo "Server-rendered products route missing" >&2; exit 2; }
 grep -Fq 'RewriteRule ^products/([a-zA-Z0-9_-]+)$ wp/index.php [QSA,L]' "$incoming/.htaccess" || { echo "Canonical no-slash catalog product route missing" >&2; exit 2; }
+grep -Fq 'RewriteRule ^(preview/technical-specifications|cart|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ private-index.html [QSA,L]' "$incoming/.htaccess" || { echo "Private storefront route shell missing" >&2; exit 2; }
+grep -Fq 'RewriteRule ^(repairs/(track|status/[^/]+)|returns/status/[^/]+|checkout/(complete|payment-failed|payment-cancelled)|order/[0-9]+|order-tracking/[^/]+|support/status/[^/]+|dashboard/repairs/[^/]+|error/[^/]+)/?$ private-index.html [QSA,L]' "$incoming/.htaccess" || { echo "Case-specific storefront route shell missing" >&2; exit 2; }
 if grep -Eq '^[[:space:]]*RewriteRule \^ (index\.html|wp/index\.php) \[QSA,L\]' "$incoming/.htaccess"; then
   echo "Catch-all storefront route is forbidden" >&2
   exit 2
@@ -296,7 +298,7 @@ trap 'recover_partial_publish; rmdir "$lock" 2>/dev/null || true' ERR
 # directories are synchronized with --delete; WordPress and shared media survive.
 while IFS= read -r path; do
   case "$path" in
-    .htaccess|index.html|asset-manifest.json|robots.txt|site.webmanifest) continue ;;
+    .htaccess|index.html|private-index.html|asset-manifest.json|robots.txt|site.webmanifest) continue ;;
   esac
   write_atomically "$incoming/$path" "$path"
 done < "$record/files.txt"
@@ -309,6 +311,7 @@ done
 # Publish the shell after all resources it references. Activate new path routing
 # last so each explicit rule always has its matching HTML shell and manifest.
 write_atomically "$incoming/index.html" index.html
+write_atomically "$incoming/private-index.html" private-index.html
 write_atomically "$incoming/.htaccess" .htaccess
 printf '%s\n' "$release" > "$private/.next-current-release"
 mv -f "$private/.next-current-release" "$state"
