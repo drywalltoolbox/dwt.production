@@ -82,7 +82,7 @@ export default function Home() {
   return (
     <>
       <SEOHead
-        title="Drywall Toolbox"
+        title="Drywall Toolbox – Professional Drywall Tools, Parts & Repair"
         noSuffix
         description="Shop professional drywall tools and replacement parts. Browse tool schematics and explore repair services from Drywall Toolbox."
         canonical="/"

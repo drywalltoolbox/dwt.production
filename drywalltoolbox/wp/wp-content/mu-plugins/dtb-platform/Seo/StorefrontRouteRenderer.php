@@ -93,6 +93,17 @@ final class DTB_StorefrontRouteRenderer {
 		$seo_desc    = $selected_variation instanceof WC_Product_Variation
 			? trim( (string) $selected_variation->get_meta( '_dtb_seo_description', true ) )
 			: trim( (string) ( $meta['_dtb_seo_description'] ?? '' ) );
+		$metadata_product = $selected_variation instanceof WC_Product_Variation ? $selected_variation : null;
+		if ( ! ( $metadata_product instanceof WC_Product ) && ( '' === $seo_title || '' === $seo_desc ) && function_exists( 'wc_get_product' ) ) {
+			$metadata_product = wc_get_product( absint( $product['id'] ?? 0 ) );
+		}
+		if ( $metadata_product instanceof WC_Product ) {
+			$wc_seo_title = trim( (string) $metadata_product->get_meta( '_dtb_seo_title', true ) );
+			$wc_seo_desc  = trim( (string) $metadata_product->get_meta( '_dtb_seo_description', true ) );
+			$seo_title    = '' !== $wc_seo_title ? $wc_seo_title : $seo_title;
+			$seo_desc     = '' !== $wc_seo_desc ? $wc_seo_desc : $seo_desc;
+		}
+		$seo_desc = self::plain_text( $seo_desc );
 		$description = '' !== $seo_desc ? $seo_desc : self::plain_text( $product['short_description'] ?? $product['description'] ?? '' );
 		if ( '' === $description ) {
 			$description = 'View product details and catalog information from Drywall Toolbox.';
@@ -107,9 +118,9 @@ final class DTB_StorefrontRouteRenderer {
 		$canonical = $selected_variation instanceof WC_Product_Variation
 			? DTB_ProductRoutePolicy::variation_url( $slug, $selected_variation )
 			: DTB_ProductRoutePolicy::canonical_url( $slug, $custom_canonical );
-		$title     = $selected_variation instanceof WC_Product_Variation
-			? self::compact_variation_title( $name . ' | Drywall Toolbox' )
-			: ( '' !== $seo_title ? $seo_title : $name . ' | Drywall Toolbox' );
+		$title     = self::compact_seo_title( $selected_variation instanceof WC_Product_Variation
+			? $name . ' | Drywall Toolbox'
+			: ( '' !== $seo_title ? $seo_title : $name . ' | Drywall Toolbox' ) );
 		$noindex   = '1' === (string) ( $meta['_dtb_seo_noindex'] ?? '' );
 		$image     = '';
 		if ( isset( $product['images'][0]['src'] ) && is_string( $product['images'][0]['src'] ) ) {
@@ -138,7 +149,7 @@ final class DTB_StorefrontRouteRenderer {
 			$content .= '<p>SKU: ' . esc_html( $product['sku'] ) . '</p>';
 		}
 		if ( ! $selected_variation instanceof WC_Product_Variation && function_exists( 'wc_get_product' ) ) {
-			$parent_product = wc_get_product( absint( $product['id'] ?? 0 ) );
+			$parent_product = $metadata_product instanceof WC_Product ? $metadata_product : wc_get_product( absint( $product['id'] ?? 0 ) );
 			if ( $parent_product instanceof WC_Product_Variable ) {
 				$variant_links = [];
 				$children = $parent_product->get_children();
@@ -1785,6 +1796,8 @@ final class DTB_StorefrontRouteRenderer {
 	}
 
 	private static function render_route_document( string $title, string $description, string $canonical, string $content, string $method, bool $noindex = false, string $image_url = '', ?array $schema = null, string $og_type = 'website', string $image_alt = '' ): void {
+		$title       = self::compact_seo_title( $title );
+		$description = self::normalize_seo_description( $description );
 		$document_root = dirname( ABSPATH );
 		$shell_path    = $document_root . '/index.html';
 		$shell_size    = is_file( $shell_path ) ? filesize( $shell_path ) : false;
@@ -2166,8 +2179,8 @@ final class DTB_StorefrontRouteRenderer {
 		return $meta;
 	}
 
-	/** Keep variation values while removing verbose attribute labels from result titles. */
-	private static function compact_variation_title( string $title ): string {
+	/** Apply one title-length policy to every server-rendered route family. */
+	private static function compact_seo_title( string $title ): string {
 		$compact = preg_replace(
 			'~(?:Height Range|Handle Length|Size / Model|Applicator Type|Adapter Type|Tool Type|Corner Type|Configuration|Model|Length|Size):\s*~iu',
 			'',
@@ -2176,26 +2189,42 @@ final class DTB_StorefrontRouteRenderer {
 		if ( ! is_string( $compact ) ) {
 			return $title;
 		}
+		$compact = preg_replace(
+			'~(\d+(?:\.\d+)?)-Inch\s+x\s+(\d+(?:\.\d+)?)-Inch\s+x\s+(\d+(?:\.\d+)?)-Inch~iu',
+			'$1 x $2 x $3 in',
+			$compact
+		) ?? $compact;
+		$compact = preg_replace( '~\b(\d+)-Inch,\s*(\d+)-Inch,\s*(\d+)-Inch\b~iu', '$1, $2 & $3 in', $compact ) ?? $compact;
 		$compact = trim( preg_replace( '~\s{2,}~u', ' ', $compact ) ?? $compact );
 		$length  = function_exists( 'mb_strlen' ) ? mb_strlen( $compact ) : strlen( $compact );
-		if ( $length > 70 && str_ends_with( $compact, ' | Drywall Toolbox' ) ) {
-			$compact = trim( substr( $compact, 0, -strlen( ' | Drywall Toolbox' ) ) );
+		if ( $length > 70 ) {
+			$compact = preg_replace( '~\s+Replacement Part$~iu', '', $compact ) ?? $compact;
+			$length  = function_exists( 'mb_strlen' ) ? mb_strlen( $compact ) : strlen( $compact );
+		}
+		if ( $length > 70 ) {
+			$compact = preg_replace( '~\s+Parts Diagram$~iu', ' Parts', $compact ) ?? $compact;
+			$length  = function_exists( 'mb_strlen' ) ? mb_strlen( $compact ) : strlen( $compact );
+		}
+		if ( $length > 70 && preg_match( '~\s*(?:\||-|—)\s*Drywall Toolbox$~iu', $compact ) ) {
+			$compact = preg_replace( '~\s*(?:\||-|—)\s*Drywall Toolbox$~iu', '', $compact ) ?? $compact;
+			$compact = trim( $compact );
+			$length  = function_exists( 'mb_strlen' ) ? mb_strlen( $compact ) : strlen( $compact );
+		}
+		if ( $length > 70 ) {
+			$compact = function_exists( 'mb_substr' ) ? rtrim( mb_substr( $compact, 0, 69 ) ) . '…' : rtrim( substr( $compact, 0, 69 ) ) . '…';
 		}
 		return $compact;
 	}
 
+	/** Keep route descriptions plain, accurate, and within the shared snippet bound. */
+	private static function normalize_seo_description( string $description ): string {
+		$plain = self::plain_text( $description );
+		return self::truncate( $plain, 160 );
+	}
+
 	/** Shorten long schematic titles while preserving the tool and model wording. */
 	private static function compact_parts_title( string $title ): string {
-		$length = function_exists( 'mb_strlen' ) ? mb_strlen( $title ) : strlen( $title );
-		if ( $length > 70 && str_ends_with( $title, ' | Drywall Toolbox' ) ) {
-			$title = trim( substr( $title, 0, -strlen( ' | Drywall Toolbox' ) ) );
-		}
-		$length = function_exists( 'mb_strlen' ) ? mb_strlen( $title ) : strlen( $title );
-		if ( $length > 70 ) {
-			$shorter = str_replace( ' Parts Diagram', ' Parts', $title );
-			$title   = $shorter;
-		}
-		return $title;
+		return self::compact_seo_title( $title );
 	}
 
 	private static function plain_text( $value ): string {

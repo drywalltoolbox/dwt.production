@@ -345,11 +345,14 @@ if (
   !staticHtml.includes('data-dtb-seo="title"') ||
   staticHtml.split(routeContentMarker).length !== 2 ||
   staticHtml.split('</dtb-route-content>').length !== 2 ||
-  !staticHtml.includes(`${routeContentMarker}</dtb-route-content>`) ||
+  !/<dtb-route-content data-dtb-route-content style="display:block">\s*<main class="dtb-home-static-fallback dtb-route-static-content">/.test(staticHtml) ||
+  !staticHtml.includes('<h1>Professional Drywall Tools, Parts and Repair</h1>') ||
+  !staticHtml.includes('<a href="/parts">Browse replacement parts and schematics</a>') ||
+  !staticHtml.includes('<a href="/repairs">Explore drywall tool repair</a>') ||
   !/html:not\(\[data-dtb-app-mounted="?true"?\]\)\s*dtb-route-content\[data-dtb-route-content\]\s*\{\s*display:\s*block!important;?\s*\}/i.test(staticHtml) ||
   !/dtb-route-content\[data-dtb-route-content\]\s*\{\s*display:\s*none!important;?\s*\}/i.test(staticHtml)
 ) {
-  throw new Error('The shell must expose one empty server-rendered route slot until React mounts, then hide it.');
+  throw new Error('The shell must expose a semantic homepage fallback until React mounts, then hide it.');
 }
 const storefrontRoutes = JSON.parse(fs.readFileSync(storefrontRoutesPath, 'utf8'));
 if (storefrontRoutes.version !== 1 || !storefrontRoutes.routes || typeof storefrontRoutes.routes !== 'object') {

@@ -6,7 +6,7 @@
   },
   "routes": {
     "/": {
-      "title": "Professional Drywall Tools, Parts & Repair",
+      "title": "Drywall Toolbox – Professional Drywall Tools, Parts & Repair",
       "description": "Shop professional drywall tools and replacement parts. Browse tool schematics and explore repair services from Drywall Toolbox.",
       "heading": "Professional Drywall Tools, Parts and Repair",
       "intro": "Shop professional drywall tools and replacement parts, browse tools by category or manufacturer, and find service options for the equipment you use on the job.",
@@ -144,7 +144,7 @@
     },
     "/resource-center": {
       "title": "Drywall Resource Center | Tool Guides & Schematics | Drywall Toolbox",
-      "description": "Browse drywall tool schematics, project calculators, manufacturer catalogues, and practical guides to identify parts, plan projects, and improve your finishing work.",
+      "description": "Browse drywall tool schematics, project calculators, manufacturer catalogues, and practical guides to identify parts and plan finishing work.",
       "heading": "Drywall Resource Center",
       "intro": "Explore tool schematics, project calculators, manufacturer catalogues, practical articles, and expert insights for your work.",
       "sections": [

@@ -32,7 +32,7 @@ import useCompatibleTools from '../hooks/useCompatibleTools.js';
 import { getVariationSelectionMap } from '../utils/variationSelection';
 import { buildBreadcrumbSchema, buildProductSchema, stripHtml } from '../utils/schema';
 import ProductDetail from '../components/product/ProductDetail';
-import SEOHead from '../components/shared/SEOHead';
+import SEOHead, { compactSeoTitle } from '../components/shared/SEOHead';
 import Toast from '../components/ui/Toast';
 import ProductRelatedProducts from '../components/product/ProductRelatedProducts.jsx';
 import RecentlyViewedProducts from '../components/product/RecentlyViewedProducts.jsx';
@@ -56,13 +56,6 @@ function getVariationDisplayName(product, selectedVariation, effectiveVariationN
     return variationName;
   }
   return [parentName, effectiveVariationName].filter(Boolean).join(' — ');
-}
-
-function compactVariationSeoTitle(title) {
-  return String(title || '')
-    .replace(/(?:Height Range|Handle Length|Size \/ Model|Applicator Type|Adapter Type|Tool Type|Corner Type|Configuration|Model|Length|Size):\s*/giu, '')
-    .replace(/\s{2,}/gu, ' ')
-    .trim();
 }
 
 function resolveImageSource(image) {
@@ -288,8 +281,8 @@ export default function ProductDetailPage() {
     selectedVariation.meta_data.forEach(({ key: k, value: v }) => { variationMetaMap[k] = v; });
   }
   const seoTitle   = selectedVariation
-    ? compactVariationSeoTitle(effectiveProductName)
-    : (metaMap['_dtb_seo_title'] || product.name || '');
+    ? compactSeoTitle(effectiveProductName)
+    : compactSeoTitle(metaMap['_dtb_seo_title'] || product.name || '');
   const variationTitleHasRoomForSiteName = selectedVariation
     && `${seoTitle} | Drywall Toolbox`.length <= 70;
   const seoDesc    = (selectedVariation ? variationMetaMap['_dtb_seo_description'] : '')

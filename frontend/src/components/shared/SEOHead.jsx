@@ -24,7 +24,6 @@ import storefrontPublicRoutes from '../../../public/storefront-public-routes.jso
 
 const SITE_NAME      = 'Drywall Toolbox';
 const DEFAULT_OG_IMG = DTB_LOGO_BLACK_URL;
-const MAX_DESC_LEN   = 160;
 const SEARCH_INDEXING_ENABLED =
   process.env.REACT_APP_ENV === 'production' && process.env.REACT_APP_SEARCH_INDEXING !== '0';
 
@@ -96,6 +95,37 @@ function stripSiteName(title) {
     .trim();
 }
 
+export function compactSeoTitle(title) {
+  let compact = String(title || '')
+    .replace(/(?:Height Range|Handle Length|Size \/ Model|Applicator Type|Adapter Type|Tool Type|Corner Type|Configuration|Model|Length|Size):\s*/giu, '')
+    .replace(/(\d+(?:\.\d+)?)-Inch\s+x\s+(\d+(?:\.\d+)?)-Inch\s+x\s+(\d+(?:\.\d+)?)-Inch/giu, '$1 x $2 x $3 in')
+    .replace(/\b(\d+)-Inch,\s*(\d+)-Inch,\s*(\d+)-Inch\b/giu, '$1, $2 & $3 in')
+    .replace(/\s{2,}/gu, ' ')
+    .trim();
+
+  const length = (value) => Array.from(value).length;
+  if (length(compact) > 70) compact = compact.replace(/\s+Replacement Part$/iu, '');
+  if (length(compact) > 70) compact = compact.replace(/\s+Parts Diagram$/iu, ' Parts');
+  if (length(compact) > 70) compact = stripSiteName(compact);
+  if (length(compact) > 70) compact = `${Array.from(compact).slice(0, 69).join('').trimEnd()}…`;
+  return compact;
+}
+
+function normalizeSeoDescription(description) {
+  const plain = String(description || '')
+    .replace(/<[^>]*>/gu, ' ')
+    .replace(/&nbsp;|&#0*160;/giu, ' ')
+    .replace(/&amp;/giu, '&')
+    .replace(/&quot;/giu, '"')
+    .replace(/&apos;|&#0*39;/giu, "'")
+    .replace(/&lt;/giu, '<')
+    .replace(/&gt;/giu, '>')
+    .replace(/\s+/gu, ' ')
+    .trim();
+  const characters = Array.from(plain);
+  return characters.length > 160 ? `${characters.slice(0, 159).join('').trimEnd()}…` : plain;
+}
+
 function serializeJsonLd(value) {
   try {
     const serialized = JSON.stringify(value);
@@ -114,8 +144,8 @@ function serializeJsonLd(value) {
 
 function normalizeBrowserTitle(title, pathname, noSuffix) {
   const routeTitle = noSuffix ? '' : routeTitleFor(pathname);
-  const cleanTitle = stripSiteName(title);
-  return routeTitle || cleanTitle;
+  const cleanTitle = stripSiteName(routeTitle || title);
+  return compactSeoTitle(cleanTitle);
 }
 
 export default function SEOHead({
@@ -135,14 +165,12 @@ export default function SEOHead({
     && new URLSearchParams(window.location.search).has('search');
   const routeDescription = publicRoute && !hasCatalogSearch ? publicRoute.description : description;
   const browserTitle = normalizeBrowserTitle(title, pathname, noSuffix);
-  const fullTitle = browserTitle
+  const fullTitle = compactSeoTitle(browserTitle
     ? (noSuffix ? browserTitle : `${browserTitle} | ${SITE_NAME}`)
-    : SITE_NAME;
+    : SITE_NAME);
 
   // Truncate description
-  const safeDesc = routeDescription.length > MAX_DESC_LEN
-    ? `${routeDescription.slice(0, MAX_DESC_LEN - 1)}…`
-    : routeDescription;
+  const safeDesc = normalizeSeoDescription(routeDescription);
 
   // Canonical URL
   const canonicalPath = canonical || (typeof window !== 'undefined' ? window.location.pathname : '/');
