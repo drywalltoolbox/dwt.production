@@ -1520,6 +1520,25 @@ final class DTB_StorefrontRouteRenderer {
 			}
 		}
 
+		// Keep product pages linked to known schematic brand hubs even if a
+		// transient sitemap inventory is incomplete during its refresh window.
+		$schematic_brand_ids = [
+			'tapetech'               => 'tape-tech',
+			'columbia-taping-tools'  => 'columbia',
+			'asgard'                 => 'asgard',
+			'surpro'                 => 'sur-pro',
+			'platinum'               => 'platinum',
+			'dura-stilts'            => 'dura-stilts',
+			'level5'                 => 'level5',
+		];
+		$schematic_brand_id = $schematic_brand_ids[ $brand_key ] ?? '';
+		if ( '' !== $schematic_brand_id ) {
+			$parts_slug = self::parts_brand_slug( $schematic_brand_id );
+			if ( '' !== $parts_slug ) {
+				return '/parts/' . rawurlencode( $parts_slug );
+			}
+		}
+
 		return '';
 	}
 
