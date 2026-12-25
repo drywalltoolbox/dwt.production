@@ -38,7 +38,7 @@ export default function CatalogueViewer() {
       <SEOHead
         title={catalogue.title}
         description={catalogue.description}
-        canonical={`/catalogues/${catalogue.slug}`}
+        canonical={`/catalogues/${catalogue.slug}/`}
       />
       <Breadcrumb items={[
         { label: 'Home', path: '/' },

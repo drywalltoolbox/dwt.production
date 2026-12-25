@@ -75,8 +75,8 @@
         { "heading": "TapeTech catalogue", "text": "The TapeTech Product Catalog covers automatic taping and finishing tools, tool sets, boxes, handles and accessories across 110 pages." }
       ],
       "links": [
-        { "label": "Open the Columbia catalogue", "href": "/catalogues/columbia" },
-        { "label": "Open the TapeTech catalogue", "href": "/catalogues/tapetech" },
+        { "label": "Open the Columbia catalogue", "href": "/catalogues/columbia/" },
+        { "label": "Open the TapeTech catalogue", "href": "/catalogues/tapetech/" },
         { "label": "Shop Columbia Tools", "href": "/products/brands/columbia-tools" },
         { "label": "Shop TapeTech", "href": "/products/brands/tapetech" }
       ]

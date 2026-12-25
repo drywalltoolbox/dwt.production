@@ -18,7 +18,7 @@ export default function Catalogues() {
       <ul className="catalogues-page__grid">
         {CATALOGUES.map((catalogue) => (
           <li className="catalogue-card" key={catalogue.slug}>
-            <Link className="catalogue-card__cover" to={'/catalogues/' + catalogue.slug}
+            <Link className="catalogue-card__cover" to={'/catalogues/' + catalogue.slug + '/'}
               aria-label={'Open ' + catalogue.title}>
               <img src={cataloguePageUrl(catalogue, 1)} alt="" loading="lazy" decoding="async" />
             </Link>
@@ -27,7 +27,7 @@ export default function Catalogues() {
               <h2>{catalogue.title}</h2>
               <p className="catalogue-card__description">{catalogue.description}</p>
               <div className="catalogue-card__actions">
-                <Link className="catalogues-primary-link" to={'/catalogues/' + catalogue.slug}>
+                <Link className="catalogues-primary-link" to={'/catalogues/' + catalogue.slug + '/'}>
                   Open catalogue <ArrowRight size={17} aria-hidden="true" />
                 </Link>
                 {catalogue.shopLink && <Link to={catalogue.shopLink}><Tag size={16} aria-hidden="true" /> {catalogue.shopLabel}</Link>}
