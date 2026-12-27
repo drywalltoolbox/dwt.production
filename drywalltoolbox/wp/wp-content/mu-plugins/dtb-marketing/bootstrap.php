@@ -15,3 +15,5 @@ dtb_module_require( 'dtb-marketing/Blog/BlogContentController.php' );
 dtb_module_require( 'dtb-marketing/Blog/BlogAdmin.php' );
 dtb_module_require( 'dtb-marketing/Gemini/GeminiStorefrontController.php' );
 dtb_module_require( 'dtb-marketing/SignupOffer/SignupCouponCampaign.php' );
+
+dtb_module_require( 'dtb-marketing/Analytics/CommerceMeasurement.php' );
