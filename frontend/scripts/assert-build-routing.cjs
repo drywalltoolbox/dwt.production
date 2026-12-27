@@ -3,6 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 const dotenv = require('dotenv');
+const { assertRobotsHeaderPolicy, assertProductionManifestRouting } = require('./routing-indexing-contract.cjs');
 
 const frontendRoot = path.resolve(__dirname, '..');
 const repositoryRoot = path.resolve(frontendRoot, '..');
@@ -327,10 +328,7 @@ if (appEnv === 'production') {
 if (appEnv === 'production' && /^\s*RewriteRule\s+\^cart/m.test(emitted)) {
   throw new Error('The emitted .htaccess incorrectly routes the React /cart page to WordPress.');
 }
-if (!/SetEnvIfNoCase\s+Request_URI\s+"\^\/\(\?:cart\|checkout/.test(emitted)
-  || !/^\s*Header\s+always\s+set\s+X-Robots-Tag\s+"noindex, follow"\s+env=DTB_PRIVATE_ROUTE\s*$/m.test(emitted)) {
-  throw new Error('The emitted .htaccess must apply noindex only to explicitly private and case-specific routes.');
-}
+assertRobotsHeaderPolicy(emitted, appEnv);
 
 const appSource = fs.readFileSync(appSourcePath, 'utf8');
 if (/<Route\s+path=["']\*["']/.test(appSource)) {
@@ -398,6 +396,7 @@ for (const routePath of [
     }
   }
 }
+if (appEnv === 'production') assertProductionManifestRouting(emitted, storefrontRoutes);
 const homepageLinks = new Set(storefrontRoutes.routes['/'].links.map((link) => link.href));
 for (const routePath of ['/products', '/parts', '/repairs/packages', '/repairs/start']) {
   if (!homepageLinks.has(routePath)) {
@@ -523,9 +522,6 @@ if (appEnv === 'staging') {
     if (!emitted.includes(routeRule)) {
       throw new Error(`Staging explicit storefront route is missing: ${routeRule}`);
     }
-  }
-  if (!/^\s*Header\s+always\s+set\s+X-Robots-Tag\s+"noindex, nofollow"\s*$/m.test(emitted)) {
-    throw new Error('The staging .htaccess must enforce X-Robots-Tag: noindex, nofollow.');
   }
   if (!emitted.includes('RewriteRule ^wp-json/(.*)$ /wp/index.php?rest_route=/$1 [QSA,L]')) {
     throw new Error('Staging REST aliases must route to the shared root WordPress runtime.');
