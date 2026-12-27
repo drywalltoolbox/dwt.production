@@ -323,7 +323,7 @@ final class DTB_CompatiblePartsController {
 		} );
 
 		return new WP_REST_Response( [
-			'schematicId' => $schematic_id,
+			'schematicId' => $brand . '--' . $group,
 			'brand'       => $brand,
 			'group'       => $group,
 			'products'    => $dtos,
