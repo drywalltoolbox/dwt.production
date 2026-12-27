@@ -49,6 +49,10 @@ jobs:
         working-directory: frontend
         run: npm ci --no-audit --no-fund
 
+      - name: Test routing and indexing policy
+        working-directory: frontend
+        run: node --test tests/routingIndexingContract.test.js
+
       - name: Build production frontend
         working-directory: frontend
         run: npm run build:production
@@ -57,7 +61,7 @@ jobs:
         run: |
           set -euo pipefail
           root=dist
-          for file in index.html .htaccess asset-manifest.json storefront-public-routes.json robots.txt site.webmanifest; do
+          for file in index.html private-index.html .htaccess asset-manifest.json storefront-public-routes.json robots.txt site.webmanifest; do
             test -s "$root/$file" || { echo "::error::Missing or empty $file"; exit 2; }
           done
           test ! -e "$root/storefront.html" || { echo "::error::Duplicate storefront shell"; exit 2; }
@@ -66,7 +70,6 @@ jobs:
           python3 - <<'PY'
           import json
           import pathlib
-          import re
 
           root = pathlib.Path("dist")
           brands = root / "brands"
@@ -97,10 +100,10 @@ jobs:
           assert 'X-Robots-Tag "noindex, nofollow"' not in rules, "Production root has noindex rules"
           assert "RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$\n  RewriteRule ^$ wp/index.php?dtb_storefront=1 [QSA,L]" in rules, "Homepage does not use the server-rendered public route"
           assert "RewriteRule ^$ index.html [L]" in rules, "Non-GET root fallback is missing"
-          public_route_rules = re.findall(r"^\s*RewriteRule \^\(([^)]+)\)/\?\$ wp/index\.php\?dtb_storefront=1 \[QSA,L\]\s*$", rules, re.MULTILINE)
-          expected_public_routes = {route.strip("/") for route in route_manifest["routes"] if route not in {"/", "/products", "/products/brands"}}
-          assert len(public_route_rules) == 1 and set(public_route_rules[0].split("|")) == expected_public_routes, "Server-rendered public route rule differs from the public route manifest"
-          assert "RewriteRule ^(preview/technical-specifications|cart|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ index.html [QSA,L]" in rules, "Explicit frontend shell routes missing or include server-rendered legal routes"
+          # The exact grouped and dedicated/public route contract is checked by
+          # assert-build-routing.cjs during npm run build:production.
+          assert "RewriteRule ^(preview/technical-specifications|cart|settings/woocommerce|login|register|forgot-password|reset-password|dashboard)/?$ private-index.html [QSA,L]" in rules, "Private storefront routes must use private-index.html"
+          assert "RewriteRule ^(repairs/(track|status/[^/]+)|returns/status/[^/]+|checkout/(complete|payment-failed|payment-cancelled)|order/[0-9]+|order-tracking/[^/]+|support/status/[^/]+|dashboard/repairs/[^/]+|error/[^/]+)/?$ private-index.html [QSA,L]" in rules, "Private case/order routes must use private-index.html"
           assert "RewriteRule ^ index.html [QSA,L]" not in rules, "Retired storefront catch-all found"
           assert "RewriteRule ^products/([a-zA-Z0-9_-]+)/variations/([0-9]+)/?$ wp/index.php [QSA,L]" in rules, "Redirect-only product variation alias missing"
           assert "RewriteRule ^products/$ /products [R=301,L,NE]" in rules, "Products index trailing-slash redirect missing"

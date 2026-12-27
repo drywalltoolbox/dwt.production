@@ -62,6 +62,10 @@ jobs:
         working-directory: frontend
         run: npm ci --no-audit --no-fund
 
+      - name: Test routing and indexing policy
+        working-directory: frontend
+        run: node --test tests/routingIndexingContract.test.js
+
       - name: Build and validate staging frontend
         working-directory: frontend
         run: npm run build:staging
@@ -76,8 +80,8 @@ jobs:
             echo ""
             echo "| Field | Value |"
             echo "| --- | --- |"
-            echo "| Status | `$JOB_STATUS` |"
-            echo "| Source | `${GITHUB_SHA}` |"
-            echo "| Target base path | `/staging/` |"
+            printf '| Status | `%s` |\n' "$JOB_STATUS"
+            printf '| Source | `%s` |\n' "$GITHUB_SHA"
+            echo '| Target base path | `/staging/` |'
             echo "| Published | No |"
           } >> "$GITHUB_STEP_SUMMARY"
