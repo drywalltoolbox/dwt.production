@@ -3,6 +3,7 @@ import { X } from 'lucide-react';
 import Reviews from './Reviews';
 import ProductRating from './ProductRating.jsx';
 import { useCart } from '../../context/CartContext';
+import { trackViewItem } from '../../analytics/ecommerceEvents.js';
 import ProductImageGallery from './ProductImageGallery';
 import ProductVariationRail from './ProductVariationRail';
 import ProductDetailHeader from './ProductDetailHeader';
@@ -926,6 +927,21 @@ export default function ProductDetail({
 
     return meta;
   }, [variationAttributes, variations, selectedAttrs, computedData]);
+
+  // Both the full PDP and Quick View use this component. Re-renders and
+  // React Strict Mode do not count another view; changing the visible SKU does.
+  const lastMeasuredItem = useRef('');
+  useEffect(() => {
+    if (!product?.id || variationsHydrating) return;
+    const source = selectedVariation || product;
+    const identity = String(source.id || source.sku || product.id);
+    if (lastMeasuredItem.current === identity) return;
+    if (trackViewItem({
+      ...product,
+      ...source,
+      price: getCurrentDisplayPrice(source, { preferMin: !selectedVariation && Boolean(product.is_variable) }),
+    })) lastMeasuredItem.current = identity;
+  }, [product, selectedVariation, variationsHydrating]);
 
   if (!product) return null;
 
