@@ -84,7 +84,9 @@ final class DTB_CompatiblePartsController {
 			'permission_callback' => '__return_true',
 			'args'                => [
 				'schematicId' => [
-					'sanitize_callback' => 'sanitize_title',
+					'sanitize_callback' => static function ( $value ): string {
+						return sanitize_text_field( (string) $value );
+					},
 				],
 			],
 		] );
@@ -268,9 +270,9 @@ final class DTB_CompatiblePartsController {
 	 * schematicId format: {brand}--{group}  e.g. columbia--compound_tube
 	 */
 	public static function handle_schematic_parts( WP_REST_Request $request ): WP_REST_Response {
-		$schematic_id = sanitize_title( $request->get_param( 'schematicId' ) );
+		$raw_schematic_id = sanitize_text_field( (string) $request->get_param( 'schematicId' ) );
 
-		if ( '' === $schematic_id || ! str_contains( $schematic_id, '--' ) ) {
+		if ( 1 !== preg_match( '/^([a-zA-Z0-9_-]+)--([a-zA-Z0-9_-]+)$/D', $raw_schematic_id, $schematic_match ) ) {
 			return new WP_REST_Response(
 				dtb_error_envelope(
 					'invalid_schematic_id',
@@ -281,9 +283,8 @@ final class DTB_CompatiblePartsController {
 			);
 		}
 
-		[ $brand, $group ] = explode( '--', $schematic_id, 2 );
-		$brand = sanitize_title( $brand );
-		$group = sanitize_title( $group );
+		$brand = sanitize_title( $schematic_match[1] );
+		$group = sanitize_title( $schematic_match[2] );
 
 		if ( '' === $brand || '' === $group ) {
 			return new WP_REST_Response(
