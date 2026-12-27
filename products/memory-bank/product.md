@@ -1,60 +1,22 @@
-# Drywall Toolbox — Product Overview
+# Drywall Toolbox — product context
 
-## Purpose & Value Proposition
-Drywall Toolbox (DTB) is a headless ecommerce platform purpose-built for professional drywall contractors. It sells professional-grade drywall finishing tools and parts from brands like Columbia Taping Tools, TapeTech, Level5, Platinum, Dura-Stilts, Asgard, SurPro, and Graco.
+Drywall Toolbox serves professional drywall contractors with tools, replacement parts, compatible-part discovery, interactive diagrams and tool repair services. Its digital platform also supports customer accounts, order visibility, returns, support and operator workflows. These are product domains, not a guarantee that every feature, brand, provider or option is enabled in a particular environment.
 
-The platform differentiates through contractor-focused features: tool repair services, parts schematics with interactive hotspots, toolset builder, and a professional account dashboard — not just a generic storefront.
+## Customer journeys
 
-## Key Features & Capabilities
+- **Find and purchase:** browse or search the catalog, compare a tool or part, select an available variation and add it to a WooCommerce cart.
+- **Identify a replacement:** find the correct tool and schematic, use its callouts and part identities to resolve a compatible product, then review the product's actual availability. A diagram link alone is not evidence that a product can be purchased.
+- **Repair and support:** explore repair services and use the available intake, status, returns or support workflows. Check the active implementation and operational configuration before promising a specific service or turnaround.
+- **After purchase:** view the information available for an order and its fulfillment. WooCommerce is authoritative for order and refund state; provider systems own their respective downstream records.
 
-### Storefront
-- Product catalog with faceted search, brand/category filtering, and variation selection
-- Product detail pages with technical specifications, schematic diagrams, and compatible parts
-- Category landing pages with hero images
-- Toolset builder for curating contractor tool kits
+## People and operations
 
-### Checkout & Payments
-- WooCommerce-native checkout embedded in the React SPA via iframe/block bridge
-- Stripe payment processing with express checkout (Apple Pay, Google Pay, Affirm, Afterpay, Klarna)
-- Guest and authenticated checkout flows
-- Failed payment recovery
+Contractors need accurate product identity and fitment, readable diagrams, dependable purchasing and clear status. Store operators maintain catalog, media, repair, returns, order and integration workflows. Engineers maintain the storefront and backend boundaries described in [structure.md](structure.md).
 
-### Customer Account
-- JWT-authenticated account dashboard with tabs: orders, repairs, returns, rewards, addresses, settings
-- Order tracking with real-time event stream (SSE)
-- Return portal with status tracking
-- Support ticket system with customer-facing status
+## Product judgment
 
-### Repair Service
-- Multi-step repair submission workflow (tool selection → package → shipping quote → submit)
-- Repair status tracking with event timeline
-- Admin repair queue with SLA tracking
+Preserve exact manufacturer part numbers and compatibility evidence. Distinguish a replacement part from a complete tool and a verified fit from a possible match. Do not infer stock, price, payment options, delivery promises, service availability or a product claim from an old summary. Inspect current WooCommerce data and the responsible provider when the decision depends on those facts.
 
-### Schematics
-- Interactive tool schematics with part hotspots
-- Parts lookup and compatible parts resolution
-- Brand-organized schematic library
+## Sources and review
 
-### Visual Designer
-- Admin-facing design token editor for storefront surfaces (colors, typography, spacing)
-- Draft/publish/rollback revision system
-- Email studio for transactional email design
-- Live preview via preview session auth
-
-### Integrations
-- Veeqo: inventory sync, fulfillment projection, order status polling
-- QuickBooks: accounting pipeline, invoice sync, OAuth
-- Amazon SP-API: order notifications, messaging
-- eBay: fulfillment, messaging, OAuth
-
-### Operations & Admin
-- Custom WP admin shell with unified navigation
-- Deployment control center (GitHub release management via webhook)
-- Cache management tools (SiteGround optimizer integration)
-- System health dashboard with dependency checks
-- Launch readiness test suite (Python, Selenium)
-
-## Target Users
-- **Customers**: Professional drywall contractors purchasing tools, parts, and repair services
-- **Admins**: Store operators managing orders, repairs, returns, inventory, and integrations
-- **Developers**: Full-stack team maintaining the headless React + WordPress/WooCommerce architecture
+Derived from [repository operating contract](../../AGENTS.md), the active storefront and backend modules, and the [MU-plugin loader](../../drywalltoolbox/wp/wp-content/mu-plugins/00-dtb-loader.php). Reviewed against repository `main` at `f9e054e0756f9d8743f16fcb47974542a9542e1f` on 2026-12-27. Revisit when a customer journey, product domain or system owner changes. Live feature availability was not established by this review.
