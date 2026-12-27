@@ -81,6 +81,7 @@
 		.wp-block-woocommerce-checkout-shipping-methods-block
 	) :where(.wc-block-components-radio-control__option, .wc-block-checkout__shipping-method-option) {
 		min-height: 58px;
+		margin: 0 !important;
 		padding: 14px 12px 14px 15px !important;
 		margin: 0 !important;
 		border: 0 !important;
@@ -104,6 +105,7 @@
 		flex-grow: 0 !important;
 		column-gap: 14px !important;
 	}
+	body.woocommerce-checkout .wc-block-checkout__shipping-method-option:last-child { border-bottom: 0 !important; }
 	body.woocommerce-checkout .wc-block-checkout__shipping-method-option-title-wrapper {
 		min-width: 0;
 		align-items: center;
@@ -135,6 +137,7 @@
 	) :where(.wc-block-components-radio-control__option, .wc-block-checkout__shipping-method-option):has(input:checked) {
 		background-color: rgb(49 91 233 / 4%) !important;
 		box-shadow: none !important;
+		box-shadow: inset 3px 0 0 var(--dtb-checkout-blue-600) !important;
 	}
 	body.woocommerce-checkout .wp-block-woocommerce-checkout-payment-block .wc-block-components-radio-control-accordion-option {
 		min-height: 56px;
