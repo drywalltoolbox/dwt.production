@@ -5,12 +5,14 @@ on:
     paths:
       - 'drywalltoolbox/wp/wp-content/mu-plugins/**'
       - 'scripts/deployment/lint-mu-plugins.py'
+      - 'scripts/deployment/tests/ga4-commerce-measurement.php'
       - '.github/workflows/mu-plugin-php-syntax.yml'
   push:
     branches: [main]
     paths:
       - 'drywalltoolbox/wp/wp-content/mu-plugins/**'
       - 'scripts/deployment/lint-mu-plugins.py'
+      - 'scripts/deployment/tests/ga4-commerce-measurement.php'
       - '.github/workflows/mu-plugin-php-syntax.yml'
 
 permissions:
@@ -31,3 +33,6 @@ jobs:
           coverage: none
       - name: Lint tracked MU-plugin files
         run: python3 scripts/deployment/lint-mu-plugins.py --require-version 8.2
+
+      - name: Test native commerce measurement with offline fixtures
+        run: php scripts/deployment/tests/ga4-commerce-measurement.php
