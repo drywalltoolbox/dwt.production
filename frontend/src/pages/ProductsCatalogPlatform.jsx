@@ -1169,7 +1169,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
                 />
                 <div className="flex-1">
                   <div className="dtb-listing-toolbar mb-5 sm:mb-6">
-                    <button onClick={() => setShowFilters(!showFilters)} className="dtb-listing-toolbar__pill" aria-label={`Toggle filters${activeFilterCount > 0 ? ` (${activeFilterCount} active)` : ''}`}>
+                    <button type="button" onClick={() => setShowFilters(!showFilters)} className="dtb-listing-toolbar__pill" aria-label={`Filters${activeFilterCount > 0 ? ` (${activeFilterCount} active)` : ''}`} aria-expanded={showFilters} aria-haspopup="dialog">
                       <Filter size={18} />
                       <span>Filters</span>
                       {activeFilterCount > 0 && (
@@ -1246,7 +1246,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
 
               <div className="flex-1">
                 <div className="dtb-listing-toolbar mb-5 sm:mb-6">
-                  <button onClick={() => setShowFilters(!showFilters)} className="dtb-listing-toolbar__pill" aria-label={`Toggle filters${activeFilterCount > 0 ? ` (${activeFilterCount} active)` : ''}`}>
+                  <button type="button" onClick={() => setShowFilters(!showFilters)} className="dtb-listing-toolbar__pill" aria-label={`Filters${activeFilterCount > 0 ? ` (${activeFilterCount} active)` : ''}`} aria-expanded={showFilters} aria-haspopup="dialog">
                     <Filter size={18} />
                     <span>Filters</span>
                     {activeFilterCount > 0 && (
