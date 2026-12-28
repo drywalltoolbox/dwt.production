@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { shouldShowCompareAtPrice } from '../../utils/productPricing.js';
-import ProductRating from './ProductRating.jsx';
+import ProductRating, { getProductRatingActionLabel } from './ProductRating.jsx';
 import '../../styles/product-detail-overview.css';
 import '../../styles/product-detail-brand.css';
 
@@ -22,6 +22,8 @@ export default function ProductDetailHeader({
   effectiveSku,
   brandLabel,
   brandLogoSrc,
+  brandLogoWidth,
+  brandLogoHeight,
   brandLogoClassName = '',
   isOutOfStock,
   stockStatus = '',
@@ -62,6 +64,8 @@ export default function ProductDetailHeader({
           <img
             src={brandLogoSrc}
             alt={`${brandLabel || 'Product brand'} logo`}
+            width={brandLogoWidth}
+            height={brandLogoHeight}
             className={`dtb-pdp-header__brand-logo ${brandLogoClassName}`.trim()}
             loading="eager"
             decoding="async"
@@ -86,7 +90,7 @@ export default function ProductDetailHeader({
       <button
         type="button"
         onClick={onReviewsClick}
-        aria-label="Write a review"
+        aria-label={getProductRatingActionLabel(rating, ratingCount)}
         className="dtb-pdp-header__reviews dtb-pdp-header__reviews--inline"
       >
         <ProductRating rating={rating} ratingCount={ratingCount} />

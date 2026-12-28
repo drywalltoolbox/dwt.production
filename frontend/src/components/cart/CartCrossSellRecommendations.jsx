@@ -154,7 +154,7 @@ export default function CartCrossSellRecommendations({ cart, cartItems = [], com
                   pendingLabel="Adding…"
                   state={itemFeedback?.state === 'adding' ? 'adding' : itemFeedback?.state === 'added' ? 'added' : 'idle'}
                   productId={id}
-                  aria-label={`Add ${product.name || 'product'} to cart`}
+                  aria-label={`Add to cart — ${product.name || 'product'}`}
                   disabled={isMutating}
                   onClick={async () => {
                     setFeedback({ id, state: 'adding', message: `Adding ${product.name || 'product'} to your cart…` });

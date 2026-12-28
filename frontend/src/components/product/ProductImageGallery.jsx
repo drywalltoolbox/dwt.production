@@ -784,10 +784,12 @@ export default function ProductImageGallery({ product, parentProduct = null }) {
                 >
                   <img
                     src={image}
+                    srcSet={stableImageMeta[index]?.srcSet || undefined}
+                    sizes="64px"
                     alt={`Thumbnail ${index + 1}`}
                     width={64}
                     height={64}
-                    loading={index < 8 ? 'eager' : 'lazy'}
+                    loading={index < 4 ? 'eager' : 'lazy'}
                     decoding="async"
                     className="w-full h-full object-contain bg-white p-1"
                     onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = PLACEHOLDER_IMAGE; }}

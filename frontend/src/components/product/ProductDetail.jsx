@@ -1,7 +1,7 @@
 import { useMemo, useState, useEffect, useRef } from 'react';
 import { X } from 'lucide-react';
 import Reviews from './Reviews';
-import ProductRating from './ProductRating.jsx';
+import ProductRating, { getProductRatingActionLabel } from './ProductRating.jsx';
 import { useCart } from '../../context/CartContext';
 import { trackViewItem } from '../../analytics/ecommerceEvents.js';
 import ProductImageGallery from './ProductImageGallery';
@@ -24,6 +24,7 @@ import {
 import { setCachedVariations } from '../../utils/variationCache';
 import { fetchCatalogProductDetail } from '../../services/catalogPlatformCache.js';
 import { getBrandLogo } from '../../utils/brandAssets.js';
+import { HOME_BRAND_SECTION_LOGOS } from '../../generated/homeBrandSectionLogos.js';
 import { toProductDetailDTO } from '../../utils/catalogDtoAdapters.js';
 import { getSchematicLinkForProduct } from '../../data/schematicMappings';
 import { getWooCheckoutUrl } from '../../utils/checkoutUrl.js';
@@ -697,7 +698,7 @@ function ProductReviewsButton({ onClick, className = '', rating = 0, ratingCount
       type="button"
       onClick={onClick}
       className={`dtb-pdp-header__reviews ${className}`.trim()}
-      aria-label="Write a review"
+      aria-label={getProductRatingActionLabel(rating, ratingCount)}
     >
       <ProductRating rating={rating} ratingCount={ratingCount} />
     </button>
@@ -964,6 +965,11 @@ export default function ProductDetail({
   const effectiveName = effectiveProduct.name || product.name || '';
   const schematicLink = getSchematicLinkForProduct(effectiveProduct, { allowLegacyFallback: false });
   const brandLabel = getBrandLabel(product, effectiveProduct);
+  const brandLogoKey = String(brandLabel || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  const isTapeTechBrand = brandLogoKey === 'tapetech';
+  const brandLogoSrc = isTapeTechBrand
+    ? HOME_BRAND_SECTION_LOGOS.TapeTech
+    : (brandLabel ? getBrandLogo(brandLabel) : null);
   const productSummary = htmlToPlainText(
     effectiveProduct.short_description || product.short_description || '',
   ).trim();
@@ -1146,7 +1152,9 @@ export default function ProductDetail({
                   isOutOfStock={isOutOfStock}
                   stockStatus={effectiveStock}
                   brandLabel={brandLabel}
-                  brandLogoSrc={brandLabel ? getBrandLogo(brandLabel) : null}
+                  brandLogoSrc={brandLogoSrc}
+                  brandLogoWidth={isTapeTechBrand ? 482 : undefined}
+                  brandLogoHeight={isTapeTechBrand ? 144 : undefined}
                   brandLogoClassName="product-detail-brand-logo"
                   onBrandClick={(event) => {
                     if (!event.defaultPrevented && event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) onClose?.();
@@ -1251,12 +1259,14 @@ export default function ProductDetail({
             </div>
           </div>
 
-          {getBrandLogo(brandLabel) ? (
+          {brandLogoSrc ? (
             <div className="dtb-pdp-brand-banner">
               <img
-                src={getBrandLogo(brandLabel)}
+                src={brandLogoSrc}
                 alt={brandLabel}
                 className="dtb-pdp-brand-banner__logo"
+                width={isTapeTechBrand ? 482 : undefined}
+                height={isTapeTechBrand ? 144 : undefined}
               />
             </div>
           ) : null}

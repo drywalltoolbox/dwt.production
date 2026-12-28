@@ -1070,6 +1070,8 @@ export function RepairStartExperience() {
   }));
   const [photos, setPhotos] = useState([]);
   const [errors, setErrors] = useState({});
+  const errorSummaryRef = useRef(null);
+  const [errorFocusVersion, setErrorFocusVersion] = useState(0);
   const [submitted, setSubmitted] = useState(false);
   const formRef = useRef(null);
 
@@ -1204,6 +1206,10 @@ export function RepairStartExperience() {
   const clearErr = (field) =>
     setErrors((prev) => { const n = { ...prev }; delete n[field]; return n; });
 
+  useEffect(() => {
+    errorSummaryRef.current?.focus();
+  }, [errorFocusVersion]);
+
   /* ── per-step validation ── */
   function validate(s) {
     const errs = {};
@@ -1241,7 +1247,11 @@ export function RepairStartExperience() {
 
   function next() {
     const errs = validate(step);
-    if (Object.keys(errs).length) { setErrors(errs); return; }
+    if (Object.keys(errs).length) {
+      setErrors(errs);
+      setErrorFocusVersion((version) => version + 1);
+      return;
+    }
     setErrors({});
     const nextStep = step + 1;
     setStep(nextStep);
@@ -1271,6 +1281,7 @@ export function RepairStartExperience() {
       const errs = validate(s);
       if (Object.keys(errs).length) {
         setErrors(errs);
+        setErrorFocusVersion((version) => version + 1);
         setStep(s);
         formRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
         return;
@@ -1294,6 +1305,7 @@ export function RepairStartExperience() {
       const errs = validate(candidate);
       if (Object.keys(errs).length) {
         setErrors(errs);
+        setErrorFocusVersion((version) => version + 1);
         setStep(candidate);
         formRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
         return;
@@ -1471,6 +1483,29 @@ export function RepairStartExperience() {
             ) : (
               <form onSubmit={handleSubmit} noValidate>
                 <ProgressBar step={step} total={STEPS.length} onStepSelect={goToStep} />
+                {Object.keys(errors).length > 0 && (
+                  <div
+                    ref={errorSummaryRef}
+                    role="alert"
+                    aria-live="assertive"
+                    aria-labelledby="repair-error-summary-title"
+                    tabIndex={-1}
+                    style={{
+                      margin: '0 0 18px',
+                      padding: '12px 16px',
+                      border: '1px solid #fca5a5',
+                      borderRadius: '10px',
+                      background: '#fef2f2',
+                      color: '#991b1b',
+                      outlineOffset: '3px',
+                    }}
+                  >
+                    <strong id="repair-error-summary-title">Review the highlighted fields</strong>
+                    <ul style={{ margin: '6px 0 0', paddingLeft: '20px' }}>
+                      {Object.values(errors).map((message) => <li key={message}>{message}</li>)}
+                    </ul>
+                  </div>
+                )}
                 <SelectedPackageSummary pkg={selectedRepairPackage} formData={formData} step={step} />
 
                 {/* ── STEP 1: Contact Info ── */}
@@ -1496,8 +1531,7 @@ export function RepairStartExperience() {
                           type="text" className={inputCls}
                           placeholder="Jane Smith"
                           value={formData.fullName}
-                          onChange={set('fullName')}
-                          onFocus={() => clearErr('fullName')}
+                          onChange={(e) => { set('fullName')(e); clearErr('fullName'); }}
                           autoComplete="name"
                         />
                         {errors.fullName && <p id="repair-full-name-error" style={errStyle}>{errors.fullName}</p>}
@@ -1528,8 +1562,7 @@ export function RepairStartExperience() {
                           type="email" className={inputCls}
                           placeholder="you@example.com"
                           value={formData.email}
-                          onChange={set('email')}
-                          onFocus={() => clearErr('email')}
+                          onChange={(e) => { set('email')(e); clearErr('email'); }}
                           autoComplete="email"
                         />
                         {errors.email && <p id="repair-email-error" style={errStyle}>{errors.email}</p>}
@@ -1543,8 +1576,7 @@ export function RepairStartExperience() {
                           type="tel" className={inputCls}
                           placeholder="(555) 000-1234"
                           value={formData.phone}
-                          onChange={set('phone')}
-                          onFocus={() => clearErr('phone')}
+                          onChange={(e) => { set('phone')(e); clearErr('phone'); }}
                           autoComplete="tel"
                         />
                         {errors.phone && <p id="repair-phone-error" style={errStyle}>{errors.phone}</p>}
@@ -2461,7 +2493,7 @@ export function RepairStartExperience() {
 
                     {/* Submit error */}
                     {submitError && (
-                      <div style={{
+                      <div role="alert" aria-live="assertive" style={{
                         background: '#fef2f2',
                         border: '1px solid #fca5a5',
                         borderRadius: '12px',

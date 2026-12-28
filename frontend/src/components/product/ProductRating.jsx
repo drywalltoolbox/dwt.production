@@ -7,6 +7,14 @@ function numberOrZero(value) {
   return Number.isFinite(number) && number > 0 ? number : 0;
 }
 
+export function getProductRatingActionLabel(rating = 0, ratingCount = 0) {
+  const count = Math.floor(numberOrZero(ratingCount));
+  const average = count > 0 ? Math.min(5, numberOrZero(rating)) : 0;
+  return count > 0
+    ? `${average.toFixed(1)} (${count}) — Read reviews`
+    : 'No reviews yet — Read reviews';
+}
+
 function Star({ fill }) {
   return <span className="dtb-product-rating__star" aria-hidden="true"><svg viewBox="0 0 20 20"><path d={STAR_PATH} /></svg><span className="dtb-product-rating__star-fill" style={{ width: `${fill}%` }}><svg viewBox="0 0 20 20"><path d={STAR_PATH} /></svg></span></span>;
 }

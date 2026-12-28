@@ -276,7 +276,7 @@ export default function StorefrontProductTile({ product, cardProduct, onOpenModa
                   <Eye size={15} aria-hidden="true" />
                 </button>
               )}
-              {!isVariable && !outOfStock ? <AddToCartButton onClick={handleAddButtonClick} className="dtb-search-result__action" size="card" label="Add" productId={displayProduct.id} aria-label={`Add ${name} to cart`} data-dtb-card-action="add" /> : null}
+              {!isVariable && !outOfStock ? <AddToCartButton onClick={handleAddButtonClick} className="dtb-search-result__action" size="card" label="Add" productId={displayProduct.id} aria-label={`Add to cart — ${name}`} data-dtb-card-action="add" /> : null}
             </div>
           </div>
         </div>
@@ -381,7 +381,7 @@ export default function StorefrontProductTile({ product, cardProduct, onOpenModa
             </span>
           </button>
         ) : (
-          <AddToCartButton onClick={handleAddButtonClick} disabled={outOfStock} className="dtb-product-card__action dtb-product-card__action--mobile-icon" size="card" label="Add" productId={displayProduct.id} aria-label={`Add ${name} to cart`} data-dtb-card-action="add"><span className="dtb-card-action__desktop-label">Add to Cart</span><span className="dtb-card-action__mobile-label">Add to cart</span></AddToCartButton>
+          <AddToCartButton onClick={handleAddButtonClick} disabled={outOfStock} className="dtb-product-card__action dtb-product-card__action--mobile-icon" size="card" label="Add" productId={displayProduct.id} aria-label={`Add to cart — ${name}`} data-dtb-card-action="add"><span className="dtb-card-action__desktop-label">Add to Cart</span><span className="dtb-card-action__mobile-label">Add to cart</span></AddToCartButton>
         )}
         </div>}
         </div>
