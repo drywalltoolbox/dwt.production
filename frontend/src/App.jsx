@@ -25,7 +25,7 @@ import { initializeWebpackPublicPath } from './setWebpackPublicPath.js';
 import Home from './pages/Home.jsx';
 
 const HOMEPAGE_SIGNUP_CTA_SEEN_KEY = 'dtb:homepage-signup-cta-seen:v1';
-const HOMEPAGE_SIGNUP_CTA_DELAY_MS = 900;
+const HOMEPAGE_SIGNUP_CTA_DELAY_MS = 12000;
 const HomepageSignupCTA = lazy(() => import('./components/cta/HomepageSignupCTA.jsx'));
 
 initializeWebpackPublicPath();
@@ -487,9 +487,18 @@ function HomepageSignupCtaController() {
 
     let mounted = true;
     let timer;
+    let browsingStarted = false;
+    const deferOffer = () => {
+      browsingStarted = true;
+      clearTimeout(timer);
+    };
+    window.addEventListener('pointerdown', deferOffer, { passive: true });
+    window.addEventListener('keydown', deferOffer);
+    window.addEventListener('wheel', deferOffer, { passive: true });
+    window.addEventListener('touchmove', deferOffer, { passive: true });
 
     getSignupOffer().then((offer) => {
-      if (!mounted || offer?.active !== true || offer?.campaign_id !== 'welcome-10-first-order') return;
+      if (!mounted || browsingStarted || offer?.active !== true || offer?.campaign_id !== 'welcome-10-first-order') return;
       setSignupOffer(offer);
       timer = setTimeout(() => setShowSignupCta(true), HOMEPAGE_SIGNUP_CTA_DELAY_MS);
     }).catch(() => {
@@ -499,6 +508,10 @@ function HomepageSignupCtaController() {
     return () => {
       mounted = false;
       clearTimeout(timer);
+      window.removeEventListener('pointerdown', deferOffer);
+      window.removeEventListener('keydown', deferOffer);
+      window.removeEventListener('wheel', deferOffer);
+      window.removeEventListener('touchmove', deferOffer);
     };
   }, []);
 

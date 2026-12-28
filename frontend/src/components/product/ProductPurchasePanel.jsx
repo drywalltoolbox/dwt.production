@@ -9,9 +9,7 @@ export default function ProductPurchasePanel({
   onQuantityChange,
   onAddToCart,
   canAddToCart,
-  isOutOfStock,
-  needsVariation,
-  hasCompleteSelection,
+  purchaseLabel = 'Add to Cart',
   addToCartState = 'idle',
   expressCheckout = null,
   setSummary = null,
@@ -25,11 +23,6 @@ export default function ProductPurchasePanel({
   };
 
   const purchaseBusy = addToCartState === 'adding' || addToCartState === 'added';
-  const addToCartLabel = isOutOfStock
-    ? 'Out of Stock'
-    : needsVariation && !hasCompleteSelection
-      ? 'Select Options'
-      : 'Add to Cart';
   const includedItemCount = Number.isInteger(setSummary?.itemCount) && setSummary.itemCount > 0
     ? setSummary.itemCount
     : 0;
@@ -104,7 +97,7 @@ export default function ProductPurchasePanel({
           disabled={!canAddToCart || purchaseBusy}
           className="dtb-pdp-add-to-cart"
           size="wide"
-          label={addToCartLabel}
+          label={purchaseLabel}
           state={addToCartState}
           feedbackMode="controlled"
         />

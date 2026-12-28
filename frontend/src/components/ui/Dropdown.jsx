@@ -84,6 +84,8 @@ export default function Dropdown({
   id,
   triggerRef,
   required = false,
+  invalid = false,
+  describedBy,
   fitViewport = false,
   value,
   onChange,
@@ -98,6 +100,7 @@ export default function Dropdown({
   const [isOpen, setIsOpen] = useState(false);
   const [placement, setPlacement] = useState({ above: false, maxHeight: 360 });
   const containerRef = useRef(null);
+  const focusOptionOnOpen = useRef(false);
   const visibleOptions = useMemo(() => dedupeOptions(options), [options]);
   const selectedOption = options.find((o) => o.value === value);
 
@@ -115,6 +118,14 @@ export default function Dropdown({
     const handler = (e) => { if (e.key === 'Escape') setIsOpen(false); };
     document.addEventListener('keydown', handler);
     return () => document.removeEventListener('keydown', handler);
+  }, [isOpen]);
+
+  useEffect(() => {
+    if (!isOpen || !focusOptionOnOpen.current) return;
+    focusOptionOnOpen.current = false;
+    const options = containerRef.current?.querySelectorAll('[role="option"]');
+    const selected = containerRef.current?.querySelector('[role="option"][aria-selected="true"]');
+    (selected || options?.[0])?.focus();
   }, [isOpen]);
 
   const toggle = () => {
@@ -135,7 +146,11 @@ export default function Dropdown({
     }
     setIsOpen((o) => !o);
   };
-  const select = (val) => { onChange(val); setIsOpen(false); };
+  const select = (val, keyboard = false) => {
+    onChange(val);
+    setIsOpen(false);
+    if (keyboard) containerRef.current?.querySelector('button[aria-haspopup="listbox"]')?.focus();
+  };
 
   return (
     <div
@@ -160,7 +175,19 @@ export default function Dropdown({
         id={id}
         ref={triggerRef}
         aria-required={required || undefined}
+        aria-invalid={invalid || undefined}
+        aria-describedby={describedBy}
         onClick={toggle}
+        onKeyDown={(event) => {
+          if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
+          event.preventDefault();
+          if (isOpen) {
+            containerRef.current?.querySelector('[role="option"][aria-selected="true"], [role="option"]')?.focus();
+          } else {
+            focusOptionOnOpen.current = true;
+            toggle();
+          }
+        }}
         disabled={disabled}
         aria-haspopup="listbox"
         aria-expanded={isOpen}
@@ -193,6 +220,22 @@ export default function Dropdown({
         {isOpen && (
           <Motion.div
             role="listbox"
+            onKeyDown={(event) => {
+              const options = Array.from(event.currentTarget.querySelectorAll('[role="option"]'));
+              const index = options.indexOf(document.activeElement);
+              if (event.key === 'Escape') {
+                event.preventDefault();
+                event.stopPropagation();
+                setIsOpen(false);
+                containerRef.current?.querySelector('button[aria-haspopup="listbox"]')?.focus();
+              } else if (['ArrowDown', 'ArrowUp', 'Home', 'End'].includes(event.key) && options.length) {
+                event.preventDefault();
+                const target = event.key === 'Home' ? 0 : event.key === 'End' ? options.length - 1
+                  : event.key === 'ArrowDown' ? (index + 1) % options.length
+                    : (index <= 0 ? options.length - 1 : index - 1);
+                options[target]?.focus();
+              }
+            }}
             initial={{ opacity: 0, y: fitViewport && placement.above ? 8 : -8, scale: 0.985 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: fitViewport && placement.above ? 4 : -4, scale: 0.992 }}
@@ -216,7 +259,7 @@ export default function Dropdown({
                   type="button"
                   role="option"
                   aria-selected={isSelected}
-                  onClick={() => select(option.value)}
+                  onClick={(event) => select(option.value, event.detail === 0)}
                   style={{
                     display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '10px',
                     width: '100%', padding: '9px 12px', borderRadius: '8px', border: 'none',

@@ -1,5 +1,5 @@
 import BackButton from '../components/shared/BackButton.jsx';
-import { useState, useRef, useCallback, useMemo, useEffect } from 'react';
+import { useState, useRef, useCallback, useMemo, useEffect, useId } from 'react';
 import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import { m as Motion } from 'framer-motion';
 import { PackageCheck } from 'lucide-react';
@@ -300,10 +300,12 @@ const MAINTENANCE_SCHEDULE = [
 /* ─────────────────────────────────────────────────────────────────────────────
    Reusable labelled field wrapper
    ───────────────────────────────────────────────────────────────────────── */
-function Field({ label, required, optional, children, hint }) {
+function Field({ label, required, optional, children, hint, htmlFor }) {
+  const labelId = useId();
+  const Label = htmlFor ? 'label' : 'div';
   return (
-    <div className="form-group" style={{ marginBottom: '14px' }}>
-      <label className="machined-label" style={{ color: 'var(--primary-600)', marginBottom: 4, display: 'inline-flex', alignItems: 'baseline', gap: '6px' }}>
+    <div className="form-group" role={htmlFor ? undefined : 'group'} aria-labelledby={htmlFor ? undefined : labelId} style={{ marginBottom: '14px' }}>
+      <Label id={labelId} htmlFor={htmlFor} className="machined-label" style={{ color: 'var(--primary-600)', marginBottom: 4, display: 'inline-flex', alignItems: 'baseline', gap: '6px' }}>
         <span>
           {label}{required && <span style={{ color: '#ef4444', marginLeft: 3 }}>*</span>}
         </span>
@@ -312,7 +314,7 @@ function Field({ label, required, optional, children, hint }) {
             Optional
           </span>
         )}
-      </label>
+      </Label>
       {hint && (
         <p style={{
           fontSize: '0.7rem',
@@ -1283,6 +1285,20 @@ export function RepairStartExperience() {
 
   async function handleSubmit(e) {
     e.preventDefault();
+    if (submitting) return;
+    if (step !== 5) {
+      next();
+      return;
+    }
+    for (let candidate = 1; candidate <= 4; candidate += 1) {
+      const errs = validate(candidate);
+      if (Object.keys(errs).length) {
+        setErrors(errs);
+        setStep(candidate);
+        formRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+      }
+    }
     setSubmitError('');
     setSubmitting(true);
 
@@ -1382,8 +1398,8 @@ export function RepairStartExperience() {
                 Submit a Repair Inquiry
               </h2>
               <p className="repair-intake-description">
-                Fill out the form below. We will send your quote and estimated turnaround
-                within 24 hours after your tool is delivered and checked in at our shop.
+                Fill out the form below. After your tool arrives and is checked in,
+                our team will inspect it and provide the next steps and estimated turnaround.
               </p>
             </div>
           )}
@@ -1414,8 +1430,8 @@ export function RepairStartExperience() {
                 secondaryAction={{ label: 'Browse Parts & Schematics', to: '/parts' }}
               >
                 <p style={{ fontSize: '0.9rem', color: '#64748b', margin: '0 0 8px', lineHeight: 1.6 }}>
-                  Our service team will contact you at <strong>{formData.email}</strong> with your quote and
-                  estimated turnaround within 24 hours after your tool is delivered and checked in at our shop.
+                  After your tool is delivered and checked in, our service team will contact you at{' '}
+                  <strong>{formData.email}</strong> about the inspection and estimated turnaround.
                 </p>
                 {orderResult?.public_token && (
                   <p style={{ fontSize: '0.9rem', color: '#64748b', margin: '0 0 8px', lineHeight: 1.6 }}>
@@ -1441,8 +1457,8 @@ export function RepairStartExperience() {
                       { step: '1', text: 'Our team reviews your request and confirms the next steps and repair-center shipping address.' },
                       { step: '2', text: 'Pack each tool securely in a sturdy box. Include a printed copy of this request if possible.' },
                       { step: '3', text: formData.inboundShippingMethod === 'local_pickup_dropoff' ? 'Use the free local pickup or drop-off arrangement confirmed by our team.' : 'Arrange and pay for shipment of each tool to us. Use a carrier and service that meet your needs, and keep your tracking number.' },
-                      { step: '4', text: 'We diagnose your tool and send you a quote. No work begins until you approve pricing.' },
-                      { step: '5', text: 'Repaired tool ships back to you within 1–3 weeks depending on parts availability.' },
+                      { step: '4', text: 'We inspect your tool and follow the approval option you selected for the work.' },
+                      { step: '5', text: 'We keep you informed about the repair and return arrangements.' },
                     ].map((item) => (
                       <li key={item.step}>
                         <span className="dtb-success-sheet__checklist-badge">{item.step}</span>
@@ -1472,8 +1488,11 @@ export function RepairStartExperience() {
                       gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
                       gap: '0 20px',
                     }}>
-                      <Field label="Full Name" required>
+                      <Field label="Full Name" required htmlFor="repair-full-name">
                         <input
+                          id="repair-full-name"
+                          aria-invalid={Boolean(errors.fullName)}
+                          aria-describedby={errors.fullName ? 'repair-full-name-error' : undefined}
                           type="text" className={inputCls}
                           placeholder="Jane Smith"
                           value={formData.fullName}
@@ -1481,11 +1500,12 @@ export function RepairStartExperience() {
                           onFocus={() => clearErr('fullName')}
                           autoComplete="name"
                         />
-                        {errors.fullName && <p style={errStyle}>{errors.fullName}</p>}
+                        {errors.fullName && <p id="repair-full-name-error" style={errStyle}>{errors.fullName}</p>}
                       </Field>
 
-                      <Field label="Company / Business" optional>
+                      <Field label="Company / Business" optional htmlFor="repair-company">
                         <input
+                          id="repair-company"
                           type="text" className={inputCls}
                           placeholder="Acme Drywall Co."
                           value={formData.company}
@@ -1500,8 +1520,11 @@ export function RepairStartExperience() {
                       gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
                       gap: '0 20px',
                     }}>
-                      <Field label="Email Address" required>
+                      <Field label="Email Address" required htmlFor="repair-email">
                         <input
+                          id="repair-email"
+                          aria-invalid={Boolean(errors.email)}
+                          aria-describedby={errors.email ? 'repair-email-error' : undefined}
                           type="email" className={inputCls}
                           placeholder="you@example.com"
                           value={formData.email}
@@ -1509,11 +1532,14 @@ export function RepairStartExperience() {
                           onFocus={() => clearErr('email')}
                           autoComplete="email"
                         />
-                        {errors.email && <p style={errStyle}>{errors.email}</p>}
+                        {errors.email && <p id="repair-email-error" style={errStyle}>{errors.email}</p>}
                       </Field>
 
-                      <Field label="Phone Number" required>
+                      <Field label="Phone Number" required htmlFor="repair-phone">
                         <input
+                          id="repair-phone"
+                          aria-invalid={Boolean(errors.phone)}
+                          aria-describedby={errors.phone ? 'repair-phone-error' : undefined}
                           type="tel" className={inputCls}
                           placeholder="(555) 000-1234"
                           value={formData.phone}
@@ -1521,7 +1547,7 @@ export function RepairStartExperience() {
                           onFocus={() => clearErr('phone')}
                           autoComplete="tel"
                         />
-                        {errors.phone && <p style={errStyle}>{errors.phone}</p>}
+                        {errors.phone && <p id="repair-phone-error" style={errStyle}>{errors.phone}</p>}
                       </Field>
                     </div>
                   </div>
@@ -1538,10 +1564,11 @@ export function RepairStartExperience() {
                     </p>
 
                     {/* ── Brand ── */}
-                    <Field label="Brand" required>
+                    <Field label="Brand" required htmlFor="repair-tool-brand">
                       {brandIsCustom ? (
                         <>
                           <input
+                            id="repair-tool-brand" aria-invalid={Boolean(errors.toolBrand)} aria-describedby={errors.toolBrand ? 'repair-tool-brand-error' : undefined}
                             type="text"
                             className={inputCls}
                             placeholder="e.g. Renegade, Ames, Custom Brand…"
@@ -1560,6 +1587,7 @@ export function RepairStartExperience() {
                         </>
                       ) : (
                         <Dropdown
+                          id="repair-tool-brand" required invalid={Boolean(errors.toolBrand)} describedBy={errors.toolBrand ? 'repair-tool-brand-error' : undefined}
                           value={formData.toolBrand}
                           placeholder="Select a brand..."
                           options={[
@@ -1588,17 +1616,18 @@ export function RepairStartExperience() {
                           }}
                         />
                       )}
-                      {errors.toolBrand && <p style={errStyle}>{errors.toolBrand}</p>}
+                      {errors.toolBrand && <p id="repair-tool-brand-error" style={errStyle}>{errors.toolBrand}</p>}
                     </Field>
 
                     {/* ── Category + Model — catalog path (known brand) ── */}
                     {!brandIsCustom && formData.toolBrand && (
                       <>
                         {/* Category */}
-                        <Field label="Tool Category" required>
+                        <Field label="Tool Category" required htmlFor="repair-tool-category">
                           {categoryIsCustom ? (
                             <>
                               <input
+                                id="repair-tool-category" aria-invalid={Boolean(errors.toolCategory)} aria-describedby={errors.toolCategory ? 'repair-tool-category-error' : undefined}
                                 type="text"
                                 className={inputCls}
                                 placeholder="e.g. Flat Box, Auto Taper, Pump…"
@@ -1616,6 +1645,7 @@ export function RepairStartExperience() {
                             </>
                           ) : (
                             <Dropdown
+                              id="repair-tool-category" required invalid={Boolean(errors.toolCategory)} describedBy={errors.toolCategory ? 'repair-tool-category-error' : undefined}
                               value={formData.toolCategory}
                               placeholder="Select a tool category..."
                               options={[
@@ -1637,15 +1667,16 @@ export function RepairStartExperience() {
                               }}
                             />
                           )}
-                          {errors.toolCategory && <p style={errStyle}>{errors.toolCategory}</p>}
+                          {errors.toolCategory && <p id="repair-tool-category-error" style={errStyle}>{errors.toolCategory}</p>}
                         </Field>
 
                         {/* Model — catalog dropdown when category is known */}
                         {!categoryIsCustom && formData.toolCategory && (
-                          <Field label="Tool Model" required>
+                          <Field label="Tool Model" required htmlFor="repair-tool-model">
                             {modelIsCustom ? (
                               <>
                                 <input
+                                  id="repair-tool-model" aria-invalid={Boolean(errors.toolModel)} aria-describedby={errors.toolModel ? 'repair-tool-model-error' : undefined}
                                   type="text"
                                   className={inputCls}
                                   placeholder="e.g. model name, number, or description"
@@ -1662,6 +1693,7 @@ export function RepairStartExperience() {
                               </>
                             ) : (
                               <Dropdown
+                                id="repair-tool-model" required invalid={Boolean(errors.toolModel)} describedBy={errors.toolModel ? 'repair-tool-model-error' : undefined}
                                 value={formData.toolModel}
                                 placeholder="Select the specific model..."
                                 options={[
@@ -1681,14 +1713,15 @@ export function RepairStartExperience() {
                                 }}
                               />
                             )}
-                            {errors.toolModel && <p style={errStyle}>{errors.toolModel}</p>}
+                            {errors.toolModel && <p id="repair-tool-model-error" style={errStyle}>{errors.toolModel}</p>}
                           </Field>
                         )}
 
                         {/* Model freetext when category is custom — shown inline below category input */}
                         {categoryIsCustom && (
-                          <Field label="Tool Model / Name" optional>
+                          <Field label="Tool Model / Name" optional htmlFor="repair-custom-model-category">
                             <input
+                              id="repair-custom-model-category"
                               type="text"
                               className={inputCls}
                               placeholder="e.g. ProBox 10-inch, Model #XB-200"
@@ -1707,17 +1740,19 @@ export function RepairStartExperience() {
                         gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
                         gap: '0 20px',
                       }}>
-                        <Field label="Tool Type / Category" required hint="e.g. Flat Box, Taper, Pump…">
+                        <Field label="Tool Type / Category" required htmlFor="repair-custom-category" hint="e.g. Flat Box, Taper, Pump…">
                           <input
+                            id="repair-custom-category" aria-invalid={Boolean(errors.toolCategory)} aria-describedby={errors.toolCategory ? 'repair-custom-category-error' : undefined}
                             type="text" className={inputCls}
                             placeholder="e.g. Finishing Box"
                             value={formData.toolCategory}
                             onChange={(e) => { set('toolCategory')(e); clearErr('toolCategory'); }}
                           />
-                          {errors.toolCategory && <p style={errStyle}>{errors.toolCategory}</p>}
+                          {errors.toolCategory && <p id="repair-custom-category-error" style={errStyle}>{errors.toolCategory}</p>}
                         </Field>
-                        <Field label="Tool Model / Name" hint="Model number, size, or description">
+                        <Field label="Tool Model / Name" htmlFor="repair-custom-model-brand" hint="Model number, size, or description">
                           <input
+                            id="repair-custom-model-brand"
                             type="text" className={inputCls}
                             placeholder="e.g. ProBox 10-inch"
                             value={formData.toolModel}
@@ -1732,8 +1767,9 @@ export function RepairStartExperience() {
                       gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
                       gap: '0 20px',
                     }}>
-                      <Field label="Serial Number" optional>
+                      <Field label="Serial Number" optional htmlFor="repair-serial">
                         <input
+                          id="repair-serial"
                           type="text" className={inputCls}
                           placeholder="e.g. COL-2024-XXXXX"
                           value={formData.serialNumber}
@@ -1741,8 +1777,9 @@ export function RepairStartExperience() {
                         />
                       </Field>
 
-                      <Field label="Approximate Tool Age">
+                      <Field label="Approximate Tool Age" htmlFor="repair-tool-age">
                         <Dropdown
+                          id="repair-tool-age"
                           value={formData.toolAge}
                           placeholder="Unknown / Not sure"
                           options={[
@@ -1862,6 +1899,7 @@ export function RepairStartExperience() {
                             <button
                               key={option.value}
                               type="button"
+                              aria-pressed={active}
                               onClick={() => setFormData((prev) => ({ ...prev, approvalMode: option.value }))}
                               style={{
                                 textAlign: 'left',
@@ -1898,8 +1936,9 @@ export function RepairStartExperience() {
                       )}
                     </Field>
 
-                    <Field label="Warranty / Coverage Review" hint="Select whether this repair should be handled as standard paid service or reviewed for possible coverage.">
+                    <Field label="Warranty / Coverage Review" htmlFor="repair-warranty" hint="Select whether this repair should be handled as standard paid service or reviewed for possible coverage.">
                       <Dropdown
+                        id="repair-warranty"
                         value={formData.warrantyRequested}
                         placeholder="Standard paid repair service"
                         options={WARRANTY_REQUEST_OPTIONS}
@@ -1909,8 +1948,9 @@ export function RepairStartExperience() {
                     </Field>
 
                     {(formData.warrantyRequested === 'yes' || formData.warrantyRequested === 'not_sure') && (
-                      <Field label="Purchase Date" optional>
+                      <Field label="Purchase Date" optional htmlFor="repair-purchase-date">
                         <input
+                          id="repair-purchase-date"
                           type="date"
                           className={inputCls}
                           value={formData.purchaseDate}
@@ -1924,8 +1964,9 @@ export function RepairStartExperience() {
                       gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
                       gap: '0 20px',
                     }}>
-                      <Field label="Priority Level" required>
+                      <Field label="Priority Level" required htmlFor="repair-priority">
                         <Dropdown
+                          id="repair-priority" required invalid={Boolean(errors.priority)} describedBy={errors.priority ? 'repair-priority-error' : undefined}
                           value={formData.priority}
                           placeholder="Select priority..."
                           options={[
@@ -1939,12 +1980,13 @@ export function RepairStartExperience() {
                             clearErr('priority');
                           }}
                         />
-                        {errors.priority && <p style={errStyle}>{errors.priority}</p>}
+                        {errors.priority && <p id="repair-priority-error" style={errStyle}>{errors.priority}</p>}
                       </Field>
                     </div>
 
-                    <Field label="When Did the Issue Start?">
+                    <Field label="When Did the Issue Start?" htmlFor="repair-issue-start">
                       <Dropdown
+                        id="repair-issue-start"
                         value={formData.issueStart}
                         placeholder="Not sure / N/A"
                         options={[
@@ -2030,9 +2072,10 @@ export function RepairStartExperience() {
                       </div>
                     </Field>
 
-                    <Field label="Details & Notes" required hint="Describe symptoms, sounds, leaks, damage, and prior repair history. Tip: photograph your tool before shipping — it speeds up diagnosis.">
+                    <Field label="Details & Notes" required htmlFor="repair-issue-description" hint="Describe symptoms, sounds, leaks, damage, and prior repair history. Tip: photograph your tool before shipping — it speeds up diagnosis.">
                       <div style={{ position: 'relative' }}>
                         <textarea
+                          id="repair-issue-description" aria-invalid={Boolean(errors.issueDescription)} aria-describedby={errors.issueDescription ? 'repair-issue-description-error' : undefined}
                           rows="6"
                           className="machined-textarea text-black"
                           placeholder="e.g. The pump is losing pressure mid-use, valve seal leaking at base connection. Previously repaired 6 months ago…"
@@ -2072,7 +2115,7 @@ export function RepairStartExperience() {
                           ))}
                         </div>
                       )}
-                      {errors.issueDescription && <p style={errStyle}>{errors.issueDescription}</p>}
+                      {errors.issueDescription && <p id="repair-issue-description-error" style={errStyle}>{errors.issueDescription}</p>}
                     </Field>
                   </div>
                 )}
@@ -2098,8 +2141,9 @@ export function RepairStartExperience() {
                       gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
                       gap: '0 20px',
                     }}>
-                      <Field label="How will the tool get to our repair center?">
+                      <Field label="How will the tool get to our repair center?" htmlFor="repair-inbound-method">
                         <Dropdown
+                          id="repair-inbound-method"
                           value={formData.inboundShippingMethod}
                           options={[
                             { value: 'customer_pays_carrier', label: 'I will ship it and pay the carrier' },
@@ -2110,8 +2154,9 @@ export function RepairStartExperience() {
                         />
                       </Field>
 
-                      <Field label="Return Preference">
+                      <Field label="Return Preference" htmlFor="repair-return-preference">
                         <Dropdown
+                          id="repair-return-preference"
                           value={formData.returnShippingPreference}
                           options={[
                             { value: 'standard', label: 'Standard return shipping' },
@@ -2124,8 +2169,9 @@ export function RepairStartExperience() {
                       </Field>
                     </div>
 
-                    <Field label="Old Parts">
+                    <Field label="Old Parts" htmlFor="repair-old-parts">
                       <Dropdown
+                        id="repair-old-parts"
                         value={formData.oldPartsReturn}
                         options={[
                           { value: 'discard', label: 'Recycle or discard replaced parts' },
@@ -2173,55 +2219,60 @@ export function RepairStartExperience() {
                     </div>
 
                     {/* Address fields */}
-                    <Field label="Street Address" required>
+                    <Field label="Street Address" required htmlFor="repair-address">
                       <input
+                        id="repair-address" aria-invalid={Boolean(errors.address)} aria-describedby={errors.address ? 'repair-address-error' : undefined}
                         type="text" className={inputCls}
                         placeholder="123 Main St"
                         value={formData.address}
                         onChange={(e) => { set('address')(e); clearErr('address'); }}
                         autoComplete="street-address"
                       />
-                      {errors.address && <p style={errStyle}>{errors.address}</p>}
+                      {errors.address && <p id="repair-address-error" style={errStyle}>{errors.address}</p>}
                     </Field>
 
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '0 20px' }}>
-                      <Field label="City" required>
+                      <Field label="City" required htmlFor="repair-city">
                         <input
+                          id="repair-city" aria-invalid={Boolean(errors.city)} aria-describedby={errors.city ? 'repair-city-error' : undefined}
                           type="text" className={inputCls}
                           placeholder="Sacramento"
                           value={formData.city}
                           onChange={(e) => { set('city')(e); clearErr('city'); }}
                           autoComplete="address-level2"
                         />
-                        {errors.city && <p style={errStyle}>{errors.city}</p>}
+                        {errors.city && <p id="repair-city-error" style={errStyle}>{errors.city}</p>}
                       </Field>
 
-                      <Field label="State / Province" required>
+                      <Field label="State / Province" required htmlFor="repair-state">
                         <input
+                          id="repair-state" aria-invalid={Boolean(errors.state)} aria-describedby={errors.state ? 'repair-state-error' : undefined}
                           type="text" className={inputCls}
                           placeholder="CA"
                           value={formData.state}
                           onChange={(e) => { set('state')(e); clearErr('state'); }}
                           autoComplete="address-level1"
                         />
-                        {errors.state && <p style={errStyle}>{errors.state}</p>}
+                        {errors.state && <p id="repair-state-error" style={errStyle}>{errors.state}</p>}
                       </Field>
                     </div>
 
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '0 20px' }}>
-                      <Field label="ZIP / Postal Code" required>
+                      <Field label="ZIP / Postal Code" required htmlFor="repair-postal-code">
                         <input
+                          id="repair-postal-code" aria-invalid={Boolean(errors.zip)} aria-describedby={errors.zip ? 'repair-postal-code-error' : undefined}
                           type="text" className={inputCls}
                           placeholder="95814"
                           value={formData.zip}
                           onChange={(e) => { set('zip')(e); clearErr('zip'); }}
                           autoComplete="postal-code"
                         />
-                        {errors.zip && <p style={errStyle}>{errors.zip}</p>}
+                        {errors.zip && <p id="repair-postal-code-error" style={errStyle}>{errors.zip}</p>}
                       </Field>
 
-                      <Field label="Country">
+                      <Field label="Country" htmlFor="repair-country">
                         <Dropdown
+                          id="repair-country"
                           value={formData.country}
                           options={[
                             { value: 'US', label: 'United States' },
@@ -2404,8 +2455,8 @@ export function RepairStartExperience() {
                       lineHeight: 1.6, margin: '0 0 8px 0',
                     }}>
                       By submitting this request you agree that our service team may contact you via your
-                      preferred method to discuss repair options, pricing, and scheduling. No charges are
-                      incurred until you approve a quote.
+                      preferred method to discuss repair options, pricing, and scheduling. Work follows
+                      the approval option selected above.
                     </p>
 
                     {/* Submit error */}

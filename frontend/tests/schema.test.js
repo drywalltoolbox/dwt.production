@@ -78,6 +78,14 @@ test('catalog adapters preserve supplied MPNs through schema generation', () => 
   assert.equal('mpn' in buildProductSchema(product, [], [missing]).hasVariant[0], false);
 });
 
+test('a variation without a SKU does not inherit its parent identity', () => {
+  const parent = { id: 40, sku: 'PARENT', name: 'Tool' };
+  const variant = toLegacyVariationDTO({ id: 41, price: { value: 20 } }, parent);
+  assert.equal(variant.sku, '');
+  assert.equal(variant.part_number, '');
+  assert.equal('sku' in buildProductSchema(parent, [], [variant], variant), false);
+});
+
 test('unknown inventory remains omitted from structured data', () => {
   for (const stock_status of ['', 'unknown', null]) {
     const schema = buildProductSchema({ id: 30, name: 'Unknown stock', price: '3.00', stock_status });

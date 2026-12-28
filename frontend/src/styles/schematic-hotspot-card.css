@@ -706,6 +706,15 @@
 }
 
 .schematic-hotspot-card__request-cta { flex: 1 1 auto; }
+.schematic-hotspot-card__details-link {
+  display: inline-block;
+  padding: 6px 0;
+  color: #1b3d78;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 .schematic-hotspot-card__view-link {
   display: inline-flex;
   min-height: 38px;

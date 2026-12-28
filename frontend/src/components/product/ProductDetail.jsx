@@ -13,6 +13,7 @@ import ShippingCutoffBanner from './ShippingCutoffBanner.jsx';
 import ProductInformationAccordion from './ProductInformationAccordion.jsx';
 import ProductSpecTable from './ProductSpecTable';
 import { getProductSpecifications } from '../../utils/productSpecifications';
+import { getProductPurchaseState } from '../../utils/productPurchaseState.js';
 import { getProductVariations } from '../../services/api';
 import {
   canonicalizeAttributeValue,
@@ -490,7 +491,8 @@ function getCompareAtPrice(source) {
 
 function getVariantStatus(variation) {
   if (!variation) return 'unavailable';
-  return variation.stock_status === 'outofstock' ? 'sold-out' : 'available';
+  if (variation.stock_status === 'outofstock') return 'sold-out';
+  return variation.purchasable === false ? 'unavailable' : 'available';
 }
 
 function buildInitialVariationSelection({ autoSelectDefaultVariation, initialSelectedAttrs, seededVariations }) {
@@ -965,9 +967,17 @@ export default function ProductDetail({
   const productSummary = htmlToPlainText(
     effectiveProduct.short_description || product.short_description || '',
   ).trim();
-  const effectiveSku = effectiveProduct.sku || product.sku || '';
-  const effectiveStock = effectiveProduct.stock_status || product.stock_status || '';
+  // Parent identity and aggregate stock do not describe an individual variant.
+  // Keep missing variation data unknown rather than presenting the parent as
+  // the selected item, and avoid promising stock before a selection is made.
+  const effectiveSku = selectedVariation ? (selectedVariation.sku || '') : (product.sku || '');
+  const effectiveStock = selectedVariation
+    ? (selectedVariation.stock_status || '')
+    : (product.is_variable ? '' : (product.stock_status || ''));
   const isOutOfStock = effectiveStock === 'outofstock';
+  const isPurchasable = selectedVariation
+    ? selectedVariation.purchasable !== false
+    : product.purchasable !== false;
   const detailProductUrl = product?.slug
     ? `/products/${product.slug}${selectedVariation?.id ? `?variant=${encodeURIComponent(selectedVariation.id)}` : ''}`
     : '';
@@ -981,7 +991,8 @@ export default function ProductDetail({
     return value != null && (typeof value !== 'string' || value.trim() !== '');
   });
 
-  const canAddToCart = !isOutOfStock && (!needsVariation || Boolean(selectedVariation && hasCompleteSelection));
+  const purchaseState = getProductPurchaseState({ isOutOfStock, isPurchasable, needsVariation, hasCompleteSelection, hasMatchingVariation: Boolean(selectedVariation), variationsLoading });
+  const canAddToCart = purchaseState.allowed;
 
   const handleAddToCart = async () => {
     if (!canAddToCart || addToCartState !== 'idle') return;
@@ -1202,9 +1213,7 @@ export default function ProductDetail({
                   buyNowState={buyNowState}
                   canBuyNow={canAddToCart}
                   canAddToCart={canAddToCart}
-                  isOutOfStock={isOutOfStock}
-                  needsVariation={needsVariation}
-                  hasCompleteSelection={hasCompleteSelection}
+                  purchaseLabel={purchaseState.label}
                   isWishlisted={isWishlisted}
                   onToggleWishlist={() => setIsWishlisted((prev) => !prev)}
                   setSummary={!detailTabs.hidden ? setSummary : null}

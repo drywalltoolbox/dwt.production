@@ -81,7 +81,12 @@ export default function ProductInformationAccordion({ description, features, spe
     { key: 'features', title: 'Features', Icon: ClipboardList, content: features || <p>Product features are not separately listed.</p> },
     { key: 'specs', title: 'Specifications', Icon: Ruler, content: specs || <p>No additional specifications are listed.</p> },
     { key: 'shipping', title: 'Shipping & Returns', Icon: Truck, content: (
-      <p>Shipping charges are calculated at checkout. <Link to="/shipping-policy">Shipping policy</Link> · <Link to="/return-policy">Returns policy</Link></p>
+      <p>
+        Shipping charges are calculated at checkout. Eligible unused items may be
+        returned within 45 days of the invoice date; approval and a Return ID are
+        required before shipping. Conditions and exclusions apply.{' '}
+        <Link to="/shipping-policy">Shipping policy</Link> · <Link to="/return-policy">Returns policy</Link>
+      </p>
     ) },
   ];
 

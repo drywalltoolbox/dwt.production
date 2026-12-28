@@ -16,7 +16,7 @@
  * response may still be cached or deployed.
  */
 import { useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { CheckCircle2, Mail, MessageSquareText, Minus, Plus, Send, ShoppingCart, UserRound, X } from 'lucide-react';
 import { apiClient } from '../../api/client';
 import { useCart } from '../../context/CartContext';
@@ -184,6 +184,7 @@ function PartRequestForm({ part, schematicContext, displayName, displayCode, ima
 
 export default function SchematicHotspotCard({ part, schematicContext, isMobile = false, onClose, onAddToCart, addingToCart }) {
   const { addToCart } = useCart();
+  const location = useLocation();
   const [localAdding, setLocalAdding] = useState(false);
   const [quantity, setQuantity] = useState(1);
   const [requestOpen, setRequestOpen] = useState(false);
@@ -232,12 +233,18 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
     && wcProduct?.purchasable !== false
     && stockStatus !== 'outofstock';
   const effectiveProductUrl = resolveHotspotProductUrl(wcProduct, part.product_url || '');
+  const diagramOrigin = {
+    path: `${location.pathname}${location.search}`,
+    title: schematicContext?.title || '',
+    sku: wcProduct?.sku || part.sku || '',
+  };
   const isAdding = addingToCart === part.part_ref || localAdding;
 
   const priceLabel = canAddToCart ? `$${parsedPrice.toFixed(2)}` : null;
   const titleNode = effectiveProductUrl ? (
     <Link
       to={effectiveProductUrl}
+      state={{ diagramOrigin }}
       onClick={(e) => e.stopPropagation()}
       style={{ color: 'inherit', textDecoration: 'none' }}
       className="hotspot-modal-title-link"
@@ -358,6 +365,17 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
               </div>
             ) : null}
 
+            {canAddToCart && effectiveProductUrl ? (
+              <Link
+                to={effectiveProductUrl}
+                state={{ diagramOrigin }}
+                onClick={(event) => { event.stopPropagation(); onClose?.(); }}
+                className="schematic-hotspot-card__details-link"
+              >
+                {effectiveProductUrl === '/products' ? 'Browse parts' : 'View product details'}
+              </Link>
+            ) : null}
+
             {isMobile && canAddToCart ? (
               <div className="schematic-hotspot-card__price-group">
                 <span className="schematic-hotspot-card__price">{priceLabel}</span>
@@ -421,6 +439,7 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
               {effectiveProductUrl ? (
                 <Link
                   to={effectiveProductUrl}
+                  state={{ diagramOrigin }}
                   onClick={(event) => { event.stopPropagation(); onClose?.(); }}
                   className="schematic-hotspot-card__view-link"
                 >

@@ -122,9 +122,9 @@ export default function ProductDetailPage() {
     const nextPath = routeSlug ? `/products/${product.slug}/${encodeURIComponent(routeSlug)}` : `/products/${product.slug}`;
     const nextSearch = buildVariantSearch(location.search, null);
     if (location.pathname !== nextPath || location.search !== nextSearch) {
-      navigate({ pathname: nextPath, search: nextSearch }, { replace: true });
+      navigate({ pathname: nextPath, search: nextSearch }, { replace: true, state: location.state });
     }
-  }, [legacyVariationAttributes, location.pathname, location.search, navigate, product?.slug, resolvedInitialVariation, variations, urlVariantId]);
+  }, [legacyVariationAttributes, location.pathname, location.search, location.state, navigate, product?.slug, resolvedInitialVariation, variations, urlVariantId]);
 
   useEffect(() => {
     let cancelled = false;
@@ -148,6 +148,13 @@ export default function ProductDetailPage() {
   }, [product?.id, resolvedInitialVariation, urlVariantId, variations]);
 
   const selectedVariation = locallySelectedVariation || resolvedInitialVariation;
+  const diagramOrigin = location.state?.diagramOrigin;
+  const diagramReturnPath = typeof diagramOrigin?.path === 'string'
+    && /^\/parts(?:\/|\?|$)/.test(diagramOrigin.path)
+    && diagramOrigin.sku
+    && String(diagramOrigin.sku).toLowerCase() === String(product?.sku || '').toLowerCase()
+    ? diagramOrigin.path
+    : '';
   const repairSku = product?.is_variable
     ? (selectedVariation?.sku || '')
     : (selectedVariation?.sku || product?.sku || '');
@@ -196,8 +203,11 @@ export default function ProductDetailPage() {
     const routeSlug = getVariationRouteSlug(variation, variations);
     const nextPath = routeSlug ? `${base}/${encodeURIComponent(routeSlug)}` : base;
     const search = buildVariantSearch(location.search, null);
-    navigate({ pathname: nextPath, search }, { replace: true });
-  }, [location.search, navigate, product?.slug, slug, variations]);
+    if ((location.pathname === base || location.pathname.startsWith(`${base}/`))
+      && (location.pathname !== nextPath || location.search !== search)) {
+      navigate({ pathname: nextPath, search }, { replace: true, state: location.state });
+    }
+  }, [location.pathname, location.search, location.state, navigate, product?.slug, slug, variations]);
 
   const productSchema = useMemo(
     () => product ? buildProductSchema(product, [], variations, selectedVariation) : null,
@@ -324,6 +334,13 @@ export default function ProductDetailPage() {
       />
 
       <div className="dtb-product-page-shell dtb-container dtb-container--wide py-6 sm:py-8">
+        {diagramReturnPath ? (
+          <p className="mb-4 text-sm">
+            <Link className="font-semibold text-blue-700 underline underline-offset-2" to={diagramReturnPath}>
+              Return to {diagramOrigin.title || 'parts diagram'}
+            </Link>
+          </p>
+        ) : null}
         <ProductDetail
           product={product}
           breadcrumbItems={breadcrumbItems}
