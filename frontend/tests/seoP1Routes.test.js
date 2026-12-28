@@ -22,10 +22,11 @@ test('production catalogue redirect precedes internal routing and directory hand
   const root = readFileSync(new URL('../../drywalltoolbox/.htaccess', import.meta.url), 'utf8');
   const frontend = readFileSync(new URL('../.htaccess', import.meta.url), 'utf8');
   assert.equal(root, frontend);
-  assert.match(root, /RewriteCond %\{REQUEST_METHOD\} \^\(\?:GET\|HEAD\)\$\r?\n  RewriteRule \^catalogues\$ \/catalogues\/ \[R=301,L,NE\]/);
-  assert.ok(root.indexOf('RewriteRule ^catalogues$') < root.indexOf('RewriteRule ^catalogues/?$'));
+  assert.match(root, /RewriteCond %\{REQUEST_METHOD\} \^\(\?:GET\|HEAD\)\$\r?\n  RewriteRule \^catalogues\/\$ \/catalogues \[R=301,L,NE\]/);
+  assert.ok(root.indexOf('RewriteRule ^catalogues/$') < root.indexOf('RewriteRule ^catalogues/?$'));
   assert.ok(root.indexOf('RewriteRule ^catalogues/?$') < root.indexOf('RewriteCond %{REQUEST_FILENAME} -f [OR]'));
-  assert.doesNotMatch(root, /DirectorySlash\s+Off/i);
+  assert.match(root, /<If "%\{REQUEST_URI\} =~ m#\^\/catalogues\(\?:\/\[a-z0-9_-\]\+\)\?\$#">\r?\n\s+DirectorySlash Off/);
+  assert.match(root, /Options -Indexes/);
 });
 
 

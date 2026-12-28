@@ -298,11 +298,11 @@ if (existingDirectoryGuardPosition < 0 || catalogueRouteRules.some((rule) => {
 }
 
 if (appEnv === 'production') {
-  const catalogueRedirect = /RewriteCond %\{REQUEST_METHOD\} \^\(\?:GET\|HEAD\)\$\r?\n  RewriteRule \^catalogues\$ \/catalogues\/ \[R=301,L,NE\]/;
+  const catalogueRedirect = /RewriteCond %\{REQUEST_METHOD\} \^\(\?:GET\|HEAD\)\$\r?\n  RewriteRule \^catalogues\/\$ \/catalogues \[R=301,L,NE\]/;
   const catalogueRedirectPosition = emitted.search(catalogueRedirect);
   const cataloguePosition = emitted.indexOf('RewriteRule ^catalogues/?$ wp/index.php?dtb_storefront=1 [QSA,L]');
   if (catalogueRedirectPosition < 0 || cataloguePosition < catalogueRedirectPosition) {
-    throw new Error('The catalogue hub must redirect read requests to its slash canonical before internal routing.');
+    throw new Error('The catalogue hub must redirect read requests to its no-slash canonical before internal routing.');
   }
   const sharedRootRoutingPath = path.join(repositoryRoot, 'drywalltoolbox', '.htaccess');
   const sharedRootRouting = fs.readFileSync(sharedRootRoutingPath, 'utf8');

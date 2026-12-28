@@ -9,6 +9,14 @@ Options -Indexes
 Options +FollowSymLinks
 FileETag None
 
+# Catalogue page routes overlap physical image directories. Disable the
+# directory slash fixup only on those page URLs; directory listing stays off.
+<IfModule mod_dir.c>
+  <If "%{REQUEST_URI} =~ m#^/catalogues(?:/[a-z0-9_-]+)?$#">
+    DirectorySlash Off
+  </If>
+</IfModule>
+
 ErrorDocument 400 /errors/400.html
 ErrorDocument 401 /errors/401.html
 ErrorDocument 402 /errors/402.html
@@ -257,10 +265,12 @@ ErrorDocument 511 /errors/511.html
   RewriteRule ^wp-cron\.php$ wp/wp-cron.php [L,QSA]
   RewriteRule ^xmlrpc\.php$ wp/xmlrpc.php [L,QSA]
 
-  # Catalogue page assets create a physical /catalogues/ directory. Route the
-  # catalogue index and viewer before the existing-directory short circuit.
+  # Catalogue image assets live in physical directories. Route only the index
+  # and viewer pages before the directory guard; asset paths remain unchanged.
   RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
-  RewriteRule ^catalogues$ /catalogues/ [R=301,L,NE]
+  RewriteRule ^catalogues/$ /catalogues [R=301,L,NE]
+  RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+  RewriteRule ^catalogues/([a-z0-9_-]+)/$ /catalogues/$1 [R=301,L,NE]
   RewriteRule ^catalogues/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^catalogues/[^/]+/?$ index.html [QSA,L]
 
@@ -277,6 +287,20 @@ ErrorDocument 511 /errors/511.html
   RewriteCond %{REQUEST_URI} \.(?:php|css|js|mjs|map|json|webmanifest|png|jpe?g|gif|webp|avif|svg|ico|woff2?|ttf|otf|eot|pdf|txt|xml)$ [NC,OR]
   RewriteCond %{REQUEST_URI} ^/\.well-known/ [NC]
   RewriteRule ^ - [R=404,L]
+
+  # Canonical public storefront routes use no trailing slash. Limit redirects
+  # to read requests and known route families; checkout, APIs, and assets keep
+  # their own routing contracts.
+  RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+  RewriteRule ^(parts|schematics|help|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|contact|repairs|repairs/start|repairs/packages)/$ /$1 [R=301,L,NE]
+  RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+  RewriteRule ^(products/brands(?:/[a-zA-Z0-9_-]+){0,3})/$ /$1 [R=301,L,NE]
+  RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+  RewriteRule ^(category/[a-zA-Z0-9_-]+)/$ /$1 [R=301,L,NE]
+  RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+  RewriteRule ^(parts/(?:brands|schematics|[a-z0-9-]+-parts)(?:/[a-z0-9_-]+){1,6})/$ /$1 [R=301,L,NE]
+  RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+  RewriteRule ^(resource-center(?:/[a-z0-9-]+)?)/$ /$1 [R=301,L,NE]
 
   # Serve only registered storefront route shapes from the React shell.
   # Static editorial routes use the manifest; guide articles resolve to
@@ -301,7 +325,7 @@ ErrorDocument 511 /errors/511.html
   RewriteRule ^schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?/$ /parts/schematics/$1/$2$3 [R=301,L,NE]
   RewriteRule ^schematics/([a-z0-9_-]+)/([a-z0-9_-]+)(/[a-z0-9-]+)?$ wp/index.php?dtb_storefront=1 [QSA,L]
   # Retired guide path: send readers to the existing tape-failure troubleshooting section.
-  RewriteRule ^resource-center/why-drywall-tape-bubbles-cracks-peels/?$ /resource-center/how-to-tape-drywall-joints/ [R=301,L,NE]
+  RewriteRule ^resource-center/why-drywall-tape-bubbles-cracks-peels/?$ /resource-center/how-to-tape-drywall-joints [R=301,L,NE]
   RewriteRule ^resource-center(?:/[a-z0-9-]+)?/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^help/guides(?:/[a-z0-9-]+)?/?$ wp/index.php?dtb_storefront=1 [QSA,L]
   RewriteRule ^(parts|schematics|help|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|contact|catalogues|repairs|repairs/start|repairs/packages)/?$ wp/index.php?dtb_storefront=1 [QSA,L]

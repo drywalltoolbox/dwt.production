@@ -19,9 +19,10 @@ test('existing production and staging rules meet separate indexing policies', ()
 });
 
 test('manifest routing allows only precise dedicated routes and legacy schematics redirect', () => {
+  const publicRule = 'RewriteRule ^(parts|schematics|help|calculators|shipping-policy|returns|return-policy|policies|terms-of-service|privacy-policy|contact|catalogues|repairs|repairs/start|repairs/packages)/?$';
   assert.doesNotThrow(() => assertProductionManifestRouting(root, manifest));
   assert.throws(() => assertProductionManifestRouting(root.replace('^resource-center(?:/[a-z0-9-]+)?/?$', '^resource-center/?$'), manifest));
-  assert.throws(() => assertProductionManifestRouting(root.replace('parts|schematics|help', 'parts|help'), manifest));
-  assert.throws(() => assertProductionManifestRouting(root.replace('parts|schematics|help', 'parts|schematics|help|unexpected'), manifest));
+  assert.throws(() => assertProductionManifestRouting(root.replace(publicRule, publicRule.replace('parts|schematics|help', 'parts|help')), manifest));
+  assert.throws(() => assertProductionManifestRouting(root.replace(publicRule, publicRule.replace('parts|schematics|help', 'parts|schematics|help|unexpected')), manifest));
   assert.throws(() => assertProductionManifestRouting(root, { ...manifest, routes: { ...manifest.routes, '/schematics': {} } }));
 });
