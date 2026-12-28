@@ -7,8 +7,8 @@ export default function Help() {
   const { pathname, search } = useLocation();
   const path = pathname.replace(/\/+$/, '');
   const params = new URLSearchParams(search);
-  if (path === '/help/guides') return <Navigate to={'/resource-center/' + search} replace />;
-  if (path.startsWith('/help/guides/')) return <Navigate to={path.replace('/help/guides/', '/resource-center/') + '/' + search} replace />;
+  if (path === '/help/guides') return <Navigate to={'/resource-center' + search} replace />;
+  if (path.startsWith('/help/guides/')) return <Navigate to={path.replace('/help/guides/', '/resource-center/').replace(/\/$/, '') + search} replace />;
   if (path === '/help' && params.get('view') === 'search') return <HelpSearch />;
   if (path === '/help' && (params.get('view') === 'faqs' || params.has('category'))) return <HelpTopics />;
   return <HelpCenterHome />;

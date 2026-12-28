@@ -189,7 +189,7 @@ JS;
 		if ( empty( $query->posts ) ) { echo '<tr><td colspan="5">No DTB Blog posts yet.</td></tr>'; }
 		foreach ( $query->posts as $item ) {
 			$edit = add_query_arg( [ 'action' => 'edit', 'post' => $item->ID ], $url );
-			$public = 'publish' === $item->post_status ? home_url( '/resource-center/' . rawurlencode( $item->post_name ) . '/' ) : '';
+			$public = 'publish' === $item->post_status ? home_url( '/resource-center/' . rawurlencode( $item->post_name ) ) : '';
 			$trash = wp_nonce_url( admin_url( 'admin-post.php?action=dtb_blog_trash&post=' . $item->ID ), 'dtb_blog_trash_' . $item->ID );
 			echo '<tr><td><strong><a href="' . esc_url( $edit ) . '">' . esc_html( get_the_title( $item ) ?: '(untitled)' ) . '</a></strong></td><td>' . esc_html( ucfirst( $item->post_status ) ) . '</td><td>' . esc_html( get_post_modified_time( get_option( 'date_format' ), false, $item ) ) . '</td><td>' . ( $public ? '<a href="' . esc_url( $public ) . '" target="_blank" rel="noopener">View</a>' : '—' ) . '</td><td><a href="' . esc_url( $trash ) . '" onclick="return confirm(\'Move this post to Trash?\')">Trash</a></td></tr>';
 		}
@@ -219,7 +219,7 @@ JS;
 			<div class="dtb-blog-grid">
 				<section class="dtb-blog-panel">
 					<p><label for="dtb-blog-title">Article title</label><input id="dtb-blog-title" name="post_title" type="text" required maxlength="240" value="<?php echo esc_attr( $title ); ?>" /></p>
-					<p><label for="dtb-blog-slug">URL slug</label><input id="dtb-blog-slug" name="post_name" type="text" maxlength="200" value="<?php echo esc_attr( $slug ); ?>" /><span class="dtb-blog-help">Public URL: /resource-center/{slug}/</span></p>
+					<p><label for="dtb-blog-slug">URL slug</label><input id="dtb-blog-slug" name="post_name" type="text" maxlength="200" value="<?php echo esc_attr( $slug ); ?>" /><span class="dtb-blog-help">Public URL: /resource-center/{slug}</span></p>
 					<p><label for="dtb-blog-excerpt">Search and card description</label><textarea id="dtb-blog-excerpt" name="post_excerpt" rows="3" maxlength="500"><?php echo esc_textarea( $excerpt ); ?></textarea></p>
 					<p><label for="dtb-blog-html">Custom blog post HTML</label><input id="dtb-blog-import" type="file" accept=".html,text/html" /><span id="dtb-blog-import-status" class="dtb-blog-help" role="status" aria-live="polite">Import a local .html file or paste a blog post body. Scripts, forms, iframes, and unsafe markup are removed when saved. Use one H1 matching the blog post title.</span><textarea id="dtb-blog-html" name="post_content" required><?php echo esc_textarea( $html ); ?></textarea></p>
 					<div class="dtb-blog-actions"><button type="button" class="button" data-dtb-blog-preview>Preview custom HTML</button><span id="dtb-blog-preview-status" class="dtb-blog-help" role="status" aria-live="polite">Preview runs in a sandbox with scripts disabled.</span></div>
@@ -232,7 +232,7 @@ JS;
 						<p><label for="dtb-blog-seo-title">SEO title</label><input id="dtb-blog-seo-title" name="seo_title" type="text" maxlength="160" value="<?php echo esc_attr( $seo_title ); ?>" /></p>
 						<p><label for="dtb-blog-seo-description">SEO description</label><textarea id="dtb-blog-seo-description" name="seo_description" rows="4" maxlength="320"><?php echo esc_textarea( $seo_desc ); ?></textarea></p>
 						<p><label><input name="noindex" type="checkbox" value="1" <?php checked( $noindex ); ?> /> Keep out of search and the sitemap</label></p>
-						<div class="dtb-blog-actions"><button class="button button-primary" type="submit">Save blog post</button><?php if ( $id > 0 ) : ?><a class="button" href="<?php echo esc_url( home_url( '/resource-center/' . rawurlencode( $slug ) . '/' ) ); ?>" target="_blank" rel="noopener">Open public URL</a><?php endif; ?></div>
+						<div class="dtb-blog-actions"><button class="button button-primary" type="submit">Save blog post</button><?php if ( $id > 0 ) : ?><a class="button" href="<?php echo esc_url( home_url( '/resource-center/' . rawurlencode( $slug ) ) ); ?>" target="_blank" rel="noopener">Open public URL</a><?php endif; ?></div>
 					</section>
 				</aside>
 			</div>

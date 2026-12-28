@@ -387,7 +387,7 @@ final class DTB_GuideContentController {
 				$title = trim( wp_strip_all_tags( get_the_title( $post ) ) );
 				$image = self::featured_image( $post->ID );
 				if ( '' !== $title && '' !== $post->post_name && '' !== $image['src'] ) {
-					$links[] = '<li><a href="' . esc_url( home_url( '/resource-center/' . rawurlencode( $post->post_name ) . '/' ) ) . '">' . esc_html( $title ) . '</a></li>';
+					$links[] = '<li><a href="' . esc_url( home_url( '/resource-center/' . rawurlencode( $post->post_name ) ) ) . '">' . esc_html( $title ) . '</a></li>';
 				}
 			}
 		}
@@ -398,7 +398,7 @@ final class DTB_GuideContentController {
 		return [
 			'title'       => 'Drywall Resource Center – Guides, Tips & Techniques | Drywall Toolbox',
 			'description' => 'Practical guides, professional techniques, and expert insights for your tools and projects.',
-			'canonical'   => home_url( '/resource-center/' ),
+			'canonical'   => home_url( '/resource-center' ),
 			'content'     => $content,
 			'method'      => strtoupper( (string) ( $_SERVER['REQUEST_METHOD'] ?? 'GET' ) ),
 			'noindex'     => false,
@@ -427,7 +427,7 @@ final class DTB_GuideContentController {
 			return [];
 		}
 
-		$canonical = home_url( '/resource-center/' . rawurlencode( $slug ) . '/' );
+		$canonical = home_url( '/resource-center/' . rawurlencode( $slug ) );
 		$author_id = absint( $post->post_author );
 		$author    = $author_id > 0 ? get_the_author_meta( 'display_name', $author_id ) : '';
 		$image     = self::featured_image( $post->ID );
@@ -435,7 +435,7 @@ final class DTB_GuideContentController {
 			return [];
 		}
 		$body      = wp_kses_post( apply_filters( 'the_content', $post->post_content ) );
-		$content   = '<main class="dtb-home-static-fallback dtb-route-static-content dtb-guide-static-content help-page help-article-page help-guide-page"><nav class="help-breadcrumbs" aria-label="Breadcrumb"><a href="' . esc_url( home_url( '/help' ) ) . '">Help Center</a><span aria-hidden="true">›</span><a href="' . esc_url( home_url( '/resource-center/' ) ) . '">Resource Center</a><span aria-hidden="true">›</span><span aria-current="page">' . esc_html( $title ) . '</span></nav>';
+		$content   = '<main class="dtb-home-static-fallback dtb-route-static-content dtb-guide-static-content help-page help-article-page help-guide-page"><nav class="help-breadcrumbs" aria-label="Breadcrumb"><a href="' . esc_url( home_url( '/help' ) ) . '">Help Center</a><span aria-hidden="true">›</span><a href="' . esc_url( home_url( '/resource-center' ) ) . '">Resource Center</a><span aria-hidden="true">›</span><span aria-current="page">' . esc_html( $title ) . '</span></nav>';
 		$content  .= '<article class="help-guide-article"><header class="help-guide-article__header"><span class="help-section-eyebrow">Drywall Toolbox · Resource Center</span><h1>' . esc_html( $title ) . '</h1><p class="help-guide-article__excerpt">' . esc_html( $description ) . '</p><p class="help-guide-article__meta">';
 		$content  .= '<time datetime="' . esc_attr( get_post_time( DATE_W3C, true, $post ) ) . '">Published ' . esc_html( get_post_time( get_option( 'date_format' ), false, $post ) ) . '</time>';
 		if ( '' !== $author ) {
@@ -467,7 +467,7 @@ final class DTB_GuideContentController {
 			'itemListElement' => [
 				[ '@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => home_url( '/' ) ],
 				[ '@type' => 'ListItem', 'position' => 2, 'name' => 'Help Center', 'item' => home_url( '/help' ) ],
-				[ '@type' => 'ListItem', 'position' => 3, 'name' => 'Resource Center', 'item' => home_url( '/resource-center/' ) ],
+				[ '@type' => 'ListItem', 'position' => 3, 'name' => 'Resource Center', 'item' => home_url( '/resource-center' ) ],
 				[ '@type' => 'ListItem', 'position' => 4, 'name' => $title, 'item' => $canonical ],
 			],
 		];
@@ -537,7 +537,7 @@ final class DTB_GuideContentController {
 			if ( ! $item instanceof WP_Post || $item->ID === $post->ID || '' === $item->post_name || (bool) get_post_meta( $item->ID, self::META_NOINDEX, true ) ) {
 				continue;
 			}
-			$html .= '<li><a href="' . esc_url( home_url( '/resource-center/' . rawurlencode( $item->post_name ) . '/' ) ) . '">' . esc_html( get_the_title( $item ) ) . '</a></li>';
+			$html .= '<li><a href="' . esc_url( home_url( '/resource-center/' . rawurlencode( $item->post_name ) ) ) . '">' . esc_html( get_the_title( $item ) ) . '</a></li>';
 		}
 		$prefix = '<nav aria-label="Related guides"><h2>Related guides</h2><ul>';
 		return $html === $prefix ? '' : $html . '</ul></nav>';

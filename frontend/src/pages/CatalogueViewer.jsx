@@ -17,7 +17,7 @@ export default function CatalogueViewer() {
           noindex
           title="Catalogue not found"
           description="The catalogue you asked for is not available. Browse the available product catalogues."
-          canonical="/catalogues/"
+          canonical="/catalogues"
         />
         <h1>Catalogue not found</h1>
         <p>
@@ -25,7 +25,7 @@ export default function CatalogueViewer() {
           or shop the full range instead.
         </p>
         <p>
-          <Link to="/catalogues/">Browse all catalogues</Link>
+          <Link to="/catalogues">Browse all catalogues</Link>
           {' · '}
           <Link to="/products">Shop products</Link>
         </p>
@@ -38,11 +38,11 @@ export default function CatalogueViewer() {
       <SEOHead
         title={catalogue.title}
         description={catalogue.description}
-        canonical={`/catalogues/${catalogue.slug}/`}
+        canonical={`/catalogues/${catalogue.slug}`}
       />
       <Breadcrumb items={[
         { label: 'Home', path: '/' },
-        { label: 'Catalogues', path: '/catalogues/' },
+        { label: 'Catalogues', path: '/catalogues' },
         { label: catalogue.brand },
       ]} className="dtb-breadcrumb-bar--compact" />
       <header className="catalogues-reader-heading">

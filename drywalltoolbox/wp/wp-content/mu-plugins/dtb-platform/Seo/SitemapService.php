@@ -218,7 +218,7 @@ final class DTB_SitemapService {
 				'parts_brands' => class_exists( 'DTB_StorefrontRouteRenderer' ) && DTB_StorefrontRouteRenderer::schematic_detail_routes_enabled(),
 			] ) )
 			: '';
-		$cache_key  = 'drywall_cache_sitemap_' . md5( 'resource-center-blog-route-policy-v4|' . $generation . '|' . $type . '|' . $page . '|' . home_url( '/' ) . '|' . $route_version );
+		$cache_key  = 'drywall_cache_sitemap_' . md5( 'resource-center-blog-route-policy-v5|' . $generation . '|' . $type . '|' . $page . '|' . home_url( '/' ) . '|' . $route_version );
 		$cached     = get_transient( $cache_key );
 		if ( is_string( $cached ) && '' !== $cached ) {
 			return $cached;

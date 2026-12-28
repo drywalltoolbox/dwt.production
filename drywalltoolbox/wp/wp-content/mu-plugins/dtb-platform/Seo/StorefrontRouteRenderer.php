@@ -253,7 +253,7 @@ final class DTB_StorefrontRouteRenderer {
 			if ( '' !== $guide_slug && class_exists( 'DTB_BlogContentController' ) && ! DTB_BlogContentController::find_published_article( $guide_slug ) ) {
 				self::not_found();
 			}
-			$target     = home_url( '/resource-center/' . ( '' !== $guide_slug ? rawurlencode( $guide_slug ) . '/' : '' ) );
+			$target     = home_url( '/resource-center' . ( '' !== $guide_slug ? '/' . rawurlencode( $guide_slug ) : '' ) );
 			$query      = wp_parse_url( $request_uri, PHP_URL_QUERY );
 			if ( is_string( $query ) && '' !== $query ) {
 				$target .= '?' . $query;
@@ -535,7 +535,7 @@ final class DTB_StorefrontRouteRenderer {
 			self::unavailable();
 		}
 
-		$canonical = home_url( '/catalogues' === $path ? '/catalogues/' : $path );
+		$canonical = home_url( $path );
 		$title     = $route['title'] . ' | Drywall Toolbox';
 		if ( '/' === $path ) {
 			$title = $route['title'];

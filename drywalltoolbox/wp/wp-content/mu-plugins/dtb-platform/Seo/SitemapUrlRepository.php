@@ -30,7 +30,7 @@ final class DTB_SitemapUrlRepository {
 			'/repairs'          => 'repairs',
 			'/repairs/packages' => 'repair-packages',
 			'/help'             => 'help',
-			'/resource-center/' => 'resource-center',
+			'/resource-center'  => 'resource-center',
 			'/calculators'      => 'calculators',
 			'/shipping-policy'  => 'shipping-policy',
 			'/return-policy'    => 'return-policy',
@@ -45,10 +45,6 @@ final class DTB_SitemapUrlRepository {
 	public static function static_urls(): array {
 		$urls = [];
 		foreach ( array_keys( self::static_routes() ) as $path ) {
-			// The catalogue hub shares its path with a physical asset directory.
-			if ( '/catalogues' === $path ) {
-				$path = '/catalogues/';
-			}
 			$urls[] = [ 'loc' => home_url( $path ) ];
 		}
 		return $urls;
@@ -92,7 +88,7 @@ final class DTB_SitemapUrlRepository {
 				continue;
 			}
 			$urls[] = [
-				'loc'     => home_url( '/resource-center/' . rawurlencode( $post->post_name ) . '/' ),
+				'loc'     => home_url( '/resource-center/' . rawurlencode( $post->post_name ) ),
 				'lastmod' => get_post_modified_time( DATE_W3C, true, $post ),
 			];
 		}

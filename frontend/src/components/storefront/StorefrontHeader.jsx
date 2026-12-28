@@ -290,7 +290,7 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
     {
       id: 'resources',
       label: 'Resources',
-      landingTo: '/resource-center/',
+      landingTo: '/resource-center',
       landingLabel: 'Visit Resource Center',
       eyebrow: 'Drywall Resource Center',
       heading: 'Find guides, tools, and support for your next step.',
@@ -298,10 +298,10 @@ export default function Header({ onCartToggle, onMobileMenuOpen }) {
       size: 'wide',
       activePrefixes: ['/help', '/resource-center', '/calculators', '/contact', '/parts/schematics', '/schematics'],
       items: [
-        { label: 'Resource Center', description: 'Guides, schematics, calculators, catalogues, and articles.', to: '/resource-center/' },
+        { label: 'Resource Center', description: 'Guides, schematics, calculators, catalogues, and articles.', to: '/resource-center' },
         { label: 'Tool Schematics', description: 'Find a tool diagram and identify replacement parts.', to: '/parts' },
         { label: 'Material Calculators', description: 'Estimate drywall, mud, tape, and fastener quantities.', to: '/calculators' },
-        { label: 'Product Catalogues', description: 'Browse manufacturer product catalogues.', to: '/catalogues/' },
+        { label: 'Product Catalogues', description: 'Browse manufacturer product catalogues.', to: '/catalogues' },
         { label: 'Help Center', description: 'Find answers about orders, products, and service.', to: '/help' },
         { label: 'Contact Support', description: 'Get help with tools, parts, orders, or service.', to: '/contact' },
         { label: 'Repair Services', description: 'Explore repair options for your tools.', to: '/repairs' },

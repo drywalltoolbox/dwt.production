@@ -23,7 +23,7 @@ const RESOURCE_HERO_IMAGES = {
 
 const RESOURCE_DESTINATIONS = [
   { title: 'Tool Schematics', description: 'Find interactive parts diagrams for your tools.', to: '/parts', Icon: Boxes },
-  { title: 'Product Catalogues', description: 'Browse manufacturer catalogues and product resources.', to: '/catalogues/', Icon: BookOpen },
+  { title: 'Product Catalogues', description: 'Browse manufacturer catalogues and product resources.', to: '/catalogues', Icon: BookOpen },
   { title: 'Project Calculators', description: 'Estimate materials and coverage for drywall projects.', to: '/calculators', Icon: Calculator },
 ];
 
@@ -159,7 +159,7 @@ export default function ResourceCenter() {
   const editorialPosts = blogState.posts.map((post) => ({
     id: `wp-blog-${post.id}`, type: 'Blog post', title: post.title,
     description: post.excerpt,
-    image: post.image, href: `/resource-center/${post.slug}/`, internal: true,
+    image: post.image, href: `/resource-center/${post.slug}`, internal: true,
     readTime: `${post.readMinutes} min read`,
     authorName: post.authorName,
   }));
@@ -172,7 +172,7 @@ export default function ResourceCenter() {
 
   return (
     <div className="help-page help-resource-page">
-      <SEOHead title={RESOURCE_CENTER.seoTitle} description={RESOURCE_CENTER.heroSubtitle} canonical="/resource-center/" />
+      <SEOHead title={RESOURCE_CENTER.seoTitle} description={RESOURCE_CENTER.heroSubtitle} canonical="/resource-center" />
       <HelpHero key={submittedQuery} title={RESOURCE_CENTER.heroTitle} accent={RESOURCE_CENTER.heroAccent} subtitle={RESOURCE_CENTER.heroSubtitle}
         patterned showSearch={false} eyebrow={RESOURCE_CENTER.heroEyebrow} mobileHideEyebrow
         breadcrumb={<Breadcrumb items={[{ label: 'Home', path: '/' }, { label: RESOURCE_CENTER.breadcrumbLabel }]} className="dtb-breadcrumb-bar--compact" />} />

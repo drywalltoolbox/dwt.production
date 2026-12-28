@@ -32,8 +32,8 @@ export default function HelpSearch() {
   const local = query ? HELP_RESOURCES.filter((item) => matches(item.title + ' ' + item.description + ' ' + item.category, query))
     .map((item) => ({ title: item.title, description: item.type, to: item.href })) : [];
   const remoteReady = remote.query === query && remote.status === 'ready';
-  const blogPosts = remoteReady ? remote.posts.filter((post) => !local.some((item) => item.to === '/resource-center/' + post.slug + '/'))
-    .map((post) => ({ title: post.title, description: post.excerpt, to: '/resource-center/' + post.slug + '/' })) : [];
+  const blogPosts = remoteReady ? remote.posts.filter((post) => !local.some((item) => item.to === '/resource-center/' + post.slug))
+    .map((post) => ({ title: post.title, description: post.excerpt, to: '/resource-center/' + post.slug })) : [];
   const groups = [
     ['Help and support', destinations.map((item) => ({ title: item.title, description: item.description, to: item.to }))],
     ['Blog', [...local, ...blogPosts]],

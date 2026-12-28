@@ -196,14 +196,14 @@ final class DTB_BlogContentController {
 
 	public static function filter_post_link( string $link, WP_Post $post, bool $leavename ): string {
 		unset( $leavename );
-		return (bool) get_post_meta( $post->ID, self::META_MANAGED, true ) ? home_url( '/resource-center/' . rawurlencode( $post->post_name ) . '/' ) : $link;
+		return (bool) get_post_meta( $post->ID, self::META_MANAGED, true ) ? home_url( '/resource-center/' . rawurlencode( $post->post_name ) ) : $link;
 	}
 
 	public static function redirect_managed_post_permalink(): void {
 		if ( is_singular( 'post' ) ) {
 			$post = get_queried_object();
 			if ( $post instanceof WP_Post && (bool) get_post_meta( $post->ID, self::META_MANAGED, true ) ) {
-				wp_safe_redirect( home_url( '/resource-center/' . rawurlencode( $post->post_name ) . '/' ), 301, 'DTB Blog canonical URL' );
+				wp_safe_redirect( home_url( '/resource-center/' . rawurlencode( $post->post_name ) ), 301, 'DTB Blog canonical URL' );
 				exit;
 			}
 		}
@@ -240,11 +240,11 @@ final class DTB_BlogContentController {
 		foreach ( $posts as $post ) {
 			$image = self::featured_image( $post->ID );
 			if ( '' !== $post->post_name ) {
-				$links[] = '<li><a href="' . esc_url( home_url( '/resource-center/' . rawurlencode( $post->post_name ) . '/' ) ) . '">' . esc_html( get_the_title( $post ) ) . '</a></li>';
+				$links[] = '<li><a href="' . esc_url( home_url( '/resource-center/' . rawurlencode( $post->post_name ) ) ) . '">' . esc_html( get_the_title( $post ) ) . '</a></li>';
 			}
 		}
 		$content = '<main class="dtb-home-static-fallback dtb-route-static-content"><nav aria-label="Breadcrumb"><ol><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/help' ) ) . '">Help Center</a></li><li aria-current="page">Resource Center</li></ol></nav><h1>Drywall Resource Center</h1><p>' . esc_html( self::RESOURCE_CENTER_DESCRIPTION ) . '</p>' . ( $links ? '<ul>' . implode( '', $links ) . '</ul>' : '<p>New blog posts are being prepared.</p>' ) . '</main>';
-		return [ 'title' => 'Drywall Resource Center – Articles, Tips & Techniques | Drywall Toolbox', 'description' => self::RESOURCE_CENTER_DESCRIPTION, 'canonical' => home_url( '/resource-center/' ), 'content' => $content, 'method' => strtoupper( (string) ( $_SERVER['REQUEST_METHOD'] ?? 'GET' ) ), 'noindex' => false ];
+		return [ 'title' => 'Drywall Resource Center – Articles, Tips & Techniques | Drywall Toolbox', 'description' => self::RESOURCE_CENTER_DESCRIPTION, 'canonical' => home_url( '/resource-center' ), 'content' => $content, 'method' => strtoupper( (string) ( $_SERVER['REQUEST_METHOD'] ?? 'GET' ) ), 'noindex' => false ];
 	}
 
 	private static function article_route( WP_Post $post ): array {
@@ -256,9 +256,9 @@ final class DTB_BlogContentController {
 		if ( '' === $description ) { $description = $title; }
 		$image = self::featured_image( $post->ID );
 		if ( '' === $title ) { return [ '_dtb_blog_unavailable' => true ]; }
-		$canonical = home_url( '/resource-center/' . rawurlencode( $post->post_name ) . '/' );
+		$canonical = home_url( '/resource-center/' . rawurlencode( $post->post_name ) );
 		$body = self::public_article_content( $post );
-		$content = '<main class="dtb-home-static-fallback dtb-route-static-content"><nav class="help-breadcrumbs" aria-label="Breadcrumb"><a href="' . esc_url( home_url( '/help' ) ) . '">Help Center</a><span aria-hidden="true">›</span><a href="' . esc_url( home_url( '/resource-center/' ) ) . '">Resource Center</a><span aria-hidden="true">›</span><span aria-current="page">' . esc_html( $title ) . '</span></nav><div class="dtb-blog-custom-html">' . $body . '</div></main>';
+		$content = '<main class="dtb-home-static-fallback dtb-route-static-content"><nav class="help-breadcrumbs" aria-label="Breadcrumb"><a href="' . esc_url( home_url( '/help' ) ) . '">Help Center</a><span aria-hidden="true">›</span><a href="' . esc_url( home_url( '/resource-center' ) ) . '">Resource Center</a><span aria-hidden="true">›</span><span aria-current="page">' . esc_html( $title ) . '</span></nav><div class="dtb-blog-custom-html">' . $body . '</div></main>';
 		$schema = [ '@context' => 'https://schema.org', '@type' => 'BlogPosting', 'headline' => $title, 'description' => $description, 'mainEntityOfPage' => [ '@type' => 'WebPage', '@id' => $canonical ], 'datePublished' => get_post_time( DATE_W3C, true, $post ), 'dateModified' => get_post_modified_time( DATE_W3C, true, $post ), 'author' => [ '@type' => 'Person', 'name' => get_the_author_meta( 'display_name', (int) $post->post_author ) ?: 'Drywall Toolbox' ], 'publisher' => [ '@type' => 'Organization', 'name' => 'Drywall Toolbox', 'url' => home_url( '/' ) ] ];
 		if ( '' !== $image['src'] ) { $schema['image'] = [ $image['src'] ]; }
 		return [ 'title' => '' !== $seo_title ? $seo_title : $title . ' | Drywall Toolbox', 'description' => self::truncate( $description, 160 ), 'canonical' => $canonical, 'content' => $content, 'method' => strtoupper( (string) ( $_SERVER['REQUEST_METHOD'] ?? 'GET' ) ), 'noindex' => (bool) get_post_meta( $post->ID, self::META_NOINDEX, true ), 'image' => $image['src'], 'image_alt' => $image['alt'], 'og_type' => 'article', 'schema' => [ $schema ] ];

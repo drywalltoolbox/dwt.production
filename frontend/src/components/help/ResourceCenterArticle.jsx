@@ -33,7 +33,7 @@ export default function ResourceCenterArticle() {
   const { pathname } = useLocation();
   const segments = pathname.split('/').filter(Boolean);
   const slug = segments.length === 2 && segments[0] === 'resource-center' ? segments[1] : '';
-  const canonical = slug ? `/resource-center/${slug}/` : '/resource-center/';
+  const canonical = slug ? `/resource-center/${slug}` : '/resource-center';
   const [attempt, setAttempt] = useState(0);
   const [state, setState] = useState({ status: 'loading', slug: '', article: null });
 
@@ -60,7 +60,7 @@ export default function ResourceCenterArticle() {
         '@type': 'Article',
         headline: article.title,
         description: article.seoDescription || article.excerpt || article.title,
-        mainEntityOfPage: canonicalSiteUrl(`/resource-center/${article.slug}/`),
+        mainEntityOfPage: canonicalSiteUrl(`/resource-center/${article.slug}`),
         datePublished: article.date || undefined,
         dateModified: article.modified || undefined,
         image: article.image?.src ? [article.image.src] : undefined,
@@ -81,8 +81,8 @@ export default function ResourceCenterArticle() {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: canonicalSiteUrl('/') },
-          { '@type': 'ListItem', position: 2, name: RESOURCE_CENTER.navLabel, item: canonicalSiteUrl('/resource-center/') },
-          { '@type': 'ListItem', position: 3, name: article.title, item: canonicalSiteUrl(`/resource-center/${article.slug}/`) },
+          { '@type': 'ListItem', position: 2, name: RESOURCE_CENTER.navLabel, item: canonicalSiteUrl('/resource-center') },
+          { '@type': 'ListItem', position: 3, name: article.title, item: canonicalSiteUrl(`/resource-center/${article.slug}`) },
         ],
       },
     ];
@@ -97,17 +97,17 @@ export default function ResourceCenterArticle() {
       {!busy && state.status === 'missing' && <SEOHead title={title} description="Custom blog posts and professional insights from Drywall Toolbox." canonical={canonical} noindex />}
       <p>{busy ? 'Loading this blog post…' : state.status === 'error' ? 'We could not load this blog post. Please try again in a moment.' : 'This blog post is no longer available.'}</p>
       {state.slug === slug && state.status === 'error' && <button type="button" onClick={() => setAttempt((current) => current + 1)}>Try again</button>}
-      <Link to="/resource-center/"><ArrowLeft size={17} /> Browse Resource Center</Link>
+      <Link to="/resource-center"><ArrowLeft size={17} /> Browse Resource Center</Link>
     </main>;
   }
 
   const description = article.seoDescription || article.excerpt || article.title;
   const title = article.seoTitle || article.title;
   return <main className="help-page help-article-page help-guide-page help-resource-shell">
-    <SEOHead title={title} description={description} canonical={`/resource-center/${article.slug}/`} og={article.image ? { type: 'article', image: article.image.src, imageAlt: article.image.alt } : { type: 'article' }} schema={schema} noindex={article.noindex} />
+    <SEOHead title={title} description={description} canonical={`/resource-center/${article.slug}`} og={article.image ? { type: 'article', image: article.image.src, imageAlt: article.image.alt } : { type: 'article' }} schema={schema} noindex={article.noindex} />
     <Breadcrumb items={[
       { label: 'Home', path: '/' },
-      { label: RESOURCE_CENTER.breadcrumbLabel, path: '/resource-center/' },
+      { label: RESOURCE_CENTER.breadcrumbLabel, path: '/resource-center' },
       { label: article.title },
     ]} className="dtb-breadcrumb-bar--compact" />
     <div className="dtb-blog-custom-html" dangerouslySetInnerHTML={{ __html: safeContent }} />
