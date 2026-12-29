@@ -93,7 +93,14 @@
 }
 
 .dtb-product-search__suggestion:last-child { border-bottom: 0; }
-.dtb-product-search__suggestion:hover { background: #f8fbff; }
+.dtb-product-search__suggestion:hover,
+.dtb-product-search__suggestion.is-active {
+  background: #f0f6ff;
+}
+
+.dtb-product-search__suggestion.is-active {
+  box-shadow: inset 3px 0 0 var(--dtb-primary, #2255ee);
+}
 
 .dtb-product-search__thumb {
   display: flex;
