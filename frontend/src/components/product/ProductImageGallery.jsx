@@ -51,9 +51,10 @@ function normalizeImageMeta(rawImage, product = {}, index = 0) {
   if (typeof rawImage === 'string') {
     const src = rawImage.trim();
     if (!src || isCatalogPlaceholderImage(src) || imageIdentity(src) === imageIdentity(PLACEHOLDER_IMAGE)) return null;
+    const srcSet = product?.media?.imageSrcSets?.[src] || product?.image_srcsets?.[src] || '';
     return {
       src,
-      srcSet: index === 0 ? (product?.image_srcset || '') : '',
+      srcSet: srcSet || (index === 0 ? (product?.image_srcset || '') : ''),
       sizes: index === 0 ? (product?.image_sizes || '') : '',
       ...getDimensions(src),
     };
@@ -61,10 +62,11 @@ function normalizeImageMeta(rawImage, product = {}, index = 0) {
 
   const src = String(rawImage.src || rawImage.url || rawImage.full || rawImage.large || '').trim();
   if (!src || isCatalogPlaceholderImage(src) || imageIdentity(src) === imageIdentity(PLACEHOLDER_IMAGE)) return null;
+  const mappedSrcSet = product?.media?.imageSrcSets?.[src] || product?.image_srcsets?.[src] || '';
 
   return {
     src,
-    srcSet: rawImage.srcset || rawImage.srcSet || '',
+    srcSet: rawImage.srcset || rawImage.srcSet || mappedSrcSet,
     sizes: rawImage.sizes || '',
     width: Number(rawImage.width || getDimensions(src).width) || undefined,
     height: Number(rawImage.height || getDimensions(src).height) || undefined,

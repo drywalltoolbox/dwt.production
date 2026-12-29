@@ -410,6 +410,7 @@ final class DTB_CatalogProductNormalizer {
 		$first_url = '';
 		$all_urls  = [];
 		$image_dimensions = [];
+		$image_srcsets = [];
 		$seen      = [];
 		$dimensions_for_attachment = static function ( int $attachment_id ): array {
 			if ( 0 === $attachment_id || ! function_exists( 'wp_get_attachment_metadata' ) ) {
@@ -422,13 +423,22 @@ final class DTB_CatalogProductNormalizer {
 			return [ absint( $metadata['width'] ?? 0 ), absint( $metadata['height'] ?? 0 ) ];
 		};
 
-		$push_src = static function ( string $src, int $width = 0, int $height = 0, int $attachment_id = 0 ) use ( &$first_url, &$all_urls, &$seen, &$image_dimensions, $dimensions_for_attachment ): void {
+		$push_src = static function ( string $src, int $width = 0, int $height = 0, int $attachment_id = 0 ) use ( &$first_url, &$all_urls, &$seen, &$image_dimensions, &$image_srcsets, $dimensions_for_attachment ): void {
 			$src = trim( $src );
 			if ( '' === $src ) {
 				return;
 			}
 			if ( $width < 1 || $height < 1 ) {
 				[ $width, $height ] = $dimensions_for_attachment( $attachment_id );
+			}
+			if ( 0 === $attachment_id && function_exists( 'attachment_url_to_postid' ) ) {
+				$attachment_id = absint( attachment_url_to_postid( $src ) );
+			}
+			if ( $attachment_id > 0 && function_exists( 'wp_get_attachment_image_srcset' ) ) {
+				$srcset = wp_get_attachment_image_srcset( $attachment_id, 'woocommerce_single' );
+				if ( is_string( $srcset ) && '' !== $srcset ) {
+					$image_srcsets[ $src ] = $srcset;
+				}
 			}
 
 			$key = strtolower( rtrim( strtok( $src, '?' ) ?: $src, '/' ) );
@@ -470,7 +480,7 @@ final class DTB_CatalogProductNormalizer {
 			return self::extract_media( $parent_wc, false, null );
 		}
 
-		return [ 'image' => $first_url, 'images' => $all_urls, 'imageDimensions' => $image_dimensions ];
+		return [ 'image' => $first_url, 'images' => $all_urls, 'imageDimensions' => $image_dimensions, 'imageSrcSets' => $image_srcsets ];
 	}
 
 	/** Extract variation-specific metadata. */
