@@ -15,6 +15,8 @@ WooCommerce owns runtime product, variation, price, and availability records. Th
 | `GET /wp-json/dtb/v1/catalog/navigation` | Storefront header menus | Compact `{ contractVersion, shop, brands, parts }` navigation from canonical taxonomies and the explicit parts-brand list. It contains no product counts and does not project product objects. |
 | `GET /wp-json/dtb/v1/catalog/facets` | Catalog navigation and filters | Backend-owned category, brand, and filter projections. |
 
+Schematic linked-product projections retain the canonical full image list for product navigation and also expose an uncropped `medium_large` `card_image` plus `image_srcset` when WordPress has generated registered attachment sizes. WordPress builds `srcset` candidates only when their proportions match the selected image, preserving the supplied product image composition. The storefront uses this responsive projection for linked-part cards; it does not replace the full-resolution product gallery. The bounded image-sync operation may backfill missing WordPress sizes on an existing exact attachment during normal sync. Dry-run never generates sizes; register-only continues to honor the existing `DTB_IMAGE_SYNC_SKIP_SUBSIZES_IN_REGISTER_ONLY` policy. Repeated syncs skip attachments whose registered sizes already exist.
+
 ## Active frontend callers
 
 | Surface | Adapter path | Read contract |

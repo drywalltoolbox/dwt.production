@@ -264,6 +264,9 @@ function dtb_route_sync_images( WP_REST_Request $request ): WP_REST_Response|WP_
 						++$registered;
 					}
 				} else {
+					if ( $generate_subsizes ) {
+						dtb_image_sync_backfill_subsizes( (int) $existing, $basename_lower );
+					}
 					++$skipped;
 				}
 			}
@@ -338,6 +341,9 @@ function dtb_route_sync_images( WP_REST_Request $request ): WP_REST_Response|WP_
 			if ( $existing_att && ! $force ) {
 				// Already registered — update post_parent only.
 				wp_update_post( [ 'ID' => $existing_att, 'post_parent' => $product_id ] );
+				if ( $generate_subsizes ) {
+					dtb_image_sync_backfill_subsizes( $existing_att, $mf['basename'] );
+				}
 				$att_ids[] = $existing_att;
 				if ( 0 === $idx ) {
 					++$skipped;
@@ -422,6 +428,37 @@ function dtb_route_sync_images( WP_REST_Request $request ): WP_REST_Response|WP_
 	] );
 	} finally {
 		dtb_image_sync_release_lock( $lock_token, true );
+	}
+}
+
+/** Generate only missing registered WordPress image sizes for an existing attachment. */
+function dtb_image_sync_backfill_subsizes( int $attachment_id, string $source_name ): void {
+	if ( $attachment_id <= 0 || ! function_exists( 'wp_update_image_subsizes' ) ) {
+		return;
+	}
+
+	$metadata = wp_get_attachment_metadata( $attachment_id );
+	if ( ! is_array( $metadata ) || empty( $metadata['file'] ) ) {
+		dtb_image_sync_log( 'image_subsizes warning [' . $source_name . ']: attachment metadata is unavailable.' );
+		return;
+	}
+
+	$registered_sizes = function_exists( 'wp_get_registered_image_subsizes' )
+		? wp_get_registered_image_subsizes()
+		: [];
+	$existing_sizes = is_array( $metadata['sizes'] ?? null ) ? $metadata['sizes'] : [];
+	$missing_sizes = array_diff_key( $registered_sizes, $existing_sizes );
+	if ( empty( $missing_sizes ) ) {
+		return;
+	}
+
+	try {
+		$result = wp_update_image_subsizes( $attachment_id );
+		if ( is_wp_error( $result ) ) {
+			dtb_image_sync_log( 'image_subsizes warning [' . $source_name . ']: ' . $result->get_error_message() );
+		}
+	} catch ( Throwable $throwable ) {
+		dtb_image_sync_log( 'image_subsizes exception [' . $source_name . ']: ' . $throwable->getMessage() );
 	}
 }
 

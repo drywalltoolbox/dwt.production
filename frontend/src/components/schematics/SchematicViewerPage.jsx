@@ -89,7 +89,7 @@ function LinkedPartsCatalog({ schematic, activePage, pageTitle }) {
     products.push({
       ...part.product,
       ...productRoute,
-      image: part.product.image || (typeof firstImage === 'string' ? firstImage : firstImage?.src || firstImage?.url || ''),
+      image: part.product.card_image || part.product.image || (typeof firstImage === 'string' ? firstImage : firstImage?.src || firstImage?.url || ''),
     });
   });
   const title = getLinkedPartsTitle(schematic, pageTitle);
