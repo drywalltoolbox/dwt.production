@@ -44,7 +44,7 @@
 }
 
 .dtb-pdp-loading__gallery {
-  aspect-ratio: 1.42 / 1;
+  aspect-ratio: 1 / 1;
 }
 
 .dtb-pdp-loading__summary {
@@ -65,7 +65,6 @@
 
 @media (max-width: 64rem) {
   .dtb-pdp-loading { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
-  .dtb-pdp-loading__gallery { aspect-ratio: 1.18 / 1; }
   .dtb-pdp-loading__summary { gap: .7rem; }
 }
 

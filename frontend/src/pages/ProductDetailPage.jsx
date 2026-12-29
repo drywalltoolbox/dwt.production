@@ -230,15 +230,15 @@ export default function ProductDetailPage() {
 
   if (status === 'loading' || status === 'idle') {
     return (
-      <>
-        <div className="dtb-container dtb-container--wide dtb-pdp-loading" role="status" aria-label="Loading product details" aria-busy="true">
+      <div className="min-h-screen page-wrapper product-detail-page">
+        <div className="dtb-product-page-shell dtb-container dtb-container--wide dtb-pdp-loading py-6 sm:py-8" role="status" aria-label="Loading product details" aria-busy="true">
           <span className="sr-only">Loading product details</span>
           <div className="dtb-pdp-loading__gallery" aria-hidden="true" />
           <div className="dtb-pdp-loading__summary" aria-hidden="true">
             <i /><i /><i /><i /><i />
           </div>
         </div>
-      </>
+      </div>
     );
   }
 
