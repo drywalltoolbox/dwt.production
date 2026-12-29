@@ -214,6 +214,10 @@ After prioritizing changes, recheck a fixed route set so improvements are compar
 - Shipping/returns: short policy summaries from PDP/cart and complete destination pages
 - Cart and native checkout: only in an authorized test context; this audit did not perform that verification
 
+## Follow-up implementation evidence
+
+- **Schematic SEO description — live issue confirmed, backend source update blocked on drift.** A fresh HYPD rendered audit of the TapeTech taper-body parts route showed a valid HTTP 200 and canonical, but the description, Open Graph description, and Twitter description repeated “TapeTech.” The public schematic API identifies the brand as “TapeTech” and the tool as “Automatic Taper (07TT),” confirming the duplicate is produced by server-rendered route metadata rather than the schematic record. Local MU-plugin source has a one-line normalization fix and passes PHP lint. The live MU-plugin file is larger than the local source after line-ending normalization, so a whole-file replacement could overwrite live-only code. No bounded patch operation is exposed by the connected MCP file writer; the live change is deferred until the live source can be reconciled safely. No pricing fields are included in this follow-up.
+
 ## Source index
 
 All observations refer to public pages captured on 2026-12-28. URLs above are direct references to the source pages. The DTB pages sampled were [home](https://drywalltoolbox.com/), [automatic tapers](https://drywalltoolbox.com/category/automatic-tapers), [07TT taper](https://drywalltoolbox.com/products/tapetech-easyclean-automatic-taper), [TapeTech taper body parts](https://drywalltoolbox.com/parts/tapetech-parts/automatic-tapers/tapetech-taper-body-parts), [repair start](https://drywalltoolbox.com/repairs/start), [returns](https://drywalltoolbox.com/return-policy), and [cart](https://drywalltoolbox.com/cart).
