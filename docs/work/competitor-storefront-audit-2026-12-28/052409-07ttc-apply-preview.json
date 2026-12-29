@@ -1,0 +1,27 @@
+{
+  "applied": false,
+  "approved_change_count": 1,
+  "approved_changes": [
+    {
+      "approval_sha256": "789dd8f81364dda5407bcb0c86cb4b1dcf26e6f28efba32a83be2f815ceff8fa",
+      "current_value": "[\"07TT\"]",
+      "field": "Meta: _dtb_compatible_tool_skus",
+      "proposed_value": "[\"07TT\",\"07TT-C\"]",
+      "sku": "052409",
+      "workflow": "compatibility"
+    }
+  ],
+  "backup": null,
+  "catalog_sha256_after": "72a3b1249e3b928ff8e24898bd2046ec70df8f595d7a829476547dff6505ef03",
+  "catalog_sha256_before": "72a3b1249e3b928ff8e24898bd2046ec70df8f595d7a829476547dff6505ef03",
+  "manifest": "D:\\AMD\\projects\\dwt.production\\docs\\work\\competitor-storefront-audit-2026-12-28\\052409-07ttc-review-manifest.csv",
+  "manifest_archive": null,
+  "manifest_archive_sha256": null,
+  "manifest_rows": 1,
+  "manifest_sha256": "4ee16556acee1a600ff84aaf7dff8d0db20b379acb83eed4783dba96cf9819e0",
+  "mode": "preview",
+  "review_statuses": {
+    "approved": 1
+  },
+  "schema_version": 1
+}
