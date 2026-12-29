@@ -28,12 +28,14 @@ function pageLocations(occurrences) {
   return locations;
 }
 
-function PartThumbnail({ src }) {
+function PartThumbnail({ src, srcSet = '' }) {
   const [failed, setFailed] = useState(false);
   if (!src || failed) return <span className="dtb-parts-nav__media-fallback" aria-hidden="true">PART</span>;
   return (
     <img
       src={src}
+      srcSet={srcSet || undefined}
+      sizes={srcSet ? '64px' : undefined}
       alt=""
       width="300"
       height="300"
@@ -181,7 +183,8 @@ export default function SchematicPartsNavigator({ parts, occurrences, activePage
               const targetHotspotId = refs[nextIndex] || null;
               const key = part.part_ref || `part-${index}`;
               const selected = activePartRef && normalizePartRef(activePartRef) === normalizePartRef(part.part_ref);
-              const image = part.product?.thumbnail || part.product?.images?.[0];
+              const image = part.product?.card_image || part.product?.thumbnail || part.product?.images?.[0];
+              const imageSrcSet = part.product?.image_srcset || '';
               const calloutLabel = partCalloutLabel(part, occurrences);
               return <li key={key}>
                 <button
@@ -193,7 +196,7 @@ export default function SchematicPartsNavigator({ parts, occurrences, activePage
                 >
                   <span className="dtb-parts-nav__reference" aria-hidden="true">{String(calloutLabel || part.mpn || part.sku || '—').replace(/^part-/i, '')}</span>
                   <span className="dtb-parts-nav__media">
-                    <PartThumbnail key={typeof image === 'string' ? image : 'missing'} src={typeof image === 'string' ? image : ''} />
+                    <PartThumbnail key={typeof image === 'string' ? image : 'missing'} src={typeof image === 'string' ? image : ''} srcSet={imageSrcSet} />
                   </span>
                   <span className="dtb-parts-nav__item-body">
                     <strong>{part.product?.name || part.title || `Part ${part.mpn || part.sku || part.part_ref || ''}`}</strong>
