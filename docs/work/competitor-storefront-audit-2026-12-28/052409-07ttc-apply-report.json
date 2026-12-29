@@ -13,12 +13,19 @@
     }
   ],
   "backup": "products/launch/official/dtb_official_catalog.csv.bak",
-  "catalog_sha256_after": "62b36a39ed3ef6383300f5bccfd09820153143b822f5562e2567387f2e7c8d62",
+  "catalog_sha256_after": "59f08e72c91c65b03042b74c121f590acc45399dd9500460019b8214b19f0bc3",
   "catalog_sha256_before": "72a3b1249e3b928ff8e24898bd2046ec70df8f595d7a829476547dff6505ef03",
   "manifest": "docs/work/competitor-storefront-audit-2026-12-28/052409-07ttc-review-manifest.csv",
   "manifest_archive": "docs/work/competitor-storefront-audit-2026-12-28/052409-07ttc-review-manifest.approved-4ee16556acee1a60.csv",
   "manifest_archive_sha256": "4ee16556acee1a600ff84aaf7dff8d0db20b379acb83eed4783dba96cf9819e0",
   "manifest_sha256": "4ee16556acee1a600ff84aaf7dff8d0db20b379acb83eed4783dba96cf9819e0",
+  "additional_source_evidence_change": {
+    "sku": "052409",
+    "field": "Meta: _dtb_specs_json",
+    "added": "03TT Mini-Taper fitment note: 03TT uses the separate 032409 Keeper Wireform, Mini.",
+    "evidence": "TapeTech 03TT schematic, page 5 of 10 parts table",
+    "method": "exact-cell update preserving all other catalog bytes"
+  },
   "serializer_note": "The catalog tool preview identified one change, but its apply serializer rewrote all CSV rows. The generated backup was verified byte-identical to HEAD and restored; the reviewed single field was then applied while preserving all other bytes.",
   "schema_version": 1
 }
