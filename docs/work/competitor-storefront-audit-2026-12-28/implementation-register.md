@@ -1,6 +1,6 @@
 # Storefront audit implementation register
 
-Source: [competitor storefront audit](README.md). Status: active; pricing is excluded by user direction. A dated observation is not a verified current defect. Statuses are limited to the evidence and states recorded below.
+Source: [competitor storefront audit](README.md). This is the audit’s evidence record, not a separate implementation gate or recurring process. Entries distinguish local source/build evidence from live runtime evidence; a dated observation is not a verified current defect. Pricing is excluded by user direction.
 
 | ID | Opportunity / source | Owner | Current evidence and action | Status / verification |
 |---|---|---|---|---|
