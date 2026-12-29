@@ -1185,6 +1185,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
                         className={`dtb-listing-toolbar__view-button${displayMode === 'list' ? ' is-active' : ''}`}
                         onClick={() => handleDisplayModeChange('list')}
                         aria-pressed={displayMode === 'list'}
+                        aria-label="List view"
                       >
                         <List size={16} />
                         <span>List</span>
@@ -1194,6 +1195,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
                         className={`dtb-listing-toolbar__view-button${displayMode === 'grid' ? ' is-active' : ''}`}
                         onClick={() => handleDisplayModeChange('grid')}
                         aria-pressed={displayMode === 'grid'}
+                        aria-label="Grid view"
                       >
                         <LayoutGrid size={16} />
                         <span>Grid</span>
@@ -1262,6 +1264,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
                       className={`dtb-listing-toolbar__view-button${displayMode === 'list' ? ' is-active' : ''}`}
                       onClick={() => handleDisplayModeChange('list')}
                       aria-pressed={displayMode === 'list'}
+                      aria-label="List view"
                     >
                       <List size={16} />
                       <span>List</span>
@@ -1271,6 +1274,7 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
                       className={`dtb-listing-toolbar__view-button${displayMode === 'grid' ? ' is-active' : ''}`}
                       onClick={() => handleDisplayModeChange('grid')}
                       aria-pressed={displayMode === 'grid'}
+                      aria-label="Grid view"
                     >
                       <LayoutGrid size={16} />
                       <span>Grid</span>

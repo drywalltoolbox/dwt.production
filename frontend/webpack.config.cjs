@@ -630,7 +630,12 @@ module.exports = (envFlags, argv) => {
             reuseExistingChunk: true,
           },
           // App code shared across ≥2 async chunks (e.g. api/client, utils).
+          // Keep extracted CSS with its consuming async chunks: combining every
+          // shared route stylesheet here made the initial common CSS payload
+          // nearly 100 KB on a category route, with Lighthouse reporting about
+          // 99% of that request unused there.
           common: {
+            test:               /[\\/]src[\\/].*\.(?:js|jsx)$/,
             name:               'common',
             minChunks:          2,
             chunks:             'all',

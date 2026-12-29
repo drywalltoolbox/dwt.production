@@ -177,6 +177,12 @@ export function parseToolPartsPath(pathname = '', catalogItems = []) {
     const [, , categorySlug, targetSlug] = categoryMatch;
     const normalizedTarget = decodeURIComponent(targetSlug).toLowerCase();
     if (catalogItems.length === 0 && normalizedTarget.endsWith('-parts')) {
+      if (brandId === 'tape-tech' && normalizedTarget === 'tapetech-taper-body-parts') {
+        return { brandId, schematicId: 'tapetech-07tt', page: 1, variant: null };
+      }
+      if (brandId === 'tape-tech' && normalizedTarget === 'tapetech-taper-header-parts') {
+        return { brandId, schematicId: 'tapetech-07tt', page: 2, variant: null };
+      }
       return {
         brandId,
         schematicId: `${getSchematicIdPrefix(brandId)}-${normalizedTarget.slice(0, -6)}`,

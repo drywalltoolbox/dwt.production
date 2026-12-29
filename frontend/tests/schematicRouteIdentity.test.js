@@ -25,6 +25,17 @@ test('legacy full-ID tool segments resolve to the same canonical record and shor
     assert.equal(buildSchematicDetailPath(id, 'tapetech'), '/parts/schematics/tape-tech/76tt');
 });
 
+test('TapeTech taper sheets resolve the canonical 07TT API identity before catalog hydration', () => {
+  assert.deepEqual(
+    parseToolPartsPath('/parts/tapetech-parts/automatic-tapers/tapetech-taper-body-parts'),
+    { brandId: 'tape-tech', schematicId: 'tapetech-07tt', page: 1, variant: null },
+  );
+  assert.deepEqual(
+    parseToolPartsPath('/parts/tapetech-parts/automatic-tapers/tapetech-taper-header-parts'),
+    { brandId: 'tape-tech', schematicId: 'tapetech-07tt', page: 2, variant: null },
+  );
+});
+
 test('all currently published TapeTech IDs round-trip through canonical tool routes', () => {
   const ids = [
     'tapetech-xhtt', 'tapetech-quickbox-qsx', 'tapetech-maxxbox-ehc', 'tapetech-90t',
