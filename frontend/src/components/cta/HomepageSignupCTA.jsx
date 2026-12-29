@@ -25,7 +25,7 @@ export default function HomepageSignupCTA({ offer, onClose, onSignup }) {
       }
       if (event.key !== 'Tab' || !dialogRef.current) return;
 
-      const controls = [...dialogRef.current.querySelectorAll('button, a[href]')]
+      const controls = [...dialogRef.current.querySelectorAll('button:not([tabindex="-1"]), a[href]:not([tabindex="-1"])')]
         .filter((element) => !element.hasAttribute('disabled'));
       if (!controls.length) return;
       const first = controls[0];
@@ -66,7 +66,8 @@ export default function HomepageSignupCTA({ offer, onClose, onSignup }) {
         type="button"
         className="homepage-signup-cta__backdrop"
         onClick={onClose}
-        aria-label="Close welcome message"
+        tabIndex={-1}
+        aria-hidden="true"
       />
       <section
         ref={dialogRef}
