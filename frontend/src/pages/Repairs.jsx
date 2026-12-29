@@ -2174,7 +2174,7 @@ export function RepairStartExperience() {
                       </p>
                     </div>
                     <p style={{ fontSize: '0.825rem', color: 'rgba(15,23,42,0.65)', margin: '0 0 20px 0' }}>
-                      Enter the return address. You arrange and pay inbound shipping directly to the carrier; DTB covers return shipping after inspection and service.
+                      Enter the address for the return trip and choose your preferred delivery option. Your repair team will confirm the arrangement after inspection and before dispatch.
                     </p>
 
                     <div style={{
@@ -2331,9 +2331,6 @@ export function RepairStartExperience() {
                       </Field>
                     </div>
 
-                    <p role="note" style={{ fontSize: '0.85rem', color: '#334155', background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '10px', padding: '12px 14px', marginTop: '4px' }}>
-                      Return shipping is covered by Drywall Toolbox after inspection and service. No return-shipping payment is due when you submit this request.
-                    </p>
                   </div>
                 )}
 
@@ -2486,7 +2483,7 @@ export function RepairStartExperience() {
                       <ReviewRow label="ZIP"        value={formData.zip} />
                       <ReviewRow label="Country"    value={formData.country} />
                       <ReviewRow label="Get tool to us" value={formData.inboundShippingMethod === 'local_pickup_dropoff' ? 'Free local pickup / drop-off' : 'Customer arranges and pays carrier directly'} />
-                      <ReviewRow label="Return"     value={`${formData.returnShippingPreference === 'expedited' ? 'Expedited if available' : formData.returnShippingPreference === 'hold_for_pickup' ? 'Hold for pickup' : 'Standard return shipping'} — covered by Drywall Toolbox`} />
+                      <ReviewRow label="Return preference" value={formData.returnShippingPreference === 'expedited' ? 'Expedited if available' : formData.returnShippingPreference === 'hold_for_pickup' ? 'Hold for pickup' : 'Standard return shipping'} />
                       <ReviewRow label="Old Parts"  value={formData.oldPartsReturn === 'return' ? 'Return replaced parts' : 'Recycle or discard'} />
                     </div>
 
