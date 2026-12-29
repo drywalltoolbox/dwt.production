@@ -589,6 +589,50 @@ a.dtb-cart-row__name:hover {
   text-align: center;
 }
 
+.dtb-cart-policy-summary {
+  display: grid;
+  gap: 0.45rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #dfe7f1;
+  border-radius: 0.75rem;
+  background: #f8fafc;
+}
+
+.dtb-cart-policy-summary h3,
+.dtb-cart-policy-summary p {
+  margin: 0;
+}
+
+.dtb-cart-policy-summary h3 {
+  color: var(--dtb-text);
+  font-size: 0.8rem;
+  font-weight: 750;
+}
+
+.dtb-cart-policy-summary p {
+  color: var(--dtb-muted);
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.dtb-cart-policy-summary nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  margin-top: 0.15rem;
+}
+
+.dtb-cart-policy-summary a {
+  min-height: 2.25rem;
+  display: inline-flex;
+  align-items: center;
+  color: var(--dtb-primary);
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
 .dtb-cart-sheet__checkout,
 .dtb-cart-empty__action {
   display: inline-flex;

@@ -411,6 +411,18 @@ export default function Cart() {
                 Review unavailable items before continuing to checkout.
               </p>
             )}
+            <section className="dtb-cart-policy-summary" aria-labelledby="dtb-cart-policy-title">
+              <h3 id="dtb-cart-policy-title">Before you order</h3>
+              <p>
+                Shipping methods and delivery estimates depend on your address and shipment. Standard returns
+                must be requested within 45 days of invoice; items must be unused and in like-new condition,
+                and approval is required before shipping them back.
+              </p>
+              <nav aria-label="Shipping and return policies">
+                <Link to="/shipping-policy">Shipping details</Link>
+                <Link to="/return-policy">Return policy</Link>
+              </nav>
+            </section>
           </aside>
         </div>
       </Container>
