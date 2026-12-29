@@ -25,6 +25,7 @@ import { setCachedVariations } from '../../utils/variationCache';
 import { fetchCatalogProductDetail } from '../../services/catalogPlatformCache.js';
 import { getBrandLogo } from '../../utils/brandAssets.js';
 import { HOME_BRAND_SECTION_LOGOS } from '../../generated/homeBrandSectionLogos.js';
+import { getProductGuides } from '../../data/productGuides.js';
 import { toProductDetailDTO } from '../../utils/catalogDtoAdapters.js';
 import { getSchematicLinkForProduct } from '../../data/schematicMappings';
 import { getWooCheckoutUrl } from '../../utils/checkoutUrl.js';
@@ -1062,16 +1063,20 @@ export default function ProductDetail({
   const pricePrefix = product.is_variable && !selectedVariation ? 'From $' : '$';
   const compareAt = getCompareAtPrice(selectedVariation) ?? getCompareAtPrice(product);
   const baseProductSpecifications = getProductSpecifications(effectiveProduct);
-  const productSpecifications = schematicLink
-    ? [
-        ...baseProductSpecifications.filter((spec) => spec?.label !== 'Schematic Diagram'),
-        {
-          label: 'Schematic Diagram',
-          value: schematicLink.title,
-          href: schematicLink.url,
-        },
-      ]
-    : baseProductSpecifications;
+  const productGuides = getProductGuides(product, variations, selectedVariation);
+  const productSpecifications = [
+    ...baseProductSpecifications.filter((spec) => spec?.label !== 'Schematic Diagram'),
+    ...productGuides.map((guide) => ({
+      label: 'Operation and Maintenance Guide',
+      value: `${guide.models.join(' / ')} guide (PDF)`,
+      externalUrl: guide.url,
+    })),
+    ...(schematicLink ? [{
+      label: 'Schematic Diagram',
+      value: schematicLink.title,
+      href: schematicLink.url,
+    }] : []),
+  ];
   const includesSpec = productSpecifications.find((spec) => isIncludesLabel(spec?.label)) || null;
   const hasIncludesSpec = Boolean(includesSpec);
   const includesItems = Array.isArray(includesSpec?.items) ? includesSpec.items : [];

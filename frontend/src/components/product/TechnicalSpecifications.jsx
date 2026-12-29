@@ -117,7 +117,7 @@ function getRowType(label = '') {
 }
 
 function renderSpecValue(spec, isMono, onItemClick) {
-  const { value, href } = spec;
+  const { value, href, externalUrl } = spec;
 
   if (value === null || value === undefined || value === '') {
     return <span className="ts-value__empty">Not listed</span>;
@@ -134,6 +134,23 @@ function renderSpecValue(spec, isMono, onItemClick) {
         {value}
       </Link>
     );
+  }
+
+  if (typeof externalUrl === 'string') {
+    let safeExternalUrl = '';
+    try {
+      const parsed = new URL(externalUrl);
+      if (parsed.protocol === 'https:' && !parsed.username && !parsed.password) safeExternalUrl = parsed.href;
+    } catch {
+      safeExternalUrl = '';
+    }
+    if (safeExternalUrl) {
+      return (
+        <a href={safeExternalUrl} target="_blank" rel="noopener noreferrer" className="ts-value__link">
+          {value}
+        </a>
+      );
+    }
   }
 
   if (Array.isArray(value)) {
