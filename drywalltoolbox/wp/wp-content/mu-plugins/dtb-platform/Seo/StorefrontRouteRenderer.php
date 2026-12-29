@@ -118,9 +118,9 @@ final class DTB_StorefrontRouteRenderer {
 		$canonical = $selected_variation instanceof WC_Product_Variation
 			? DTB_ProductRoutePolicy::variation_url( $slug, $selected_variation )
 			: DTB_ProductRoutePolicy::canonical_url( $slug, $custom_canonical );
-		$title     = self::compact_seo_title( $selected_variation instanceof WC_Product_Variation
-			? $name . ' | Drywall Toolbox'
-			: ( '' !== $seo_title ? $seo_title : $name . ' | Drywall Toolbox' ) );
+		$title     = $selected_variation instanceof WC_Product_Variation
+			? self::selected_variation_seo_title( $name )
+			: self::compact_seo_title( '' !== $seo_title ? $seo_title : $name . ' | Drywall Toolbox' );
 		$noindex   = '1' === (string) ( $meta['_dtb_seo_noindex'] ?? '' );
 		$image     = '';
 		if ( isset( $product['images'][0]['src'] ) && is_string( $product['images'][0]['src'] ) ) {
@@ -2307,6 +2307,14 @@ final class DTB_StorefrontRouteRenderer {
 			$compact = function_exists( 'mb_substr' ) ? rtrim( mb_substr( $compact, 0, 69 ) ) . '…' : rtrim( substr( $compact, 0, 69 ) ) . '…';
 		}
 		return $compact;
+	}
+
+	/** Keep a selected variation title concise without dropping its model identity. */
+	private static function selected_variation_seo_title( string $title ): string {
+		$compact  = self::compact_seo_title( $title );
+		$branded  = $compact . ' | Drywall Toolbox';
+		$length   = function_exists( 'mb_strlen' ) ? mb_strlen( $branded ) : strlen( $branded );
+		return $length <= 60 ? $branded : $compact;
 	}
 
 	/** Keep route descriptions plain, accurate, and within the shared snippet bound. */

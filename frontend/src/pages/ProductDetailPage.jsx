@@ -294,7 +294,7 @@ export default function ProductDetailPage() {
     ? compactSeoTitle(effectiveProductName)
     : compactSeoTitle(metaMap['_dtb_seo_title'] || product.name || '');
   const variationTitleHasRoomForSiteName = selectedVariation
-    && `${seoTitle} | Drywall Toolbox`.length <= 70;
+    && `${seoTitle} | Drywall Toolbox`.length <= 60;
   const seoDesc    = (selectedVariation ? variationMetaMap['_dtb_seo_description'] : '')
     || metaMap['_dtb_seo_description'] || stripHtml(
     selectedVariation?.short_description || selectedVariation?.description_full || product.short_description || product.description || ''
