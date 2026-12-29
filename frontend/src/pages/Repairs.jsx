@@ -1841,10 +1841,10 @@ export function RepairStartExperience() {
 
                     {/* Service Tier Cards */}
                     <div style={{ marginBottom: '24px' }}>
-                      <label className="machined-label" style={{ color: 'var(--primary-600)', marginBottom: 10, display: 'block' }}>
+                      <label id="repair-service-type-label" className="machined-label" style={{ color: 'var(--primary-600)', marginBottom: 10, display: 'block' }}>
                         Service Type <span style={{ color: '#ef4444', marginLeft: 3 }}>*</span>
                       </label>
-                      <div style={{
+                      <div role="group" aria-labelledby="repair-service-type-label" style={{
                         display: 'grid',
                         gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))',
                         gap: '12px',
@@ -1856,8 +1856,14 @@ export function RepairStartExperience() {
                               key={tier.id}
                               onClick={() => selectTier(tier)}
                               role="button"
+                              aria-pressed={selected}
                               tabIndex={0}
-                              onKeyDown={(e) => e.key === 'Enter' && selectTier(tier)}
+                              onKeyDown={(e) => {
+                                if (e.key === 'Enter' || e.key === ' ') {
+                                  e.preventDefault();
+                                  selectTier(tier);
+                                }
+                              }}
                               style={{
                                 border: `2px solid ${selected ? 'var(--primary-600)' : 'rgba(15,23,42,0.1)'}`,
                                 borderRadius: '14px',
@@ -2002,9 +2008,9 @@ export function RepairStartExperience() {
                           value={formData.priority}
                           placeholder="Select priority..."
                           options={[
-                            { value: 'Standard (5–7 business days)', label: 'Standard — 5–7 business days' },
-                            { value: 'Expedited (2–3 business days)', label: 'Expedited — 2–3 business days' },
-                            { value: 'Emergency (same/next day)', label: 'Emergency — same / next day' },
+                            { value: 'Standard', label: 'Standard' },
+                            { value: 'Expedited', label: 'Expedited request' },
+                            { value: 'Emergency', label: 'Emergency request' },
                           ]}
                           fullWidth
                           onChange={(value) => {
@@ -2015,6 +2021,9 @@ export function RepairStartExperience() {
                         {errors.priority && <p id="repair-priority-error" style={errStyle}>{errors.priority}</p>}
                       </Field>
                     </div>
+                    <p role="note" style={{ margin: '-8px 0 18px', color: 'rgba(15,23,42,0.62)', fontSize: '0.76rem', lineHeight: 1.5 }}>
+                      Priority is a request, not a guaranteed response or completion time. Our team will confirm availability and timing.
+                    </p>
 
                     <Field label="When Did the Issue Start?" htmlFor="repair-issue-start">
                       <Dropdown
