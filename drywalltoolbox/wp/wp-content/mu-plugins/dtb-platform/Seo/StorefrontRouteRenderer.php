@@ -1011,6 +1011,7 @@ final class DTB_StorefrontRouteRenderer {
 			: self::schematic_seo_title( $brand_name, $tool_name, $selected_variant ) . ' | Drywall Toolbox';
 		$title          = self::compact_parts_title( $title );
 		$description_tool_name = count( $public_pages ) > 1 && is_array( $selected_variant ) ? trim( (string) $normalized_tool_name ) : $tool_name;
+		$description_tool_name = preg_replace( '/^(?:' . preg_quote( $brand_name, '/' ) . '\s+)+/i', '', $description_tool_name ) ?? $description_tool_name;
 		$description = self::truncate(
 			'View the ' . $brand_name . ' ' . $description_tool_name . ( '' !== $page_label ? ' ' . $page_label : '' ) . ' parts schematic, review numbered callouts, and open verified replacement parts in the Drywall Toolbox catalog.',
 			160
