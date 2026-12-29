@@ -17,3 +17,15 @@ export function buildSchematicSeoTitle(brand, tool, variant = null) {
     .replace(/\s+Parts (?:Schematic )?Diagram(?:\s*&\s*Schematic)?$/i, '').trim();
   return [maker, sku || label, name, 'Parts Diagram'].filter(Boolean).join(' ');
 }
+
+/** Build a schematic description without repeating a maker already in the tool name. */
+export function buildSchematicSeoDescription(brand, tool) {
+  const maker = String(brand || '').trim();
+  let name = String(tool || '').trim();
+  if (maker) {
+    const escapedMaker = maker.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    name = name.replace(new RegExp(`^(?:${escapedMaker}\\s+)+`, 'i'), '');
+  }
+  const subject = [maker, name].filter(Boolean).join(' ');
+  return `View the ${subject} parts diagram, identify numbered callouts, and open linked replacement parts.`;
+}

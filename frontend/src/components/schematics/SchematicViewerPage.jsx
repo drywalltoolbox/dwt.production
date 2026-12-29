@@ -8,7 +8,7 @@
 import { useMemo, useState } from 'react';
 import SEOHead from '../shared/SEOHead';
 import { buildBreadcrumbSchema } from '../../utils/schema';
-import { buildSchematicSeoTitle } from '../../utils/schematicSeoTitle.js';
+import { buildSchematicSeoDescription, buildSchematicSeoTitle } from '../../utils/schematicSeoTitle.js';
 import { AlertTriangle, ChevronDown } from 'lucide-react';
 import { useSchematicDetail } from '../../hooks/useSchematicDetail';
 import { humanizeLabel, normalizePartRef } from '../../utils/string.js';
@@ -423,10 +423,7 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
   );
   const title = `${buildSchematicSeoTitle(brandName, viewerTitle)} | Drywall Toolbox`;
   const variantToolName = viewerTitle.replace(/\s+Parts$/i, '');
-  const descriptionToolName = variantToolName.toLowerCase().startsWith(`${brandName.toLowerCase()} `)
-    ? variantToolName.slice(brandName.length).trim()
-    : variantToolName;
-  const description = `View the ${brandName} ${descriptionToolName} parts diagram, identify numbered callouts, and open linked replacement parts.`;
+  const description = buildSchematicSeoDescription(brandName, variantToolName);
   const canonical = canonicalPath
     || buildToolPartsPath(detail.id, brandId, activePage?.page_number || 1, detail.pages, detail.category?.id)
     || `/parts/schematics/${encodeURIComponent(brandId)}/${encodeURIComponent(toolSlug)}`;
