@@ -1,0 +1,56 @@
+{
+  "artifact_type": "dtb_compatibility_projection",
+  "batch_count": 1,
+  "batch_index": 1,
+  "batch_inventory": [
+    {
+      "batch_index": 1,
+      "part_skus": [
+        "052409"
+      ],
+      "rows_sha256": "88f78c1d5e16144970fb22cb787c6312ec42ab2a3d90417d532902369a4418c5"
+    }
+  ],
+  "batch_inventory_sha256": "76864448d38fa6091a26ee241e2fa759989805e35bfad09ba1d0cf5a219ac95b",
+  "catalog_apply_report_sha256": "f8906148805aade21ab654b0fb43d62bbf5cd04a2d5ac0a8820c8d1d08bdcbd2",
+  "catalog_sha256": "59f08e72c91c65b03042b74c121f590acc45399dd9500460019b8214b19f0bc3",
+  "excluded_fields": [
+    "SKU",
+    "MPN",
+    "GTIN",
+    "part_number",
+    "Upsells",
+    "Cross-sells",
+    "price",
+    "stock",
+    "taxonomy",
+    "media"
+  ],
+  "manifest_sha256": "d1c42c4444b9a435a1d9d29604812d88c2ddf0b073c0b6c3ba79de557926fb5e",
+  "release_id": "e0360c7c1c48d3bc865e5b31",
+  "rows": [
+    {
+      "after": {
+        "Meta: _dtb_compatible_tool_skus": [
+          "07TT",
+          "07TT-C"
+        ]
+      },
+      "approvals": [
+        {
+          "approval_sha256": "e56ce6d2335f3713398f9dbbd3f275f5a92785d80901eace3b3eced877c9feb0",
+          "field": "Meta: _dtb_compatible_tool_skus",
+          "workflow": "compatibility"
+        }
+      ],
+      "before": {
+        "Meta: _dtb_compatible_tool_skus": [
+          "07TT"
+        ]
+      },
+      "sku": "052409"
+    }
+  ],
+  "schema_version": 1,
+  "source_refresh": "reapproved_current_source"
+}

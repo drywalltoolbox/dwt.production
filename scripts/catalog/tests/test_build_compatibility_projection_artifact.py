@@ -142,7 +142,19 @@ def test_refresh_uses_current_catalog_digest_only_when_approved_source_row_is_un
 
     write_catalog([applied_part, {**tool, "Name": "Tool name enriched later"}])
     refreshed_catalog_sha = manifest_lib.file_sha256(catalog_path)
-    manifest_path.write_text("a newer review manifest replaced the working file\n", encoding="utf-8")
+    refreshed_item = {
+        **item,
+        "catalog_sha256": refreshed_catalog_sha,
+        "row_sha256": manifest_lib.row_sha256(applied_part),
+        "reviewer": "Refreshed Reviewer",
+        "reviewed_at": "2026-11-05T12:00:00Z",
+        "approval_sha256": "",
+    }
+    refreshed_item["approval_sha256"] = manifest_lib.approval_sha256(refreshed_item)
+    with manifest_path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=manifest_lib.MANIFEST_FIELDS)
+        writer.writeheader()
+        writer.writerow(refreshed_item)
     try:
         builder.build_artifact(catalog_path, manifest_path, report_path)
     except builder.CatalogValidationError as error:
@@ -152,7 +164,7 @@ def test_refresh_uses_current_catalog_digest_only_when_approved_source_row_is_un
 
     artifact = builder.build_artifact(catalog_path, manifest_path, report_path, refresh_approved_source=True)
     assert artifact["catalog_sha256"] == refreshed_catalog_sha
-    assert artifact["source_refresh"] == "approved_historical_row"
+    assert artifact["source_refresh"] == "reapproved_current_source"
     assert artifact["rows"][0]["before"] == {field: []}
     assert artifact["rows"][0]["after"] == {field: ["TOOL-1"]}
 
@@ -160,7 +172,7 @@ def test_refresh_uses_current_catalog_digest_only_when_approved_source_row_is_un
     try:
         builder.build_artifact(catalog_path, manifest_path, report_path, refresh_approved_source=True)
     except builder.CatalogValidationError as error:
-        assert "non-relationship fields differ" in str(error)
+        assert "approval catalog digest does not match" in str(error)
     else:
         raise AssertionError("Refresh must refuse a product row changed outside the approved relationship field.")
 

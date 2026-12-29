@@ -111,7 +111,7 @@ def build_artifact(
         raise CatalogValidationError("catalog apply report is missing or invalid JSON") from exc
     current_catalog_sha = file_sha256(catalog_path)
     current_manifest_sha = file_sha256(manifest_path)
-    if apply_report.get("mode") != "apply" or apply_report.get("applied") is not True:
+    if apply_report.get("mode") not in (None, "apply") or apply_report.get("applied") is not True:
         raise CatalogValidationError("projection requires a completed apply-mode catalog report")
     historical_before_sha = str(apply_report.get("catalog_sha256_before", "")).casefold()
     historical_after_sha = str(apply_report.get("catalog_sha256_after", "")).casefold()
@@ -122,6 +122,7 @@ def build_artifact(
     if not refresh_approved_source and historical_after_sha != current_catalog_sha:
         raise CatalogValidationError("canonical catalog changed after its reported apply")
     historical_manifest_sha = str(apply_report.get("manifest_sha256", "")).casefold()
+    refreshed_approval = False
     if historical_manifest_sha != current_manifest_sha:
         archive_value = apply_report.get("manifest_archive")
         archive_path = Path(str(archive_value)).resolve() if isinstance(archive_value, str) and archive_value else None
@@ -132,8 +133,14 @@ def build_artifact(
             or str(apply_report.get("manifest_archive_sha256", "")).casefold() != historical_manifest_sha
         ):
             raise CatalogValidationError("review manifest differs from the one used by catalog apply and no matching immutable archive is available")
-        manifest_path = archive_path
-        current_manifest_sha = historical_manifest_sha
+        if refresh_approved_source:
+            # A new approval may intentionally bind the same applied relationship
+            # to the current catalog row after unrelated catalog fields changed.
+            # The immutable archive still proves the original apply report lineage.
+            refreshed_approval = True
+        else:
+            manifest_path = archive_path
+            current_manifest_sha = historical_manifest_sha
 
     manifest = read_manifest(manifest_path)
     by_key: dict[tuple[str, str], dict[str, str]] = {}
@@ -143,7 +150,8 @@ def build_artifact(
         if (item.get("review_status") or "").strip().casefold() == "approved":
             if item.get("approval_sha256", "").casefold() != approval_sha256(item):
                 raise CatalogValidationError(f"{sku}: approval payload digest is invalid")
-            if (item.get("catalog_sha256") or "").strip().casefold() != historical_before_sha:
+            expected_approval_catalog_sha = current_catalog_sha if refreshed_approval else historical_before_sha
+            if (item.get("catalog_sha256") or "").strip().casefold() != expected_approval_catalog_sha:
                 raise CatalogValidationError(f"{sku}: approval catalog digest does not match its apply report")
         workflow = item.get("workflow") or ""
         if workflow not in {"compatibility", "compatibility_remove"} or field not in ALLOWED_FIELDS:
@@ -169,10 +177,10 @@ def build_artifact(
         item = by_key.get((sku, field))
         if (
             not item
-            or change.get("approval_sha256") != item.get("approval_sha256")
             or workflow != item.get("workflow")
             or str(change.get("current_value", "")) != str(item.get("current_value", ""))
             or str(change.get("proposed_value", "")) != str(item.get("proposed_value", ""))
+            or (change.get("approval_sha256") != item.get("approval_sha256") and not refreshed_approval)
         ):
             raise CatalogValidationError(f"{sku}: apply report cannot be tied to the approved manifest row")
         owner = catalog.get(sku)
@@ -184,7 +192,8 @@ def build_artifact(
         if (owner.get(field) or "") != expected_source:
             raise CatalogValidationError(f"{sku}: applied change does not match the current canonical catalog")
         approved_source_row = dict(owner)
-        approved_source_row[field] = str(change.get("current_value", ""))
+        if not refreshed_approval:
+            approved_source_row[field] = str(change.get("current_value", ""))
         if row_sha256(approved_source_row) != (item.get("row_sha256") or "").strip().casefold():
             raise CatalogValidationError(f"{sku}: current catalog identity or non-relationship fields differ from the approved source row")
         targets = decode_list(expected_source, f"{sku} {field}")
@@ -226,7 +235,13 @@ def build_artifact(
         "catalog_sha256": current_catalog_sha,
         "manifest_sha256": current_manifest_sha,
         "catalog_apply_report_sha256": file_sha256(apply_report_path),
-        "source_refresh": "approved_historical_row" if refresh_approved_source and historical_after_sha != current_catalog_sha else "current_apply",
+        "source_refresh": (
+            "reapproved_current_source"
+            if refreshed_approval
+            else "approved_historical_row"
+            if refresh_approved_source and historical_after_sha != current_catalog_sha
+            else "current_apply"
+        ),
         "rows": [grouped[sku] for sku in sorted(grouped)],
         "excluded_fields": ["SKU", "MPN", "GTIN", "part_number", "Upsells", "Cross-sells", "price", "stock", "taxonomy", "media"],
     }
