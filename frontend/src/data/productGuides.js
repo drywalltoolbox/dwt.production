@@ -7,6 +7,21 @@ const PRODUCT_GUIDES = Object.freeze([
   }),
 ]);
 
+const PRODUCT_SCHEMATICS = Object.freeze([
+  Object.freeze({
+    id: 'tapetech-07tt-c-schematic',
+    title: 'TapeTech 07TT-C Carbon Fiber Auto Taper Schematic',
+    model: '07TT-C',
+    url: 'https://tapetech.com/wp-content/uploads/2022/07/07TTC_SCH_v2.pdf',
+  }),
+  Object.freeze({
+    id: 'tapetech-03tt-schematic',
+    title: 'TapeTech 03TT Mini-Taper Schematic',
+    model: '03TT',
+    url: 'https://tapetech.com/wp-content/uploads/2022/06/03TT_SCH.pdf',
+  }),
+]);
+
 function normalizeSku(value) {
   return String(value || '').trim().toUpperCase();
 }
@@ -21,5 +36,17 @@ export function getProductGuides(product, variations = [], selectedVariation = n
   return PRODUCT_GUIDES
     .filter((guide) => guide.models.some((model) => candidateSkus.has(model)))
     .map((guide) => ({ ...guide, models: [...guide.models] }));
+}
+
+/** Return manufacturer schematics that exactly match the selected or available model SKUs. */
+export function getProductSchematics(product, variations = [], selectedVariation = null) {
+  const selectedSku = normalizeSku(selectedVariation?.sku || (product?.is_variable ? '' : product?.sku));
+  const candidateSkus = selectedSku
+    ? new Set([selectedSku])
+    : new Set((Array.isArray(variations) ? variations : []).map((variation) => normalizeSku(variation?.sku)).filter(Boolean));
+
+  return PRODUCT_SCHEMATICS
+    .filter((schematic) => candidateSkus.has(schematic.model))
+    .map((schematic) => ({ ...schematic }));
 }
 
