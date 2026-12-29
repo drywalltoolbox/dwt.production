@@ -34,6 +34,17 @@ test('shows exact manufacturer schematic PDFs for selected 07TT-C and 03TT varia
   ]);
 });
 
+test('shows the exact 07TT page and callout reference on Keeper Wireform 052409', () => {
+  const part = { sku: '052409', is_variable: false };
+  assert.deepEqual(getProductSchematics(part).map(({ title, model, url }) => ({ title, model, url })), [
+    {
+      title: 'TapeTech 07TT assembly schematic — page 4, callout 052409',
+      model: '052409',
+      url: 'https://tapetech.com/wp-content/uploads/2022/06/07TT_SCH_v11.pdf',
+    },
+  ]);
+});
+
 test('shows only schematics for known variants before selection', () => {
   const parent = { sku: 'TT-EASYCLEAN-AUTOMATIC-TAPER', is_variable: true };
   assert.deepEqual(getProductSchematics(parent, [{ sku: '07TT-C' }, { sku: '03TT' }, { sku: 'OTHER' }]).map(({ model }) => model), [

@@ -9,6 +9,12 @@ const PRODUCT_GUIDES = Object.freeze([
 
 const PRODUCT_SCHEMATICS = Object.freeze([
   Object.freeze({
+    id: 'tapetech-052409-schematic-reference',
+    title: 'TapeTech 07TT assembly schematic — page 4, callout 052409',
+    model: '052409',
+    url: 'https://tapetech.com/wp-content/uploads/2022/06/07TT_SCH_v11.pdf',
+  }),
+  Object.freeze({
     id: 'tapetech-07tt-c-schematic',
     title: 'TapeTech 07TT-C Carbon Fiber Auto Taper Schematic',
     model: '07TT-C',
