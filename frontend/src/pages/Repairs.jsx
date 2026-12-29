@@ -253,9 +253,9 @@ export const PRICING_TAB_DATA = [
         features: ['DTB covers return shipping', 'After inspection and service', 'Tracking provided'],
       },
       {
-        id: 'er', name: 'Expedited Return (2-Day)', price: '+$25 flat', badge: 'Popular',
+        id: 'er', name: 'Expedited Return Shipping', price: '+$25 flat', badge: 'Popular',
         target: 'Ideal for urgent jobs and tight deadlines',
-        features: ['2-day air return', '+$25 flat fee', 'Track every step'],
+        features: ['Express delivery timing is confirmed with the return quote', '+$25 flat fee', 'Track every step'],
       },
       {
         id: 'iu', name: 'Insurance Upgrade', price: '+$15', badge: null,
