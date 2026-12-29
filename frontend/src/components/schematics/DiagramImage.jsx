@@ -9,7 +9,7 @@
  * the complete drawing and hotspot coordinate space stayed intact.
  */
 
-export default function DiagramImage({ page, onLoad, imgRef }) {
+export default function DiagramImage({ page, onLoad, onError, imgRef }) {
   if (!page?.url) return null;
 
   return (
@@ -23,6 +23,7 @@ export default function DiagramImage({ page, onLoad, imgRef }) {
       decoding="async"
       draggable={false}
       onLoad={onLoad}
+      onError={onError}
     />
   );
 }

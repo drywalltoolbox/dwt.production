@@ -28,6 +28,22 @@ function pageLocations(occurrences) {
   return locations;
 }
 
+function PartThumbnail({ src }) {
+  const [failed, setFailed] = useState(false);
+  if (!src || failed) return <span className="dtb-parts-nav__media-fallback" aria-hidden="true">PART</span>;
+  return (
+    <img
+      src={src}
+      alt=""
+      width="300"
+      height="300"
+      loading="lazy"
+      decoding="async"
+      onError={() => setFailed(true)}
+    />
+  );
+}
+
 export default function SchematicPartsNavigator({ parts, occurrences, activePage, activePartRef, focusedHotspotId, open, onClose, onSelect }) {
   const pageId = activePage?.page_id;
   const [searchState, setSearchState] = useState({ pageId, query: '' });
@@ -177,7 +193,7 @@ export default function SchematicPartsNavigator({ parts, occurrences, activePage
                 >
                   <span className="dtb-parts-nav__reference" aria-hidden="true">{String(calloutLabel || part.mpn || part.sku || '—').replace(/^part-/i, '')}</span>
                   <span className="dtb-parts-nav__media">
-                    {typeof image === 'string' && image ? <img src={image} alt="" width="300" height="300" loading="lazy" decoding="async" /> : <span className="dtb-parts-nav__media-fallback" aria-hidden="true">PART</span>}
+                    <PartThumbnail key={typeof image === 'string' ? image : 'missing'} src={typeof image === 'string' ? image : ''} />
                   </span>
                   <span className="dtb-parts-nav__item-body">
                     <strong>{part.product?.name || part.title || `Part ${part.mpn || part.sku || part.part_ref || ''}`}</strong>

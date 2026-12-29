@@ -65,6 +65,8 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
   const [scale, setScale] = useState(1);
   const [offset, setOffset] = useState({ x: 0, y: 0 });
   const [imageLoaded, setImageLoaded] = useState(false);
+  const [imageFailed, setImageFailed] = useState(false);
+  const [imageRetry, setImageRetry] = useState(0);
   const [intrinsicSize, setIntrinsicSize] = useState(null);
   const [isGesturing, setIsGesturing] = useState(false);
   const [isWheelZooming, setIsWheelZooming] = useState(false);
@@ -157,6 +159,8 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
     setScale(1);
     setOffset({ x: 0, y: 0 });
     setImageLoaded(false);
+    setImageFailed(false);
+    setImageRetry(0);
     setIntrinsicSize(null);
   }
   // Browser-cached images can complete before the React `onLoad` handler is
@@ -588,7 +592,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
             it lives on the inner bounds div so hotspot % coordinates always
             reference that box, never this full-width wrapper. */}
         <div
-          className={`schematic-image-wrapper${!imageLoaded ? ' schematic-image-wrapper--loading' : ''}`}
+          className={`schematic-image-wrapper${!imageLoaded && !imageFailed ? ' schematic-image-wrapper--loading' : ''}`}
           style={{
             position: 'relative',
             transform: `scale(${scale}) translate(${scale ? offset.x / scale : 0}px, ${scale ? offset.y / scale : 0}px)`,
@@ -613,19 +617,40 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
               ...(fitSize && renderWidth && renderHeight ? { width: `${fitSize.width}px`, height: `${fitSize.height}px`, flex: '0 0 auto' } : {}),
             }}
           >
-            <DiagramImage
-              key={imageKey}
-              page={page}
-              onLoad={(event) => {
-                setIntrinsicSize({
-                  width: event.currentTarget.naturalWidth,
-                  height: event.currentTarget.naturalHeight,
-                });
-                setImageLoaded(true);
-                measureBounds();
-              }}
-              imgRef={imgRef}
-            />
+            {imageFailed ? (
+              <div className="dtb-schematic-image-error" role="alert">
+                <p>This diagram image could not be loaded.</p>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setImageLoaded(false);
+                    setImageFailed(false);
+                    setImageRetry((attempt) => attempt + 1);
+                  }}
+                >
+                  Retry loading diagram
+                </button>
+              </div>
+            ) : (
+              <DiagramImage
+                key={`${imageKey}:${imageRetry}`}
+                page={page}
+                onLoad={(event) => {
+                  setIntrinsicSize({
+                    width: event.currentTarget.naturalWidth,
+                    height: event.currentTarget.naturalHeight,
+                  });
+                  setImageFailed(false);
+                  setImageLoaded(true);
+                  measureBounds();
+                }}
+                onError={() => {
+                  setImageLoaded(false);
+                  setImageFailed(true);
+                }}
+                imgRef={imgRef}
+              />
+            )}
             {imageLoaded && (
               <CalloutInkRecolorLayer
                 imageRef={imgRef}
