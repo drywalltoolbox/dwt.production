@@ -1,0 +1,6601 @@
+{
+  "products": [
+    {
+      "brand": "Columbia Tools",
+      "product_name": "#10 Belleville Washer",
+      "sku": "FA280",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.32",
+      "profit_margin": "$0.78"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "#10 Flat Washer",
+      "sku": "FA268",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.32",
+      "profit_margin": "$0.78"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "#10 X 3/4\" Fender Washer",
+      "sku": "FA270",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.89",
+      "profit_margin": "$0.21"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "#6 Flat Washer",
+      "sku": "FA228",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "#6 Lock Washer",
+      "sku": "FA229",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "#6 Star Washer",
+      "sku": "FA230",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "#8 Flat Washer",
+      "sku": "FA253",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.32",
+      "profit_margin": "$0.78"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "#8 Star Washer External Tooth Stainless",
+      "sku": "FA252",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.32",
+      "profit_margin": "$0.78"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/16 x 1/2 Cotter Pin",
+      "sku": "FA202",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/16 X 1/4 Split Pin Ss",
+      "sku": "FA200",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/16 X 3/4 Cotter Pin",
+      "sku": "FA203",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/2\" x 7/8\" Flat Washer",
+      "sku": "FA3",
+      "current_price": "$2.50",
+      "map_price": "$0.00",
+      "cogs": "$0.89",
+      "profit_margin": "$1.61"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4 - 20 Castle Nut",
+      "sku": "CT109",
+      "current_price": "$4.53",
+      "map_price": "$0.00",
+      "cogs": "$2.72",
+      "profit_margin": "$1.81"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4 Ss E-Clip",
+      "sku": "FA380",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.71",
+      "profit_margin": "-$0.61"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4-20 Hex Nut",
+      "sku": "FA291",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4-20 Nyloc Jam Nut",
+      "sku": "FA292",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.81",
+      "profit_margin": "$0.29"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4-20 X 1-1/2 Hex Bolt",
+      "sku": "FA299",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$2.60",
+      "profit_margin": "-$1.50"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4-20 X 1/2\" Flathead Socket",
+      "sku": "FA295",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.32",
+      "profit_margin": "$0.78"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4-20 X 1/2\" Hex Bolt",
+      "sku": "FA296",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.41",
+      "profit_margin": "$0.69"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4-20 X 1/4 Soc Head Setscrew",
+      "sku": "FA313",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4-20 X 2-1/4\" Hex Bolt",
+      "sku": "FA301",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.95",
+      "profit_margin": "-$0.85"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4-20 X 2\" Hex Bolt",
+      "sku": "FA300",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.63",
+      "profit_margin": "-$0.53"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4-20 X 3/8\" Socket Head",
+      "sku": "FA294",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.21",
+      "profit_margin": "-$0.11"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4-20 X 5/8\" Socket Head",
+      "sku": "FA297",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4-20 X 7/8\" Flat Socket",
+      "sku": "FA298",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.32",
+      "profit_margin": "$0.78"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4-28 X 1/2\" Socket Head",
+      "sku": "FA311",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4-28 X 1/4\" Set Screw",
+      "sku": "FA302",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.89",
+      "profit_margin": "$0.21"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4-28 X 3/8 Socket Set Screw",
+      "sku": "FA320",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4\" X 1/2\" Flat Washer",
+      "sku": "FA286",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/4\" X 3/4\" Split Pin",
+      "sku": "FA288",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.46",
+      "profit_margin": "-$0.36"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/8 X 3/8 Aluminum Backup Wash",
+      "sku": "FA225",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.89",
+      "profit_margin": "$0.21"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/8 X 3/8 Split Pin",
+      "sku": "FA224",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.48",
+      "profit_margin": "$0.62"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "1/8\" Ss E-Clip",
+      "sku": "FA379",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.71",
+      "profit_margin": "-$0.61"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "10-24 Nyloc Nut",
+      "sku": "FA271",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "10-24 Wing Nut",
+      "sku": "FA272",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "10-24 X 1\" Hex Bolt",
+      "sku": "FA273",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.89",
+      "profit_margin": "$0.21"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "10-24 X 3/8\" Socket Head",
+      "sku": "FA274",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.21",
+      "profit_margin": "-$0.11"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "10-24 X 7/8\" Pan Slot",
+      "sku": "FA276",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.32",
+      "profit_margin": "$0.78"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "10-32 X 1/2\" Flat Socket Head",
+      "sku": "FA316",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "10-32 X 1/4\" Ss Set Screw",
+      "sku": "FA382",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "10/24 X 1/4\" Set Screw",
+      "sku": "FA312",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.89",
+      "profit_margin": "$0.21"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "10/24 X 7/8 Hex Bolt",
+      "sku": "FA275",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.89",
+      "profit_margin": "$0.21"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "10/32 X 3/8 Flat Socket Head",
+      "sku": "FA315",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "180 Grip Head Anodize Black",
+      "sku": "BH2",
+      "current_price": "$38.20",
+      "map_price": "$0.00",
+      "cogs": "$22.92",
+      "profit_margin": "$15.28"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "2/56 X 3/16 Binder Slot",
+      "sku": "FA199",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "3/16 X 1\" Spring Pin Ss",
+      "sku": "FA365",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.95",
+      "profit_margin": "-$0.85"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "4-40 X 1/4\" Binder Slot",
+      "sku": "FA213",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "4-40 x 1/8\" Binder Slot",
+      "sku": "FA2",
+      "current_price": "$1.65",
+      "map_price": "$0.00",
+      "cogs": "$0.32",
+      "profit_margin": "$1.33"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "4-40 X 3/16\" Truss Slot",
+      "sku": "FA212",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "4/40 Hex Nut",
+      "sku": "FA206",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "4/40 Nyloc Nut",
+      "sku": "FA207",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.63",
+      "profit_margin": "-$0.53"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "4/40 X 1/2 Fillister Slot",
+      "sku": "FA219",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "4/40 X 1/4 Flat Slot",
+      "sku": "FA214",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "4/40 X 3/16 Binder Slot",
+      "sku": "FA210",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "4/40 X 3/4 Hex Bolt",
+      "sku": "FA220",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.32",
+      "profit_margin": "$0.78"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "4/40 X 3/8 Fillister Slot",
+      "sku": "FA216",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "4/40 X 3/8 Flat Slot",
+      "sku": "FA218",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "4/40 X 5/16 Binder Slot",
+      "sku": "FA215",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.32",
+      "profit_margin": "$0.78"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "5-16 Flat Washer",
+      "sku": "FA303",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.95",
+      "profit_margin": "-$0.85"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "5/16-18 X 1-1/4\" Hex Bolt",
+      "sku": "FA306",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.63",
+      "profit_margin": "-$0.53"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "5/16-18 X 3/4\" Hex Bolt",
+      "sku": "FA305",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.63",
+      "profit_margin": "-$0.53"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "5/16-18 X 3/4\" Thumb Screw",
+      "sku": "CFB10",
+      "current_price": "$7.30",
+      "map_price": "$0.00",
+      "cogs": "$3.90",
+      "profit_margin": "$3.40"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "5/16-24 Jam Nut",
+      "sku": "FA307",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.95",
+      "profit_margin": "-$0.85"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "5/32 X 7/8\" Roll Pin",
+      "sku": "FA317",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "6-32 Hex Nut",
+      "sku": "FA232",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.89",
+      "profit_margin": "$0.21"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "6-32 Nyloc Jam Nut",
+      "sku": "FA234",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.79",
+      "profit_margin": "$0.31"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "6-32 Nyloc Nut",
+      "sku": "FA233",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.79",
+      "profit_margin": "$0.31"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "6-32 X 1/2\" Fillister Slot",
+      "sku": "FA245",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.41",
+      "profit_margin": "$0.69"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "6-32 X 1/2\" Pan Slot",
+      "sku": "FA244",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "6-32 X 1/4\" Binder Slot",
+      "sku": "FA239",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "6-32 X 1/4\" Flat Slot",
+      "sku": "FA227",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "6-32 X 1/8 Set Screw SS",
+      "sku": "FA235",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "6-32 X 1/8\" Binder Slot",
+      "sku": "FA236",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "6-32 X 3/16\" Binder Slot",
+      "sku": "FA237",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "6-32 X 3/16\" Fillister Slot",
+      "sku": "FA238",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "6-32 X 3/8\" Binder Slot",
+      "sku": "FA241",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "6-32 X 3/8\" Flat Slot",
+      "sku": "FA243",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "6-32 X 5/8 Hex Bolt",
+      "sku": "FA247",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.80",
+      "profit_margin": "$0.30"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "6/32 X 3/8 Hex Bolt",
+      "sku": "FA231",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.64",
+      "profit_margin": "$0.46"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "8-32 X 1-1/2\" Pan Slot",
+      "sku": "FA267",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.41",
+      "profit_margin": "$0.69"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "8-32 X 1/2\" Socket Head",
+      "sku": "FA262",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.11",
+      "profit_margin": "-$0.01"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "8-32 X 1/4\" Fillister Slot",
+      "sku": "FA257",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "8-32 X 3/16\" Pan Slot",
+      "sku": "FA256",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.32",
+      "profit_margin": "$0.78"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "8-32 X 3/16\" Set Screw",
+      "sku": "FA249",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "8-32 X 3/4\" Truss Slot",
+      "sku": "FA265",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "8-32 X 3/8\" Pan Slot",
+      "sku": "FA260",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "8-32 X 3/8\" Socket Head",
+      "sku": "FA261",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.43",
+      "profit_margin": "$0.67"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "8-32 X 5/16 Ss Socket Head",
+      "sku": "FA376",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "8-32 X 5/16\" Binder Slot",
+      "sku": "FA259",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "8-32 X 5/8\" Truss Slot",
+      "sku": "FA264",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$0.65",
+      "profit_margin": "$0.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "8/32 Nyloc Nut",
+      "sku": "FA254",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "8/32 X 1/4 Half Dog Set Screw",
+      "sku": "FA258",
+      "current_price": "$1.10",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Adjustable Brake",
+      "sku": "CT14A",
+      "current_price": "$6.16",
+      "map_price": "$0.00",
+      "cogs": "$3.69",
+      "profit_margin": "$2.47"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Adjustable Brake Ratchet Rod",
+      "sku": "CT15",
+      "current_price": "$5.85",
+      "map_price": "$0.00",
+      "cogs": "$3.90",
+      "profit_margin": "$1.95"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Adjuster Spring - 10\"",
+      "sku": "FFB11-10",
+      "current_price": "$10.05",
+      "map_price": "$0.00",
+      "cogs": "$5.20",
+      "profit_margin": "$4.85"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Adjuster Spring - 12\"",
+      "sku": "FFB11-12",
+      "current_price": "$7.11",
+      "map_price": "$0.00",
+      "cogs": "$5.20",
+      "profit_margin": "$1.91"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Adjuster Spring - 8\"",
+      "sku": "FFB11-8",
+      "current_price": "$10.05",
+      "map_price": "$0.00",
+      "cogs": "$5.20",
+      "profit_margin": "$4.85"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Aluminum Backing Washer",
+      "sku": "FFB4B",
+      "current_price": "$3.68",
+      "map_price": "$0.00",
+      "cogs": "$2.60",
+      "profit_margin": "$1.08"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Axle - 10\"",
+      "sku": "FFB5-10",
+      "current_price": "$44.00",
+      "map_price": "$0.00",
+      "cogs": "$28.60",
+      "profit_margin": "$15.40"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Axle - 12\"",
+      "sku": "FFB5-12",
+      "current_price": "$44.00",
+      "map_price": "$0.00",
+      "cogs": "$28.60",
+      "profit_margin": "$15.40"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Axle - 14\"",
+      "sku": "FFB5-14",
+      "current_price": "$44.00",
+      "map_price": "$0.00",
+      "cogs": "$28.60",
+      "profit_margin": "$15.40"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Axle - 7\"",
+      "sku": "FFB5-7",
+      "current_price": "$44.00",
+      "map_price": "$0.00",
+      "cogs": "$28.60",
+      "profit_margin": "$15.40"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Axle - 8\"",
+      "sku": "FFB5-8",
+      "current_price": "$44.00",
+      "map_price": "$0.00",
+      "cogs": "$28.60",
+      "profit_margin": "$15.40"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Axle Bushing",
+      "sku": "FFB5A",
+      "current_price": "$2.60",
+      "map_price": "$0.00",
+      "cogs": "$1.95",
+      "profit_margin": "$0.65"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Axle Wheel Screw",
+      "sku": "FFB39",
+      "current_price": "$3.51",
+      "map_price": "$0.00",
+      "cogs": "$1.95",
+      "profit_margin": "$1.56"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Backing Washer Locator",
+      "sku": "MP32",
+      "current_price": "$1.96",
+      "map_price": "$0.00",
+      "cogs": "$12.32",
+      "profit_margin": "-$10.36"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Ball Holder Release Clip",
+      "sku": "AH6A",
+      "current_price": "$20.02",
+      "map_price": "$0.00",
+      "cogs": "$12.03",
+      "profit_margin": "$7.99"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Band Adaptor",
+      "sku": "CT116A",
+      "current_price": "$19.41",
+      "map_price": "$0.00",
+      "cogs": "$11.64",
+      "profit_margin": "$7.77"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Band Adaptor",
+      "sku": "CT122A",
+      "current_price": "$19.41",
+      "map_price": "$0.00",
+      "cogs": "$11.64",
+      "profit_margin": "$7.77"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Bar Retainer Clip",
+      "sku": "FFB8",
+      "current_price": "$2.01",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "$0.71"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Bearing",
+      "sku": "CT125A",
+      "current_price": "$3.23",
+      "map_price": "$0.00",
+      "cogs": "$1.93",
+      "profit_margin": "$1.30"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Bearing Sleeve",
+      "sku": "BH24A",
+      "current_price": "$3.72",
+      "map_price": "$0.00",
+      "cogs": "$2.60",
+      "profit_margin": "$1.12"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Bearing Sleeve",
+      "sku": "CFB16",
+      "current_price": "$4.78",
+      "map_price": "$0.00",
+      "cogs": "$3.09",
+      "profit_margin": "$1.69"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Bearing Sleeve",
+      "sku": "CR-3",
+      "current_price": "$9.45",
+      "map_price": "$0.00",
+      "cogs": "$12.99",
+      "profit_margin": "-$3.54"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "BH Mounting Bracket-Assy",
+      "sku": "BH3",
+      "current_price": "$29.92",
+      "map_price": "$0.00",
+      "cogs": "$20.80",
+      "profit_margin": "$9.12"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Blade Holder - 2\"",
+      "sku": "HNS8-2",
+      "current_price": "$32.99",
+      "map_price": "$0.00",
+      "cogs": "$21.45",
+      "profit_margin": "$11.54"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Blade Holder - 3\"",
+      "sku": "HNS8-3",
+      "current_price": "$32.99",
+      "map_price": "$0.00",
+      "cogs": "$21.45",
+      "profit_margin": "$11.54"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Bleeder Screw",
+      "sku": "HH16A",
+      "current_price": "$4.82",
+      "map_price": "$0.00",
+      "cogs": "$11.05",
+      "profit_margin": "-$6.23"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Bottom Cap",
+      "sku": "HH10B",
+      "current_price": "$1.58",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "$0.28"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Bottom Retainer Corner Clip - 3.5\"",
+      "sku": "AH9A",
+      "current_price": "$9.71",
+      "map_price": "$0.00",
+      "cogs": "$7.48",
+      "profit_margin": "$2.23"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Bottom Retainer Corner Clip - Standard",
+      "sku": "AH9",
+      "current_price": "$7.80",
+      "map_price": "$0.00",
+      "cogs": "$5.07",
+      "profit_margin": "$2.73"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Box Mount",
+      "sku": "CFB8",
+      "current_price": "$52.72",
+      "map_price": "$0.00",
+      "cogs": "$27.15",
+      "profit_margin": "$25.57"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Box Wheel Hub",
+      "sku": "FFB36",
+      "current_price": "$6.44",
+      "map_price": "$0.00",
+      "cogs": "$3.25",
+      "profit_margin": "$3.19"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Bracket Brace",
+      "sku": "CT87A",
+      "current_price": "$7.77",
+      "map_price": "$0.00",
+      "cogs": "$4.67",
+      "profit_margin": "$3.10"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Brake",
+      "sku": "HH7",
+      "current_price": "$23.44",
+      "map_price": "$0.00",
+      "cogs": "$14.30",
+      "profit_margin": "$9.14"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Brake Activation Rod",
+      "sku": "MH9A",
+      "current_price": "$24.00",
+      "map_price": "$0.00",
+      "cogs": "$15.60",
+      "profit_margin": "$8.40"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Brake Cam",
+      "sku": "HH13",
+      "current_price": "$17.21",
+      "map_price": "$0.00",
+      "cogs": "$10.40",
+      "profit_margin": "$6.81"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Brake Connecting Strap - 3'",
+      "sku": "BH9-3",
+      "current_price": "$24.79",
+      "map_price": "$0.00",
+      "cogs": "$17.55",
+      "profit_margin": "$7.24"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Brake Connecting Strap - 4'",
+      "sku": "BH9-4",
+      "current_price": "$28.90",
+      "map_price": "$0.00",
+      "cogs": "$20.15",
+      "profit_margin": "$8.75"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Brake Connecting Strap - 42\"",
+      "sku": "BH9-42",
+      "current_price": "$26.84",
+      "map_price": "$0.00",
+      "cogs": "$18.85",
+      "profit_margin": "$7.99"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Brake Connecting Strap - 5'",
+      "sku": "BH9-5",
+      "current_price": "$30.96",
+      "map_price": "$0.00",
+      "cogs": "$21.45",
+      "profit_margin": "$9.51"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Brake Connecting Strap - 6'",
+      "sku": "BH9-6",
+      "current_price": "$33.02",
+      "map_price": "$0.00",
+      "cogs": "$22.75",
+      "profit_margin": "$10.27"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Brake Dog",
+      "sku": "CT16",
+      "current_price": "$16.16",
+      "map_price": "$0.00",
+      "cogs": "$9.75",
+      "profit_margin": "$6.41"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Brake Piston",
+      "sku": "HH14",
+      "current_price": "$17.42",
+      "map_price": "$0.00",
+      "cogs": "$11.05",
+      "profit_margin": "$6.37"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Brass Connector - 1",
+      "sku": "HH17A",
+      "current_price": "$4.82",
+      "map_price": "$0.00",
+      "cogs": "$3.25",
+      "profit_margin": "$1.57"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Brass Connector - 2",
+      "sku": "HH17B",
+      "current_price": "$4.76",
+      "map_price": "$0.00",
+      "cogs": "$3.25",
+      "profit_margin": "$1.51"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Bushing",
+      "sku": "FFB38",
+      "current_price": "$2.04",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "$0.74"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Cable",
+      "sku": "CT72",
+      "current_price": "$7.77",
+      "map_price": "$0.00",
+      "cogs": "$6.50",
+      "profit_margin": "$1.27"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Cam",
+      "sku": "BH26",
+      "current_price": "$8.25",
+      "map_price": "$0.00",
+      "cogs": "$14.27",
+      "profit_margin": "-$6.02"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Cam Follower",
+      "sku": "BH7",
+      "current_price": "$13.43",
+      "map_price": "$0.00",
+      "cogs": "$8.05",
+      "profit_margin": "$5.38"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Cap",
+      "sku": "HH19",
+      "current_price": "$17.00",
+      "map_price": "$0.00",
+      "cogs": "$11.05",
+      "profit_margin": "$5.95"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Cap Reinforcing Tab",
+      "sku": "CT35",
+      "current_price": "$3.24",
+      "map_price": "$0.00",
+      "cogs": "$1.93",
+      "profit_margin": "$1.31"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Cap Seal",
+      "sku": "CT87-CS",
+      "current_price": "$7.08",
+      "map_price": "$0.00",
+      "cogs": "$4.25",
+      "profit_margin": "$2.83"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Carriage Guide Rod",
+      "sku": "CT55",
+      "current_price": "$12.93",
+      "map_price": "$0.00",
+      "cogs": "$7.80",
+      "profit_margin": "$5.13"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Carriage Guide Rod Stop",
+      "sku": "CT56",
+      "current_price": "$6.48",
+      "map_price": "$0.00",
+      "cogs": "$4.55",
+      "profit_margin": "$1.93"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Chain Tension & Guide Bracket",
+      "sku": "CT31",
+      "current_price": "$5.82",
+      "map_price": "$0.00",
+      "cogs": "$3.49",
+      "profit_margin": "$2.33"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Clutch Dog",
+      "sku": "CT83",
+      "current_price": "$3.23",
+      "map_price": "$0.00",
+      "cogs": "$1.95",
+      "profit_margin": "$1.28"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Clutch Lever",
+      "sku": "CT82",
+      "current_price": "$25.84",
+      "map_price": "$0.00",
+      "cogs": "$12.84",
+      "profit_margin": "$13.00"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Clutch Release Rod",
+      "sku": "CT88",
+      "current_price": "$15.52",
+      "map_price": "$0.00",
+      "cogs": "$9.31",
+      "profit_margin": "$6.21"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Clutch Release Shaft",
+      "sku": "CT85",
+      "current_price": "$38.77",
+      "map_price": "$0.00",
+      "cogs": "$23.27",
+      "profit_margin": "$15.50"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Clutch Return Spring",
+      "sku": "CT81",
+      "current_price": "$2.60",
+      "map_price": "$0.00",
+      "cogs": "$1.56",
+      "profit_margin": "$1.04"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Coiled Hydraulic Line",
+      "sku": "HH9",
+      "current_price": "$44.20",
+      "map_price": "$0.00",
+      "cogs": "$26.00",
+      "profit_margin": "$18.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Collar O-Ring (Large)",
+      "sku": "HP44",
+      "current_price": "$1.62",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "$0.32"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Columbia Combo Flusher - 3\" Widetrack",
+      "sku": "3WTCSF",
+      "current_price": "$196.25",
+      "map_price": "$0.00",
+      "cogs": "$120.69",
+      "profit_margin": "$75.56"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Columbia Fat Boy Flat Box - 5.5\"",
+      "sku": "5.5FBB",
+      "current_price": "$435.00",
+      "map_price": "$0.00",
+      "cogs": "$269.07",
+      "profit_margin": "$165.93"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Columbia Gooseneck - Standard",
+      "sku": "GN",
+      "current_price": "$109.00",
+      "map_price": "$0.00",
+      "cogs": "$68.28",
+      "profit_margin": "$40.72"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Columbia Hot Mud Pump - CDN",
+      "sku": "HMP-C",
+      "current_price": "$380.00",
+      "map_price": "$0.00",
+      "cogs": "$247.00",
+      "profit_margin": "$133.00"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Columbia One Predator Taper",
+      "sku": "C1PTAPER",
+      "current_price": "$1,838.55",
+      "map_price": "$0.00",
+      "cogs": "$1,458.91",
+      "profit_margin": "$379.64"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Columbia Outside Corner Roller - European",
+      "sku": "COBCRE",
+      "current_price": "$79.06",
+      "map_price": "$0.00",
+      "cogs": "$52.97",
+      "profit_margin": "$26.09"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Columbia Tools Flat Finishing Box Shoe - Left",
+      "sku": "FFB7A",
+      "current_price": "$2.60",
+      "map_price": "$0.00",
+      "cogs": "$27.92",
+      "profit_margin": "-$25.32"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Columbia Tools Flat Finishing Box Shoe - Right",
+      "sku": "FFB7",
+      "current_price": "$2.60",
+      "map_price": "$0.00",
+      "cogs": "$27.92",
+      "profit_margin": "-$25.32"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Columbia Tools O-Ring CT121A",
+      "sku": "CT121A",
+      "current_price": "$2.00",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "$0.70"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Columbia Tools O-Ring MP23A",
+      "sku": "MP23A",
+      "current_price": "$1.29",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.01"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Cone Ball",
+      "sku": "CFB5B",
+      "current_price": "$16.71",
+      "map_price": "$0.00",
+      "cogs": "$10.40",
+      "profit_margin": "$6.31"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Connecting Link",
+      "sku": "CT132",
+      "current_price": "$2.00",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "$0.70"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Connecting Rod",
+      "sku": "CT45",
+      "current_price": "$17.46",
+      "map_price": "$0.00",
+      "cogs": "$10.48",
+      "profit_margin": "$6.98"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Connection Strap",
+      "sku": "CT104",
+      "current_price": "$11.64",
+      "map_price": "$0.00",
+      "cogs": "$12.32",
+      "profit_margin": "-$0.68"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Corner Flusher Box Door - 7\"",
+      "sku": "CFB4-7",
+      "current_price": "$12.93",
+      "map_price": "$0.00",
+      "cogs": "$7.76",
+      "profit_margin": "$5.17"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Corner Flusher Box Door - 8\"",
+      "sku": "CFB4-8",
+      "current_price": "$12.93",
+      "map_price": "$0.00",
+      "cogs": "$7.76",
+      "profit_margin": "$5.17"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Creaser Wheel",
+      "sku": "CT47",
+      "current_price": "$12.93",
+      "map_price": "$0.00",
+      "cogs": "$7.76",
+      "profit_margin": "$5.17"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Crimper Lever",
+      "sku": "CT105",
+      "current_price": "$29.72",
+      "map_price": "$0.00",
+      "cogs": "$17.83",
+      "profit_margin": "$11.89"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Crimping Arm Bushing Left",
+      "sku": "CT10A",
+      "current_price": "$4.85",
+      "map_price": "$0.00",
+      "cogs": "$2.91",
+      "profit_margin": "$1.94"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Crimping Wheel Bushing",
+      "sku": "CT50",
+      "current_price": "$5.82",
+      "map_price": "$0.00",
+      "cogs": "$3.49",
+      "profit_margin": "$2.33"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Cut Washer",
+      "sku": "CR4",
+      "current_price": "$5.40",
+      "map_price": "$0.00",
+      "cogs": "$1.95",
+      "profit_margin": "$3.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Dog Base Bracket",
+      "sku": "CT13",
+      "current_price": "$14.46",
+      "map_price": "$0.00",
+      "cogs": "$7.44",
+      "profit_margin": "$7.02"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Door Gasket - 7\"",
+      "sku": "CFB7-7",
+      "current_price": "$38.77",
+      "map_price": "$0.00",
+      "cogs": "$23.27",
+      "profit_margin": "$15.50"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Door Gasket - 8\"",
+      "sku": "CFB7-8",
+      "current_price": "$38.77",
+      "map_price": "$0.00",
+      "cogs": "$23.27",
+      "profit_margin": "$15.50"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Door Gasket for Hinged Nailspotters - 2\"",
+      "sku": "HNS15-2",
+      "current_price": "$37.54",
+      "map_price": "$0.00",
+      "cogs": "$23.40",
+      "profit_margin": "$14.14"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Door Gasket for Hinged Nailspotters - 3\"",
+      "sku": "HNS15-3",
+      "current_price": "$37.54",
+      "map_price": "$0.00",
+      "cogs": "$22.75",
+      "profit_margin": "$14.79"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Door Hinge",
+      "sku": "CFB15",
+      "current_price": "$24.00",
+      "map_price": "$0.00",
+      "cogs": "$15.51",
+      "profit_margin": "$8.49"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Door Spring",
+      "sku": "FFB17",
+      "current_price": "$4.53",
+      "map_price": "$0.00",
+      "cogs": "$2.72",
+      "profit_margin": "$1.81"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Door Spring - Long",
+      "sku": "HNS10",
+      "current_price": "$4.51",
+      "map_price": "$0.00",
+      "cogs": "$12.19",
+      "profit_margin": "-$7.68"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Door Spring - Short",
+      "sku": "HNS10A",
+      "current_price": "$4.16",
+      "map_price": "$0.00",
+      "cogs": "$12.19",
+      "profit_margin": "-$8.03"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Door Spring Nut",
+      "sku": "FFB16",
+      "current_price": "$5.20",
+      "map_price": "$0.00",
+      "cogs": "$3.25",
+      "profit_margin": "$1.95"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Door Stop",
+      "sku": "CFB11A",
+      "current_price": "$3.68",
+      "map_price": "$0.00",
+      "cogs": "$1.95",
+      "profit_margin": "$1.73"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Door Washer",
+      "sku": "FFB4A",
+      "current_price": "$4.30",
+      "map_price": "$0.00",
+      "cogs": "$3.25",
+      "profit_margin": "$1.05"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Drive Chain",
+      "sku": "CT78",
+      "current_price": "$85.33",
+      "map_price": "$0.00",
+      "cogs": "$51.20",
+      "profit_margin": "$34.13"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Drive Shaft",
+      "sku": "CT70",
+      "current_price": "$32.32",
+      "map_price": "$0.00",
+      "cogs": "$21.45",
+      "profit_margin": "$10.87"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Drive Sprocket - Large",
+      "sku": "CT77",
+      "current_price": "$64.63",
+      "map_price": "$0.00",
+      "cogs": "$38.77",
+      "profit_margin": "$25.86"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Drive Sprocket - Small",
+      "sku": "CT71",
+      "current_price": "$15.52",
+      "map_price": "$0.00",
+      "cogs": "$9.31",
+      "profit_margin": "$6.21"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Engraved Cover Plate Cap",
+      "sku": "CT87",
+      "current_price": "$42.00",
+      "map_price": "$0.00",
+      "cogs": "$27.30",
+      "profit_margin": "$14.70"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Extension Housing",
+      "sku": "HH5",
+      "current_price": "$32.64",
+      "map_price": "$0.00",
+      "cogs": "$21.45",
+      "profit_margin": "$11.19"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Extension Release Trigger",
+      "sku": "HH30",
+      "current_price": "$18.08",
+      "map_price": "$0.00",
+      "cogs": "$9.26",
+      "profit_margin": "$8.82"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Extension Shaft",
+      "sku": "CT130",
+      "current_price": "$23.29",
+      "map_price": "$0.00",
+      "cogs": "$13.97",
+      "profit_margin": "$9.32"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Extension Shaft Bracket",
+      "sku": "CT127",
+      "current_price": "$32.32",
+      "map_price": "$0.00",
+      "cogs": "$19.39",
+      "profit_margin": "$12.93"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Filler Gasket",
+      "sku": "MP33",
+      "current_price": "$1.48",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "$0.18"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Filler Nut",
+      "sku": "MP28",
+      "current_price": "$8.42",
+      "map_price": "$0.00",
+      "cogs": "$7.96",
+      "profit_margin": "$0.46"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Filler Studs",
+      "sku": "MP25",
+      "current_price": "$9.71",
+      "map_price": "$0.00",
+      "cogs": "$6.50",
+      "profit_margin": "$3.21"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Flat Box Hinged Door Gasket - 10\"",
+      "sku": "HFFB14-10",
+      "current_price": "$38.79",
+      "map_price": "$0.00",
+      "cogs": "$27.30",
+      "profit_margin": "$11.49"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Flat Box Hinged Door Gasket - 12\"",
+      "sku": "HFFB14-12",
+      "current_price": "$38.79",
+      "map_price": "$0.00",
+      "cogs": "$27.30",
+      "profit_margin": "$11.49"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Flat Box Hinged Door Gasket - 14\"",
+      "sku": "HFFB14-14",
+      "current_price": "$38.79",
+      "map_price": "$0.00",
+      "cogs": "$27.30",
+      "profit_margin": "$11.49"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Flat Box Hinged Door Gasket - 8\"",
+      "sku": "HFFB14-8",
+      "current_price": "$38.79",
+      "map_price": "$0.00",
+      "cogs": "$10.72",
+      "profit_margin": "$28.07"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Flat Box Wheel O-ring",
+      "sku": "FFB37",
+      "current_price": "$1.29",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.01"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Flat Finishing Box Blade - 10\"",
+      "sku": "FFB9-10",
+      "current_price": "$3.23",
+      "map_price": "$0.00",
+      "cogs": "$18.82",
+      "profit_margin": "-$15.59"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Flat Finishing Box Blade - 12\"",
+      "sku": "FFB9-12",
+      "current_price": "$3.23",
+      "map_price": "$0.00",
+      "cogs": "$21.13",
+      "profit_margin": "-$17.90"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Flat Finishing Box Blade - 14\"",
+      "sku": "FFB9-14",
+      "current_price": "$3.23",
+      "map_price": "$0.00",
+      "cogs": "$24.02",
+      "profit_margin": "-$20.79"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Flat Finishing Box Blade - 5.5\"",
+      "sku": "FFB9-5.5",
+      "current_price": "$3.23",
+      "map_price": "$0.00",
+      "cogs": "$12.19",
+      "profit_margin": "-$8.96"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Flat Finishing Box Blade - 7\"",
+      "sku": "FFB9-7",
+      "current_price": "$3.23",
+      "map_price": "$0.00",
+      "cogs": "$14.63",
+      "profit_margin": "-$11.40"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Flat Finishing Box Blade - 8\"",
+      "sku": "FFB9-8",
+      "current_price": "$3.23",
+      "map_price": "$0.00",
+      "cogs": "$16.22",
+      "profit_margin": "-$12.99"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Foot Valve",
+      "sku": "MP2",
+      "current_price": "$29.10",
+      "map_price": "$0.00",
+      "cogs": "$18.85",
+      "profit_margin": "$10.25"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Frame Retainer Clip",
+      "sku": "AH5",
+      "current_price": "$1.62",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "$0.32"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Frame Tension Spring - 2.5\"",
+      "sku": "AH7-2.5",
+      "current_price": "$1.31",
+      "map_price": "$0.00",
+      "cogs": "$0.79",
+      "profit_margin": "$0.52"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Frame Tension Spring - 2\"",
+      "sku": "AH7-2",
+      "current_price": "$1.31",
+      "map_price": "$0.00",
+      "cogs": "$0.79",
+      "profit_margin": "$0.52"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Frame Tension Spring - 3.5\"",
+      "sku": "AH7-3.5",
+      "current_price": "$1.31",
+      "map_price": "$0.00",
+      "cogs": "$0.79",
+      "profit_margin": "$0.52"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Frame Tension Spring - 3\"",
+      "sku": "AH7-3",
+      "current_price": "$1.31",
+      "map_price": "$0.00",
+      "cogs": "$0.79",
+      "profit_margin": "$0.52"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Grip (No Ends)",
+      "sku": "HH35",
+      "current_price": "$6.68",
+      "map_price": "$0.00",
+      "cogs": "$4.55",
+      "profit_margin": "$2.13"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Guard Ring",
+      "sku": "CT115",
+      "current_price": "$19.41",
+      "map_price": "$0.00",
+      "cogs": "$11.64",
+      "profit_margin": "$7.77"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Guard Ring O-Ring",
+      "sku": "CT115A",
+      "current_price": "$1.93",
+      "map_price": "$0.00",
+      "cogs": "$1.16",
+      "profit_margin": "$0.77"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Guide Rod Bushing",
+      "sku": "CT58",
+      "current_price": "$7.77",
+      "map_price": "$0.00",
+      "cogs": "$4.67",
+      "profit_margin": "$3.10"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Hand Grip Body",
+      "sku": "CT126",
+      "current_price": "$65.00",
+      "map_price": "$0.00",
+      "cogs": "$42.90",
+      "profit_margin": "$22.10"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Hand Grip Guard Ring",
+      "sku": "CT124",
+      "current_price": "$19.00",
+      "map_price": "$0.00",
+      "cogs": "$13.00",
+      "profit_margin": "$6.00"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Hand Protector",
+      "sku": "HH15",
+      "current_price": "$3.53",
+      "map_price": "$0.00",
+      "cogs": "$9.75",
+      "profit_margin": "-$6.22"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Handle Clamp",
+      "sku": "HNS12",
+      "current_price": "$16.49",
+      "map_price": "$0.00",
+      "cogs": "$11.05",
+      "profit_margin": "$5.44"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Handle Connecting Link",
+      "sku": "CR11",
+      "current_price": "$25.84",
+      "map_price": "$0.00",
+      "cogs": "$12.32",
+      "profit_margin": "$13.52"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Handle Link",
+      "sku": "MP6",
+      "current_price": "$32.32",
+      "map_price": "$0.00",
+      "cogs": "$21.45",
+      "profit_margin": "$10.87"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Handle Mounting Base Anodized Black",
+      "sku": "BH1",
+      "current_price": "$61.90",
+      "map_price": "$0.00",
+      "cogs": "$37.15",
+      "profit_margin": "$24.75"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Handle Mounting Swivel",
+      "sku": "CR6",
+      "current_price": "$15.18",
+      "map_price": "$0.00",
+      "cogs": "$9.11",
+      "profit_margin": "$6.07"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Handle Pin",
+      "sku": "HPA-48",
+      "current_price": "$5.00",
+      "map_price": "$0.00",
+      "cogs": "$3.25",
+      "profit_margin": "$1.75"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Handle Roll Pin",
+      "sku": "HNS12A",
+      "current_price": "$5.50",
+      "map_price": "$0.00",
+      "cogs": "$3.90",
+      "profit_margin": "$1.60"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Handle Tube",
+      "sku": "HH8",
+      "current_price": "$44.00",
+      "map_price": "$0.00",
+      "cogs": "$29.25",
+      "profit_margin": "$14.75"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Head Bushing",
+      "sku": "MP5",
+      "current_price": "$22.64",
+      "map_price": "$0.00",
+      "cogs": "$9.07",
+      "profit_margin": "$13.57"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Head Casting",
+      "sku": "CR1",
+      "current_price": "$51.72",
+      "map_price": "$0.00",
+      "cogs": "$93.08",
+      "profit_margin": "-$41.36"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Head Casting for Angle Heads - 2.5\"",
+      "sku": "AH1-2.5",
+      "current_price": "$175.48",
+      "map_price": "$0.00",
+      "cogs": "$113.00",
+      "profit_margin": "$62.48"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Head Casting for Angle Heads - 2\"",
+      "sku": "AH1-2",
+      "current_price": "$175.48",
+      "map_price": "$0.00",
+      "cogs": "$99.45",
+      "profit_margin": "$76.03"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Head Casting for Angle Heads - 3.5\"",
+      "sku": "AH1-3.5",
+      "current_price": "$175.48",
+      "map_price": "$0.00",
+      "cogs": "$99.45",
+      "profit_margin": "$76.03"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Head Casting for Angle Heads - 3\"",
+      "sku": "AH1-3",
+      "current_price": "$153.00",
+      "map_price": "$0.00",
+      "cogs": "$99.45",
+      "profit_margin": "$53.55"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Head Spring",
+      "sku": "HH12",
+      "current_price": "$4.76",
+      "map_price": "$0.00",
+      "cogs": "$3.25",
+      "profit_margin": "$1.51"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Hinge Block",
+      "sku": "CT20",
+      "current_price": "$10.36",
+      "map_price": "$0.00",
+      "cogs": "$6.21",
+      "profit_margin": "$4.15"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Hinge Box End Plate - Left",
+      "sku": "HFFB3A",
+      "current_price": "$36.00",
+      "map_price": "$0.00",
+      "cogs": "$23.40",
+      "profit_margin": "$12.60"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Hinge Box End Plate - Right",
+      "sku": "HFFB3",
+      "current_price": "$38.17",
+      "map_price": "$0.00",
+      "cogs": "$23.40",
+      "profit_margin": "$14.77"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Hinge Bushing Plastic Washer",
+      "sku": "CFB15A",
+      "current_price": "$1.83",
+      "map_price": "$0.00",
+      "cogs": "$5.53",
+      "profit_margin": "-$3.70"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Hinge Pin",
+      "sku": "BH6",
+      "current_price": "$9.05",
+      "map_price": "$0.00",
+      "cogs": "$7.31",
+      "profit_margin": "$1.74"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Hinge Pin",
+      "sku": "CR12",
+      "current_price": "$3.99",
+      "map_price": "$0.00",
+      "cogs": "$2.40",
+      "profit_margin": "$1.59"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Hinged Nailspotter Blade - 2\"",
+      "sku": "HNS7-2",
+      "current_price": "$23.08",
+      "map_price": "$0.00",
+      "cogs": "$14.95",
+      "profit_margin": "$8.13"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Hinged Nailspotter Blade - 3\"",
+      "sku": "HNS7-3",
+      "current_price": "$23.08",
+      "map_price": "$0.00",
+      "cogs": "$14.95",
+      "profit_margin": "$8.13"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Hinged Nailspotter Door - 2\"",
+      "sku": "HNS4-2",
+      "current_price": "$32.99",
+      "map_price": "$0.00",
+      "cogs": "$21.45",
+      "profit_margin": "$11.54"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Hinged Nailspotter Door - 3\"",
+      "sku": "HNS4-3",
+      "current_price": "$32.99",
+      "map_price": "$0.00",
+      "cogs": "$21.45",
+      "profit_margin": "$11.54"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Hollow Shaft",
+      "sku": "CT79",
+      "current_price": "$38.77",
+      "map_price": "$0.00",
+      "cogs": "$23.27",
+      "profit_margin": "$15.50"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Hub",
+      "sku": "CT68",
+      "current_price": "$15.52",
+      "map_price": "$0.00",
+      "cogs": "$9.31",
+      "profit_margin": "$6.21"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Insert Bushing - Left",
+      "sku": "CT3A",
+      "current_price": "$11.64",
+      "map_price": "$0.00",
+      "cogs": "$9.43",
+      "profit_margin": "$2.21"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Insert Bushing - Right",
+      "sku": "CT3",
+      "current_price": "$11.64",
+      "map_price": "$0.00",
+      "cogs": "$7.80",
+      "profit_margin": "$3.84"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Latch Clamp Assembly",
+      "sku": "HP47",
+      "current_price": "$28.44",
+      "map_price": "$0.00",
+      "cogs": "$18.82",
+      "profit_margin": "$9.62"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Leg",
+      "sku": "MP8",
+      "current_price": "$86.62",
+      "map_price": "$0.00",
+      "cogs": "$46.15",
+      "profit_margin": "$40.47"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Line Pincher",
+      "sku": "HH17C",
+      "current_price": "$4.00",
+      "map_price": "$0.00",
+      "cogs": "$2.60",
+      "profit_margin": "$1.40"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Lower Brake Lever",
+      "sku": "BH4",
+      "current_price": "$25.53",
+      "map_price": "$0.00",
+      "cogs": "$15.32",
+      "profit_margin": "$10.21"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Manual Drive Grip",
+      "sku": "CT80",
+      "current_price": "$38.77",
+      "map_price": "$0.00",
+      "cogs": "$12.19",
+      "profit_margin": "$26.58"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Brake Rod Bushing",
+      "sku": "MH8",
+      "current_price": "$6.40",
+      "map_price": "$0.00",
+      "cogs": "$5.20",
+      "profit_margin": "$1.20"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Connecting Link (Fork)",
+      "sku": "MH7",
+      "current_price": "$22.96",
+      "map_price": "$0.00",
+      "cogs": "$18.85",
+      "profit_margin": "$4.11"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Connecting Link Pin",
+      "sku": "MH5",
+      "current_price": "$3.85",
+      "map_price": "$0.00",
+      "cogs": "$3.25",
+      "profit_margin": "$0.60"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Connecting Rod Housing",
+      "sku": "MH16",
+      "current_price": "$6.12",
+      "map_price": "$0.00",
+      "cogs": "$5.20",
+      "profit_margin": "$0.92"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Grip Adjuster Housing",
+      "sku": "MH21",
+      "current_price": "$7.34",
+      "map_price": "$0.00",
+      "cogs": "$4.40",
+      "profit_margin": "$2.94"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Grip Adjusting Fastener",
+      "sku": "MH23",
+      "current_price": "$8.97",
+      "map_price": "$0.00",
+      "cogs": "$7.15",
+      "profit_margin": "$1.82"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Grip Adjustment Pin",
+      "sku": "MH22",
+      "current_price": "$9.02",
+      "map_price": "$0.00",
+      "cogs": "$7.15",
+      "profit_margin": "$1.87"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Handle Grip Anodized Black",
+      "sku": "MH4",
+      "current_price": "$28.00",
+      "map_price": "$0.00",
+      "cogs": "$24.05",
+      "profit_margin": "$3.95"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Handle Grip Bushing",
+      "sku": "MH11",
+      "current_price": "$4.49",
+      "map_price": "$0.00",
+      "cogs": "$3.90",
+      "profit_margin": "$0.59"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Handle Head",
+      "sku": "MH2",
+      "current_price": "$4.00",
+      "map_price": "$0.00",
+      "cogs": "$2.60",
+      "profit_margin": "$1.40"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Handle Mounting Plate Anodized Black",
+      "sku": "MH1",
+      "current_price": "$61.90",
+      "map_price": "$0.00",
+      "cogs": "$48.75",
+      "profit_margin": "$13.15"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Hinge Pin",
+      "sku": "MH6",
+      "current_price": "$3.20",
+      "map_price": "$0.00",
+      "cogs": "$2.60",
+      "profit_margin": "$0.60"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Large Nyliner Bushing",
+      "sku": "MH13",
+      "current_price": "$3.55",
+      "map_price": "$0.00",
+      "cogs": "$3.25",
+      "profit_margin": "$0.30"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Lower Mounting Bracket",
+      "sku": "MH3",
+      "current_price": "$9.60",
+      "map_price": "$0.00",
+      "cogs": "$21.45",
+      "profit_margin": "-$11.85"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Mounting Bracket Stem",
+      "sku": "MH3A",
+      "current_price": "$9.57",
+      "map_price": "$0.00",
+      "cogs": "$2.60",
+      "profit_margin": "$6.97"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Pinch Brake",
+      "sku": "MH17",
+      "current_price": "$17.95",
+      "map_price": "$0.00",
+      "cogs": "$10.77",
+      "profit_margin": "$7.18"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Pinch Brake Activator",
+      "sku": "MH15",
+      "current_price": "$17.95",
+      "map_price": "$0.00",
+      "cogs": "$14.30",
+      "profit_margin": "$3.65"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Pinch Brake Bushing",
+      "sku": "MH25",
+      "current_price": "$10.61",
+      "map_price": "$0.00",
+      "cogs": "$6.36",
+      "profit_margin": "$4.25"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Pinch Brake Housing",
+      "sku": "MH18",
+      "current_price": "$16.48",
+      "map_price": "$0.00",
+      "cogs": "$13.00",
+      "profit_margin": "$3.48"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Pinch Brake Spring",
+      "sku": "MH12",
+      "current_price": "$1.80",
+      "map_price": "$0.00",
+      "cogs": "$2.60",
+      "profit_margin": "-$0.80"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Pinch Brake Stem",
+      "sku": "MH24",
+      "current_price": "$9.80",
+      "map_price": "$0.00",
+      "cogs": "$5.88",
+      "profit_margin": "$3.92"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Matrix Small Nyliner Bushing",
+      "sku": "MH20",
+      "current_price": "$2.06",
+      "map_price": "$0.00",
+      "cogs": "$1.95",
+      "profit_margin": "$0.11"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Micro Chain",
+      "sku": "CT43",
+      "current_price": "$32.32",
+      "map_price": "$0.00",
+      "cogs": "$19.39",
+      "profit_margin": "$12.93"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Mud Pump Screen",
+      "sku": "MP24",
+      "current_price": "$3.87",
+      "map_price": "$0.00",
+      "cogs": "$2.60",
+      "profit_margin": "$1.27"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Mud Pump Seal (U-Cup)",
+      "sku": "MP23",
+      "current_price": "$3.87",
+      "map_price": "$0.00",
+      "cogs": "$10.72",
+      "profit_margin": "-$6.85"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Mud Seal Strip - 10\"",
+      "sku": "HFFB1A-10",
+      "current_price": "$10.00",
+      "map_price": "$0.00",
+      "cogs": "$6.50",
+      "profit_margin": "$3.50"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Mud Shut Off Gasket",
+      "sku": "CT96",
+      "current_price": "$2.26",
+      "map_price": "$0.00",
+      "cogs": "$1.36",
+      "profit_margin": "$0.90"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Mud Shut-Off Upper Plate",
+      "sku": "CT94",
+      "current_price": "$4.53",
+      "map_price": "$0.00",
+      "cogs": "$2.72",
+      "profit_margin": "$1.81"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Mud Supply Seal",
+      "sku": "CT98",
+      "current_price": "$5.16",
+      "map_price": "$0.00",
+      "cogs": "$3.09",
+      "profit_margin": "$2.07"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Mud Supply Valve Body",
+      "sku": "CT97",
+      "current_price": "$25.86",
+      "map_price": "$0.00",
+      "cogs": "$15.52",
+      "profit_margin": "$10.34"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Mud Supply Valve Unit",
+      "sku": "CFB6",
+      "current_price": "$28.44",
+      "map_price": "$0.00",
+      "cogs": "$17.07",
+      "profit_margin": "$11.37"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Nail Spotter Handle Tightness Screw",
+      "sku": "HNS17A",
+      "current_price": "$4.82",
+      "map_price": "$0.00",
+      "cogs": "$3.25",
+      "profit_margin": "$1.57"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Needle",
+      "sku": "CT63",
+      "current_price": "$1.29",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.01"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Needle Holding Shaft",
+      "sku": "CT62",
+      "current_price": "$16.79",
+      "map_price": "$0.00",
+      "cogs": "$10.40",
+      "profit_margin": "$6.39"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Needle Return Shaft",
+      "sku": "CT64",
+      "current_price": "$5.16",
+      "map_price": "$0.00",
+      "cogs": "$3.09",
+      "profit_margin": "$2.07"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Needle Return Spring",
+      "sku": "CT65",
+      "current_price": "$3.56",
+      "map_price": "$0.00",
+      "cogs": "$2.13",
+      "profit_margin": "$1.43"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "New Thumb Release Door Stop",
+      "sku": "FFB32",
+      "current_price": "$2.60",
+      "map_price": "$0.00",
+      "cogs": "$1.95",
+      "profit_margin": "$0.65"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Nylatron Bushing",
+      "sku": "HFFB4D",
+      "current_price": "$3.00",
+      "map_price": "$0.00",
+      "cogs": "$1.95",
+      "profit_margin": "$1.05"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Nylatron Chain Roller - Left (Large)",
+      "sku": "CT29A",
+      "current_price": "$3.23",
+      "map_price": "$0.00",
+      "cogs": "$1.93",
+      "profit_margin": "$1.30"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Nylatron Chain Roller - Right (Small)",
+      "sku": "CT29",
+      "current_price": "$3.23",
+      "map_price": "$0.00",
+      "cogs": "$1.93",
+      "profit_margin": "$1.30"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Nylatron Insert Bushing",
+      "sku": "CT2",
+      "current_price": "$3.87",
+      "map_price": "$0.00",
+      "cogs": "$2.32",
+      "profit_margin": "$1.55"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Nylatron Washer",
+      "sku": "CT76",
+      "current_price": "$0.98",
+      "map_price": "$0.00",
+      "cogs": "$4.06",
+      "profit_margin": "-$3.08"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "O Ring Enclosure",
+      "sku": "HP45",
+      "current_price": "$22.60",
+      "map_price": "$0.00",
+      "cogs": "$14.30",
+      "profit_margin": "$8.30"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Octagon",
+      "sku": "MH10",
+      "current_price": "$36.00",
+      "map_price": "$0.00",
+      "cogs": "$23.40",
+      "profit_margin": "$12.60"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Paper Feed Guide",
+      "sku": "CT19",
+      "current_price": "$34.93",
+      "map_price": "$0.00",
+      "cogs": "$20.96",
+      "profit_margin": "$13.97"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Pin Bushing",
+      "sku": "HH32",
+      "current_price": "$24.09",
+      "map_price": "$0.00",
+      "cogs": "$14.30",
+      "profit_margin": "$9.79"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Pinch Brake Sleeve Housing",
+      "sku": "MH19",
+      "current_price": "$23.34",
+      "map_price": "$0.00",
+      "cogs": "$18.20",
+      "profit_margin": "$5.14"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Piston Backing Washer - Large",
+      "sku": "MP13",
+      "current_price": "$7.77",
+      "map_price": "$0.00",
+      "cogs": "$9.26",
+      "profit_margin": "-$1.49"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Piston Backing Washer - Small",
+      "sku": "MP13A",
+      "current_price": "$11.64",
+      "map_price": "$0.00",
+      "cogs": "$8.13",
+      "profit_margin": "$3.51"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Piston Body",
+      "sku": "CT107",
+      "current_price": "$25.84",
+      "map_price": "$0.00",
+      "cogs": "$15.51",
+      "profit_margin": "$10.33"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Piston Cup",
+      "sku": "MP14",
+      "current_price": "$11.64",
+      "map_price": "$0.00",
+      "cogs": "$7.64",
+      "profit_margin": "$4.00"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Piston Housing",
+      "sku": "HH16",
+      "current_price": "$27.71",
+      "map_price": "$0.00",
+      "cogs": "$17.55",
+      "profit_margin": "$10.16"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Piston O-Ring",
+      "sku": "HH23",
+      "current_price": "$1.26",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.04"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Piston Shaft",
+      "sku": "MP11",
+      "current_price": "$51.72",
+      "map_price": "$0.00",
+      "cogs": "$18.53",
+      "profit_margin": "$33.19"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Pivot",
+      "sku": "HNS18",
+      "current_price": "$3.53",
+      "map_price": "$0.00",
+      "cogs": "$2.60",
+      "profit_margin": "$0.93"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Pump Cylinder",
+      "sku": "HP1",
+      "current_price": "$51.72",
+      "map_price": "$0.00",
+      "cogs": "$33.80",
+      "profit_margin": "$17.92"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Pump Flapper Valve",
+      "sku": "MP3",
+      "current_price": "$3.23",
+      "map_price": "$0.00",
+      "cogs": "$2.60",
+      "profit_margin": "$0.63"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Pump Handle",
+      "sku": "MP7",
+      "current_price": "$90.49",
+      "map_price": "$0.00",
+      "cogs": "$56.55",
+      "profit_margin": "$33.94"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Pump Latch Keeper",
+      "sku": "HP46",
+      "current_price": "$3.87",
+      "map_price": "$0.00",
+      "cogs": "$12.84",
+      "profit_margin": "-$8.97"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Pyramid Blade",
+      "sku": "CT42A",
+      "current_price": "$2.95",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "$1.65"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Ratchet Gear",
+      "sku": "CT67",
+      "current_price": "$5.16",
+      "map_price": "$0.00",
+      "cogs": "$3.09",
+      "profit_margin": "$2.07"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Reinforcing Rod",
+      "sku": "CT23",
+      "current_price": "$7.77",
+      "map_price": "$0.00",
+      "cogs": "$4.67",
+      "profit_margin": "$3.10"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Release Clip",
+      "sku": "CT92",
+      "current_price": "$10.36",
+      "map_price": "$0.00",
+      "cogs": "$6.21",
+      "profit_margin": "$4.15"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Release Clip Pin",
+      "sku": "HH31",
+      "current_price": "$14.46",
+      "map_price": "$0.00",
+      "cogs": "$8.42",
+      "profit_margin": "$6.04"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Release Rod Sleeve",
+      "sku": "CT89",
+      "current_price": "$15.52",
+      "map_price": "$0.00",
+      "cogs": "$9.31",
+      "profit_margin": "$6.21"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Release Trigger Spring",
+      "sku": "HH33",
+      "current_price": "$5.17",
+      "map_price": "$0.00",
+      "cogs": "$7.64",
+      "profit_margin": "-$2.47"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Retaining Spring Clip New",
+      "sku": "CT118A",
+      "current_price": "$5.82",
+      "map_price": "$0.00",
+      "cogs": "$3.49",
+      "profit_margin": "$2.33"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Return Spring",
+      "sku": "AH1B",
+      "current_price": "$3.00",
+      "map_price": "$0.00",
+      "cogs": "$1.95",
+      "profit_margin": "$1.05"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Return Spring",
+      "sku": "CT101",
+      "current_price": "$2.84",
+      "map_price": "$0.00",
+      "cogs": "$6.01",
+      "profit_margin": "-$3.17"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Return Spring",
+      "sku": "CT54",
+      "current_price": "$3.23",
+      "map_price": "$0.00",
+      "cogs": "$1.95",
+      "profit_margin": "$1.28"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Return Spring Ring",
+      "sku": "CT40",
+      "current_price": "$1.29",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.01"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Return Spring Tube",
+      "sku": "CT36",
+      "current_price": "$33.61",
+      "map_price": "$0.00",
+      "cogs": "$20.16",
+      "profit_margin": "$13.45"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Rod Sleeve Housing",
+      "sku": "CT90",
+      "current_price": "$25.84",
+      "map_price": "$0.00",
+      "cogs": "$14.63",
+      "profit_margin": "$11.21"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Roll Pin Bushing",
+      "sku": "HNS13",
+      "current_price": "$3.29",
+      "map_price": "$0.00",
+      "cogs": "$6.47",
+      "profit_margin": "-$3.18"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Roller",
+      "sku": "CR2",
+      "current_price": "$20.64",
+      "map_price": "$0.00",
+      "cogs": "$7.80",
+      "profit_margin": "$12.84"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Roller Bushing",
+      "sku": "CT28",
+      "current_price": "$3.87",
+      "map_price": "$0.00",
+      "cogs": "$2.32",
+      "profit_margin": "$1.55"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Rollers",
+      "sku": "CT125",
+      "current_price": "$3.23",
+      "map_price": "$0.00",
+      "cogs": "$1.93",
+      "profit_margin": "$1.30"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Rubber Gasket Retainer - 10\"",
+      "sku": "FFB25-10",
+      "current_price": "$5.15",
+      "map_price": "$0.00",
+      "cogs": "$16.22",
+      "profit_margin": "-$11.07"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Rubber Gasket Retainer - 12\"",
+      "sku": "FFB25-12",
+      "current_price": "$5.15",
+      "map_price": "$0.00",
+      "cogs": "$18.53",
+      "profit_margin": "-$13.38"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Separation Plate",
+      "sku": "CT17",
+      "current_price": "$18.08",
+      "map_price": "$0.00",
+      "cogs": "$10.85",
+      "profit_margin": "$7.23"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Shaft Guide Strap",
+      "sku": "CT128A",
+      "current_price": "$25.85",
+      "map_price": "$0.00",
+      "cogs": "$15.51",
+      "profit_margin": "$10.34"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Side Blade",
+      "sku": "AH4",
+      "current_price": "$3.56",
+      "map_price": "$0.00",
+      "cogs": "$2.13",
+      "profit_margin": "$1.43"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Side Plate - 7\"",
+      "sku": "CFB3-7",
+      "current_price": "$38.77",
+      "map_price": "$0.00",
+      "cogs": "$26.00",
+      "profit_margin": "$12.77"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Side Plate - 8\"",
+      "sku": "CFB3-8",
+      "current_price": "$38.77",
+      "map_price": "$0.00",
+      "cogs": "$26.00",
+      "profit_margin": "$12.77"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Side Plate Hub",
+      "sku": "CT7A",
+      "current_price": "$12.93",
+      "map_price": "$0.00",
+      "cogs": "$7.76",
+      "profit_margin": "$5.17"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Sleeve",
+      "sku": "MP39",
+      "current_price": "$2.26",
+      "map_price": "$0.00",
+      "cogs": "$9.59",
+      "profit_margin": "-$7.33"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Slotted Bolt",
+      "sku": "CT112",
+      "current_price": "$10.85",
+      "map_price": "$0.00",
+      "cogs": "$6.51",
+      "profit_margin": "$4.34"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Socket Wear Adaptor",
+      "sku": "AH18",
+      "current_price": "$8.72",
+      "map_price": "$0.00",
+      "cogs": "$5.85",
+      "profit_margin": "$2.87"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Spool Retaining Spring",
+      "sku": "CT119",
+      "current_price": "$5.82",
+      "map_price": "$0.00",
+      "cogs": "$3.49",
+      "profit_margin": "$2.33"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Spring Housing",
+      "sku": "AH1A",
+      "current_price": "$7.80",
+      "map_price": "$0.00",
+      "cogs": "$5.20",
+      "profit_margin": "$2.60"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "SS Crimping Arm Right",
+      "sku": "CT49",
+      "current_price": "$58.14",
+      "map_price": "$0.00",
+      "cogs": "$34.88",
+      "profit_margin": "$23.26"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "SS Side Plate Left",
+      "sku": "CT6A",
+      "current_price": "$37.22",
+      "map_price": "$0.00",
+      "cogs": "$22.32",
+      "profit_margin": "$14.90"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Stainless Steel Cable Drum",
+      "sku": "CT73",
+      "current_price": "$38.77",
+      "map_price": "$0.00",
+      "cogs": "$23.27",
+      "profit_margin": "$15.50"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Steel Bushing",
+      "sku": "MP36",
+      "current_price": "$5.16",
+      "map_price": "$0.00",
+      "cogs": "$7.48",
+      "profit_margin": "-$2.32"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Strap Connecting Pin-Old Style",
+      "sku": "BH11",
+      "current_price": "$2.36",
+      "map_price": "$0.00",
+      "cogs": "$5.17",
+      "profit_margin": "-$2.81"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Sub Assembled Handle Link",
+      "sku": "HNSA-14",
+      "current_price": "$45.00",
+      "map_price": "$0.00",
+      "cogs": "$29.25",
+      "profit_margin": "$15.75"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Tape Advance Carriage",
+      "sku": "CT57",
+      "current_price": "$87.90",
+      "map_price": "$0.00",
+      "cogs": "$52.75",
+      "profit_margin": "$35.15"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Tape Spool",
+      "sku": "CT120",
+      "current_price": "$25.84",
+      "map_price": "$0.00",
+      "cogs": "$15.51",
+      "profit_margin": "$10.33"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Taper Body",
+      "sku": "CT103",
+      "current_price": "$129.30",
+      "map_price": "$0.00",
+      "cogs": "$77.59",
+      "profit_margin": "$51.71"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Taper Piston Cup",
+      "sku": "CT111",
+      "current_price": "$15.52",
+      "map_price": "$0.00",
+      "cogs": "$9.31",
+      "profit_margin": "$6.21"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Thumb Release Clip Screw",
+      "sku": "FFB32A",
+      "current_price": "$1.20",
+      "map_price": "$0.00",
+      "cogs": "$8.13",
+      "profit_margin": "-$6.93"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Toe Kicker",
+      "sku": "CT53",
+      "current_price": "$22.64",
+      "map_price": "$0.00",
+      "cogs": "$13.59",
+      "profit_margin": "$9.05"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Toe Kicker Cable",
+      "sku": "CT86",
+      "current_price": "$19.41",
+      "map_price": "$0.00",
+      "cogs": "$11.64",
+      "profit_margin": "$7.77"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Toe Kicker Cable Retainer Clip",
+      "sku": "CT92A",
+      "current_price": "$2.60",
+      "map_price": "$0.00",
+      "cogs": "$1.56",
+      "profit_margin": "$1.04"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Top Blade - 2.5\"",
+      "sku": "AH3-2.5",
+      "current_price": "$31.19",
+      "map_price": "$0.00",
+      "cogs": "$18.72",
+      "profit_margin": "$12.47"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Top Blade - 2\"",
+      "sku": "AH3-2",
+      "current_price": "$31.19",
+      "map_price": "$0.00",
+      "cogs": "$18.72",
+      "profit_margin": "$12.47"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Top Blade - 3.5\"",
+      "sku": "AH3-3.5",
+      "current_price": "$31.19",
+      "map_price": "$0.00",
+      "cogs": "$18.72",
+      "profit_margin": "$12.47"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Top Blade - 3\"",
+      "sku": "AH3-3",
+      "current_price": "$31.19",
+      "map_price": "$0.00",
+      "cogs": "$18.72",
+      "profit_margin": "$12.47"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Top Cap",
+      "sku": "HH10A",
+      "current_price": "$1.67",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "$0.37"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Top Retainer Corner Clip - 3.5\"",
+      "sku": "AH8A",
+      "current_price": "$5.82",
+      "map_price": "$0.00",
+      "cogs": "$6.34",
+      "profit_margin": "-$0.52"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Top Retainer Corner Clip - Standard",
+      "sku": "AH8",
+      "current_price": "$4.25",
+      "map_price": "$0.00",
+      "cogs": "$3.84",
+      "profit_margin": "$0.41"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Upper Mounting Bracket",
+      "sku": "BH5",
+      "current_price": "$9.05",
+      "map_price": "$0.00",
+      "cogs": "$5.43",
+      "profit_margin": "$3.62"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Upper Mounting Bracket",
+      "sku": "HH2",
+      "current_price": "$68.50",
+      "map_price": "$0.00",
+      "cogs": "$42.90",
+      "profit_margin": "$25.60"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Wafer Bushing - Left",
+      "sku": "CT4",
+      "current_price": "$1.29",
+      "map_price": "$0.00",
+      "cogs": "$1.30",
+      "profit_margin": "-$0.01"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Wafer Bushing - Right",
+      "sku": "CT5",
+      "current_price": "$1.29",
+      "map_price": "$0.00",
+      "cogs": "$0.77",
+      "profit_margin": "$0.52"
+    },
+    {
+      "brand": "Columbia Tools",
+      "product_name": "Wedge",
+      "sku": "HNS20",
+      "current_price": "$17.55",
+      "map_price": "$0.00",
+      "cogs": "$14.63",
+      "profit_margin": "$2.92"
+    },
+    {
+      "brand": "Dura-Stilts",
+      "product_name": "Dura-III Adjustable - 14”-22”",
+      "sku": "DSS1422US",
+      "current_price": "$404.68",
+      "map_price": "$0.00",
+      "cogs": "$281.25",
+      "profit_margin": "$123.43"
+    },
+    {
+      "brand": "Dura-Stilts",
+      "product_name": "Dura-III Adjustable - 18”-30”",
+      "sku": "DSS1830US",
+      "current_price": "$429.86",
+      "map_price": "$0.00",
+      "cogs": "$298.75",
+      "profit_margin": "$131.11"
+    },
+    {
+      "brand": "Dura-Stilts",
+      "product_name": "Dura-III Adjustable - 24”-40”",
+      "sku": "DSS2440US",
+      "current_price": "$453.24",
+      "map_price": "$0.00",
+      "cogs": "$315.00",
+      "profit_margin": "$138.24"
+    },
+    {
+      "brand": "Dura-Stilts",
+      "product_name": "Dura-III Adjustable - 38”-64”",
+      "sku": "DSS3864US",
+      "current_price": "$584.00",
+      "map_price": "$0.00",
+      "cogs": "$315.00",
+      "profit_margin": "$269.00"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 31\"- 50\" Corner Roller/Nail Spotter Handle",
+      "sku": "4-792",
+      "current_price": "$180.62",
+      "map_price": "$0.00",
+      "cogs": "$125.53",
+      "profit_margin": "$55.09"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 50\" Fixed Handle - Corner Applicator",
+      "sku": "4-778",
+      "current_price": "$92.88",
+      "map_price": "$0.00",
+      "cogs": "$64.55",
+      "profit_margin": "$28.33"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 50\" Fixed Handle - Corner Finisher",
+      "sku": "4-779",
+      "current_price": "$92.88",
+      "map_price": "$0.00",
+      "cogs": "$64.55",
+      "profit_margin": "$28.33"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Automatic Taper",
+      "sku": "4-760",
+      "current_price": "$1,455.39",
+      "map_price": "$0.00",
+      "cogs": "$1,011.49",
+      "profit_margin": "$443.90"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Box Filler",
+      "sku": "4-715",
+      "current_price": "$68.06",
+      "map_price": "$0.00",
+      "cogs": "$47.30",
+      "profit_margin": "$20.76"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Compound Pump",
+      "sku": "4-771",
+      "current_price": "$455.88",
+      "map_price": "$0.00",
+      "cogs": "$316.83",
+      "profit_margin": "$139.05"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Compound Tube",
+      "sku": "4-741",
+      "current_price": "$205.31",
+      "map_price": "$0.00",
+      "cogs": "$142.69",
+      "profit_margin": "$62.62"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Corner Applicator - 7”",
+      "sku": "4-701",
+      "current_price": "$287.65",
+      "map_price": "$0.00",
+      "cogs": "$199.91",
+      "profit_margin": "$87.74"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Corner Applicator - 8”",
+      "sku": "4-702",
+      "current_price": "$296.64",
+      "map_price": "$0.00",
+      "cogs": "$206.16",
+      "profit_margin": "$90.48"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Corner Applicator Handle (Extendable) - 31”- 50”",
+      "sku": "4-794",
+      "current_price": "$176.35",
+      "map_price": "$0.00",
+      "cogs": "$122.56",
+      "profit_margin": "$53.79"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Corner Applicator Handle (Extendable) - 43”- 72”",
+      "sku": "4-798",
+      "current_price": "$195.18",
+      "map_price": "$0.00",
+      "cogs": "$135.65",
+      "profit_margin": "$59.53"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Corner Finisher - 2.5”",
+      "sku": "4-732",
+      "current_price": "$400.24",
+      "map_price": "$0.00",
+      "cogs": "$278.16",
+      "profit_margin": "$122.08"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Corner Finisher - 3.5”",
+      "sku": "4-734",
+      "current_price": "$419.07",
+      "map_price": "$0.00",
+      "cogs": "$291.25",
+      "profit_margin": "$127.82"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Corner Finisher - 3”",
+      "sku": "4-733",
+      "current_price": "$409.65",
+      "map_price": "$0.00",
+      "cogs": "$284.70",
+      "profit_margin": "$124.95"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Corner Finisher - 4”",
+      "sku": "4-735",
+      "current_price": "$428.48",
+      "map_price": "$0.00",
+      "cogs": "$297.79",
+      "profit_margin": "$130.69"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Corner Finisher Handle (Extendable) - 31”- 50”",
+      "sku": "4-795",
+      "current_price": "$188.34",
+      "map_price": "$0.00",
+      "cogs": "$130.89",
+      "profit_margin": "$57.45"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Corner Finisher Handle (Extendable) - 43”- 72”",
+      "sku": "4-799",
+      "current_price": "$207.17",
+      "map_price": "$0.00",
+      "cogs": "$143.98",
+      "profit_margin": "$63.19"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Corner Flusher - 3.5”",
+      "sku": "4-744",
+      "current_price": "$151.09",
+      "map_price": "$0.00",
+      "cogs": "$92.92",
+      "profit_margin": "$58.17"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Corner Flusher - 3”",
+      "sku": "4-743",
+      "current_price": "$146.48",
+      "map_price": "$0.00",
+      "cogs": "$90.08",
+      "profit_margin": "$56.40"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Corner Roller",
+      "sku": "4-707",
+      "current_price": "$158.96",
+      "map_price": "$0.00",
+      "cogs": "$106.50",
+      "profit_margin": "$52.46"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Corner Roller Handle - 50\"",
+      "sku": "5-777",
+      "current_price": "$89.99",
+      "map_price": "$0.00",
+      "cogs": "$58.49",
+      "profit_margin": "$31.50"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Corner Roller Handle - 54\"",
+      "sku": "4-777",
+      "current_price": "$92.88",
+      "map_price": "$0.00",
+      "cogs": "$64.55",
+      "profit_margin": "$28.33"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Drywall Banjo",
+      "sku": "5-311",
+      "current_price": "$151.37",
+      "map_price": "$0.00",
+      "cogs": "$105.20",
+      "profit_margin": "$46.17"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Entry to Automatic Finishing Set - Tools Only",
+      "sku": "4-602",
+      "current_price": "$2,412.75",
+      "map_price": "$0.00",
+      "cogs": "$1,676.86",
+      "profit_margin": "$735.89"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Entry to Automatic Finishing Set - With Automatic Taper",
+      "sku": "4-600P",
+      "current_price": "$3,878.41",
+      "map_price": "$0.00",
+      "cogs": "$2,695.49",
+      "profit_margin": "$1,182.92"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Flat Box (MEGA) - 10”",
+      "sku": "4-768",
+      "current_price": "$407.99",
+      "map_price": "$0.00",
+      "cogs": "$285.59",
+      "profit_margin": "$122.40"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Flat Box (MEGA) - 12”",
+      "sku": "4-769",
+      "current_price": "$422.02",
+      "map_price": "$0.00",
+      "cogs": "$295.41",
+      "profit_margin": "$126.61"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Flat Box (MEGA) - 7”",
+      "sku": "4-767",
+      "current_price": "$398.65",
+      "map_price": "$0.00",
+      "cogs": "$279.05",
+      "profit_margin": "$119.60"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Flat Box (Standard) - 10”",
+      "sku": "4-765",
+      "current_price": "$388.88",
+      "map_price": "$0.00",
+      "cogs": "$272.21",
+      "profit_margin": "$116.67"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Flat Box (Standard) - 12”",
+      "sku": "4-766",
+      "current_price": "$398.65",
+      "map_price": "$0.00",
+      "cogs": "$279.05",
+      "profit_margin": "$119.60"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Flat Box (Standard) - 14”",
+      "sku": "4-770",
+      "current_price": "$412.68",
+      "map_price": "$0.00",
+      "cogs": "$288.87",
+      "profit_margin": "$123.81"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Flat Box (Standard) - 7”",
+      "sku": "4-764",
+      "current_price": "$379.52",
+      "map_price": "$0.00",
+      "cogs": "$265.66",
+      "profit_margin": "$113.86"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Flat Box Handle (Extendable) - 23” - 32”",
+      "sku": "4-782",
+      "current_price": "$278.24",
+      "map_price": "$0.00",
+      "cogs": "$193.37",
+      "profit_margin": "$84.87"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Flat Box Handle (Extendable) - 30” - 42”",
+      "sku": "4-781",
+      "current_price": "$296.64",
+      "map_price": "$0.00",
+      "cogs": "$206.16",
+      "profit_margin": "$90.48"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Flat Box Handle (Extendable) - 40” - 62”",
+      "sku": "4-780",
+      "current_price": "$306.06",
+      "map_price": "$0.00",
+      "cogs": "$212.71",
+      "profit_margin": "$93.35"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Flat Box Handle (Extendable) - 48” - 78”",
+      "sku": "4-759",
+      "current_price": "$315.47",
+      "map_price": "$0.00",
+      "cogs": "$219.25",
+      "profit_margin": "$96.22"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Flat Box Handle (Fixed Length) - 34”",
+      "sku": "4-711",
+      "current_price": "$176.35",
+      "map_price": "$0.00",
+      "cogs": "$122.56",
+      "profit_margin": "$53.79"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Flat Box Handle (Fixed Length) - 42”",
+      "sku": "4-712",
+      "current_price": "$185.34",
+      "map_price": "$0.00",
+      "cogs": "$128.81",
+      "profit_margin": "$56.53"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Flat Box Handle (Fixed Length) - 54”",
+      "sku": "4-740",
+      "current_price": "$204.18",
+      "map_price": "$0.00",
+      "cogs": "$141.90",
+      "profit_margin": "$62.28"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Gooseneck",
+      "sku": "4-714",
+      "current_price": "$101.88",
+      "map_price": "$0.00",
+      "cogs": "$70.80",
+      "profit_margin": "$31.08"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 MiniShot",
+      "sku": "4-772",
+      "current_price": "$941.72",
+      "map_price": "$0.00",
+      "cogs": "$654.49",
+      "profit_margin": "$287.23"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 MiniShot Ext. Handle",
+      "sku": "4-773",
+      "current_price": "$74.48",
+      "map_price": "$0.00",
+      "cogs": "$51.76",
+      "profit_margin": "$22.72"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Nail Spotter - 2”",
+      "sku": "4-754",
+      "current_price": "$273.10",
+      "map_price": "$0.00",
+      "cogs": "$189.80",
+      "profit_margin": "$83.30"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Nail Spotter - 3”",
+      "sku": "4-755",
+      "current_price": "$291.93",
+      "map_price": "$0.00",
+      "cogs": "$202.89",
+      "profit_margin": "$89.04"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 Outside Corner Tool",
+      "sku": "4-746",
+      "current_price": "$77.26",
+      "map_price": "$0.00",
+      "cogs": "$51.76",
+      "profit_margin": "$25.50"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 The Starter Taping Set",
+      "sku": "4-630",
+      "current_price": "$2,126.35",
+      "map_price": "$0.00",
+      "cogs": "$1,477.81",
+      "profit_margin": "$648.54"
+    },
+    {
+      "brand": "LEVEL5",
+      "product_name": "LEVEL5 The Ultimate Taping & Finishing Set",
+      "sku": "4-677P",
+      "current_price": "$6,388.28",
+      "map_price": "$0.00",
+      "cogs": "$4,439.85",
+      "profit_margin": "$1,948.43"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Ball Grip",
+      "sku": "H-03",
+      "current_price": "$12.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Flat Box Door Wiper",
+      "sku": "FB-26-12",
+      "current_price": "$25.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 10\" Flat Box Door Rubber Wiper Gasket (2nd Generation)",
+      "sku": "FB-26-10",
+      "current_price": "$32.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 2-Inch & 3-Inch Nail Spotter Domed Hex Cap Nut",
+      "sku": "NS-34",
+      "current_price": "$0.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 2-Inch & 3-Inch Nail Spotter Linkage Arm Assembly",
+      "sku": "NS-33",
+      "current_price": "$23.44",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 2-Inch & 3-Inch Nail Spotter Pivot Spacer Sleeve",
+      "sku": "NS-30",
+      "current_price": "$7.42",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 2-Inch & 3-Inch Nail Spotter Split Nylon Flange Bushing",
+      "sku": "NS-31",
+      "current_price": "$3.78",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 4 Wheel Inside Angle / Corner Applicator",
+      "sku": "PT-AICA",
+      "current_price": "$102.99",
+      "map_price": "$0.00",
+      "cogs": "$30.35",
+      "profit_margin": "$72.64"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 4\" Flat Applicator",
+      "sku": "PT-FA",
+      "current_price": "$59.00",
+      "map_price": "$0.00",
+      "cogs": "$38.35",
+      "profit_margin": "$20.65"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 50\" Corner Tool Handle - Angle Head",
+      "sku": "PT-CFH50",
+      "current_price": "$59.00",
+      "map_price": "$0.00",
+      "cogs": "$31.85",
+      "profit_margin": "$27.15"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 50\" Corner Tool Handle - Corner Box",
+      "sku": "PT-CAH50",
+      "current_price": "$49.00",
+      "map_price": "$0.00",
+      "cogs": "$31.85",
+      "profit_margin": "$17.15"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 50\" Corner Tool Handle - Corner Roller",
+      "sku": "PT-CRH50",
+      "current_price": "$59.00",
+      "map_price": "$0.00",
+      "cogs": "$38.35",
+      "profit_margin": "$20.65"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 8\" Corner Applicator",
+      "sku": "PT-CA8",
+      "current_price": "$182.99",
+      "map_price": "$0.00",
+      "cogs": "$103.35",
+      "profit_margin": "$79.64"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 90° Corner Applicator - Inside",
+      "sku": "PT-ICA",
+      "current_price": "$59.00",
+      "map_price": "$0.00",
+      "cogs": "$38.35",
+      "profit_margin": "$20.65"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 90° Corner Applicator - Outside",
+      "sku": "PT-OCA",
+      "current_price": "$59.00",
+      "map_price": "$0.00",
+      "cogs": "$38.35",
+      "profit_margin": "$20.65"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Angle Head Corner Finisher with Wheels - 2.5\"",
+      "sku": "PT-CF2.5",
+      "current_price": "$239.00",
+      "map_price": "$0.00",
+      "cogs": "$155.35",
+      "profit_margin": "$83.65"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Angle Head Corner Finisher with Wheels - 3.5\"",
+      "sku": "PT-CF3.5",
+      "current_price": "$259.00",
+      "map_price": "$0.00",
+      "cogs": "$168.35",
+      "profit_margin": "$90.65"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Angle Head Corner Finisher with Wheels - 3\"",
+      "sku": "PT-3CF",
+      "current_price": "$286.99",
+      "map_price": "$0.00",
+      "cogs": "$161.85",
+      "profit_margin": "$125.14"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Box Filler Attachment",
+      "sku": "PT-BF",
+      "current_price": "$45.00",
+      "map_price": "$0.00",
+      "cogs": "$31.85",
+      "profit_margin": "$13.15"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Discharge Tube",
+      "sku": "CP-20",
+      "current_price": "$23.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Foot Bracket",
+      "sku": "CP-2",
+      "current_price": "$119.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Handle Pin",
+      "sku": "CP-7",
+      "current_price": "$14.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Handle with Ball Knob",
+      "sku": "CP-39",
+      "current_price": "$109.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Intake Screen",
+      "sku": "CP-56",
+      "current_price": "$8.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Large Nut",
+      "sku": "CP-32",
+      "current_price": "$7.99",
+      "map_price": "$0.00",
+      "cogs": "$1.52",
+      "profit_margin": "$6.47"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Nylon-Insert Lock Nut",
+      "sku": "CP-50",
+      "current_price": "$6.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Quick-Release Cylinder Clamp",
+      "sku": "CP-11",
+      "current_price": "$29.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Screen Wing Nut",
+      "sku": "CP-59",
+      "current_price": "$7.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump U-Cup Seal",
+      "sku": "CP-26",
+      "current_price": "$7.99",
+      "map_price": "$0.00",
+      "cogs": "$0.75",
+      "profit_margin": "$7.24"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Valve Disc",
+      "sku": "CP-45",
+      "current_price": "$9.99",
+      "map_price": "$0.00",
+      "cogs": "$0.92",
+      "profit_margin": "$9.07"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Tube - 24\"",
+      "sku": "PT-CT24",
+      "current_price": "$150.00",
+      "map_price": "$0.00",
+      "cogs": "$97.50",
+      "profit_margin": "$52.50"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Tube - 36\"",
+      "sku": "PT-CT36",
+      "current_price": "$155.00",
+      "map_price": "$0.00",
+      "cogs": "$100.75",
+      "profit_margin": "$54.25"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Tube - 42\"",
+      "sku": "PT-CT42",
+      "current_price": "$160.00",
+      "map_price": "$0.00",
+      "cogs": "$104.00",
+      "profit_margin": "$56.00"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Drywall Pump w/Filler",
+      "sku": "PT-CP",
+      "current_price": "$329.00",
+      "map_price": "$0.00",
+      "cogs": "$174.85",
+      "profit_margin": "$154.15"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Drywall Starter Finishing Set",
+      "sku": "PT-FIN",
+      "current_price": "$1,399.00",
+      "map_price": "$0.00",
+      "cogs": "$909.35",
+      "profit_margin": "$489.65"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Extendable Angle Head Handle",
+      "sku": "PT-EXT3IN1-1",
+      "current_price": "$75.00",
+      "map_price": "$0.00",
+      "cogs": "$48.75",
+      "profit_margin": "$26.25"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Extendable Flat Box Handle 40\" – 64\"",
+      "sku": "PT-EBH",
+      "current_price": "$169.00",
+      "map_price": "$0.00",
+      "cogs": "$109.85",
+      "profit_margin": "$59.15"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Flat Box Handle - 34\"",
+      "sku": "PT-BH34",
+      "current_price": "$90.00",
+      "map_price": "$0.00",
+      "cogs": "$58.50",
+      "profit_margin": "$31.50"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Flat Box Handle - 42\"",
+      "sku": "PT-BH42",
+      "current_price": "$95.00",
+      "map_price": "$0.00",
+      "cogs": "$61.75",
+      "profit_margin": "$33.25"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Flat Box Handle - 54\"",
+      "sku": "PT-BH54",
+      "current_price": "$100.00",
+      "map_price": "$0.00",
+      "cogs": "$65.00",
+      "profit_margin": "$35.00"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Flat Finishing Box - 10\"",
+      "sku": "PT-10FB",
+      "current_price": "$224.99",
+      "map_price": "$0.00",
+      "cogs": "$126.75",
+      "profit_margin": "$98.24"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Flat Finishing Box - 12\"",
+      "sku": "PT-12FB",
+      "current_price": "$205.00",
+      "map_price": "$0.00",
+      "cogs": "$133.25",
+      "profit_margin": "$71.75"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Flat Finishing Box - 14\"",
+      "sku": "PT-14FB",
+      "current_price": "$215.00",
+      "map_price": "$0.00",
+      "cogs": "$139.75",
+      "profit_margin": "$75.25"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Flat Finishing Box - 8\"",
+      "sku": "PT-8FB",
+      "current_price": "$185.00",
+      "map_price": "$0.00",
+      "cogs": "$120.25",
+      "profit_margin": "$64.75"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Gooseneck",
+      "sku": "PT-GN",
+      "current_price": "$59.00",
+      "map_price": "$0.00",
+      "cogs": "$38.35",
+      "profit_margin": "$20.65"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Inside Corner Roller - ECO",
+      "sku": "PT-CRE",
+      "current_price": "$69.99",
+      "map_price": "$0.00",
+      "cogs": "$38.35",
+      "profit_margin": "$31.64"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Inside Corner Roller - Standard",
+      "sku": "PT-CR",
+      "current_price": "$79.99",
+      "map_price": "$0.00",
+      "cogs": "$51.99",
+      "profit_margin": "$28.00"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Mini Box Handle",
+      "sku": "PT-MNBH",
+      "current_price": "$62.00",
+      "map_price": "$0.00",
+      "cogs": "$40.30",
+      "profit_margin": "$21.70"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Nail Spotter - 2\"",
+      "sku": "PT-2NS",
+      "current_price": "$184.99",
+      "map_price": "$0.00",
+      "cogs": "$104.00",
+      "profit_margin": "$80.99"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Nail Spotter - 3\"",
+      "sku": "PT-3NS",
+      "current_price": "$184.99",
+      "map_price": "$0.00",
+      "cogs": "$104.00",
+      "profit_margin": "$80.99"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Outside 90-Degree Corner Bead Roller",
+      "sku": "PT-OCR",
+      "current_price": "$80.99",
+      "map_price": "$0.00",
+      "cogs": "$45.49",
+      "profit_margin": "$35.50"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Semi Automatic Drywall Taper",
+      "sku": "PT-TP",
+      "current_price": "$145.00",
+      "map_price": "$0.00",
+      "cogs": "$94.25",
+      "profit_margin": "$50.75"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Stainless Steel Corner Flusher - 2.5\"",
+      "sku": "PT-2.5CF",
+      "current_price": "$86.99",
+      "map_price": "$0.00",
+      "cogs": "$48.75",
+      "profit_margin": "$38.24"
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Stainless Steel Corner Flusher - 3.5\"",
+      "sku": "PT-3.5CF",
+      "current_price": "$92.99",
+      "map_price": "$0.00",
+      "cogs": "$52.00",
+      "profit_margin": "$40.99"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S1 Aluminum Drywall Stilts - 16\"-24\"",
+      "sku": "S1-A-1624",
+      "current_price": "$322.00",
+      "map_price": "$0.00",
+      "cogs": "$209.30",
+      "profit_margin": "$112.70"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S1 Aluminum Drywall Stilts - 20\"-30\"",
+      "sku": "S1-A-2030",
+      "current_price": "$331.00",
+      "map_price": "$0.00",
+      "cogs": "$215.15",
+      "profit_margin": "$115.85"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S1 Aluminum Drywall Stilts - 26\"-40\"",
+      "sku": "S1-A-2640",
+      "current_price": "$340.00",
+      "map_price": "$0.00",
+      "cogs": "$221.00",
+      "profit_margin": "$119.00"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S1 Magnesium Drywall Stilts - 16\"-24\"",
+      "sku": "S1-M-1624",
+      "current_price": "$368.00",
+      "map_price": "$0.00",
+      "cogs": "$239.20",
+      "profit_margin": "$128.80"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S1 Magnesium Drywall Stilts - 20\"-30\"",
+      "sku": "S1-M-2030",
+      "current_price": "$376.50",
+      "map_price": "$0.00",
+      "cogs": "$244.72",
+      "profit_margin": "$131.78"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S1 Magnesium Drywall Stilts - 26\"-40\"",
+      "sku": "S1-M-2640",
+      "current_price": "$385.00",
+      "map_price": "$0.00",
+      "cogs": "$250.25",
+      "profit_margin": "$134.75"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S1X Aluminum Drywall Stilts - 26\"-40\"",
+      "sku": "S1X-A-2640",
+      "current_price": "$407.00",
+      "map_price": "$0.00",
+      "cogs": "$264.55",
+      "profit_margin": "$142.45"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S1X Magnesium Drywall Stilts - 21\"-31\"",
+      "sku": "S1X-M-2131",
+      "current_price": "$430.00",
+      "map_price": "$0.00",
+      "cogs": "$279.50",
+      "profit_margin": "$150.50"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S1X Magnesium Drywall Stilts - 26\"-40\"",
+      "sku": "S1X-M-2640",
+      "current_price": "$441.00",
+      "map_price": "$0.00",
+      "cogs": "$286.65",
+      "profit_margin": "$154.35"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S2 Aluminum Drywall Stilts - 16\"-24\"",
+      "sku": "S2-A-1624",
+      "current_price": "$356.00",
+      "map_price": "$0.00",
+      "cogs": "$231.40",
+      "profit_margin": "$124.60"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S2 Aluminum Drywall Stilts - 20\"-30\"",
+      "sku": "S2-A-2030",
+      "current_price": "$365.00",
+      "map_price": "$0.00",
+      "cogs": "$237.25",
+      "profit_margin": "$127.75"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S2 Aluminum Drywall Stilts - 26\"-40\"",
+      "sku": "S2-A-2640",
+      "current_price": "$374.00",
+      "map_price": "$0.00",
+      "cogs": "$243.10",
+      "profit_margin": "$130.90"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S2 Magnesium Drywall Stilts - 16\"-24\"",
+      "sku": "S2-M-1624",
+      "current_price": "$395.00",
+      "map_price": "$0.00",
+      "cogs": "$256.75",
+      "profit_margin": "$138.25"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S2 Magnesium Drywall Stilts - 20\"-30\"",
+      "sku": "S2-M-2030",
+      "current_price": "$403.50",
+      "map_price": "$0.00",
+      "cogs": "$262.28",
+      "profit_margin": "$141.22"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S2 Magnesium Drywall Stilts - 26\"-40\"",
+      "sku": "S2-M-2640",
+      "current_price": "$412.00",
+      "map_price": "$0.00",
+      "cogs": "$267.80",
+      "profit_margin": "$144.20"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S2X Aluminum Drywall Stilts - 26\"-40\"",
+      "sku": "S2X-A-2640",
+      "current_price": "$457.00",
+      "map_price": "$0.00",
+      "cogs": "$297.05",
+      "profit_margin": "$159.95"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S2X Aluminum Drywall Stilts - 38\"-52\"",
+      "sku": "S2X-A-3852",
+      "current_price": "$486.00",
+      "map_price": "$0.00",
+      "cogs": "$315.90",
+      "profit_margin": "$170.10"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S2X Magnesium Drywall Stilts - 21\"-31\"",
+      "sku": "S2X-M-2131",
+      "current_price": "$479.00",
+      "map_price": "$0.00",
+      "cogs": "$311.35",
+      "profit_margin": "$167.65"
+    },
+    {
+      "brand": "SurPro",
+      "product_name": "SurPro S2X Magnesium Drywall Stilts - 26\"-40\"",
+      "sku": "S2X-M-2640",
+      "current_price": "$490.00",
+      "map_price": "$0.00",
+      "cogs": "$318.50",
+      "profit_margin": "$171.50"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": ".15 Chain Keeper",
+      "sku": "059024",
+      "current_price": "$3.52",
+      "map_price": "$0.00",
+      "cogs": "$2.44",
+      "profit_margin": "$1.08"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "#4 Medium Spring Lockwasher",
+      "sku": "059038",
+      "current_price": "$0.99",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.55"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "#4 NYLON FLAT WASHER",
+      "sku": "219095",
+      "current_price": "$0.62",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.18"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "1/4 in x 6-32 Stainless Steel Flat Head Screw",
+      "sku": "059107",
+      "current_price": "$0.99",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.55"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "10-32 X 1/2\" Bind Head Screw +",
+      "sku": "509008",
+      "current_price": "$1.04",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.60"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "10\" Clamp Assembly",
+      "sku": "254005",
+      "current_price": "$26.86",
+      "map_price": "$0.00",
+      "cogs": "$13.86",
+      "profit_margin": "$13.00"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "10\" Gold Pressure Plate",
+      "sku": "256027G",
+      "current_price": "$105.99",
+      "map_price": "$0.00",
+      "cogs": "$53.16",
+      "profit_margin": "$52.83"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "10\" Shim",
+      "sku": "250009",
+      "current_price": "$12.71",
+      "map_price": "$0.00",
+      "cogs": "$5.79",
+      "profit_margin": "$6.92"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "10\" Tie Rod",
+      "sku": "250040F",
+      "current_price": "$30.89",
+      "map_price": "$0.00",
+      "cogs": "$15.89",
+      "profit_margin": "$15.00"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "10\" Wiper",
+      "sku": "260024F",
+      "current_price": "$48.29",
+      "map_price": "$0.00",
+      "cogs": "$24.94",
+      "profit_margin": "$23.35"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "12 in Flat Box Wiper",
+      "sku": "300026F",
+      "current_price": "$39.99",
+      "map_price": "$0.00",
+      "cogs": "$22.42",
+      "profit_margin": "$17.57"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "12\" Pressure Plate (Gold)",
+      "sku": "306027G",
+      "current_price": "$108.99",
+      "map_price": "$0.00",
+      "cogs": "$57.56",
+      "profit_margin": "$51.43"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "12\" SEAL",
+      "sku": "310096",
+      "current_price": "$42.59",
+      "map_price": "$0.00",
+      "cogs": "$18.83",
+      "profit_margin": "$23.76"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "12\" Shim",
+      "sku": "300009",
+      "current_price": "$14.57",
+      "map_price": "$0.00",
+      "cogs": "$6.44",
+      "profit_margin": "$8.13"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "12\" Spacer Rod",
+      "sku": "310071",
+      "current_price": "$23.95",
+      "map_price": "$0.00",
+      "cogs": "$11.41",
+      "profit_margin": "$12.54"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "12\" Tie Rod",
+      "sku": "300040F",
+      "current_price": "$51.15",
+      "map_price": "$0.00",
+      "cogs": "$18.75",
+      "profit_margin": "$32.40"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "12\" Viton Wiper",
+      "sku": "310024F",
+      "current_price": "$62.07",
+      "map_price": "$0.00",
+      "cogs": "$27.31",
+      "profit_margin": "$34.76"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "2\" Pressure Plate Assembly w/ New Style Tab",
+      "sku": "634028",
+      "current_price": "$212.89",
+      "map_price": "$0.00",
+      "cogs": "$95.80",
+      "profit_margin": "$117.09"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "2″ x 14″ Tungsten Carbide Rasp",
+      "sku": "ERASP0214",
+      "current_price": "$58.00",
+      "map_price": "$0.00",
+      "cogs": "$45.12",
+      "profit_margin": "$12.88"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "3\" Easy Roll Head Casting",
+      "sku": "486001F",
+      "current_price": "$201.15",
+      "map_price": "$0.00",
+      "cogs": "$110.72",
+      "profit_margin": "$90.43"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "3\" Wiper For EZ Clean Nailspotter",
+      "sku": "681015",
+      "current_price": "$75.99",
+      "map_price": "$0.00",
+      "cogs": "$45.58",
+      "profit_margin": "$30.41"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "3/4 in x 5/16-18 Dog Point Thumbscrew",
+      "sku": "809011",
+      "current_price": "$14.74",
+      "map_price": "$0.00",
+      "cogs": "$7.74",
+      "profit_margin": "$7.00"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "34\" Connector Assembly",
+      "sku": "804234",
+      "current_price": "$79.44",
+      "map_price": "$0.00",
+      "cogs": "$38.16",
+      "profit_margin": "$41.28"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "4-40 Hex S.S. Nut",
+      "sku": "059005",
+      "current_price": "$0.99",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.55"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "4-40 X 1\" Bind Head Screw",
+      "sku": "219092",
+      "current_price": "$1.09",
+      "map_price": "$0.00",
+      "cogs": "$0.48",
+      "profit_margin": "$0.61"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "4-40 X 3/16 Fillisterhead Screw",
+      "sku": "889030",
+      "current_price": "$0.99",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.55"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "4-40 X 3/8\" BIND HEADSST SCREW",
+      "sku": "059217",
+      "current_price": "$0.96",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.52"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "4-40 X 3/8\" Fillister Head Sst Screw +",
+      "sku": "059161",
+      "current_price": "$1.46",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$1.02"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "4′ Aluminum Featheredge",
+      "sku": "EALFED48",
+      "current_price": "$35.00",
+      "map_price": "$0.00",
+      "cogs": "$20.95",
+      "profit_margin": "$14.05"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "4″ x 14″ Tungsten Carbide EIFS Claw Rasp",
+      "sku": "ERASPSERRATED0414",
+      "current_price": "$83.00",
+      "map_price": "$0.00",
+      "cogs": "$64.79",
+      "profit_margin": "$18.21"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "4″ x 14″ Tungsten Carbide EIFS Rasp",
+      "sku": "ERASP0414",
+      "current_price": "$74.00",
+      "map_price": "$0.00",
+      "cogs": "$57.85",
+      "profit_margin": "$16.15"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "4040 Wear Pad",
+      "sku": "480002F",
+      "current_price": "$17.37",
+      "map_price": "$0.00",
+      "cogs": "$9.38",
+      "profit_margin": "$7.99"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "4800 Spring Retainer",
+      "sku": "402002F",
+      "current_price": "$22.10",
+      "map_price": "$0.00",
+      "cogs": "$10.43",
+      "profit_margin": "$11.67"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "5/16-24 X 1-7/16 Stud",
+      "sku": "700036",
+      "current_price": "$23.21",
+      "map_price": "$0.00",
+      "cogs": "$11.41",
+      "profit_margin": "$11.80"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "5′ Aluminum Featheredge",
+      "sku": "EALFED60",
+      "current_price": "$45.00",
+      "map_price": "$0.00",
+      "cogs": "$25.12",
+      "profit_margin": "$19.88"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "54 in Connector Assembly",
+      "sku": "804254",
+      "current_price": "$102.31",
+      "map_price": "$0.00",
+      "cogs": "$53.48",
+      "profit_margin": "$48.83"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "6-32 Brass Nut",
+      "sku": "209058",
+      "current_price": "$1.28",
+      "map_price": "$0.00",
+      "cogs": "$4.07",
+      "profit_margin": "-$2.79"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "6-32 X 1/2\" Fillister Head Sst Screw",
+      "sku": "059091",
+      "current_price": "$1.55",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$1.11"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "6-32 x 1/4 Pan Head Screw",
+      "sku": "889035",
+      "current_price": "$0.99",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.55"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "6\" x 14\" Tungsten Carbide Claw Rasp",
+      "sku": "ERASPSERRATED0614",
+      "current_price": "$118.99",
+      "map_price": "$0.00",
+      "cogs": "$77.52",
+      "profit_margin": "$41.47"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "6′ Aluminum Featheredge",
+      "sku": "EALFED72",
+      "current_price": "$55.00",
+      "map_price": "$0.00",
+      "cogs": "$31.41",
+      "profit_margin": "$23.59"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "6″ x 14″ EIFS Vacuum Hand Rasp",
+      "sku": "EIFSAND0614",
+      "current_price": "$219.00",
+      "map_price": "$0.00",
+      "cogs": "$171.24",
+      "profit_margin": "$47.76"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "6″ x 14″ Tungsten Carbide EIFS Rasp",
+      "sku": "ERASP0614",
+      "current_price": "$90.00",
+      "map_price": "$0.00",
+      "cogs": "$70.58",
+      "profit_margin": "$19.42"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "7 & 10 Inch Crown Spring",
+      "sku": "203010",
+      "current_price": "$9.49",
+      "map_price": "$0.00",
+      "cogs": "$4.29",
+      "profit_margin": "$5.20"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "7 in Wiper",
+      "sku": "500028",
+      "current_price": "$21.50",
+      "map_price": "$0.00",
+      "cogs": "$10.19",
+      "profit_margin": "$11.31"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "7\" Pivot Pressure Plate",
+      "sku": "502005F",
+      "current_price": "$48.74",
+      "map_price": "$0.00",
+      "cogs": "$22.01",
+      "profit_margin": "$26.73"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "7\" Wiper For Power Assist ECH/TTEC Boxes",
+      "sku": "210024F",
+      "current_price": "$42.89",
+      "map_price": "$0.00",
+      "cogs": "$19.16",
+      "profit_margin": "$23.73"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "72\" Connector Assembly",
+      "sku": "804272",
+      "current_price": "$121.08",
+      "map_price": "$0.00",
+      "cogs": "$65.30",
+      "profit_margin": "$55.78"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "8-32\" x 1-1/2\" Round Head Screw SST",
+      "sku": "059092",
+      "current_price": "$0.98",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.54"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Acutator Clip Pin",
+      "sku": "882012",
+      "current_price": "$11.35",
+      "map_price": "$0.00",
+      "cogs": "$9.71",
+      "profit_margin": "$1.64"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Anvil",
+      "sku": "050043F",
+      "current_price": "$21.69",
+      "map_price": "$0.00",
+      "cogs": "$9.78",
+      "profit_margin": "$11.91"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Automatic Taper Locking Roller Assembly Brake",
+      "sku": "055007",
+      "current_price": "$13.99",
+      "map_price": "$0.00",
+      "cogs": "$5.48",
+      "profit_margin": "$8.51"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Automatic Taper Replacement Needle Holder Lock",
+      "sku": "050027",
+      "current_price": "$6.47",
+      "map_price": "$0.00",
+      "cogs": "$3.26",
+      "profit_margin": "$3.21"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Automatic Taper Valve",
+      "sku": "050064F",
+      "current_price": "$16.09",
+      "map_price": "$0.00",
+      "cogs": "$7.25",
+      "profit_margin": "$8.84"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Axle Creaser Wheel",
+      "sku": "050070F",
+      "current_price": "$9.39",
+      "map_price": "$0.00",
+      "cogs": "$4.24",
+      "profit_margin": "$5.15"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Axle, Drive Dog",
+      "sku": "059120",
+      "current_price": "$0.99",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.55"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Ball Coupling",
+      "sku": "402033",
+      "current_price": "$22.19",
+      "map_price": "$0.00",
+      "cogs": "$9.97",
+      "profit_margin": "$12.22"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Ball Coupling",
+      "sku": "920003",
+      "current_price": "$23.02",
+      "map_price": "$0.00",
+      "cogs": "$11.52",
+      "profit_margin": "$11.50"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Ball Retainer",
+      "sku": "402012",
+      "current_price": "$25.22",
+      "map_price": "$0.00",
+      "cogs": "$11.41",
+      "profit_margin": "$13.81"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Bearing",
+      "sku": "502007",
+      "current_price": "$3.58",
+      "map_price": "$0.00",
+      "cogs": "$1.71",
+      "profit_margin": "$1.87"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Bearing Bracket",
+      "sku": "050154",
+      "current_price": "$3.79",
+      "map_price": "$0.00",
+      "cogs": "$1.71",
+      "profit_margin": "$2.08"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Block",
+      "sku": "190002",
+      "current_price": "$16.30",
+      "map_price": "$0.00",
+      "cogs": "$7.17",
+      "profit_margin": "$9.13"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Box Handle Notched Connector Plate",
+      "sku": "800018F",
+      "current_price": "$49.79",
+      "map_price": "$0.00",
+      "cogs": "$22.42",
+      "profit_margin": "$27.37"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Box Screw",
+      "sku": "209050",
+      "current_price": "$1.24",
+      "map_price": "$0.00",
+      "cogs": "$1.22",
+      "profit_margin": "$0.02"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Box Wheel, side guide",
+      "sku": "213051",
+      "current_price": "$39.99",
+      "map_price": "$0.00",
+      "cogs": "$8.93",
+      "profit_margin": "$31.06"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Brake Adjuster",
+      "sku": "052150",
+      "current_price": "$9.69",
+      "map_price": "$0.00",
+      "cogs": "$4.89",
+      "profit_margin": "$4.80"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Brake Roller",
+      "sku": "050500",
+      "current_price": "$22.75",
+      "map_price": "$0.00",
+      "cogs": "$11.00",
+      "profit_margin": "$11.75"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Brake Spring Mount",
+      "sku": "052576",
+      "current_price": "$17.99",
+      "map_price": "$0.00",
+      "cogs": "$8.56",
+      "profit_margin": "$9.43"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Bushing Head",
+      "sku": "050086F",
+      "current_price": "$11.39",
+      "map_price": "$0.00",
+      "cogs": "$5.13",
+      "profit_margin": "$6.26"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Cable Drum",
+      "sku": "050083F",
+      "current_price": "$53.25",
+      "map_price": "$0.00",
+      "cogs": "$29.03",
+      "profit_margin": "$24.22"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "CAM",
+      "sku": "050123",
+      "current_price": "$15.39",
+      "map_price": "$0.00",
+      "cogs": "$6.93",
+      "profit_margin": "$8.46"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Center Clip (Short)",
+      "sku": "402017F",
+      "current_price": "$3.22",
+      "map_price": "$0.00",
+      "cogs": "$1.32",
+      "profit_margin": "$1.90"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Chain Roller Bushing",
+      "sku": "050128F",
+      "current_price": "$11.22",
+      "map_price": "$0.00",
+      "cogs": "$5.71",
+      "profit_margin": "$5.51"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Compression Spring",
+      "sku": "880028",
+      "current_price": "$4.67",
+      "map_price": "$0.00",
+      "cogs": "$2.12",
+      "profit_margin": "$2.55"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Conical Spring",
+      "sku": "889017",
+      "current_price": "$3.34",
+      "map_price": "$0.00",
+      "cogs": "$2.77",
+      "profit_margin": "$0.57"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Connecting Rod",
+      "sku": "880038",
+      "current_price": "$36.19",
+      "map_price": "$0.00",
+      "cogs": "$16.31",
+      "profit_margin": "$19.88"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Connector Plate, Notched",
+      "sku": "811018",
+      "current_price": "$47.39",
+      "map_price": "$0.00",
+      "cogs": "$26.09",
+      "profit_margin": "$21.30"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Control Tube Flange - Black",
+      "sku": "050410B",
+      "current_price": "$21.73",
+      "map_price": "$0.00",
+      "cogs": "$11.00",
+      "profit_margin": "$10.73"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Control Tube Wheel",
+      "sku": "050413",
+      "current_price": "$1.05",
+      "map_price": "$0.00",
+      "cogs": "$0.58",
+      "profit_margin": "$0.47"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Control Valve",
+      "sku": "050058",
+      "current_price": "$8.89",
+      "map_price": "$0.00",
+      "cogs": "$5.22",
+      "profit_margin": "$3.67"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Coupler",
+      "sku": "190034",
+      "current_price": "$18.99",
+      "map_price": "$0.00",
+      "cogs": "$11.00",
+      "profit_margin": "$7.99"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Coupling Pin (Repair Only Box Handles)",
+      "sku": "801009",
+      "current_price": "$10.69",
+      "map_price": "$0.00",
+      "cogs": "$4.82",
+      "profit_margin": "$5.87"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Creaser Chain",
+      "sku": "050145",
+      "current_price": "$11.51",
+      "map_price": "$0.00",
+      "cogs": "$8.97",
+      "profit_margin": "$2.54"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Creaser Connector",
+      "sku": "050249",
+      "current_price": "$38.09",
+      "map_price": "$0.00",
+      "cogs": "$24.76",
+      "profit_margin": "$13.33"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Cup Washer",
+      "sku": "050204",
+      "current_price": "$13.35",
+      "map_price": "$0.00",
+      "cogs": "$6.35",
+      "profit_margin": "$7.00"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Cut Off Cover",
+      "sku": "050063",
+      "current_price": "$28.80",
+      "map_price": "$0.00",
+      "cogs": "$15.57",
+      "profit_margin": "$13.23"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Cutter Block Pin",
+      "sku": "059129",
+      "current_price": "$0.99",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.55"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Cutter Block Tube",
+      "sku": "050113F",
+      "current_price": "$13.39",
+      "map_price": "$0.00",
+      "cogs": "$6.35",
+      "profit_margin": "$7.04"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Cutter Chain",
+      "sku": "056142F",
+      "current_price": "$49.45",
+      "map_price": "$0.00",
+      "cogs": "$21.74",
+      "profit_margin": "$27.71"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Discharge Tube",
+      "sku": "722039",
+      "current_price": "$55.50",
+      "map_price": "$0.00",
+      "cogs": "$26.50",
+      "profit_margin": "$29.00"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Disengaging Cam",
+      "sku": "050019",
+      "current_price": "$23.69",
+      "map_price": "$0.00",
+      "cogs": "$10.68",
+      "profit_margin": "$13.01"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Disengaging Rod",
+      "sku": "050034F",
+      "current_price": "$14.49",
+      "map_price": "$0.00",
+      "cogs": "$6.52",
+      "profit_margin": "$7.97"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Disengaging Rod Bearing",
+      "sku": "050041F",
+      "current_price": "$39.59",
+      "map_price": "$0.00",
+      "cogs": "$18.75",
+      "profit_margin": "$20.84"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Drive Dog Assembly",
+      "sku": "054116F",
+      "current_price": "$23.25",
+      "map_price": "$0.00",
+      "cogs": "$11.82",
+      "profit_margin": "$11.43"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Drive Dog Holder Assembly",
+      "sku": "054118F",
+      "current_price": "$31.20",
+      "map_price": "$0.00",
+      "cogs": "$14.92",
+      "profit_margin": "$16.28"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Drive Dog Holder Pin",
+      "sku": "059119",
+      "current_price": "$0.99",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.55"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Driver Shaft",
+      "sku": "050110F",
+      "current_price": "$25.59",
+      "map_price": "$0.00",
+      "cogs": "$11.51",
+      "profit_margin": "$14.08"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Driver Shaft",
+      "sku": "052121F",
+      "current_price": "$38.43",
+      "map_price": "$0.00",
+      "cogs": "$18.26",
+      "profit_margin": "$20.17"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "External Retaining Ring",
+      "sku": "159024",
+      "current_price": "$3.39",
+      "map_price": "$0.00",
+      "cogs": "$1.12",
+      "profit_margin": "$2.27"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Extrusion Insert for XH-TT",
+      "sku": "883020",
+      "current_price": "$44.56",
+      "map_price": "$0.00",
+      "cogs": "$21.60",
+      "profit_margin": "$22.96"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Filler Adapter",
+      "sku": "90TT",
+      "current_price": "$80.00",
+      "map_price": "$0.00",
+      "cogs": "$54.28",
+      "profit_margin": "$25.72"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Filler Tube Assembly",
+      "sku": "054059F",
+      "current_price": "$37.49",
+      "map_price": "$0.00",
+      "cogs": "$16.86",
+      "profit_margin": "$20.63"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Filler Tube Assembly",
+      "sku": "704040",
+      "current_price": "$25.75",
+      "map_price": "$0.00",
+      "cogs": "$12.64",
+      "profit_margin": "$13.11"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Finishing Box Shoulder Screw",
+      "sku": "200052F",
+      "current_price": "$6.39",
+      "map_price": "$0.00",
+      "cogs": "$2.87",
+      "profit_margin": "$3.52"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Flat Box Nyliner Bearing",
+      "sku": "209047",
+      "current_price": "$2.87",
+      "map_price": "$0.00",
+      "cogs": "$1.06",
+      "profit_margin": "$1.81"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Flat Box Threaded Washer",
+      "sku": "202028",
+      "current_price": "$5.35",
+      "map_price": "$0.00",
+      "cogs": "$2.85",
+      "profit_margin": "$2.50"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Flat Box Washer",
+      "sku": "209046",
+      "current_price": "$6.47",
+      "map_price": "$0.00",
+      "cogs": "$2.44",
+      "profit_margin": "$4.03"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Flat Box Wheel",
+      "sku": "310051F",
+      "current_price": "$6.29",
+      "map_price": "$0.00",
+      "cogs": "$3.04",
+      "profit_margin": "$3.25"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Foot Valve, Universal",
+      "sku": "762011",
+      "current_price": "$14.09",
+      "map_price": "$0.00",
+      "cogs": "$6.32",
+      "profit_margin": "$7.77"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Gland",
+      "sku": "700004F",
+      "current_price": "$30.00",
+      "map_price": "$0.00",
+      "cogs": "$13.94",
+      "profit_margin": "$16.06"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Gooseneck Cleaning Brush",
+      "sku": "857355",
+      "current_price": "$35.29",
+      "map_price": "$0.00",
+      "cogs": "$32.34",
+      "profit_margin": "$2.95"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Gooseneck Spacer",
+      "sku": "861014",
+      "current_price": "$5.23",
+      "map_price": "$0.00",
+      "cogs": "$2.67",
+      "profit_margin": "$2.56"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Gooser Assembly",
+      "sku": "054028",
+      "current_price": "$16.75",
+      "map_price": "$0.00",
+      "cogs": "$8.48",
+      "profit_margin": "$8.27"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Gooser Guide Bushing",
+      "sku": "054111F",
+      "current_price": "$17.75",
+      "map_price": "$0.00",
+      "cogs": "$7.74",
+      "profit_margin": "$10.01"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Grip Adjuster Spring",
+      "sku": "819038",
+      "current_price": "$3.47",
+      "map_price": "$0.00",
+      "cogs": "$1.55",
+      "profit_margin": "$1.92"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Grip Assembly For Box Handle",
+      "sku": "804003F",
+      "current_price": "$73.91",
+      "map_price": "$0.00",
+      "cogs": "$36.28",
+      "profit_margin": "$37.63"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Head O-Ring",
+      "sku": "729072",
+      "current_price": "$1.79",
+      "map_price": "$0.00",
+      "cogs": "$0.90",
+      "profit_margin": "$0.89"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Hex Head Cup Bolt 1/4-20X3 /4\"",
+      "sku": "050205",
+      "current_price": "$6.75",
+      "map_price": "$0.00",
+      "cogs": "$6.84",
+      "profit_margin": "-$0.09"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Hex Head Nut - 5/16\" X 24 - 6 Pack",
+      "sku": "709007",
+      "current_price": "$0.99",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.55"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Hing Assy., Universal With Serial Number",
+      "sku": "808015F",
+      "current_price": "$57.09",
+      "map_price": "$0.00",
+      "cogs": "$25.68",
+      "profit_margin": "$31.41"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Hinge Casting Assembly",
+      "sku": "196003",
+      "current_price": "$124.99",
+      "map_price": "$0.00",
+      "cogs": "$81.40",
+      "profit_margin": "$43.59"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Hub",
+      "sku": "050150F",
+      "current_price": "$25.39",
+      "map_price": "$0.00",
+      "cogs": "$11.41",
+      "profit_margin": "$13.98"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Inner Roller",
+      "sku": "151011",
+      "current_price": "$12.60",
+      "map_price": "$0.00",
+      "cogs": "$5.61",
+      "profit_margin": "$6.99"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Insert",
+      "sku": "059044",
+      "current_price": "$1.79",
+      "map_price": "$0.00",
+      "cogs": "$8.56",
+      "profit_margin": "-$6.77"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Inside Tension Spring",
+      "sku": "480021",
+      "current_price": "$7.62",
+      "map_price": "$0.00",
+      "cogs": "$2.86",
+      "profit_margin": "$4.76"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Jam Clearing Tool",
+      "sku": "JCT01TT",
+      "current_price": "$7.99",
+      "map_price": "$0.00",
+      "cogs": "$3.52",
+      "profit_margin": "$4.47"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Keeper Axle - Black",
+      "sku": "050405B",
+      "current_price": "$15.75",
+      "map_price": "$0.00",
+      "cogs": "$7.34",
+      "profit_margin": "$8.41"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Keeper Tube Cradle",
+      "sku": "052407B",
+      "current_price": "$12.00",
+      "map_price": "$0.00",
+      "cogs": "$5.56",
+      "profit_margin": "$6.44"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Keeper Wireform",
+      "sku": "052409",
+      "current_price": "$39.61",
+      "map_price": "$0.00",
+      "cogs": "$18.67",
+      "profit_margin": "$20.94"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Keeper Yoke",
+      "sku": "052404B",
+      "current_price": "$27.24",
+      "map_price": "$0.00",
+      "cogs": "$12.63",
+      "profit_margin": "$14.61"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Key Ring",
+      "sku": "059067",
+      "current_price": "$1.35",
+      "map_price": "$0.00",
+      "cogs": "$0.80",
+      "profit_margin": "$0.55"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Latch",
+      "sku": "210058F",
+      "current_price": "$8.03",
+      "map_price": "$0.00",
+      "cogs": "$3.01",
+      "profit_margin": "$5.02"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Latch for Corner Box",
+      "sku": "502034",
+      "current_price": "$11.24",
+      "map_price": "$0.00",
+      "cogs": "$4.97",
+      "profit_margin": "$6.27"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Left Chain Support",
+      "sku": "050141",
+      "current_price": "$18.39",
+      "map_price": "$0.00",
+      "cogs": "$11.25",
+      "profit_margin": "$7.14"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Lock Block",
+      "sku": "880053",
+      "current_price": "$17.64",
+      "map_price": "$0.00",
+      "cogs": "$8.48",
+      "profit_margin": "$9.16"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Lock Block for 07TT",
+      "sku": "050212F",
+      "current_price": "$13.89",
+      "map_price": "$0.00",
+      "cogs": "$6.11",
+      "profit_margin": "$7.78"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Lock Clip",
+      "sku": "709046",
+      "current_price": "$9.99",
+      "map_price": "$0.00",
+      "cogs": "$4.32",
+      "profit_margin": "$5.67"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Locking Clip",
+      "sku": "882014",
+      "current_price": "$18.99",
+      "map_price": "$0.00",
+      "cogs": "$10.76",
+      "profit_margin": "$8.23"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Locking Pin",
+      "sku": "882013",
+      "current_price": "$1.09",
+      "map_price": "$0.00",
+      "cogs": "$6.19",
+      "profit_margin": "-$5.10"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Long Creaser Assembly",
+      "sku": "054095F",
+      "current_price": "$24.29",
+      "map_price": "$0.00",
+      "cogs": "$11.82",
+      "profit_margin": "$12.47"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Long Nut",
+      "sku": "159026",
+      "current_price": "$3.53",
+      "map_price": "$0.00",
+      "cogs": "$1.63",
+      "profit_margin": "$1.90"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Main Chain Guide",
+      "sku": "050163",
+      "current_price": "$13.39",
+      "map_price": "$0.00",
+      "cogs": "$6.04",
+      "profit_margin": "$7.35"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "MudRunner Main Tube",
+      "sku": "140002C",
+      "current_price": "$275.99",
+      "map_price": "$0.00",
+      "cogs": "$152.06",
+      "profit_margin": "$123.93"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "New Wiper One Piece For 10\" Flat Box",
+      "sku": "250026F",
+      "current_price": "$38.69",
+      "map_price": "$0.00",
+      "cogs": "$20.38",
+      "profit_margin": "$18.31"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Nyliner Type 6",
+      "sku": "179009",
+      "current_price": "$2.45",
+      "map_price": "$0.00",
+      "cogs": "$1.01",
+      "profit_margin": "$1.44"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Nylon Bushing #6",
+      "sku": "149028",
+      "current_price": "$1.34",
+      "map_price": "$0.00",
+      "cogs": "$0.66",
+      "profit_margin": "$0.68"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Nylon Spacer",
+      "sku": "889055",
+      "current_price": "$1.19",
+      "map_price": "$0.00",
+      "cogs": "$0.66",
+      "profit_margin": "$0.53"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Nylon Washer",
+      "sku": "159023",
+      "current_price": "$1.67",
+      "map_price": "$0.00",
+      "cogs": "$0.58",
+      "profit_margin": "$1.09"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "O Ring 568-006 Buna",
+      "sku": "059040",
+      "current_price": "$0.99",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.55"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "O-Ring Gasket - Large",
+      "sku": "729060",
+      "current_price": "$2.07",
+      "map_price": "$0.00",
+      "cogs": "$1.03",
+      "profit_margin": "$1.04"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "O-Ring, Buna, 2-230",
+      "sku": "149032",
+      "current_price": "$2.97",
+      "map_price": "$0.00",
+      "cogs": "$1.04",
+      "profit_margin": "$1.93"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Outside Tension Spring",
+      "sku": "480005",
+      "current_price": "$11.99",
+      "map_price": "$0.00",
+      "cogs": "$3.19",
+      "profit_margin": "$8.80"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Pin",
+      "sku": "800021F",
+      "current_price": "$10.69",
+      "map_price": "$0.00",
+      "cogs": "$4.81",
+      "profit_margin": "$5.88"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Piston Cup",
+      "sku": "720009",
+      "current_price": "$13.95",
+      "map_price": "$0.00",
+      "cogs": "$4.81",
+      "profit_margin": "$9.14"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "PIVOTBEARING",
+      "sku": "502006",
+      "current_price": "$9.13",
+      "map_price": "$0.00",
+      "cogs": "$5.54",
+      "profit_margin": "$3.59"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Plastic Piston",
+      "sku": "050200",
+      "current_price": "$31.50",
+      "map_price": "$0.00",
+      "cogs": "$18.34",
+      "profit_margin": "$13.16"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Portable Hot Wire Foam Cutter",
+      "sku": "EHWJS100",
+      "current_price": "$604.00",
+      "map_price": "$0.00",
+      "cogs": "$471.60",
+      "profit_margin": "$132.40"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Power Assist Hook",
+      "sku": "212086",
+      "current_price": "$38.52",
+      "map_price": "$0.00",
+      "cogs": "$22.42",
+      "profit_margin": "$16.10"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Push Rod Assembly",
+      "sku": "054032F",
+      "current_price": "$51.44",
+      "map_price": "$0.00",
+      "cogs": "$24.30",
+      "profit_margin": "$27.14"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Round Lip U-Cup",
+      "sku": "149021",
+      "current_price": "$25.63",
+      "map_price": "$0.00",
+      "cogs": "$12.64",
+      "profit_margin": "$12.99"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Screw 5-40 X 3/4 RD Head SST",
+      "sku": "059201",
+      "current_price": "$6.25",
+      "map_price": "$0.00",
+      "cogs": "$5.27",
+      "profit_margin": "$0.98"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Screw 6-32 X 5/16 Rd.",
+      "sku": "059013",
+      "current_price": "$1.49",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$1.05"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Screw 6-32 X 5/8 Fl.",
+      "sku": "059029",
+      "current_price": "$0.99",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.55"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Screw Self Tap #8 x5/16\"",
+      "sku": "059117",
+      "current_price": "$1.17",
+      "map_price": "$0.00",
+      "cogs": "$0.69",
+      "profit_margin": "$0.48"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Seal Block",
+      "sku": "350033F",
+      "current_price": "$55.07",
+      "map_price": "$0.00",
+      "cogs": "$28.54",
+      "profit_margin": "$26.53"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Shaft Drive Assembly - Includes Sprocket",
+      "sku": "054110F",
+      "current_price": "$49.95",
+      "map_price": "$0.00",
+      "cogs": "$22.66",
+      "profit_margin": "$27.29"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Shim, Side Plate",
+      "sku": "059098",
+      "current_price": "$5.89",
+      "map_price": "$0.00",
+      "cogs": "$2.60",
+      "profit_margin": "$3.29"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Short Connector",
+      "sku": "800027",
+      "current_price": "$40.58",
+      "map_price": "$0.00",
+      "cogs": "$17.86",
+      "profit_margin": "$22.72"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Short Creaser Assembly",
+      "sku": "054096F",
+      "current_price": "$13.87",
+      "map_price": "$0.00",
+      "cogs": "$6.93",
+      "profit_margin": "$6.94"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Shoulder Screw",
+      "sku": "202036",
+      "current_price": "$5.99",
+      "map_price": "$0.00",
+      "cogs": "$3.26",
+      "profit_margin": "$2.73"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Shoulder Screw",
+      "sku": "210059",
+      "current_price": "$11.75",
+      "map_price": "$0.00",
+      "cogs": "$4.40",
+      "profit_margin": "$7.35"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Side Plate",
+      "sku": "251023G",
+      "current_price": "$58.87",
+      "map_price": "$0.00",
+      "cogs": "$40.60",
+      "profit_margin": "$18.27"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Side Plate",
+      "sku": "251025G",
+      "current_price": "$58.87",
+      "map_price": "$0.00",
+      "cogs": "$40.60",
+      "profit_margin": "$18.27"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Side Plate- Stainless Steel",
+      "sku": "051105",
+      "current_price": "$50.89",
+      "map_price": "$0.00",
+      "cogs": "$36.52",
+      "profit_margin": "$14.37"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Skid for NS03TT",
+      "sku": "650007",
+      "current_price": "$54.39",
+      "map_price": "$0.00",
+      "cogs": "$24.46",
+      "profit_margin": "$29.93"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Spacer Bar",
+      "sku": "050023F",
+      "current_price": "$6.04",
+      "map_price": "$0.00",
+      "cogs": "$3.34",
+      "profit_margin": "$2.70"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Spacer Rod",
+      "sku": "050152F",
+      "current_price": "$18.49",
+      "map_price": "$0.00",
+      "cogs": "$4.61",
+      "profit_margin": "$13.88"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Special Washer",
+      "sku": "650040",
+      "current_price": "$9.79",
+      "map_price": "$0.00",
+      "cogs": "$4.40",
+      "profit_margin": "$5.39"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Spring",
+      "sku": "219091",
+      "current_price": "$8.19",
+      "map_price": "$0.00",
+      "cogs": "$3.67",
+      "profit_margin": "$4.52"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Spring Anchor",
+      "sku": "202020",
+      "current_price": "$7.49",
+      "map_price": "$0.00",
+      "cogs": "$3.42",
+      "profit_margin": "$4.07"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Spring, Nail Spotter",
+      "sku": "632026",
+      "current_price": "$6.49",
+      "map_price": "$0.00",
+      "cogs": "$2.93",
+      "profit_margin": "$3.56"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Sprocket Driver",
+      "sku": "052125",
+      "current_price": "$13.80",
+      "map_price": "$0.00",
+      "cogs": "$6.11",
+      "profit_margin": "$7.69"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Stainless Steel Cone",
+      "sku": "506009",
+      "current_price": "$99.99",
+      "map_price": "$0.00",
+      "cogs": "$70.52",
+      "profit_margin": "$29.47"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Stopnut 3-48 Hex., Nyloc SST",
+      "sku": "059060",
+      "current_price": "$0.99",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.55"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Tape Guide Assembly",
+      "sku": "054101",
+      "current_price": "$42.99",
+      "map_price": "$0.00",
+      "cogs": "$25.27",
+      "profit_margin": "$17.72"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Tape Runner Assembly",
+      "sku": "054075",
+      "current_price": "$35.49",
+      "map_price": "$0.00",
+      "cogs": "$15.98",
+      "profit_margin": "$19.51"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Tape Runner Assembly",
+      "sku": "054104",
+      "current_price": "$35.49",
+      "map_price": "$0.00",
+      "cogs": "$15.98",
+      "profit_margin": "$19.51"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Taper Cable Repair Tool",
+      "sku": "RTTCTT",
+      "current_price": "$16.60",
+      "map_price": "$0.00",
+      "cogs": "$7.36",
+      "profit_margin": "$9.24"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Basic Box Set",
+      "sku": "TTBBS",
+      "current_price": "$1,644.00",
+      "map_price": "$0.00",
+      "cogs": "$1,068.60",
+      "profit_margin": "$575.40"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Basic Taping Set",
+      "sku": "TTBTS",
+      "current_price": "$2,829.00",
+      "map_price": "$0.00",
+      "cogs": "$1,838.85",
+      "profit_margin": "$990.15"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Brakeless Box Handle - Rotational Extendable 34\"-60\"",
+      "sku": "BHE-SW",
+      "current_price": "$329.00",
+      "map_price": "$0.00",
+      "cogs": "$238.55",
+      "profit_margin": "$90.45"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Combo Corner Flusher - 2.5\"",
+      "sku": "CF25COMBO",
+      "current_price": "$179.00",
+      "map_price": "$0.00",
+      "cogs": "$116.35",
+      "profit_margin": "$62.65"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Combo Corner Flusher - 3.5\"",
+      "sku": "CF35COMBO",
+      "current_price": "$189.00",
+      "map_price": "$0.00",
+      "cogs": "$122.85",
+      "profit_margin": "$66.15"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Combo Corner Flusher - 3\"",
+      "sku": "CF30COMBO",
+      "current_price": "$184.00",
+      "map_price": "$0.00",
+      "cogs": "$119.60",
+      "profit_margin": "$64.40"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Combo Corner Flusher - 4\"",
+      "sku": "CF40COMBO",
+      "current_price": "$194.00",
+      "map_price": "$0.00",
+      "cogs": "$126.10",
+      "profit_margin": "$67.90"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Corner Finishing Set",
+      "sku": "TTCFS",
+      "current_price": "$1,416.00",
+      "map_price": "$0.00",
+      "cogs": "$920.40",
+      "profit_margin": "$495.60"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech EasyClean® Pump - Standard",
+      "sku": "76TT",
+      "current_price": "$399.00",
+      "map_price": "$0.00",
+      "cogs": "$284.93",
+      "profit_margin": "$114.07"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Gooseneck - Extra Long",
+      "sku": "85XLTT",
+      "current_price": "$199.00",
+      "map_price": "$0.00",
+      "cogs": "$136.64",
+      "profit_margin": "$62.36"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Gooseneck Riser",
+      "sku": "GSR-TT",
+      "current_price": "$13.99",
+      "map_price": "$0.00",
+      "cogs": "$6.56",
+      "profit_margin": "$7.43"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech MudRunner Corner Finishing Set",
+      "sku": "TTCFS-M",
+      "current_price": "$1,928.00",
+      "map_price": "$0.00",
+      "cogs": "$1,253.20",
+      "profit_margin": "$674.80"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech MudRunner® Compound Applicator - Standard",
+      "sku": "14TT",
+      "current_price": "$900.00",
+      "map_price": "$0.00",
+      "cogs": "$585.00",
+      "profit_margin": "$315.00"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Paper Faced Bead Pro Set",
+      "sku": "TTPFB",
+      "current_price": "$1,949.00",
+      "map_price": "$0.00",
+      "cogs": "$1,266.85",
+      "profit_margin": "$682.15"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Plunger Stop Locking Strap",
+      "sku": "052403",
+      "current_price": "$17.32",
+      "map_price": "$0.00",
+      "cogs": "$8.64",
+      "profit_margin": "$8.68"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Pro Performance Easy Finish Set",
+      "sku": "TTPPS-EF",
+      "current_price": "$7,295.00",
+      "map_price": "$0.00",
+      "cogs": "$4,741.75",
+      "profit_margin": "$2,553.25"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Pro Performance Set",
+      "sku": "TTPPS",
+      "current_price": "$6,625.00",
+      "map_price": "$0.00",
+      "cogs": "$4,306.25",
+      "profit_margin": "$2,318.75"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Professional Starter Set",
+      "sku": "TTPSS",
+      "current_price": "$4,559.00",
+      "map_price": "$0.00",
+      "cogs": "$2,963.35",
+      "profit_margin": "$1,595.65"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Standard Full Set - Standard",
+      "sku": "TTSFS",
+      "current_price": "$4,958.00",
+      "map_price": "$0.00",
+      "cogs": "$3,222.70",
+      "profit_margin": "$1,735.30"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Standard Full Set - With 2 Pumps",
+      "sku": "TTSFS-2",
+      "current_price": "$5,357.00",
+      "map_price": "$0.00",
+      "cogs": "$3,482.05",
+      "profit_margin": "$1,874.95"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Support Handle Adapter - Nail Spotter",
+      "sku": "NSA-TT",
+      "current_price": "$40.00",
+      "map_price": "$0.00",
+      "cogs": "$29.90",
+      "profit_margin": "$10.10"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "TapeTech Wizard® Compact Finishing Box Handle - Standard",
+      "sku": "8000TT",
+      "current_price": "$109.00",
+      "map_price": "$0.00",
+      "cogs": "$55.47",
+      "profit_margin": "$53.53"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Threaded Gas Spring",
+      "sku": "149120",
+      "current_price": "$98.95",
+      "map_price": "$0.00",
+      "cogs": "$76.85",
+      "profit_margin": "$22.10"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Tool Caddy",
+      "sku": "TC01TT",
+      "current_price": "$60.00",
+      "map_price": "$0.00",
+      "cogs": "$37.37",
+      "profit_margin": "$22.63"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Tube Cap",
+      "sku": "140003",
+      "current_price": "$27.95",
+      "map_price": "$0.00",
+      "cogs": "$13.78",
+      "profit_margin": "$14.17"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Tube Only for Mudrunner",
+      "sku": "142001",
+      "current_price": "$179.50",
+      "map_price": "$0.00",
+      "cogs": "$86.83",
+      "profit_margin": "$92.67"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Tube Protector",
+      "sku": "050251F",
+      "current_price": "$22.55",
+      "map_price": "$0.00",
+      "cogs": "$16.00",
+      "profit_margin": "$6.55"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Valve Seal",
+      "sku": "700010F",
+      "current_price": "$6.83",
+      "map_price": "$0.00",
+      "cogs": "$4.26",
+      "profit_margin": "$2.57"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Valve Spring",
+      "sku": "059061F",
+      "current_price": "$8.00",
+      "map_price": "$0.00",
+      "cogs": "$1.95",
+      "profit_margin": "$6.05"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Washer - .188Id X",
+      "sku": "499024",
+      "current_price": "$1.40",
+      "map_price": "$0.00",
+      "cogs": "$0.44",
+      "profit_margin": "$0.96"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Washer 3/8\" OD 3/16\" IDSST",
+      "sku": "159027",
+      "current_price": "$3.04",
+      "map_price": "$0.00",
+      "cogs": "$0.58",
+      "profit_margin": "$2.46"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Wheel Angle Roller Roller",
+      "sku": "151005",
+      "current_price": "$44.06",
+      "map_price": "$0.00",
+      "cogs": "$20.79",
+      "profit_margin": "$23.27"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Wheel Bushing",
+      "sku": "480027",
+      "current_price": "$7.40",
+      "map_price": "$0.00",
+      "cogs": "$3.26",
+      "profit_margin": "$4.14"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "WHEEL ENCLOSURE",
+      "sku": "052214",
+      "current_price": "$44.07",
+      "map_price": "$0.00",
+      "cogs": "$20.87",
+      "profit_margin": "$23.20"
+    },
+    {
+      "brand": "TapeTech",
+      "product_name": "Wheel Keeper Wire Form",
+      "sku": "050412",
+      "current_price": "$4.05",
+      "map_price": "$0.00",
+      "cogs": "$1.87",
+      "profit_margin": "$2.18"
+    },
+    {
+      "brand": "USG Sheetrock Tools",
+      "product_name": "12 in USG Sheetrock Tools Classic Stainless Steel Drywall Mud Pan",
+      "sku": "340406",
+      "current_price": "$34.99",
+      "map_price": "$0.00",
+      "cogs": "$25.56",
+      "profit_margin": "$9.43"
+    },
+    {
+      "brand": "USG Sheetrock Tools",
+      "product_name": "30 in USG Sheetrock Tools Mud Mixer",
+      "sku": "340413",
+      "current_price": "$63.50",
+      "map_price": "$0.00",
+      "cogs": "$27.99",
+      "profit_margin": "$35.51"
+    },
+    {
+      "brand": "USG Sheetrock Tools",
+      "product_name": "48 in USG Sheetrock Tools Heavy Duty T-Square",
+      "sku": "340416",
+      "current_price": "$52.38",
+      "map_price": "$0.00",
+      "cogs": "$19.97",
+      "profit_margin": "$32.41"
+    },
+    {
+      "brand": "USG Sheetrock Tools",
+      "product_name": "54 in USG Sheetrock Tools Heavy Duty T-Square",
+      "sku": "340417",
+      "current_price": "$35.96",
+      "map_price": "$0.00",
+      "cogs": "$22.57",
+      "profit_margin": "$13.39"
+    },
+    {
+      "brand": "USG Sheetrock Tools",
+      "product_name": "6 in USG Sheetrock Tools Jab Saw",
+      "sku": "340414",
+      "current_price": "$17.37",
+      "map_price": "$0.00",
+      "cogs": "$11.29",
+      "profit_margin": "$6.08"
+    },
+    {
+      "brand": "USG Sheetrock Tools",
+      "product_name": "8 in USG Sheetrock Tools Mud Pan Grip",
+      "sku": "340404",
+      "current_price": "$14.35",
+      "map_price": "$0.00",
+      "cogs": "$7.69",
+      "profit_margin": "$6.66"
+    },
+    {
+      "brand": "USG Sheetrock Tools",
+      "product_name": "Inside 90° Hopper Gate for Bead Hopper",
+      "sku": "340317",
+      "current_price": "$12.48",
+      "map_price": "$0.00",
+      "cogs": "$2.23",
+      "profit_margin": "$10.25"
+    },
+    {
+      "brand": "USG Sheetrock Tools",
+      "product_name": "Leg Band with Pad for Stilts",
+      "sku": "SRS1",
+      "current_price": "$22.30",
+      "map_price": "$0.00",
+      "cogs": "$13.18",
+      "profit_margin": "$9.12"
+    },
+    {
+      "brand": "USG Sheetrock Tools",
+      "product_name": "Outside 90° Hopper Gate for Bead Hopper",
+      "sku": "340318",
+      "current_price": "$6.97",
+      "map_price": "$0.00",
+      "cogs": "$2.23",
+      "profit_margin": "$4.74"
+    },
+    {
+      "brand": "USG Sheetrock Tools",
+      "product_name": "Outside Bullnose Hopper Gate for Bead Hopper",
+      "sku": "340316",
+      "current_price": "$12.98",
+      "map_price": "$0.00",
+      "cogs": "$2.23",
+      "profit_margin": "$10.75"
+    },
+    {
+      "brand": "USG Sheetrock Tools",
+      "product_name": "Sheetrock Tools 90 Degree Outside Corner Paper Face Bead Roller",
+      "sku": "340310",
+      "current_price": "$149.99",
+      "map_price": "$0.00",
+      "cogs": "$74.99",
+      "profit_margin": "$75.00"
+    },
+    {
+      "brand": "USG Sheetrock Tools",
+      "product_name": "Sheetrock Tools Paper Face Bead Hopper",
+      "sku": "340311",
+      "current_price": "$198.88",
+      "map_price": "$0.00",
+      "cogs": "$99.99",
+      "profit_margin": "$98.89"
+    },
+    {
+      "brand": "USG Sheetrock Tools",
+      "product_name": "Sheetrock Tools Professional Magnesium Drywall Stilts - 18\"-30\"",
+      "sku": "340925",
+      "current_price": "$359.00",
+      "map_price": "$0.00",
+      "cogs": "$255.82",
+      "profit_margin": "$103.18"
+    },
+    {
+      "brand": "USG Sheetrock Tools",
+      "product_name": "Sheetrock Tools Professional Magnesium Drywall Stilts - 24\"-40\"",
+      "sku": "340926",
+      "current_price": "$369.00",
+      "map_price": "$0.00",
+      "cogs": "$263.68",
+      "profit_margin": "$105.32"
+    }
+  ]
+}

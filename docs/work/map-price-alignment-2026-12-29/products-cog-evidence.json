@@ -1,0 +1,621 @@
+{
+  "access_date": "2026-12-29",
+  "evidence_records": [
+    {
+      "sku": "H-03",
+      "brand": "Platinum Drywall Tools",
+      "product_identity": {
+        "queue_product_name": "Ball Grip",
+        "catalog_product_name": "Ball Grip",
+        "manufacturer_part_number": null,
+        "variation_or_pack_details": null
+      },
+      "candidate_cogs": null,
+      "currency": "USD (catalog context; no cost record)",
+      "unit_basis": null,
+      "sources": [
+        {
+          "title": "published-product-prices-and-cogs.json",
+          "reference": "docs/work/map-price-alignment-2026-12-29/published-product-prices-and-cogs.json; matched by exact SKU",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Catalog context only; price/blank COGS does not establish DTB cost."
+        },
+        {
+          "title": "DTB product current prices export",
+          "reference": "products/dev/catalog-enrichment/DTB_Products_Current_Prices.csv; exact SKU rows are flagged MISSING_COST",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Explicitly requests obtaining/verifying unit cost."
+        },
+        {
+          "title": "Veeqo purchase orders",
+          "reference": "Connected Veeqo MCP: veeqo_list_purchase_orders(state=all); read attempt returned UNAUTHORIZED, reauthentication required",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Authorized PO lookup blocked by connection reauthentication."
+        }
+      ],
+      "decision_status": "UNRESOLVED_NO_COST_SOURCE",
+      "decision_note": "Exact catalog identity available, but no accessible authorized record establishes DTB COGS, currency, or per-each/pack/case basis."
+    },
+    {
+      "sku": "FB-26-12",
+      "brand": "Platinum Drywall Tools",
+      "product_identity": {
+        "queue_product_name": "Flat Box Door Wiper",
+        "catalog_product_name": "Flat Box Door Wiper",
+        "manufacturer_part_number": null,
+        "variation_or_pack_details": null
+      },
+      "candidate_cogs": null,
+      "currency": "USD (catalog context; no cost record)",
+      "unit_basis": null,
+      "sources": [
+        {
+          "title": "published-product-prices-and-cogs.json",
+          "reference": "docs/work/map-price-alignment-2026-12-29/published-product-prices-and-cogs.json; matched by exact SKU",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Catalog context only; price/blank COGS does not establish DTB cost."
+        },
+        {
+          "title": "DTB product current prices export",
+          "reference": "products/dev/catalog-enrichment/DTB_Products_Current_Prices.csv; exact SKU rows are flagged MISSING_COST",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Explicitly requests obtaining/verifying unit cost."
+        },
+        {
+          "title": "Veeqo purchase orders",
+          "reference": "Connected Veeqo MCP: veeqo_list_purchase_orders(state=all); read attempt returned UNAUTHORIZED, reauthentication required",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Authorized PO lookup blocked by connection reauthentication."
+        }
+      ],
+      "decision_status": "UNRESOLVED_NO_COST_SOURCE",
+      "decision_note": "Exact catalog identity available, but no accessible authorized record establishes DTB COGS, currency, or per-each/pack/case basis."
+    },
+    {
+      "sku": "FB-26-10",
+      "brand": "Platinum Drywall Tools",
+      "product_identity": {
+        "queue_product_name": "Platinum 10\" Flat Box Door Rubber Wiper Gasket (2nd Generation)",
+        "catalog_product_name": "Platinum 10\" Flat Box Door Rubber Wiper Gasket (2nd Generation)",
+        "manufacturer_part_number": null,
+        "variation_or_pack_details": null
+      },
+      "candidate_cogs": null,
+      "currency": "USD (catalog context; no cost record)",
+      "unit_basis": null,
+      "sources": [
+        {
+          "title": "published-product-prices-and-cogs.json",
+          "reference": "docs/work/map-price-alignment-2026-12-29/published-product-prices-and-cogs.json; matched by exact SKU",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Catalog context only; price/blank COGS does not establish DTB cost."
+        },
+        {
+          "title": "DTB product current prices export",
+          "reference": "products/dev/catalog-enrichment/DTB_Products_Current_Prices.csv; exact SKU rows are flagged MISSING_COST",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Explicitly requests obtaining/verifying unit cost."
+        },
+        {
+          "title": "Veeqo purchase orders",
+          "reference": "Connected Veeqo MCP: veeqo_list_purchase_orders(state=all); read attempt returned UNAUTHORIZED, reauthentication required",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Authorized PO lookup blocked by connection reauthentication."
+        }
+      ],
+      "decision_status": "UNRESOLVED_NO_COST_SOURCE",
+      "decision_note": "Exact catalog identity available, but no accessible authorized record establishes DTB COGS, currency, or per-each/pack/case basis."
+    },
+    {
+      "sku": "NS-34",
+      "brand": "Platinum Drywall Tools",
+      "product_identity": {
+        "queue_product_name": "Platinum 2-Inch & 3-Inch Nail Spotter Domed Hex Cap Nut",
+        "catalog_product_name": "Platinum 2-Inch & 3-Inch Nail Spotter Domed Hex Cap Nut",
+        "manufacturer_part_number": null,
+        "variation_or_pack_details": null
+      },
+      "candidate_cogs": null,
+      "currency": "USD (catalog context; no cost record)",
+      "unit_basis": null,
+      "sources": [
+        {
+          "title": "published-product-prices-and-cogs.json",
+          "reference": "docs/work/map-price-alignment-2026-12-29/published-product-prices-and-cogs.json; matched by exact SKU",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Catalog context only; price/blank COGS does not establish DTB cost."
+        },
+        {
+          "title": "DTB product current prices export",
+          "reference": "products/dev/catalog-enrichment/DTB_Products_Current_Prices.csv; exact SKU rows are flagged MISSING_COST",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Explicitly requests obtaining/verifying unit cost."
+        },
+        {
+          "title": "Veeqo purchase orders",
+          "reference": "Connected Veeqo MCP: veeqo_list_purchase_orders(state=all); read attempt returned UNAUTHORIZED, reauthentication required",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Authorized PO lookup blocked by connection reauthentication."
+        }
+      ],
+      "decision_status": "UNRESOLVED_NO_COST_SOURCE",
+      "decision_note": "Exact catalog identity available, but no accessible authorized record establishes DTB COGS, currency, or per-each/pack/case basis."
+    },
+    {
+      "sku": "NS-33",
+      "brand": "Platinum Drywall Tools",
+      "product_identity": {
+        "queue_product_name": "Platinum 2-Inch & 3-Inch Nail Spotter Linkage Arm Assembly",
+        "catalog_product_name": "Platinum 2-Inch & 3-Inch Nail Spotter Linkage Arm Assembly",
+        "manufacturer_part_number": null,
+        "variation_or_pack_details": null
+      },
+      "candidate_cogs": null,
+      "currency": "USD (catalog context; no cost record)",
+      "unit_basis": null,
+      "sources": [
+        {
+          "title": "published-product-prices-and-cogs.json",
+          "reference": "docs/work/map-price-alignment-2026-12-29/published-product-prices-and-cogs.json; matched by exact SKU",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Catalog context only; price/blank COGS does not establish DTB cost."
+        },
+        {
+          "title": "DTB product current prices export",
+          "reference": "products/dev/catalog-enrichment/DTB_Products_Current_Prices.csv; exact SKU rows are flagged MISSING_COST",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Explicitly requests obtaining/verifying unit cost."
+        },
+        {
+          "title": "Veeqo purchase orders",
+          "reference": "Connected Veeqo MCP: veeqo_list_purchase_orders(state=all); read attempt returned UNAUTHORIZED, reauthentication required",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Authorized PO lookup blocked by connection reauthentication."
+        }
+      ],
+      "decision_status": "UNRESOLVED_NO_COST_SOURCE",
+      "decision_note": "Exact catalog identity available, but no accessible authorized record establishes DTB COGS, currency, or per-each/pack/case basis."
+    },
+    {
+      "sku": "NS-30",
+      "brand": "Platinum Drywall Tools",
+      "product_identity": {
+        "queue_product_name": "Platinum 2-Inch & 3-Inch Nail Spotter Pivot Spacer Sleeve",
+        "catalog_product_name": "Platinum 2-Inch & 3-Inch Nail Spotter Pivot Spacer Sleeve",
+        "manufacturer_part_number": null,
+        "variation_or_pack_details": null
+      },
+      "candidate_cogs": null,
+      "currency": "USD (catalog context; no cost record)",
+      "unit_basis": null,
+      "sources": [
+        {
+          "title": "published-product-prices-and-cogs.json",
+          "reference": "docs/work/map-price-alignment-2026-12-29/published-product-prices-and-cogs.json; matched by exact SKU",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Catalog context only; price/blank COGS does not establish DTB cost."
+        },
+        {
+          "title": "DTB product current prices export",
+          "reference": "products/dev/catalog-enrichment/DTB_Products_Current_Prices.csv; exact SKU rows are flagged MISSING_COST",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Explicitly requests obtaining/verifying unit cost."
+        },
+        {
+          "title": "Veeqo purchase orders",
+          "reference": "Connected Veeqo MCP: veeqo_list_purchase_orders(state=all); read attempt returned UNAUTHORIZED, reauthentication required",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Authorized PO lookup blocked by connection reauthentication."
+        }
+      ],
+      "decision_status": "UNRESOLVED_NO_COST_SOURCE",
+      "decision_note": "Exact catalog identity available, but no accessible authorized record establishes DTB COGS, currency, or per-each/pack/case basis."
+    },
+    {
+      "sku": "NS-31",
+      "brand": "Platinum Drywall Tools",
+      "product_identity": {
+        "queue_product_name": "Platinum 2-Inch & 3-Inch Nail Spotter Split Nylon Flange Bushing",
+        "catalog_product_name": "Platinum 2-Inch & 3-Inch Nail Spotter Split Nylon Flange Bushing",
+        "manufacturer_part_number": null,
+        "variation_or_pack_details": null
+      },
+      "candidate_cogs": null,
+      "currency": "USD (catalog context; no cost record)",
+      "unit_basis": null,
+      "sources": [
+        {
+          "title": "published-product-prices-and-cogs.json",
+          "reference": "docs/work/map-price-alignment-2026-12-29/published-product-prices-and-cogs.json; matched by exact SKU",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Catalog context only; price/blank COGS does not establish DTB cost."
+        },
+        {
+          "title": "DTB product current prices export",
+          "reference": "products/dev/catalog-enrichment/DTB_Products_Current_Prices.csv; exact SKU rows are flagged MISSING_COST",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Explicitly requests obtaining/verifying unit cost."
+        },
+        {
+          "title": "Veeqo purchase orders",
+          "reference": "Connected Veeqo MCP: veeqo_list_purchase_orders(state=all); read attempt returned UNAUTHORIZED, reauthentication required",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Authorized PO lookup blocked by connection reauthentication."
+        }
+      ],
+      "decision_status": "UNRESOLVED_NO_COST_SOURCE",
+      "decision_note": "Exact catalog identity available, but no accessible authorized record establishes DTB COGS, currency, or per-each/pack/case basis."
+    },
+    {
+      "sku": "CP-20",
+      "brand": "Platinum Drywall Tools",
+      "product_identity": {
+        "queue_product_name": "Platinum Compound Pump Discharge Tube",
+        "catalog_product_name": "Platinum Compound Pump Discharge Tube",
+        "manufacturer_part_number": null,
+        "variation_or_pack_details": null
+      },
+      "candidate_cogs": null,
+      "currency": "USD (catalog context; no cost record)",
+      "unit_basis": null,
+      "sources": [
+        {
+          "title": "published-product-prices-and-cogs.json",
+          "reference": "docs/work/map-price-alignment-2026-12-29/published-product-prices-and-cogs.json; matched by exact SKU",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Catalog context only; price/blank COGS does not establish DTB cost."
+        },
+        {
+          "title": "DTB product current prices export",
+          "reference": "products/dev/catalog-enrichment/DTB_Products_Current_Prices.csv; exact SKU rows are flagged MISSING_COST",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Explicitly requests obtaining/verifying unit cost."
+        },
+        {
+          "title": "Veeqo purchase orders",
+          "reference": "Connected Veeqo MCP: veeqo_list_purchase_orders(state=all); read attempt returned UNAUTHORIZED, reauthentication required",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Authorized PO lookup blocked by connection reauthentication."
+        }
+      ],
+      "decision_status": "UNRESOLVED_NO_COST_SOURCE",
+      "decision_note": "Exact catalog identity available, but no accessible authorized record establishes DTB COGS, currency, or per-each/pack/case basis."
+    },
+    {
+      "sku": "CP-2",
+      "brand": "Platinum Drywall Tools",
+      "product_identity": {
+        "queue_product_name": "Platinum Compound Pump Foot Bracket",
+        "catalog_product_name": "Platinum Compound Pump Foot Bracket",
+        "manufacturer_part_number": null,
+        "variation_or_pack_details": null
+      },
+      "candidate_cogs": null,
+      "currency": "USD (catalog context; no cost record)",
+      "unit_basis": null,
+      "sources": [
+        {
+          "title": "published-product-prices-and-cogs.json",
+          "reference": "docs/work/map-price-alignment-2026-12-29/published-product-prices-and-cogs.json; matched by exact SKU",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Catalog context only; price/blank COGS does not establish DTB cost."
+        },
+        {
+          "title": "DTB product current prices export",
+          "reference": "products/dev/catalog-enrichment/DTB_Products_Current_Prices.csv; exact SKU rows are flagged MISSING_COST",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Explicitly requests obtaining/verifying unit cost."
+        },
+        {
+          "title": "Veeqo purchase orders",
+          "reference": "Connected Veeqo MCP: veeqo_list_purchase_orders(state=all); read attempt returned UNAUTHORIZED, reauthentication required",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Authorized PO lookup blocked by connection reauthentication."
+        }
+      ],
+      "decision_status": "UNRESOLVED_NO_COST_SOURCE",
+      "decision_note": "Exact catalog identity available, but no accessible authorized record establishes DTB COGS, currency, or per-each/pack/case basis."
+    },
+    {
+      "sku": "CP-7",
+      "brand": "Platinum Drywall Tools",
+      "product_identity": {
+        "queue_product_name": "Platinum Compound Pump Handle Pin",
+        "catalog_product_name": "Platinum Compound Pump Handle Pin",
+        "manufacturer_part_number": null,
+        "variation_or_pack_details": null
+      },
+      "candidate_cogs": null,
+      "currency": "USD (catalog context; no cost record)",
+      "unit_basis": null,
+      "sources": [
+        {
+          "title": "published-product-prices-and-cogs.json",
+          "reference": "docs/work/map-price-alignment-2026-12-29/published-product-prices-and-cogs.json; matched by exact SKU",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Catalog context only; price/blank COGS does not establish DTB cost."
+        },
+        {
+          "title": "DTB product current prices export",
+          "reference": "products/dev/catalog-enrichment/DTB_Products_Current_Prices.csv; exact SKU rows are flagged MISSING_COST",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Explicitly requests obtaining/verifying unit cost."
+        },
+        {
+          "title": "Veeqo purchase orders",
+          "reference": "Connected Veeqo MCP: veeqo_list_purchase_orders(state=all); read attempt returned UNAUTHORIZED, reauthentication required",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Authorized PO lookup blocked by connection reauthentication."
+        }
+      ],
+      "decision_status": "UNRESOLVED_NO_COST_SOURCE",
+      "decision_note": "Exact catalog identity available, but no accessible authorized record establishes DTB COGS, currency, or per-each/pack/case basis."
+    },
+    {
+      "sku": "CP-39",
+      "brand": "Platinum Drywall Tools",
+      "product_identity": {
+        "queue_product_name": "Platinum Compound Pump Handle with Ball Knob",
+        "catalog_product_name": "Platinum Compound Pump Handle with Ball Knob",
+        "manufacturer_part_number": null,
+        "variation_or_pack_details": null
+      },
+      "candidate_cogs": null,
+      "currency": "USD (catalog context; no cost record)",
+      "unit_basis": null,
+      "sources": [
+        {
+          "title": "published-product-prices-and-cogs.json",
+          "reference": "docs/work/map-price-alignment-2026-12-29/published-product-prices-and-cogs.json; matched by exact SKU",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Catalog context only; price/blank COGS does not establish DTB cost."
+        },
+        {
+          "title": "DTB product current prices export",
+          "reference": "products/dev/catalog-enrichment/DTB_Products_Current_Prices.csv; exact SKU rows are flagged MISSING_COST",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Explicitly requests obtaining/verifying unit cost."
+        },
+        {
+          "title": "Veeqo purchase orders",
+          "reference": "Connected Veeqo MCP: veeqo_list_purchase_orders(state=all); read attempt returned UNAUTHORIZED, reauthentication required",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Authorized PO lookup blocked by connection reauthentication."
+        }
+      ],
+      "decision_status": "UNRESOLVED_NO_COST_SOURCE",
+      "decision_note": "Exact catalog identity available, but no accessible authorized record establishes DTB COGS, currency, or per-each/pack/case basis."
+    },
+    {
+      "sku": "CP-56",
+      "brand": "Platinum Drywall Tools",
+      "product_identity": {
+        "queue_product_name": "Platinum Compound Pump Intake Screen",
+        "catalog_product_name": "Platinum Compound Pump Intake Screen",
+        "manufacturer_part_number": null,
+        "variation_or_pack_details": null
+      },
+      "candidate_cogs": null,
+      "currency": "USD (catalog context; no cost record)",
+      "unit_basis": null,
+      "sources": [
+        {
+          "title": "published-product-prices-and-cogs.json",
+          "reference": "docs/work/map-price-alignment-2026-12-29/published-product-prices-and-cogs.json; matched by exact SKU",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Catalog context only; price/blank COGS does not establish DTB cost."
+        },
+        {
+          "title": "DTB product current prices export",
+          "reference": "products/dev/catalog-enrichment/DTB_Products_Current_Prices.csv; exact SKU rows are flagged MISSING_COST",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Explicitly requests obtaining/verifying unit cost."
+        },
+        {
+          "title": "Veeqo purchase orders",
+          "reference": "Connected Veeqo MCP: veeqo_list_purchase_orders(state=all); read attempt returned UNAUTHORIZED, reauthentication required",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Authorized PO lookup blocked by connection reauthentication."
+        }
+      ],
+      "decision_status": "UNRESOLVED_NO_COST_SOURCE",
+      "decision_note": "Exact catalog identity available, but no accessible authorized record establishes DTB COGS, currency, or per-each/pack/case basis."
+    },
+    {
+      "sku": "CP-50",
+      "brand": "Platinum Drywall Tools",
+      "product_identity": {
+        "queue_product_name": "Platinum Compound Pump Nylon-Insert Lock Nut",
+        "catalog_product_name": "Platinum Compound Pump Nylon-Insert Lock Nut",
+        "manufacturer_part_number": null,
+        "variation_or_pack_details": null
+      },
+      "candidate_cogs": null,
+      "currency": "USD (catalog context; no cost record)",
+      "unit_basis": null,
+      "sources": [
+        {
+          "title": "published-product-prices-and-cogs.json",
+          "reference": "docs/work/map-price-alignment-2026-12-29/published-product-prices-and-cogs.json; matched by exact SKU",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Catalog context only; price/blank COGS does not establish DTB cost."
+        },
+        {
+          "title": "DTB product current prices export",
+          "reference": "products/dev/catalog-enrichment/DTB_Products_Current_Prices.csv; exact SKU rows are flagged MISSING_COST",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Explicitly requests obtaining/verifying unit cost."
+        },
+        {
+          "title": "Veeqo purchase orders",
+          "reference": "Connected Veeqo MCP: veeqo_list_purchase_orders(state=all); read attempt returned UNAUTHORIZED, reauthentication required",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Authorized PO lookup blocked by connection reauthentication."
+        }
+      ],
+      "decision_status": "UNRESOLVED_NO_COST_SOURCE",
+      "decision_note": "Exact catalog identity available, but no accessible authorized record establishes DTB COGS, currency, or per-each/pack/case basis."
+    },
+    {
+      "sku": "CP-11",
+      "brand": "Platinum Drywall Tools",
+      "product_identity": {
+        "queue_product_name": "Platinum Compound Pump Quick-Release Cylinder Clamp",
+        "catalog_product_name": "Platinum Compound Pump Quick-Release Cylinder Clamp",
+        "manufacturer_part_number": null,
+        "variation_or_pack_details": null
+      },
+      "candidate_cogs": null,
+      "currency": "USD (catalog context; no cost record)",
+      "unit_basis": null,
+      "sources": [
+        {
+          "title": "published-product-prices-and-cogs.json",
+          "reference": "docs/work/map-price-alignment-2026-12-29/published-product-prices-and-cogs.json; matched by exact SKU",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Catalog context only; price/blank COGS does not establish DTB cost."
+        },
+        {
+          "title": "DTB product current prices export",
+          "reference": "products/dev/catalog-enrichment/DTB_Products_Current_Prices.csv; exact SKU rows are flagged MISSING_COST",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Explicitly requests obtaining/verifying unit cost."
+        },
+        {
+          "title": "Veeqo purchase orders",
+          "reference": "Connected Veeqo MCP: veeqo_list_purchase_orders(state=all); read attempt returned UNAUTHORIZED, reauthentication required",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Authorized PO lookup blocked by connection reauthentication."
+        }
+      ],
+      "decision_status": "UNRESOLVED_NO_COST_SOURCE",
+      "decision_note": "Exact catalog identity available, but no accessible authorized record establishes DTB COGS, currency, or per-each/pack/case basis."
+    },
+    {
+      "sku": "CP-59",
+      "brand": "Platinum Drywall Tools",
+      "product_identity": {
+        "queue_product_name": "Platinum Compound Pump Screen Wing Nut",
+        "catalog_product_name": "Platinum Compound Pump Screen Wing Nut",
+        "manufacturer_part_number": null,
+        "variation_or_pack_details": null
+      },
+      "candidate_cogs": null,
+      "currency": "USD (catalog context; no cost record)",
+      "unit_basis": null,
+      "sources": [
+        {
+          "title": "published-product-prices-and-cogs.json",
+          "reference": "docs/work/map-price-alignment-2026-12-29/published-product-prices-and-cogs.json; matched by exact SKU",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Catalog context only; price/blank COGS does not establish DTB cost."
+        },
+        {
+          "title": "DTB product current prices export",
+          "reference": "products/dev/catalog-enrichment/DTB_Products_Current_Prices.csv; exact SKU rows are flagged MISSING_COST",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Explicitly requests obtaining/verifying unit cost."
+        },
+        {
+          "title": "Veeqo purchase orders",
+          "reference": "Connected Veeqo MCP: veeqo_list_purchase_orders(state=all); read attempt returned UNAUTHORIZED, reauthentication required",
+          "source_date": null,
+          "access_date": "2026-12-29",
+          "supports_dtb_cost": false,
+          "note": "Authorized PO lookup blocked by connection reauthentication."
+        }
+      ],
+      "decision_status": "UNRESOLVED_NO_COST_SOURCE",
+      "decision_note": "Exact catalog identity available, but no accessible authorized record establishes DTB COGS, currency, or per-each/pack/case basis."
+    }
+  ]
+}
+

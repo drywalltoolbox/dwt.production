@@ -1,0 +1,139 @@
+{
+  "products": [
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Ball Grip",
+      "sku": "H-03",
+      "current_price": "$12.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Flat Box Door Wiper",
+      "sku": "FB-26-12",
+      "current_price": "$25.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 10\" Flat Box Door Rubber Wiper Gasket (2nd Generation)",
+      "sku": "FB-26-10",
+      "current_price": "$32.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 2-Inch & 3-Inch Nail Spotter Domed Hex Cap Nut",
+      "sku": "NS-34",
+      "current_price": "$0.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 2-Inch & 3-Inch Nail Spotter Linkage Arm Assembly",
+      "sku": "NS-33",
+      "current_price": "$23.44",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 2-Inch & 3-Inch Nail Spotter Pivot Spacer Sleeve",
+      "sku": "NS-30",
+      "current_price": "$7.42",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum 2-Inch & 3-Inch Nail Spotter Split Nylon Flange Bushing",
+      "sku": "NS-31",
+      "current_price": "$3.78",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Discharge Tube",
+      "sku": "CP-20",
+      "current_price": "$23.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Foot Bracket",
+      "sku": "CP-2",
+      "current_price": "$119.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Handle Pin",
+      "sku": "CP-7",
+      "current_price": "$14.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Handle with Ball Knob",
+      "sku": "CP-39",
+      "current_price": "$109.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Intake Screen",
+      "sku": "CP-56",
+      "current_price": "$8.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Nylon-Insert Lock Nut",
+      "sku": "CP-50",
+      "current_price": "$6.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Quick-Release Cylinder Clamp",
+      "sku": "CP-11",
+      "current_price": "$29.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    },
+    {
+      "brand": "Platinum Drywall Tools",
+      "product_name": "Platinum Compound Pump Screen Wing Nut",
+      "sku": "CP-59",
+      "current_price": "$7.99",
+      "map_price": "$0.00",
+      "cogs": "",
+      "profit_margin": ""
+    }
+  ]
+}
