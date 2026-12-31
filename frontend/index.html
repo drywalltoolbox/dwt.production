@@ -77,6 +77,10 @@
     <!-- Search Console ownership verification; retain this tag. -->
     <meta name="google-site-verification" content="Pl8kkhzGhgzxCc5RbB3zZEwvKXtvRzRhpR8AFwTDJUk" />
 
+    <% if (htmlWebpackPlugin.options.publicPath === '/') { %>
+    <meta name="business-profile-verification" content="sz49xVNCCdDBDmA0S13yHQFgGC51TC743BoIhj65YpA">
+    <% } %>
+
     <!-- Static homepage metadata; SEOHead updates these defaults per React route. -->
     <title data-dtb-seo="title">Drywall Toolbox – Professional Drywall Tools, Parts &amp; Repair</title>
     <meta name="description" data-dtb-seo="description" content="Shop professional drywall tools and replacement parts. Browse tool schematics and explore repair services from Drywall Toolbox." />
