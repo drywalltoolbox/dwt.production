@@ -13,7 +13,6 @@ function dtb_order_admin_metabox_actions( $post_or_order ): void {
 
 	$actions = [
 		'retry_veeqo'       => __( 'Retry Veeqo Sync', 'drywall-toolbox' ),
-		'retry_quickbooks'  => __( 'Retry QuickBooks Sync', 'drywall-toolbox' ),
 		'refresh_tracking'  => __( 'Refresh Tracking Projection', 'drywall-toolbox' ),
 		'resend_confirm'    => __( 'Resend Order Confirmation Email', 'drywall-toolbox' ),
 		'resend_shipped'    => __( 'Resend Shipping Email', 'drywall-toolbox' ),

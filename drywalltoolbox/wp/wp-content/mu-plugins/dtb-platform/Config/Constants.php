@@ -200,36 +200,14 @@ defined( 'ABSPATH' ) || exit;
  *                  creation without it.
  *
  * =============================================================================
- * QUICKBOOKS ONLINE CONSTANTS
+ * QUICKBOOKS ONLINE — NO DTB CONSTANTS
  * =============================================================================
  *
- * DTB_QBO_CLIENT_ID
- *   What it does : OAuth2 client ID for the QuickBooks Online integration in
- *                  dtb-quickbooks.php.  Required to begin the OAuth2
- *                  authorization flow and to refresh access tokens.
- *   Where to get : Intuit Developer → My Apps → <your app> → Keys & OAuth →
- *                  Production keys → Client ID.
- *   What breaks  : Without it the QuickBooks integration is silently disabled.
- *                  All QBO syncs, accounting REST routes, and the OAuth2 flow
- *                  return early without attempting any API call.
- *
- * DTB_QBO_CLIENT_SECRET
- *   What it does : OAuth2 client secret paired with DTB_QBO_CLIENT_ID.  Used
- *                  to exchange the authorization code for access/refresh tokens
- *                  and to refresh expired access tokens via the token endpoint.
- *   Where to get : Intuit Developer → My Apps → <your app> → Keys & OAuth →
- *                  Production keys → Client Secret.
- *   What breaks  : Same as DTB_QBO_CLIENT_ID — the entire QBO integration
- *                  fails to authorize without it.
- *
- * DTB_QBO_REALM_ID
- *   What it does : The QuickBooks company (realm) ID that identifies which QBO
- *                  company account to sync against.  Included in every API
- *                  request URL: /v3/company/{realm_id}/...
- *   Where to get : Displayed in the QBO URL after sign-in:
- *                  https://app.qbo.intuit.com/app/homepage?companyId=<realm_id>
- *                  Also returned in the OAuth2 callback query string.
- *   What breaks  : Without it all QBO REST API calls fail with a 400/404.
+ * Single-integration architecture: Intuit's native "Connect to WooCommerce"
+ * connector is the only QuickBooks integration. DTB code holds no QuickBooks
+ * OAuth credentials, realm, webhook verifier, or API client. Former
+ * DTB_QBO_* constants/options are unused and may be removed from wp-config
+ * at Elliott's discretion; historical order meta is preserved.
  *
  * =============================================================================
  * DTB OPS DASHBOARD CONSTANTS

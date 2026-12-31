@@ -387,7 +387,7 @@ function dtb_order_enqueue_job( string $job_type, int $order_id, array $args = [
 		return false;
 	}
 	if ( 'dtb_order_sync_veeqo' === $job_type && function_exists( 'dtb_veeqo_order_automation_is_paused' ) && dtb_veeqo_order_automation_is_paused() ) { return false; }
-	if ( 'dtb_order_sync_quickbooks' === $job_type && dtb_qbo_exports_paused() ) { return false; }
+	if ( 'dtb_order_sync_quickbooks' === $job_type ) { return false; } // Single-integration: Intuit native connector owns QuickBooks; never queue DTB QB jobs.
 	if ( 'dtb_order_issue_rewards' === $job_type ) {
 		return false;
 	}
@@ -418,7 +418,7 @@ function dtb_order_enqueue_job( string $job_type, int $order_id, array $args = [
 
 function dtb_order_retry_job( string $job_type, int $order_id, array $args = [] ): bool {
 	if ( 'dtb_order_sync_veeqo' === $job_type && function_exists( 'dtb_veeqo_order_automation_is_paused' ) && dtb_veeqo_order_automation_is_paused() ) { return false; }
-	if ( 'dtb_order_sync_quickbooks' === $job_type && dtb_qbo_exports_paused() ) { return false; }
+	if ( 'dtb_order_sync_quickbooks' === $job_type ) { return false; } // Single-integration: Intuit native connector owns QuickBooks; never queue DTB QB jobs.
 	if ( 'dtb_order_issue_rewards' === $job_type ) {
 		return false;
 	}
@@ -654,102 +654,15 @@ function dtb_order_job_sync_veeqo( int $order_id, array $args = [] ): void {
 	}
 }
 
+// Legacy drain only: already-scheduled QuickBooks jobs complete as a no-op.
+// No QuickBooks API call is made; Intuit's native connector owns sync.
 add_action( 'dtb_order_sync_quickbooks', 'dtb_order_job_sync_quickbooks', 10, 2 );
 function dtb_order_job_sync_quickbooks( int $order_id, array $args = [] ): void {
-	$attempt = isset( $args['attempt'] ) ? max( 1, (int) $args['attempt'] ) : 1;
-	$action  = sanitize_key( (string) ( $args['action'] ?? 'create' ) );
-	$order   = wc_get_order( $order_id );
-	if ( $order instanceof WC_Order && '2' === (string) $order->get_meta( '_dtb_marketplace_materialization_contract', true )
-		&& ! dtb_order_marketplace_dispatch_execution_ready( $order, 'dtb_order_sync_quickbooks', $args ) ) {
-		return;
+	if ( function_exists( 'dtb_order_update_integration_state' ) ) {
+		dtb_order_update_integration_state( $order_id, 'quickbooks', [ 'status' => 'native_connector', 'error' => null ] );
 	}
-	if ( ! $order ) {
-		return;
-	}
-	dtb_order_append_event( $order_id, 'integration.quickbooks.queued', [
-		'source'     => 'cron',
-		'actor_type' => 'system',
-		'visibility' => 'operator',
-		'payload'    => [ 'action' => $action, 'attempt' => $attempt ],
-	] );
-
-	if ( dtb_qbo_exports_paused() ) {
-		dtb_order_update_integration_state( $order_id, 'quickbooks', [ 'status' => 'disabled', 'error' => 'DTB QuickBooks writes are disabled; WooCommerce sales sync is managed by the Intuit connector.' ] );
-		dtb_order_append_event( $order_id, 'integration.quickbooks.skipped', [ 'source' => 'cron', 'actor_type' => 'system', 'visibility' => 'operator', 'payload' => [ 'reason' => 'quickbooks_exports_paused' ] ] );
-		return;
-	}
-	if ( dtb_order_job_should_skip_order_side_effects( $order, 'dtb_order_sync_quickbooks', $args ) ) {
-		dtb_order_append_event( $order_id, 'integration.quickbooks.skipped_duplicate', [ 'source' => 'cron', 'actor_type' => 'system', 'visibility' => 'operator', 'payload' => [ 'reason' => 'order_write_boundary' ] ] );
-		return;
-	}
-
-	try {
-		$result = function_exists( 'dtb_quickbooks_sync_order' )
-			? dtb_quickbooks_sync_order( $order_id, $order, $action )
-			: [ 'status' => 'not_configured', 'message' => 'QuickBooks sync contract is not configured.', 'retryable' => false ];
-
-		if ( dtb_order_job_result_is_locked( $result ) ) {
-			dtb_order_update_integration_state( $order_id, 'quickbooks', [ 'status' => 'queued', 'error' => null, 'attempt' => $attempt ] );
-			dtb_order_retry_job( 'dtb_order_sync_quickbooks', $order_id, $args );
-			return;
-		}
-
-		if ( dtb_order_job_result_is_skipped( $result ) ) {
-			dtb_order_update_integration_state( $order_id, 'quickbooks', [
-				'status'  => dtb_order_job_result_status( $result ),
-				'error'   => $result['message'] ?? null,
-				'attempt' => $attempt,
-			] );
-			dtb_order_append_event( $order_id, 'integration.quickbooks.skipped', [
-				'source'     => 'cron',
-				'actor_type' => 'system',
-				'visibility' => 'operator',
-				'payload'    => [ 'action' => $action, 'status' => dtb_order_job_result_status( $result ), 'message' => $result['message'] ?? '' ],
-			] );
-			return;
-		}
-
-		if ( ! dtb_order_job_result_is_success( $result ) ) {
-			throw new RuntimeException( (string) ( $result['message'] ?? 'QuickBooks sync did not return a successful status.' ) );
-		}
-
-		$entity_id = $result['entity_id'] ?? null;
-		dtb_order_update_integration_state( $order_id, 'quickbooks', [
-			'status'          => 'synced',
-			'source_status'   => dtb_order_job_result_status( $result ),
-			'entity_id'       => $entity_id,
-			'entity_type'     => $result['entity_type'] ?? null,
-			'error'           => null,
-			'attempt'         => $attempt,
-			'last_success_at' => current_time( 'mysql', true ),
-		] );
-		dtb_order_append_event( $order_id, 'integration.quickbooks.synced', [
-			'source'     => 'cron',
-			'actor_type' => 'quickbooks',
-			'visibility' => 'operator',
-			'payload'    => [ 'action' => $action, 'status' => dtb_order_job_result_status( $result ), 'entity_id' => $entity_id, 'entity_type' => $result['entity_type'] ?? null ],
-		] );
-	} catch ( Throwable $e ) {
-		$is_retryable = dtb_order_job_exception_retryable( $e );
-		dtb_order_update_integration_state( $order_id, 'quickbooks', [
-			'status'        => 'failed',
-			'error'         => $e->getMessage(),
-			'retryable'     => $is_retryable,
-			'attempt'       => $attempt,
-			'last_error_at' => current_time( 'mysql', true ),
-		] );
-		update_post_meta( $order_id, '_dtb_quickbooks_sync_status', 'failed' );
-		update_post_meta( $order_id, '_dtb_quickbooks_sync_error', substr( sanitize_text_field( $e->getMessage() ), 0, 1000 ) );
-		dtb_order_append_event( $order_id, 'integration.quickbooks.failed', [
-			'source'     => 'cron',
-			'actor_type' => 'system',
-			'visibility' => 'operator',
-			'payload'    => [ 'action' => $action, 'error_type' => get_class( $e ), 'retryable' => $is_retryable, 'attempt' => $attempt ],
-		] );
-		error_log( "[DTB Orders] QB sync failed for order {$order_id}: " . $e->getMessage() );
-		if ( $is_retryable ) {
-			dtb_order_retry_job( 'dtb_order_sync_quickbooks', $order_id, $args );
-		}
+	if ( function_exists( 'dtb_order_append_event' ) ) {
+		dtb_order_append_event( $order_id, 'integration.quickbooks.skipped', [ 'source' => 'cron', 'actor_type' => 'system', 'visibility' => 'operator', 'payload' => [ 'reason' => 'intuit_native_connector_owns_quickbooks' ] ] );
 	}
 }
 

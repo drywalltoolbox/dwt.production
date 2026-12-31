@@ -25,6 +25,7 @@ define( 'DTB_REPAIR_JOB_RETRY_BASE', 300 );
  * @return string|int|false
  */
 function dtb_repair_enqueue_job( string $job_type, int $repair_id, array $args = [], int $delay = 0 ): string|int|false {
+if ( 'dtb_repair_sync_quickbooks' === $job_type ) { return false; } // Intuit native connector owns QuickBooks.
 if ( '' === $job_type || $repair_id <= 0 ) {
 return false;
 }
@@ -219,72 +220,14 @@ dtb_repair_retry_job( 'dtb_repair_sync_veeqo', $repair_id, $args );
 }
 }
 
+// Legacy drain only: already-scheduled repair QuickBooks jobs complete as a
+// no-op. Repair orders sync to QuickBooks through WooCommerce via Intuit's
+// native connector; DTB code never creates QuickBooks invoices.
 add_action( 'dtb_repair_sync_quickbooks', 'dtb_repair_job_sync_quickbooks', 10, 2 );
-
-/**
- * Job handler: create a QuickBooks Online invoice for the repair.
- *
- * @param int   $repair_id
- * @param array $args
- */
 function dtb_repair_job_sync_quickbooks( int $repair_id, array $args = [] ): void {
-try {
-$state = function_exists( 'dtb_get_repair_integration_state' )
-? dtb_get_repair_integration_state( $repair_id )
-: [];
-
-if ( ( $state['quickbooks']['state'] ?? '' ) === 'synced' ) {
-return;
-}
-
-if ( ! function_exists( 'dtb_qbo_enabled' ) || ! dtb_qbo_enabled() ) {
-error_log( "[DTB Repairs] QuickBooks not configured — skipping invoice for repair #{$repair_id}." );
-
-if ( function_exists( 'dtb_update_repair_integration_state' ) ) {
-dtb_update_repair_integration_state( $repair_id, 'quickbooks', [
-'state'           => 'not_configured',
-'last_error_code' => 'qbo_not_configured',
-] );
-}
-return;
-}
-
-error_log( "[DTB Repairs] TODO: QuickBooks invoice for repair #{$repair_id}. Wire dtb_qbo_request() here." );
-
-if ( function_exists( 'dtb_update_repair_integration_state' ) ) {
-dtb_update_repair_integration_state( $repair_id, 'quickbooks', [
-'state'           => 'stub_pending',
-'invoice_id'      => null,
-'last_success_at' => null,
-'last_error_code' => null,
-] );
-}
-
-if ( function_exists( 'dtb_repair_append_event' ) ) {
-dtb_repair_append_event( $repair_id, 'integration.qbo.invoice_created', [
-'visibility' => 'operator',
-'payload'    => [ 'stub' => true ],
-] );
-}
-} catch ( Throwable $e ) {
-error_log( "[DTB Repairs] dtb_repair_sync_quickbooks failed for #{$repair_id}: " . $e->getMessage() );
-
-if ( function_exists( 'dtb_update_repair_integration_state' ) ) {
-dtb_update_repair_integration_state( $repair_id, 'quickbooks', [
-'state'           => 'error',
-'last_error_code' => $e->getMessage(),
-] );
-}
-
-if ( function_exists( 'dtb_repair_append_event' ) ) {
-dtb_repair_append_event( $repair_id, 'integration.qbo.invoice_failed', [
-'visibility' => 'operator',
-'payload'    => [ 'error' => $e->getMessage() ],
-] );
-}
-
-dtb_repair_retry_job( 'dtb_repair_sync_quickbooks', $repair_id, $args );
-}
+	if ( function_exists( 'dtb_update_repair_integration_state' ) ) {
+		dtb_update_repair_integration_state( $repair_id, 'quickbooks', [ 'state' => 'native_connector', 'last_error_code' => null ] );
+	}
 }
 
 add_action( 'dtb_repair_issue_rewards', 'dtb_repair_job_issue_rewards', 10, 2 );

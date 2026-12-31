@@ -102,74 +102,16 @@ function dtb_integration_settings_card_shell( string $target, string $title, str
 	echo dtb_admin_ui_card( $body, [ 'title' => $title ] ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 }
 
-// ── QuickBooks ───────────────────────────────────────────────────────────────
+// ── QuickBooks (native connector, read-only) ────────────────────────────────
 
 function dtb_integration_settings_render_quickbooks_card(): void {
-	$cfg      = function_exists( 'dtb_qbo_config' ) ? dtb_qbo_config() : [ 'client_id' => '', 'client_secret' => '', 'environment' => 'production', 'realm_id' => '' ];
-	$stored   = function_exists( 'dtb_qbo_settings_option' ) ? dtb_qbo_settings_option() : [];
-	$enabled  = function_exists( 'dtb_qbo_enabled' ) && dtb_qbo_enabled();
-	$environment = (string) $cfg['environment'];
-	$environment_constant = defined( 'DTB_QBO_ENVIRONMENT' );
-	$client_id_constant = defined( 'DTB_QBO_CLIENT_ID' );
-	$client_secret_constant = defined( 'DTB_QBO_CLIENT_SECRET' );
-	$stripe_key_set = '' !== ( function_exists( 'dtb_qbo_stripe_restricted_key' ) ? dtb_qbo_stripe_restricted_key() : '' );
-	$active_webhook_set = class_exists( 'DTB_QuickBooksWebhookController' ) && DTB_QuickBooksWebhookController::verifier_configured();
-
-	$badge = dtb_admin_ui_badge(
-		$enabled ? __( 'Connected', 'drywall-toolbox' ) : __( 'Not Connected', 'drywall-toolbox' ),
-		$enabled ? 'success' : 'warning'
-	);
-	$badge .= ' ' . dtb_admin_ui_badge(
-		'sandbox' === $cfg['environment'] ? __( 'Sandbox', 'drywall-toolbox' ) : __( 'Production', 'drywall-toolbox' ),
-		'sandbox' === $cfg['environment'] ? 'warning' : 'primary'
-	);
-	$badge .= ' ' . dtb_admin_ui_badge(
-		$active_webhook_set ? __( 'Webhook Verifier Set', 'drywall-toolbox' ) : __( 'Webhook Verifier Missing', 'drywall-toolbox' ),
-		$active_webhook_set ? 'success' : 'danger'
-	);
-
-	$fields  = dtb_integration_settings_field( __( 'Client ID', 'drywall-toolbox' ), 'client_id', (string) $cfg['client_id'], false, '', $client_id_constant );
-	if ( $client_id_constant ) {
-		$fields .= dtb_integration_settings_managed_hint( 'client_id' );
-	}
-	$fields .= dtb_integration_settings_field( __( 'Client Secret', 'drywall-toolbox' ), 'client_secret', (string) ( $stored['client_secret'] ?? '' ), true, '', $client_secret_constant, '' !== (string) $cfg['client_secret'] );
-	if ( $client_secret_constant ) {
-		$fields .= dtb_integration_settings_managed_hint( 'client_secret' );
-	}
-	$fields .= sprintf(
-		'<label class="dtb-settings-field"><span>%s</span><select name="environment"%s><option value="sandbox" %s>%s</option><option value="production" %s>%s</option></select></label>',
-		esc_html__( 'Environment', 'drywall-toolbox' ),
-		$environment_constant ? ' disabled aria-disabled="true"' : '',
-		selected( $environment, 'sandbox', false ),
-		esc_html__( 'Sandbox', 'drywall-toolbox' ),
-		selected( $environment, 'production', false ),
-		esc_html__( 'Production', 'drywall-toolbox' )
-	);
-	if ( $environment_constant ) {
-		$fields .= dtb_integration_settings_managed_hint( 'environment' );
-	}
-	$sandbox_webhook_constant = defined( 'DTB_QBO_SANDBOX_WEBHOOK_VERIFIER_TOKEN' ) || defined( 'DTB_QBO_WEBHOOK_VERIFIER_TOKEN' );
-	$production_webhook_constant = defined( 'DTB_QBO_PRODUCTION_WEBHOOK_VERIFIER_TOKEN' ) || defined( 'DTB_QBO_WEBHOOK_VERIFIER_TOKEN' );
-	$sandbox_verifier_value = defined( 'DTB_QBO_SANDBOX_WEBHOOK_VERIFIER_TOKEN' ) ? DTB_QBO_SANDBOX_WEBHOOK_VERIFIER_TOKEN : ( defined( 'DTB_QBO_WEBHOOK_VERIFIER_TOKEN' ) ? DTB_QBO_WEBHOOK_VERIFIER_TOKEN : ( $stored['sandbox_webhook_verifier_token'] ?? '' ) );
-	$production_verifier_value = defined( 'DTB_QBO_PRODUCTION_WEBHOOK_VERIFIER_TOKEN' ) ? DTB_QBO_PRODUCTION_WEBHOOK_VERIFIER_TOKEN : ( defined( 'DTB_QBO_WEBHOOK_VERIFIER_TOKEN' ) ? DTB_QBO_WEBHOOK_VERIFIER_TOKEN : ( $stored['production_webhook_verifier_token'] ?? '' ) );
-	$fields .= dtb_integration_settings_field( __( 'Sandbox Webhook Verifier Token', 'drywall-toolbox' ), 'sandbox_webhook_verifier_token', (string) ( $stored['sandbox_webhook_verifier_token'] ?? '' ), true, '', $sandbox_webhook_constant, '' !== trim( (string) $sandbox_verifier_value ) );
-	if ( $sandbox_webhook_constant ) {
-		$fields .= dtb_integration_settings_managed_hint( 'sandbox_webhook_verifier_token' );
-	}
-	$fields .= dtb_integration_settings_field( __( 'Production Webhook Verifier Token', 'drywall-toolbox' ), 'production_webhook_verifier_token', (string) ( $stored['production_webhook_verifier_token'] ?? '' ), true, '', $production_webhook_constant, '' !== trim( (string) $production_verifier_value ) );
-	if ( $production_webhook_constant ) {
-		$fields .= dtb_integration_settings_managed_hint( 'production_webhook_verifier_token' );
-	}
-	$fields .= dtb_integration_settings_field( __( 'Legacy Stripe Reporting Key (Unused)', 'drywall-toolbox' ), 'stripe_restricted_key', (string) ( $stored['stripe_restricted_key'] ?? '' ), true, '', true, $stripe_key_set );
-
-	$help = sprintf(
-		/* translators: %s: realm ID or em dash */
-		esc_html__( 'Realm ID (set automatically after Connect, via the Overview tab): %s. Any field left blank here keeps its current value.', 'drywall-toolbox' ),
-		'<code>' . esc_html( '' !== $cfg['realm_id'] ? $cfg['realm_id'] : '—' ) . '</code>'
-	);
-	$help .= ' ' . esc_html__( 'WooPayments is the active gateway. The legacy Stripe settlement importer is disabled; any previously stored Stripe reporting key is retained but unused.', 'drywall-toolbox' );
-
-	dtb_integration_settings_card_shell( 'quickbooks', __( 'QuickBooks', 'drywall-toolbox' ), $badge, $fields, $help );
+	// Single-integration architecture: Intuit's native "Connect to
+	// WooCommerce" connector is the only QuickBooks integration. There are
+	// no DTB QuickBooks credentials, OAuth flow, or settings to configure
+	// here; connection and mappings are managed in QuickBooks Online.
+	$badge = dtb_admin_ui_badge( __( 'Intuit Native Connector', 'drywall-toolbox' ), 'primary' );
+	$body  = '<p>' . esc_html__( 'QuickBooks sales sync is managed entirely by Intuit\'s native Connect to WooCommerce connector in QuickBooks Online. DTB custom QuickBooks writes, OAuth, and queues are disabled. Historical order meta is preserved read-only.', 'drywall-toolbox' ) . '</p>';
+	echo dtb_admin_ui_card( $body . '<p>' . $badge . '</p>', [ 'title' => __( 'QuickBooks', 'drywall-toolbox' ) ] ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 }
 
 // ── Veeqo ────────────────────────────────────────────────────────────────────

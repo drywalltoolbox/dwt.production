@@ -1,3 +1,5 @@
+> **SUPERSEDED 2026-12-30** by [quickbooks-single-integration-architecture.md](quickbooks-single-integration-architecture.md): the custom DTB QuickBooks integration described below has been removed; Intuit's native connector is the only QuickBooks integration. Retained for history.
+
 # QuickBooks Accounting Control Center
 
 ## Authority and scope

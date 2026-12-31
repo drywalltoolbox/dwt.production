@@ -125,15 +125,6 @@ function dtb_order_rest_build_admin_actions( WC_Order $order, string $workflow_k
 			'description' => __( 'Re-queue fulfillment sync for Veeqo.', 'drywall-toolbox' ),
 			'confirm'     => true,
 		];
-		$actions[] = [
-			'id'          => 'retry_quickbooks',
-			'type'        => 'server_action',
-			'action_type' => 'retry_quickbooks',
-			'group'       => 'Integrations',
-			'label'       => __( 'Retry QuickBooks Sync', 'drywall-toolbox' ),
-			'description' => __( 'Re-queue accounting sync for QuickBooks.', 'drywall-toolbox' ),
-			'confirm'     => true,
-		];
 	}
 
 	if ( ! empty( $permissions['can_open_wc_order'] ) ) {
@@ -419,7 +410,7 @@ function dtb_order_rest_admin_action( WP_REST_Request $request ): WP_REST_Respon
 		return new WP_Error( 'dtb_not_found', __( 'Order not found.', 'drywall-toolbox' ), [ 'status' => 404 ] );
 	}
 
-	$integration_action = in_array( $action, [ 'retry_veeqo', 'retry_quickbooks' ], true );
+	$integration_action = in_array( $action, [ 'retry_veeqo' ], true );
 	if ( $integration_action && ! ( current_user_can( 'dtb_manage_integrations' ) || current_user_can( 'manage_woocommerce' ) ) ) {
 		return new WP_Error( 'dtb_forbidden', __( 'You do not have permission to retry integrations.', 'drywall-toolbox' ), [ 'status' => 403 ] );
 	}
@@ -485,18 +476,6 @@ function dtb_order_rest_admin_action( WP_REST_Request $request ): WP_REST_Respon
 			$message = __( 'Veeqo sync re-queued.', 'drywall-toolbox' );
 			break;
 
-		case 'retry_quickbooks':
-			dtb_order_enqueue_job( 'dtb_order_sync_quickbooks', $order_id, [ 'action' => 'create' ] );
-			if ( function_exists( 'dtb_order_append_event' ) ) {
-				dtb_order_append_event( $order_id, 'integration.quickbooks.queued', [
-					'source'     => 'admin',
-					'actor_type' => 'admin',
-					'actor_id'   => get_current_user_id(),
-					'visibility' => 'operator',
-				] );
-			}
-			$message = __( 'QuickBooks sync re-queued.', 'drywall-toolbox' );
-			break;
 
 		case 'resend_confirm':
 			dtb_order_release_notification_send( $order_id, 'order-confirmation' );

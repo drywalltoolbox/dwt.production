@@ -58,7 +58,7 @@ function dtb_order_on_refunded( int $order_id, int $refund_id ): void {
 
 	$refund_args = [ 'refund_id' => $refund_id ];
 	dtb_order_enqueue_job( 'dtb_order_handle_refund', $order_id, $refund_args );
-	dtb_order_enqueue_job( 'dtb_order_sync_quickbooks', $order_id, [ 'action' => 'refund', 'refund_id' => $refund_id ] );
+	// QuickBooks refund sync: Intuit native connector only; no DTB queue job.
 }
 
 /**
@@ -107,14 +107,10 @@ function dtb_order_dispatch_processing_jobs( int $order_id ): void {
 	$jobs = [
 		[ 'dtb_order_send_notification', [ 'template' => 'order-confirmation' ] ],
 		[ 'dtb_order_sync_veeqo', [] ],
-		[ 'dtb_order_sync_quickbooks', [ 'action' => 'create' ] ],
 		[ 'dtb_order_refresh_tracking_projection', [] ],
 	];
 	foreach ( $jobs as [ $hook, $args ] ) {
 		// Disabled or intentionally blocked integrations never acquire a receipt.
-		if ( 'dtb_order_sync_quickbooks' === $hook && function_exists( 'dtb_qbo_exports_paused' ) && dtb_qbo_exports_paused() ) {
-			continue;
-		}
 		if ( 'dtb_order_sync_veeqo' === $hook && function_exists( 'dtb_veeqo_order_automation_is_paused' ) && dtb_veeqo_order_automation_is_paused() ) {
 			continue;
 		}

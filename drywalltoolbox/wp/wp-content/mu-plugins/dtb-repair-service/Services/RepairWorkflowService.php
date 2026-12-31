@@ -153,7 +153,7 @@ dtb_repair_enqueue_job( 'dtb_repair_create_wc_order', $repair_id );
 break;
 
 case 'quote_accepted':
-dtb_repair_enqueue_job( 'dtb_repair_sync_quickbooks', $repair_id );
+// QuickBooks: Intuit native connector only; no DTB repair invoice job.
 break;
 
 case 'parts_allocated':

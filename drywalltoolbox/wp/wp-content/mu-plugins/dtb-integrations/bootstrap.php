@@ -23,7 +23,7 @@ if ( ! function_exists( 'dtb_integrations_require_files' ) ) {
 
 if ( ! function_exists( 'dtb_integrations_register_health_checks' ) ) {
 	function dtb_integrations_register_health_checks(): void {
-		foreach ( [ 'DTB_WooCommerceHealthCheck', 'DTB_VeeqoHealthCheck', 'DTB_QuickBooksHealthCheck', 'DTB_AmazonHealthCheck', 'DTB_EbayHealthCheck' ] as $class ) {
+		foreach ( [ 'DTB_WooCommerceHealthCheck', 'DTB_VeeqoHealthCheck', 'DTB_AmazonHealthCheck', 'DTB_EbayHealthCheck' ] as $class ) {
 			if ( class_exists( $class ) ) {
 				$class::register();
 			}
@@ -34,7 +34,6 @@ if ( ! function_exists( 'dtb_integrations_register_health_checks' ) ) {
 dtb_integrations_require_files( [
 	'dtb-integrations/WooCommerce/WooCommerceBridge.php',
 	'dtb-integrations/Veeqo/VeeqoClient.php',
-	'dtb-integrations/QuickBooks/QuickBooksClient.php',
 ] );
 
 dtb_integrations_require_files( [
@@ -71,34 +70,20 @@ dtb_integrations_require_files( [
 	'dtb-integrations/Veeqo/VeeqoHealthCheck.php',
 ] );
 
+// QuickBooks: single-integration architecture. Intuit's native
+// "Connect to WooCommerce" connector is the only QuickBooks integration;
+// DTB loads no QuickBooks client/OAuth/queue/admin write code. Only the
+// read-only native-connector status guard remains.
 dtb_integrations_require_files( [
-	'dtb-integrations/QuickBooks/Accounting/AccountingMath.php',
-	'dtb-integrations/QuickBooks/Accounting/AccountingLedger.php',
-	'dtb-integrations/QuickBooks/Accounting/AccountingService.php',
-	'dtb-integrations/QuickBooks/Accounting/AccountingOperations.php',
-	'dtb-integrations/QuickBooks/QuickBooksConfig.php',
-	'dtb-integrations/QuickBooks/QuickBooksCustomerMapper.php',
-	'dtb-integrations/QuickBooks/QuickBooksInvoiceService.php',
-	'dtb-integrations/QuickBooks/QuickBooksItemMappingService.php',
-	'dtb-integrations/QuickBooks/QuickBooksOAuthController.php',
-	'dtb-integrations/QuickBooks/QuickBooksAdminController.php',
-	'dtb-integrations/QuickBooks/QuickBooksSyncAdminController.php',
-	'dtb-integrations/QuickBooks/QuickBooksEnterpriseController.php',
-	'dtb-integrations/QuickBooks/QuickBooksWebhookController.php',
-	'dtb-integrations/QuickBooks/Admin/QuickBooksAdminPage.php',
-	'dtb-integrations/QuickBooks/QuickBooksSyncJob.php',
-	'dtb-integrations/QuickBooks/QuickBooksHealthCheck.php',
+	'dtb-integrations/QuickBooks/NativeConnectorStatus.php',
 ] );
 
 dtb_integrations_require_files( [
 	'dtb-integrations/OperationalPipeline/AtomicIntegrationLock.php',
-	'dtb-integrations/OperationalPipeline/QuickBooksAccountingPipeline.php',
 	'dtb-integrations/OperationalPipeline/OrderIntegrationContracts.php',
 	'dtb-integrations/OperationalPipeline/OrderPipelineHookOverrides.php',
-	'dtb-integrations/OperationalPipeline/QuickBooksJobOverride.php',
 	'dtb-integrations/OperationalPipeline/VeeqoWebhookEchoGuard.php',
 	'dtb-integrations/OperationalPipeline/VeeqoWebhookPipelineController.php',
-	'dtb-integrations/OperationalPipeline/QuickBooksQueueController.php',
 	'dtb-integrations/OperationalPipeline/PipelinePayloadPreview.php',
 ] );
 

@@ -13,10 +13,7 @@ defined( 'ABSPATH' ) || exit;
 // Woo-to-Veeqo status writes are routed through the queued job below.
 add_action( 'woocommerce_order_status_changed', 'dtb_operational_pipeline_route_veeqo_status_change', 20, 4 );
 
-// QuickBooksClient.php registers a daily direct batch sync. Route the daily cron
-// through dtb-order-platform per-order jobs instead, preserving event/audit state.
-remove_action( 'dtb_qbo_daily_sync', 'dtb_qbo_cron_sync' );
-add_action( 'dtb_qbo_daily_sync', 'dtb_operational_pipeline_qbo_daily_queue_sync' );
+// QuickBooks: no DTB cron/queue. Intuit's native connector owns sales sync.
 
 if ( ! function_exists( 'dtb_operational_pipeline_map_wc_to_veeqo_status' ) ) {
 	/**
@@ -212,50 +209,3 @@ if ( ! function_exists( 'dtb_operational_pipeline_sync_veeqo_status_job' ) ) {
 	}
 }
 
-if ( ! function_exists( 'dtb_operational_pipeline_qbo_daily_queue_sync' ) ) {
-	/**
-	 * Daily QBO cron replacement: enqueue per-order sync jobs instead of syncing
-	 * inline through the legacy batch function.
-	 */
-	function dtb_operational_pipeline_qbo_daily_queue_sync(): void {
-		if ( ! function_exists( 'dtb_qbo_enabled' ) || ! dtb_qbo_enabled() || ! function_exists( 'wc_get_orders' ) ) {
-			return;
-		}
-
-		$orders = wc_get_orders( [
-			'status'     => [ 'processing', 'completed' ],
-			'limit'      => 100,
-			'return'     => 'ids',
-			'meta_query' => [
-				'relation' => 'AND',
-				[
-					'key'     => '_dtb_qbo_synced',
-					'compare' => 'NOT EXISTS',
-				],
-				[
-					'key'     => '_dtb_quickbooks_entity_id',
-					'compare' => 'NOT EXISTS',
-				],
-			],
-		] );
-
-		$queued = 0;
-		foreach ( (array) $orders as $order_id ) {
-			$order_id = absint( $order_id );
-			if ( $order_id <= 0 ) {
-				continue;
-			}
-			if ( function_exists( 'dtb_order_enqueue_job' ) ) {
-				dtb_order_enqueue_job( 'dtb_order_sync_quickbooks', $order_id, [ 'action' => 'create', 'trigger' => 'qbo_daily_queue' ] );
-				$queued++;
-			}
-		}
-
-		update_option( 'dtb_qbo_last_sync_queued_at', gmdate( 'c' ), false );
-		update_option( 'dtb_qbo_last_sync_queued_count', $queued, false );
-
-		if ( function_exists( 'dtb_ops_audit_log' ) ) {
-			dtb_ops_audit_log( 'qbo_daily_queue_sync', [ 'queued' => $queued ] );
-		}
-	}
-}

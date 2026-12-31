@@ -13,7 +13,7 @@ function dtb_order_admin_metabox_integration( $post_or_order ): void {
 
 	$slices = [
 		'veeqo'      => __( 'Veeqo Fulfillment', 'drywall-toolbox' ),
-		'quickbooks' => __( 'QuickBooks', 'drywall-toolbox' ),
+		'quickbooks' => __( 'QuickBooks (native)', 'drywall-toolbox' ),
 		'rewards'    => __( 'Rewards', 'drywall-toolbox' ),
 	];
 

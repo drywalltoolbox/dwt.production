@@ -18,7 +18,7 @@ function dtb_order_rest_health( WP_REST_Request $request ): WP_REST_Response {
 	$wc_ok        = class_exists( 'WooCommerce' );
 	$queue_ok     = function_exists( 'as_schedule_single_action' );
 	$veeqo_ok     = function_exists( 'dtb_veeqo_sync_order' ) || defined( 'DTB_VEEQO_API_KEY' ) || get_option( 'dtb_veeqo_api_key' );
-	$quickbooks_ok = function_exists( 'dtb_quickbooks_sync_order' ) || get_option( 'dtb_qbo_client_id' );
+	$quickbooks_ok = true; // Intuit native connector owns QuickBooks; no DTB sync to health-check.
 	$rewards_ok   = function_exists( 'dtb_rewards_issue_for_order' );
 
 	$health = [

@@ -30,9 +30,6 @@ function dtb_admin_global_navigation_items(): array {
 		$items[] = [ 'label' => __( 'Veeqo', 'drywall-toolbox' ), 'url' => admin_url( 'admin.php?page=dtb-veeqo-control-center' ), 'match' => 'dtb-veeqo-control-center', 'group' => 'integrations' ];
 	}
 
-	if ( current_user_can( 'manage_options' ) ) {
-		$items[] = [ 'label' => __( 'QuickBooks', 'drywall-toolbox' ), 'url' => admin_url( 'admin.php?page=dtb-quickbooks' ), 'match' => 'dtb-quickbooks', 'group' => 'integrations' ];
-	}
 
 	if ( current_user_can( 'manage_woocommerce' ) ) {
 		$items[] = [ 'label' => __( 'Products', 'drywall-toolbox' ), 'url' => admin_url( 'edit.php?post_type=product' ), 'match' => 'post_type=product', 'group' => 'commerce' ];

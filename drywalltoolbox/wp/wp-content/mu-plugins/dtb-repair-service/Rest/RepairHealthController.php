@@ -42,7 +42,7 @@ function dtb_repair_rest_health(): WP_REST_Response {
 	$checks['veeqo'] = ( function_exists( 'dtb_veeqo_enabled' ) && dtb_veeqo_enabled() ) ? 'ok' : 'not_configured';
 
 	// QuickBooks.
-	$checks['quickbooks'] = ( function_exists( 'dtb_qbo_enabled' ) && dtb_qbo_enabled() ) ? 'ok' : 'not_configured';
+	$checks['quickbooks'] = 'native_connector'; // Intuit native connector; no DTB QuickBooks integration.
 
 	$all_ok = ! in_array( 'missing', $checks, true ) && ! in_array( 'inactive', $checks, true );
 

@@ -34,7 +34,7 @@ function dtb_admin_integration_state_defaults(): array {
 	return [
 		'woocommerce'   => [ 'status' => 'unknown', 'label' => __( 'WooCommerce', 'drywall-toolbox' ), 'last_checked_at' => gmdate( 'c' ) ],
 		'veeqo'         => [ 'status' => 'unknown', 'label' => __( 'Veeqo', 'drywall-toolbox' ), 'last_checked_at' => gmdate( 'c' ) ],
-		'quickbooks'    => [ 'status' => 'unknown', 'label' => __( 'QuickBooks', 'drywall-toolbox' ), 'last_checked_at' => gmdate( 'c' ) ],
+		'quickbooks'    => [ 'status' => 'unknown', 'label' => __( 'QuickBooks (Intuit native connector)', 'drywall-toolbox' ), 'last_checked_at' => gmdate( 'c' ) ],
 		'notifications' => [ 'status' => 'unknown', 'label' => __( 'Notifications', 'drywall-toolbox' ), 'last_checked_at' => gmdate( 'c' ) ],
 		'shipment'      => [ 'status' => 'unknown', 'label' => __( 'Shipment', 'drywall-toolbox' ), 'last_checked_at' => gmdate( 'c' ) ],
 		'webhooks'      => [ 'status' => 'unknown', 'label' => __( 'Webhooks', 'drywall-toolbox' ), 'last_checked_at' => gmdate( 'c' ) ],
@@ -87,7 +87,7 @@ function dtb_admin_integration_state_for_order( int $order_id ): array {
 		?: ( $order->get_meta( '_dtb_qbo_receipt_id', true ) ?: $order->get_meta( '_dtb_quickbooks_invoice_id', true ) );
 	$qbo_status    = $stored['quickbooks']['status']
 		?? $order->get_meta( '_dtb_quickbooks_sync_status', true )
-		?: ( $qbo_entity_id ? 'synced' : 'pending' );
+		?: ( $qbo_entity_id ? 'synced' : 'native_connector' ); // Read-only historical meta; native connector owns sync.
 
 	$state['woocommerce'] = dtb_admin_normalize_integration_slice(
 		[
@@ -121,7 +121,7 @@ function dtb_admin_integration_state_for_order( int $order_id ): array {
 				'sync_status' => $order->get_meta( '_dtb_quickbooks_sync_status', true ) ?: $qbo_status,
 			]
 		),
-		__( 'QuickBooks', 'drywall-toolbox' )
+		__( 'QuickBooks (Intuit native connector)', 'drywall-toolbox' )
 	);
 	$state['notifications'] = dtb_admin_normalize_integration_slice( [ 'status' => empty( $stored['notifications'] ) ? 'none' : 'available', 'items' => $stored['notifications'] ?? [] ], __( 'Notifications', 'drywall-toolbox' ) );
 	$state['shipment']      = dtb_admin_normalize_integration_slice( [ 'status' => $state['veeqo']['tracking'] ? 'tracking_available' : 'pending', 'tracking' => $state['veeqo']['tracking'] ?? null ], __( 'Shipment', 'drywall-toolbox' ) );
@@ -151,7 +151,7 @@ function dtb_admin_integration_state_for_repair( int $repair_id ): array {
 		),
 		__( 'Veeqo', 'drywall-toolbox' )
 	);
-	$state['quickbooks']  = dtb_admin_normalize_integration_slice( (array) ( $raw['quickbooks'] ?? [] ), __( 'QuickBooks', 'drywall-toolbox' ) );
+	$state['quickbooks']  = dtb_admin_normalize_integration_slice( (array) ( $raw['quickbooks'] ?? [] ), __( 'QuickBooks (Intuit native connector)', 'drywall-toolbox' ) );
 	$state['shipment']    = dtb_admin_normalize_integration_slice( [ 'status' => $state['veeqo']['tracking'] ? 'tracking_available' : 'pending', 'tracking' => $state['veeqo']['tracking'] ?? null ], __( 'Shipment', 'drywall-toolbox' ) );
 
 	return $state;

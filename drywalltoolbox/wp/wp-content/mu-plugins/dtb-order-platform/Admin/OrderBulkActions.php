@@ -52,16 +52,6 @@ function dtb_order_admin_ajax_operator_action(): void {
 			wp_send_json_success( [ 'message' => __( 'Veeqo sync re-queued.', 'drywall-toolbox' ) ] );
 			break;
 
-		case 'retry_quickbooks':
-			dtb_order_enqueue_job( 'dtb_order_sync_quickbooks', $order_id, [ 'action' => 'create' ] );
-			dtb_order_append_event( $order_id, 'integration.quickbooks.queued', [
-				'source'     => 'wp_admin',
-				'actor_type' => 'admin',
-				'actor_id'   => $actor_id,
-				'visibility' => 'operator',
-			] );
-			wp_send_json_success( [ 'message' => __( 'QuickBooks sync re-queued.', 'drywall-toolbox' ) ] );
-			break;
 
 		case 'refresh_tracking':
 			dtb_order_enqueue_job( 'dtb_order_refresh_tracking_projection', $order_id );

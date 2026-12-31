@@ -462,10 +462,9 @@ if ( ! class_exists( 'DTB_MarketplaceOrderMaterializationService' ) ) {
 				} else {
 					$results[] = dtb_order_enqueue_job_with_receipt( 'dtb_order_sync_veeqo', $order_id, [], 0, [ 'not_applicable_reason' => 'veeqo_sync_disabled' ] );
 				}
-				$results[] = dtb_order_enqueue_job_with_receipt( 'dtb_order_sync_quickbooks', $order_id, [ 'action' => 'create', 'trigger' => 'marketplace_materialization' ] );
+				// QuickBooks: Intuit native connector only; no DTB queue job.
 			} else {
 				$results[] = dtb_order_enqueue_job_with_receipt( 'dtb_order_sync_veeqo', $order_id, [], 0, [ 'not_applicable_reason' => 'payment_pending' ] );
-				$results[] = dtb_order_enqueue_job_with_receipt( 'dtb_order_sync_quickbooks', $order_id, [], 0, [ 'not_applicable_reason' => 'payment_pending' ] );
 			}
 			return $results;
 		}

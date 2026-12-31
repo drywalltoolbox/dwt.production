@@ -2,8 +2,7 @@
 /**
  * DTB Integrations — Order Integration Contracts.
  *
- * Normalizes the function contracts consumed by dtb-order-platform so Veeqo and
- * QuickBooks can be orchestrated through the order event/queue pipeline instead
+ * Normalizes the function contracts consumed by dtb-order-platform so Veeqo can be orchestrated through the order event/queue pipeline instead
  * of ad-hoc integration-specific hooks.
  *
  * @package drywall-toolbox
@@ -189,78 +188,12 @@ if ( ! function_exists( 'dtb_veeqo_sync_order' ) ) {
 
 if ( ! function_exists( 'dtb_quickbooks_sync_order' ) ) {
 	/**
-	 * Canonical order-platform contract: sync one WooCommerce order to QuickBooks.
-	 *
-	 * @param int      $order_id Woo order ID.
-	 * @param WC_Order $order    Woo order object.
-	 * @param string   $action   create|refund.
-	 * @return array{status:string,entity_id:string|null,entity_type:string,message:string,retryable:bool}
-	 * @throws DTB_Order_Integration_Exception On sync failure.
+	 * Legacy contract retained only so stale callers fail closed.
+	 * Single-integration architecture: Intuit's native "Connect to
+	 * WooCommerce" connector owns all QuickBooks sync; DTB code never
+	 * writes to QuickBooks. Historical meta is preserved.
 	 */
 	function dtb_quickbooks_sync_order( int $order_id, WC_Order $order, string $action = 'create' ): array {
-		$action = sanitize_key( $action ?: 'create' );
-
-		if ( ! function_exists( 'dtb_qbo_enabled' ) || ! dtb_qbo_enabled() ) {
-			dtb_order_integration_set_meta_state( $order, 'quickbooks', 'not_configured' );
-			return [ 'status' => 'not_configured', 'entity_id' => null, 'entity_type' => '', 'message' => 'QuickBooks is not configured.', 'retryable' => false ];
-		}
-
-		if ( 'refund' === $action && ! function_exists( 'dtb_qbo_sync_refund' ) ) {
-			dtb_order_integration_set_meta_state( $order, 'quickbooks', 'skipped', [ 'error' => 'QuickBooks refund sync is not implemented yet.' ] );
-			return [ 'status' => 'skipped', 'entity_id' => null, 'entity_type' => 'refund', 'message' => 'QuickBooks refund sync is not implemented yet.', 'retryable' => false ];
-		}
-
-		$existing_id = (string) ( $order->get_meta( '_dtb_quickbooks_entity_id', true ) ?: $order->get_meta( '_dtb_qbo_receipt_id', true ) ?: $order->get_meta( '_dtb_quickbooks_invoice_id', true ) );
-		if ( '' !== $existing_id && 'create' === $action ) {
-			dtb_order_integration_set_meta_state( $order, 'quickbooks', 'already_synced', [ 'entity_id' => $existing_id ] );
-			return [ 'status' => 'already_synced', 'entity_id' => $existing_id, 'entity_type' => 'sales_receipt', 'message' => 'Order already has a QuickBooks entity ID.', 'retryable' => false ];
-		}
-
-		if ( ! dtb_order_integration_acquire_lock( 'quickbooks', $order_id ) ) {
-			return [ 'status' => 'locked', 'entity_id' => null, 'entity_type' => '', 'message' => 'A QuickBooks sync is already in progress for this order.', 'retryable' => true ];
-		}
-
-		try {
-			if ( 'refund' === $action && function_exists( 'dtb_qbo_sync_refund' ) ) {
-				$result = dtb_qbo_sync_refund( $order );
-			} elseif ( function_exists( 'dtb_qbo_sync_order' ) ) {
-				$result = dtb_qbo_sync_order( $order );
-			} else {
-				throw new DTB_Order_Integration_Exception( 'QuickBooks sync functions are unavailable.', false, 0 );
-			}
-
-			if ( is_wp_error( $result ) ) {
-				$code    = (string) $result->get_error_code();
-				$message = $result->get_error_message();
-				if ( 'already_synced' === $code ) {
-					$entity_id = (string) ( $order->get_meta( '_dtb_quickbooks_entity_id', true ) ?: $order->get_meta( '_dtb_qbo_receipt_id', true ) );
-					return [ 'status' => 'already_synced', 'entity_id' => $entity_id ?: null, 'entity_type' => 'sales_receipt', 'message' => $message, 'retryable' => false ];
-				}
-				// 'qbo_not_connected' is the actual code dtb_qbo_sync_order()/dtb_qbo_sync_refund()
-				// return (see QuickBooksAccountingPipeline.php) — this previously read
-				// 'qbo_not_configured', a code that error path never emits, so a
-				// not-connected failure reaching this branch was incorrectly marked
-				// retryable instead of terminal.
-				throw new DTB_Order_Integration_Exception( $message, ! in_array( $code, [ 'no_line_items', 'qbo_not_connected', 'already_synced' ], true ), 0 );
-			}
-
-			$data      = is_array( $result ) ? $result : [];
-			$entity_id = (string) ( $data['SalesReceipt']['Id'] ?? $data['Invoice']['Id'] ?? $data['RefundReceipt']['Id'] ?? $order->get_meta( '_dtb_qbo_receipt_id', true ) ?? '' );
-			$type      = isset( $data['RefundReceipt'] ) ? 'refund_receipt' : ( isset( $data['Invoice'] ) ? 'invoice' : 'sales_receipt' );
-
-			if ( '' !== $entity_id ) {
-				$order->update_meta_data( '_dtb_quickbooks_entity_id', $entity_id );
-				$order->update_meta_data( '_dtb_quickbooks_entity_type', $type );
-			}
-
-			dtb_order_integration_set_meta_state( $order, 'quickbooks', 'synced', [ 'entity_id' => $entity_id, 'receipt_id' => $entity_id ] );
-
-			return [ 'status' => 'synced', 'entity_id' => $entity_id ?: null, 'entity_type' => $type, 'message' => 'Order synced to QuickBooks.', 'retryable' => false ];
-		} catch ( DTB_Order_Integration_Exception $e ) {
-			dtb_order_integration_set_meta_state( $order, 'quickbooks', 'failed', [ 'error' => $e->getMessage() ] );
-			throw $e;
-		} finally {
-			dtb_order_integration_release_lock( 'quickbooks', $order_id );
-		}
+		return [ 'status' => 'skipped', 'entity_id' => null, 'entity_type' => '', 'message' => 'QuickBooks sync is managed by the Intuit native WooCommerce connector; DTB custom writes are disabled.', 'retryable' => false ];
 	}
 }

@@ -16,7 +16,7 @@ function dtb_order_admin_list_columns( array $columns ): array {
 		'dtb_fulfillment'  => __( 'Fulfillment', 'drywall-toolbox' ),
 		'dtb_tracking'     => __( 'Tracking', 'drywall-toolbox' ),
 		'dtb_veeqo'        => __( 'Veeqo', 'drywall-toolbox' ),
-		'dtb_quickbooks'   => __( 'QuickBooks', 'drywall-toolbox' ),
+		'dtb_quickbooks'   => __( 'QuickBooks (native)', 'drywall-toolbox' ),
 		'dtb_rewards'      => __( 'Rewards', 'drywall-toolbox' ),
 		'dtb_last_event'   => __( 'Last DTB Event', 'drywall-toolbox' ),
 	];
