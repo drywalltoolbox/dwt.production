@@ -699,7 +699,7 @@ export default function DiagramViewer({ page, parts, schematicContext, onSelectP
       {partsTrigger}
 
       <MotionPresence initial={false}>
-        {activePart && (!selectedFromList || isMobile || listAnchorRect) && (
+        {activePart && (!selectedFromList || isMobile || !focusedHotspotId || listAnchorRect) && (
           <SchematicPartDialog
             key={activePart.part_ref}
             part={activePart}

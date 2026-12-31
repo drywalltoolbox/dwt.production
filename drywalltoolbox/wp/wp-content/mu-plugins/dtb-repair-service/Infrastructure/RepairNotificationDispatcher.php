@@ -529,7 +529,7 @@ function dtb_repair_render_operations_email_html( string $subject, string $plain
  */
 function dtb_repair_send_email( string $to, string $template, array $context ): bool {
 if ( '' === $to || ! is_email( $to ) ) {
-error_log( "[DTB Repairs] dtb_repair_send_email: invalid 'to' address '{$to}' for template '{$template}'." );
+error_log( sprintf( '[DTB Repairs] Invalid notification recipient for repair #%d.', (int) ( $context['repair_id'] ?? 0 ) ) );
 return false;
 }
 
@@ -668,6 +668,12 @@ $to = $customer_email;
 
 if ( '' === $to ) {
 error_log( "[DTB Repairs] dispatch_notification: no recipient for template '{$template}', repair #{$repair_id}." );
+if ( function_exists( 'dtb_repair_append_event' ) ) {
+dtb_repair_append_event( $repair_id, 'notification.email.failed', [
+'visibility' => 'operator',
+'payload'    => [ 'template' => $template, 'reason' => 'missing_recipient' ],
+] );
+}
 return;
 }
 

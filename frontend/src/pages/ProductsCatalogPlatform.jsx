@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { useLocation, useNavigate, useParams } from 'react-router-dom';
+import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { Filter, LayoutGrid, List, ShoppingCart } from 'lucide-react';
 import SEOHead from '../components/shared/SEOHead';
 import BackButton from '../components/shared/BackButton';
@@ -1133,6 +1133,19 @@ export default function ProductsCatalogPlatform({ forceProductGrid = false, titl
             onBack={resetToBrandList}
             allProductsLabel={isPartsPage ? 'All Parts' : 'All Products'}
           />
+          {isBrandCategorySelectorRoute && ['platinum', 'platinum-drywall-tools'].includes(String(brandSlug).toLowerCase()) && (
+            <section className="dtb-platinum-journey" aria-labelledby="dtb-platinum-journey-title">
+              <div>
+                <h2 id="dtb-platinum-journey-title">Keep your Platinum tools working</h2>
+                <p>Explore diagrams to identify a part, or learn about repair service for your tool.</p>
+              </div>
+              <nav aria-label="Platinum parts and repair">
+                <Link to="/parts/platinum-drywall-tools-parts">Find parts and diagrams</Link>
+                <Link to="/repairs">Explore repair services</Link>
+                <Link to="/repairs/start?brand=Platinum%20Drywall%20Tools">Start a repair request</Link>
+              </nav>
+            </section>
+          )}
           {(isBrandCategorySelectorRoute || isPartsBrandSelectorRoute) && (
             <section id={isPartsBrandSelectorRoute ? 'dtb-parts-brand-products' : 'dtb-brand-products'} aria-label={`${isPartsBrandSelectorRoute ? 'Replacement parts' : 'Products'} from ${brandSeoName}`} className="mt-8">
               {productsError && !itemsLoading && mappedProducts.length === 0 && (

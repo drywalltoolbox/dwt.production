@@ -24,6 +24,7 @@ import { PLACEHOLDER_IMAGE } from '../../constants/images';
 import { TAPETECH_PART_DESCRIPTIONS } from '../../data/tapetechPartDescriptions';
 import { useHotspotProduct } from '../../hooks/useHotspotProduct';
 import { resolveStorefrontUrl } from '../../utils/documentNavigation';
+import { schematicPartLookupSku, schematicPartReference, schematicPartStatus } from '../../utils/schematicPartPresentation';
 
 function isIdentifierOnlyPartName(name, identifiers = []) {
   const value = String(name || '').trim();
@@ -77,7 +78,7 @@ function resolveHotspotProductUrl(wcProduct, fallbackUrl = '') {
   return fallback.startsWith('/products/') ? fallback : '/products';
 }
 
-function PartRequestForm({ part, schematicContext, displayName, displayCode, image, onClose }) {
+function PartRequestForm({ part, schematicContext, displayName, displayCode, codeLabel, image, onClose }) {
   const [formData, setFormData] = useState({ name: '', email: '', notes: '' });
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
@@ -95,7 +96,7 @@ function PartRequestForm({ part, schematicContext, displayName, displayCode, ima
     const details = [
       'Part request submitted from the schematic viewer.',
       `Part: ${displayName}`,
-      `Part number: ${displayCode || 'Not provided'}`,
+      `${codeLabel}: ${displayCode || 'Not provided'}`,
       `Schematic callout: ${part.part_ref || 'Not provided'}`,
       `Brand: ${schematicContext?.brand || 'Not provided'}`,
       `Schematic: ${schematicContext?.title || 'Not provided'}`,
@@ -147,7 +148,7 @@ function PartRequestForm({ part, schematicContext, displayName, displayCode, ima
         <div className="schematic-part-request__item-copy">
           {schematicContext?.brand ? <strong>{schematicContext.brand}</strong> : null}
           <span>{displayName}</span>
-          <small>Part number: {displayCode || 'Not provided'}</small>
+          <small>{codeLabel}: {displayCode || 'Not provided'}</small>
         </div>
       </div>
 
@@ -161,7 +162,7 @@ function PartRequestForm({ part, schematicContext, displayName, displayCode, ima
         <>
           <label className="schematic-part-request__field">
             <span><UserRound size={20} aria-hidden="true" /> Your name <b aria-hidden="true">*</b></span>
-            <input autoComplete="name" name="name" value={formData.name} onChange={(event) => setFormData((current) => ({ ...current, name: event.target.value }))} placeholder="Enter your name" required maxLength={120} disabled={submitting} />
+            <input autoFocus autoComplete="name" name="name" value={formData.name} onChange={(event) => setFormData((current) => ({ ...current, name: event.target.value }))} placeholder="Enter your name" required maxLength={120} disabled={submitting} />
           </label>
           <label className="schematic-part-request__field">
             <span><Mail size={20} aria-hidden="true" /> Email address <b aria-hidden="true">*</b></span>
@@ -189,7 +190,7 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
   const [quantity, setQuantity] = useState(1);
   const [requestOpen, setRequestOpen] = useState(false);
 
-  const projectedProduct = part?.product && typeof part.product === 'object'
+  const projectedProduct = part?.resolution_state === 'resolved' && part?.product && typeof part.product === 'object'
     ? part.product
     : null;
   const projectedRouteIsComplete = Boolean(
@@ -197,12 +198,11 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
     || (projectedProduct?.parent_id && projectedProduct?.parent_slug),
   );
   const { product: fetchedProduct, stockStatus: liveStockStatus, isLoading } =
-    useHotspotProduct(projectedRouteIsComplete ? null : part?.sku);
+    useHotspotProduct(schematicPartLookupSku(part, projectedRouteIsComplete));
 
   if (!part) return null;
 
-  const displayCode = part.sku || part.mpn || '';
-  const codeLabel = 'SKU';
+  const { value: displayCode, label: codeLabel } = schematicPartReference(part);
 
   // An older response can carry a compact product card but omit the route
   // identity fields. In that case, prefer the exact-SKU resolver's fresh
@@ -229,10 +229,12 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
   const displayImage = primaryImage || PLACEHOLDER_IMAGE;
   const parsedPrice = parseFloat(wcProduct?.price);
   const canAddToCart = hasLiveProduct
+    && part.resolution_state === 'resolved'
+    && part.orderable !== false
     && Number.isFinite(parsedPrice)
     && wcProduct?.purchasable !== false
     && stockStatus !== 'outofstock';
-  const effectiveProductUrl = resolveHotspotProductUrl(wcProduct, part.product_url || '');
+  const effectiveProductUrl = hasLiveProduct ? resolveHotspotProductUrl(wcProduct, part.product_url || '') : '';
   const diagramOrigin = {
     path: `${location.pathname}${location.search}`,
     title: schematicContext?.title || '',
@@ -305,6 +307,7 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
           schematicContext={schematicContext}
           displayName={displayName}
           displayCode={displayCode}
+          codeLabel={codeLabel}
           image={displayImage}
           onClose={onClose}
         />
@@ -364,6 +367,7 @@ export default function SchematicHotspotCard({ part, schematicContext, isMobile 
                 {codeLabel}: {displayCode}
               </div>
             ) : null}
+            {schematicPartStatus(part) ? <div className="schematic-hotspot-card__sku">{schematicPartStatus(part)}</div> : null}
 
             {canAddToCart && effectiveProductUrl ? (
               <Link

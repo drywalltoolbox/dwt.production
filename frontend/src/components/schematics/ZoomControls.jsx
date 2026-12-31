@@ -21,6 +21,11 @@ export default function ZoomControls({ scale, minScale, maxScale, onZoomIn, onZo
         <span>{Math.round(scale * 100)}%</span>
         <ChevronDown size={15} aria-hidden="true" className="dtb-schematic-tools-chevron" />
       </button>
+      {!expanded && (
+        <button type="button" onClick={onZoomIn} disabled={scale >= maxScale} aria-label="Zoom in" title="Zoom in" className="dtb-schematic-zoom-btn dtb-schematic-quick-zoom">
+          <Plus size={18} aria-hidden="true" />
+        </button>
+      )}
       {expanded && (
         <div id="dtb-schematic-zoom-menu" className="dtb-schematic-zoom-menu" role="toolbar" aria-label="Diagram controls">
           <button type="button" onClick={onZoomIn} disabled={scale >= maxScale} aria-label="Zoom in" title="Zoom in" className="dtb-schematic-zoom-btn">

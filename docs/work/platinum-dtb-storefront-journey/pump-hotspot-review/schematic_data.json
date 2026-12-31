@@ -1,0 +1,1788 @@
+{
+  "schema_version": "2.0",
+  "diagram": {
+    "id": "platinum-compound-pump",
+    "title": "Platinum Compound Pump",
+    "description": "Image-bound callout positioning review. Product mappings remain unresolved.",
+    "pages": [
+      {
+        "page": 1,
+        "image": {
+          "src": "platinum_pt-cp_sch-page-001.webp",
+          "natural_width": 2048,
+          "natural_height": 2048
+        },
+        "coordinate_space": {
+          "origin": "top-left",
+          "x_axis": "right",
+          "y_axis": "down",
+          "unit": "px"
+        }
+      }
+    ]
+  },
+  "parts_catalog": [
+    {
+      "part_id": "17",
+      "display_id": "17",
+      "name": "Screw",
+      "sku": "17",
+      "quantity": 4,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "16",
+      "display_id": "16",
+      "name": "Lock Washer",
+      "sku": "16",
+      "quantity": 4,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "11",
+      "display_id": "11",
+      "name": "Pump Latch",
+      "sku": "11",
+      "quantity": 2,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "54",
+      "display_id": "54",
+      "name": "Pump Tube",
+      "sku": "54",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "30",
+      "display_id": "30",
+      "name": "Screw",
+      "sku": "30",
+      "quantity": 4,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "55",
+      "display_id": "55",
+      "name": "Pump Tube Foot",
+      "sku": "55",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "56",
+      "display_id": "56",
+      "name": "Screen",
+      "sku": "56",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "58",
+      "display_id": "58",
+      "name": "Screw",
+      "sku": "58",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "59",
+      "display_id": "59",
+      "name": "Nut",
+      "sku": "59",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "45",
+      "display_id": "45",
+      "name": "Valve Disc",
+      "sku": "45",
+      "quantity": 2,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "60",
+      "display_id": "60",
+      "name": "Screw",
+      "sku": "60",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "29",
+      "display_id": "29",
+      "name": "S-Hook",
+      "sku": "29",
+      "quantity": 2,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "22",
+      "display_id": "22",
+      "name": "Pump Head",
+      "sku": "22",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "31",
+      "display_id": "31",
+      "name": "Filler/Gooseneck Gasket",
+      "sku": "31",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "32",
+      "display_id": "32",
+      "name": "Nut",
+      "sku": "32",
+      "quantity": 2,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "25",
+      "display_id": "25",
+      "name": "Stud Screw",
+      "sku": "25",
+      "quantity": 2,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "1",
+      "display_id": "1",
+      "name": "Pump O-Ring",
+      "sku": "1",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "46",
+      "display_id": "46",
+      "name": "Small Retainer",
+      "sku": "46",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "48",
+      "display_id": "48",
+      "name": "Piston Cup",
+      "sku": "48",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "47",
+      "display_id": "47",
+      "name": "Large Retainer",
+      "sku": "47",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "49",
+      "display_id": "49",
+      "name": "Lock Clip",
+      "sku": "49",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "50",
+      "display_id": "50",
+      "name": "Lock Nut",
+      "sku": "50",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "51",
+      "display_id": "51",
+      "name": "Filler Body",
+      "sku": "51",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "52",
+      "display_id": "52",
+      "name": "Filler/Gooseneck O-Ring",
+      "sku": "52",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "18",
+      "display_id": "18",
+      "name": "Filler Cable",
+      "sku": "18",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "3",
+      "display_id": "3",
+      "name": "Screw",
+      "sku": "3",
+      "quantity": 2,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "4",
+      "display_id": "4",
+      "name": "Wrench Bracket",
+      "sku": "4",
+      "quantity": 2,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "20",
+      "display_id": "20",
+      "name": "Discharge Tube",
+      "sku": "20",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "2",
+      "display_id": "2",
+      "name": "Pump Foot Bracket",
+      "sku": "2",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "43",
+      "display_id": "43",
+      "name": "Pump Ball Screw",
+      "sku": "43",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "38",
+      "display_id": "38",
+      "name": "Ball",
+      "sku": "38",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "39",
+      "display_id": "39",
+      "name": "Pump Handle",
+      "sku": "39",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "40",
+      "display_id": "40",
+      "name": "Pump Handle Tube",
+      "sku": "40",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "35",
+      "display_id": "35",
+      "name": "Pump Handle Bracket",
+      "sku": "35",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "42",
+      "display_id": "42",
+      "name": "Pump Handle Nut",
+      "sku": "42",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "7",
+      "display_id": "7",
+      "name": "Release Pin with key ring",
+      "sku": "7",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "27",
+      "display_id": "27",
+      "name": "Brass Nut",
+      "sku": "27",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "26",
+      "display_id": "26",
+      "name": "U-Cup",
+      "sku": "26",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "24",
+      "display_id": "24",
+      "name": "Plastic Nut Bearing",
+      "sku": "24",
+      "quantity": 2,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "44",
+      "display_id": "44",
+      "name": "Piston Rod",
+      "sku": "44",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "28",
+      "display_id": "28",
+      "name": "Bolt",
+      "sku": "28",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "6",
+      "display_id": "6",
+      "name": "Black Plastic Washer (Link)",
+      "sku": "6",
+      "quantity": 2,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "33",
+      "display_id": "33",
+      "name": "Pump Link",
+      "sku": "33",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "34",
+      "display_id": "34",
+      "name": "Hex head screw",
+      "sku": "34",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "5",
+      "display_id": "5",
+      "name": "Metal Link Washer",
+      "sku": "5",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    },
+    {
+      "part_id": "57",
+      "display_id": "57",
+      "name": "Metal Washer",
+      "sku": "57",
+      "quantity": 1,
+      "notes": "Diagram reference only; SKU and physical fitment unverified."
+    }
+  ],
+  "hotspots": [
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-1",
+      "part_ref": "1",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 943.104,
+        "cy_px": 1187.84,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 46.05,
+        "cy_pct": 58,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-2",
+      "part_ref": "2",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1549.312,
+        "cy_px": 1646.94,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 75.65,
+        "cy_pct": 80.417,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-3",
+      "part_ref": "3",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1801.216,
+        "cy_px": 1017.856,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 87.95,
+        "cy_pct": 49.7,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-4",
+      "part_ref": "4",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1996.8,
+        "cy_px": 1355.776,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 97.5,
+        "cy_pct": 66.2,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-5",
+      "part_ref": "5",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1801.216,
+        "cy_px": 722.944,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 87.95,
+        "cy_pct": 35.3,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-6",
+      "part_ref": "6",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1317.888,
+        "cy_px": 970.752,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 64.35,
+        "cy_pct": 47.4,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-7",
+      "part_ref": "7",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 871.424,
+        "cy_px": 77.824,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 42.55,
+        "cy_pct": 3.8,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-11",
+      "part_ref": "11",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 159.744,
+        "cy_px": 538.624,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 7.8,
+        "cy_pct": 26.3,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-16",
+      "part_ref": "16",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 159.744,
+        "cy_px": 180.224,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 7.8,
+        "cy_pct": 8.8,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-17",
+      "part_ref": "17",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 50.176,
+        "cy_px": 180.224,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 2.45,
+        "cy_pct": 8.8,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-18",
+      "part_ref": "18",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1700.864,
+        "cy_px": 1009.664,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 83.05,
+        "cy_pct": 49.3,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-20",
+      "part_ref": "20",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1999.872,
+        "cy_px": 1507.328,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 97.65,
+        "cy_pct": 73.6,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-22",
+      "part_ref": "22",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 863.232,
+        "cy_px": 789.094,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 42.15,
+        "cy_pct": 38.53,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-24",
+      "part_ref": "24",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 988.16,
+        "cy_px": 541.901,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 48.25,
+        "cy_pct": 26.46,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-25",
+      "part_ref": "25",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 934.912,
+        "cy_px": 1009.664,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 45.65,
+        "cy_pct": 49.3,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-26",
+      "part_ref": "26",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 983.02,
+        "cy_px": 446.3,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 47.999,
+        "cy_pct": 21.792,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-27",
+      "part_ref": "27",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 988.754,
+        "cy_px": 339.763,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 48.279,
+        "cy_pct": 16.59,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-28",
+      "part_ref": "28",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1348.608,
+        "cy_px": 503.808,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 65.85,
+        "cy_pct": 24.6,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-29",
+      "part_ref": "29",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 871.424,
+        "cy_px": 538.624,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 42.55,
+        "cy_pct": 26.3,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-30",
+      "part_ref": "30",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 159.744,
+        "cy_px": 926.72,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 7.8,
+        "cy_pct": 45.25,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-31",
+      "part_ref": "31",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 740.352,
+        "cy_px": 786.432,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 36.15,
+        "cy_pct": 38.4,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-32",
+      "part_ref": "32",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 824.32,
+        "cy_px": 1187.84,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 40.25,
+        "cy_pct": 58,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-33",
+      "part_ref": "33",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1616.896,
+        "cy_px": 610.304,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 78.95,
+        "cy_pct": 29.8,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-34",
+      "part_ref": "34",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1801.216,
+        "cy_px": 860.16,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 87.95,
+        "cy_pct": 42,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-35",
+      "part_ref": "35",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1460.224,
+        "cy_px": 77.824,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 71.3,
+        "cy_pct": 3.8,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-38",
+      "part_ref": "38",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1996.8,
+        "cy_px": 301.056,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 97.5,
+        "cy_pct": 14.7,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-39",
+      "part_ref": "39",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1879.04,
+        "cy_px": 301.056,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 91.75,
+        "cy_pct": 14.7,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-40",
+      "part_ref": "40",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1619.845,
+        "cy_px": 84.951,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 79.094,
+        "cy_pct": 4.148,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-42",
+      "part_ref": "42",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1348.608,
+        "cy_px": 387.072,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 65.85,
+        "cy_pct": 18.9,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-43",
+      "part_ref": "43",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1999.872,
+        "cy_px": 860.16,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 97.65,
+        "cy_pct": 42,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-44",
+      "part_ref": "44",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1244.426,
+        "cy_px": 506.02,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 60.763,
+        "cy_pct": 24.708,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-45",
+      "part_ref": "45",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 564.224,
+        "cy_px": 1189.888,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 27.55,
+        "cy_pct": 58.1,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-46",
+      "part_ref": "46",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 951.296,
+        "cy_px": 1507.328,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 46.45,
+        "cy_pct": 73.6,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-47",
+      "part_ref": "47",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 957.215,
+        "cy_px": 1652.634,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 46.739,
+        "cy_pct": 80.695,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-48",
+      "part_ref": "48",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1324.032,
+        "cy_px": 1507.328,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 64.65,
+        "cy_pct": 73.6,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-49",
+      "part_ref": "49",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 951.296,
+        "cy_px": 1816.576,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 46.45,
+        "cy_pct": 88.7,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-50",
+      "part_ref": "50",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 951.296,
+        "cy_px": 1974.272,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 46.45,
+        "cy_pct": 96.4,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-51",
+      "part_ref": "51",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1324.032,
+        "cy_px": 1187.84,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 64.65,
+        "cy_pct": 58,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-52",
+      "part_ref": "52",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1324.032,
+        "cy_px": 1355.776,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 64.65,
+        "cy_pct": 66.2,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-54",
+      "part_ref": "54",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 159.744,
+        "cy_px": 778.24,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 7.8,
+        "cy_pct": 38,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-55",
+      "part_ref": "55",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 159.744,
+        "cy_px": 1329.152,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 7.8,
+        "cy_pct": 64.9,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-56",
+      "part_ref": "56",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 159.744,
+        "cy_px": 1646.592,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 7.8,
+        "cy_pct": 80.4,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-57",
+      "part_ref": "57",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 159.744,
+        "cy_px": 1054.72,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 7.8,
+        "cy_pct": 51.5,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-58",
+      "part_ref": "58",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 572.416,
+        "cy_px": 1816.576,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 27.95,
+        "cy_pct": 88.7,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-59",
+      "part_ref": "59",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 572.416,
+        "cy_px": 1484.8,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 27.95,
+        "cy_pct": 72.5,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-60",
+      "part_ref": "60",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 564.224,
+        "cy_px": 1054.72,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 27.55,
+        "cy_pct": 51.5,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-4-occ-02",
+      "part_ref": "4",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1549.722,
+        "cy_px": 1506.714,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 75.67,
+        "cy_pct": 73.57,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-11-occ-02",
+      "part_ref": "11",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 563.2,
+        "cy_px": 541.901,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 27.5,
+        "cy_pct": 26.46,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-16-occ-02",
+      "part_ref": "16",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1449.37,
+        "cy_px": 503.194,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 70.77,
+        "cy_pct": 24.57,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-16-occ-03",
+      "part_ref": "16",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 770.253,
+        "cy_px": 541.901,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 37.61,
+        "cy_pct": 26.46,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-16-occ-04",
+      "part_ref": "16",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 583.68,
+        "cy_px": 179.405,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 28.5,
+        "cy_pct": 8.76,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-17-occ-02",
+      "part_ref": "17",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 871.629,
+        "cy_px": 343.04,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 42.56,
+        "cy_pct": 16.75,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-17-occ-03",
+      "part_ref": "17",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 50.381,
+        "cy_px": 541.901,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 2.46,
+        "cy_pct": 26.46,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-29-occ-02",
+      "part_ref": "29",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1323.213,
+        "cy_px": 858.931,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 64.61,
+        "cy_pct": 41.94,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-30-occ-02",
+      "part_ref": "30",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 1502.413,
+        "cy_px": 609.894,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 73.36,
+        "cy_pct": 29.78,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-30-occ-03",
+      "part_ref": "30",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 666.829,
+        "cy_px": 541.901,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 32.56,
+        "cy_pct": 26.46,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-30-occ-04",
+      "part_ref": "30",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 630.374,
+        "cy_px": 784.179,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 30.78,
+        "cy_pct": 38.29,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    },
+    {
+      "hotspot_id": "legacy-platinum-compound-pump-45-occ-02",
+      "part_ref": "45",
+      "page": 1,
+      "shape": {
+        "type": "circle",
+        "cx_px": 949.862,
+        "cy_px": 1355.981,
+        "r_px": 45.056
+      },
+      "anchor": "center",
+      "interaction": {
+        "tap_target_min_px": 40,
+        "hit_slop_px": 0,
+        "enabled": true
+      },
+      "normalized": {
+        "cx_pct": 46.38,
+        "cy_pct": 66.21,
+        "r_pct_w": 2.2,
+        "r_pct_h": 2.2
+      },
+      "label": ""
+    }
+  ]
+}

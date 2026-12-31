@@ -44,7 +44,11 @@ function dtb_repair_rest_health(): WP_REST_Response {
 	// QuickBooks.
 	$checks['quickbooks'] = 'native_connector'; // Intuit native connector; no DTB QuickBooks integration.
 
-	$all_ok = ! in_array( 'missing', $checks, true ) && ! in_array( 'inactive', $checks, true );
+	// External integrations are optional here; the repair event store, queue,
+	// and WooCommerce are required for a healthy repair backend.
+	$all_ok = 'ok' === $checks['event_table']
+		&& 'ok' === $checks['action_scheduler']
+		&& 'ok' === $checks['woocommerce'];
 
 	return new WP_REST_Response(
 		[

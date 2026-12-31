@@ -81,6 +81,20 @@ function dtb_schematic_resolve_part_occurrences_for_record( DTB_Schematic_Record
  */
 function dtb_schematic_resolve_single_part( DTB_Schematic_Record_Entity $record, array $catalog_part, array $compatible_part_ids ): array {
 	$sku = trim( (string) ( $catalog_part['sku'] ?? '' ) );
+	// Platinum's legacy drawing files repeat the numbered callout in both id
+	// and sku fields. That number identifies a drawing position, not a
+	// manufacturer SKU, even if WooCommerce happens to contain the same number.
+	// Explicit operator relationships were preserved before entering here.
+	$part_ref  = trim( (string) ( $catalog_part['part_ref'] ?? '' ) );
+	$display   = trim( (string) ( $catalog_part['display_id'] ?? '' ) );
+	$brand_key = dtb_schematic_resolution_brand_key( $record->brand_name ?: $record->brand_id );
+	if ( 'platinum' === $brand_key && '' !== $sku && ctype_digit( $sku ) && strlen( $sku ) <= 3 && $sku === $part_ref && $sku === $display ) {
+		return [
+			'product_id' => 0,
+			'method'     => DTB_SCHEMATIC_PART_RESOLUTION_UNRESOLVED,
+			'state'      => DTB_SCHEMATIC_PART_STATE_UNRESOLVED,
+		];
+	}
 	if ( '' !== $sku && function_exists( 'wc_get_product_id_by_sku' ) ) {
 		$product_id = (int) wc_get_product_id_by_sku( $sku );
 		if ( $product_id > 0 ) {
@@ -322,7 +336,7 @@ function dtb_schematic_product_brand_matches( int $product_id, string $expected_
 
 /** Canonical comparison key for supported brand-label formatting differences. */
 function dtb_schematic_resolution_brand_key( string $brand ): string {
-	$key = strtolower( preg_replace( '/[^a-z0-9]+/', '', trim( $brand ) ) ?: '' );
+	$key = preg_replace( '/[^a-z0-9]+/', '', strtolower( trim( $brand ) ) ) ?: '';
 	$aliases = [
 		'columbiatools'        => 'columbia',
 		'columbia'             => 'columbia',

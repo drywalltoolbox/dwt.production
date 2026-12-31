@@ -132,7 +132,21 @@ function LinkedPartsCatalog({ schematic, activePage, pageTitle }) {
         ) : null}
         </>
       ) : (
-        <p className="dtb-schematics-status">No purchasable parts are linked to this schematic yet.</p>
+        <div className="dtb-schematic-linked-catalog__empty">
+          <p>No parts are linked to this schematic yet. The diagram and parts list can still help identify the callout you need.</p>
+          <button type="button" onClick={() => {
+            const trigger = document.getElementById('dtb-schematic-parts-trigger');
+            const partsList = document.getElementById('dtb-schematic-parts');
+            if (window.matchMedia('(max-width: 900px)').matches) {
+              trigger?.scrollIntoView({ block: 'center' });
+              trigger?.click();
+            } else {
+              partsList?.scrollIntoView({ block: 'center' });
+              partsList?.querySelector('input')?.focus({ preventScroll: true });
+            }
+          }}>View the parts list</button>
+          <a href="/contact">Contact us for help finding a part</a>
+        </div>
       )}
     </section>
   );
@@ -489,7 +503,7 @@ function handleSelectPart(partRef, _anchor, hotspotId) {
               focusRequest={focusRequest}
               selectedFromList={selectedFromList}
               partsTrigger={(
-                <button type="button" className="dtb-schematic-parts-trigger" aria-expanded={partsOpen} aria-controls="dtb-schematic-parts" onClick={() => { handleCloseActivePart(); setPartsOpen(true); }}>
+                <button id="dtb-schematic-parts-trigger" type="button" className="dtb-schematic-parts-trigger" aria-expanded={partsOpen} aria-controls="dtb-schematic-parts" onClick={() => { handleCloseActivePart(); setPartsOpen(true); }}>
                   All parts <span>{pageParts.length}</span>
                 </button>
               )}

@@ -1241,3 +1241,31 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+.dtb-platinum-journey {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem 2rem;
+  margin-block: 1.5rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid #d9e2ef;
+  border-radius: .6rem;
+  background: #f7f9fc;
+}
+.dtb-platinum-journey h2 { margin: 0 0 .35rem; color: #102047; font-size: clamp(1.2rem, 2vw, 1.5rem); }
+.dtb-platinum-journey p { margin: 0; line-height: 1.5; }
+.dtb-platinum-journey nav { display: flex; flex-wrap: wrap; gap: .65rem; }
+.dtb-platinum-journey a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .6rem 1rem;
+  border: 1px solid #2255ee;
+  border-radius: .4rem;
+  background: #fff;
+  color: #173aaf;
+  font-weight: 650;
+  text-decoration: none;
+}
+.dtb-platinum-journey a:focus-visible { outline: 3px solid #2255ee; outline-offset: 3px; }

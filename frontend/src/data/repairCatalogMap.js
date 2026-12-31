@@ -15,6 +15,26 @@ export function getOfficialRepairBrands() {
   return Object.keys(brands).sort((a, b) => a.localeCompare(b));
 }
 
+export function resolveOfficialRepairBrand(value = '') {
+  const requested = String(value || '').trim().toLocaleLowerCase();
+  if (!requested) return '';
+  return getOfficialRepairBrands().find((brand) => brand.toLocaleLowerCase() === requested) || '';
+}
+
+export function resolveOfficialRepairSelection(brandValue = '', skuValue = '') {
+  const toolBrand = resolveOfficialRepairBrand(brandValue);
+  const sku = String(skuValue || '').trim();
+  const matches = toolBrand && sku
+    ? Object.entries(brands[toolBrand]?.modelsByCategory || {})
+      .filter(([, models]) => models.some((model) => String(model?.sku || '') === sku))
+    : [];
+  return {
+    toolBrand,
+    toolCategory: matches.length === 1 ? matches[0][0] : '',
+    toolModel: matches.length === 1 ? sku : '',
+  };
+}
+
 export function getOfficialRepairCategoriesForBrand(brand = '') {
   return Object.keys(brands[brand]?.modelsByCategory || {}).sort((a, b) => a.localeCompare(b));
 }

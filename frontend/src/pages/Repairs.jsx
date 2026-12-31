@@ -11,6 +11,7 @@ import {
   getOfficialRepairCategoriesForFamily,
   getOfficialRepairModelLabel,
   getOfficialRepairModelsForBrandCategory,
+  resolveOfficialRepairSelection,
 } from '../data/repairCatalogMap.js';
 import {
   getRepairPackageById,
@@ -1047,6 +1048,7 @@ export function RepairStartExperience() {
   const location = useLocation();
   const [searchParams] = useSearchParams();
   const initialPackage = getRepairPackageById(searchParams.get('package'));
+  const requestedTool = resolveOfficialRepairSelection(searchParams.get('brand'), searchParams.get('model'));
   const resumeState = location.state?.repairFormResume;
   const resumeFormData = resumeState?.formData && typeof resumeState.formData === 'object'
     ? resumeState.formData
@@ -1059,8 +1061,9 @@ export function RepairStartExperience() {
   const [formData, setFormData] = useState(() => ({
     ...BLANK_FORM,
     ...resumeFormData,
-    toolCategory: resumeFormData?.toolCategory || BLANK_FORM.toolCategory,
-    toolModel: resumeFormData?.toolModel || BLANK_FORM.toolModel,
+    toolBrand: resumeFormData ? (resumeFormData.toolBrand || '') : requestedTool.toolBrand,
+    toolCategory: resumeFormData ? (resumeFormData.toolCategory || '') : requestedTool.toolCategory,
+    toolModel: resumeFormData ? (resumeFormData.toolModel || '') : requestedTool.toolModel,
     serviceType: initialPackage?.name || BLANK_FORM.serviceType,
     pricingTierId: initialPackage?.id || BLANK_FORM.pricingTierId,
     packageId: initialPackage?.id || BLANK_FORM.packageId,

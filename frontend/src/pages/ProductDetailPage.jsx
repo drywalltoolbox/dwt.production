@@ -36,7 +36,7 @@ import SEOHead, { compactSeoTitle } from '../components/shared/SEOHead';
 import Toast from '../components/ui/Toast';
 import ProductRelatedProducts from '../components/product/ProductRelatedProducts.jsx';
 import RecentlyViewedProducts from '../components/product/RecentlyViewedProducts.jsx';
-import { hasOfficialRepairModel } from '../data/repairCatalogMap.js';
+import { hasOfficialRepairModel, resolveOfficialRepairSelection } from '../data/repairCatalogMap.js';
 import { useState, useEffect, useCallback, useMemo } from 'react';
 import {
   buildVariantSearch,
@@ -164,6 +164,10 @@ export default function ProductDetailPage() {
       : product?.is_variable && variations.some((variation) =>
         hasOfficialRepairModel(product?.brand, variation?.sku)
       ));
+  const repairSelection = resolveOfficialRepairSelection(product?.brand, repairSku);
+  const repairRequestUrl = repairSelection.toolModel
+    ? `/repairs/start?${new URLSearchParams({ brand: repairSelection.toolBrand, model: repairSelection.toolModel })}`
+    : '';
   const selectedVariationRelatedProducts = selectedVariation?.id
     ? relatedProductsByVariation?.[String(selectedVariation.id)]
     : null;
@@ -365,7 +369,7 @@ export default function ProductDetailPage() {
             <Link className="font-semibold text-blue-700 underline underline-offset-2" to="/repairs">
               Explore repair services
             </Link>
-            .
+            {repairRequestUrl ? <> or{' '}<Link className="font-semibold text-blue-700 underline underline-offset-2" to={repairRequestUrl}>start a repair request</Link></> : null}.
           </p>
         ) : null}
 

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { ChevronRight, Search, X } from 'lucide-react';
 import { normalizePartRef } from '../../utils/string.js';
+import { schematicPartStatus } from '../../utils/schematicPartPresentation';
 
 const FOCUSABLE = 'button:not([disabled]), input:not([disabled]), a[href]';
 const PART_REFERENCE_COLLATOR = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
@@ -183,7 +184,7 @@ export default function SchematicPartsNavigator({ parts, occurrences, activePage
               const targetHotspotId = refs[nextIndex] || null;
               const key = part.part_ref || `part-${index}`;
               const selected = activePartRef && normalizePartRef(activePartRef) === normalizePartRef(part.part_ref);
-              const image = part.product?.card_image || part.product?.thumbnail || part.product?.images?.[0];
+              const image = part.resolution_state === 'resolved' && (part.product?.card_image || part.product?.thumbnail || part.product?.images?.[0]);
               const imageSrcSet = part.product?.image_srcset || '';
               const calloutLabel = partCalloutLabel(part, occurrences);
               return <li key={key}>
@@ -199,7 +200,8 @@ export default function SchematicPartsNavigator({ parts, occurrences, activePage
                     <PartThumbnail key={typeof image === 'string' ? image : 'missing'} src={typeof image === 'string' ? image : ''} srcSet={imageSrcSet} />
                   </span>
                   <span className="dtb-parts-nav__item-body">
-                    <strong>{part.product?.name || part.title || `Part ${part.mpn || part.sku || part.part_ref || ''}`}</strong>
+                    <strong>{(part.resolution_state === 'resolved' && part.product?.name) || part.title || `Part ${part.part_ref || ''}`}</strong>
+                    {schematicPartStatus(part) ? <small>{schematicPartStatus(part)}</small> : null}
                   </span>
                   <ChevronRight size={17} aria-hidden="true" />
                 </button>

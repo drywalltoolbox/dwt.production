@@ -1,0 +1,13 @@
+# DTB frontend build verification
+
+December 31, 2026. The local `npm run build:production` completed, including environment, font, hardening, route and schematic-data checks. It generated 89 validated schematic source files in `dist/brands`. The targeted ESLint check, seven schematic-route tests, two schematic-part presentation tests and repair-brand handoff test passed. Webpack reported a 1.25 MiB main entrypoint above its configured recommended size limit; this is a build warning, not a measured user-experience result.
+
+The built pump `schematic_data.json` is byte-identical to the current local legacy source and includes the local callout 57 coordinate correction. The separate 58-position candidate under `pump-hotspot-review/` is not in this artifact. The manufacturer working data requires review before publishing its candidate mappings, so the build remains a local preview pending the drawing review and the applicable frontend release approval. No frontend files were published by this build.
+
+After that build, the local product-to-repair handoff was extended to preselect an exact repair-catalog model. The existing build predates that change and must be rebuilt and verified before release.
+
+For phone review, a temporary local-network development preview was started on December 31 at `http://192.168.0.12:3101/`. It serves the current uncommitted frontend, uses live public catalog and schematic reads, strips request credentials, blocks write methods and private APIs, and blocks checkout paths on the preview origin. Its banner identifies it as read-only and its content-security policy blocks the GTM script and form submission. Direct external links can leave the preview; this is not an isolated production storefront or a commerce test environment. The preview depends on the workstation and temporary processes remaining available, and phone connectivity has not been verified on a physical phone.
+
+Browser checks at 390 pixels verified the Platinum brand page and catalog, the 46-hotspot live pump schematic, and the PT-CP product-to-repair prefill. Synthetic contact fields were used only in the browser and no request was submitted. Separate HTTP checks confirmed repair submission, cart mutation, account API and preview checkout returned 403. The 58-position pump review candidate is not injected into this preview.
+
+Earlier local browser checks covered the Platinum brand-page entry, the unresolved pump callout and parts list, mobile diagram zoom, and repair handoff including a package round trip. These checks do not replace physical-device testing, manufacturer fitment confirmation, operational repair verification, or post-deployment checks.

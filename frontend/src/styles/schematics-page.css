@@ -48,6 +48,35 @@
 }
 .dtb-schematic-linked-catalog__heading p { margin: 0.55rem 0 0; color: #64748b; font-size: 0.9rem; }
 
+.dtb-schematic-linked-catalog__empty {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  padding: 1.25rem;
+  border: 1px solid #d9e2ef;
+  border-radius: 0.6rem;
+  background: #f7f9fc;
+}
+.dtb-schematic-linked-catalog__empty p { flex-basis: 100%; margin: 0; line-height: 1.5; }
+.dtb-schematic-linked-catalog__empty button,
+.dtb-schematic-linked-catalog__empty a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.6rem 1rem;
+  border: 1px solid #2255ee;
+  border-radius: 0.4rem;
+  background: #fff;
+  color: #173aaf;
+  font: inherit;
+  font-weight: 650;
+  text-decoration: none;
+  cursor: pointer;
+}
+.dtb-schematic-linked-catalog__empty :is(button, a):focus-visible { outline: 3px solid #2255ee; outline-offset: 3px; }
+
 .dtb-schematic-linked-catalog .dtb-schematic-linked-catalog__grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
