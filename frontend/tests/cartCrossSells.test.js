@@ -80,8 +80,8 @@ test('cart recommendations prefer native cross-sells then exact-fit parts and fi
   ]);
 });
 
-test('cart fitment candidates scan the API maximum before availability and cart filtering', () => {
-  assert.equal(MAX_CART_COMPATIBLE_PARTS, 100);
+test('cart fitment candidates keep a bounded buffer for availability and cart filtering', () => {
+  assert.equal(MAX_CART_COMPATIBLE_PARTS, 24);
 
   const candidates = [
     ...Array.from({ length: 12 }, (_, index) => ({

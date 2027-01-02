@@ -88,6 +88,8 @@ function dtb_orders_admin_statuses_for_filter( string $filter ): array {
  */
 function dtb_orders_admin_build_query_args( string $filter, string $search = '', int $paged = 1, int $limit = 25, string $order_type = '' ): array {
 	$args = [
+		// Without a type, wc_get_orders() also returns refunds, which are not WC_Order.
+		'type'   => 'shop_order',
 		'limit'  => max( 1, $limit ),
 		'paged'  => max( 1, $paged ),
 		'return' => 'objects',
@@ -131,6 +133,11 @@ function dtb_orders_admin_count( string $filter = '', string $search = '', strin
 		if ( $type_query ) {
 			$args['meta_query'] = $type_query;
 		}
+	}
+	// A status-only count uses wc_orders_count(), which already excludes refunds;
+	// every other shape runs an order query and must say so.
+	if ( [ 'status' ] !== array_keys( $args ) ) {
+		$args['type'] = 'shop_order';
 	}
 
 	return function_exists( 'dtb_admin_wc_order_count' ) ? dtb_admin_wc_order_count( $args ) : 0;
